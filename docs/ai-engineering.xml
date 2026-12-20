@@ -5,8 +5,17 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml</link>
     <description>Simon Willison / Lil'Log / Anthropic Eng / DeepMind / Google Research / BAIR / TLDR AI / Ollama / HN / r/LocalLLaMA</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 20 Dec 2026 09:21:32 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 12:16:30 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[HN Show] Show HN: A web browser for going down rabbit holes</title>
+      <link>https://news.ycombinator.com/item?id=50975131</link>
+      <guid isPermaLink="false">1876fe8c7e6837ed</guid>
+      <pubDate>Sun, 20 Dec 2026 09:50:06 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将“顺藤摸瓜”式的好奇心探索作为浏览器核心设计目标，区别于任务导向的主流产品。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：作者在 Show HN 发布一款专为追踪关联话题、深度探索链式内容而设计的网页浏览器。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合研究、学习及满足好奇心场景；关注探索型浏览工具的用户值得试用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://news.ycombinator.com/item?id=50975131'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[HN Show] Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip</title>
       <link>https://github.com/gianklug/esp-dect</link>
@@ -116,6 +125,15 @@
 <p style='margin:4px 0'><strong>用途</strong>：适用于需要快速搭建与迭代验证模型原型的 AI 研发场景，研究者与工程师可重点关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Google Research）· <a href='https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/'>查看原文 ↗</a></p><p style='margin:0'>Health &amp; Bioscience</p></div>]]></description>
     </item>
     <item>
+      <title>[HN Show] Show HN: Supergif – Rethinking GIF compression 38 years later</title>
+      <link>https://github.com/jordanful/supergif</link>
+      <guid isPermaLink="false">e8e23f59c71326ef</guid>
+      <pubDate>Fri, 18 Dec 2026 13:13:40 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：GIF 格式诞生 38 年来压缩方案少有革新，该项目重新审视这一老旧标准，值得关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：推出 Supergif 开源项目，对 GIF 的压缩方式重新设计，代码托管在 GitHub。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合需要处理 GIF 的开发者，以及关注图像/动图压缩技术演进的人。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/jordanful/supergif'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
       <title>[TLDR AI] Mistral 5 🚀, Inkling Interaction 👀, Perplexity for Engineering 🧑‍💻</title>
       <link>https://tldr.tech/ai/2026-12-18</link>
       <guid isPermaLink="false">2419a06cfa01175f</guid>
@@ -123,6 +141,15 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：本期汇总三条AI主线动态——Mistral新模型、交互方向新项目、Perplexity进军工程领域，覆盖模型与应用两层。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：标题显示Mistral 5正式发布、Inkling Interaction项目亮相、Perplexity推出面向工程场景的产品。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合追踪大模型发布、人机交互研究与AI开发者工具的读者，点击链接查看各条详情。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：TLDR AI）· <a href='https://tldr.tech/ai/2026-12-18'>查看原文 ↗</a></p><p style='margin:0'>Mistral 5 🚀, Inkling Interaction 👀, Perplexity for Engineering 🧑‍💻</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Tiny Camera with Lidar and SLAM for drones and robots</title>
+      <link>https://mightycamera.com/pro</link>
+      <guid isPermaLink="false">5131ca44a5f60abd</guid>
+      <pubDate>Thu, 17 Dec 2026 17:41:40 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：把激光雷达与SLAM集成进微型相机，有望降低无人机和机器人空间感知方案的门槛与复杂度。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：开发者在HN发布MightyCamera Pro——一款带LiDAR、支持SLAM的微型相机模块，用于定位与建图。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合无人机、机器人及自主导航领域开发者关注，可考察其避障、导航等感知场景的适配性。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://mightycamera.com/pro'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
     <item>
       <title>[TLDR AI] Gemini Titanium 🔐, Muse Video 2 🎬, Jev 1.16 💡</title>
@@ -210,63 +237,81 @@
       <link>https://www.anthropic.com/research/migrating-api-to-rust</link>
       <guid isPermaLink="false">c66a636173eb6ec1</guid>
       <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Anthropic Engineering）· <a href='https://www.anthropic.com/research/migrating-api-to-rust'>查看原文 ↗</a></p><p style='margin:0'>How we migrated our Messages API from Python to Rust.</p></div>]]></description>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Anthropic 将核心 Messages API 从 Python 迁移到 Rust，展示了 AI 公司在生产 API 层的语言选型实践。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：将 Messages API 服务端实现从 Python 重写为 Rust，并分享迁移过程经验。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合评估 Python 服务性能瓶颈、权衡 Rust 重写成本与收益的后端工程团队参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Anthropic Engineering）· <a href='https://www.anthropic.com/research/migrating-api-to-rust'>查看原文 ↗</a></p><p style='margin:0'>How we migrated our Messages API from Python to Rust.</p></div>]]></description>
     </item>
     <item>
       <title>[Ollama Blog] Making open models work for long-horizon agentic workloads</title>
       <link>https://ollama.com/blog/open-models-long-horizon-agents</link>
       <guid isPermaLink="false">479668e9fc29da95</guid>
       <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Ollama Blog）· <a href='https://ollama.com/blog/open-models-long-horizon-agents'>查看原文 ↗</a></p><p style='margin:0'>Prefix caching helps coding agents stay fast as conversations grow. Prompts, tool calls, and inference routing determine how much work the model can reuse.</p></div>]]></description>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：前缀缓存让开源模型在长对话代理任务中保持快速，是提升长程代理工作负载效率的关键。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：Ollama 阐述缓存复用机制：提示词、工具调用与推理路由共同决定模型能复用多少计算工作。</p>
+<p style='margin:4px 0'><strong>用途</strong>：面向构建编程代理的开发者，指导如何优化长会话下代理的响应速度。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Ollama Blog）· <a href='https://ollama.com/blog/open-models-long-horizon-agents'>查看原文 ↗</a></p><p style='margin:0'>Prefix caching helps coding agents stay fast as conversations grow. Prompts, tool calls, and inference routing determine how much work the model can reuse.</p></div>]]></description>
     </item>
     <item>
       <title>[Anthropic Engineering] Building strong safety evaluations</title>
       <link>https://www.anthropic.com/research/building-strong-safety-evaluations</link>
       <guid isPermaLink="false">21b118b9cffc9c89</guid>
       <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Anthropic Engineering）· <a href='https://www.anthropic.com/research/building-strong-safety-evaluations'>查看原文 ↗</a></p><p style='margin:0'>Recommendations for designing, running, and reporting safety evaluations, based on our own experiences.</p></div>]]></description>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：安全评估是衡量 AI 模型风险的关键手段，Anthropic 公开自身方法论，为该领域提供可借鉴的实践标准。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：基于内部经验，给出安全评估的设计、运行与结果报告三个环节的具体建议。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合 AI 安全团队、评估开发者和模型发布审核方参考，用于搭建或改进自有评测流程。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Anthropic Engineering）· <a href='https://www.anthropic.com/research/building-strong-safety-evaluations'>查看原文 ↗</a></p><p style='margin:0'>Recommendations for designing, running, and reporting safety evaluations, based on our own experiences.</p></div>]]></description>
     </item>
     <item>
       <title>[Anthropic Engineering] The components of agent memory</title>
       <link>https://www.anthropic.com/research/components-of-agent-memory</link>
       <guid isPermaLink="false">b20d88fe1b26e5a4</guid>
       <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Anthropic Engineering）· <a href='https://www.anthropic.com/research/components-of-agent-memory'>查看原文 ↗</a></p><p style='margin:0'>For Claude to learn from experience, it has to decide what’s worth remembering before it knows what’s next. Here’s how “dreaming” helps it organize memory and correct mistakes.</p></div>]]></description>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：让 agent 从经验中学习的关键在于：在不知道下一步之前，先判断什么值得记住。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：拆解 agent 记忆的组成组件，提出类似“做梦”（dreaming）的机制来组织记忆并修正错误。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合构建具备长期记忆与持续学习能力的 AI Agent 的工程师与研究者参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Anthropic Engineering）· <a href='https://www.anthropic.com/research/components-of-agent-memory'>查看原文 ↗</a></p><p style='margin:0'>For Claude to learn from experience, it has to decide what’s worth remembering before it knows what’s next. Here’s how “dreaming” helps it organize memory and correct mistakes.</p></div>]]></description>
     </item>
     <item>
       <title>[Ollama Blog] Speech models in Ollama</title>
       <link>https://ollama.com/blog/speech-models</link>
       <guid isPermaLink="false">7cd7136e736a111f</guid>
       <pubDate>Sat, 24 Oct 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Ollama Blog）· <a href='https://ollama.com/blog/speech-models'>查看原文 ↗</a></p><p style='margin:0'>Ollama now supports speech models, starting with Phonon from Gradium. Read text aloud in five languages and dozens of voices, streamed as it is generated, over 100 times faster than real time on Apple Silicon.</p></div>]]></description>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Ollama 首次引入语音模型支持，将本地模型生态从文本扩展到语音合成领域。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：首发集成 Gradium 的 Phonon 模型，支持五种语言、数十种音色的流式语音生成，在 Apple Silicon 上速度超实时 100 倍。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合本地文字转语音场景，如语音助手、无障碍朗读；关注本地 TTS 的开发者值得上手。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Ollama Blog）· <a href='https://ollama.com/blog/speech-models'>查看原文 ↗</a></p><p style='margin:0'>Ollama now supports speech models, starting with Phonon from Gradium. Read text aloud in five languages and dozens of voices, streamed as it is generated, over 100 times faster than real time on Apple Silicon.</p></div>]]></description>
     </item>
     <item>
       <title>[Ollama Blog] Clef is available on Ollama's cloud</title>
       <link>https://ollama.com/blog/clef</link>
       <guid isPermaLink="false">448f6667def9cb49</guid>
       <pubDate>Mon, 19 Oct 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Ollama Blog）· <a href='https://ollama.com/blog/clef'>查看原文 ↗</a></p><p style='margin:0'>Clef, a 27B multimodal decision model from Cloudflare, is now available on Ollama. Run it locally or on Ollama&#x27;s cloud.</p></div>]]></description>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Cloudflare 的 27B 多模态决策模型 Clef 进入 Ollama 生态，决策类大模型获取门槛进一步降低。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：Clef 现已上架 Ollama，用户可通过本地部署或 Ollama 云端两种方式直接运行该模型。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合需要在本地或云端运行多模态决策任务的开发者与企业，经 Ollama 即可调用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Ollama Blog）· <a href='https://ollama.com/blog/clef'>查看原文 ↗</a></p><p style='margin:0'>Clef, a 27B multimodal decision model from Cloudflare, is now available on Ollama. Run it locally or on Ollama&#x27;s cloud.</p></div>]]></description>
     </item>
     <item>
       <title>[Lil'Log] Harness Engineering for Self-Improvement</title>
       <link>https://lilianweng.github.io/posts/2026-07-04-harness/</link>
       <guid isPermaLink="false">5c6e5dc309201617</guid>
       <pubDate>Sat, 04 Jul 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Lil&#x27;Log）· <a href='https://lilianweng.github.io/posts/2026-07-04-harness/'>查看原文 ↗</a></p><p style='margin:0'>The concept of recursive self-improvement (RSI) dates back to I. J. Good (1965) , where he defined an “ultraintelligent machine” as a system that can surpass humans in all intellectual activities and design better machines to improve itself. Yudkowsky (2008) used the phrase “recursive self-improvement” for a specific feedback loop: an AI uses its current intelligence to improve the cognitive machinery that produces its intelligence. This feedback loop in modern AI may indicate the model rewriting its own weights directly, or more broadly the model improves the training pipeline and the deployment system , which in turn enables a better successor model with improved performance across economically valuable tasks. The speed of research development in AI has been shown to drastically accelerated in frontier labs ( Anthropic ; OpenAI ).</p></div>]]></description>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：梳理递归自我改进（RSI）的理论源头与现代形态，是理解前沿实验室研发加速的关键框架。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：追溯I.J. Good与Yudkowsky的RSI概念，定义其现代实现——改写权重或改进训练与部署管线以产出更强后继模型。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合AI研究者与安全从业者，关注自我改进反馈循环如何驱动Anthropic、OpenAI等实验室研究提速。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Lil&#x27;Log）· <a href='https://lilianweng.github.io/posts/2026-07-04-harness/'>查看原文 ↗</a></p><p style='margin:0'>The concept of recursive self-improvement (RSI) dates back to I. J. Good (1965) , where he defined an “ultraintelligent machine” as a system that can surpass humans in all intellectual activities and design better machines to improve itself. Yudkowsky (2008) used the phrase “recursive self-improvement” for a specific feedback loop: an AI uses its current intelligence to improve the cognitive machinery that produces its intelligence. This feedback loop in modern AI may indicate the model rewriting its own weights directly, or more broadly the model improves the training pipeline and the deployment system , which in turn enables a better successor model with improved performance across economically valuable tasks. The speed of research development in AI has been shown to drastically accelerated in frontier labs ( Anthropic ; OpenAI ).</p></div>]]></description>
     </item>
     <item>
       <title>[Lil'Log] Scaling Laws, Carefully</title>
       <link>https://lilianweng.github.io/posts/2026-06-24-scaling-laws/</link>
       <guid isPermaLink="false">dc2f18560aea9a4d</guid>
       <pubDate>Wed, 24 Jun 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Lil&#x27;Log）· <a href='https://lilianweng.github.io/posts/2026-06-24-scaling-laws/'>查看原文 ↗</a></p><p style='margin:0'>Scaling laws are one of the most critical empirical findings in deep learning. The observation is simple in form: the training loss $L$ decreases predictably as we scale up model size $N$, dataset size $D$, and compute $C$, following a power-law curve, which appears as a straight line on a log-log plot. We can view scaling laws as a framework for describing the relationship between compute, loss, model size and data; at its core, it is about how to allocate precious compute optimally between $N$ and $D$.</p></div>]]></description>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Scaling laws 是深度学习最关键的经验发现之一，揭示了损失随规模可预测下降的规律。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：梳理缩放定律：损失 L 随模型规模 N、数据量 D、算力 C 呈幂律下降，log-log 图上为直线。</p>
+<p style='margin:4px 0'><strong>用途</strong>：作为描述算力-损失-模型-数据关系的框架，核心用于在 N 与 D 间最优分配算力，适合训练决策者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Lil&#x27;Log）· <a href='https://lilianweng.github.io/posts/2026-06-24-scaling-laws/'>查看原文 ↗</a></p><p style='margin:0'>Scaling laws are one of the most critical empirical findings in deep learning. The observation is simple in form: the training loss $L$ decreases predictably as we scale up model size $N$, dataset size $D$, and compute $C$, following a power-law curve, which appears as a straight line on a log-log plot. We can view scaling laws as a framework for describing the relationship between compute, loss, model size and data; at its core, it is about how to allocate precious compute optimally between $N$ and $D$.</p></div>]]></description>
     </item>
     <item>
       <title>[Lil'Log] Why We Think</title>
       <link>https://lilianweng.github.io/posts/2025-05-01-thinking/</link>
       <guid isPermaLink="false">19df75a0b76637b9</guid>
       <pubDate>Thu, 01 May 2025 00:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Lil&#x27;Log）· <a href='https://lilianweng.github.io/posts/2025-05-01-thinking/'>查看原文 ↗</a></p><p style='margin:0'>Special thanks to John Schulman for a lot of super valuable feedback and direct edits on this post. Test time compute ( Graves et al. 2016 , Ling, et al. 2017 , Cobbe et al. 2021 ) and Chain-of-thought (CoT) ( Wei et al. 2022 , Nye et al. 2021 ), have led to significant improvements in model performance, while raising many research questions. This post aims to review recent developments in how to effectively use test-time compute (i.e. “thinking time”) and why it helps.</p></div>]]></description>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：测试时计算与思维链显著提升模型性能，理解其原理是推理研究的核心问题。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：Lilian Weng 系统综述如何有效利用测试时算力（“思考时间”）及其起效原因。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合大模型推理方向研究者与工程师跟进测试时扩展的最新进展与开放问题。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Lil&#x27;Log）· <a href='https://lilianweng.github.io/posts/2025-05-01-thinking/'>查看原文 ↗</a></p><p style='margin:0'>Special thanks to John Schulman for a lot of super valuable feedback and direct edits on this post. Test time compute ( Graves et al. 2016 , Ling, et al. 2017 , Cobbe et al. 2021 ) and Chain-of-thought (CoT) ( Wei et al. 2022 , Nye et al. 2021 ), have led to significant improvements in model performance, while raising many research questions. This post aims to review recent developments in how to effectively use test-time compute (i.e. “thinking time”) and why it helps.</p></div>]]></description>
     </item>
   </channel>
 </rss>

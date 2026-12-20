@@ -5,8 +5,26 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml</link>
     <description>精选 AI 一手信源与趋势仓库订阅源（Trendshift / GitHub Trending / HF Daily Papers / 模型与工程博客），每条保留原文并附 GLM-5.3-Flash 结构化中文导读。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 20 Dec 2026 09:21:32 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 12:16:30 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Trendshift Daily] google/GNM</title>
+      <link>https://github.com/google/GNM</link>
+      <guid isPermaLink="false">5351afe426e8d63b</guid>
+      <pubDate>Sun, 20 Dec 2026 12:13:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Google 旗下开源项目 GNM 登上 Trendshift Daily 趋势榜，近期受社区关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：抓取到的原文仅含页面样式代码片段，未提供项目简介或技术细节。</p>
+<p style='margin:4px 0'><strong>用途</strong>：具体功能暂无法确认，建议直接访问 GitHub 仓库核实后再决定是否跟进。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/google/GNM'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: A web browser for going down rabbit holes</title>
+      <link>https://news.ycombinator.com/item?id=50975131</link>
+      <guid isPermaLink="false">1876fe8c7e6837ed</guid>
+      <pubDate>Sun, 20 Dec 2026 09:50:06 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将“顺藤摸瓜”式的好奇心探索作为浏览器核心设计目标，区别于任务导向的主流产品。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：作者在 Show HN 发布一款专为追踪关联话题、深度探索链式内容而设计的网页浏览器。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合研究、学习及满足好奇心场景；关注探索型浏览工具的用户值得试用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://news.ycombinator.com/item?id=50975131'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[GH Trending Weekly] Ray-lea/Argus (Rust · 11,610 stars this week)</title>
       <link>https://github.com/Ray-lea/Argus</link>
@@ -350,6 +368,15 @@
 <p style='margin:4px 0'><strong>用途</strong>：适合AI从业者、研究者与关注科技趋势者快速纵览Google全年AI研究动向。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Google AI Blog）· <a href='https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/'>查看原文 ↗</a></p><p style='margin:0'>Look back on a year of progress at Google that transformed how people work, create, and solve problems.</p></div>]]></description>
     </item>
     <item>
+      <title>[HN Show] Show HN: Supergif – Rethinking GIF compression 38 years later</title>
+      <link>https://github.com/jordanful/supergif</link>
+      <guid isPermaLink="false">e8e23f59c71326ef</guid>
+      <pubDate>Fri, 18 Dec 2026 13:13:40 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：GIF 格式诞生 38 年来压缩方案少有革新，该项目重新审视这一老旧标准，值得关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：推出 Supergif 开源项目，对 GIF 的压缩方式重新设计，代码托管在 GitHub。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合需要处理 GIF 的开发者，以及关注图像/动图压缩技术演进的人。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/jordanful/supergif'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
       <title>[OpenAI News] Staying in the loop: Measuring human oversight of agent-mediated AI research</title>
       <link>https://openai.com/index/human-oversight-of-ai-research</link>
       <guid isPermaLink="false">d4f8de06a10a1e98</guid>
@@ -438,6 +465,15 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：IBM Granite 推出 Granite Switch，主打与前沿大模型协同增强，为大小模型搭配使用提供了新选择。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：在 Hugging Face 发布 Granite Switch 4.1.2，定位为辅助、增强前沿模型能力的配套模型。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合需要让专用模型与前沿大模型配合工作的团队，可前往 Hugging Face 博客了解及获取模型。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Hugging Face Blog）· <a href='https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2'>查看原文 ↗</a></p><p style='margin:0'>Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Tiny Camera with Lidar and SLAM for drones and robots</title>
+      <link>https://mightycamera.com/pro</link>
+      <guid isPermaLink="false">5131ca44a5f60abd</guid>
+      <pubDate>Thu, 17 Dec 2026 17:41:40 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：把激光雷达与SLAM集成进微型相机，有望降低无人机和机器人空间感知方案的门槛与复杂度。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：开发者在HN发布MightyCamera Pro——一款带LiDAR、支持SLAM的微型相机模块，用于定位与建图。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合无人机、机器人及自主导航领域开发者关注，可考察其避障、导航等感知场景的适配性。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://mightycamera.com/pro'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
     <item>
       <title>[Google AI Blog] Introducing EmbeddingGemma for Biomedicine</title>
@@ -797,7 +833,9 @@ Generating camera-controllable 360° video from a few perspective images enables
       <link>https://github.com/Ciao1019/ArcMD</link>
       <guid isPermaLink="false">513317fafe6b9610</guid>
       <pubDate>Fri, 27 Nov 2026 08:11:37 +0000</pubDate>
-      <description><![CDATA[<div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HelloGitHub）· <a href='https://github.com/Ciao1019/ArcMD'>查看原文 ↗</a></p><p style='margin:0'>Arc 风格的 Markdown 编辑器
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将 Arc 浏览器式侧边栏与多空间交互引入本地 Markdown 编辑，为 Go 生态提供轻量笔记工具。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：纯 Go 开发的 Markdown 编辑器，支持所见即所得、12 种手绘标注、双向链接，直接读写本地文件。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合追求简洁界面的本地写作与知识管理用户，克隆后即可编辑本机 Markdown 文件。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HelloGitHub）· <a href='https://github.com/Ciao1019/ArcMD'>查看原文 ↗</a></p><p style='margin:0'>Arc 风格的 Markdown 编辑器
 这是一款用纯 Go 开发的 Markdown 编辑器，借鉴 Arc 浏览器的侧边栏与多空间设计，直接读写本地文件。它支持所见即所得编辑、12 种手绘标注、双向链</p></div>]]></description>
     </item>
     <item>
@@ -805,105 +843,108 @@ Generating camera-controllable 360° video from a few perspective images enables
       <link>https://github.com/gary23w/f-ck_data_brokers</link>
       <guid isPermaLink="false">cc41fbfc4a1527a1</guid>
       <pubDate>Thu, 26 Nov 2026 17:53:07 +0000</pubDate>
-      <description><![CDATA[<div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH New AI Repos (30d)）· <a href='https://github.com/gary23w/f-ck_data_brokers'>查看原文 ↗</a></p><p style='margin:0'>★10909 · Python · created 2026-11-26 — f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.</p></div>]]></description>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：开源脚本让个人可自助对抗数据经纪商的隐私收集，上线约一个月即获逾1.09万星标。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提供免费 Python 脚本，自动代表用户向各数据经纪商发送退出（opt-out）与数据删除请求。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合重视个人隐私的用户，运行脚本即可批量提交退出与删除申请，无需逐一手动联系。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH New AI Repos (30d)）· <a href='https://github.com/gary23w/f-ck_data_brokers'>查看原文 ↗</a></p><p style='margin:0'>★10909 · Python · created 2026-11-26 — f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.</p></div>]]></description>
     </item>
     <item>
       <title>[GH New AI Repos (30d)] alesha-pro/llm.asm (★9084)</title>
       <link>https://github.com/alesha-pro/llm.asm</link>
       <guid isPermaLink="false">bd3d3cd72f8f1689</guid>
       <pubDate>Wed, 25 Nov 2026 07:28:51 +0000</pubDate>
-      <description><![CDATA[<div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH New AI Repos (30d)）· <a href='https://github.com/alesha-pro/llm.asm'>查看原文 ↗</a></p><p style='margin:0'>★9084 · Assembly · created 2026-11-25 — Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM &amp; SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).</p></div>]]></description>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：证明大模型推理可彻底脱离 Linux/CUDA/OS，在 UEFI Ring-0 裸机上运行，探索极致性能边界。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：纯 x86-64 NASM + SM86 SASS 编写自进化 AI OS，单卡 RTX 3090 跑 Qwen4-35B-A3B：150 tok/s、64K 上下文占 22 GB 显存。</p>
+<p style='margin:4px 0'><strong>用途</strong>：面向系统底层与推理性能研究者；UEFI 直接启动，含 Tiny C + 热重载便于实验扩展。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH New AI Repos (30d)）· <a href='https://github.com/alesha-pro/llm.asm'>查看原文 ↗</a></p><p style='margin:0'>★9084 · Assembly · created 2026-11-25 — Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM &amp; SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).</p></div>]]></description>
     </item>
     <item>
       <title>[Anthropic Engineering] Migrating our Messages API to Rust</title>
       <link>https://www.anthropic.com/research/migrating-api-to-rust</link>
       <guid isPermaLink="false">c66a636173eb6ec1</guid>
       <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Anthropic Engineering）· <a href='https://www.anthropic.com/research/migrating-api-to-rust'>查看原文 ↗</a></p><p style='margin:0'>How we migrated our Messages API from Python to Rust.</p></div>]]></description>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Anthropic 将核心 Messages API 从 Python 迁移到 Rust，展示了 AI 公司在生产 API 层的语言选型实践。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：将 Messages API 服务端实现从 Python 重写为 Rust，并分享迁移过程经验。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合评估 Python 服务性能瓶颈、权衡 Rust 重写成本与收益的后端工程团队参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Anthropic Engineering）· <a href='https://www.anthropic.com/research/migrating-api-to-rust'>查看原文 ↗</a></p><p style='margin:0'>How we migrated our Messages API from Python to Rust.</p></div>]]></description>
     </item>
     <item>
       <title>[Ollama Blog] Making open models work for long-horizon agentic workloads</title>
       <link>https://ollama.com/blog/open-models-long-horizon-agents</link>
       <guid isPermaLink="false">479668e9fc29da95</guid>
       <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Ollama Blog）· <a href='https://ollama.com/blog/open-models-long-horizon-agents'>查看原文 ↗</a></p><p style='margin:0'>Prefix caching helps coding agents stay fast as conversations grow. Prompts, tool calls, and inference routing determine how much work the model can reuse.</p></div>]]></description>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：前缀缓存让开源模型在长对话代理任务中保持快速，是提升长程代理工作负载效率的关键。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：Ollama 阐述缓存复用机制：提示词、工具调用与推理路由共同决定模型能复用多少计算工作。</p>
+<p style='margin:4px 0'><strong>用途</strong>：面向构建编程代理的开发者，指导如何优化长会话下代理的响应速度。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Ollama Blog）· <a href='https://ollama.com/blog/open-models-long-horizon-agents'>查看原文 ↗</a></p><p style='margin:0'>Prefix caching helps coding agents stay fast as conversations grow. Prompts, tool calls, and inference routing determine how much work the model can reuse.</p></div>]]></description>
     </item>
     <item>
       <title>[Anthropic Engineering] Building strong safety evaluations</title>
       <link>https://www.anthropic.com/research/building-strong-safety-evaluations</link>
       <guid isPermaLink="false">21b118b9cffc9c89</guid>
       <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Anthropic Engineering）· <a href='https://www.anthropic.com/research/building-strong-safety-evaluations'>查看原文 ↗</a></p><p style='margin:0'>Recommendations for designing, running, and reporting safety evaluations, based on our own experiences.</p></div>]]></description>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：安全评估是衡量 AI 模型风险的关键手段，Anthropic 公开自身方法论，为该领域提供可借鉴的实践标准。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：基于内部经验，给出安全评估的设计、运行与结果报告三个环节的具体建议。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合 AI 安全团队、评估开发者和模型发布审核方参考，用于搭建或改进自有评测流程。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Anthropic Engineering）· <a href='https://www.anthropic.com/research/building-strong-safety-evaluations'>查看原文 ↗</a></p><p style='margin:0'>Recommendations for designing, running, and reporting safety evaluations, based on our own experiences.</p></div>]]></description>
     </item>
     <item>
       <title>[Anthropic Engineering] The components of agent memory</title>
       <link>https://www.anthropic.com/research/components-of-agent-memory</link>
       <guid isPermaLink="false">b20d88fe1b26e5a4</guid>
       <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Anthropic Engineering）· <a href='https://www.anthropic.com/research/components-of-agent-memory'>查看原文 ↗</a></p><p style='margin:0'>For Claude to learn from experience, it has to decide what’s worth remembering before it knows what’s next. Here’s how “dreaming” helps it organize memory and correct mistakes.</p></div>]]></description>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：让 agent 从经验中学习的关键在于：在不知道下一步之前，先判断什么值得记住。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：拆解 agent 记忆的组成组件，提出类似“做梦”（dreaming）的机制来组织记忆并修正错误。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合构建具备长期记忆与持续学习能力的 AI Agent 的工程师与研究者参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Anthropic Engineering）· <a href='https://www.anthropic.com/research/components-of-agent-memory'>查看原文 ↗</a></p><p style='margin:0'>For Claude to learn from experience, it has to decide what’s worth remembering before it knows what’s next. Here’s how “dreaming” helps it organize memory and correct mistakes.</p></div>]]></description>
     </item>
     <item>
       <title>[Ollama Blog] Speech models in Ollama</title>
       <link>https://ollama.com/blog/speech-models</link>
       <guid isPermaLink="false">7cd7136e736a111f</guid>
       <pubDate>Sat, 24 Oct 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Ollama Blog）· <a href='https://ollama.com/blog/speech-models'>查看原文 ↗</a></p><p style='margin:0'>Ollama now supports speech models, starting with Phonon from Gradium. Read text aloud in five languages and dozens of voices, streamed as it is generated, over 100 times faster than real time on Apple Silicon.</p></div>]]></description>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Ollama 首次引入语音模型支持，将本地模型生态从文本扩展到语音合成领域。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：首发集成 Gradium 的 Phonon 模型，支持五种语言、数十种音色的流式语音生成，在 Apple Silicon 上速度超实时 100 倍。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合本地文字转语音场景，如语音助手、无障碍朗读；关注本地 TTS 的开发者值得上手。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Ollama Blog）· <a href='https://ollama.com/blog/speech-models'>查看原文 ↗</a></p><p style='margin:0'>Ollama now supports speech models, starting with Phonon from Gradium. Read text aloud in five languages and dozens of voices, streamed as it is generated, over 100 times faster than real time on Apple Silicon.</p></div>]]></description>
     </item>
     <item>
       <title>[Ollama Blog] Clef is available on Ollama's cloud</title>
       <link>https://ollama.com/blog/clef</link>
       <guid isPermaLink="false">448f6667def9cb49</guid>
       <pubDate>Mon, 19 Oct 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Ollama Blog）· <a href='https://ollama.com/blog/clef'>查看原文 ↗</a></p><p style='margin:0'>Clef, a 27B multimodal decision model from Cloudflare, is now available on Ollama. Run it locally or on Ollama&#x27;s cloud.</p></div>]]></description>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Cloudflare 的 27B 多模态决策模型 Clef 进入 Ollama 生态，决策类大模型获取门槛进一步降低。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：Clef 现已上架 Ollama，用户可通过本地部署或 Ollama 云端两种方式直接运行该模型。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合需要在本地或云端运行多模态决策任务的开发者与企业，经 Ollama 即可调用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Ollama Blog）· <a href='https://ollama.com/blog/clef'>查看原文 ↗</a></p><p style='margin:0'>Clef, a 27B multimodal decision model from Cloudflare, is now available on Ollama. Run it locally or on Ollama&#x27;s cloud.</p></div>]]></description>
     </item>
     <item>
       <title>[Lil'Log] Harness Engineering for Self-Improvement</title>
       <link>https://lilianweng.github.io/posts/2026-07-04-harness/</link>
       <guid isPermaLink="false">5c6e5dc309201617</guid>
       <pubDate>Sat, 04 Jul 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Lil&#x27;Log）· <a href='https://lilianweng.github.io/posts/2026-07-04-harness/'>查看原文 ↗</a></p><p style='margin:0'>The concept of recursive self-improvement (RSI) dates back to I. J. Good (1965) , where he defined an “ultraintelligent machine” as a system that can surpass humans in all intellectual activities and design better machines to improve itself. Yudkowsky (2008) used the phrase “recursive self-improvement” for a specific feedback loop: an AI uses its current intelligence to improve the cognitive machinery that produces its intelligence. This feedback loop in modern AI may indicate the model rewriting its own weights directly, or more broadly the model improves the training pipeline and the deployment system , which in turn enables a better successor model with improved performance across economically valuable tasks. The speed of research development in AI has been shown to drastically accelerated in frontier labs ( Anthropic ; OpenAI ).</p></div>]]></description>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：梳理递归自我改进（RSI）的理论源头与现代形态，是理解前沿实验室研发加速的关键框架。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：追溯I.J. Good与Yudkowsky的RSI概念，定义其现代实现——改写权重或改进训练与部署管线以产出更强后继模型。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合AI研究者与安全从业者，关注自我改进反馈循环如何驱动Anthropic、OpenAI等实验室研究提速。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Lil&#x27;Log）· <a href='https://lilianweng.github.io/posts/2026-07-04-harness/'>查看原文 ↗</a></p><p style='margin:0'>The concept of recursive self-improvement (RSI) dates back to I. J. Good (1965) , where he defined an “ultraintelligent machine” as a system that can surpass humans in all intellectual activities and design better machines to improve itself. Yudkowsky (2008) used the phrase “recursive self-improvement” for a specific feedback loop: an AI uses its current intelligence to improve the cognitive machinery that produces its intelligence. This feedback loop in modern AI may indicate the model rewriting its own weights directly, or more broadly the model improves the training pipeline and the deployment system , which in turn enables a better successor model with improved performance across economically valuable tasks. The speed of research development in AI has been shown to drastically accelerated in frontier labs ( Anthropic ; OpenAI ).</p></div>]]></description>
     </item>
     <item>
       <title>[Lil'Log] Scaling Laws, Carefully</title>
       <link>https://lilianweng.github.io/posts/2026-06-24-scaling-laws/</link>
       <guid isPermaLink="false">dc2f18560aea9a4d</guid>
       <pubDate>Wed, 24 Jun 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Lil&#x27;Log）· <a href='https://lilianweng.github.io/posts/2026-06-24-scaling-laws/'>查看原文 ↗</a></p><p style='margin:0'>Scaling laws are one of the most critical empirical findings in deep learning. The observation is simple in form: the training loss $L$ decreases predictably as we scale up model size $N$, dataset size $D$, and compute $C$, following a power-law curve, which appears as a straight line on a log-log plot. We can view scaling laws as a framework for describing the relationship between compute, loss, model size and data; at its core, it is about how to allocate precious compute optimally between $N$ and $D$.</p></div>]]></description>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Scaling laws 是深度学习最关键的经验发现之一，揭示了损失随规模可预测下降的规律。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：梳理缩放定律：损失 L 随模型规模 N、数据量 D、算力 C 呈幂律下降，log-log 图上为直线。</p>
+<p style='margin:4px 0'><strong>用途</strong>：作为描述算力-损失-模型-数据关系的框架，核心用于在 N 与 D 间最优分配算力，适合训练决策者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Lil&#x27;Log）· <a href='https://lilianweng.github.io/posts/2026-06-24-scaling-laws/'>查看原文 ↗</a></p><p style='margin:0'>Scaling laws are one of the most critical empirical findings in deep learning. The observation is simple in form: the training loss $L$ decreases predictably as we scale up model size $N$, dataset size $D$, and compute $C$, following a power-law curve, which appears as a straight line on a log-log plot. We can view scaling laws as a framework for describing the relationship between compute, loss, model size and data; at its core, it is about how to allocate precious compute optimally between $N$ and $D$.</p></div>]]></description>
     </item>
     <item>
       <title>[Qwen Blog] Qwen3Guard: Real-time Safety for Your Token Stream</title>
       <link>https://qwenlm.github.io/blog/qwen3guard/</link>
       <guid isPermaLink="false">68bd679db613b3f9</guid>
       <pubDate>Mon, 22 Sep 2025 20:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Qwen Blog）· <a href='https://qwenlm.github.io/blog/qwen3guard/'>查看原文 ↗</a></p><p style='margin:0'>Tech Report GitHub Hugging Face ModelScope DISCORD Introduction We are excited to introduce Qwen3Guard, the first safety guardrail model in the Qwen family. Built upon the powerful Qwen3 foundation models and fine-tuned specifically for safety classificatoin, Qwen3Guard ensures responsible AI interactions by delivering precise safety detection for both prompts and responses, complete with risk levels and categorized classifications for accurate moderation. Qwen3Guard achieves state-of-the-art performance on major safety benchmarks, demonstrating strong capabilities in both prompt and response classification tasks across English, Chinese, and multilingual environments.</p></div>]]></description>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Qwen 家族首个安全护栏模型，在主流安全基准上达到 SOTA，为大模型交互安全提供系统化方案。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：基于 Qwen3 基座针对安全分类微调，可对提示词与响应进行实时检测，输出风险等级和风险类别。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于 AI 对话内容审核，支持中英及多语言场景，值得构建 LLM 应用安全防护的团队关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Qwen Blog）· <a href='https://qwenlm.github.io/blog/qwen3guard/'>查看原文 ↗</a></p><p style='margin:0'>Tech Report GitHub Hugging Face ModelScope DISCORD Introduction We are excited to introduce Qwen3Guard, the first safety guardrail model in the Qwen family. Built upon the powerful Qwen3 foundation models and fine-tuned specifically for safety classificatoin, Qwen3Guard ensures responsible AI interactions by delivering precise safety detection for both prompts and responses, complete with risk levels and categorized classifications for accurate moderation. Qwen3Guard achieves state-of-the-art performance on major safety benchmarks, demonstrating strong capabilities in both prompt and response classification tasks across English, Chinese, and multilingual environments.</p></div>]]></description>
     </item>
     <item>
       <title>[Qwen Blog] Qwen-Image-Edit: Image Editing with Higher Quality and Efficiency</title>
       <link>https://qwenlm.github.io/blog/qwen-image-edit/</link>
       <guid isPermaLink="false">92c54ba82456f620</guid>
       <pubDate>Mon, 18 Aug 2025 17:30:00 +0000</pubDate>
-      <description><![CDATA[<div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Qwen Blog）· <a href='https://qwenlm.github.io/blog/qwen-image-edit/'>查看原文 ↗</a></p><p style='margin:0'>QWEN CHAT GITHUB HUGGING FACE MODELSCOPE DISCORD We are excited to introduce Qwen-Image-Edit, the image editing version of Qwen-Image. Built upon our 20B Qwen-Image model, Qwen-Image-Edit successfully extends Qwen-Image’s unique text rendering capabilities to image editing tasks, enabling precise text editing. Furthermore, Qwen-Image-Edit simultaneously feeds the input image into Qwen2.5-VL (for visual semantic control) and the VAE Encoder (for visual appearance control), achieving capabilities in both semantic and appearance editing.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Qwen Blog] Qwen-Image: Crafting with Native Text Rendering</title>
-      <link>https://qwenlm.github.io/blog/qwen-image/</link>
-      <guid isPermaLink="false">cd9564bfe39f49ac</guid>
-      <pubDate>Mon, 04 Aug 2025 14:08:30 +0000</pubDate>
-      <description><![CDATA[<div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Qwen Blog）· <a href='https://qwenlm.github.io/blog/qwen-image/'>查看原文 ↗</a></p><p style='margin:0'>GITHUB HUGGING FACE MODELSCOPE DEMO DISCORD We are thrilled to release Qwen-Image, a 20B MMDiT image foundation model that achieves significant advances in complex text rendering and precise image editing. To try the latest model, feel free to visit Qwen Chat and choose “Image Generation”. The key features include: Superior Text Rendering: Qwen-Image excels at complex text rendering, including multi-line layouts, paragraph-level semantics, and fine-grained details. It supports both alphabetic languages (e.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Qwen Blog] GSPO: Towards Scalable Reinforcement Learning for Language Models</title>
-      <link>https://qwenlm.github.io/blog/gspo/</link>
-      <guid isPermaLink="false">0f78e7013f6a7f67</guid>
-      <pubDate>Sun, 27 Jul 2025 07:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Qwen Blog）· <a href='https://qwenlm.github.io/blog/gspo/'>查看原文 ↗</a></p><p style='margin:0'>PAPER DISCORD Introduction Reinforcement Learning (RL) has emerged as a pivotal paradigm for scaling language models and enhancing their deep reasoning and problem-solving capabilities. To scale RL, the foremost prerequisite is maintaining stable and robust training dynamics. However, we observe that existing RL algorithms (such as GRPO) exhibit severe instability issues during long training and lead to irreversible model collapse, hindering further performance improvements with increased compute. To enable successful RL scaling, we propose the Group Sequence Policy Optimization (GSPO) algorithm.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Lil'Log] Why We Think</title>
-      <link>https://lilianweng.github.io/posts/2025-05-01-thinking/</link>
-      <guid isPermaLink="false">19df75a0b76637b9</guid>
-      <pubDate>Thu, 01 May 2025 00:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Lil&#x27;Log）· <a href='https://lilianweng.github.io/posts/2025-05-01-thinking/'>查看原文 ↗</a></p><p style='margin:0'>Special thanks to John Schulman for a lot of super valuable feedback and direct edits on this post. Test time compute ( Graves et al. 2016 , Ling, et al. 2017 , Cobbe et al. 2021 ) and Chain-of-thought (CoT) ( Wei et al. 2022 , Nye et al. 2021 ), have led to significant improvements in model performance, while raising many research questions. This post aims to review recent developments in how to effectively use test-time compute (i.e. “thinking time”) and why it helps.</p></div>]]></description>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Qwen-Image 的图像编辑版本，将模型特有的精准文字渲染能力延伸至编辑任务，为高质量图像编辑提供新选择。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：基于 20B Qwen-Image 构建，输入图像同时送入 Qwen2.5-VL 做视觉语义控制、VAE 编码器做外观控制，兼顾语义与外观编辑。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合需要精准编辑图内文字、同时控制语义与外观的设计与开发场景，可通过 Qwen Chat、GitHub、Hugging Face 等渠道使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Qwen Blog）· <a href='https://qwenlm.github.io/blog/qwen-image-edit/'>查看原文 ↗</a></p><p style='margin:0'>QWEN CHAT GITHUB HUGGING FACE MODELSCOPE DISCORD We are excited to introduce Qwen-Image-Edit, the image editing version of Qwen-Image. Built upon our 20B Qwen-Image model, Qwen-Image-Edit successfully extends Qwen-Image’s unique text rendering capabilities to image editing tasks, enabling precise text editing. Furthermore, Qwen-Image-Edit simultaneously feeds the input image into Qwen2.5-VL (for visual semantic control) and the VAE Encoder (for visual appearance control), achieving capabilities in both semantic and appearance editing.</p></div>]]></description>
     </item>
   </channel>
 </rss>

@@ -5,8 +5,17 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml</link>
     <description>Trendshift 实时趋势/Signal + GitHub Trending + 近 30 天新热 AI 仓库 + HelloGitHub</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 20 Dec 2026 09:21:32 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 12:16:30 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Trendshift Daily] google/GNM</title>
+      <link>https://github.com/google/GNM</link>
+      <guid isPermaLink="false">5351afe426e8d63b</guid>
+      <pubDate>Sun, 20 Dec 2026 12:13:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Google 旗下开源项目 GNM 登上 Trendshift Daily 趋势榜，近期受社区关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：抓取到的原文仅含页面样式代码片段，未提供项目简介或技术细节。</p>
+<p style='margin:4px 0'><strong>用途</strong>：具体功能暂无法确认，建议直接访问 GitHub 仓库核实后再决定是否跟进。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/google/GNM'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
     <item>
       <title>[GH Trending Weekly] Ray-lea/Argus (Rust · 11,610 stars this week)</title>
       <link>https://github.com/Ray-lea/Argus</link>
@@ -303,7 +312,9 @@
       <link>https://github.com/Ciao1019/ArcMD</link>
       <guid isPermaLink="false">513317fafe6b9610</guid>
       <pubDate>Fri, 27 Nov 2026 08:11:37 +0000</pubDate>
-      <description><![CDATA[<div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HelloGitHub）· <a href='https://github.com/Ciao1019/ArcMD'>查看原文 ↗</a></p><p style='margin:0'>Arc 风格的 Markdown 编辑器
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将 Arc 浏览器式侧边栏与多空间交互引入本地 Markdown 编辑，为 Go 生态提供轻量笔记工具。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：纯 Go 开发的 Markdown 编辑器，支持所见即所得、12 种手绘标注、双向链接，直接读写本地文件。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合追求简洁界面的本地写作与知识管理用户，克隆后即可编辑本机 Markdown 文件。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HelloGitHub）· <a href='https://github.com/Ciao1019/ArcMD'>查看原文 ↗</a></p><p style='margin:0'>Arc 风格的 Markdown 编辑器
 这是一款用纯 Go 开发的 Markdown 编辑器，借鉴 Arc 浏览器的侧边栏与多空间设计，直接读写本地文件。它支持所见即所得编辑、12 种手绘标注、双向链</p></div>]]></description>
     </item>
     <item>
@@ -311,14 +322,18 @@
       <link>https://github.com/gary23w/f-ck_data_brokers</link>
       <guid isPermaLink="false">cc41fbfc4a1527a1</guid>
       <pubDate>Thu, 26 Nov 2026 17:53:07 +0000</pubDate>
-      <description><![CDATA[<div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH New AI Repos (30d)）· <a href='https://github.com/gary23w/f-ck_data_brokers'>查看原文 ↗</a></p><p style='margin:0'>★10909 · Python · created 2026-11-26 — f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.</p></div>]]></description>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：开源脚本让个人可自助对抗数据经纪商的隐私收集，上线约一个月即获逾1.09万星标。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提供免费 Python 脚本，自动代表用户向各数据经纪商发送退出（opt-out）与数据删除请求。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合重视个人隐私的用户，运行脚本即可批量提交退出与删除申请，无需逐一手动联系。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH New AI Repos (30d)）· <a href='https://github.com/gary23w/f-ck_data_brokers'>查看原文 ↗</a></p><p style='margin:0'>★10909 · Python · created 2026-11-26 — f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.</p></div>]]></description>
     </item>
     <item>
       <title>[GH New AI Repos (30d)] alesha-pro/llm.asm (★9084)</title>
       <link>https://github.com/alesha-pro/llm.asm</link>
       <guid isPermaLink="false">bd3d3cd72f8f1689</guid>
       <pubDate>Wed, 25 Nov 2026 07:28:51 +0000</pubDate>
-      <description><![CDATA[<div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH New AI Repos (30d)）· <a href='https://github.com/alesha-pro/llm.asm'>查看原文 ↗</a></p><p style='margin:0'>★9084 · Assembly · created 2026-11-25 — Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM &amp; SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).</p></div>]]></description>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：证明大模型推理可彻底脱离 Linux/CUDA/OS，在 UEFI Ring-0 裸机上运行，探索极致性能边界。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：纯 x86-64 NASM + SM86 SASS 编写自进化 AI OS，单卡 RTX 3090 跑 Qwen4-35B-A3B：150 tok/s、64K 上下文占 22 GB 显存。</p>
+<p style='margin:4px 0'><strong>用途</strong>：面向系统底层与推理性能研究者；UEFI 直接启动，含 Tiny C + 热重载便于实验扩展。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH New AI Repos (30d)）· <a href='https://github.com/alesha-pro/llm.asm'>查看原文 ↗</a></p><p style='margin:0'>★9084 · Assembly · created 2026-11-25 — Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM &amp; SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).</p></div>]]></description>
     </item>
   </channel>
 </rss>
