@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>AI Radar Feeds</title>
+  <style>
+    :root { color-scheme: dark; }
+    body {
+      margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #0b0d12; color: #e5e7eb; line-height: 1.6;
+    }
+    main { max-width: 920px; margin: 0 auto; padding: 48px 20px; }
+    h1 { font-size: 28px; margin: 0 0 8px; letter-spacing: -0.02em; }
+    .sub { color: #9ca3af; margin: 0 0 28px; font-size: 15px; }
+    .meta { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 28px; font-size: 13px; color: #9ca3af; }
+    .pill { background: #141821; border: 1px solid #262c3a; padding: 6px 12px; border-radius: 999px; }
+    .grid { display: grid; gap: 16px; }
+    .card {
+      background: #11151d; border: 1px solid #232a38; border-radius: 14px; padding: 20px;
+    }
+    .card.accent { border-color: #4f46e5; }
+    .card-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+    .card h2 { margin: 0; font-size: 18px; }
+    .badge { background: #1e293b; color: #93c5fd; font-size: 12px; padding: 3px 10px; border-radius: 999px; }
+    .card p { color: #9ca3af; font-size: 14px; margin: 8px 0 14px; }
+    .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    .btn {
+      background: #4f46e5; color: #fff; text-decoration: none; font-size: 13px;
+      padding: 6px 12px; border-radius: 8px; font-weight: 600;
+    }
+    code {
+      background: #0b0d12; border: 1px solid #232a38; padding: 5px 10px; border-radius: 8px;
+      font-size: 12px; color: #cbd5e1; word-break: break-all;
+    }
+    footer { margin-top: 32px; font-size: 13px; color: #6b7280; }
+    footer a { color: #93c5fd; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>AI Radar Feeds</h1>
+    <p class="sub">精选 AI 一手信源与趋势仓库订阅源（Trendshift / GitHub Trending / HF Daily Papers / 模型与工程博客），每条保留原文并附 GLM-5.3-Flash 结构化中文导读。</p>
+    <div class="meta">
+      <span class="pill">最后更新：2026-12-20 09:10 UTC</span>
+      <span class="pill">本轮新增：15 条</span>
+      <span class="pill">已 AI 导读：30 条</span>
+      <span class="pill">成功源：21 / 22</span>
+      <a class="pill" style="color:#93c5fd;text-decoration:none" href="subscriptions.opml">下载 OPML</a>
+    </div>
+    <div class="grid">
+      
+      <div class="card">
+        <div class="card-head">
+          <h2>AI Radar · 趋势仓库</h2>
+          <span class="badge">32 条</span>
+        </div>
+        <p>Trendshift 实时趋势/Signal + GitHub Trending + 近 30 天新热 AI 仓库 + HelloGitHub</p>
+        <div class="actions">
+          <a class="btn" href="trending-repos.xml">打开 XML</a>
+          <code>https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml</code>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-head">
+          <h2>AI Radar · 论文与模型</h2>
+          <span class="badge">36 条</span>
+        </div>
+        <p>Hugging Face Daily Papers + HF Blog + OpenAI / Anthropic / Qwen / DeepSeek / Google AI / xAI 官方动态</p>
+        <div class="actions">
+          <a class="btn" href="papers-models.xml">打开 XML</a>
+          <code>https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml</code>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-head">
+          <h2>AI Radar · 工程与一手博客</h2>
+          <span class="badge">31 条</span>
+        </div>
+        <p>Simon Willison / Lil&#x27;Log / Anthropic Eng / DeepMind / Google Research / BAIR / TLDR AI / Ollama / HN / r/LocalLLaMA</p>
+        <div class="actions">
+          <a class="btn" href="ai-engineering.xml">打开 XML</a>
+          <code>https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml</code>
+        </div>
+      </div>
+      <div class="card accent">
+        <div class="card-head">
+          <h2>AI Radar · 全部汇总</h2>
+          <span class="badge">99 条</span>
+        </div>
+        <p>上述三个频道的精选合集，适合单一时间线速览。</p>
+        <div class="actions">
+          <a class="btn" href="all-in-one.xml">打开 XML</a>
+          <code>https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml</code>
+        </div>
+      </div>
+    </div>
+    <footer>
+      由 N100 定时抓取 + <code>zcode/GLM-5.3-Flash</code> 增量导读（保留原文）·
+      源码：<a href="https://github.com/dongmingzjj/ai-radar-feeds">dongmingzjj/ai-radar-feeds</a>
+    </footer>
+  </main>
+</body>
+</html>

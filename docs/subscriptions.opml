@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>AI Radar Feeds</title>
+  </head>
+  <body>
+    <outline text="AI Radar (GLM-5.3-Flash)" title="AI Radar (GLM-5.3-Flash)">
+      <outline type="rss" text="AI Radar · 趋势仓库" title="AI Radar · 趋势仓库" xmlUrl="https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml" htmlUrl="https://dongmingzjj.github.io/ai-radar-feeds/" />
+      <outline type="rss" text="AI Radar · 论文与模型" title="AI Radar · 论文与模型" xmlUrl="https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml" htmlUrl="https://dongmingzjj.github.io/ai-radar-feeds/" />
+      <outline type="rss" text="AI Radar · 工程与一手博客" title="AI Radar · 工程与一手博客" xmlUrl="https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml" htmlUrl="https://dongmingzjj.github.io/ai-radar-feeds/" />
+      <outline type="rss" text="AI Radar · 全部汇总" title="AI Radar · 全部汇总" xmlUrl="https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml" htmlUrl="https://dongmingzjj.github.io/ai-radar-feeds/" />
+    </outline>
+  </body>
+</opml>

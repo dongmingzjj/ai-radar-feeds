@@ -1,0 +1,310 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>AI Radar · 趋势仓库</title>
+    <link>https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml</link>
+    <description>Trendshift 实时趋势/Signal + GitHub Trending + 近 30 天新热 AI 仓库 + HelloGitHub</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Sun, 20 Dec 2026 09:10:47 +0000</lastBuildDate>
+    <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[GH Trending Weekly] Ray-lea/Argus (Rust · 11,610 stars this week)</title>
+      <link>https://github.com/Ray-lea/Argus</link>
+      <guid isPermaLink="false">eb89b8f0219e66a6</guid>
+      <pubDate>Sun, 20 Dec 2026 09:02:52 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Rust + GPUI 打造的现代 Windows 任务管理器，单周 11,610 星，显示对更现代系统工具的需求。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：基于 Rust 与 GPUI Kit 框架重新实现 Windows 任务管理器，提供现代化界面体验。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合想替代系统自带任务管理器的 Windows 用户，以及关注 Rust GUI 开发的开发者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Weekly）· <a href='https://github.com/Ray-lea/Argus'>查看原文 ↗</a></p><p style='margin:0'>Rust · 11,610 stars this week — 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Weekly] shanraisshan/claude-code-best-practice (HTML · 4,166 stars this week)</title>
+      <link>https://github.com/shanraisshan/claude-code-best-practice</link>
+      <guid isPermaLink="false">20ccf2b872167f87</guid>
+      <pubDate>Sun, 20 Dec 2026 09:02:52 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Claude Code 最佳实践合集本周获 4,166 星登热榜，反映开发者对 AI 编程方法论的迫切需求。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：以 HTML 文档形式汇总实践经验，主张从 vibe coding 转向 agentic engineering。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合 Claude Code 使用者参考，改进提示与工作流，让 AI 编程更可控、更工程化。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Weekly）· <a href='https://github.com/shanraisshan/claude-code-best-practice'>查看原文 ↗</a></p><p style='margin:0'>HTML · 4,166 stars this week — from vibe coding to agentic engineering - practice makes claude perfect</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Weekly] mksglu/context-mode (JavaScript · 5,515 stars this week)</title>
+      <link>https://github.com/mksglu/context-mode</link>
+      <guid isPermaLink="false">f46a3160c7e243d8</guid>
+      <pubDate>Sun, 20 Dec 2026 09:02:52 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：本地免费开源插件，将工具输出挡在代理上下文之外且零遥测，直击上下文浪费痛点。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：用沙箱隔离工具输出，配合 SQLite FTS5 按需检索，上下文字节减少 99%。</p>
+<p style='margin:4px 0'><strong>用途</strong>：兼容 Claude Code、Codex、Gemini CLI 等 11 个编码代理，适合重度代理开发者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Weekly）· <a href='https://github.com/mksglu/context-mode'>查看原文 ↗</a></p><p style='margin:0'>JavaScript · 5,515 stars this week — Free, local plugin that keeps tool output out of your coding agent&#x27;s context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Weekly] openai/plugins (JavaScript · 3,634 stars this week)</title>
+      <link>https://github.com/openai/plugins</link>
+      <guid isPermaLink="false">8a50204f9e18c56a</guid>
+      <pubDate>Sun, 20 Dec 2026 09:02:52 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：OpenAI 官方插件仓库单周获 3,634 星、登上 GitHub 周趋势，凸显 AI 插件生态的高热度。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：OpenAI 以 JavaScript 在 GitHub 公开其插件（Plugins）项目，代码与相关资料集中于该仓库。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合开发者浏览代码、跟进更新并参与贡献，构建 AI 插件生态者尤其值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Weekly）· <a href='https://github.com/openai/plugins'>查看原文 ↗</a></p><p style='margin:0'>JavaScript · 3,634 stars this week — OpenAI Plugins</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Weekly] twobirdsfly/Hentai-Park (TypeScript · 11,441 stars this week)</title>
+      <link>https://github.com/twobirdsfly/Hentai-Park</link>
+      <guid isPermaLink="false">1fdc9d30ab13054f</guid>
+      <pubDate>Sun, 20 Dec 2026 09:02:52 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将分散的成人内容源整合进单一客户端，本周获 1.1 万+ stars，反映聚合类工具的高需求。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：以 TypeScript 构建跨平台客户端，聚合图集、视频、音声、小说与游戏资源，支持搜索、排行榜、订阅追更与离线下载。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合成年用户统一访问多源内容并注重隐私保护；开发者可参考其多类型资源聚合与跨端架构。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Weekly）· <a href='https://github.com/twobirdsfly/Hentai-Park'>查看原文 ↗</a></p><p style='margin:0'>TypeScript · 11,441 stars this week — 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Weekly] BitterSecurity/Decepticon (Python · 9,188 stars this week)</title>
+      <link>https://github.com/BitterSecurity/Decepticon</link>
+      <guid isPermaLink="false">65731ccc7ce88a08</guid>
+      <pubDate>Sun, 20 Dec 2026 09:02:52 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：面向红队的自主黑客智能体冲上周趋势榜，反映安全攻防自动化成为热点方向。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：用 Python 构建面向红队的自主攻击智能体，本周获 9,188 stars。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于授权红队演练等安全测试场景，安全从业者值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Weekly）· <a href='https://github.com/BitterSecurity/Decepticon'>查看原文 ↗</a></p><p style='margin:0'>Python · 9,188 stars this week — Autonomous Hacking Agent for Red Team</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] NVIDIA/physicsnemo (Python · 304 stars today)</title>
+      <link>https://github.com/NVIDIA/physicsnemo</link>
+      <guid isPermaLink="false">f42f8761f143ae6b</guid>
+      <pubDate>Sun, 20 Dec 2026 09:02:51 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：NVIDIA 开源 PhysicsNeMo 框架，为物理 AI 模型开发提供统一方案，单日获 304 星，热度高。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提供端到端开源框架，覆盖物理 AI 模型的研究、实现、训练到部署全流程。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合科学计算与物理仿真 AI 研究者，基于 Python 快速构建、训练并部署前沿物理 AI 模型。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/NVIDIA/physicsnemo'>查看原文 ↗</a></p><p style='margin:0'>Python · 304 stars today — PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] fastrepl/anarlog (Rust · 595 stars today)</title>
+      <link>https://github.com/fastrepl/anarlog</link>
+      <guid isPermaLink="false">39bd2c13c4100360</guid>
+      <pubDate>Sun, 20 Dec 2026 09:02:51 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：隐私优先的本地 AI 会议记事本，为 Granola 提供开源替代，解决会议数据上云的隐私顾虑。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：用 Rust/GPUI 构建开源记事本，免会议机器人监听，数据存本地 SQLite，支持 BYOK 自带密钥。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合需要私密会议记录的用户，及关注本地优先 AI 应用与 GPUI 框架的开发者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/fastrepl/anarlog'>查看原文 ↗</a></p><p style='margin:0'>Rust · 595 stars today — Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] commaai/openpilot (Python · 382 stars today)</title>
+      <link>https://github.com/commaai/openpilot</link>
+      <guid isPermaLink="false">fea4e6fc7ac23b14</guid>
+      <pubDate>Sun, 20 Dec 2026 09:02:51 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将“机器人操作系统”理念落地于汽车，开源方案让 300+ 款车获得升级版驾驶辅助，今日 382 星。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：以 Python 为主的机器人操作系统项目，核心功能是为 300+ 支持车型升级驾驶辅助系统。</p>
+<p style='margin:4px 0'><strong>用途</strong>：关注自动驾驶与机器人系统开发的工程师，可将其部署至支持车型体验增强辅助驾驶。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/commaai/openpilot'>查看原文 ↗</a></p><p style='margin:0'>Python · 382 stars today — openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] mattpocock/skills (Shell · 1,170 stars today)</title>
+      <link>https://github.com/mattpocock/skills</link>
+      <guid isPermaLink="false">cf8af9a4502ac28d</guid>
+      <pubDate>Sun, 20 Dec 2026 09:02:51 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'>Let me analyze this. The source is GitHub Trending Daily. The project is mattpocock/skills, Shell language, 1,170 stars today. Description: &quot;Skills for Real Engineers. Straight from my .agents directory.&quot;</p>
+<p style='margin:4px 0'>Matt Pocock is a well-known TypeScript educator. The project appears to be a collection of skills (likely Claude Code / AI agent skills) from his .agents directory — &quot;Skills for Real Engineers.&quot;</p>
+<p style='margin:4px 0'>I need to output 3 lines in Chinese, strictly following the format:</p>
+<p style='margin:4px 0'><strong>意义</strong>: one sentence on core significance</p>
+<p style='margin:4px 0'><strong>做了什么</strong>: one sentence summarizing content</p>
+<p style='margin:4px 0'><strong>用途</strong>: one sentence on applicable scenarios</p>
+<p style='margin:4px 0'>Each line no more than 60 characters (Chinese characters). Based strictly on provided content, no fabricated numbers or features. I can mention 1,170 stars today since it&#x27;s mentioned. The link is given but I probably shouldn&#x27;t add markdown links beyond what&#x27;s needed — actually format doesn&#x27;t ask for link. Keep it tight.</p>
+<p style='margin:4px 0'>Draft:</p>
+<p style='margin:4px 0'><strong>意义</strong>：Matt Pocock 开源的 AI Agent 技能库，单日 1,170 星，反映工程师对规范化 agent 配置的需求。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：作者直接公开其 .agents 目录中的技能配置，面向真实工程实践。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合想为 Claude Code 等 AI 编码工具配置技能的工程师直接参考或套用。</p>
+<p style='margin:4px 0'>Wait — should I mention &quot;Claude Code&quot;? The content doesn&#x27;t mention it. &quot;Skills&quot; and &quot;.agents directory&quot; strongly implies agent skills (Claude Code uses .claude/skills, but .agents is his own directory). To avoid fabrication, I should be careful. The description says &quot;Skills for Real Engineers. Straight from my .agents directory.&quot; So I can say it&#x27;s a collection of agent skills from his personal .agents directory, Shell scripts. Language is Shell — that&#x27;s mentioned.</p>
+<p style='margin:4px 0'>Let me count characters to stay under 60 per line.</p>
+<p style='margin:4px 0'>Line 1: &quot;TypeScript 教育者 Matt Pocock 开源的 AI Agent 技能集，单日获 1,170 星，热度高。&quot; — hmm, &quot;TypeScript 教育者&quot; — is that fabricating? Matt Pocock is known as TypeScript educator but the source doesn&#x27;t say that. Strictly based on content: it says mattpocock/skills, Shell, 1,170 stars today, &quot;Skills for Real Engineers. Straight from my .agents directory.&quot; I shouldn&#x27;t add his TS background since instructions say don&#x27;t fabricate features/numbers; background info might be acceptable but safer to stick to given content.</p>
+<p style='margin:4px 0'>Line 1: &quot;知名开发者开源的 Agent 技能集单日冲上 1,170 星，显示工程化 AI 技能配置受关注。&quot; — &quot;知名开发者&quot; is an inference. Fine-ish, but keep minimal.</p>
+<p style='margin:4px 0'>Maybe:</p>
+<p style='margin:4px 0'><strong>意义</strong>：开源个人 .agents</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/mattpocock/skills'>查看原文 ↗</a></p><p style='margin:0'>Shell · 1,170 stars today — Skills for Real Engineers. Straight from my .agents directory.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] HiveForensics-AI/knolo-core (JavaScript · 21 stars today)</title>
+      <link>https://github.com/HiveForensics-AI/knolo-core</link>
+      <guid isPermaLink="false">28f04d201846ca42</guid>
+      <pubDate>Sun, 20 Dec 2026 09:02:51 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为 AI Agent 间知识共享提供可验证机制，让知识来源与实际使用可追溯、可证明。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：将知识打包为便携可验证的 Knowledge Image，按 digest 锁定，经 MCP 本地挂载并证明所用内容；本地优先、确定性、无需向量库。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于多 Agent 协作与知识审计场景，构建此类系统的开发者值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/HiveForensics-AI/knolo-core'>查看原文 ↗</a></p><p style='margin:0'>JavaScript · 21 stars today — The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] sickn33/agentic-awesome-skills (Python · 91 stars today)</title>
+      <link>https://github.com/sickn33/agentic-awesome-skills</link>
+      <guid isPermaLink="false">d9919420aa921323</guid>
+      <pubDate>Sun, 20 Dec 2026 09:02:51 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：聚合 3,823+ 个可复用 AI 智能体技能，跨 Claude Code、Cursor 等多种工具共享，降低重复造轮子成本。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提供大型技能目录；AAS Core 支持本地目录发现、智能体自主选择与计划预览，配套 CLI</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/sickn33/agentic-awesome-skills'>查看原文 ↗</a></p><p style='margin:0'>Python · 91 stars today — 3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] Leonxlnx/cinetic (TypeScript · 1,319 stars today)</title>
+      <link>https://github.com/Leonxlnx/cinetic</link>
+      <guid isPermaLink="false">714f33d127c2299f</guid>
+      <pubDate>Sun, 20 Dec 2026 09:02:51 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：用代码驱动电影级发布影片与动效创作，让 AI 编码代理当“导演”，代表设计工作代码化的新方向。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：基于 TypeScript 构建，以代码形式生成 cinematic 发布影片和动态设计，可由编码智能体编排执行。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合开发者或产品团队快速产出产品发布视频、开场动画，最值得关注的是使用 AI 编码代理的用户。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/Leonxlnx/cinetic'>查看原文 ↗</a></p><p style='margin:0'>TypeScript · 1,319 stars today — Cinematic launch films and motion design from code, directed by your coding agent.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] google/GNM (Python · 351 stars today)</title>
+      <link>https://github.com/google/GNM</link>
+      <guid isPermaLink="false">599e532553bae603</guid>
+      <pubDate>Sun, 20 Dec 2026 09:02:51 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Google 开源参数化人体模型与感知栈生态，为人体的数字化建模提供开放标准。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：构建开放的参数化人体模型生态，首个组件为 GNM Head 头部模型。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于 3D 人体感知与数字人研发，值得人体建模、视觉方向开发者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/google/GNM'>查看原文 ↗</a></p><p style='margin:0'>Python · 351 stars today — An open ecosystem of parametric human models and perception stacks, starting with GNM Head.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] NVIDIA/NOCA</title>
+      <link>https://github.com/NVIDIA/NOCA</link>
+      <guid isPermaLink="false">7c7a8479067ced91</guid>
+      <pubDate>Sun, 20 Dec 2026 09:02:50 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：NVIDIA 旗下仓库 NOCA 登上 Trendshift 每日热榜，官方新项目值得关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文正文缺失，仅残留 HTML 片段，具体功能与技术方案无法确认。</p>
+<p style='margin:4px 0'><strong>用途</strong>：详情需访问 GitHub 链接查看，适合</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/NVIDIA/NOCA'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] jonathanmuller/NoModem</title>
+      <link>https://github.com/jonathanmuller/NoModem</link>
+      <guid isPermaLink="false">8e9f65c478aa035a</guid>
+      <pubDate>Sun, 20 Dec 2026 09:02:50 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：NoModem 登上 Trendshift 每日趋势榜，近期受关注，但原文正文缺失，具体价值待查证。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：来源仅含仓库名 jonathanmuller/NoModem 与链接，正文为网页残留代码，未提供任何功能描述。</p>
+<p style='margin:4px 0'><strong>用途</strong>：建议直接访问 GitHub 链接查看 README 获取详情，适合关注趋势项目者自行核实。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/jonathanmuller/NoModem'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] KrisWuli006/k-graph-saas</title>
+      <link>https://github.com/KrisWuli006/k-graph-saas</link>
+      <guid isPermaLink="false">3d433b42fb9662b5</guid>
+      <pubDate>Sun, 20 Dec 2026 09:02:50 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'>Let me analyze this request. The source content is extremely sparse - it&#x27;s from a GitHub repository &quot;KrisWuli006/k-graph-saas&quot; on Trendshift Daily, but the actual content is just some HTML fragments (&quot;ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;) which is leftover markup from a webpage scrape, not meaningful content.</p>
+<p style='margin:4px 0'>The instruction says: &quot;严格基于上面提供的内容，不要编造未提及的数字或功能&quot; (Strictly based on the content provided above, do not fabricate numbers or features not mentioned).</p>
+<p style='margin:4px 0'>So I only know:</p>
+<p style='margin:4px 0'>Repo name: k-graph-saas</p>
+<p style='margin:4px 0'>Owner: KrisWuli006</p>
+<p style='margin:4px 0'>It appeared on Trendshift Daily (a GitHub trending tracker)</p>
+<p style='margin:4px 0'>The content itself is corrupted/empty HTML fragments</p>
+<p style='margin:4px 0'>From the name alone, I can infer it&#x27;s likely a knowledge graph SaaS project, but the instruction says not to fabricate. However, the format demands 3 bullet points. I need to be honest about the limited information while still being useful.</p>
+<p style='margin:4px 0'>The best approach: state what&#x27;s verifiable - it&#x27;s a GitHub project trending on Trendshift Daily, named k-graph-saas, by KrisWuli006. I can note the name suggests a knowledge graph SaaS but should be careful. Actually, &quot;k-graph-saas&quot; - &quot;k-graph&quot; likely means knowledge graph, &quot;saas&quot; means SaaS. Inferring from the repo name itself is reasonable and not fabricating numbers or features - it&#x27;s a light inference. But the instruction is strict: &quot;严格基于上面提供的内容，不要编造未提及的数字或功能&quot; - don&#x27;t fabricate numbers or functions not mentioned. The name inference is a gray area. I think mentioning it as an inference (&quot;从命名看&quot;) is acceptable and honest, but I should flag that the original content is incomplete/failed to load.</p>
+<p style='margin:4px 0'>Given the persona: 克制、精准 - restrained and precise. I should output the 3-line format as demanded, being honest about the information gap.</p>
+<p style='margin:4px 0'>Let me draft:</p>
+<p style='margin:4px 0'><strong>意义</strong>：该项目登上 Trendshift 每日趋势榜，说明近期在 GitHub 上获得关注度，值得留意。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：仓库名为 k-graph-saas（作者 KrisWuli006），从命名推测为知识图谱类 SaaS 项目；原文仅剩页面碎片，具体功能未提供。</p>
+<p style='margin:4px 0'><strong>用途</strong>：对知识图谱/SaaS 方向感兴趣者可访问仓库链接查看详情；因原始内容缺失，暂无法给出更具体说明。</p>
+<p style='margin:4px 0'>Each line should be under 60 characters. Let me check:</p>
+<p style='margin:4px 0'>Line 1: &quot;该项目登上 Trendshift 每日趋势榜，说明近期在 GitHub 上获得关注度，值得留意。&quot; - roughly 40 chars, fine.</p>
+<p style='margin:4px 0'>Line 2: &quot;仓库名为 k-graph-saas（作者 KrisWuli006），从命名推测为</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/KrisWuli006/k-graph-saas'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] emberian/swarmholler</title>
+      <link>https://github.com/emberian/swarmholler</link>
+      <guid isPermaLink="false">95c996e6e4e01306</guid>
+      <pubDate>Sun, 20 Dec 2026 09:02:50 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该项目登上 Trendshift Daily 趋势榜，短期内在 GitHub 获得关注，值得留意。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文仅含仓库链接与页面片段，未提供项目功能或技术方案的说明。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合关注开源趋势的开发者，直接访问仓库查看 README 了解详情。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/emberian/swarmholler'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] sai2fast/zword</title>
+      <link>https://github.com/sai2fast/zword</link>
+      <guid isPermaLink="false">ac0a9574384315d3</guid>
+      <pubDate>Sun, 20 Dec 2026 09:02:50 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该项目登上 Trendshift Daily 热榜，是近期在 GitHub 上获得关注的开源仓库，值得关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文仅提供仓库链接（sai2fast/zword），未附项目介绍或技术细节，具体功能需查看仓库。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合追踪 GitHub 热门项目的人点击链接了解详情；原文信息有限，建议以仓库 README 为准。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/sai2fast/zword'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] anthropics/rattle</title>
+      <link>https://github.com/anthropics/rattle</link>
+      <guid isPermaLink="false">ec7f818000eae585</guid>
+      <pubDate>Sun, 20 Dec 2026 09:02:50 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Anthropic 新仓库 rattle 登上 Trendshift 热榜，反映其近期获得社区较高关注度。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文仅剩页面样式片段、内容被截断，项目具体功能与技术方案无法确认。</p>
+<p style='margin:4px 0'><strong>用途</strong>：建议直接访问仓库链接查看 README；关注 Anthropic 开源动态的开发者适用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/anthropics/rattle'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] Bndrwe/bob</title>
+      <link>https://github.com/Bndrwe/bob</link>
+      <guid isPermaLink="false">0b8f6b95a9a86c4b</guid>
+      <pubDate>Sun, 20 Dec 2026 09:02:50 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该项目登上 Trendshift Daily 趋势榜，显示近期关注度上升，值得关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文仅含页面片段（HTML 代码），未提供任何功能或技术说明可提取。</p>
+<p style='margin:4px 0'><strong>用途</strong>：建议直接访问 GitHub 链接查看 README</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/Bndrwe/bob'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] the-shop/mitnc</title>
+      <link>https://github.com/the-shop/mitnc</link>
+      <guid isPermaLink="false">ca1e8405ecd07919</guid>
+      <pubDate>Sun, 20 Dec 2026 09:02:50 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：the-shop/mitnc 仓库登上 Trendshift Daily 趋势榜，表明其近期关注度在上升。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文仅提供仓库名与链接，未附功能或技术描述，无法确认具体改动内容。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合追踪 GitHub trending 项目的开发者，点击链接查看仓库详情。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/the-shop/mitnc'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH New AI Repos (30d)] walidboulanouar/freefall (★34701)</title>
+      <link>https://github.com/walidboulanouar/freefall</link>
+      <guid isPermaLink="false">f212ce9519523995</guid>
+      <pubDate>Tue, 15 Dec 2026 00:03:35 +0000</pubDate>
+      <description><![CDATA[<div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH New AI Repos (30d)）· <a href='https://github.com/walidboulanouar/freefall'>查看原文 ↗</a></p><p style='margin:0'>★34701 · Python · created 2026-12-15 — The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH New AI Repos (30d)] 51bodila/all-uncensored-ai (★8184)</title>
+      <link>https://github.com/51bodila/all-uncensored-ai</link>
+      <guid isPermaLink="false">6bd98e82dbd93ada</guid>
+      <pubDate>Thu, 10 Dec 2026 16:25:28 +0000</pubDate>
+      <description><![CDATA[<div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH New AI Repos (30d)）· <a href='https://github.com/51bodila/all-uncensored-ai'>查看原文 ↗</a></p><p style='margin:0'>★8184 · Python · created 2026-12-10 — Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH New AI Repos (30d)] HKUDS/Game-Anything (★8603)</title>
+      <link>https://github.com/HKUDS/Game-Anything</link>
+      <guid isPermaLink="false">bbe71ec01e598ed9</guid>
+      <pubDate>Sun, 06 Dec 2026 05:12:35 +0000</pubDate>
+      <description><![CDATA[<div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH New AI Repos (30d)）· <a href='https://github.com/HKUDS/Game-Anything'>查看原文 ↗</a></p><p style='margin:0'>★8603 · JavaScript · created 2026-12-06 — Game-Anything: Play Games. Learn Anything</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH New AI Repos (30d)] wrong-nebula/sculta (★33448)</title>
+      <link>https://github.com/wrong-nebula/sculta</link>
+      <guid isPermaLink="false">894a2550c28ca0c0</guid>
+      <pubDate>Wed, 02 Dec 2026 18:09:07 +0000</pubDate>
+      <description><![CDATA[<div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH New AI Repos (30d)）· <a href='https://github.com/wrong-nebula/sculta'>查看原文 ↗</a></p><p style='margin:0'>★33448 · Rust · created 2026-12-02 — A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HelloGitHub] baidu-baige/LoongSage (Python)</title>
+      <link>https://github.com/baidu-baige/LoongSage</link>
+      <guid isPermaLink="false">9a26b14dab9aa504</guid>
+      <pubDate>Fri, 27 Nov 2026 20:24:11 +0000</pubDate>
+      <description><![CDATA[<div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HelloGitHub）· <a href='https://github.com/baidu-baige/LoongSage'>查看原文 ↗</a></p><p style='margin:0'>轻量易用的大模型强化学习框架
+这是一款面向前沿大模型的工业级高效 Agentic RL 框架，提供经过数千卡时验证的开箱即用配方，持续覆盖最新的 DeepSeek V4.1(QAT)、ERN</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HelloGitHub] setube/github-chinese (TypeScript)</title>
+      <link>https://github.com/setube/github-chinese</link>
+      <guid isPermaLink="false">38470cad7d292fee</guid>
+      <pubDate>Fri, 27 Nov 2026 08:11:37 +0000</pubDate>
+      <description><![CDATA[<div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HelloGitHub）· <a href='https://github.com/setube/github-chinese'>查看原文 ↗</a></p><p style='margin:0'>GitHub 界面汉化与增强插件
+这是一款将 GitHub 界面翻译成中文的浏览器插件，可跟随页面切换实时翻译，支持下载加速、搜索结果过滤、图片预览和文件夹打包下载，适用于 Chrome、Edg</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HelloGitHub] t8y2/motty (Go)</title>
+      <link>https://github.com/t8y2/motty</link>
+      <guid isPermaLink="false">775905d2c1c65c80</guid>
+      <pubDate>Fri, 27 Nov 2026 08:11:37 +0000</pubDate>
+      <description><![CDATA[<div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HelloGitHub）· <a href='https://github.com/t8y2/motty'>查看原文 ↗</a></p><p style='margin:0'>集成 AI 助手的远程连接工具
+这是一款用 Go 编写的桌面 SSH 客户端，不依赖 Electron 和内嵌浏览器。它把终端、SFTP 文件面板、端口转发、远程桌面和 AI 助手放在同一个窗</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HelloGitHub] Ciao1019/ArcMD (Go)</title>
+      <link>https://github.com/Ciao1019/ArcMD</link>
+      <guid isPermaLink="false">513317fafe6b9610</guid>
+      <pubDate>Fri, 27 Nov 2026 08:11:37 +0000</pubDate>
+      <description><![CDATA[<div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HelloGitHub）· <a href='https://github.com/Ciao1019/ArcMD'>查看原文 ↗</a></p><p style='margin:0'>Arc 风格的 Markdown 编辑器
+这是一款用纯 Go 开发的 Markdown 编辑器，借鉴 Arc 浏览器的侧边栏与多空间设计，直接读写本地文件。它支持所见即所得编辑、12 种手绘标注、双向链</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH New AI Repos (30d)] gary23w/f-ck_data_brokers (★10909)</title>
+      <link>https://github.com/gary23w/f-ck_data_brokers</link>
+      <guid isPermaLink="false">cc41fbfc4a1527a1</guid>
+      <pubDate>Thu, 26 Nov 2026 17:53:07 +0000</pubDate>
+      <description><![CDATA[<div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH New AI Repos (30d)）· <a href='https://github.com/gary23w/f-ck_data_brokers'>查看原文 ↗</a></p><p style='margin:0'>★10909 · Python · created 2026-11-26 — f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH New AI Repos (30d)] alesha-pro/llm.asm (★9084)</title>
+      <link>https://github.com/alesha-pro/llm.asm</link>
+      <guid isPermaLink="false">bd3d3cd72f8f1689</guid>
+      <pubDate>Wed, 25 Nov 2026 07:28:51 +0000</pubDate>
+      <description><![CDATA[<div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH New AI Repos (30d)）· <a href='https://github.com/alesha-pro/llm.asm'>查看原文 ↗</a></p><p style='margin:0'>★9084 · Assembly · created 2026-11-25 — Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM &amp; SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).</p></div>]]></description>
+    </item>
+  </channel>
+</rss>

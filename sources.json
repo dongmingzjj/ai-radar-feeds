@@ -1,0 +1,203 @@
+{
+  "site": {
+    "title": "AI Radar Feeds",
+    "base_url": "https://dongmingzjj.github.io/ai-radar-feeds",
+    "description": "精选 AI 一手信源与趋势仓库订阅源（Trendshift / GitHub Trending / HF Daily Papers / 模型与工程博客），每条保留原文并附 GLM-5.3-Flash 结构化中文导读。",
+    "language": "zh-CN",
+    "max_items_per_channel": 60,
+    "max_new_per_source": 6,
+    "max_summarize_per_run": 35
+  },
+  "channels": {
+    "trending-repos": {
+      "title": "AI Radar · 趋势仓库",
+      "description": "Trendshift 实时趋势/Signal + GitHub Trending + 近 30 天新热 AI 仓库 + HelloGitHub"
+    },
+    "papers-models": {
+      "title": "AI Radar · 论文与模型",
+      "description": "Hugging Face Daily Papers + HF Blog + OpenAI / Anthropic / Qwen / DeepSeek / Google AI / xAI 官方动态"
+    },
+    "ai-engineering": {
+      "title": "AI Radar · 工程与一手博客",
+      "description": "Simon Willison / Lil'Log / Anthropic Eng / DeepMind / Google Research / BAIR / TLDR AI / Ollama / HN / r/LocalLLaMA"
+    }
+  },
+  "sources": [
+    {
+      "id": "trendshift-home",
+      "name": "Trendshift Daily",
+      "channel": "trending-repos",
+      "type": "trendshift_html",
+      "url": "https://trendshift.io/",
+      "limit": 8
+    },
+    {
+      "id": "gh-trending-daily",
+      "name": "GH Trending Daily",
+      "channel": "trending-repos",
+      "type": "github_trending",
+      "url": "https://github.com/trending?since=daily",
+      "limit": 8
+    },
+    {
+      "id": "gh-trending-weekly",
+      "name": "GH Trending Weekly",
+      "channel": "trending-repos",
+      "type": "github_trending",
+      "url": "https://github.com/trending?since=weekly",
+      "limit": 6
+    },
+    {
+      "id": "gh-new-hot-ai",
+      "name": "GH New AI Repos (30d)",
+      "channel": "trending-repos",
+      "type": "github_search",
+      "url": "https://api.github.com/search/repositories?q=(agent+OR+llm+OR+mcp+OR+ai)+created:>DAYS_AGO_30&sort=stars&order=desc&per_page=15",
+      "limit": 6
+    },
+    {
+      "id": "hellogithub",
+      "name": "HelloGitHub",
+      "channel": "trending-repos",
+      "type": "hellogithub_api",
+      "url": "https://api.hellogithub.com/v1/?page=1&sort_by=featured",
+      "limit": 4
+    },
+    {
+      "id": "hf-daily-papers",
+      "name": "HF Daily Papers",
+      "channel": "papers-models",
+      "type": "hf_daily_papers",
+      "url": "https://huggingface.co/api/daily_papers?limit=15",
+      "limit": 8
+    },
+    {
+      "id": "hf-blog",
+      "name": "Hugging Face Blog",
+      "channel": "papers-models",
+      "type": "rss",
+      "url": "https://huggingface.co/blog/feed.xml",
+      "limit": 4
+    },
+    {
+      "id": "openai-news",
+      "name": "OpenAI News",
+      "channel": "papers-models",
+      "type": "rss",
+      "url": "https://openai.com/news/rss.xml",
+      "limit": 4
+    },
+    {
+      "id": "anthropic-news",
+      "name": "Anthropic News",
+      "channel": "papers-models",
+      "type": "rss",
+      "url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_news.xml",
+      "limit": 4
+    },
+    {
+      "id": "qwen-blog",
+      "name": "Qwen Blog",
+      "channel": "papers-models",
+      "type": "rss",
+      "url": "https://qwenlm.github.io/blog/index.xml",
+      "limit": 4
+    },
+    {
+      "id": "google-ai-blog",
+      "name": "Google AI Blog",
+      "channel": "papers-models",
+      "type": "rss",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/rss/",
+      "limit": 4
+    },
+    {
+      "id": "deepseek-x",
+      "name": "DeepSeek",
+      "channel": "papers-models",
+      "type": "rss",
+      "url": "https://api.xgo.ing/rss/user/68b610deb24b47ae9a236811563cda86",
+      "limit": 4
+    },
+    {
+      "id": "xai-x",
+      "name": "xAI",
+      "channel": "papers-models",
+      "type": "rss",
+      "url": "https://api.xgo.ing/rss/user/3953aa71e87a422eb9d7bf6ff1c7c43e",
+      "limit": 4
+    },
+    {
+      "id": "simon-willison",
+      "name": "Simon Willison",
+      "channel": "ai-engineering",
+      "type": "rss",
+      "url": "https://simonwillison.net/atom/everything/",
+      "limit": 5
+    },
+    {
+      "id": "lillog",
+      "name": "Lil'Log",
+      "channel": "ai-engineering",
+      "type": "rss",
+      "url": "https://lilianweng.github.io/index.xml",
+      "limit": 3
+    },
+    {
+      "id": "anthropic-eng",
+      "name": "Anthropic Engineering",
+      "channel": "ai-engineering",
+      "type": "rss",
+      "url": "https://raw.githubusercontent.com/Olshansk/rss-feeds/main/feeds/feed_anthropic_engineering.xml",
+      "limit": 3
+    },
+    {
+      "id": "deepmind-blog",
+      "name": "Google DeepMind",
+      "channel": "ai-engineering",
+      "type": "rss",
+      "url": "https://deepmind.google/blog/rss.xml",
+      "limit": 3
+    },
+    {
+      "id": "google-research",
+      "name": "Google Research",
+      "channel": "ai-engineering",
+      "type": "rss",
+      "url": "https://research.google/blog/rss/",
+      "limit": 3
+    },
+    {
+      "id": "bair-blog",
+      "name": "BAIR Blog",
+      "channel": "ai-engineering",
+      "type": "rss",
+      "url": "https://bair.berkeley.edu/blog/feed.xml",
+      "limit": 3
+    },
+    {
+      "id": "tldr-ai",
+      "name": "TLDR AI",
+      "channel": "ai-engineering",
+      "type": "rss",
+      "url": "https://tldr.tech/api/rss/ai",
+      "limit": 4
+    },
+    {
+      "id": "ollama-blog",
+      "name": "Ollama Blog",
+      "channel": "ai-engineering",
+      "type": "rss",
+      "url": "https://ollama.com/blog/rss.xml",
+      "limit": 3
+    },
+    {
+      "id": "hn-show",
+      "name": "HN Show",
+      "channel": "ai-engineering",
+      "type": "rss",
+      "url": "https://news.ycombinator.com/showrss",
+      "limit": 4
+    }
+  ]
+}
