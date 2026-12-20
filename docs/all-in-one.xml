@@ -5,8 +5,17 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml</link>
     <description>精选 AI 一手信源与趋势仓库订阅源（Trendshift / GitHub Trending / HF Daily Papers / 模型与工程博客），每条保留原文并附 GLM-5.3-Flash 结构化中文导读。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 20 Dec 2026 15:15:11 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 18:14:44 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Trendshift Daily] Leonxlnx/cinetic</title>
+      <link>https://github.com/Leonxlnx/cinetic</link>
+      <guid isPermaLink="false">c9e96afb8c8d86f2</guid>
+      <pubDate>Sun, 20 Dec 2026 18:14:19 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Leonxlnx/cinetic 仓库登上 Trendshift Daily 趋势榜，说明近期在 GitHub 获得关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文仅捕获到页面 HTML 片段，项目具体功能与技术细节无法解析，仅能确认仓库名称。</p>
+<p style='margin:4px 0'><strong>用途</strong>：想了解详情者可点链接查看仓库 README；适合追踪 GitHub 趋势的读者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/Leonxlnx/cinetic'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
     <item>
       <title>[GH Trending Weekly] Leonxlnx/cinetic (TypeScript · 3,162 stars this week)</title>
       <link>https://github.com/Leonxlnx/cinetic</link>
@@ -936,15 +945,6 @@ Generating camera-controllable 360° video from a few perspective images enables
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：前缀缓存让开源模型在长对话代理任务中保持快速，是提升长程代理工作负载效率的关键。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：Ollama 阐述缓存复用机制：提示词、工具调用与推理路由共同决定模型能复用多少计算工作。</p>
 <p style='margin:4px 0'><strong>用途</strong>：面向构建编程代理的开发者，指导如何优化长会话下代理的响应速度。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Ollama Blog）· <a href='https://ollama.com/blog/open-models-long-horizon-agents'>查看原文 ↗</a></p><p style='margin:0'>Prefix caching helps coding agents stay fast as conversations grow. Prompts, tool calls, and inference routing determine how much work the model can reuse.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Anthropic Engineering] Building strong safety evaluations</title>
-      <link>https://www.anthropic.com/research/building-strong-safety-evaluations</link>
-      <guid isPermaLink="false">21b118b9cffc9c89</guid>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：安全评估是衡量 AI 模型风险的关键手段，Anthropic 公开自身方法论，为该领域提供可借鉴的实践标准。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：基于内部经验，给出安全评估的设计、运行与结果报告三个环节的具体建议。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合 AI 安全团队、评估开发者和模型发布审核方参考，用于搭建或改进自有评测流程。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Anthropic Engineering）· <a href='https://www.anthropic.com/research/building-strong-safety-evaluations'>查看原文 ↗</a></p><p style='margin:0'>Recommendations for designing, running, and reporting safety evaluations, based on our own experiences.</p></div>]]></description>
     </item>
   </channel>
 </rss>

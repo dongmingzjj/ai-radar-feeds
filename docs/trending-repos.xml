@@ -5,8 +5,17 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml</link>
     <description>Trendshift 实时趋势/Signal + GitHub Trending + 近 30 天新热 AI 仓库 + HelloGitHub</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 20 Dec 2026 15:15:11 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 18:14:44 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Trendshift Daily] Leonxlnx/cinetic</title>
+      <link>https://github.com/Leonxlnx/cinetic</link>
+      <guid isPermaLink="false">c9e96afb8c8d86f2</guid>
+      <pubDate>Sun, 20 Dec 2026 18:14:19 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Leonxlnx/cinetic 仓库登上 Trendshift Daily 趋势榜，说明近期在 GitHub 获得关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文仅捕获到页面 HTML 片段，项目具体功能与技术细节无法解析，仅能确认仓库名称。</p>
+<p style='margin:4px 0'><strong>用途</strong>：想了解详情者可点链接查看仓库 README；适合追踪 GitHub 趋势的读者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/Leonxlnx/cinetic'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
     <item>
       <title>[GH Trending Weekly] Leonxlnx/cinetic (TypeScript · 3,162 stars this week)</title>
       <link>https://github.com/Leonxlnx/cinetic</link>

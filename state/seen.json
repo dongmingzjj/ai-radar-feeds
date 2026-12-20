@@ -1,4 +1,15 @@
 {
+  "c9e96afb8c8d86f2": {
+    "guid": "c9e96afb8c8d86f2",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "Leonxlnx/cinetic",
+    "link": "https://github.com/Leonxlnx/cinetic",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1797790459.376623,
+    "ai_summary": "- **意义**：Leonxlnx/cinetic 仓库登上 Trendshift Daily 趋势榜，说明近期在 GitHub 获得关注。\n- **做了什么**：原文仅捕获到页面 HTML 片段，项目具体功能与技术细节无法解析，仅能确认仓库名称。\n- **用途**：想了解详情者可点链接查看仓库 README；适合追踪 GitHub 趋势的读者关注。"
+  },
   "de324d4f1101b97c": {
     "guid": "de324d4f1101b97c",
     "source_id": "gh-trending-weekly",
