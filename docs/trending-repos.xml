@@ -5,8 +5,62 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml</link>
     <description>Trendshift 实时趋势/Signal + GitHub Trending + 近 30 天新热 AI 仓库 + HelloGitHub</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 20 Dec 2026 12:16:30 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 15:15:11 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[GH Trending Weekly] Leonxlnx/cinetic (TypeScript · 3,162 stars this week)</title>
+      <link>https://github.com/Leonxlnx/cinetic</link>
+      <guid isPermaLink="false">de324d4f1101b97c</guid>
+      <pubDate>Sun, 20 Dec 2026 15:14:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将宣传影片与动效设计变为代码驱动的产物，由编程 Agent 执导，本周获 3,162 stars，受关注度高。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提供基于 TypeScript 的方案，用代码生成电影级发布影片与动态设计，交互由编码 Agent 指挥。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合需程序化产出产品发布视频、动效的开发者与团队，可通过自己的编码 Agent 集成使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Weekly）· <a href='https://github.com/Leonxlnx/cinetic'>查看原文 ↗</a></p><p style='margin:0'>TypeScript · 3,162 stars this week — Cinematic launch films and motion design from code, directed by your coding agent.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] google-research/harness2 (Python · 357 stars today)</title>
+      <link>https://github.com/google-research/harness2</link>
+      <guid isPermaLink="false">65debc5afd5ca44c</guid>
+      <pubDate>Sun, 20 Dec 2026 15:13:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Google Research 官方新仓库上线即登 GitHub 日榜（今日 357 星），热度信号明确，值得关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：来源信息有限，仅确认其为 Python 项目；具体方案与功能需查阅仓库 README 确认。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合追踪 Google 前沿研究、希望第一时间评估新开源工具的研究者与工程师。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/google-research/harness2'>查看原文 ↗</a></p><p style='margin:0'>Python · 357 stars today — </p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] antirez/ds4 (C · 202 stars today)</title>
+      <link>https://github.com/antirez/ds4</link>
+      <guid isPermaLink="false">2d53d8039a4844b9</guid>
+      <pubDate>Sun, 20 Dec 2026 15:13:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Redis 作者 antirez 推出 DeepSeek 4 Flash/PRO 本地推理引擎，让大模型可在自有设备上离线运行。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：用 C 语言实现覆盖 Metal、CUDA、ROCm 三大 GPU 后端的推理引擎，同时支持苹果、NVIDIA 与 AMD 硬件。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合想在 Mac/N 卡/A 卡上本地部署 DeepSeek 4 的开发者与研究者；单日获 202 stars，热度高。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/antirez/ds4'>查看原文 ↗</a></p><p style='margin:0'>C · 202 stars today — DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] 1jehuang/jcode (Rust · 180 stars today)</title>
+      <link>https://github.com/1jehuang/jcode</link>
+      <guid isPermaLink="false">34de31f665a2b23d</guid>
+      <pubDate>Sun, 20 Dec 2026 15:13:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Rust 实现的高性能编码 Agent 运行框架，今日获 180 星，聚焦重型多 Agent 开发场景。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：用 Rust 构建编码 Agent harness，专为繁重的多 Agent 协作开发工作流设计以提升性能。</p>
+<p style='margin:4px 0'><strong>用途</strong>：需要大规模运行多 Agent 编码任务的团队和 AI 开发工具链构建者值得关注与部署。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/1jehuang/jcode'>查看原文 ↗</a></p><p style='margin:0'>Rust · 180 stars today — High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] ag-ui-protocol/ag-ui (TypeScript · 94 stars today)</title>
+      <link>https://github.com/ag-ui-protocol/ag-ui</link>
+      <guid isPermaLink="false">7df71792c1129cac</guid>
+      <pubDate>Sun, 20 Dec 2026 15:13:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为 Agent 与用户界面交互建立标准协议，推动智能体能力直接进入前端应用层。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：推出 AG-UI 协议（TypeScript 实现），定义 Agent 接入前端应用的交互规范。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合需要在 Web 前端集成 AI Agent 的开发者与相关框架作者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/ag-ui-protocol/ag-ui'>查看原文 ↗</a></p><p style='margin:0'>TypeScript · 94 stars today — AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] khanhduytran0/3uFPSync</title>
+      <link>https://github.com/khanhduytran0/3uFPSync</link>
+      <guid isPermaLink="false">1ac5fae4b6e1069d</guid>
+      <pubDate>Sun, 20 Dec 2026 15:13:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：khanhduytran0（LiveContainer 作者）新开源项目，名称指向 3uTools 场景的 FPS 同步，值得留意。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文仅含仓库名与链接，正文为空页面片段，未披露具体功能或技术方案。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合关注 iOS 工具与帧率解锁的用户，自行访问 GitHub 仓库核实详情。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/khanhduytran0/3uFPSync'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
     <item>
       <title>[Trendshift Daily] google/GNM</title>
       <link>https://github.com/google/GNM</link>

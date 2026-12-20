@@ -5,8 +5,71 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml</link>
     <description>精选 AI 一手信源与趋势仓库订阅源（Trendshift / GitHub Trending / HF Daily Papers / 模型与工程博客），每条保留原文并附 GLM-5.3-Flash 结构化中文导读。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 20 Dec 2026 12:16:30 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 15:15:11 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[GH Trending Weekly] Leonxlnx/cinetic (TypeScript · 3,162 stars this week)</title>
+      <link>https://github.com/Leonxlnx/cinetic</link>
+      <guid isPermaLink="false">de324d4f1101b97c</guid>
+      <pubDate>Sun, 20 Dec 2026 15:14:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将宣传影片与动效设计变为代码驱动的产物，由编程 Agent 执导，本周获 3,162 stars，受关注度高。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提供基于 TypeScript 的方案，用代码生成电影级发布影片与动态设计，交互由编码 Agent 指挥。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合需程序化产出产品发布视频、动效的开发者与团队，可通过自己的编码 Agent 集成使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Weekly）· <a href='https://github.com/Leonxlnx/cinetic'>查看原文 ↗</a></p><p style='margin:0'>TypeScript · 3,162 stars this week — Cinematic launch films and motion design from code, directed by your coding agent.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] google-research/harness2 (Python · 357 stars today)</title>
+      <link>https://github.com/google-research/harness2</link>
+      <guid isPermaLink="false">65debc5afd5ca44c</guid>
+      <pubDate>Sun, 20 Dec 2026 15:13:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Google Research 官方新仓库上线即登 GitHub 日榜（今日 357 星），热度信号明确，值得关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：来源信息有限，仅确认其为 Python 项目；具体方案与功能需查阅仓库 README 确认。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合追踪 Google 前沿研究、希望第一时间评估新开源工具的研究者与工程师。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/google-research/harness2'>查看原文 ↗</a></p><p style='margin:0'>Python · 357 stars today — </p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] antirez/ds4 (C · 202 stars today)</title>
+      <link>https://github.com/antirez/ds4</link>
+      <guid isPermaLink="false">2d53d8039a4844b9</guid>
+      <pubDate>Sun, 20 Dec 2026 15:13:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Redis 作者 antirez 推出 DeepSeek 4 Flash/PRO 本地推理引擎，让大模型可在自有设备上离线运行。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：用 C 语言实现覆盖 Metal、CUDA、ROCm 三大 GPU 后端的推理引擎，同时支持苹果、NVIDIA 与 AMD 硬件。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合想在 Mac/N 卡/A 卡上本地部署 DeepSeek 4 的开发者与研究者；单日获 202 stars，热度高。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/antirez/ds4'>查看原文 ↗</a></p><p style='margin:0'>C · 202 stars today — DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] 1jehuang/jcode (Rust · 180 stars today)</title>
+      <link>https://github.com/1jehuang/jcode</link>
+      <guid isPermaLink="false">34de31f665a2b23d</guid>
+      <pubDate>Sun, 20 Dec 2026 15:13:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Rust 实现的高性能编码 Agent 运行框架，今日获 180 星，聚焦重型多 Agent 开发场景。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：用 Rust 构建编码 Agent harness，专为繁重的多 Agent 协作开发工作流设计以提升性能。</p>
+<p style='margin:4px 0'><strong>用途</strong>：需要大规模运行多 Agent 编码任务的团队和 AI 开发工具链构建者值得关注与部署。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/1jehuang/jcode'>查看原文 ↗</a></p><p style='margin:0'>Rust · 180 stars today — High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] ag-ui-protocol/ag-ui (TypeScript · 94 stars today)</title>
+      <link>https://github.com/ag-ui-protocol/ag-ui</link>
+      <guid isPermaLink="false">7df71792c1129cac</guid>
+      <pubDate>Sun, 20 Dec 2026 15:13:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为 Agent 与用户界面交互建立标准协议，推动智能体能力直接进入前端应用层。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：推出 AG-UI 协议（TypeScript 实现），定义 Agent 接入前端应用的交互规范。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合需要在 Web 前端集成 AI Agent 的开发者与相关框架作者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/ag-ui-protocol/ag-ui'>查看原文 ↗</a></p><p style='margin:0'>TypeScript · 94 stars today — AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] khanhduytran0/3uFPSync</title>
+      <link>https://github.com/khanhduytran0/3uFPSync</link>
+      <guid isPermaLink="false">1ac5fae4b6e1069d</guid>
+      <pubDate>Sun, 20 Dec 2026 15:13:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：khanhduytran0（LiveContainer 作者）新开源项目，名称指向 3uTools 场景的 FPS 同步，值得留意。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文仅含仓库名与链接，正文为空页面片段，未披露具体功能或技术方案。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合关注 iOS 工具与帧率解锁的用户，自行访问 GitHub 仓库核实详情。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/khanhduytran0/3uFPSync'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Open list of 51 direct cancellation links and refund dispute scripts</title>
+      <link>https://github.com/hitxueliang/cancel-without-pain</link>
+      <guid isPermaLink="false">ca2a4de0df6b8336</guid>
+      <pubDate>Sun, 20 Dec 2026 14:40:15 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将分散在多家服务商的退订入口与退款维权话术集中开源，降低用户取消订阅、追回扣费的时间成本。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：整理出 51 个服务的直达取消链接，并附上退款争议申诉脚本供直接套用。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合被订阅自动扣费困扰的用户快速退订追款，也可作为消费维权话术参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/hitxueliang/cancel-without-pain'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[Trendshift Daily] google/GNM</title>
       <link>https://github.com/google/GNM</link>
@@ -882,69 +945,6 @@ Generating camera-controllable 360° video from a few perspective images enables
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：安全评估是衡量 AI 模型风险的关键手段，Anthropic 公开自身方法论，为该领域提供可借鉴的实践标准。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：基于内部经验，给出安全评估的设计、运行与结果报告三个环节的具体建议。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合 AI 安全团队、评估开发者和模型发布审核方参考，用于搭建或改进自有评测流程。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Anthropic Engineering）· <a href='https://www.anthropic.com/research/building-strong-safety-evaluations'>查看原文 ↗</a></p><p style='margin:0'>Recommendations for designing, running, and reporting safety evaluations, based on our own experiences.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Anthropic Engineering] The components of agent memory</title>
-      <link>https://www.anthropic.com/research/components-of-agent-memory</link>
-      <guid isPermaLink="false">b20d88fe1b26e5a4</guid>
-      <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：让 agent 从经验中学习的关键在于：在不知道下一步之前，先判断什么值得记住。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：拆解 agent 记忆的组成组件，提出类似“做梦”（dreaming）的机制来组织记忆并修正错误。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合构建具备长期记忆与持续学习能力的 AI Agent 的工程师与研究者参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Anthropic Engineering）· <a href='https://www.anthropic.com/research/components-of-agent-memory'>查看原文 ↗</a></p><p style='margin:0'>For Claude to learn from experience, it has to decide what’s worth remembering before it knows what’s next. Here’s how “dreaming” helps it organize memory and correct mistakes.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Ollama Blog] Speech models in Ollama</title>
-      <link>https://ollama.com/blog/speech-models</link>
-      <guid isPermaLink="false">7cd7136e736a111f</guid>
-      <pubDate>Sat, 24 Oct 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Ollama 首次引入语音模型支持，将本地模型生态从文本扩展到语音合成领域。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：首发集成 Gradium 的 Phonon 模型，支持五种语言、数十种音色的流式语音生成，在 Apple Silicon 上速度超实时 100 倍。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合本地文字转语音场景，如语音助手、无障碍朗读；关注本地 TTS 的开发者值得上手。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Ollama Blog）· <a href='https://ollama.com/blog/speech-models'>查看原文 ↗</a></p><p style='margin:0'>Ollama now supports speech models, starting with Phonon from Gradium. Read text aloud in five languages and dozens of voices, streamed as it is generated, over 100 times faster than real time on Apple Silicon.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Ollama Blog] Clef is available on Ollama's cloud</title>
-      <link>https://ollama.com/blog/clef</link>
-      <guid isPermaLink="false">448f6667def9cb49</guid>
-      <pubDate>Mon, 19 Oct 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Cloudflare 的 27B 多模态决策模型 Clef 进入 Ollama 生态，决策类大模型获取门槛进一步降低。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：Clef 现已上架 Ollama，用户可通过本地部署或 Ollama 云端两种方式直接运行该模型。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合需要在本地或云端运行多模态决策任务的开发者与企业，经 Ollama 即可调用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Ollama Blog）· <a href='https://ollama.com/blog/clef'>查看原文 ↗</a></p><p style='margin:0'>Clef, a 27B multimodal decision model from Cloudflare, is now available on Ollama. Run it locally or on Ollama&#x27;s cloud.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Lil'Log] Harness Engineering for Self-Improvement</title>
-      <link>https://lilianweng.github.io/posts/2026-07-04-harness/</link>
-      <guid isPermaLink="false">5c6e5dc309201617</guid>
-      <pubDate>Sat, 04 Jul 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：梳理递归自我改进（RSI）的理论源头与现代形态，是理解前沿实验室研发加速的关键框架。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：追溯I.J. Good与Yudkowsky的RSI概念，定义其现代实现——改写权重或改进训练与部署管线以产出更强后继模型。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合AI研究者与安全从业者，关注自我改进反馈循环如何驱动Anthropic、OpenAI等实验室研究提速。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Lil&#x27;Log）· <a href='https://lilianweng.github.io/posts/2026-07-04-harness/'>查看原文 ↗</a></p><p style='margin:0'>The concept of recursive self-improvement (RSI) dates back to I. J. Good (1965) , where he defined an “ultraintelligent machine” as a system that can surpass humans in all intellectual activities and design better machines to improve itself. Yudkowsky (2008) used the phrase “recursive self-improvement” for a specific feedback loop: an AI uses its current intelligence to improve the cognitive machinery that produces its intelligence. This feedback loop in modern AI may indicate the model rewriting its own weights directly, or more broadly the model improves the training pipeline and the deployment system , which in turn enables a better successor model with improved performance across economically valuable tasks. The speed of research development in AI has been shown to drastically accelerated in frontier labs ( Anthropic ; OpenAI ).</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Lil'Log] Scaling Laws, Carefully</title>
-      <link>https://lilianweng.github.io/posts/2026-06-24-scaling-laws/</link>
-      <guid isPermaLink="false">dc2f18560aea9a4d</guid>
-      <pubDate>Wed, 24 Jun 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Scaling laws 是深度学习最关键的经验发现之一，揭示了损失随规模可预测下降的规律。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：梳理缩放定律：损失 L 随模型规模 N、数据量 D、算力 C 呈幂律下降，log-log 图上为直线。</p>
-<p style='margin:4px 0'><strong>用途</strong>：作为描述算力-损失-模型-数据关系的框架，核心用于在 N 与 D 间最优分配算力，适合训练决策者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Lil&#x27;Log）· <a href='https://lilianweng.github.io/posts/2026-06-24-scaling-laws/'>查看原文 ↗</a></p><p style='margin:0'>Scaling laws are one of the most critical empirical findings in deep learning. The observation is simple in form: the training loss $L$ decreases predictably as we scale up model size $N$, dataset size $D$, and compute $C$, following a power-law curve, which appears as a straight line on a log-log plot. We can view scaling laws as a framework for describing the relationship between compute, loss, model size and data; at its core, it is about how to allocate precious compute optimally between $N$ and $D$.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Qwen Blog] Qwen3Guard: Real-time Safety for Your Token Stream</title>
-      <link>https://qwenlm.github.io/blog/qwen3guard/</link>
-      <guid isPermaLink="false">68bd679db613b3f9</guid>
-      <pubDate>Mon, 22 Sep 2025 20:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Qwen 家族首个安全护栏模型，在主流安全基准上达到 SOTA，为大模型交互安全提供系统化方案。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：基于 Qwen3 基座针对安全分类微调，可对提示词与响应进行实时检测，输出风险等级和风险类别。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用于 AI 对话内容审核，支持中英及多语言场景，值得构建 LLM 应用安全防护的团队关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Qwen Blog）· <a href='https://qwenlm.github.io/blog/qwen3guard/'>查看原文 ↗</a></p><p style='margin:0'>Tech Report GitHub Hugging Face ModelScope DISCORD Introduction We are excited to introduce Qwen3Guard, the first safety guardrail model in the Qwen family. Built upon the powerful Qwen3 foundation models and fine-tuned specifically for safety classificatoin, Qwen3Guard ensures responsible AI interactions by delivering precise safety detection for both prompts and responses, complete with risk levels and categorized classifications for accurate moderation. Qwen3Guard achieves state-of-the-art performance on major safety benchmarks, demonstrating strong capabilities in both prompt and response classification tasks across English, Chinese, and multilingual environments.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Qwen Blog] Qwen-Image-Edit: Image Editing with Higher Quality and Efficiency</title>
-      <link>https://qwenlm.github.io/blog/qwen-image-edit/</link>
-      <guid isPermaLink="false">92c54ba82456f620</guid>
-      <pubDate>Mon, 18 Aug 2025 17:30:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Qwen-Image 的图像编辑版本，将模型特有的精准文字渲染能力延伸至编辑任务，为高质量图像编辑提供新选择。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：基于 20B Qwen-Image 构建，输入图像同时送入 Qwen2.5-VL 做视觉语义控制、VAE 编码器做外观控制，兼顾语义与外观编辑。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合需要精准编辑图内文字、同时控制语义与外观的设计与开发场景，可通过 Qwen Chat、GitHub、Hugging Face 等渠道使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Qwen Blog）· <a href='https://qwenlm.github.io/blog/qwen-image-edit/'>查看原文 ↗</a></p><p style='margin:0'>QWEN CHAT GITHUB HUGGING FACE MODELSCOPE DISCORD We are excited to introduce Qwen-Image-Edit, the image editing version of Qwen-Image. Built upon our 20B Qwen-Image model, Qwen-Image-Edit successfully extends Qwen-Image’s unique text rendering capabilities to image editing tasks, enabling precise text editing. Furthermore, Qwen-Image-Edit simultaneously feeds the input image into Qwen2.5-VL (for visual semantic control) and the VAE Encoder (for visual appearance control), achieving capabilities in both semantic and appearance editing.</p></div>]]></description>
     </item>
   </channel>
 </rss>

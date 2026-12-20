@@ -1,4 +1,70 @@
 {
+  "de324d4f1101b97c": {
+    "guid": "de324d4f1101b97c",
+    "source_id": "gh-trending-weekly",
+    "source_name": "GH Trending Weekly",
+    "channel": "trending-repos",
+    "title": "Leonxlnx/cinetic (TypeScript · 3,162 stars this week)",
+    "link": "https://github.com/Leonxlnx/cinetic",
+    "original_text": "TypeScript · 3,162 stars this week — Cinematic launch films and motion design from code, directed by your coding agent.",
+    "published": 1797779640.355977,
+    "ai_summary": "- **意义**：将宣传影片与动效设计变为代码驱动的产物，由编程 Agent 执导，本周获 3,162 stars，受关注度高。\n- **做了什么**：提供基于 TypeScript 的方案，用代码生成电影级发布影片与动态设计，交互由编码 Agent 指挥。\n- **用途**：适合需程序化产出产品发布视频、动效的开发者与团队，可通过自己的编码 Agent 集成使用。"
+  },
+  "65debc5afd5ca44c": {
+    "guid": "65debc5afd5ca44c",
+    "source_id": "gh-trending-daily",
+    "source_name": "GH Trending Daily",
+    "channel": "trending-repos",
+    "title": "google-research/harness2 (Python · 357 stars today)",
+    "link": "https://github.com/google-research/harness2",
+    "original_text": "Python · 357 stars today — ",
+    "published": 1797779638.758635,
+    "ai_summary": "- **意义**：Google Research 官方新仓库上线即登 GitHub 日榜（今日 357 星），热度信号明确，值得关注。\n- **做了什么**：来源信息有限，仅确认其为 Python 项目；具体方案与功能需查阅仓库 README 确认。\n- **用途**：适合追踪 Google 前沿研究、希望第一时间评估新开源工具的研究者与工程师。"
+  },
+  "2d53d8039a4844b9": {
+    "guid": "2d53d8039a4844b9",
+    "source_id": "gh-trending-daily",
+    "source_name": "GH Trending Daily",
+    "channel": "trending-repos",
+    "title": "antirez/ds4 (C · 202 stars today)",
+    "link": "https://github.com/antirez/ds4",
+    "original_text": "C · 202 stars today — DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+    "published": 1797779638.757644,
+    "ai_summary": "- **意义**：Redis 作者 antirez 推出 DeepSeek 4 Flash/PRO 本地推理引擎，让大模型可在自有设备上离线运行。\n- **做了什么**：用 C 语言实现覆盖 Metal、CUDA、ROCm 三大 GPU 后端的推理引擎，同时支持苹果、NVIDIA 与 AMD 硬件。\n- **用途**：适合想在 Mac/N 卡/A 卡上本地部署 DeepSeek 4 的开发者与研究者；单日获 202 stars，热度高。"
+  },
+  "34de31f665a2b23d": {
+    "guid": "34de31f665a2b23d",
+    "source_id": "gh-trending-daily",
+    "source_name": "GH Trending Daily",
+    "channel": "trending-repos",
+    "title": "1jehuang/jcode (Rust · 180 stars today)",
+    "link": "https://github.com/1jehuang/jcode",
+    "original_text": "Rust · 180 stars today — High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+    "published": 1797779638.757183,
+    "ai_summary": "- **意义**：Rust 实现的高性能编码 Agent 运行框架，今日获 180 星，聚焦重型多 Agent 开发场景。\n- **做了什么**：用 Rust 构建编码 Agent harness，专为繁重的多 Agent 协作开发工作流设计以提升性能。\n- **用途**：需要大规模运行多 Agent 编码任务的团队和 AI 开发工具链构建者值得关注与部署。"
+  },
+  "7df71792c1129cac": {
+    "guid": "7df71792c1129cac",
+    "source_id": "gh-trending-daily",
+    "source_name": "GH Trending Daily",
+    "channel": "trending-repos",
+    "title": "ag-ui-protocol/ag-ui (TypeScript · 94 stars today)",
+    "link": "https://github.com/ag-ui-protocol/ag-ui",
+    "original_text": "TypeScript · 94 stars today — AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+    "published": 1797779638.756645,
+    "ai_summary": "- **意义**：为 Agent 与用户界面交互建立标准协议，推动智能体能力直接进入前端应用层。\n- **做了什么**：推出 AG-UI 协议（TypeScript 实现），定义 Agent 接入前端应用的交互规范。\n- **用途**：适合需要在 Web 前端集成 AI Agent 的开发者与相关框架作者关注。"
+  },
+  "1ac5fae4b6e1069d": {
+    "guid": "1ac5fae4b6e1069d",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "khanhduytran0/3uFPSync",
+    "link": "https://github.com/khanhduytran0/3uFPSync",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1797779638.36753,
+    "ai_summary": "- **意义**：khanhduytran0（LiveContainer 作者）新开源项目，名称指向 3uTools 场景的 FPS 同步，值得留意。\n- **做了什么**：原文仅含仓库名与链接，正文为空页面片段，未披露具体功能或技术方案。\n- **用途**：适合关注 iOS 工具与帧率解锁的用户，自行访问 GitHub 仓库核实详情。"
+  },
   "5351afe426e8d63b": {
     "guid": "5351afe426e8d63b",
     "source_id": "trendshift-home",
@@ -757,6 +823,17 @@
     "original_text": "PAPER DISCORD Introduction Reinforcement Learning (RL) has emerged as a pivotal paradigm for scaling language models and enhancing their deep reasoning and problem-solving capabilities. To scale RL, the foremost prerequisite is maintaining stable and robust training dynamics. However, we observe that existing RL algorithms (such as GRPO) exhibit severe instability issues during long training and lead to irreversible model collapse, hindering further performance improvements with increased compute. To enable successful RL scaling, we propose the Group Sequence Policy Optimization (GSPO) algorithm.",
     "published": 1753599600.0,
     "ai_summary": "- **意义**：强化学习是提升大模型推理能力与规模化的关键路径，但 GRPO 等现有算法长训练易崩溃，稳定性成为 RL 扩展的核心瓶颈。\n- **做了什么**：Qwen 团队提出组序列策略优化算法 GSPO，解决 GRPO 等算法在长训练中的不稳定及不可逆模型坍塌问题。\n- **用途**：适用于对 LLM 进行大规模 RL 训练的场景，可支撑算力增加下的持续性能提升，值得 RL 训练实践者关注。"
+  },
+  "ca2a4de0df6b8336": {
+    "guid": "ca2a4de0df6b8336",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts",
+    "link": "https://github.com/hitxueliang/cancel-without-pain",
+    "original_text": "Comments",
+    "published": 1797777615.0,
+    "ai_summary": "- **意义**：将分散在多家服务商的退订入口与退款维权话术集中开源，降低用户取消订阅、追回扣费的时间成本。\n- **做了什么**：整理出 51 个服务的直达取消链接，并附上退款争议申诉脚本供直接套用。\n- **用途**：适合被订阅自动扣费困扰的用户快速退订追款，也可作为消费维权话术参考。"
   },
   "1876fe8c7e6837ed": {
     "guid": "1876fe8c7e6837ed",

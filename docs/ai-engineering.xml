@@ -5,8 +5,17 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml</link>
     <description>Simon Willison / Lil'Log / Anthropic Eng / DeepMind / Google Research / BAIR / TLDR AI / Ollama / HN / r/LocalLLaMA</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 20 Dec 2026 12:16:30 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 15:15:11 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[HN Show] Show HN: Open list of 51 direct cancellation links and refund dispute scripts</title>
+      <link>https://github.com/hitxueliang/cancel-without-pain</link>
+      <guid isPermaLink="false">ca2a4de0df6b8336</guid>
+      <pubDate>Sun, 20 Dec 2026 14:40:15 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将分散在多家服务商的退订入口与退款维权话术集中开源，降低用户取消订阅、追回扣费的时间成本。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：整理出 51 个服务的直达取消链接，并附上退款争议申诉脚本供直接套用。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合被订阅自动扣费困扰的用户快速退订追款，也可作为消费维权话术参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/hitxueliang/cancel-without-pain'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[HN Show] Show HN: A web browser for going down rabbit holes</title>
       <link>https://news.ycombinator.com/item?id=50975131</link>
