@@ -5,7 +5,7 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml</link>
     <description>Simon Willison / Lil'Log / Anthropic Eng / DeepMind / Google Research / BAIR / TLDR AI / Ollama / HN / r/LocalLLaMA</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 20 Dec 2026 09:10:47 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 09:21:32 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>[HN Show] Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip</title>
@@ -138,56 +138,72 @@
       <link>https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/</link>
       <guid isPermaLink="false">15067bbd146871b1</guid>
       <pubDate>Wed, 16 Dec 2026 20:03:38 +0000</pubDate>
-      <description><![CDATA[<div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Google DeepMind）· <a href='https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/'>查看原文 ↗</a></p><p style='margin:0'>Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1</p></div>]]></description>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Google DeepMind 推出两款新模型，将自然对话能力推向新前沿，是实时语音交互方向的重要进展。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：发布 Gemini Live 1 与 Gemini Live Duplex 1，聚焦实现更自然的实时对话体验。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于语音助手等实时对话场景；关注对话式 AI 演进的开发者与产品团队值得跟踪。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Google DeepMind）· <a href='https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/'>查看原文 ↗</a></p><p style='margin:0'>Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1</p></div>]]></description>
     </item>
     <item>
       <title>[Google DeepMind] Advancing frontier cyber defense with Gemini Titanium</title>
       <link>https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/</link>
       <guid isPermaLink="false">7f797fcfef1e7bee</guid>
       <pubDate>Wed, 16 Dec 2026 16:00:35 +0000</pubDate>
-      <description><![CDATA[<div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Google DeepMind）· <a href='https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/'>查看原文 ↗</a></p><p style='margin:0'>Advancing frontier cyber defense with Gemini Titanium</p></div>]]></description>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：DeepMind 将 Gemini Titanium 投入网络安全防御，显示前沿 AI 能力正向网络防御领域延伸。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：Google DeepMind 发布 Gemini Titanium，旨在推进前沿级别的网络安全防御能力。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于网络安全防御场景；安全团队与关注 AI 安全落地的研究者最值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Google DeepMind）· <a href='https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/'>查看原文 ↗</a></p><p style='margin:0'>Advancing frontier cyber defense with Gemini Titanium</p></div>]]></description>
     </item>
     <item>
       <title>[TLDR AI] Gemini Decision 2 🧠, Lyria 4 🎵, Beal proof 🧮</title>
       <link>https://tldr.tech/ai/2026-12-16</link>
       <guid isPermaLink="false">92ad17f0ff7dce88</guid>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：TLDR AI）· <a href='https://tldr.tech/ai/2026-12-16'>查看原文 ↗</a></p><p style='margin:0'>Gemini Decision 2 🧠, Lyria 4 🎵, Beal proof 🧮</p></div>]]></description>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：谷歌迭代 Gemini Decision 2 与音乐模型 Lyria 4，叠加 Beal 猜想证明进展，横跨 AI 与数学前沿。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：本期速报三项：新版 Gemini 模型、Lyria 4 音乐生成模型、Beal 猜想证明成果。</p>
+<p style='margin:4px 0'><strong>用途</strong>：追踪大模型迭代、AI 音乐创作与数论动态的研究者与从业者值得速览。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：TLDR AI）· <a href='https://tldr.tech/ai/2026-12-16'>查看原文 ↗</a></p><p style='margin:0'>Gemini Decision 2 🧠, Lyria 4 🎵, Beal proof 🧮</p></div>]]></description>
     </item>
     <item>
       <title>[Google DeepMind] Lyria 4: Evolving music generation into co-production</title>
       <link>https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/</link>
       <guid isPermaLink="false">1080d7e98a0edb77</guid>
       <pubDate>Tue, 15 Dec 2026 18:01:30 +0000</pubDate>
-      <description><![CDATA[<div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Google DeepMind）· <a href='https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/'>查看原文 ↗</a></p><p style='margin:0'>Lyria 4: Evolving music generation into co-production</p></div>]]></description>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：DeepMind 将 AI 音乐能力从单纯“生成”推进到人机共同制作阶段，值得关注 AI 音乐工具的演进方向。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：发布 Lyria 4 音乐生成模型，定位从一次性生成内容转向与创作者协作完成音乐制作。</p>
+<p style='margin:4px 0'><strong>用途</strong>：面向音乐人与创作者，用于在创作流程中与 AI 协作共同制作音乐作品。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Google DeepMind）· <a href='https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/'>查看原文 ↗</a></p><p style='margin:0'>Lyria 4: Evolving music generation into co-production</p></div>]]></description>
     </item>
     <item>
       <title>[TLDR AI] OpenAI's Skydive 🪂, Gemini agent 📅, DeepSeek Flash ⚡</title>
       <link>https://tldr.tech/ai/2026-12-15</link>
       <guid isPermaLink="false">eaeb77bf3e0407ff</guid>
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：TLDR AI）· <a href='https://tldr.tech/ai/2026-12-15'>查看原文 ↗</a></p><p style='margin:0'>OpenAI&#x27;s Skydive 🪂, Gemini agent 📅, DeepSeek Flash ⚡</p></div>]]></description>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：TLDR AI 本期汇总 OpenAI Skydive、Gemini 智能体、DeepSeek Flash 三项动态，三家头部厂商同日发声，值得快速扫描。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文仅披露三个项目名称及主题标识（📅、⚡），未给出具体功能、技术方案或数据细节。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合追踪 OpenAI、Google、DeepSeek 进展的读者；完整内容需点击原文链接 tldr.tech/ai/2026-12-15 查看。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：TLDR AI）· <a href='https://tldr.tech/ai/2026-12-15'>查看原文 ↗</a></p><p style='margin:0'>OpenAI&#x27;s Skydive 🪂, Gemini agent 📅, DeepSeek Flash ⚡</p></div>]]></description>
     </item>
     <item>
       <title>[BAIR Blog] BAIR at CDC 2026</title>
       <link>https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026/</link>
       <guid isPermaLink="false">df29b1b2d382ce38</guid>
       <pubDate>Mon, 14 Dec 2026 09:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：BAIR Blog）· <a href='https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026/'>查看原文 ↗</a></p><p style='margin:0'>The 65th IEEE Conference on Decision and Control (CDC) takes place December 15–18, 2026, at the Hilton Hawaiian Village in Honolulu, Hawaiʻi, preceded by workshops on December 14. Berkeley researchers are presenting 30 papers on topics including safe learning, predictive control, robotics, and multi-agent systems. Browse the day-by-day schedule below for papers with Berkeley-affiliated authors, along with workshop participation and session-chair roles listed in the official program. December 15–18, 2026 Honolulu, Hawaiʻi All times HST · UTC−10 30 Papers With Berkeley-affiliated authors 28 Sessions Including Berkeley chair roles 4 Conference days December 15–18 1 Workshop day December 14 Mon Dec 14 Tue Dec 15 Wed Dec 16 Thu Dec 17 Fri Dec 18 Workshops Dec 14 · Main conference Dec 15–18 All times are local to Honolulu (HST, UTC−10). Session windows appear at left; individual paper times an</p></div>]]></description>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：BAIR 携 30 篇论文亮相控制领域顶会 CDC 2026，体现伯克利在决策与控制方向的研究实力。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：会议 12 月 15–18 日在檀香山举行，论文覆盖安全学习、预测控制、机器人与多智能体，另有 28 场分会主持及 14 日工作坊。</p>
+<p style='margin:4px 0'><strong>用途</strong>：控制与机器人方向研究者可按逐日日程追踪伯克利论文时间、工作坊及分会主席安排。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：BAIR Blog）· <a href='https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026/'>查看原文 ↗</a></p><p style='margin:0'>The 65th IEEE Conference on Decision and Control (CDC) takes place December 15–18, 2026, at the Hilton Hawaiian Village in Honolulu, Hawaiʻi, preceded by workshops on December 14. Berkeley researchers are presenting 30 papers on topics including safe learning, predictive control, robotics, and multi-agent systems. Browse the day-by-day schedule below for papers with Berkeley-affiliated authors, along with workshop participation and session-chair roles listed in the official program. December 15–18, 2026 Honolulu, Hawaiʻi All times HST · UTC−10 30 Papers With Berkeley-affiliated authors 28 Sessions Including Berkeley chair roles 4 Conference days December 15–18 1 Workshop day December 14 Mon Dec 14 Tue Dec 15 Wed Dec 16 Thu Dec 17 Fri Dec 18 Workshops Dec 14 · Main conference Dec 15–18 All times are local to Honolulu (HST, UTC−10). Session windows appear at left; individual paper times an</p></div>]]></description>
     </item>
     <item>
       <title>[BAIR Blog] Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization</title>
       <link>https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/</link>
       <guid isPermaLink="false">fd37c576c976553e</guid>
       <pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：BAIR Blog）· <a href='https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/'>查看原文 ↗</a></p><p style='margin:0'>Figure 1. A neuron-level scaling law. We study how neuron populations scale using Rosetta Neurons ( Dravid*, Gandelsman* et al., 2023 ): “universal” MLP neurons that recur across different models. We identify these neurons separately within language and vision models, and observe that their population follows a sublinear power law in model size (total number of MLP neurons). This means they grow in absolute count but occupy a shrinking fraction of the total neuron population. We further observe a Neuron Polarization Effect : Rosetta Neurons become more selective with scale, consistent with increasing monosemanticity, separating from a growing non-Rosetta population that remains polysemantic. We develop an analytical model tying these trends to superposition. Each cloud represents the neurons in one model. Blue dots are Rosetta Neurons, each connected to its match in the other model. Hove</p></div>]]></description>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：首次给出神经元级标度律，揭示跨模型通用神经元随规模的增长规律，为理解单语义化与叠加提供新视角。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：在语言与视觉模型中识别Rosetta神经元，发现其数量呈次线性幂律、选择性随规模增强，并建立关联叠加的解析模型。</p>
+<p style='margin:4px 0'><strong>用途</strong>：面向可解释性研究，适合追踪模型规模扩大时通用特征分布与多义/单语义演化的研究者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：BAIR Blog）· <a href='https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/'>查看原文 ↗</a></p><p style='margin:0'>Figure 1. A neuron-level scaling law. We study how neuron populations scale using Rosetta Neurons ( Dravid*, Gandelsman* et al., 2023 ): “universal” MLP neurons that recur across different models. We identify these neurons separately within language and vision models, and observe that their population follows a sublinear power law in model size (total number of MLP neurons). This means they grow in absolute count but occupy a shrinking fraction of the total neuron population. We further observe a Neuron Polarization Effect : Rosetta Neurons become more selective with scale, consistent with increasing monosemanticity, separating from a growing non-Rosetta population that remains polysemantic. We develop an analytical model tying these trends to superposition. Each cloud represents the neurons in one model. Blue dots are Rosetta Neurons, each connected to its match in the other model. Hove</p></div>]]></description>
     </item>
     <item>
       <title>[BAIR Blog] Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators</title>
       <link>https://bair.berkeley.edu/blog/2026/12/13/fdfo/</link>
       <guid isPermaLink="false">bd6a60f156159c55</guid>
       <pubDate>Sun, 13 Dec 2026 09:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：BAIR Blog）· <a href='https://bair.berkeley.edu/blog/2026/12/13/fdfo/'>查看原文 ↗</a></p><p style='margin:0'>Epoch 0 Epoch 50 Results from before and after our human preference RL post-training. No CFG is used in either image. We set out to find a simple, grounded RL post-training method for diffusion image generators. We made a few observations about the structure of diffusion flows that lead to Finite Difference Flow Optimization (FDFO), a new online RL algorithm that reduces variance in the model updates by sampling paired trajectories and pulling the flow velocity in the direction of the more favorable image. In our experiments, FDFO converges faster, reaches higher rewards, and produces fewer artifacts than current solutions. Diffusion models fit the distribution of their training data conservatively. This means they assign non-zero likelihood to images that are near the data manifold but not on it, resulting in a distribution that envelops the natural image manifold but produces many low-</p></div>]]></description>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为扩散图像生成器提供简单、有依据的 RL 后训练新方法，无需 CFG 即可对齐人类偏好。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出 FDFO 在线 RL 算法，采样成对轨迹，将流速度拉向更优图像方向，降低更新方差。</p>
+<p style='margin:4px 0'><strong>用途</strong>：实验显示其收敛更快、奖励更高、伪影更少，适合流式/扩散生成模型的偏好后训练。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：BAIR Blog）· <a href='https://bair.berkeley.edu/blog/2026/12/13/fdfo/'>查看原文 ↗</a></p><p style='margin:0'>Epoch 0 Epoch 50 Results from before and after our human preference RL post-training. No CFG is used in either image. We set out to find a simple, grounded RL post-training method for diffusion image generators. We made a few observations about the structure of diffusion flows that lead to Finite Difference Flow Optimization (FDFO), a new online RL algorithm that reduces variance in the model updates by sampling paired trajectories and pulling the flow velocity in the direction of the more favorable image. In our experiments, FDFO converges faster, reaches higher rewards, and produces fewer artifacts than current solutions. Diffusion models fit the distribution of their training data conservatively. This means they assign non-zero likelihood to images that are near the data manifold but not on it, resulting in a distribution that envelops the natural image manifold but produces many low-</p></div>]]></description>
     </item>
     <item>
       <title>[Anthropic Engineering] Migrating our Messages API to Rust</title>

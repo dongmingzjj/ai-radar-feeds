@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-20 09:10 UTC",
-  "new_items": 15,
+  "updated_at": "2026-12-20 09:21 UTC",
+  "new_items": 0,
   "summarized": 30,
-  "pending_unsummarized": 46,
+  "pending_unsummarized": 16,
   "sources_ok": 21,
   "sources_total": 22,
   "errors": [
-    "gh-new-hot-ai: HTTP Error 403: rate limit exceeded"
+    "deepmind-blog: not well-formed (invalid token): line 1, column 0"
   ]
 }

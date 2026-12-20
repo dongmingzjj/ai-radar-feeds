@@ -249,7 +249,8 @@
     "title": "walidboulanouar/freefall (★34701)",
     "link": "https://github.com/walidboulanouar/freefall",
     "original_text": "★34701 · Python · created 2026-12-15 — The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-    "published": 1797293015.0
+    "published": 1797293015.0,
+    "ai_summary": "- **意义**：自称 OpenAI Skydive 的头号开源替代，上线约一月即获 3.4 万+ star，反映语音操作代理的开源需求旺盛。\n- **做了什么**：基于 Python 构建 macOS 语音+屏幕代理，用户开口说话即自动点击操作，且可接入任意模型。\n- **用途**：适合 macOS 用户以语音驱动电脑操作；关注跨模型兼容代理方案的开发者尤值得一试。"
   },
   "6bd98e82dbd93ada": {
     "guid": "6bd98e82dbd93ada",
@@ -259,7 +260,8 @@
     "title": "51bodila/all-uncensored-ai (★8184)",
     "link": "https://github.com/51bodila/all-uncensored-ai",
     "original_text": "★8184 · Python · created 2026-12-10 — Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-    "published": 1796919928.0
+    "published": 1796919928.0,
+    "ai_summary": "- **意义**：大幅降低本地运行无审查模型的门槛，一条命令即完成检测、选型与配置，主打免费、离线、隐私。\n- **做了什么**：一条命令检测设备性能，自动挑选排名最优模型，在 Ollama 中安装并调参，支持电脑与手机。\n- **用途**：适合想在本地或离线环境私有部署大模型的个人用户及对隐私敏感的使用场景。"
   },
   "bbe71ec01e598ed9": {
     "guid": "bbe71ec01e598ed9",
@@ -269,7 +271,8 @@
     "title": "HKUDS/Game-Anything (★8603)",
     "link": "https://github.com/HKUDS/Game-Anything",
     "original_text": "★8603 · JavaScript · created 2026-12-06 — Game-Anything: Play Games. Learn Anything",
-    "published": 1796533955.0
+    "published": 1796533955.0,
+    "ai_summary": "- **意义**：主打“玩游戏、学一切”的游戏化学习项目，上线约一个月即获 8600+ 星，热度突出。\n- **做了什么**：HKUDS 开源的 JavaScript 项目，以游戏为载体帮助用户学习各类知识。\n- **用途**：适合对游戏化学习感兴趣的开发者与学习者，可克隆体验或参与二次开发。"
   },
   "894a2550c28ca0c0": {
     "guid": "894a2550c28ca0c0",
@@ -279,7 +282,8 @@
     "title": "wrong-nebula/sculta (★33448)",
     "link": "https://github.com/wrong-nebula/sculta",
     "original_text": "★33448 · Rust · created 2026-12-02 — A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-    "published": 1796234947.0
+    "published": 1796234947.0,
+    "ai_summary": "- **意义**：发布约一个月即获3.3万星，以1.2 MB纯Rust体量为AI代理提供独立于headless Blender的开源3D建模引擎。\n- **做了什么**：纯Rust实现B-rep建模核心，提供CLI与MCP server两种接口，无需Blender即可运行。\n- **用途**：适合在AI代理/LLM工作流中集成程序化3D建模的开发者，经MCP协议或命令行调用。"
   },
   "9a26b14dab9aa504": {
     "guid": "9a26b14dab9aa504",
@@ -289,7 +293,8 @@
     "title": "baidu-baige/LoongSage (Python)",
     "link": "https://github.com/baidu-baige/LoongSage",
     "original_text": "轻量易用的大模型强化学习框架\n这是一款面向前沿大模型的工业级高效 Agentic RL 框架，提供经过数千卡时验证的开箱即用配方，持续覆盖最新的 DeepSeek V4.1(QAT)、ERN",
-    "published": 1795811051.0
+    "published": 1795811051.0,
+    "ai_summary": "- **意义**：为大模型强化学习提供工业级方案，降低前沿模型 Agentic RL 训练门槛。\n- **做了什么**：开源轻量易用的 Agentic RL 框架，含经数千卡时验证的开箱即用配方，持续适配 DeepSeek V4.1(QAT)、ERN 等新模型。\n- **用途**：适合需训练或微调前沿大模型的工程团队，可直接采用其验证配方上手。"
   },
   "38470cad7d292fee": {
     "guid": "38470cad7d292fee",
@@ -299,7 +304,8 @@
     "title": "setube/github-chinese (TypeScript)",
     "link": "https://github.com/setube/github-chinese",
     "original_text": "GitHub 界面汉化与增强插件\n这是一款将 GitHub 界面翻译成中文的浏览器插件，可跟随页面切换实时翻译，支持下载加速、搜索结果过滤、图片预览和文件夹打包下载，适用于 Chrome、Edg",
-    "published": 1795767097.0
+    "published": 1795767097.0,
+    "ai_summary": "- **意义**：降低中文用户使用 GitHub 的语言门槛，兼顾功能增强，提升浏览与操作效率。\n- **做了什么**：开发浏览器插件，实现 GitHub 界面随页面切换实时汉化，并集成下载加速、搜索结果过滤、图片预览、文件夹打包下载。\n- **用途**：适合中文开发者日常浏览 GitHub 时安装使用，支持 Chrome、Edge 等浏览器。"
   },
   "775905d2c1c65c80": {
     "guid": "775905d2c1c65c80",
@@ -309,7 +315,8 @@
     "title": "t8y2/motty (Go)",
     "link": "https://github.com/t8y2/motty",
     "original_text": "集成 AI 助手的远程连接工具\n这是一款用 Go 编写的桌面 SSH 客户端，不依赖 Electron 和内嵌浏览器。它把终端、SFTP 文件面板、端口转发、远程桌面和 AI 助手放在同一个窗",
-    "published": 1795767097.0
+    "published": 1795767097.0,
+    "ai_summary": "- **意义**：在 SSH 客户端中融入 AI 助手，且摆脱 Electron 臃肿架构，为远程运维提供轻量化新选择。\n- **做了什么**：用 Go 编写桌面客户端，将终端、SFTP、端口转发、远程桌面与 AI 助手整合进单窗口。\n- **用途**：适合运维和开发者集中管理远程服务器；关注轻量 SSH 工具与 AI 辅助操作的用户可试用。"
   },
   "513317fafe6b9610": {
     "guid": "513317fafe6b9610",
@@ -536,7 +543,8 @@
     "title": "SI should benefit everyone. We welcome the commission’s proposal as a starting point and look forwar...",
     "link": "https://x.com/SpaceXSI/status/2133323371790430604",
     "original_text": "SI should benefit everyone. We welcome the commission’s proposal as a starting point and look forward to working with its authors and Congressional leaders in the months ahead. Team Hakeem @teamhakeemhq BREAKING: Democrats unveil ‘AI Bill of Rights’ to regulate dangerous AI models. The groundbreaking framework would rein in data centers, safeguard children and hold AI companies accountable. 🔗 View Quoted Tweet 💬 206 🔄 139 ❤️ 1471 👀 137065 📊 244 ⚡ Powered by xgo.ing",
-    "published": 1797458901.0
+    "published": 1797458901.0,
+    "ai_summary": "- **意义**：民主党发布“AI权利法案”监管草案，xAI方表态欢迎并愿参与完善，或成美国AI立法起点。\n- **做了什么**：框架针对危险AI模型监管，涵盖约束数据中心、保护儿童、强化AI企业问责三方面。\n- **用途**：关注美国AI监管立法走向的政策研究者与AI企业合规团队最值得跟踪。"
   },
   "08e24e7bafe004b3": {
     "guid": "08e24e7bafe004b3",
@@ -546,7 +554,8 @@
     "title": "BSM Atlas: Forces and Matter Beyond the Standard Model (↑1)",
     "link": "https://huggingface.co/papers/2612.27739",
     "original_text": "arXiv:2612.27739 · upvotes=1\nForces and matter are the defining ingredients of the Standard Model and serve as a starting point for classifying its extensions in the BSM Atlas: bsm-atlas.org. Each entry records a theory's gauge algebra, the Lorentz and gauge representations of its matter fields, and their multiplicities, together with references to the papers that study it. To build the atlas, we used AI agents to extract field inventories from all 146,066 papers whose primary arXiv category was hep-ph as of November 2026. The resulting catalogue contains 11,688 distinct theories across 258 gauge algebras. We find that scientific attention is highly concentrated, with the ten most studied theories collectively appearing in two thirds of the 31,307 linked papers. A keyword search of the linked papers' titles and abstra",
-    "published": 1797453400.0
+    "published": 1797453400.0,
+    "ai_summary": "- **意义**：首个AI构建的超标准模型理论系统图谱，量化揭示粒子物理研究注意力高度集中于少数理论。\n- **做了什么**：用AI代理从146,066篇hep-ph论文提取场清单，编目11,688个理论、258种规范代数及关联文献。\n- **用途**：理论/唯象研究者可按理论或关键词检索bsm-atlas.org，发掘冷门理论与选题方向。"
   },
   "f396b94dd35edf6f": {
     "guid": "f396b94dd35edf6f",
@@ -556,7 +565,8 @@
     "title": "DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies (↑5)",
     "link": "https://huggingface.co/papers/2612.29367",
     "original_text": "arXiv:2612.29367 · upvotes=5\nWorld models offer a scalable way to generate autonomous driving scenarios for policy training and evaluation. However, current world models are predominantly trained on safe driving clips and are therefore biased towards generating nominally safe future rollouts, even when the observed driving history indicates unsafe behavior in safety-critical scenarios. To address this, we present DangerWorld, a controllable safety-critical world model that can generate safe and unsafe driving futures conditioned on visual history, ego meta-action, and a desired safety label. Specifically, we first adapt a pretrained world model to a limited collection of real unsafe videos and use it to generate hazardous continuations from nominal driving histories, expanding the available safety-critical training da",
-    "published": 1797447600.0
+    "published": 1797447600.0,
+    "ai_summary": "- **意义**：现有驾驶世界模型多基于安全数据训练、偏向生成安全推演，DangerWorld填补了安全关键场景生成的空白。\n- **做了什么**：提出可控安全关键世界模型，以视觉历史、自车元动作和安全标签为条件生成安全/危险驾驶未来，并用少量真实危险视频适配预训练模型，从正常驾驶历史生成危险续段以扩充训练数据。\n- **用途**：适用于自动驾驶策略的训练与评估，值得从事安全仿真与世界模型研究的团队关注。"
   },
   "7393a4b486c4823e": {
     "guid": "7393a4b486c4823e",
@@ -566,7 +576,8 @@
     "title": "Advancing the Model Hardware Standard with Arm",
     "link": "https://www.anthropic.com/news/model-hardware-standard-arm",
     "original_text": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.",
-    "published": 1797379200.0
+    "published": 1797379200.0,
+    "ai_summary": "- **意义**：推动AI智能体从数字界面扩展到操控物理世界，与Arm合作为硬件标准化落地提供生态基础。\n- **做了什么**：Anthropic联合Arm与HHMI Janelia，通过Model Hardware Standard扩大智能体可操作的物理设备范围。\n- **用途**：适用于需Agent操控实体硬件的场景；硬件厂商、机器人与Agent开发者最值得关注。"
   },
   "4d6631aeafd09e98": {
     "guid": "4d6631aeafd09e98",
@@ -576,7 +587,8 @@
     "title": "Policy principles for embedding independent evaluators in frontier AI companies",
     "link": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
     "original_text": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.",
-    "published": 1797292800.0
+    "published": 1797292800.0,
+    "ai_summary": "- **意义**：为前沿AI公司引入第三方独立评估的立法提供政策框架，推动AI安全监管落地。\n- **做了什么**：提出七项政策原则，涵盖评估者访问权限、独立性、公开报告及政府行动。\n- **用途**：适合政策制定者、监管机构与AI安全研究者参考，用于设计评估相关法律法规。"
   },
   "56345bbf730e5cea": {
     "guid": "56345bbf730e5cea",
@@ -586,7 +598,8 @@
     "title": "Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety (↑1)",
     "link": "https://huggingface.co/papers/2612.23707",
     "original_text": "arXiv:2612.23707 · upvotes=1\nLanguage models may refuse a harmful request when asked outright, but will often respond when an adversary decomposes the goal across multiple turns and adapts each follow-up to the model's prior replies. Static multi-turn safety datasets become off-policy as the defender updates. Online self-play eliminates this distribution shift by generating attacks against the current model throughout training, yet existing safety self-play methods are restricted to single-turn interactions and often share weights across roles, allowing attacker updates to directly modify the defender. We introduce PARRY, the first framework to apply online self-play to multi-turn safety alignment, in which an attacker and a defender derived from the same language model are co-trained with multi-agent reinforcement le",
-    "published": 1797274800.0
+    "published": 1797274800.0,
+    "ai_summary": "- **意义**：首次将在线自博弈用于多轮安全对齐，解决静态数据集随模型更新而失效（off-policy）的问题。\n- **做了什么**：提出 PARRY，由同一模型派生攻击者与防御者，通过多智能体强化学习协同训练。\n- **用途**：适合大模型安全团队构建动态多轮攻防评测与训练，抵御逐步诱导式越狱攻击。"
   },
   "bdc31c904454b90f": {
     "guid": "bdc31c904454b90f",
@@ -596,7 +609,8 @@
     "title": "FEAL: The First Exam for Agentic Laboratories (↑52)",
     "link": "https://huggingface.co/papers/2612.25628",
     "original_text": "arXiv:2612.25628 · upvotes=52\nAI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data. In some laboratories, agents now operate equipment and decide what to measure next. That autonomy requires agents to recognize when a measurement has failed. An agent counting cells, for example, might report zero from a blank microscope image without checking whether the stain worked. To evaluate how reliably and safely agents can conduct laboratory experiments on their own, we introduce the First Exam for Agentic Laboratories (FEAL). FEAL tests general scientific and safety competence rather than skill with a specific instrument interface. It evaluates whether agents maintain an evidence-grounded experimental state by selecting informative measurements, detectin",
-    "published": 1797274800.0
+    "published": 1797274800.0,
+    "ai_summary": "- **意义**：实验室智能体日益自主操作设备与决策，急需评估其能否安全可靠地独立开展实验。\n- **做了什么**：提出首个智能体实验室考试 FEAL，考察通用科学与安全能力，如选择有效测量、检测失败。\n- **用途**：适用于评估与改进实验室自主智能体的可靠性，实验室自动化与智能体安全研究者应关注。"
   },
   "4b23ffe95896f6e1": {
     "guid": "4b23ffe95896f6e1",
@@ -606,7 +620,8 @@
     "title": "Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning (↑3)",
     "link": "https://huggingface.co/papers/2612.22924",
     "original_text": "arXiv:2612.22924 · upvotes=3\nGenerating camera-controllable 360° video from a few perspective images enables immersive exploration of real-world scenes. Existing novel-view synthesis (NVS) methods often combine 3D reconstruction with video diffusion priors, but generate perspective videos with a narrow field of view. Current 360° generative models either perform only panoramic outpainting or require a panorama as input, so they cannot use multiple unordered perspective images. We propose Surround, which generates camera-controllable 360° video from a variable number of unordered perspective images by fine-tuning a pretrained video diffusion model with minimal changes. Like recent perspective methods, Surround conditions on point-cloud renders instead of Plucker rays for more accurate camera control with less post-trai",
-    "published": 1797256540.0
+    "published": 1797256540.0,
+    "ai_summary": "- **意义**：突破现有局限——NVS 方法仅能生成窄视野视频，360°生成模型又需全景图输入；实现了从稀疏透视图生成可控360°视频。\n- **做了什么**：以点云渲染替代 Plucker 射线作为3D条件，仅做少量改动微调预训练视频扩散模型，支持数量可变的无序透视图输入。\n- **用途**：面向真实场景沉浸式探索（如VR内容），从事视频生成、新视角合成与3D视觉的研究者值得关注。"
   },
   "efeb59c3941a8367": {
     "guid": "efeb59c3941a8367",
@@ -616,7 +631,8 @@
     "title": "🌐 Open source, as always. DeepSeek-V4.1-Flash-1214 is now available on: 🤗 Hugging Face: https://...",
     "link": "https://x.com/deepseek_ai/status/2132452707676094917",
     "original_text": "🌐 Open source, as always. DeepSeek-V4.1-Flash-1214 is now available on: 🤗 Hugging Face huggingface.co/deepseek-ai/De… 55 🔹 ModelScop modelscope.cn/models/deepsee… mF5 Happy building! 🐳 5/5 💬 207 🔄 728 ❤️ 8040 👀 575523 📊 1085 ⚡ Powered by xgo.ing",
-    "published": 1797251319.0
+    "published": 1797251319.0,
+    "ai_summary": "- **意义**：DeepSeek 延续开源策略，新模型 V4.1-Flash-1214 免费开放，社区可直接获取使用。\n- **做了什么**：发布 DeepSeek-V4.1-Flash-1214，已上架 Hugging Face 与 ModelScope 两大平台。\n- **用途**：开发者可从上述平台下载模型进行构建与二次开发，适合关注开源大模型的人群。"
   },
   "848bd49698689eef": {
     "guid": "848bd49698689eef",
@@ -626,7 +642,8 @@
     "title": "🔬 Building towards recursive self-improvement V4.1-Flash-1214 strengthens key capabilities needed ...",
     "link": "https://x.com/deepseek_ai/status/2132452704144458070",
     "original_text": "🔬 Building towards recursive self-improvement V4.1-Flash-1214 strengthens key capabilities needed for its own training, including kernel development and framework design. To measure these capabilities, we built two internal benchmarks: 🔹 Internal-RSI-Infra-Bench covers distributed parallelism & communication, RL infrastructure, agent harness development, fault-tolerant storage, and failure diagnosis & performance troubleshooting in large-scale clusters. 🔹 Internal-Ascend-Kernel-Bench specifically evaluates the ability to write complex kernels for Ascend 950DT accelerators. Here's how V4.1-Flash-1214 performs on these self-training tasks. 4/5 💬 70 🔄 317 ❤️ 4165 👀 666006 📊 533 ⚡ Powered by xgo.ing",
-    "published": 1797251318.0
+    "published": 1797251318.0,
+    "ai_summary": "- **意义**：向递归自我改进（RSI）迈进的标志性发布：让模型掌握为自身训练服务的内核开发与框架设计能力。\n- **做了什么**：发布V4.1-Flash-1214，自建两内部基准：RSI-Infra-Bench考分布式/RL基础设施等，Ascend-Kernel-Bench考昇腾950DT内核编写。\n- **用途**：适合关注AI自训练闭环、RL基础设施与昇腾算力适配的研发团队及研究者，评估模型自训练任务表现。"
   },
   "e23cd4f3eff9d1db": {
     "guid": "e23cd4f3eff9d1db",
@@ -636,7 +653,8 @@
     "title": "✨ Vibe coding, leveled up From a simple idea to a complete project, V4.1-Flash-1214 takes another s...",
     "link": "https://x.com/deepseek_ai/status/2132452701372125495",
     "original_text": "✨ Vibe coding, leveled up From a simple idea to a complete project, V4.1-Flash-1214 takes another step forward. With minimal prompting and just a few references, it can now recreate complex, dynamic scenes from videos in 3D. 3/5 Your browser does not support the video tag. 🔗 View on Twitter Your browser does not support the video tag. 🔗 View on Twitter 💬 62 🔄 93 ❤️ 2756 👀 427978 📊 306 ⚡ Powered by xgo.ing",
-    "published": 1797251317.0
+    "published": 1797251317.0,
+    "ai_summary": "- **意义**：DeepSeek 更新 V4.1-Flash-1214，展示 vibe coding 能力再进阶，模型可从想法直达完整项目。\n- **做了什么**：仅需极简提示词加少量参考，即可从视频重建复杂动态 3D 场景。\n- **用途**：适合创意原型与快速开发的 vibe coding 用户，及关注视频转 3D 的开发者。"
   },
   "12831ee757d2b872": {
     "guid": "12831ee757d2b872",
@@ -646,7 +664,8 @@
     "title": "🖥️ Computer Use Agent: Let DeepSeek take the wheel V4.1-Flash-1214 brings major improvements to lo...",
     "link": "https://x.com/deepseek_ai/status/2132452697710457175",
     "original_text": "🖥️ Computer Use Agent: Let DeepSeek take the wheel V4.1-Flash-1214 brings major improvements to long-horizon computer use. With the right agent framework, permissions and clear instructions, it can read your screen, operate your computer in the background and complete complex tasks for you. 📖 Setup guide api-docs.deepseek.com/guides/compute… Lh 2/5 Your browser does not support the video tag. 🔗 View on Twitter Your browser does not support the video tag. 🔗 View on Twitter 💬 92 🔄 170 ❤️ 4040 👀 587027 📊 507 ⚡ Powered by xgo.ing",
-    "published": 1797251316.0
+    "published": 1797251316.0,
+    "ai_summary": "- **意义**：DeepSeek 切入 Computer Use 赛道，模型能直接操控电脑完成长程任务，是迈向自主 Agent 的关键一步。\n- **做了什么**：V4.1-Flash-1214 显著增强长程电脑使用能力，配合合适的 Agent 框架与授权，可读取屏幕、后台操作电脑并完成复杂任务。\n- **用途**：官方已发布接入指南；适合需要桌面任务自动化、构建 Agent 应用的开发者与效率型用户关注。"
   },
   "443cd2595811eeb1": {
     "guid": "443cd2595811eeb1",
@@ -656,7 +675,8 @@
     "title": "SpaceX Super Intelligence is a Leader in the latest IDC MarketScape for Agentic Coding and Software ...",
     "link": "https://x.com/SpaceXSI/status/2131119334655238649",
     "original_text": "SpaceX Super Intelligence is a Leader in the latest IDC MarketScape for Agentic Coding and Software Engineering Technologies. We believe it reflects what we’re building with Grok Build: one platform for agentic software development, from the editor to cloud agents. Access our excerpt to learn more: grok.com/resources/idc-… 💬 183 🔄 267 ❤️ 2604 👀 14844248 📊 426 ⚡ Powered by xgo.ing",
-    "published": 1796933418.0
+    "published": 1796933418.0,
+    "ai_summary": "- **意义**：xAI 旗下 Grok Build 在 IDC MarketScape 智能体编程与软件工程技术评测中获评领导者，标志其进入该领域第一梯队。\n- **做了什么**：构建 Grok Build 一体化智能体软件开发平台，覆盖从编辑器到云端智能体的完整开发流程。\n- **用途**：适合开发者用智能体方式完成软件编码与工程任务；评测详情可查阅 grok.com 上的 IDC 摘录。"
   },
   "5a69017c9b6b0e66": {
     "guid": "5a69017c9b6b0e66",
@@ -666,7 +686,8 @@
     "title": "We’re building superintelligence to create a more exciting and abundant future for humanity. It star...",
     "link": "https://x.com/SpaceXSI/status/2131050534261887128",
     "original_text": "We’re building superintelligence to create a more exciting and abundant future for humanity. It starts with the communities where we build. Across our campuses, our projected community investment is $164 billion, with estimated tax contributions totaling $1.6 billion. SpaceX @SpaceX We build the world’s largest supercomputers to better understand the universe, advance scientific discovery, and create a more exciting and abundant future for humanity. We’re committed to delivering long-lasting value for the communities where we build our supercomputer campuses. Today, we're sharing our commitments to every community where we build → spacex.com/updates#superc… 🔗 View Quoted Tweet 💬 149 🔄 448 ❤️ 4331 👀 183804 📊 433 ⚡ Powered by xgo.ing",
-    "published": 1796917015.0
+    "published": 1796917015.0,
+    "ai_summary": "- **意义**：xAI/SpaceX 公开超级智能与超算园区建设的社区承诺，凸显其对社会影响的表态。\n- **做了什么**：宣布各园区预计社区投资 1640 亿美元、税收贡献约 16 亿美元，并发布详细承诺页面。\n- **用途**：关注 AI 基础设施落地、政企关系与社区责任的人士可查阅 spacex.com/updates 了解详情。"
   },
   "358a88f8110e58f3": {
     "guid": "358a88f8110e58f3",
@@ -676,7 +697,8 @@
     "title": "Our commitments to every community where we build: 1. We pay for the power we use and don’t raise r...",
     "link": "https://x.com/SpaceXSI/status/2131050536346505375",
     "original_text": "Our commitments to every community where we build: 1. We pay for the power we use and don’t raise residential electric bills 2. We create jobs, add to the local tax base and invest in the economic development of communities 3. We work to protect the local environment and preserve wildlife 4. We strive to be as transparent as possible and publicly communicate our plans 💬 17 🔄 75 ❤️ 633 👀 38880 📊 78 ⚡ Powered by xgo.ing",
-    "published": 1796917015.0
+    "published": 1796917015.0,
+    "ai_summary": "- **意义**：AI 数据中心耗电引发社区争议，xAI 公开四项建厂承诺，回应电力与环境关切。\n- **做了什么**：公布经营地四原则：自付电费不涨居民电价、创就业增税收、保护环境与野生动物、公开透明沟通规划。\n- **用途**：地方政府、社区居民及电力监管方评估 AI 数据中心项目时，可作为企业社区责任参考基准。"
   },
   "68bd679db613b3f9": {
     "guid": "68bd679db613b3f9",
@@ -880,7 +902,8 @@
     "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
     "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
     "original_text": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-    "published": 1797451418.0
+    "published": 1797451418.0,
+    "ai_summary": "- **意义**：Google DeepMind 推出两款新模型，将自然对话能力推向新前沿，是实时语音交互方向的重要进展。\n- **做了什么**：发布 Gemini Live 1 与 Gemini Live Duplex 1，聚焦实现更自然的实时对话体验。\n- **用途**：适用于语音助手等实时对话场景；关注对话式 AI 演进的开发者与产品团队值得跟踪。"
   },
   "7f797fcfef1e7bee": {
     "guid": "7f797fcfef1e7bee",
@@ -890,7 +913,8 @@
     "title": "Advancing frontier cyber defense with Gemini Titanium",
     "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
     "original_text": "Advancing frontier cyber defense with Gemini Titanium",
-    "published": 1797436835.0
+    "published": 1797436835.0,
+    "ai_summary": "- **意义**：DeepMind 将 Gemini Titanium 投入网络安全防御，显示前沿 AI 能力正向网络防御领域延伸。\n- **做了什么**：Google DeepMind 发布 Gemini Titanium，旨在推进前沿级别的网络安全防御能力。\n- **用途**：适用于网络安全防御场景；安全团队与关注 AI 安全落地的研究者最值得关注。"
   },
   "92ad17f0ff7dce88": {
     "guid": "92ad17f0ff7dce88",
@@ -900,7 +924,8 @@
     "title": "Gemini Decision 2 🧠, Lyria 4 🎵, Beal proof 🧮",
     "link": "https://tldr.tech/ai/2026-12-16",
     "original_text": "Gemini Decision 2 🧠, Lyria 4 🎵, Beal proof 🧮",
-    "published": 1797379200.0
+    "published": 1797379200.0,
+    "ai_summary": "- **意义**：谷歌迭代 Gemini Decision 2 与音乐模型 Lyria 4，叠加 Beal 猜想证明进展，横跨 AI 与数学前沿。\n- **做了什么**：本期速报三项：新版 Gemini 模型、Lyria 4 音乐生成模型、Beal 猜想证明成果。\n- **用途**：追踪大模型迭代、AI 音乐创作与数论动态的研究者与从业者值得速览。"
   },
   "1080d7e98a0edb77": {
     "guid": "1080d7e98a0edb77",
@@ -910,7 +935,8 @@
     "title": "Lyria 4: Evolving music generation into co-production",
     "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
     "original_text": "Lyria 4: Evolving music generation into co-production",
-    "published": 1797357690.0
+    "published": 1797357690.0,
+    "ai_summary": "- **意义**：DeepMind 将 AI 音乐能力从单纯“生成”推进到人机共同制作阶段，值得关注 AI 音乐工具的演进方向。\n- **做了什么**：发布 Lyria 4 音乐生成模型，定位从一次性生成内容转向与创作者协作完成音乐制作。\n- **用途**：面向音乐人与创作者，用于在创作流程中与 AI 协作共同制作音乐作品。"
   },
   "eaeb77bf3e0407ff": {
     "guid": "eaeb77bf3e0407ff",
@@ -920,7 +946,8 @@
     "title": "OpenAI's Skydive 🪂, Gemini agent 📅, DeepSeek Flash ⚡",
     "link": "https://tldr.tech/ai/2026-12-15",
     "original_text": "OpenAI's Skydive 🪂, Gemini agent 📅, DeepSeek Flash ⚡",
-    "published": 1797292800.0
+    "published": 1797292800.0,
+    "ai_summary": "- **意义**：TLDR AI 本期汇总 OpenAI Skydive、Gemini 智能体、DeepSeek Flash 三项动态，三家头部厂商同日发声，值得快速扫描。\n- **做了什么**：原文仅披露三个项目名称及主题标识（📅、⚡），未给出具体功能、技术方案或数据细节。\n- **用途**：适合追踪 OpenAI、Google、DeepSeek 进展的读者；完整内容需点击原文链接 tldr.tech/ai/2026-12-15 查看。"
   },
   "df29b1b2d382ce38": {
     "guid": "df29b1b2d382ce38",
@@ -930,7 +957,8 @@
     "title": "BAIR at CDC 2026",
     "link": "https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026/",
     "original_text": "The 65th IEEE Conference on Decision and Control (CDC) takes place December 15–18, 2026, at the Hilton Hawaiian Village in Honolulu, Hawaiʻi, preceded by workshops on December 14. Berkeley researchers are presenting 30 papers on topics including safe learning, predictive control, robotics, and multi-agent systems. Browse the day-by-day schedule below for papers with Berkeley-affiliated authors, along with workshop participation and session-chair roles listed in the official program. December 15–18, 2026 Honolulu, Hawaiʻi All times HST · UTC−10 30 Papers With Berkeley-affiliated authors 28 Sessions Including Berkeley chair roles 4 Conference days December 15–18 1 Workshop day December 14 Mon Dec 14 Tue Dec 15 Wed Dec 16 Thu Dec 17 Fri Dec 18 Workshops Dec 14 · Main conference Dec 15–18 All times are local to Honolulu (HST, UTC−10). Session windows appear at left; individual paper times an",
-    "published": 1797238800.0
+    "published": 1797238800.0,
+    "ai_summary": "- **意义**：BAIR 携 30 篇论文亮相控制领域顶会 CDC 2026，体现伯克利在决策与控制方向的研究实力。\n- **做了什么**：会议 12 月 15–18 日在檀香山举行，论文覆盖安全学习、预测控制、机器人与多智能体，另有 28 场分会主持及 14 日工作坊。\n- **用途**：控制与机器人方向研究者可按逐日日程追踪伯克利论文时间、工作坊及分会主席安排。"
   },
   "fd37c576c976553e": {
     "guid": "fd37c576c976553e",
@@ -940,7 +968,8 @@
     "title": "Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization",
     "link": "https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/",
     "original_text": "Figure 1. A neuron-level scaling law. We study how neuron populations scale using Rosetta Neurons ( Dravid*, Gandelsman* et al., 2023 ): “universal” MLP neurons that recur across different models. We identify these neurons separately within language and vision models, and observe that their population follows a sublinear power law in model size (total number of MLP neurons). This means they grow in absolute count but occupy a shrinking fraction of the total neuron population. We further observe a Neuron Polarization Effect : Rosetta Neurons become more selective with scale, consistent with increasing monosemanticity, separating from a growing non-Rosetta population that remains polysemantic. We develop an analytical model tying these trends to superposition. Each cloud represents the neurons in one model. Blue dots are Rosetta Neurons, each connected to its match in the other model. Hove",
-    "published": 1797235200.0
+    "published": 1797235200.0,
+    "ai_summary": "- **意义**：首次给出神经元级标度律，揭示跨模型通用神经元随规模的增长规律，为理解单语义化与叠加提供新视角。\n- **做了什么**：在语言与视觉模型中识别Rosetta神经元，发现其数量呈次线性幂律、选择性随规模增强，并建立关联叠加的解析模型。\n- **用途**：面向可解释性研究，适合追踪模型规模扩大时通用特征分布与多义/单语义演化的研究者。"
   },
   "bd6a60f156159c55": {
     "guid": "bd6a60f156159c55",
@@ -950,7 +979,8 @@
     "title": "Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators",
     "link": "https://bair.berkeley.edu/blog/2026/12/13/fdfo/",
     "original_text": "Epoch 0 Epoch 50 Results from before and after our human preference RL post-training. No CFG is used in either image. We set out to find a simple, grounded RL post-training method for diffusion image generators. We made a few observations about the structure of diffusion flows that lead to Finite Difference Flow Optimization (FDFO), a new online RL algorithm that reduces variance in the model updates by sampling paired trajectories and pulling the flow velocity in the direction of the more favorable image. In our experiments, FDFO converges faster, reaches higher rewards, and produces fewer artifacts than current solutions. Diffusion models fit the distribution of their training data conservatively. This means they assign non-zero likelihood to images that are near the data manifold but not on it, resulting in a distribution that envelops the natural image manifold but produces many low-",
-    "published": 1797152400.0
+    "published": 1797152400.0,
+    "ai_summary": "- **意义**：为扩散图像生成器提供简单、有依据的 RL 后训练新方法，无需 CFG 即可对齐人类偏好。\n- **做了什么**：提出 FDFO 在线 RL 算法，采样成对轨迹，将流速度拉向更优图像方向，降低更新方差。\n- **用途**：实验显示其收敛更快、奖励更高、伪影更少，适合流式/扩散生成模型的偏好后训练。"
   },
   "c66a636173eb6ec1": {
     "guid": "c66a636173eb6ec1",
