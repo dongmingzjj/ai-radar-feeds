@@ -5,8 +5,71 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml</link>
     <description>精选 AI 一手信源与趋势仓库订阅源（Trendshift / GitHub Trending / HF Daily Papers / 模型与工程博客），每条保留原文并附 GLM-5.3-Flash 结构化中文导读。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 21 Dec 2026 00:16:15 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 03:17:45 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Trendshift Daily] useagenthq/useagent</title>
+      <link>https://github.com/useagenthq/useagent</link>
+      <guid isPermaLink="false">956e721185aef1c7</guid>
+      <pubDate>Mon, 21 Dec 2026 03:15:37 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该项目登上 Trendshift Daily 趋势榜，但原文仅含网页样式片段，核心信息缺失，价值待核实。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：可确认的仅有 GitHub 仓库 useagenthq/useagent 及其被 Trendshift 收录，未提供技术方案或改动详情。</p>
+<p style='margin:4px 0'><strong>用途</strong>：建议直接访问仓库链接查看 README 了解实际功能；适合追踪热门开源项目的开发者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/useagenthq/useagent'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] SelmiAbderrahim/pulsy.org</title>
+      <link>https://github.com/SelmiAbderrahim/pulsy.org</link>
+      <guid isPermaLink="false">c99e847c8085fac0</guid>
+      <pubDate>Mon, 21 Dec 2026 03:15:37 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该项目登上 Trendshift Daily（GitHub 趋势榜单），说明近期社区关注度上升，值得留意。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原页面正文抓取失败，仅剩 HTML 片段；可确认的只有仓库名 pulsy.org 及作者 SelmiAbderrahim。</p>
+<p style='margin:4px 0'><strong>用途</strong>：建议直接访问 GitHub 链接查看 README 获取详情，适合追踪开源趋势的读者自行核实。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/SelmiAbderrahim/pulsy.org'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] getcheap-dev/get-cheap-ai</title>
+      <link>https://github.com/getcheap-dev/get-cheap-ai</link>
+      <guid isPermaLink="false">fefa80dd817be654</guid>
+      <pubDate>Mon, 21 Dec 2026 03:15:37 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Trendshift 收录的开源仓库，仓库名暗示与低成本获取 AI 服务相关，但原文未提供实质介绍。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文仅含链接与页面 HTML 片段，无技术方案、功能或改动点的具体描述。</p>
+<p style='margin:4px 0'><strong>用途</strong>：如需了解详情，建议直接访问仓库链接查看 README，本条导读因信息不足无法给出可靠结论。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/getcheap-dev/get-cheap-ai'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] getcheap-dev/get-cheap-gpt</title>
+      <link>https://github.com/getcheap-dev/get-cheap-gpt</link>
+      <guid isPermaLink="false">4c9030c059509972</guid>
+      <pubDate>Mon, 21 Dec 2026 03:15:37 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：仓库名 get-cheap-gpt 直指低成本调用 GPT 类模型，主打省钱方向，值得关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文仅返回仓库名 getcheap-dev/get-cheap-gpt 及链接，正文未加载出有效描述。</p>
+<p style='margin:4px 0'><strong>用途</strong>：想降低 GPT 使用成本的开发者可访问 GitHub 仓库查看详情，勿基于名称臆断功能。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/getcheap-dev/get-cheap-gpt'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] getcheap-dev/get-cheap-claude</title>
+      <link>https://github.com/getcheap-dev/get-cheap-claude</link>
+      <guid isPermaLink="false">2998bd0206798964</guid>
+      <pubDate>Mon, 21 Dec 2026 03:15:37 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该项目主打降低 Claude 的使用成本，对预算有限的 AI 开发者有参考价值。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文仅含仓库名与链接，未见具体技术方案或改动细节，无法进一步概括。</p>
+<p style='margin:4px 0'><strong>用途</strong>：需要低成本接入 Claude 的开发者可访问仓库查阅实际实现与用法。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/getcheap-dev/get-cheap-claude'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] GuangYiDing/OPPO-Pad-Mini-macOS-Release</title>
+      <link>https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release</link>
+      <guid isPermaLink="false">5355fb21c2bc6bb7</guid>
+      <pubDate>Mon, 21 Dec 2026 03:15:37 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为 OPPO Pad Mini 用户提供 macOS 平台的发布版资源入口，补齐该平板在 Mac 侧的配套获取渠道。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：以 GitHub Release 形式分发 OPPO Pad Mini 相关软件在 macOS 平台的发布版本。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合在 Mac 上搭配使用 OPPO Pad Mini 的用户，可从仓库直接下载所需发布版。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: A Daily Bible Study Planner for the Faithful</title>
+      <link>https://befaithfultoday.com/bible-study-planner</link>
+      <guid isPermaLink="false">2efbdab922b7c8f0</guid>
+      <pubDate>Mon, 21 Dec 2026 01:28:51 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Show HN 上发布的信徒每日查经计划工具，体现信仰类垂直应用的小众需求。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：上线了一个面向信徒的“每日圣经学习计划器”网页工具，用于安排日常查经。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合想坚持每日规律读经、查经的基督徒使用，可通过链接直接体验。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://befaithfultoday.com/bible-study-planner'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[Trendshift Daily] waychefprize/lossless-scaling</title>
       <link>https://github.com/waychefprize/lossless-scaling</link>
@@ -566,6 +629,16 @@
 <p style='margin:4px 0'><strong>用途</strong>：需要目标指点、区域分割等视觉定位任务的开发者，可在 vLLM 中直接部署调用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Hugging Face Blog）· <a href='https://huggingface.co/blog/allenai/molmo3-vllm'>查看原文 ↗</a></p><p style='margin:0'>Adding segmentation and text-free pointing to vLLM for Molmo 3</p></div>]]></description>
     </item>
     <item>
+      <title>[HF Daily Papers] WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents (↑2)</title>
+      <link>https://huggingface.co/papers/2612.30215</link>
+      <guid isPermaLink="false">93714f69973dc194</guid>
+      <pubDate>Thu, 17 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将具身导航定位为通用智能体的子任务，突破专用VLN系统固定交互循环、难泛化的局限。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出WorldWalker，扩展通用编码智能体构建WWH导航框架，针对长时程探索迷路、误认相似目标等问题。</p>
+<p style='margin:4px 0'><strong>用途</strong>：面向需要导航能力的通用智能体开发，关注具身AI与通用智能体结合的研究者值得参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.30215'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.30215 · upvotes=2
+Recent advances in embodied AI demonstrate the navigation capabilities of vision-language models (VLMs). However, many specialized vision-and-language navigation (VLN) systems use fixed, task-specific interaction loops, limiting their ability to adapt to complex, long-horizon navigation and to general-purpose tasks beyond navigation. Even with a harness designed to help them complete navigation tasks, frontier VLMs still exhibit failures such as losing their bearings during extended exploration or stopping prematurely after mistaking a visually similar candidate for the intended target. We introduce WorldWalker, an approach for equipping general-purpose agents with embodied navigation capabilities. We build WorldWalker-Harness (WWH) by extending a general coding agent with navigation capab</p></div>]]></description>
+    </item>
+    <item>
       <title>[Hugging Face Blog] Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch</title>
       <link>https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</link>
       <guid isPermaLink="false">6682d2781142fd73</guid>
@@ -695,6 +768,16 @@ Forces and matter are the defining ingredients of the Standard Model and serve a
 <p style='margin:4px 0'><strong>做了什么</strong>：提出可控安全关键世界模型，以视觉历史、自车元动作和安全标签为条件生成安全/危险驾驶未来，并用少量真实危险视频适配预训练模型，从正常驾驶历史生成危险续段以扩充训练数据。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适用于自动驾驶策略的训练与评估，值得从事安全仿真与世界模型研究的团队关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.29367'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.29367 · upvotes=5
 World models offer a scalable way to generate autonomous driving scenarios for policy training and evaluation. However, current world models are predominantly trained on safe driving clips and are therefore biased towards generating nominally safe future rollouts, even when the observed driving history indicates unsafe behavior in safety-critical scenarios. To address this, we present DangerWorld, a controllable safety-critical world model that can generate safe and unsafe driving futures conditioned on visual history, ego meta-action, and a desired safety label. Specifically, we first adapt a pretrained world model to a limited collection of real unsafe videos and use it to generate hazardous continuations from nominal driving histories, expanding the available safety-critical training da</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents (↑8)</title>
+      <link>https://huggingface.co/papers/2612.28863</link>
+      <guid isPermaLink="false">3cdbadf8aa0d652b</guid>
+      <pubDate>Wed, 16 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：揭示“温室”沙箱掩盖的训练-推理环境错配：9个前沿模型基线成功率99%，换环境后骤降至48.3%，真实适应力被严重高估。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：构建TwinEnv-Bench反事实基准，93项任务在基线与单变量偏移的Linux沙箱中配对评测，覆盖5022条轨迹。</p>
+<p style='margin:4px 0'><strong>用途</strong>：用于检验软件/终端智能体对异构主机的真实适应能力，适合智能体研发者与评测研究者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.28863'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.28863 · upvotes=8
+Modern software and terminal agents are post-trained and evaluated inside uniform &quot;greenhouse&quot; containers with permissive defaults, creating a structural train-inference environment mismatch that hides whether models can genuinely adapt to heterogeneous hosts. We introduce TwinEnv-Bench, a counterfactual benchmark of 93 scripting, systems, and data-engineering tasks paired across baseline and single-variable shifted Linux sandboxes under identical explicit-contract prompts, workspaces, and host-isolated verifiers, contrasting error-surfacing interactive-exposed shifts against sample-silent yet host-discoverable deployment-latent shifts. Across nine frontier models and 5,022 paired trajectories, 99.0% baseline competence collapses to 48.3% End-to-End Target Pass@1 and 33.6% strict three-run</p></div>]]></description>
     </item>
     <item>
       <title>[Google DeepMind] Advancing frontier cyber defense with Gemini Titanium</title>
@@ -853,98 +936,14 @@ Generating camera-controllable 360° video from a few perspective images enables
 <p style='margin:4px 0'><strong>用途</strong>：实验显示其收敛更快、奖励更高、伪影更少，适合流式/扩散生成模型的偏好后训练。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：BAIR Blog）· <a href='https://bair.berkeley.edu/blog/2026/12/13/fdfo/'>查看原文 ↗</a></p><p style='margin:0'>Epoch 0 Epoch 50 Results from before and after our human preference RL post-training. No CFG is used in either image. We set out to find a simple, grounded RL post-training method for diffusion image generators. We made a few observations about the structure of diffusion flows that lead to Finite Difference Flow Optimization (FDFO), a new online RL algorithm that reduces variance in the model updates by sampling paired trajectories and pulling the flow velocity in the direction of the more favorable image. In our experiments, FDFO converges faster, reaches higher rewards, and produces fewer artifacts than current solutions. Diffusion models fit the distribution of their training data conservatively. This means they assign non-zero likelihood to images that are near the data manifold but not on it, resulting in a distribution that envelops the natural image manifold but produces many low-</p></div>]]></description>
     </item>
     <item>
-      <title>[xAI] SpaceX Super Intelligence is a Leader in the latest IDC MarketScape for Agentic Coding and Software ...</title>
-      <link>https://x.com/SpaceXSI/status/2131119334655238649</link>
-      <guid isPermaLink="false">443cd2595811eeb1</guid>
-      <pubDate>Thu, 10 Dec 2026 20:10:18 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：xAI 旗下 Grok Build 在 IDC MarketScape 智能体编程与软件工程技术评测中获评领导者，标志其进入该领域第一梯队。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：构建 Grok Build 一体化智能体软件开发平台，覆盖从编辑器到云端智能体的完整开发流程。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合开发者用智能体方式完成软件编码与工程任务；评测详情可查阅 grok.com 上的 IDC 摘录。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：xAI）· <a href='https://x.com/SpaceXSI/status/2131119334655238649'>查看原文 ↗</a></p><p style='margin:0'>SpaceX Super Intelligence is a Leader in the latest IDC MarketScape for Agentic Coding and Software Engineering Technologies. We believe it reflects what we’re building with Grok Build: one platform for agentic software development, from the editor to cloud agents. Access our excerpt to learn more: grok.com/resources/idc-… 💬 183 🔄 267 ❤️ 2604 👀 14844248 📊 426 ⚡ Powered by xgo.ing</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH New AI Repos (30d)] 51bodila/all-uncensored-ai (★8184)</title>
-      <link>https://github.com/51bodila/all-uncensored-ai</link>
-      <guid isPermaLink="false">6bd98e82dbd93ada</guid>
-      <pubDate>Thu, 10 Dec 2026 16:25:28 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：大幅降低本地运行无审查模型的门槛，一条命令即完成检测、选型与配置，主打免费、离线、隐私。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：一条命令检测设备性能，自动挑选排名最优模型，在 Ollama 中安装并调参，支持电脑与手机。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合想在本地或离线环境私有部署大模型的个人用户及对隐私敏感的使用场景。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH New AI Repos (30d)）· <a href='https://github.com/51bodila/all-uncensored-ai'>查看原文 ↗</a></p><p style='margin:0'>★8184 · Python · created 2026-12-10 — Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[xAI] We’re building superintelligence to create a more exciting and abundant future for humanity. It star...</title>
-      <link>https://x.com/SpaceXSI/status/2131050534261887128</link>
-      <guid isPermaLink="false">5a69017c9b6b0e66</guid>
-      <pubDate>Thu, 10 Dec 2026 15:36:55 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：xAI/SpaceX 公开超级智能与超算园区建设的社区承诺，凸显其对社会影响的表态。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：宣布各园区预计社区投资 1640 亿美元、税收贡献约 16 亿美元，并发布详细承诺页面。</p>
-<p style='margin:4px 0'><strong>用途</strong>：关注 AI 基础设施落地、政企关系与社区责任的人士可查阅 spacex.com/updates 了解详情。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：xAI）· <a href='https://x.com/SpaceXSI/status/2131050534261887128'>查看原文 ↗</a></p><p style='margin:0'>We’re building superintelligence to create a more exciting and abundant future for humanity. It starts with the communities where we build. Across our campuses, our projected community investment is $164 billion, with estimated tax contributions totaling $1.6 billion. SpaceX @SpaceX We build the world’s largest supercomputers to better understand the universe, advance scientific discovery, and create a more exciting and abundant future for humanity. We’re committed to delivering long-lasting value for the communities where we build our supercomputer campuses. Today, we&#x27;re sharing our commitments to every community where we build → spacex.com/updates#superc… 🔗 View Quoted Tweet 💬 149 🔄 448 ❤️ 4331 👀 183804 📊 433 ⚡ Powered by xgo.ing</p></div>]]></description>
-    </item>
-    <item>
-      <title>[xAI] Our commitments to every community where we build: 1. We pay for the power we use and don’t raise r...</title>
-      <link>https://x.com/SpaceXSI/status/2131050536346505375</link>
-      <guid isPermaLink="false">358a88f8110e58f3</guid>
-      <pubDate>Thu, 10 Dec 2026 15:36:55 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：AI 数据中心耗电引发社区争议，xAI 公开四项建厂承诺，回应电力与环境关切。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：公布经营地四原则：自付电费不涨居民电价、创就业增税收、保护环境与野生动物、公开透明沟通规划。</p>
-<p style='margin:4px 0'><strong>用途</strong>：地方政府、社区居民及电力监管方评估 AI 数据中心项目时，可作为企业社区责任参考基准。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：xAI）· <a href='https://x.com/SpaceXSI/status/2131050536346505375'>查看原文 ↗</a></p><p style='margin:0'>Our commitments to every community where we build: 1. We pay for the power we use and don’t raise residential electric bills 2. We create jobs, add to the local tax base and invest in the economic development of communities 3. We work to protect the local environment and preserve wildlife 4. We strive to be as transparent as possible and publicly communicate our plans 💬 17 🔄 75 ❤️ 633 👀 38880 📊 78 ⚡ Powered by xgo.ing</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH New AI Repos (30d)] HKUDS/Game-Anything (★8603)</title>
-      <link>https://github.com/HKUDS/Game-Anything</link>
-      <guid isPermaLink="false">bbe71ec01e598ed9</guid>
-      <pubDate>Sun, 06 Dec 2026 05:12:35 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：主打“玩游戏、学一切”的游戏化学习项目，上线约一个月即获 8600+ 星，热度突出。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：HKUDS 开源的 JavaScript 项目，以游戏为载体帮助用户学习各类知识。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合对游戏化学习感兴趣的开发者与学习者，可克隆体验或参与二次开发。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH New AI Repos (30d)）· <a href='https://github.com/HKUDS/Game-Anything'>查看原文 ↗</a></p><p style='margin:0'>★8603 · JavaScript · created 2026-12-06 — Game-Anything: Play Games. Learn Anything</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH New AI Repos (30d)] wrong-nebula/sculta (★33448)</title>
-      <link>https://github.com/wrong-nebula/sculta</link>
-      <guid isPermaLink="false">894a2550c28ca0c0</guid>
-      <pubDate>Wed, 02 Dec 2026 18:09:07 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：发布约一个月即获3.3万星，以1.2 MB纯Rust体量为AI代理提供独立于headless Blender的开源3D建模引擎。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：纯Rust实现B-rep建模核心，提供CLI与MCP server两种接口，无需Blender即可运行。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合在AI代理/LLM工作流中集成程序化3D建模的开发者，经MCP协议或命令行调用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH New AI Repos (30d)）· <a href='https://github.com/wrong-nebula/sculta'>查看原文 ↗</a></p><p style='margin:0'>★33448 · Rust · created 2026-12-02 — A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HelloGitHub] baidu-baige/LoongSage (Python)</title>
-      <link>https://github.com/baidu-baige/LoongSage</link>
-      <guid isPermaLink="false">9a26b14dab9aa504</guid>
-      <pubDate>Fri, 27 Nov 2026 20:24:11 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为大模型强化学习提供工业级方案，降低前沿模型 Agentic RL 训练门槛。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：开源轻量易用的 Agentic RL 框架，含经数千卡时验证的开箱即用配方，持续适配 DeepSeek V4.1(QAT)、ERN 等新模型。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合需训练或微调前沿大模型的工程团队，可直接采用其验证配方上手。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HelloGitHub）· <a href='https://github.com/baidu-baige/LoongSage'>查看原文 ↗</a></p><p style='margin:0'>轻量易用的大模型强化学习框架
-这是一款面向前沿大模型的工业级高效 Agentic RL 框架，提供经过数千卡时验证的开箱即用配方，持续覆盖最新的 DeepSeek V4.1(QAT)、ERN</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HelloGitHub] setube/github-chinese (TypeScript)</title>
-      <link>https://github.com/setube/github-chinese</link>
-      <guid isPermaLink="false">38470cad7d292fee</guid>
-      <pubDate>Fri, 27 Nov 2026 08:11:37 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：降低中文用户使用 GitHub 的语言门槛，兼顾功能增强，提升浏览与操作效率。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：开发浏览器插件，实现 GitHub 界面随页面切换实时汉化，并集成下载加速、搜索结果过滤、图片预览、文件夹打包下载。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合中文开发者日常浏览 GitHub 时安装使用，支持 Chrome、Edge 等浏览器。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HelloGitHub）· <a href='https://github.com/setube/github-chinese'>查看原文 ↗</a></p><p style='margin:0'>GitHub 界面汉化与增强插件
-这是一款将 GitHub 界面翻译成中文的浏览器插件，可跟随页面切换实时翻译，支持下载加速、搜索结果过滤、图片预览和文件夹打包下载，适用于 Chrome、Edg</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HelloGitHub] t8y2/motty (Go)</title>
-      <link>https://github.com/t8y2/motty</link>
-      <guid isPermaLink="false">775905d2c1c65c80</guid>
-      <pubDate>Fri, 27 Nov 2026 08:11:37 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：在 SSH 客户端中融入 AI 助手，且摆脱 Electron 臃肿架构，为远程运维提供轻量化新选择。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：用 Go 编写桌面客户端，将终端、SFTP、端口转发、远程桌面与 AI 助手整合进单窗口。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合运维和开发者集中管理远程服务器；关注轻量 SSH 工具与 AI 辅助操作的用户可试用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HelloGitHub）· <a href='https://github.com/t8y2/motty'>查看原文 ↗</a></p><p style='margin:0'>集成 AI 助手的远程连接工具
-这是一款用 Go 编写的桌面 SSH 客户端，不依赖 Electron 和内嵌浏览器。它把终端、SFTP 文件面板、端口转发、远程桌面和 AI 助手放在同一个窗</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HelloGitHub] Ciao1019/ArcMD (Go)</title>
-      <link>https://github.com/Ciao1019/ArcMD</link>
-      <guid isPermaLink="false">513317fafe6b9610</guid>
-      <pubDate>Fri, 27 Nov 2026 08:11:37 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将 Arc 浏览器式侧边栏与多空间交互引入本地 Markdown 编辑，为 Go 生态提供轻量笔记工具。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：纯 Go 开发的 Markdown 编辑器，支持所见即所得、12 种手绘标注、双向链接，直接读写本地文件。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合追求简洁界面的本地写作与知识管理用户，克隆后即可编辑本机 Markdown 文件。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HelloGitHub）· <a href='https://github.com/Ciao1019/ArcMD'>查看原文 ↗</a></p><p style='margin:0'>Arc 风格的 Markdown 编辑器
-这是一款用纯 Go 开发的 Markdown 编辑器，借鉴 Arc 浏览器的侧边栏与多空间设计，直接读写本地文件。它支持所见即所得编辑、12 种手绘标注、双向链</p></div>]]></description>
+      <title>[HF Daily Papers] vHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture (↑1)</title>
+      <link>https://huggingface.co/papers/2612.20556</link>
+      <guid isPermaLink="false">26e8e293f733b863</guid>
+      <pubDate>Sat, 12 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Agent harness 缺陷会静默破坏 LLM 推理与本地执行，其定义的“异步安全”是新正确性属性，Pi 与 DeepSeek Harness 均曾因此反复修 bug。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出 vHarness，借鉴微内核思想，将小而稳定的 harness 核心与庞大易变的生态（UI、插件）分离并对核心做形式化验证。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合构建或维护 Agent harness 的开发者，防范工具结果错配、取消后工具未撤销等异步 bug 导致的 token 浪费与误操作。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.20556'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.20556 · upvotes=1
+Agent harnesses control what large language models (LLMs) see and what they can do on a user&#x27;s machine. Bugs in a harness can silently corrupt agent reasoning and local execution. E.g., mis-paired tool results can cause repeated work that burns tokens without progress, while unrevoked tool calls can modify files after user cancellation. Preventing these failures requires async safety, a new correctness property we define for agent harnesses. However, achieving async safety is as error-prone as concurrent programming: events can mutate shared control state while a handler waits on I/O. Existing harnesses such as Pi and DeepSeek Harness have repeatedly fixed bugs that violate async safety. We observe that while harness ecosystems (e.g., UIs and plugins) are massive and evolve rapidly, the st</p></div>]]></description>
     </item>
   </channel>
 </rss>

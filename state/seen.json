@@ -1,4 +1,70 @@
 {
+  "956e721185aef1c7": {
+    "guid": "956e721185aef1c7",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "useagenthq/useagent",
+    "link": "https://github.com/useagenthq/useagent",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1797822937.96299,
+    "ai_summary": "- **意义**：该项目登上 Trendshift Daily 趋势榜，但原文仅含网页样式片段，核心信息缺失，价值待核实。\n- **做了什么**：可确认的仅有 GitHub 仓库 useagenthq/useagent 及其被 Trendshift 收录，未提供技术方案或改动详情。\n- **用途**：建议直接访问仓库链接查看 README 了解实际功能；适合追踪热门开源项目的开发者。"
+  },
+  "c99e847c8085fac0": {
+    "guid": "c99e847c8085fac0",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "SelmiAbderrahim/pulsy.org",
+    "link": "https://github.com/SelmiAbderrahim/pulsy.org",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1797822937.962776,
+    "ai_summary": "- **意义**：该项目登上 Trendshift Daily（GitHub 趋势榜单），说明近期社区关注度上升，值得留意。\n- **做了什么**：原页面正文抓取失败，仅剩 HTML 片段；可确认的只有仓库名 pulsy.org 及作者 SelmiAbderrahim。\n- **用途**：建议直接访问 GitHub 链接查看 README 获取详情，适合追踪开源趋势的读者自行核实。"
+  },
+  "fefa80dd817be654": {
+    "guid": "fefa80dd817be654",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "getcheap-dev/get-cheap-ai",
+    "link": "https://github.com/getcheap-dev/get-cheap-ai",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1797822937.962639,
+    "ai_summary": "- **意义**：Trendshift 收录的开源仓库，仓库名暗示与低成本获取 AI 服务相关，但原文未提供实质介绍。\n- **做了什么**：原文仅含链接与页面 HTML 片段，无技术方案、功能或改动点的具体描述。\n- **用途**：如需了解详情，建议直接访问仓库链接查看 README，本条导读因信息不足无法给出可靠结论。"
+  },
+  "4c9030c059509972": {
+    "guid": "4c9030c059509972",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "getcheap-dev/get-cheap-gpt",
+    "link": "https://github.com/getcheap-dev/get-cheap-gpt",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1797822937.96255,
+    "ai_summary": "- **意义**：仓库名 get-cheap-gpt 直指低成本调用 GPT 类模型，主打省钱方向，值得关注。\n- **做了什么**：原文仅返回仓库名 getcheap-dev/get-cheap-gpt 及链接，正文未加载出有效描述。\n- **用途**：想降低 GPT 使用成本的开发者可访问 GitHub 仓库查看详情，勿基于名称臆断功能。"
+  },
+  "2998bd0206798964": {
+    "guid": "2998bd0206798964",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "getcheap-dev/get-cheap-claude",
+    "link": "https://github.com/getcheap-dev/get-cheap-claude",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1797822937.962463,
+    "ai_summary": "- **意义**：该项目主打降低 Claude 的使用成本，对预算有限的 AI 开发者有参考价值。\n- **做了什么**：原文仅含仓库名与链接，未见具体技术方案或改动细节，无法进一步概括。\n- **用途**：需要低成本接入 Claude 的开发者可访问仓库查阅实际实现与用法。"
+  },
+  "5355fb21c2bc6bb7": {
+    "guid": "5355fb21c2bc6bb7",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+    "link": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1797822937.962363,
+    "ai_summary": "- **意义**：为 OPPO Pad Mini 用户提供 macOS 平台的发布版资源入口，补齐该平板在 Mac 侧的配套获取渠道。\n- **做了什么**：以 GitHub Release 形式分发 OPPO Pad Mini 相关软件在 macOS 平台的发布版本。\n- **用途**：适合在 Mac 上搭配使用 OPPO Pad Mini 的用户，可从仓库直接下载所需发布版。"
+  },
   "8f3ca8ff3ee7d27c": {
     "guid": "8f3ca8ff3ee7d27c",
     "source_id": "trendshift-home",
@@ -549,6 +615,17 @@
     "published": 1797535458.0,
     "ai_summary": "- **意义**：让 Molmo 3 的视觉定位与分割能力接入 vLLM 高性能推理引擎，降低部署门槛。\n- **做了什么**：为 vLLM 适配 Molmo 3，新增图像分割与免文本指向两项视觉能力支持。\n- **用途**：需要目标指点、区域分割等视觉定位任务的开发者，可在 vLLM 中直接部署调用。"
   },
+  "93714f69973dc194": {
+    "guid": "93714f69973dc194",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents (↑2)",
+    "link": "https://huggingface.co/papers/2612.30215",
+    "original_text": "arXiv:2612.30215 · upvotes=2\nRecent advances in embodied AI demonstrate the navigation capabilities of vision-language models (VLMs). However, many specialized vision-and-language navigation (VLN) systems use fixed, task-specific interaction loops, limiting their ability to adapt to complex, long-horizon navigation and to general-purpose tasks beyond navigation. Even with a harness designed to help them complete navigation tasks, frontier VLMs still exhibit failures such as losing their bearings during extended exploration or stopping prematurely after mistaking a visually similar candidate for the intended target. We introduce WorldWalker, an approach for equipping general-purpose agents with embodied navigation capabilities. We build WorldWalker-Harness (WWH) by extending a general coding agent with navigation capab",
+    "published": 1797534000.0,
+    "ai_summary": "- **意义**：将具身导航定位为通用智能体的子任务，突破专用VLN系统固定交互循环、难泛化的局限。\n- **做了什么**：提出WorldWalker，扩展通用编码智能体构建WWH导航框架，针对长时程探索迷路、误认相似目标等问题。\n- **用途**：面向需要导航能力的通用智能体开发，关注具身AI与通用智能体结合的研究者值得参考。"
+  },
   "6682d2781142fd73": {
     "guid": "6682d2781142fd73",
     "source_id": "hf-blog",
@@ -670,6 +747,17 @@
     "published": 1797447600.0,
     "ai_summary": "- **意义**：现有驾驶世界模型多基于安全数据训练、偏向生成安全推演，DangerWorld填补了安全关键场景生成的空白。\n- **做了什么**：提出可控安全关键世界模型，以视觉历史、自车元动作和安全标签为条件生成安全/危险驾驶未来，并用少量真实危险视频适配预训练模型，从正常驾驶历史生成危险续段以扩充训练数据。\n- **用途**：适用于自动驾驶策略的训练与评估，值得从事安全仿真与世界模型研究的团队关注。"
   },
+  "3cdbadf8aa0d652b": {
+    "guid": "3cdbadf8aa0d652b",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents (↑8)",
+    "link": "https://huggingface.co/papers/2612.28863",
+    "original_text": "arXiv:2612.28863 · upvotes=8\nModern software and terminal agents are post-trained and evaluated inside uniform \"greenhouse\" containers with permissive defaults, creating a structural train-inference environment mismatch that hides whether models can genuinely adapt to heterogeneous hosts. We introduce TwinEnv-Bench, a counterfactual benchmark of 93 scripting, systems, and data-engineering tasks paired across baseline and single-variable shifted Linux sandboxes under identical explicit-contract prompts, workspaces, and host-isolated verifiers, contrasting error-surfacing interactive-exposed shifts against sample-silent yet host-discoverable deployment-latent shifts. Across nine frontier models and 5,022 paired trajectories, 99.0% baseline competence collapses to 48.3% End-to-End Target Pass@1 and 33.6% strict three-run",
+    "published": 1797447600.0,
+    "ai_summary": "- **意义**：揭示“温室”沙箱掩盖的训练-推理环境错配：9个前沿模型基线成功率99%，换环境后骤降至48.3%，真实适应力被严重高估。\n- **做了什么**：构建TwinEnv-Bench反事实基准，93项任务在基线与单变量偏移的Linux沙箱中配对评测，覆盖5022条轨迹。\n- **用途**：用于检验软件/终端智能体对异构主机的真实适应能力，适合智能体研发者与评测研究者关注。"
+  },
   "7393a4b486c4823e": {
     "guid": "7393a4b486c4823e",
     "source_id": "anthropic-news",
@@ -769,6 +857,17 @@
     "published": 1797251316.0,
     "ai_summary": "- **意义**：DeepSeek 切入 Computer Use 赛道，模型能直接操控电脑完成长程任务，是迈向自主 Agent 的关键一步。\n- **做了什么**：V4.1-Flash-1214 显著增强长程电脑使用能力，配合合适的 Agent 框架与授权，可读取屏幕、后台操作电脑并完成复杂任务。\n- **用途**：官方已发布接入指南；适合需要桌面任务自动化、构建 Agent 应用的开发者与效率型用户关注。"
   },
+  "26e8e293f733b863": {
+    "guid": "26e8e293f733b863",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "vHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture (↑1)",
+    "link": "https://huggingface.co/papers/2612.20556",
+    "original_text": "arXiv:2612.20556 · upvotes=1\nAgent harnesses control what large language models (LLMs) see and what they can do on a user's machine. Bugs in a harness can silently corrupt agent reasoning and local execution. E.g., mis-paired tool results can cause repeated work that burns tokens without progress, while unrevoked tool calls can modify files after user cancellation. Preventing these failures requires async safety, a new correctness property we define for agent harnesses. However, achieving async safety is as error-prone as concurrent programming: events can mutate shared control state while a handler waits on I/O. Existing harnesses such as Pi and DeepSeek Harness have repeatedly fixed bugs that violate async safety. We observe that while harness ecosystems (e.g., UIs and plugins) are massive and evolve rapidly, the st",
+    "published": 1797102000.0,
+    "ai_summary": "- **意义**：Agent harness 缺陷会静默破坏 LLM 推理与本地执行，其定义的“异步安全”是新正确性属性，Pi 与 DeepSeek Harness 均曾因此反复修 bug。\n- **做了什么**：提出 vHarness，借鉴微内核思想，将小而稳定的 harness 核心与庞大易变的生态（UI、插件）分离并对核心做形式化验证。\n- **用途**：适合构建或维护 Agent harness 的开发者，防范工具结果错配、取消后工具未撤销等异步 bug 导致的 token 浪费与误操作。"
+  },
   "443cd2595811eeb1": {
     "guid": "443cd2595811eeb1",
     "source_id": "xai-x",
@@ -801,6 +900,17 @@
     "original_text": "Our commitments to every community where we build: 1. We pay for the power we use and don’t raise residential electric bills 2. We create jobs, add to the local tax base and invest in the economic development of communities 3. We work to protect the local environment and preserve wildlife 4. We strive to be as transparent as possible and publicly communicate our plans 💬 17 🔄 75 ❤️ 633 👀 38880 📊 78 ⚡ Powered by xgo.ing",
     "published": 1796917015.0,
     "ai_summary": "- **意义**：AI 数据中心耗电引发社区争议，xAI 公开四项建厂承诺，回应电力与环境关切。\n- **做了什么**：公布经营地四原则：自付电费不涨居民电价、创就业增税收、保护环境与野生动物、公开透明沟通规划。\n- **用途**：地方政府、社区居民及电力监管方评估 AI 数据中心项目时，可作为企业社区责任参考基准。"
+  },
+  "cfa0a095a9591b02": {
+    "guid": "cfa0a095a9591b02",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "LQ-Molecule: Modeling all-atom biomolecular dynamics (↑4)",
+    "link": "https://huggingface.co/papers/2612.11317",
+    "original_text": "arXiv:2612.11317 · upvotes=4\nAdvances in biomolecular structure prediction have transformed structural biology, yet understanding the finite-temperature dynamics underlying molecular recognition, conformational transitions and biological function remains a central challenge. Here we introduce LQ-Molecule, a non-Markovian generative model of all-atom dynamics for proteins, non-covalent protein-ligand complexes and nucleic acids. Inspired by the history dependence arising from integrating out solvent degrees of freedom, LQ-Molecule incorporates a multiscale memory mechanism into a dual-track spatiotemporal diffusion architecture. Trained on explicit-solvent solute trajectories, LQ-Molecule generates multi-hundred-nanosecond trajectories from a single structure (without external equilibration or user-supplied multiple se",
+    "published": 1796583600.0,
+    "ai_summary": "- **意义**：结构预测已成熟，但分子识别、构象转变等有限温动力学理解仍是核心挑战，该工作直击此缺口。\n- **做了什么**：提出非马尔可夫生成模型，将多尺度记忆机制嵌入双轨时空扩散架构，建模蛋白、蛋白-配体复合物及核酸全原子动力学。\n- **用途**：基于显式溶剂溶质轨迹训练，可从单个结构生成数百纳秒轨迹，适合结构生物学与分子动力学研究者关注。"
   },
   "68bd679db613b3f9": {
     "guid": "68bd679db613b3f9",
@@ -845,6 +955,17 @@
     "original_text": "PAPER DISCORD Introduction Reinforcement Learning (RL) has emerged as a pivotal paradigm for scaling language models and enhancing their deep reasoning and problem-solving capabilities. To scale RL, the foremost prerequisite is maintaining stable and robust training dynamics. However, we observe that existing RL algorithms (such as GRPO) exhibit severe instability issues during long training and lead to irreversible model collapse, hindering further performance improvements with increased compute. To enable successful RL scaling, we propose the Group Sequence Policy Optimization (GSPO) algorithm.",
     "published": 1753599600.0,
     "ai_summary": "- **意义**：强化学习是提升大模型推理能力与规模化的关键路径，但 GRPO 等现有算法长训练易崩溃，稳定性成为 RL 扩展的核心瓶颈。\n- **做了什么**：Qwen 团队提出组序列策略优化算法 GSPO，解决 GRPO 等算法在长训练中的不稳定及不可逆模型坍塌问题。\n- **用途**：适用于对 LLM 进行大规模 RL 训练的场景，可支撑算力增加下的持续性能提升，值得 RL 训练实践者关注。"
+  },
+  "2efbdab922b7c8f0": {
+    "guid": "2efbdab922b7c8f0",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: A Daily Bible Study Planner for the Faithful",
+    "link": "https://befaithfultoday.com/bible-study-planner",
+    "original_text": "Comments",
+    "published": 1797816531.0,
+    "ai_summary": "- **意义**：Show HN 上发布的信徒每日查经计划工具，体现信仰类垂直应用的小众需求。\n- **做了什么**：上线了一个面向信徒的“每日圣经学习计划器”网页工具，用于安排日常查经。\n- **用途**：适合想坚持每日规律读经、查经的基督徒使用，可通过链接直接体验。"
   },
   "257febe4e180204c": {
     "guid": "257febe4e180204c",

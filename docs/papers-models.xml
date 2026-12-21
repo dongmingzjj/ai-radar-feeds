@@ -5,7 +5,7 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml</link>
     <description>Hugging Face Daily Papers + HF Blog + OpenAI / Anthropic / Qwen / DeepSeek / Google AI / xAI 官方动态</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 21 Dec 2026 00:16:15 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 03:17:45 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>[Google AI Blog] Google’s 2026 year in review: Research breakthroughs for the agentic era</title>
@@ -87,6 +87,16 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：让 Molmo 3 的视觉定位与分割能力接入 vLLM 高性能推理引擎，降低部署门槛。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：为 vLLM 适配 Molmo 3，新增图像分割与免文本指向两项视觉能力支持。</p>
 <p style='margin:4px 0'><strong>用途</strong>：需要目标指点、区域分割等视觉定位任务的开发者，可在 vLLM 中直接部署调用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Hugging Face Blog）· <a href='https://huggingface.co/blog/allenai/molmo3-vllm'>查看原文 ↗</a></p><p style='margin:0'>Adding segmentation and text-free pointing to vLLM for Molmo 3</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents (↑2)</title>
+      <link>https://huggingface.co/papers/2612.30215</link>
+      <guid isPermaLink="false">93714f69973dc194</guid>
+      <pubDate>Thu, 17 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将具身导航定位为通用智能体的子任务，突破专用VLN系统固定交互循环、难泛化的局限。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出WorldWalker，扩展通用编码智能体构建WWH导航框架，针对长时程探索迷路、误认相似目标等问题。</p>
+<p style='margin:4px 0'><strong>用途</strong>：面向需要导航能力的通用智能体开发，关注具身AI与通用智能体结合的研究者值得参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.30215'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.30215 · upvotes=2
+Recent advances in embodied AI demonstrate the navigation capabilities of vision-language models (VLMs). However, many specialized vision-and-language navigation (VLN) systems use fixed, task-specific interaction loops, limiting their ability to adapt to complex, long-horizon navigation and to general-purpose tasks beyond navigation. Even with a harness designed to help them complete navigation tasks, frontier VLMs still exhibit failures such as losing their bearings during extended exploration or stopping prematurely after mistaking a visually similar candidate for the intended target. We introduce WorldWalker, an approach for equipping general-purpose agents with embodied navigation capabilities. We build WorldWalker-Harness (WWH) by extending a general coding agent with navigation capab</p></div>]]></description>
     </item>
     <item>
       <title>[Hugging Face Blog] Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch</title>
@@ -193,6 +203,16 @@ Forces and matter are the defining ingredients of the Standard Model and serve a
 World models offer a scalable way to generate autonomous driving scenarios for policy training and evaluation. However, current world models are predominantly trained on safe driving clips and are therefore biased towards generating nominally safe future rollouts, even when the observed driving history indicates unsafe behavior in safety-critical scenarios. To address this, we present DangerWorld, a controllable safety-critical world model that can generate safe and unsafe driving futures conditioned on visual history, ego meta-action, and a desired safety label. Specifically, we first adapt a pretrained world model to a limited collection of real unsafe videos and use it to generate hazardous continuations from nominal driving histories, expanding the available safety-critical training da</p></div>]]></description>
     </item>
     <item>
+      <title>[HF Daily Papers] TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents (↑8)</title>
+      <link>https://huggingface.co/papers/2612.28863</link>
+      <guid isPermaLink="false">3cdbadf8aa0d652b</guid>
+      <pubDate>Wed, 16 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：揭示“温室”沙箱掩盖的训练-推理环境错配：9个前沿模型基线成功率99%，换环境后骤降至48.3%，真实适应力被严重高估。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：构建TwinEnv-Bench反事实基准，93项任务在基线与单变量偏移的Linux沙箱中配对评测，覆盖5022条轨迹。</p>
+<p style='margin:4px 0'><strong>用途</strong>：用于检验软件/终端智能体对异构主机的真实适应能力，适合智能体研发者与评测研究者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.28863'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.28863 · upvotes=8
+Modern software and terminal agents are post-trained and evaluated inside uniform &quot;greenhouse&quot; containers with permissive defaults, creating a structural train-inference environment mismatch that hides whether models can genuinely adapt to heterogeneous hosts. We introduce TwinEnv-Bench, a counterfactual benchmark of 93 scripting, systems, and data-engineering tasks paired across baseline and single-variable shifted Linux sandboxes under identical explicit-contract prompts, workspaces, and host-isolated verifiers, contrasting error-surfacing interactive-exposed shifts against sample-silent yet host-discoverable deployment-latent shifts. Across nine frontier models and 5,022 paired trajectories, 99.0% baseline competence collapses to 48.3% End-to-End Target Pass@1 and 33.6% strict three-run</p></div>]]></description>
+    </item>
+    <item>
       <title>[Anthropic News] Advancing the Model Hardware Standard with Arm</title>
       <link>https://www.anthropic.com/news/model-hardware-standard-arm</link>
       <guid isPermaLink="false">7393a4b486c4823e</guid>
@@ -277,6 +297,16 @@ Generating camera-controllable 360° video from a few perspective images enables
 <p style='margin:4px 0'><strong>用途</strong>：官方已发布接入指南；适合需要桌面任务自动化、构建 Agent 应用的开发者与效率型用户关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：DeepSeek）· <a href='https://x.com/deepseek_ai/status/2132452697710457175'>查看原文 ↗</a></p><p style='margin:0'>🖥️ Computer Use Agent: Let DeepSeek take the wheel V4.1-Flash-1214 brings major improvements to long-horizon computer use. With the right agent framework, permissions and clear instructions, it can read your screen, operate your computer in the background and complete complex tasks for you. 📖 Setup guide api-docs.deepseek.com/guides/compute… Lh 2/5 Your browser does not support the video tag. 🔗 View on Twitter Your browser does not support the video tag. 🔗 View on Twitter 💬 92 🔄 170 ❤️ 4040 👀 587027 📊 507 ⚡ Powered by xgo.ing</p></div>]]></description>
     </item>
     <item>
+      <title>[HF Daily Papers] vHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture (↑1)</title>
+      <link>https://huggingface.co/papers/2612.20556</link>
+      <guid isPermaLink="false">26e8e293f733b863</guid>
+      <pubDate>Sat, 12 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Agent harness 缺陷会静默破坏 LLM 推理与本地执行，其定义的“异步安全”是新正确性属性，Pi 与 DeepSeek Harness 均曾因此反复修 bug。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出 vHarness，借鉴微内核思想，将小而稳定的 harness 核心与庞大易变的生态（UI、插件）分离并对核心做形式化验证。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合构建或维护 Agent harness 的开发者，防范工具结果错配、取消后工具未撤销等异步 bug 导致的 token 浪费与误操作。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.20556'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.20556 · upvotes=1
+Agent harnesses control what large language models (LLMs) see and what they can do on a user&#x27;s machine. Bugs in a harness can silently corrupt agent reasoning and local execution. E.g., mis-paired tool results can cause repeated work that burns tokens without progress, while unrevoked tool calls can modify files after user cancellation. Preventing these failures requires async safety, a new correctness property we define for agent harnesses. However, achieving async safety is as error-prone as concurrent programming: events can mutate shared control state while a handler waits on I/O. Existing harnesses such as Pi and DeepSeek Harness have repeatedly fixed bugs that violate async safety. We observe that while harness ecosystems (e.g., UIs and plugins) are massive and evolve rapidly, the st</p></div>]]></description>
+    </item>
+    <item>
       <title>[xAI] SpaceX Super Intelligence is a Leader in the latest IDC MarketScape for Agentic Coding and Software ...</title>
       <link>https://x.com/SpaceXSI/status/2131119334655238649</link>
       <guid isPermaLink="false">443cd2595811eeb1</guid>
@@ -302,6 +332,16 @@ Generating camera-controllable 360° video from a few perspective images enables
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：AI 数据中心耗电引发社区争议，xAI 公开四项建厂承诺，回应电力与环境关切。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：公布经营地四原则：自付电费不涨居民电价、创就业增税收、保护环境与野生动物、公开透明沟通规划。</p>
 <p style='margin:4px 0'><strong>用途</strong>：地方政府、社区居民及电力监管方评估 AI 数据中心项目时，可作为企业社区责任参考基准。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：xAI）· <a href='https://x.com/SpaceXSI/status/2131050536346505375'>查看原文 ↗</a></p><p style='margin:0'>Our commitments to every community where we build: 1. We pay for the power we use and don’t raise residential electric bills 2. We create jobs, add to the local tax base and invest in the economic development of communities 3. We work to protect the local environment and preserve wildlife 4. We strive to be as transparent as possible and publicly communicate our plans 💬 17 🔄 75 ❤️ 633 👀 38880 📊 78 ⚡ Powered by xgo.ing</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] LQ-Molecule: Modeling all-atom biomolecular dynamics (↑4)</title>
+      <link>https://huggingface.co/papers/2612.11317</link>
+      <guid isPermaLink="false">cfa0a095a9591b02</guid>
+      <pubDate>Sun, 06 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：结构预测已成熟，但分子识别、构象转变等有限温动力学理解仍是核心挑战，该工作直击此缺口。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出非马尔可夫生成模型，将多尺度记忆机制嵌入双轨时空扩散架构，建模蛋白、蛋白-配体复合物及核酸全原子动力学。</p>
+<p style='margin:4px 0'><strong>用途</strong>：基于显式溶剂溶质轨迹训练，可从单个结构生成数百纳秒轨迹，适合结构生物学与分子动力学研究者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.11317'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.11317 · upvotes=4
+Advances in biomolecular structure prediction have transformed structural biology, yet understanding the finite-temperature dynamics underlying molecular recognition, conformational transitions and biological function remains a central challenge. Here we introduce LQ-Molecule, a non-Markovian generative model of all-atom dynamics for proteins, non-covalent protein-ligand complexes and nucleic acids. Inspired by the history dependence arising from integrating out solvent degrees of freedom, LQ-Molecule incorporates a multiscale memory mechanism into a dual-track spatiotemporal diffusion architecture. Trained on explicit-solvent solute trajectories, LQ-Molecule generates multi-hundred-nanosecond trajectories from a single structure (without external equilibration or user-supplied multiple se</p></div>]]></description>
     </item>
     <item>
       <title>[Qwen Blog] Qwen3Guard: Real-time Safety for Your Token Stream</title>
