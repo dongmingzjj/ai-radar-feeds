@@ -5,8 +5,17 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml</link>
     <description>Hugging Face Daily Papers + HF Blog + OpenAI / Anthropic / Qwen / DeepSeek / Google AI / xAI 官方动态</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 21 Dec 2026 18:19:19 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 21:19:34 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[xAI] Safe superintelligence takes rigorous engineering and standards that hold up across models and the s...</title>
+      <link>https://x.com/SpaceXSI/status/2135090250452173173</link>
+      <guid isPermaLink="false">4a93f132a73e5a88</guid>
+      <pubDate>Mon, 21 Dec 2026 19:09:18 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：前沿AI安全治理联盟扩容，纳入具备全栈系统建设能力的头部厂商，推动跨模型、跨系统的安全标准。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：宣布加入Frontier Model Forum（与NVIDIA同期入会），以尽早识别风险、强化全行业安全防护。</p>
+<p style='margin:4px 0'><strong>用途</strong>：跟踪AI安全标准、前沿模型治理与行业协作的研究者及从业者，可关注FMF后续公告。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：xAI）· <a href='https://x.com/SpaceXSI/status/2135090250452173173'>查看原文 ↗</a></p><p style='margin:0'>Safe superintelligence takes rigorous engineering and standards that hold up across models and the systems that run them. We’ve joined the Frontier Model Forum to help identify risks early and strengthen safeguards across the industry. Frontier Model Forum @fmf_org We&#x27;re pleased to welcome @nvidia and @SpaceXSI to the FMF. Their experience developing highly capable models with a full-stack view of how AI systems are built will strengthen our work on frontier safety. Read more here: frontiermodelforum.org/updates/announ… 🔗 View Quoted Tweet 💬 33 🔄 108 ❤️ 1026 👀 49446 📊 102 ⚡ Powered by xgo.ing</p></div>]]></description>
+    </item>
     <item>
       <title>[Hugging Face Blog] Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters</title>
       <link>https://huggingface.co/blog/LiquidAI/lfm3-dflash2</link>
@@ -24,6 +33,15 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：展示从自然语言提示到智能体实际控制机器人动作的完整链路，打通仿真与边缘部署两端。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：基于 NVIDIA Isaac Sim 仿真环境与 Jetson Orin Nano 边缘硬件，实现对 Microduck 的智能体控制。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合机器人开发、具身智能与边缘 AI 从业者参考“提示→动作”的智能体控制实践方案。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Hugging Face Blog）· <a href='https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck'>查看原文 ↗</a></p><p style='margin:0'>From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Google AI Blog] 70 of our most helpful tips and prompts of 2026</title>
+      <link>https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/</link>
+      <guid isPermaLink="false">4fc92d9856dcd95f</guid>
+      <pubDate>Mon, 21 Dec 2026 16:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Google 官方年度精选，集中汇总实用 AI 技巧，降低普通用户上手门槛。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：整理 2026 年 70 条最实用的提示词与技巧，覆盖 Gemini、Gemini Notebook、Search AI Mode、Google Photos 等产品。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合希望提升 AI 使用效率的用户按场景查阅、直接套用提示词。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Google AI Blog）· <a href='https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/'>查看原文 ↗</a></p><p style='margin:0'>Here are 70 of Google&#x27;s most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.</p></div>]]></description>
     </item>
     <item>
       <title>[OpenAI News] Introducing OpenAI Voyager</title>
@@ -51,6 +69,33 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：OpenAI 用自家模型两周打造两款完整游戏，验证 AI 深度参与游戏开发的可行性。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：采用 GPT-Ada 在两周内开发两款游戏：与电影人协作改编 CRITTERZ，并从零构建 Bite Size Town。</p>
 <p style='margin:4px 0'><strong>用途</strong>：游戏开发者与创意团队可参考此流程，用 AI 加速原型制作与内容迭代。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：OpenAI News）· <a href='https://openai.com/index/next-generation-game-development'>查看原文 ↗</a></p><p style='margin:0'>OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[OpenAI News] Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak</title>
+      <link>https://openai.com/index/introducing-gpt-6-2-cyber</link>
+      <guid isPermaLink="false">f59111d7c1bcc78d</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：OpenAI 推出最新专用网络安全模型，将 AI 能力延伸至漏洞研究等高敏感安全领域。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：发布 GPT-6.2 Cyber，聚焦漏洞研究与二进制逆向工程，并通过 Daybreak Red 提供早期访问。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合安全研究者用于漏洞分析与二进制逆向；有意者可关注 Daybreak Red 申请早期体验。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：OpenAI News）· <a href='https://openai.com/index/introducing-gpt-6-2-cyber'>查看原文 ↗</a></p><p style='margin:0'>Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Anthropic News] Updating Claude’s constitution</title>
+      <link>https://www.anthropic.com/news/updating-claudes-constitution</link>
+      <guid isPermaLink="false">3b9cdc4effb54f25</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：宪法是约束 Claude 训练中性格与行为的准则文件，其更新直接影响模型行为导向，值得关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：Anthropic 更新了 Claude 的宪法，该文件描述了训练 Claude 时期望达成的性格与行为目标。</p>
+<p style='margin:4px 0'><strong>用途</strong>：供研究者与用户了解 Claude 的行为原则及 Anthropic 对齐方法的最新演进方向。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Anthropic News）· <a href='https://www.anthropic.com/news/updating-claudes-constitution'>查看原文 ↗</a></p><p style='margin:0'>We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Anthropic News] Introducing Claude Opus 5.6 and Claude Sonnet 5.6</title>
+      <link>https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</link>
+      <guid isPermaLink="false">d3d51ecc256e906e</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Anthropic 发布两大旗舰模型新版，进一步强化其在编程、分析与视觉工作上的模型能力。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：推出 Claude Opus 5.6 与 Sonnet 5.6，双模型均在智能水平上实现升级。</p>
+<p style='margin:4px 0'><strong>用途</strong>：Opus 5.6 适合复杂编程、知识工作与交互式工件；Sonnet 5.6 适合日常报告、审查与修 bug。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Anthropic News）· <a href='https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6'>查看原文 ↗</a></p><p style='margin:0'>More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.</p></div>]]></description>
     </item>
     <item>
       <title>[Google AI Blog] Google’s 2026 year in review: Research breakthroughs for the agentic era</title>
@@ -438,6 +483,26 @@ Animating a 3D asset should change how it moves, not what it is. Yet recent feed
 Robot manipulation requires precise motion and the ability to revise a plan when the scene changes or a motion fails. Vision-language-action (VLA) and world-action models (WAMs) learn short-horizon actions. Robot-use agents extend pretrained vision-language models (VLMs) to multi-turn control, often delegating perception and grasping to external modules or producing step-level actions with limited access to calibrated 3D geometry. We present Native-RUA, an open-weight VLM post-trained to write executable Python subgoals from RGB views and robot state. The VLM localizes targets in 2D, and calibrated camera geometry lifts those points to 3D anchors for object-relative motion. Guarded execution returns fresh observations and structured receipts at subgoal completion or motion anomalies. State</p></div>]]></description>
     </item>
     <item>
+      <title>[HF Daily Papers] Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves (↑1)</title>
+      <link>https://huggingface.co/papers/2612.29654</link>
+      <guid isPermaLink="false">19e610dfcea32ee7</guid>
+      <pubDate>Wed, 16 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：以 Lean 4 零依赖模块（2,032 条机器验证定理）形式化确立符号计算与密码学相关算法的复杂度改进，结论可信可复现。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：结合不变量门控多模型发现与裸核 Lean 验证，证明六项结果，如 3×3 结式无除法电路降至 12 次通用乘法（原 15/65）。</p>
+<p style='margin:4px 0'><strong>用途</strong>：涉及零知识见证表优化（219 列，较 817 降 3.73 倍）、子集和算法等，适合密码工程与形式化验证研究者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.29654'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.29654 · upvotes=1
+Using invariant-gated multi-model discovery paired with bare-kernel Lean 4.37.0 verification (11 standalone zero-import modules, 2,032 machine-checked theorems), we establish six results across symbolic computation, subset-sum algorithms, elliptic-curve summation ideals, integer straight-line programs, and combinatorics on words: (1) Division-free resultant circuits over arbitrary commutative rings computing the monic cubic resultant Res_{3,3} in 12 generic multiplications (down from 15 via Bezoutian expansion and 65 via Sylvester determinants, with an F_2-optimal 5-product bilinear stage), Res_{3,2} in 6, Res_{4,3} in 15, the symmetric 4 times 4 determinant in 22, and non-native elliptic-curve zero-knowledge witness tables in 219 columns (3.73times down from 817). (2) A depth-3 eight-arm </p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets (↑2)</title>
+      <link>https://huggingface.co/papers/2612.29781</link>
+      <guid isPermaLink="false">f6ac927c08978a1d</guid>
+      <pubDate>Wed, 16 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：实证挑战“长上下文=强推理”——编辑召回在51万token内持平（98.11% vs 98.34%），长会话反因Frame Lock停滞。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：审计809个会话与44份记录，发现自动压缩将死坐标与未证“不可能”结论复制进重启，提出Amnesic Orchestration方法。</p>
+<p style='margin:4px 0'><strong>用途</strong>：面向自主数学发现/研究系统开发者，指导以小token预算编排多模型代理，规避上下文污染与浪费。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.29781'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.29781 · upvotes=2
+Current autonomous research systems follow two designs: single-model extended thinking that runs one continuous reasoning trace for hours per problem, or context-engineered multi-agent loops that pass growing narrative summaries across turns. We audit 809 long-context sessions (74,175 planner steps, 123,786 tool calls) and 44 cross-platform transcripts (82.14 MB). Exact file-edit recall stays flat through 510k active prompt tokens (98.11% above 500k versus 98.34% at 100k to 200k, r = +0.0081). Long sessions stall from Frame Lock. Past 200k transcript characters, one untested reduction stop cuts subsequent tool calls by 32.4%, and auto-compaction copies dead coordinate choices and unproved impossibility claims into every restart. We present Amnesic Orchestration, an operating method impleme</p></div>]]></description>
+    </item>
+    <item>
       <title>[Anthropic News] Advancing the Model Hardware Standard with Arm</title>
       <link>https://www.anthropic.com/news/model-hardware-standard-arm</link>
       <guid isPermaLink="false">7393a4b486c4823e</guid>
@@ -512,73 +577,6 @@ Generating camera-controllable 360° video from a few perspective images enables
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：向递归自我改进（RSI）迈进的标志性发布：让模型掌握为自身训练服务的内核开发与框架设计能力。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：发布V4.1-Flash-1214，自建两内部基准：RSI-Infra-Bench考分布式/RL基础设施等，Ascend-Kernel-Bench考昇腾950DT内核编写。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合关注AI自训练闭环、RL基础设施与昇腾算力适配的研发团队及研究者，评估模型自训练任务表现。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：DeepSeek）· <a href='https://x.com/deepseek_ai/status/2132452704144458070'>查看原文 ↗</a></p><p style='margin:0'>🔬 Building towards recursive self-improvement V4.1-Flash-1214 strengthens key capabilities needed for its own training, including kernel development and framework design. To measure these capabilities, we built two internal benchmarks: 🔹 Internal-RSI-Infra-Bench covers distributed parallelism &amp; communication, RL infrastructure, agent harness development, fault-tolerant storage, and failure diagnosis &amp; performance troubleshooting in large-scale clusters. 🔹 Internal-Ascend-Kernel-Bench specifically evaluates the ability to write complex kernels for Ascend 950DT accelerators. Here&#x27;s how V4.1-Flash-1214 performs on these self-training tasks. 4/5 💬 70 🔄 317 ❤️ 4165 👀 666006 📊 533 ⚡ Powered by xgo.ing</p></div>]]></description>
-    </item>
-    <item>
-      <title>[DeepSeek] ✨ Vibe coding, leveled up From a simple idea to a complete project, V4.1-Flash-1214 takes another s...</title>
-      <link>https://x.com/deepseek_ai/status/2132452701372125495</link>
-      <guid isPermaLink="false">e23cd4f3eff9d1db</guid>
-      <pubDate>Mon, 14 Dec 2026 12:28:37 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：DeepSeek 更新 V4.1-Flash-1214，展示 vibe coding 能力再进阶，模型可从想法直达完整项目。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：仅需极简提示词加少量参考，即可从视频重建复杂动态 3D 场景。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合创意原型与快速开发的 vibe coding 用户，及关注视频转 3D 的开发者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：DeepSeek）· <a href='https://x.com/deepseek_ai/status/2132452701372125495'>查看原文 ↗</a></p><p style='margin:0'>✨ Vibe coding, leveled up From a simple idea to a complete project, V4.1-Flash-1214 takes another step forward. With minimal prompting and just a few references, it can now recreate complex, dynamic scenes from videos in 3D. 3/5 Your browser does not support the video tag. 🔗 View on Twitter Your browser does not support the video tag. 🔗 View on Twitter 💬 62 🔄 93 ❤️ 2756 👀 427978 📊 306 ⚡ Powered by xgo.ing</p></div>]]></description>
-    </item>
-    <item>
-      <title>[DeepSeek] 🖥️ Computer Use Agent: Let DeepSeek take the wheel V4.1-Flash-1214 brings major improvements to lo...</title>
-      <link>https://x.com/deepseek_ai/status/2132452697710457175</link>
-      <guid isPermaLink="false">12831ee757d2b872</guid>
-      <pubDate>Mon, 14 Dec 2026 12:28:36 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：DeepSeek 切入 Computer Use 赛道，模型能直接操控电脑完成长程任务，是迈向自主 Agent 的关键一步。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：V4.1-Flash-1214 显著增强长程电脑使用能力，配合合适的 Agent 框架与授权，可读取屏幕、后台操作电脑并完成复杂任务。</p>
-<p style='margin:4px 0'><strong>用途</strong>：官方已发布接入指南；适合需要桌面任务自动化、构建 Agent 应用的开发者与效率型用户关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：DeepSeek）· <a href='https://x.com/deepseek_ai/status/2132452697710457175'>查看原文 ↗</a></p><p style='margin:0'>🖥️ Computer Use Agent: Let DeepSeek take the wheel V4.1-Flash-1214 brings major improvements to long-horizon computer use. With the right agent framework, permissions and clear instructions, it can read your screen, operate your computer in the background and complete complex tasks for you. 📖 Setup guide api-docs.deepseek.com/guides/compute… Lh 2/5 Your browser does not support the video tag. 🔗 View on Twitter Your browser does not support the video tag. 🔗 View on Twitter 💬 92 🔄 170 ❤️ 4040 👀 587027 📊 507 ⚡ Powered by xgo.ing</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] GenMap: Scaling Feed-Forward 3D Reconstruction with Video Generative Priors (↑1)</title>
-      <link>https://huggingface.co/papers/2612.22925</link>
-      <guid isPermaLink="false">f3562efa57b2ccc2</guid>
-      <pubDate>Sun, 13 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：证明视频扩散模型比DINO类图像编码器更适合作为前馈3D重建基础，且容量越大几何精度增益越显著。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出GenMap，结合预训练视频扩散Transformer与直接几何解码，单次前向从稀疏无位姿图像联合预测几何、相机位姿、内参与真实尺度。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用于多视角3D重建与相机标定场景，关注可扩展自监督与几何预测的研究者值得留意。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.22925'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.22925 · upvotes=1
-Most multi-view feed-forward 3D reconstruction models build on image encoders pretrained through self-distillation (e.g., DINO). We show that video diffusion models offer a stronger foundation for scaling 3D reconstruction, delivering greater gains in geometric accuracy as pretrained model capacity increases. Video generation provides scalable self-supervision for learning relationships across observations, but transferring these priors to multi-view geometric prediction requires an effective architecture. We introduce GenMap, a feed-forward model that combines pretrained video diffusion transformers with direct geometric decoding to jointly predict scene geometry, camera poses, intrinsics, and metric scale from sparse, unposed images in a single forward pass. Using the same training data,</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] vHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture (↑1)</title>
-      <link>https://huggingface.co/papers/2612.20556</link>
-      <guid isPermaLink="false">26e8e293f733b863</guid>
-      <pubDate>Sat, 12 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Agent harness 缺陷会静默破坏 LLM 推理与本地执行，其定义的“异步安全”是新正确性属性，Pi 与 DeepSeek Harness 均曾因此反复修 bug。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出 vHarness，借鉴微内核思想，将小而稳定的 harness 核心与庞大易变的生态（UI、插件）分离并对核心做形式化验证。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合构建或维护 Agent harness 的开发者，防范工具结果错配、取消后工具未撤销等异步 bug 导致的 token 浪费与误操作。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.20556'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.20556 · upvotes=1
-Agent harnesses control what large language models (LLMs) see and what they can do on a user&#x27;s machine. Bugs in a harness can silently corrupt agent reasoning and local execution. E.g., mis-paired tool results can cause repeated work that burns tokens without progress, while unrevoked tool calls can modify files after user cancellation. Preventing these failures requires async safety, a new correctness property we define for agent harnesses. However, achieving async safety is as error-prone as concurrent programming: events can mutate shared control state while a handler waits on I/O. Existing harnesses such as Pi and DeepSeek Harness have repeatedly fixed bugs that violate async safety. We observe that while harness ecosystems (e.g., UIs and plugins) are massive and evolve rapidly, the st</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] CAESR-Bench: Benchmarking Coding Agents for Executable Scene Replication (↑0)</title>
-      <link>https://huggingface.co/papers/2612.19738</link>
-      <guid isPermaLink="false">75260112f49f1678</guid>
-      <pubDate>Fri, 11 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：首次系统量化编码智能体构建“可执行场景复刻”的能力，兼顾视觉保真与交互可靠性评估空白。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出CAESR-Bench基准，独立评估重建、仿真、控制、诊断四大能力，设12个任务族共60个任务。</p>
-<p style='margin:4px 0'><strong>用途</strong>：用于评测编码智能体的场景复刻短板，智能体及具身仿真方向研究者与开发者最值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.19738'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.19738 · upvotes=0
-Executable digital scene replicas for a target scene provide scalable environments for data generation, model training, and interactive experimentation. Coding agents offer a promising route to building these scene replicas by combining visual observation, code generation, and tool use. A useful scene replica requires not only 3D/4D visual fidelity, but also faithful responses to new inputs and reliable support for planning and control. This motivates our question: How far are Coding Agents from building faithful, Executable Scene Replicas (CAESR) of target scenes? We introduce \benchmark{} (pronounced as ``Caesar Bench&#x27;&#x27;), which independently assesses four complementary capabilities: Reconstruction, Simulation, Control, and Diagnosis, through twelve task families and sixty tasks across fi</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Can Video Generation Models Really Learn to Reason? (↑4)</title>
-      <link>https://huggingface.co/papers/2612.19990</link>
-      <guid isPermaLink="false">e49897f7dfaa3f00</guid>
-      <pubDate>Fri, 11 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：质疑“视频生成模型经后训练即可习得推理”的流行结论，揭示其可能只是拟合熟悉的任务模式。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：构建 VideoGym 基准，设七个泛化层级并逐帧验证，测试基座与后训练模型的推理泛化表现。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合研究视频模型推理与泛化的学者，用于区分真实推理能力与任务模式记忆。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.19990'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.19990 · upvotes=4
-Recent studies suggest that pretrained video generation models already have visual reasoning potential, and apply post-training to develop generalizable reasoning. Yet a core question remains: can video generation models really learn to reason through post-training, or do they merely fit familiar task patterns? To answer this, we build VideoGym to train and evaluate models across seven generalization levels. It verifies the full video frame by frame, measuring generalization from trained tasks to combined rules, new tasks in the same categories, and another benchmark. Across these levels, tested base models can hardly complete our reasoning tasks, scoring near zero; post-trained models improve only within familiar task patterns and drop near zero on unseen tasks and on combined rules, even</p></div>]]></description>
-    </item>
-    <item>
-      <title>[xAI] SpaceX Super Intelligence is a Leader in the latest IDC MarketScape for Agentic Coding and Software ...</title>
-      <link>https://x.com/SpaceXSI/status/2131119334655238649</link>
-      <guid isPermaLink="false">443cd2595811eeb1</guid>
-      <pubDate>Thu, 10 Dec 2026 20:10:18 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：xAI 旗下 Grok Build 在 IDC MarketScape 智能体编程与软件工程技术评测中获评领导者，标志其进入该领域第一梯队。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：构建 Grok Build 一体化智能体软件开发平台，覆盖从编辑器到云端智能体的完整开发流程。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合开发者用智能体方式完成软件编码与工程任务；评测详情可查阅 grok.com 上的 IDC 摘录。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：xAI）· <a href='https://x.com/SpaceXSI/status/2131119334655238649'>查看原文 ↗</a></p><p style='margin:0'>SpaceX Super Intelligence is a Leader in the latest IDC MarketScape for Agentic Coding and Software Engineering Technologies. We believe it reflects what we’re building with Grok Build: one platform for agentic software development, from the editor to cloud agents. Access our excerpt to learn more: grok.com/resources/idc-… 💬 183 🔄 267 ❤️ 2604 👀 14844248 📊 426 ⚡ Powered by xgo.ing</p></div>]]></description>
     </item>
   </channel>
 </rss>

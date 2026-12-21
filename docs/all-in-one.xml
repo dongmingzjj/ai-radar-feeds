@@ -5,8 +5,44 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml</link>
     <description>精选 AI 一手信源与趋势仓库订阅源（Trendshift / GitHub Trending / HF Daily Papers / 模型与工程博客），每条保留原文并附 GLM-5.3-Flash 结构化中文导读。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 21 Dec 2026 18:19:19 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 21:19:34 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Trendshift Daily] debpalash/VoiceStudio</title>
+      <link>https://github.com/debpalash/VoiceStudio</link>
+      <guid isPermaLink="false">214a50a1122a87ff</guid>
+      <pubDate>Mon, 21 Dec 2026 21:17:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该项目登上 Trendshift 趋势榜，显示近期 GitHub 社区关注度上升；从名称看与语音/音频方向相关。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文仅捕获到 HTML 片段，未能获取该项目的具体功能描述与技术方案细节。</p>
+<p style='margin:4px 0'><strong>用途</strong>：对语音开发或趋势开源项目感兴趣者可访问仓库链接，以 README 和源码为准了解详情。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/debpalash/VoiceStudio'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Simon Willison] Datasette Files (Datasette Advent Day 21)</title>
+      <link>https://simonwillison.net/2026/Dec/21/datasette-files/</link>
+      <guid isPermaLink="false">2c7e4ac0935d0071</guid>
+      <pubDate>Mon, 21 Dec 2026 20:27:51 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为 Datasette 补齐文件存储与管理能力，让该数据浏览工具可直接处理文件附件。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：推出 datasette-files 插件，支持 BLOB 表、文件系统、S3 等对象存储三种方式；文件可挂到已有行，或按上传批次自动建表。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合需为数据行附加文件或批量导入文件的场景；可在 Datasette Lite 浏览器中直接试用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/21/datasette-files/'>查看原文 ↗</a></p><p style='margin:0'>Datasette Files (Datasette Advent Day 21) datasette-files is a plugin that adds file storage and management to Datasette. File content is stored in a BLOB table, on the filesystem, or in object storage using plugins like datasette-files-s3 . Files can be attached to existing rows, or you can populate a table automatically with a row for every file in an uploaded batch. You can preview it in your browser using Datasette Lite. Tags: youtube , datasette , datasette-lite</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Detect suspicious use of valid credentials from proxy logs</title>
+      <link>https://github.com/ultran1te/oddleaf</link>
+      <guid isPermaLink="false">3a638bcafc089876</guid>
+      <pubDate>Mon, 21 Dec 2026 19:10:09 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：针对“合法凭据被滥用”这一传统登录失败告警难以覆盖的盲区，值得关注的安全检测思路。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：开源工具 oddleaf，通过分析代理日志检测有效凭据被可疑使用的异常行为。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合已有代理日志的企业安全监控场景，供 SOC 与安全运维人员排查账户失陷风险。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/ultran1te/oddleaf'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[xAI] Safe superintelligence takes rigorous engineering and standards that hold up across models and the s...</title>
+      <link>https://x.com/SpaceXSI/status/2135090250452173173</link>
+      <guid isPermaLink="false">4a93f132a73e5a88</guid>
+      <pubDate>Mon, 21 Dec 2026 19:09:18 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：前沿AI安全治理联盟扩容，纳入具备全栈系统建设能力的头部厂商，推动跨模型、跨系统的安全标准。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：宣布加入Frontier Model Forum（与NVIDIA同期入会），以尽早识别风险、强化全行业安全防护。</p>
+<p style='margin:4px 0'><strong>用途</strong>：跟踪AI安全标准、前沿模型治理与行业协作的研究者及从业者，可关注FMF后续公告。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：xAI）· <a href='https://x.com/SpaceXSI/status/2135090250452173173'>查看原文 ↗</a></p><p style='margin:0'>Safe superintelligence takes rigorous engineering and standards that hold up across models and the systems that run them. We’ve joined the Frontier Model Forum to help identify risks early and strengthen safeguards across the industry. Frontier Model Forum @fmf_org We&#x27;re pleased to welcome @nvidia and @SpaceXSI to the FMF. Their experience developing highly capable models with a full-stack view of how AI systems are built will strengthen our work on frontier safety. Read more here: frontiermodelforum.org/updates/announ… 🔗 View Quoted Tweet 💬 33 🔄 108 ❤️ 1026 👀 49446 📊 102 ⚡ Powered by xgo.ing</p></div>]]></description>
+    </item>
     <item>
       <title>[GH Trending Daily] scenario-labs/skills (Python · 102 stars today)</title>
       <link>https://github.com/scenario-labs/skills</link>
@@ -51,6 +87,15 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：自动化平台 n8n 团队推出开源桌面应用 Werk，为运行 AI 编码代理提供专门工具，值得关注。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：发布开源桌面端应用，核心功能是运行编码代理，代码已在 GitHub 开放。</p>
 <p style='margin:4px 0'><strong>用途</strong>：需要在桌面环境中运行、管理 AI 编码代理的开发者，可从 GitHub 获取使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/n8n-io/werk'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Google AI Blog] 70 of our most helpful tips and prompts of 2026</title>
+      <link>https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/</link>
+      <guid isPermaLink="false">4fc92d9856dcd95f</guid>
+      <pubDate>Mon, 21 Dec 2026 16:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Google 官方年度精选，集中汇总实用 AI 技巧，降低普通用户上手门槛。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：整理 2026 年 70 条最实用的提示词与技巧，覆盖 Gemini、Gemini Notebook、Search AI Mode、Google Photos 等产品。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合希望提升 AI 使用效率的用户按场景查阅、直接套用提示词。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Google AI Blog）· <a href='https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/'>查看原文 ↗</a></p><p style='margin:0'>Here are 70 of Google&#x27;s most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.</p></div>]]></description>
     </item>
     <item>
       <title>[OpenAI News] Introducing OpenAI Voyager</title>
@@ -260,6 +305,15 @@
 <p style='margin:4px 0'><strong>用途</strong>：适合想坚持每日规律读经、查经的基督徒使用，可通过链接直接体验。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://befaithfultoday.com/bible-study-planner'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
     <item>
+      <title>[HN Show] Show HN: I built an HTML tool that decodes HN comment history</title>
+      <link>https://abixb.github.io/hindsight/</link>
+      <guid isPermaLink="false">f42d862d44be8f5f</guid>
+      <pubDate>Mon, 21 Dec 2026 00:43:56 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为解析 HN 评论历史提供轻量方案，无需复杂环境即可查看站内讨论存档。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：作者基于纯 HTML 构建工具 Hindsight，可解码 Hacker News 的评论历史。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合想回顾、检索 HN 评论记录的用户，打开网页即可使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://abixb.github.io/hindsight/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
       <title>[Trendshift Daily] waychefprize/lossless-scaling</title>
       <link>https://github.com/waychefprize/lossless-scaling</link>
       <guid isPermaLink="false">8f3ca8ff3ee7d27c</guid>
@@ -267,6 +321,33 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：登上 Trendshift 热榜的开源仓库，主题指向“无损缩放”，热度信号值得关注。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：原文抓取内容为空（仅残留页面样式代码），具体技术方案无法确认。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合关注无损缩放/画质增强方向者，自行访问仓库获取实际功能详情。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/waychefprize/lossless-scaling'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[OpenAI News] Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak</title>
+      <link>https://openai.com/index/introducing-gpt-6-2-cyber</link>
+      <guid isPermaLink="false">f59111d7c1bcc78d</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：OpenAI 推出最新专用网络安全模型，将 AI 能力延伸至漏洞研究等高敏感安全领域。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：发布 GPT-6.2 Cyber，聚焦漏洞研究与二进制逆向工程，并通过 Daybreak Red 提供早期访问。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合安全研究者用于漏洞分析与二进制逆向；有意者可关注 Daybreak Red 申请早期体验。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：OpenAI News）· <a href='https://openai.com/index/introducing-gpt-6-2-cyber'>查看原文 ↗</a></p><p style='margin:0'>Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Anthropic News] Updating Claude’s constitution</title>
+      <link>https://www.anthropic.com/news/updating-claudes-constitution</link>
+      <guid isPermaLink="false">3b9cdc4effb54f25</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：宪法是约束 Claude 训练中性格与行为的准则文件，其更新直接影响模型行为导向，值得关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：Anthropic 更新了 Claude 的宪法，该文件描述了训练 Claude 时期望达成的性格与行为目标。</p>
+<p style='margin:4px 0'><strong>用途</strong>：供研究者与用户了解 Claude 的行为原则及 Anthropic 对齐方法的最新演进方向。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Anthropic News）· <a href='https://www.anthropic.com/news/updating-claudes-constitution'>查看原文 ↗</a></p><p style='margin:0'>We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Anthropic News] Introducing Claude Opus 5.6 and Claude Sonnet 5.6</title>
+      <link>https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</link>
+      <guid isPermaLink="false">d3d51ecc256e906e</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Anthropic 发布两大旗舰模型新版，进一步强化其在编程、分析与视觉工作上的模型能力。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：推出 Claude Opus 5.6 与 Sonnet 5.6，双模型均在智能水平上实现升级。</p>
+<p style='margin:4px 0'><strong>用途</strong>：Opus 5.6 适合复杂编程、知识工作与交互式工件；Sonnet 5.6 适合日常报告、审查与修 bug。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Anthropic News）· <a href='https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6'>查看原文 ↗</a></p><p style='margin:0'>More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.</p></div>]]></description>
     </item>
     <item>
       <title>[TLDR AI] Gemini Helium ⚡, Muse Glimmer 1.5 💻, GPT-Live-1.2 🎥</title>
@@ -665,6 +746,15 @@
 <p style='margin:4px 0'><strong>用途</strong>：关注欧盟数字监管、搜索数据政策与隐私保护的研究者及政策制定者值得参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Google Research）· <a href='https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/'>查看原文 ↗</a></p><p style='margin:0'>Machine Intelligence</p></div>]]></description>
     </item>
     <item>
+      <title>[HN Show] Show HN: Assert – A new way to review software</title>
+      <link>https://news.ycombinator.com/item?id=50957838</link>
+      <guid isPermaLink="false">1ef4ae82f3b3944e</guid>
+      <pubDate>Fri, 18 Dec 2026 21:51:21 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：聚焦“软件评审的新方式”，为现有代码评审流程提供新思路，值得关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：作者发布 Assert 项目，探索不同于以往的软件评审方法，并在 HN 征集反馈。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合希望改进代码评审方式的开发者与技术团队；详情见原文链接。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://news.ycombinator.com/item?id=50957838'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
       <title>[HN Show] Show HN: Rumio Assets, the physics layer for SIM-ready objects</title>
       <link>https://tryrumio.com/assets</link>
       <guid isPermaLink="false">117d97bc3348b7cf</guid>
@@ -843,106 +933,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：让 Molmo 3 的视觉定位与分割能力接入 vLLM 高性能推理引擎，降低部署门槛。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：为 vLLM 适配 Molmo 3，新增图像分割与免文本指向两项视觉能力支持。</p>
 <p style='margin:4px 0'><strong>用途</strong>：需要目标指点、区域分割等视觉定位任务的开发者，可在 vLLM 中直接部署调用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Hugging Face Blog）· <a href='https://huggingface.co/blog/allenai/molmo3-vllm'>查看原文 ↗</a></p><p style='margin:0'>Adding segmentation and text-free pointing to vLLM for Molmo 3</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents (↑2)</title>
-      <link>https://huggingface.co/papers/2612.30215</link>
-      <guid isPermaLink="false">93714f69973dc194</guid>
-      <pubDate>Thu, 17 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将具身导航定位为通用智能体的子任务，突破专用VLN系统固定交互循环、难泛化的局限。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出WorldWalker，扩展通用编码智能体构建WWH导航框架，针对长时程探索迷路、误认相似目标等问题。</p>
-<p style='margin:4px 0'><strong>用途</strong>：面向需要导航能力的通用智能体开发，关注具身AI与通用智能体结合的研究者值得参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.30215'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.30215 · upvotes=2
-Recent advances in embodied AI demonstrate the navigation capabilities of vision-language models (VLMs). However, many specialized vision-and-language navigation (VLN) systems use fixed, task-specific interaction loops, limiting their ability to adapt to complex, long-horizon navigation and to general-purpose tasks beyond navigation. Even with a harness designed to help them complete navigation tasks, frontier VLMs still exhibit failures such as losing their bearings during extended exploration or stopping prematurely after mistaking a visually similar candidate for the intended target. We introduce WorldWalker, an approach for equipping general-purpose agents with embodied navigation capabilities. We build WorldWalker-Harness (WWH) by extending a general coding agent with navigation capab</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Drift-WAM: Tailoring Video and Action Objectives for One-Step World-Action Models (↑1)</title>
-      <link>https://huggingface.co/papers/2612.29867</link>
-      <guid isPermaLink="false">4eb5382c700c7fde</guid>
-      <pubDate>Thu, 17 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：解决单步动作采样使 RoboTwin 2.0 成功率从 93.1% 降至 68.9% 的问题，且无需预训练多步教师。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：视频分支提出未来视频对齐（FVA），将单遍特征对齐真实未来；动作分支对各动作分量分别施加漂移损失。</p>
-<p style='margin:4px 0'><strong>用途</strong>：面向需低延迟的机器人操控与世界-动作模型训练，关注具身智能推理加速的研究者值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.29867'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.29867 · upvotes=1
-We introduce Drift-WAM, a method for training one-step world-action models (WAMs) without a pretrained multi-step teacher. Recent efficient WAMs compute video features in a single pass, but iterative action sampling still dominates latency, and sampling actions in one step lowers the success rate on RoboTwin 2.0 from 93.1% to 68.9%. We address this drop by tailoring each branch&#x27;s objective to its role in one-step control. For the video branch, we find that action prediction depends on how much of the future its single-pass features capture rather than on the quality of the generated video, and propose Future Video Alignment (FVA), which aligns these features with those computed from the ground-truth future. For the action branch, a drifting loss applied separately to each action component </p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] PITA: Unified Multimodal Flow Modeling in Raw Pixel Space (↑10)</title>
-      <link>https://huggingface.co/papers/2612.30448</link>
-      <guid isPermaLink="false">26f62de4e3195285</guid>
-      <pubDate>Thu, 17 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：摆脱外部视觉编解码器与冻结潜空间限制，让单一Transformer直接在原始像素上统一建模图像与文本流。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出PITA，通过双向双教师对齐将几何与语义先验注入中间层，配合稳定单次像素-文本流建模及置信度门控并行文本解码。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合需要降低部署开销、保留空间结构与语义的多模态生成研究者和统一流模型实践者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.30448'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.30448 · upvotes=10
-Unified continuous multimodal flows model images and text inside a single flow-matching Transformer, yet existing methods still operate in frozen latent spaces through external visual codecs. This design imposes a single-encoder trade-off between spatial structure and semantics, adds deployment overhead, and relies on lossy fixed-resolution representations. In this work, we propose PITA, a unified continuous multimodal flow operating directly on raw pixels without external visual encoders or decoders at inference. During training, PITA internalizes complementary geometric and semantic priors into a middle Transformer layer through bidirectional dual-teacher alignment, paired with stabilized single-pass pixel-text flow modeling and confidence-gated parallel text decoding. Controlled compari</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Learning Spatial-Pyramid Visual Representations for Autoregressive Image Generation (↑0)</title>
-      <link>https://huggingface.co/papers/2612.30465</link>
-      <guid isPermaLink="false">ebcc38816bac088b</guid>
-      <pubDate>Thu, 17 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：自回归图像生成中，token在多空间粒度上的组织方式长期未被探索，此工作填补了该空白。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出空间金字塔式1D视觉表示，在单一1D序列内组织多粒度的全局token与区域token。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用于自回归图像生成研究，关注视觉tokenizer与上下文建模的设计者值得参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.30465'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.30465 · upvotes=0
-Autoregressive image generation relies on two coupled components: visual token representation and token distribution modeling. Many existing tokenizers preserve spatial correspondence through single-scale grids or aggregate global information with flat sequences, leaving the organization of tokens across spatial granularities largely unexplored. Although end-to-end training aligns representation learning with generation objectives, it does not by itself determine how hierarchical visual information should be organized for conditional prediction. We introduce a spatial-pyramid 1D visual representation that organizes global tokens and regional tokens at multiple spatial granularities within a single 1D sequence. The corresponding context model generates global tokens causally and predicts ea</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Cloning Atari Worlds: Learning Games in the Weights (↑3)</title>
-      <link>https://huggingface.co/papers/2612.13841</link>
-      <guid isPermaLink="false">c7b6d1646b8759ff</guid>
-      <pubDate>Thu, 17 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：世界模型可在权重中高保真克隆Atari游戏，有望替代原始模拟器用于训练。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出Claws，从交互数据学习神经游戏模拟器，在26款游戏1.19亿帧上实现99.999%精确状态预测。</p>
-<p style='margin:4px 0'><strong>用途</strong>：在克隆环境中训练的智能体可直接迁移到原游戏，适合强化学习与策略训练研究者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.13841'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.13841 · upvotes=3
-Can a world model clone Atari games inside its weights faithfully enough to replace the original simulator? Such a clone would turn interaction data into a reusable environment for sustained play and policy learning. We introduce Cloning Atari Worlds (Claws), which learns neural game simulators from interaction data. Evaluation with agents unseen during world-model training covers 17,290 complete episodes across 26 Atari games, with episodes lasting up to 20,000 frames. Claws achieves 99.999% exact next-state prediction accuracy across 119 million frames, with 93.4% of complete episodes reproduced without a single incorrect state from the first frame to the last. Agents trained entirely within Claws transfer directly to the original games, matching the performance of agents trained in thos</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] ExecWorld: Sim-Ready World Modeling from Embodied Videos via Task-Execution Feedback (↑1)</title>
-      <link>https://huggingface.co/papers/2612.31059</link>
-      <guid isPermaLink="false">adc758546e4a4706</guid>
-      <pubDate>Thu, 17 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：解决多模态智能体构建可仿真世界时仅靠视觉检查与主观自评、难以验证耦合假设和定位错误源的痛点。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出执行-反馈-精炼迭代闭环，在仿真中运行示范与探测任务，从视觉一致性、物理有效性、任务约束提取结构化量化反馈，指导世界表示及代码的针对性修订。</p>
-<p style='margin:4px 0'><strong>用途</strong>：面向具身智能与机器人仿真研究者，可用于从操作视频生成任务可执行的仿真世界模型。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.31059'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.31059 · upvotes=1
-Multimodal LLM agents offer a promising paradigm for building simulation-ready worlds from embodied manipulation videos via code synthesis. However, existing agents rely primarily on visual checks, ungrounded self-assessments, or coarse execution signals, making it difficult to validate coupled modeling assumptions and pinpoint error sources. We present ExecWorld, an agentic framework that closes the refinement loop through an iterative execute-feedback-refine cycle. By running both demonstrated and probing manipulation tasks in simulation, ExecWorld extracts structured and quantified feedback across visual consistency, physical validity, and task constraints. This multi-level evidence identifies failure causes and guides targeted revisions to both the world representation and its associat</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards? (↑28)</title>
-      <link>https://huggingface.co/papers/2612.31262</link>
-      <guid isPermaLink="false">51952ad74bda246c</guid>
-      <pubDate>Thu, 17 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：首个源自真实开源硬件的 PCB 物理设计基准，弥补现有基准冻结元件坐标或孤立评估二维布线的不足。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：要求智能体对打乱且未布线的板卡从零完成布局与布线，以制造可产、SPICE 电学仿真等四项联合标准严格验收。</p>
-<p style='margin:4px 0'><strong>用途</strong>：用于评测自主智能体的实体硬件合成能力，硬件自动化与 EDA 智能体研究者最值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.31262'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.31262 · upvotes=28
-While autonomous agents increasingly master software code and symbolic reasoning, synthesizing physical hardware remains an uncrossed chasm. Real-world printed circuit boards (PCBs) require agents to jointly navigate discrete spatial placement and continuous topological routing under unforgiving multi-physics constraints; yet prior benchmarks freeze components at human coordinates or evaluate 2D routing in isolation, obscuring how spatial layouts dictate pin escape, dynamic signal return, and 3-D packaging. To bridge this gap, we present PrimePCB, a benchmark derived from real-world open hardware that challenges agents to place and route unrouted, scrambled boards from scratch under strict conjunctive acceptance across four pillars: manufacturing (Builds), dynamic electrical SPICE (Works),</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] WorldMirror 3: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention (↑17)</title>
-      <link>https://huggingface.co/papers/2612.30758</link>
-      <guid isPermaLink="false">b7d35cd0a7f8952e</guid>
-      <pubDate>Thu, 17 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：突破 VGGT 等前馈重建模型在大规模场景下精度与效率下降的瓶颈。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：按几何信息在网络各层的涌现规律分配注意力：浅层用轻量寄存器注意力，中层保留全局注意力建立跨视角对应，深层引入由相机与深度引导的几何感知稀疏注意力。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用于从小场景到数千视角的大规模重建，关注前馈 3D 重建效率与泛化者值得跟进。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.30758'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.30758 · upvotes=17
-Feed-forward reconstruction models such as VGGT perform well on small- and medium-scale scenes but degrade in both accuracy and efficiency on large-scale scenes, largely due to the use of global attention, whose cost grows quadratically with the number of views. We present WorldMirror 3, a feed-forward model that remains accurate, generalizable, and efficient from small to large scenes with thousands of views. Our key insight is to allocate attention according to how geometry emerges across network layers. We use lightweight register attention in early layers where exchanging coarse context suffices, retain global attention in intermediate layers to establish cross-view correspondences, and introduce geometry-aware sparse attention in deeper layers: guided by intermediate camera and depth </p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Accounting for Seed Noise in Language Model Pretraining: From Checkpoint Spread to Proxy Recipe Rankings (↑2)</title>
-      <link>https://huggingface.co/papers/2612.30317</link>
-      <guid isPermaLink="false">abf67e0aa4c0305a</guid>
-      <pubDate>Thu, 17 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：揭示小规模预训练代理实验常被随机种子噪声掩盖真实收益，直接影响大规模模型配方选型的可靠性。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：结合形式化界、四个公开多种子套件与受控交叉网格，建立统一评估框架，证明单次运行的checkpoint差异无法在少种子预算下替代多种子实验。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合用小模型筛选预训练配方/架构的研究者，判断何时必须跑多种子、何时少种子代理排名可支持扩大规模。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.30317'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.30317 · upvotes=2
-Small-scale language model pretraining routinely guides billion-parameter recipe and architecture choices, yet cost-saving shortcuts often obscure random seed noise. Separating genuine gains from seed noise hinges on three sequential questions: whether cross-seed variance can be estimated from one run, which random sources multi-seed runs must vary, and when few-seed proxy rankings support scaling up. Combining formal bounds with four public multi-seed suites and a controlled crossed grid, we link these stages into one evaluation framework. (1) Within-run checkpoint spread cannot certify high cross-task correlation at few-seed budgets, and its error-bar bias flips sign between discrete accuracy and log-perplexity even after linear detrending, requiring direct multi-seed runs. (2) Two-way v</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Weight Averaging Silently Drops Exclusive Knowledge: Retention and Allocation in Language Model Merging (↑2)</title>
-      <link>https://huggingface.co/papers/2612.30467</link>
-      <guid isPermaLink="false">1b00c7544a3a9aff</guid>
-      <pubDate>Thu, 17 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：揭示模型合并中被高分掩盖的“静默独占知识丢失”，权重平均仅保留29-47%分支独占事实。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：构建事实级溯源的MergeWorld基准，结合OLMo-2-1B控制实验与五个1.5B-8B真实合并验证保留不对称性。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合做模型合并、微调集成的研究者与工程师，评估合并后模型是否丢失父模型独有能力。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.30467'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.30467 · upvotes=2
-Does weight averaging of fine-tuned language models genuinely combine each parent&#x27;s specialized knowledge, or does it preserve shared capabilities while quietly erasing branch-exclusive facts? We investigate this retention asymmetry, where flat loss barriers and strong overall scores mask selective forgetting: a merged Llama-3-8B checkpoint beats both parents on aggregate candidate-strip accuracy while losing 33-49% of parent-exclusive items. We introduce MergeWorld, a controlled environment with exact fact-level provenance, paired with controlled OLMo-2-1B interventions and five 1.5B-8B fine-tuned merges. Across controlled and real merges, we uncover pervasive Silent Exclusive-Fact Loss: equal-weight averaging retains only 29-47% of branch-exclusive facts in MergeWorld, a selective drop t</p></div>]]></description>
     </item>
   </channel>
 </rss>

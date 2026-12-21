@@ -5,8 +5,17 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml</link>
     <description>Trendshift 实时趋势/Signal + GitHub Trending + 近 30 天新热 AI 仓库 + HelloGitHub</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 21 Dec 2026 18:19:19 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 21:19:34 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Trendshift Daily] debpalash/VoiceStudio</title>
+      <link>https://github.com/debpalash/VoiceStudio</link>
+      <guid isPermaLink="false">214a50a1122a87ff</guid>
+      <pubDate>Mon, 21 Dec 2026 21:17:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该项目登上 Trendshift 趋势榜，显示近期 GitHub 社区关注度上升；从名称看与语音/音频方向相关。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文仅捕获到 HTML 片段，未能获取该项目的具体功能描述与技术方案细节。</p>
+<p style='margin:4px 0'><strong>用途</strong>：对语音开发或趋势开源项目感兴趣者可访问仓库链接，以 README 和源码为准了解详情。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/debpalash/VoiceStudio'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
     <item>
       <title>[GH Trending Daily] scenario-labs/skills (Python · 102 stars today)</title>
       <link>https://github.com/scenario-labs/skills</link>

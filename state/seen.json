@@ -1,4 +1,15 @@
 {
+  "214a50a1122a87ff": {
+    "guid": "214a50a1122a87ff",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "debpalash/VoiceStudio",
+    "link": "https://github.com/debpalash/VoiceStudio",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1797887878.221232,
+    "ai_summary": "- **意义**：该项目登上 Trendshift 趋势榜，显示近期 GitHub 社区关注度上升；从名称看与语音/音频方向相关。\n- **做了什么**：原文仅捕获到 HTML 片段，未能获取该项目的具体功能描述与技术方案细节。\n- **用途**：对语音开发或趋势开源项目感兴趣者可访问仓库链接，以 README 和源码为准了解详情。"
+  },
   "38892c6b8f6d4833": {
     "guid": "38892c6b8f6d4833",
     "source_id": "gh-trending-daily",
@@ -637,6 +648,17 @@
     "published": 1795591731.0,
     "ai_summary": "- **意义**：证明大模型推理可彻底脱离 Linux/CUDA/OS，在 UEFI Ring-0 裸机上运行，探索极致性能边界。\n- **做了什么**：纯 x86-64 NASM + SM86 SASS 编写自进化 AI OS，单卡 RTX 3090 跑 Qwen4-35B-A3B：150 tok/s、64K 上下文占 22 GB 显存。\n- **用途**：面向系统底层与推理性能研究者；UEFI 直接启动，含 Tiny C + 热重载便于实验扩展。"
   },
+  "4a93f132a73e5a88": {
+    "guid": "4a93f132a73e5a88",
+    "source_id": "xai-x",
+    "source_name": "xAI",
+    "channel": "papers-models",
+    "title": "Safe superintelligence takes rigorous engineering and standards that hold up across models and the s...",
+    "link": "https://x.com/SpaceXSI/status/2135090250452173173",
+    "original_text": "Safe superintelligence takes rigorous engineering and standards that hold up across models and the systems that run them. We’ve joined the Frontier Model Forum to help identify risks early and strengthen safeguards across the industry. Frontier Model Forum @fmf_org We're pleased to welcome @nvidia and @SpaceXSI to the FMF. Their experience developing highly capable models with a full-stack view of how AI systems are built will strengthen our work on frontier safety. Read more here: frontiermodelforum.org/updates/announ… 🔗 View Quoted Tweet 💬 33 🔄 108 ❤️ 1026 👀 49446 📊 102 ⚡ Powered by xgo.ing",
+    "published": 1797880158.0,
+    "ai_summary": "- **意义**：前沿AI安全治理联盟扩容，纳入具备全栈系统建设能力的头部厂商，推动跨模型、跨系统的安全标准。\n- **做了什么**：宣布加入Frontier Model Forum（与NVIDIA同期入会），以尽早识别风险、强化全行业安全防护。\n- **用途**：跟踪AI安全标准、前沿模型治理与行业协作的研究者及从业者，可关注FMF后续公告。"
+  },
   "998b7d74e04c2835": {
     "guid": "998b7d74e04c2835",
     "source_id": "hf-blog",
@@ -658,6 +680,17 @@
     "original_text": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
     "published": 1797872929.0,
     "ai_summary": "- **意义**：展示从自然语言提示到智能体实际控制机器人动作的完整链路，打通仿真与边缘部署两端。\n- **做了什么**：基于 NVIDIA Isaac Sim 仿真环境与 Jetson Orin Nano 边缘硬件，实现对 Microduck 的智能体控制。\n- **用途**：适合机器人开发、具身智能与边缘 AI 从业者参考“提示→动作”的智能体控制实践方案。"
+  },
+  "4fc92d9856dcd95f": {
+    "guid": "4fc92d9856dcd95f",
+    "source_id": "google-ai-blog",
+    "source_name": "Google AI Blog",
+    "channel": "papers-models",
+    "title": "70 of our most helpful tips and prompts of 2026",
+    "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+    "original_text": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+    "published": 1797868800.0,
+    "ai_summary": "- **意义**：Google 官方年度精选，集中汇总实用 AI 技巧，降低普通用户上手门槛。\n- **做了什么**：整理 2026 年 70 条最实用的提示词与技巧，覆盖 Gemini、Gemini Notebook、Search AI Mode、Google Photos 等产品。\n- **用途**：适合希望提升 AI 使用效率的用户按场景查阅、直接套用提示词。"
   },
   "ad37755d489c8e1a": {
     "guid": "ad37755d489c8e1a",
@@ -691,6 +724,39 @@
     "original_text": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
     "published": 1797831840.0,
     "ai_summary": "- **意义**：OpenAI 用自家模型两周打造两款完整游戏，验证 AI 深度参与游戏开发的可行性。\n- **做了什么**：采用 GPT-Ada 在两周内开发两款游戏：与电影人协作改编 CRITTERZ，并从零构建 Bite Size Town。\n- **用途**：游戏开发者与创意团队可参考此流程，用 AI 加速原型制作与内容迭代。"
+  },
+  "f59111d7c1bcc78d": {
+    "guid": "f59111d7c1bcc78d",
+    "source_id": "openai-news",
+    "source_name": "OpenAI News",
+    "channel": "papers-models",
+    "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+    "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
+    "original_text": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+    "published": 1797811200.0,
+    "ai_summary": "- **意义**：OpenAI 推出最新专用网络安全模型，将 AI 能力延伸至漏洞研究等高敏感安全领域。\n- **做了什么**：发布 GPT-6.2 Cyber，聚焦漏洞研究与二进制逆向工程，并通过 Daybreak Red 提供早期访问。\n- **用途**：适合安全研究者用于漏洞分析与二进制逆向；有意者可关注 Daybreak Red 申请早期体验。"
+  },
+  "3b9cdc4effb54f25": {
+    "guid": "3b9cdc4effb54f25",
+    "source_id": "anthropic-news",
+    "source_name": "Anthropic News",
+    "channel": "papers-models",
+    "title": "Updating Claude’s constitution",
+    "link": "https://www.anthropic.com/news/updating-claudes-constitution",
+    "original_text": "We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
+    "published": 1797811200.0,
+    "ai_summary": "- **意义**：宪法是约束 Claude 训练中性格与行为的准则文件，其更新直接影响模型行为导向，值得关注。\n- **做了什么**：Anthropic 更新了 Claude 的宪法，该文件描述了训练 Claude 时期望达成的性格与行为目标。\n- **用途**：供研究者与用户了解 Claude 的行为原则及 Anthropic 对齐方法的最新演进方向。"
+  },
+  "d3d51ecc256e906e": {
+    "guid": "d3d51ecc256e906e",
+    "source_id": "anthropic-news",
+    "source_name": "Anthropic News",
+    "channel": "papers-models",
+    "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+    "link": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "original_text": "More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.",
+    "published": 1797811200.0,
+    "ai_summary": "- **意义**：Anthropic 发布两大旗舰模型新版，进一步强化其在编程、分析与视觉工作上的模型能力。\n- **做了什么**：推出 Claude Opus 5.6 与 Sonnet 5.6，双模型均在智能水平上实现升级。\n- **用途**：Opus 5.6 适合复杂编程、知识工作与交互式工件；Sonnet 5.6 适合日常报告、审查与修 bug。"
   },
   "a899645a1a4176d6": {
     "guid": "a899645a1a4176d6",
@@ -1132,6 +1198,28 @@
     "published": 1797447600.0,
     "ai_summary": "- **意义**：以开源权重 VLM 直接生成可执行 Python 子目标，弥补 VLA/世界模型短视距动作及依赖外部感知模块的局限。\n- **做了什么**：后训练 VLM 从 RGB 视图与机器人状态写 Python 子目标，2D 定位经标定相机几何升为 3D 锚点，守护式执行并回传结构化回执。\n- **用途**：面向需在场景变化或动作失败时重规划的多轮机器人操控研究与开发者，开源权重可直接后训练使用。"
   },
+  "19e610dfcea32ee7": {
+    "guid": "19e610dfcea32ee7",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves (↑1)",
+    "link": "https://huggingface.co/papers/2612.29654",
+    "original_text": "arXiv:2612.29654 · upvotes=1\nUsing invariant-gated multi-model discovery paired with bare-kernel Lean 4.37.0 verification (11 standalone zero-import modules, 2,032 machine-checked theorems), we establish six results across symbolic computation, subset-sum algorithms, elliptic-curve summation ideals, integer straight-line programs, and combinatorics on words: (1) Division-free resultant circuits over arbitrary commutative rings computing the monic cubic resultant Res_{3,3} in 12 generic multiplications (down from 15 via Bezoutian expansion and 65 via Sylvester determinants, with an F_2-optimal 5-product bilinear stage), Res_{3,2} in 6, Res_{4,3} in 15, the symmetric 4 times 4 determinant in 22, and non-native elliptic-curve zero-knowledge witness tables in 219 columns (3.73times down from 817). (2) A depth-3 eight-arm ",
+    "published": 1797447600.0,
+    "ai_summary": "- **意义**：以 Lean 4 零依赖模块（2,032 条机器验证定理）形式化确立符号计算与密码学相关算法的复杂度改进，结论可信可复现。\n- **做了什么**：结合不变量门控多模型发现与裸核 Lean 验证，证明六项结果，如 3×3 结式无除法电路降至 12 次通用乘法（原 15/65）。\n- **用途**：涉及零知识见证表优化（219 列，较 817 降 3.73 倍）、子集和算法等，适合密码工程与形式化验证研究者关注。"
+  },
+  "f6ac927c08978a1d": {
+    "guid": "f6ac927c08978a1d",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets (↑2)",
+    "link": "https://huggingface.co/papers/2612.29781",
+    "original_text": "arXiv:2612.29781 · upvotes=2\nCurrent autonomous research systems follow two designs: single-model extended thinking that runs one continuous reasoning trace for hours per problem, or context-engineered multi-agent loops that pass growing narrative summaries across turns. We audit 809 long-context sessions (74,175 planner steps, 123,786 tool calls) and 44 cross-platform transcripts (82.14 MB). Exact file-edit recall stays flat through 510k active prompt tokens (98.11% above 500k versus 98.34% at 100k to 200k, r = +0.0081). Long sessions stall from Frame Lock. Past 200k transcript characters, one untested reduction stop cuts subsequent tool calls by 32.4%, and auto-compaction copies dead coordinate choices and unproved impossibility claims into every restart. We present Amnesic Orchestration, an operating method impleme",
+    "published": 1797447600.0,
+    "ai_summary": "- **意义**：实证挑战“长上下文=强推理”——编辑召回在51万token内持平（98.11% vs 98.34%），长会话反因Frame Lock停滞。\n- **做了什么**：审计809个会话与44份记录，发现自动压缩将死坐标与未证“不可能”结论复制进重启，提出Amnesic Orchestration方法。\n- **用途**：面向自主数学发现/研究系统开发者，指导以小token预算编排多模型代理，规避上下文污染与浪费。"
+  },
   "7393a4b486c4823e": {
     "guid": "7393a4b486c4823e",
     "source_id": "anthropic-news",
@@ -1418,6 +1506,28 @@
     "published": 1753599600.0,
     "ai_summary": "- **意义**：强化学习是提升大模型推理能力与规模化的关键路径，但 GRPO 等现有算法长训练易崩溃，稳定性成为 RL 扩展的核心瓶颈。\n- **做了什么**：Qwen 团队提出组序列策略优化算法 GSPO，解决 GRPO 等算法在长训练中的不稳定及不可逆模型坍塌问题。\n- **用途**：适用于对 LLM 进行大规模 RL 训练的场景，可支撑算力增加下的持续性能提升，值得 RL 训练实践者关注。"
   },
+  "2c7e4ac0935d0071": {
+    "guid": "2c7e4ac0935d0071",
+    "source_id": "simon-willison",
+    "source_name": "Simon Willison",
+    "channel": "ai-engineering",
+    "title": "Datasette Files (Datasette Advent Day 21)",
+    "link": "https://simonwillison.net/2026/Dec/21/datasette-files/",
+    "original_text": "Datasette Files (Datasette Advent Day 21) datasette-files is a plugin that adds file storage and management to Datasette. File content is stored in a BLOB table, on the filesystem, or in object storage using plugins like datasette-files-s3 . Files can be attached to existing rows, or you can populate a table automatically with a row for every file in an uploaded batch. You can preview it in your browser using Datasette Lite. Tags: youtube , datasette , datasette-lite",
+    "published": 1797884871.0,
+    "ai_summary": "- **意义**：为 Datasette 补齐文件存储与管理能力，让该数据浏览工具可直接处理文件附件。\n- **做了什么**：推出 datasette-files 插件，支持 BLOB 表、文件系统、S3 等对象存储三种方式；文件可挂到已有行，或按上传批次自动建表。\n- **用途**：适合需为数据行附加文件或批量导入文件的场景；可在 Datasette Lite 浏览器中直接试用。"
+  },
+  "3a638bcafc089876": {
+    "guid": "3a638bcafc089876",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Detect suspicious use of valid credentials from proxy logs",
+    "link": "https://github.com/ultran1te/oddleaf",
+    "original_text": "Comments",
+    "published": 1797880209.0,
+    "ai_summary": "- **意义**：针对“合法凭据被滥用”这一传统登录失败告警难以覆盖的盲区，值得关注的安全检测思路。\n- **做了什么**：开源工具 oddleaf，通过分析代理日志检测有效凭据被可疑使用的异常行为。\n- **用途**：适合已有代理日志的企业安全监控场景，供 SOC 与安全运维人员排查账户失陷风险。"
+  },
   "a7412a9a62af5b2f": {
     "guid": "a7412a9a62af5b2f",
     "source_id": "hn-show",
@@ -1483,6 +1593,17 @@
     "original_text": "Comments",
     "published": 1797816531.0,
     "ai_summary": "- **意义**：Show HN 上发布的信徒每日查经计划工具，体现信仰类垂直应用的小众需求。\n- **做了什么**：上线了一个面向信徒的“每日圣经学习计划器”网页工具，用于安排日常查经。\n- **用途**：适合想坚持每日规律读经、查经的基督徒使用，可通过链接直接体验。"
+  },
+  "f42d862d44be8f5f": {
+    "guid": "f42d862d44be8f5f",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: I built an HTML tool that decodes HN comment history",
+    "link": "https://abixb.github.io/hindsight/",
+    "original_text": "Comments",
+    "published": 1797813836.0,
+    "ai_summary": "- **意义**：为解析 HN 评论历史提供轻量方案，无需复杂环境即可查看站内讨论存档。\n- **做了什么**：作者基于纯 HTML 构建工具 Hindsight，可解码 Hacker News 的评论历史。\n- **用途**：适合想回顾、检索 HN 评论记录的用户，打开网页即可使用。"
   },
   "a953ad287f09f633": {
     "guid": "a953ad287f09f633",
@@ -1604,6 +1725,17 @@
     "original_text": "Machine Intelligence",
     "published": 1797631500.0,
     "ai_summary": "- **意义**：谷歌研究团队警示欧盟搜索数据共享强制要求可能危及用户隐私，是监管与隐私权衡的重要议题。\n- **做了什么**：发布分析文章，阐述欧洲搜索数据共享强制规定对用户隐私带来的潜在风险。\n- **用途**：关注欧盟数字监管、搜索数据政策与隐私保护的研究者及政策制定者值得参考。"
+  },
+  "1ef4ae82f3b3944e": {
+    "guid": "1ef4ae82f3b3944e",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Assert – A new way to review software",
+    "link": "https://news.ycombinator.com/item?id=50957838",
+    "original_text": "Comments",
+    "published": 1797630681.0,
+    "ai_summary": "- **意义**：聚焦“软件评审的新方式”，为现有代码评审流程提供新思路，值得关注。\n- **做了什么**：作者发布 Assert 项目，探索不同于以往的软件评审方法，并在 HN 征集反馈。\n- **用途**：适合希望改进代码评审方式的开发者与技术团队；详情见原文链接。"
   },
   "117d97bc3348b7cf": {
     "guid": "117d97bc3348b7cf",

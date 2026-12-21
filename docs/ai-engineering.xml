@@ -5,8 +5,26 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml</link>
     <description>Simon Willison / Lil'Log / Anthropic Eng / DeepMind / Google Research / BAIR / TLDR AI / Ollama / HN / r/LocalLLaMA</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 21 Dec 2026 18:19:19 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 21:19:34 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Simon Willison] Datasette Files (Datasette Advent Day 21)</title>
+      <link>https://simonwillison.net/2026/Dec/21/datasette-files/</link>
+      <guid isPermaLink="false">2c7e4ac0935d0071</guid>
+      <pubDate>Mon, 21 Dec 2026 20:27:51 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为 Datasette 补齐文件存储与管理能力，让该数据浏览工具可直接处理文件附件。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：推出 datasette-files 插件，支持 BLOB 表、文件系统、S3 等对象存储三种方式；文件可挂到已有行，或按上传批次自动建表。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合需为数据行附加文件或批量导入文件的场景；可在 Datasette Lite 浏览器中直接试用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/21/datasette-files/'>查看原文 ↗</a></p><p style='margin:0'>Datasette Files (Datasette Advent Day 21) datasette-files is a plugin that adds file storage and management to Datasette. File content is stored in a BLOB table, on the filesystem, or in object storage using plugins like datasette-files-s3 . Files can be attached to existing rows, or you can populate a table automatically with a row for every file in an uploaded batch. You can preview it in your browser using Datasette Lite. Tags: youtube , datasette , datasette-lite</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Detect suspicious use of valid credentials from proxy logs</title>
+      <link>https://github.com/ultran1te/oddleaf</link>
+      <guid isPermaLink="false">3a638bcafc089876</guid>
+      <pubDate>Mon, 21 Dec 2026 19:10:09 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：针对“合法凭据被滥用”这一传统登录失败告警难以覆盖的盲区，值得关注的安全检测思路。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：开源工具 oddleaf，通过分析代理日志检测有效凭据被可疑使用的异常行为。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合已有代理日志的企业安全监控场景，供 SOC 与安全运维人员排查账户失陷风险。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/ultran1te/oddleaf'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[HN Show] Show HN: A Herdr-inspired browser where everything is a customisable mod</title>
       <link>https://describebrowser.com/</link>
@@ -60,6 +78,15 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Show HN 上发布的信徒每日查经计划工具，体现信仰类垂直应用的小众需求。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：上线了一个面向信徒的“每日圣经学习计划器”网页工具，用于安排日常查经。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合想坚持每日规律读经、查经的基督徒使用，可通过链接直接体验。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://befaithfultoday.com/bible-study-planner'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: I built an HTML tool that decodes HN comment history</title>
+      <link>https://abixb.github.io/hindsight/</link>
+      <guid isPermaLink="false">f42d862d44be8f5f</guid>
+      <pubDate>Mon, 21 Dec 2026 00:43:56 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为解析 HN 评论历史提供轻量方案，无需复杂环境即可查看站内讨论存档。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：作者基于纯 HTML 构建工具 Hindsight，可解码 Hacker News 的评论历史。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合想回顾、检索 HN 评论记录的用户，打开网页即可使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://abixb.github.io/hindsight/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
     <item>
       <title>[TLDR AI] Gemini Helium ⚡, Muse Glimmer 1.5 💻, GPT-Live-1.2 🎥</title>
@@ -159,6 +186,15 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：谷歌研究团队警示欧盟搜索数据共享强制要求可能危及用户隐私，是监管与隐私权衡的重要议题。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：发布分析文章，阐述欧洲搜索数据共享强制规定对用户隐私带来的潜在风险。</p>
 <p style='margin:4px 0'><strong>用途</strong>：关注欧盟数字监管、搜索数据政策与隐私保护的研究者及政策制定者值得参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Google Research）· <a href='https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/'>查看原文 ↗</a></p><p style='margin:0'>Machine Intelligence</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Assert – A new way to review software</title>
+      <link>https://news.ycombinator.com/item?id=50957838</link>
+      <guid isPermaLink="false">1ef4ae82f3b3944e</guid>
+      <pubDate>Fri, 18 Dec 2026 21:51:21 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：聚焦“软件评审的新方式”，为现有代码评审流程提供新思路，值得关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：作者发布 Assert 项目，探索不同于以往的软件评审方法，并在 HN 征集反馈。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合希望改进代码评审方式的开发者与技术团队；详情见原文链接。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://news.ycombinator.com/item?id=50957838'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
     <item>
       <title>[HN Show] Show HN: Rumio Assets, the physics layer for SIM-ready objects</title>
