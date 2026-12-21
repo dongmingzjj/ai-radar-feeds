@@ -5,7 +5,7 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml</link>
     <description>Simon Willison / Lil'Log / Anthropic Eng / DeepMind / Google Research / BAIR / TLDR AI / Ollama / HN / r/LocalLLaMA</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 21 Dec 2026 09:17:50 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 12:17:57 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>[HN Show] Show HN: Hermes Studio (3D DES, crowd, and experimental fire/smoke simulator)</title>
@@ -141,6 +141,15 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：打通政府开放数据门户到数据库分析的链路，浏览器内即可完成搜索与导入。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：发布两个 Datasette 插件：import-from-url 支持从 URL 导入 CSV/TSV/JSON；open-data-search 搜索 Socrata 门户并预填导入表单。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合需要快速获取公开政府数据的分析师与记者；可在 Datasette Lite 中直接试用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/18/search-open-data-portals/'>查看原文 ↗</a></p><p style='margin:0'>Search open data portals and import data into Datasette (Datasette Advent Day 18) Two new plugins for Datasette Advent today: datasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table datasette-open-data-search searches Socrata government open data portals for URLs to data, then pre-populates the import-from-url form to kick off those imports. You can try them out directly in Datasette Lite in your browser. Tags: open-data , youtube , datasette , datasette-lite</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: ForkScript – Algebraic effects and branching in a JavaScript VM</title>
+      <link>https://forkscript.com/</link>
+      <guid isPermaLink="false">29cf51f9391601aa</guid>
+      <pubDate>Fri, 18 Dec 2026 20:36:57 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将代数效应与分支执行引入 JavaScript 生态，为副作用管理和控制流提供语言级新方案。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：发布 ForkScript，在 JavaScript 虚拟机层面实现代数效应（algebraic effects）与分支机制。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合对编程语言设计、效应系统和分支计算感兴趣的开发者试用评估。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://forkscript.com/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
     <item>
       <title>[Simon Willison] datasette-import-from-url 0.1a1</title>

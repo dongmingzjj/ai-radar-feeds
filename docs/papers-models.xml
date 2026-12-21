@@ -5,7 +5,7 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml</link>
     <description>Hugging Face Daily Papers + HF Blog + OpenAI / Anthropic / Qwen / DeepSeek / Google AI / xAI 官方动态</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 21 Dec 2026 09:17:50 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 12:17:57 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>[Google AI Blog] Google’s 2026 year in review: Research breakthroughs for the agentic era</title>
@@ -153,7 +153,9 @@ Multimodal LLM agents offer a promising paradigm for building simulation-ready w
       <link>https://huggingface.co/papers/2612.31262</link>
       <guid isPermaLink="false">51952ad74bda246c</guid>
       <pubDate>Thu, 17 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.31262'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.31262 · upvotes=28
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：首个源自真实开源硬件的 PCB 物理设计基准，弥补现有基准冻结元件坐标或孤立评估二维布线的不足。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：要求智能体对打乱且未布线的板卡从零完成布局与布线，以制造可产、SPICE 电学仿真等四项联合标准严格验收。</p>
+<p style='margin:4px 0'><strong>用途</strong>：用于评测自主智能体的实体硬件合成能力，硬件自动化与 EDA 智能体研究者最值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.31262'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.31262 · upvotes=28
 While autonomous agents increasingly master software code and symbolic reasoning, synthesizing physical hardware remains an uncrossed chasm. Real-world printed circuit boards (PCBs) require agents to jointly navigate discrete spatial placement and continuous topological routing under unforgiving multi-physics constraints; yet prior benchmarks freeze components at human coordinates or evaluate 2D routing in isolation, obscuring how spatial layouts dictate pin escape, dynamic signal return, and 3-D packaging. To bridge this gap, we present PrimePCB, a benchmark derived from real-world open hardware that challenges agents to place and route unrouted, scrambled boards from scratch under strict conjunctive acceptance across four pillars: manufacturing (Builds), dynamic electrical SPICE (Works),</p></div>]]></description>
     </item>
     <item>
@@ -165,6 +167,36 @@ While autonomous agents increasingly master software code and symbolic reasoning
 <p style='margin:4px 0'><strong>做了什么</strong>：按几何信息在网络各层的涌现规律分配注意力：浅层用轻量寄存器注意力，中层保留全局注意力建立跨视角对应，深层引入由相机与深度引导的几何感知稀疏注意力。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适用于从小场景到数千视角的大规模重建，关注前馈 3D 重建效率与泛化者值得跟进。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.30758'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.30758 · upvotes=17
 Feed-forward reconstruction models such as VGGT perform well on small- and medium-scale scenes but degrade in both accuracy and efficiency on large-scale scenes, largely due to the use of global attention, whose cost grows quadratically with the number of views. We present WorldMirror 3, a feed-forward model that remains accurate, generalizable, and efficient from small to large scenes with thousands of views. Our key insight is to allocate attention according to how geometry emerges across network layers. We use lightweight register attention in early layers where exchanging coarse context suffices, retain global attention in intermediate layers to establish cross-view correspondences, and introduce geometry-aware sparse attention in deeper layers: guided by intermediate camera and depth </p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Accounting for Seed Noise in Language Model Pretraining: From Checkpoint Spread to Proxy Recipe Rankings (↑2)</title>
+      <link>https://huggingface.co/papers/2612.30317</link>
+      <guid isPermaLink="false">abf67e0aa4c0305a</guid>
+      <pubDate>Thu, 17 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：揭示小规模预训练代理实验常被随机种子噪声掩盖真实收益，直接影响大规模模型配方选型的可靠性。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：结合形式化界、四个公开多种子套件与受控交叉网格，建立统一评估框架，证明单次运行的checkpoint差异无法在少种子预算下替代多种子实验。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合用小模型筛选预训练配方/架构的研究者，判断何时必须跑多种子、何时少种子代理排名可支持扩大规模。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.30317'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.30317 · upvotes=2
+Small-scale language model pretraining routinely guides billion-parameter recipe and architecture choices, yet cost-saving shortcuts often obscure random seed noise. Separating genuine gains from seed noise hinges on three sequential questions: whether cross-seed variance can be estimated from one run, which random sources multi-seed runs must vary, and when few-seed proxy rankings support scaling up. Combining formal bounds with four public multi-seed suites and a controlled crossed grid, we link these stages into one evaluation framework. (1) Within-run checkpoint spread cannot certify high cross-task correlation at few-seed budgets, and its error-bar bias flips sign between discrete accuracy and log-perplexity even after linear detrending, requiring direct multi-seed runs. (2) Two-way v</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Weight Averaging Silently Drops Exclusive Knowledge: Retention and Allocation in Language Model Merging (↑2)</title>
+      <link>https://huggingface.co/papers/2612.30467</link>
+      <guid isPermaLink="false">1b00c7544a3a9aff</guid>
+      <pubDate>Thu, 17 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：揭示模型合并中被高分掩盖的“静默独占知识丢失”，权重平均仅保留29-47%分支独占事实。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：构建事实级溯源的MergeWorld基准，结合OLMo-2-1B控制实验与五个1.5B-8B真实合并验证保留不对称性。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合做模型合并、微调集成的研究者与工程师，评估合并后模型是否丢失父模型独有能力。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.30467'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.30467 · upvotes=2
+Does weight averaging of fine-tuned language models genuinely combine each parent&#x27;s specialized knowledge, or does it preserve shared capabilities while quietly erasing branch-exclusive facts? We investigate this retention asymmetry, where flat loss barriers and strong overall scores mask selective forgetting: a merged Llama-3-8B checkpoint beats both parents on aggregate candidate-strip accuracy while losing 33-49% of parent-exclusive items. We introduce MergeWorld, a controlled environment with exact fact-level provenance, paired with controlled OLMo-2-1B interventions and five 1.5B-8B fine-tuned merges. Across controlled and real merges, we uncover pervasive Silent Exclusive-Fact Loss: equal-weight averaging retains only 29-47% of branch-exclusive facts in MergeWorld, a selective drop t</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] CoTWatch: Activation Oracles as Chain-of-Thought Monitors (↑3)</title>
+      <link>https://huggingface.co/papers/2612.30946</link>
+      <guid isPermaLink="false">8db9204d75fe76f1</guid>
+      <pubDate>Thu, 17 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将激活预言机引入思维链监控，为检测潜在危险的推理过程提供安全评诂新路径。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：构建 CoTWatch 基准，含 7 项推理中段监控任务及多语言切分，评估 AO 信息提取与分布偏移鲁棒性。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合 LLM 安全研究者，用于评估和选型基于激活预言机的思维链监控方案。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.30946'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.30946 · upvotes=3
+Activation oracles (AOs) are models trained to answer natural-language questions about a model&#x27;s activations. Here, we investigate to what extent activation oracles are suitable as chain-of-thought (CoT) monitors to flag potentially dangerous reasoning traces. Crucially, we study AOs&#x27; efficacy on CoT-related tasks, whether AOs are able to extract more information than surfaced in the reasoning trace, and to what extent trained monitors are robust against distribution shift. To facilitate our experiments, we introduce CoTWatch, a benchmark of seven mid-reasoning monitoring tasks labeled by the monitored model&#x27;s own behavior, with a multilingual split in Chinese, German, Persian, and Swahili. Our results show that existing AOs encode more information than their supplied answers -- which we c</p></div>]]></description>
     </item>
     <item>
       <title>[Hugging Face Blog] Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch</title>
@@ -328,6 +360,16 @@ Robot manipulation requires precise motion and the ability to revise a plan when
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：推动AI智能体从数字界面扩展到操控物理世界，与Arm合作为硬件标准化落地提供生态基础。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：Anthropic联合Arm与HHMI Janelia，通过Model Hardware Standard扩大智能体可操作的物理设备范围。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适用于需Agent操控实体硬件的场景；硬件厂商、机器人与Agent开发者最值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Anthropic News）· <a href='https://www.anthropic.com/news/model-hardware-standard-arm'>查看原文 ↗</a></p><p style='margin:0'>We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Can Weight-Space Programming Replace GRPO for LLM Post-Training? (↑5)</title>
+      <link>https://huggingface.co/papers/2612.25872</link>
+      <guid isPermaLink="false">928d2628efb9a532</guid>
+      <pubDate>Tue, 15 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：首次在匹配协议下检验权重空间编程能否替代GRPO做LLM后训练，结论是否定，澄清了WSP的能力边界。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：跨多语言模型与四个推理基准对比WSP与GRPO，提出格式-内容拆分（FCS）指标，区分解析修复与真实内容提升。</p>
+<p style='margin:4px 0'><strong>用途</strong>：供选型后训练方法的团队参考；WSP仅修复未解析/截断答案，解析题上20组设置仅1组提升，GRPO提升12组。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.25872'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.25872 · upvotes=5
+Weight-space programming (WSP) has recently gained rapid traction for enabling frontier LLM agents to directly edit models&#x27; weights without gradients, raising the question of whether it can replace reinforcement learning for post-training. To investigate this, we evaluate WSP against GRPO under a matched protocol across language models and four reasoning benchmarks, introducing the Format-Content Split (FCS) to disentangle recovering unparsed correct answers from genuine content improvements. Experiments show that WSP functions as a format and termination repair rather than a substitute for GRPO. Specifically, WSP gains stem from questions whose base answer is unparsed or truncated; on questions with a parsed base answer, WSP improves only one of 20 settings, whereas GRPO improves 12. Abla</p></div>]]></description>
     </item>
     <item>
       <title>[Anthropic News] Policy principles for embedding independent evaluators in frontier AI companies</title>

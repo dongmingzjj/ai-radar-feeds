@@ -5,8 +5,62 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml</link>
     <description>Trendshift 实时趋势/Signal + GitHub Trending + 近 30 天新热 AI 仓库 + HelloGitHub</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 21 Dec 2026 09:17:50 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 12:17:57 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[GH Trending Daily] NVIDIA/garak (Python · 647 stars today)</title>
+      <link>https://github.com/NVIDIA/garak</link>
+      <guid isPermaLink="false">54197e2a80c7cddd</guid>
+      <pubDate>Mon, 21 Dec 2026 12:16:13 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：NVIDIA 官方出品的 LLM 漏洞扫描器，为大模型安全检测提供专门工具，今日获 647 星。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：基于 Python 开发，定位为 LLM 领域的漏洞扫描工具，用于扫描大语言模型的安全漏洞。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合需要评估大模型安全性的团队与研究者，可在模型部署前排查潜在漏洞。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/NVIDIA/garak'>查看原文 ↗</a></p><p style='margin:0'>Python · 647 stars today — the LLM vulnerability scanner</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] HKUDS/Vibe-Trading (Python · 302 stars today)</title>
+      <link>https://github.com/HKUDS/Vibe-Trading</link>
+      <guid isPermaLink="false">59b52cc227fc533b</guid>
+      <pubDate>Mon, 21 Dec 2026 12:16:13 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：AI 智能体正延伸至个人交易领域，该项目单日获 302 stars 登上 GitHub 趋势榜，关注度突出。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：HKUDS 开源的 Python 项目 Vibe-Trading，定位“个人交易智能体”（Personal Trading Agent）。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合对 AI 交易代理感兴趣的开发者与量化爱好者，可从 GitHub 仓库获取体验或二次开发。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/HKUDS/Vibe-Trading'>查看原文 ↗</a></p><p style='margin:0'>Python · 302 stars today — &quot;Vibe-Trading: Your Personal Trading Agent&quot;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] debpalash/VoiceStudio (Python · 659 stars today)</title>
+      <link>https://github.com/debpalash/VoiceStudio</link>
+      <guid isPermaLink="false">a7353df760c7e6ac</guid>
+      <pubDate>Mon, 21 Dec 2026 12:16:13 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：开源且完全本地化的 ElevenLabs 替代方案，语音AI能力摆脱云端依赖，隐私可控，获659 stars关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：实现语音克隆、声音设计、视频配音、听写、转录与有声书制作，覆盖646种语言。</p>
+<p style='margin:4px 0'><strong>用途</strong>：需离线处理语音内容的创作者与开发者，可在本地部署用于配音、转录或制作有声书。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/debpalash/VoiceStudio'>查看原文 ↗</a></p><p style='margin:0'>Python · 659 stars today — VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription &amp; audiobook creation in 646 languages.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] openhackai/OpenHack (TypeScript · 511 stars today)</title>
+      <link>https://github.com/openhackai/OpenHack</link>
+      <guid isPermaLink="false">ce1b4babc1261fd0</guid>
+      <pubDate>Mon, 21 Dec 2026 12:16:13 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：一款自称排名第一的开源渗透测试工具集，单日获 511 stars，进入 GitHub 趋势榜。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：用 TypeScript 构建，提供开源渗透测试工具集，用于组织和执行渗透测试流程。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合安全研究人员与红队参考或集成；代码与详情见 GitHub 仓库。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/openhackai/OpenHack'>查看原文 ↗</a></p><p style='margin:0'>TypeScript · 511 stars today — The #1 Open Source Pentest Harness</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] julianpatrick73/Anime-AI-Image-Video-Generator</title>
+      <link>https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator</link>
+      <guid isPermaLink="false">b1c32036eda5d7b6</guid>
+      <pubDate>Mon, 21 Dec 2026 12:16:11 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该项目登上 Trendshift 热榜，显示动漫风格的 AI 图像与视频生成仍是开源社区关注热点。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：在 GitHub 上开源了一个动漫 AI 图像/视频生成器仓库（julianpatrick73 发布）。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合想探索或复用动漫风格生成方案的开发者与内容创作者查阅试用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] arkanapatrick/AI-Waifu-Generator</title>
+      <link>https://github.com/arkanapatrick/AI-Waifu-Generator</link>
+      <guid isPermaLink="false">b6ce8534c81ea68f</guid>
+      <pubDate>Mon, 21 Dec 2026 12:16:11 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：仓库名显示这是一个 AI 二次元角色（Waifu）生成方向的开源项目，但原文正文加载失败，详情未知。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文仅含仓库名与链接，无描述、技术方案或功能说明，具体实现方式无法确认。</p>
+<p style='margin:4px 0'><strong>用途</strong>：对 AI 角色生成感兴趣的开发者，建议直接访问 GitHub 仓库查看 README 与代码了解细节。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/arkanapatrick/AI-Waifu-Generator'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
     <item>
       <title>[Trendshift Daily] erlansandi76/AI-Futa-Manhwa-Generator</title>
       <link>https://github.com/erlansandi76/AI-Futa-Manhwa-Generator</link>
