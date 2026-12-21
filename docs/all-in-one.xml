@@ -5,8 +5,44 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml</link>
     <description>精选 AI 一手信源与趋势仓库订阅源（Trendshift / GitHub Trending / HF Daily Papers / 模型与工程博客），每条保留原文并附 GLM-5.3-Flash 结构化中文导读。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 21 Dec 2026 03:17:45 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 06:18:06 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Trendshift Daily] twobirdsfly/Hentai-Park</title>
+      <link>https://github.com/twobirdsfly/Hentai-Park</link>
+      <guid isPermaLink="false">f73f5b1946a61b39</guid>
+      <pubDate>Mon, 21 Dec 2026 06:15:47 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该仓库登上 Trendshift 每日趋势榜，属近期受关注项目；从仓库名看涉及成人向内容，定位需谨慎评估。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文正文仅含无效 HTML 片段，未提供任何功能、技术方案或数据描述，仅能确认仓库名与链接。</p>
+<p style='margin:4px 0'><strong>用途</strong>：信息不足，建议直接访问 GitHub 链接查看 README 再判断；适合需要追踪趋势信号的用户参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/twobirdsfly/Hentai-Park'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] Sudhendra/pretrain-index</title>
+      <link>https://github.com/Sudhendra/pretrain-index</link>
+      <guid isPermaLink="false">860312c558eb3871</guid>
+      <pubDate>Mon, 21 Dec 2026 06:15:47 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：来源正文缺失，仅能确认仓库名 pretrain-index，核心价值暂无法评估。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：抓取内容仅剩网页样式代码，未含 README 或任何功能描述。</p>
+<p style='margin:4px 0'><strong>用途</strong>：需直接访问 GitHub 链接核实；对预训练索引方向感兴趣者可自行关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/Sudhendra/pretrain-index'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Nanosimulations.com - Public case to accelerate molecular manufacturing</title>
+      <link>https://nanosimulations.com/</link>
+      <guid isPermaLink="false">cf4a7fe5f806ff24</guid>
+      <pubDate>Mon, 21 Dec 2026 05:50:34 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将分子制造相关案例公开化，为这一前沿领域提供可借鉴的参考，推动其加速发展。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：上线 Nanosimulations.com，发布面向分子制造的公开案例，旨在加速该领域进展。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合关注分子制造、纳米技术的开发者与研究者查看、借鉴或参与讨论。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://nanosimulations.com/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Everyone's building agents. I built a daily sanity checkbox</title>
+      <link>https://cozyrocks.com/host/ShareChallenge?challengeId=6b28aff4a39507af4b2c0e99</link>
+      <guid isPermaLink="false">eac2346da296bb68</guid>
+      <pubDate>Mon, 21 Dec 2026 04:52:08 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：在 AI Agent 热潮中反向做极简产品，用“每日理智打卡”对抗工具焦虑。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：作者未追风开发 Agent，而是上线了一个每日勾选式的 sanity check 挑战页面。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合想每天自检状态、习惯或专注点的人；产品与极简工具爱好者可关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://cozyrocks.com/host/ShareChallenge?challengeId=6b28aff4a39507af4b2c0e99'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[Trendshift Daily] useagenthq/useagent</title>
       <link>https://github.com/useagenthq/useagent</link>
@@ -639,6 +675,26 @@
 Recent advances in embodied AI demonstrate the navigation capabilities of vision-language models (VLMs). However, many specialized vision-and-language navigation (VLN) systems use fixed, task-specific interaction loops, limiting their ability to adapt to complex, long-horizon navigation and to general-purpose tasks beyond navigation. Even with a harness designed to help them complete navigation tasks, frontier VLMs still exhibit failures such as losing their bearings during extended exploration or stopping prematurely after mistaking a visually similar candidate for the intended target. We introduce WorldWalker, an approach for equipping general-purpose agents with embodied navigation capabilities. We build WorldWalker-Harness (WWH) by extending a general coding agent with navigation capab</p></div>]]></description>
     </item>
     <item>
+      <title>[HF Daily Papers] Drift-WAM: Tailoring Video and Action Objectives for One-Step World-Action Models (↑1)</title>
+      <link>https://huggingface.co/papers/2612.29867</link>
+      <guid isPermaLink="false">4eb5382c700c7fde</guid>
+      <pubDate>Thu, 17 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：解决单步动作采样使 RoboTwin 2.0 成功率从 93.1% 降至 68.9% 的问题，且无需预训练多步教师。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：视频分支提出未来视频对齐（FVA），将单遍特征对齐真实未来；动作分支对各动作分量分别施加漂移损失。</p>
+<p style='margin:4px 0'><strong>用途</strong>：面向需低延迟的机器人操控与世界-动作模型训练，关注具身智能推理加速的研究者值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.29867'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.29867 · upvotes=1
+We introduce Drift-WAM, a method for training one-step world-action models (WAMs) without a pretrained multi-step teacher. Recent efficient WAMs compute video features in a single pass, but iterative action sampling still dominates latency, and sampling actions in one step lowers the success rate on RoboTwin 2.0 from 93.1% to 68.9%. We address this drop by tailoring each branch&#x27;s objective to its role in one-step control. For the video branch, we find that action prediction depends on how much of the future its single-pass features capture rather than on the quality of the generated video, and propose Future Video Alignment (FVA), which aligns these features with those computed from the ground-truth future. For the action branch, a drifting loss applied separately to each action component </p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] PITA: Unified Multimodal Flow Modeling in Raw Pixel Space (↑10)</title>
+      <link>https://huggingface.co/papers/2612.30448</link>
+      <guid isPermaLink="false">26f62de4e3195285</guid>
+      <pubDate>Thu, 17 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：摆脱外部视觉编解码器与冻结潜空间限制，让单一Transformer直接在原始像素上统一建模图像与文本流。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出PITA，通过双向双教师对齐将几何与语义先验注入中间层，配合稳定单次像素-文本流建模及置信度门控并行文本解码。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合需要降低部署开销、保留空间结构与语义的多模态生成研究者和统一流模型实践者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.30448'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.30448 · upvotes=10
+Unified continuous multimodal flows model images and text inside a single flow-matching Transformer, yet existing methods still operate in frozen latent spaces through external visual codecs. This design imposes a single-encoder trade-off between spatial structure and semantics, adds deployment overhead, and relies on lossy fixed-resolution representations. In this work, we propose PITA, a unified continuous multimodal flow operating directly on raw pixels without external visual encoders or decoders at inference. During training, PITA internalizes complementary geometric and semantic priors into a middle Transformer layer through bidirectional dual-teacher alignment, paired with stabilized single-pass pixel-text flow modeling and confidence-gated parallel text decoding. Controlled compari</p></div>]]></description>
+    </item>
+    <item>
       <title>[Hugging Face Blog] Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch</title>
       <link>https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</link>
       <guid isPermaLink="false">6682d2781142fd73</guid>
@@ -780,6 +836,26 @@ World models offer a scalable way to generate autonomous driving scenarios for p
 Modern software and terminal agents are post-trained and evaluated inside uniform &quot;greenhouse&quot; containers with permissive defaults, creating a structural train-inference environment mismatch that hides whether models can genuinely adapt to heterogeneous hosts. We introduce TwinEnv-Bench, a counterfactual benchmark of 93 scripting, systems, and data-engineering tasks paired across baseline and single-variable shifted Linux sandboxes under identical explicit-contract prompts, workspaces, and host-isolated verifiers, contrasting error-surfacing interactive-exposed shifts against sample-silent yet host-discoverable deployment-latent shifts. Across nine frontier models and 5,022 paired trajectories, 99.0% baseline competence collapses to 48.3% End-to-End Target Pass@1 and 33.6% strict three-run</p></div>]]></description>
     </item>
     <item>
+      <title>[HF Daily Papers] Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training (↑12)</title>
+      <link>https://huggingface.co/papers/2612.29491</link>
+      <guid isPermaLink="false">a827a05fc724e0c2</guid>
+      <pubDate>Wed, 16 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：破解长程智能体轨迹获取昂贵、依赖人工构建可执行环境合成的瓶颈，从自然网页语料实现规模化生产。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：筛查3.17亿网页记录，编译出115万条经审计、源锚定的真实多步轨迹，并以两个算子沿任务内依赖距离与多任务组合两轴扩展为长程监督。</p>
+<p style='margin:4px 0'><strong>用途</strong>：为智能体中训练提供长程训练数据来源；从事智能体训练与数据合成研究的团队最值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.29491'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.29491 · upvotes=12
+Long-horizon agent trajectories are expensive to obtain because most existing pipelines synthesize them in manually engineered executable environments. We present Web2LongTraj, a corpus-first pipeline that mines natural web corpora for real multi-step problem-solving records and compiles them into source-grounded agent trajectories, with actions and outcomes constrained by the source and observations audited for machine-output form. Screening 317 million web records, Web2LongTraj first yields 1.15 million audited trajectories. We then propose two operators that expand short trajectories into long-horizon supervision along two axes: within-task dependency distance and multi-task composition. AnchorStretch extends dependency distances within a trajectory: it first identifies an early premise</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Uni-MapX: Metric Point Clouds as Shared State for Robot-Use Agents (↑1)</title>
+      <link>https://huggingface.co/papers/2612.22483</link>
+      <guid isPermaLink="false">3b307d8749e9e8d6</guid>
+      <pubDate>Wed, 16 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：让语言模型机器人智能体突破“图像无度量”瓶颈，实现毫米级精确操作且无需深度传感器。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：以腕部RGB相机在线构建度量3D点云作为共享状态：点含精度与时效、剔除矛盾点；控制器据此预演，规划器按度量查询。</p>
+<p style='margin:4px 0'><strong>用途</strong>：RoboDojo任务零专项训练达98.58/100，适合具身智能与机器人操作研究者参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.22483'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.22483 · upvotes=1
+Language models can now operate robots: they look through the robot&#x27;s cameras, write control code, and read back what happened. Yet manipulation is metric. A plug meets its socket within millimetres, and images do not say where things are. We present Uni-MapX, a robot-use agent whose perception, planning and manipulation share one state: a metric 3D point cloud built online from RGB wrist-camera motion, without a depth sensor. Each point records its precision and recency; contradicted points are removed, and unseen space stays empty. The controller acts and previews against this cloud, while the planner queries it as measurements and metric views before committing to motion. On the RoboDojo Agent tasks without task-specific training, Uni-MapX scores 98.58/100 with GPT-6.3 Astra (98.7% succ</p></div>]]></description>
+    </item>
+    <item>
       <title>[Google DeepMind] Advancing frontier cyber defense with Gemini Titanium</title>
       <link>https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/</link>
       <guid isPermaLink="false">7f797fcfef1e7bee</guid>
@@ -871,79 +947,6 @@ AI agents are reshaping scientific discovery by helping scientists generate hypo
 <p style='margin:4px 0'><strong>做了什么</strong>：以点云渲染替代 Plucker 射线作为3D条件，仅做少量改动微调预训练视频扩散模型，支持数量可变的无序透视图输入。</p>
 <p style='margin:4px 0'><strong>用途</strong>：面向真实场景沉浸式探索（如VR内容），从事视频生成、新视角合成与3D视觉的研究者值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.22924'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.22924 · upvotes=3
 Generating camera-controllable 360° video from a few perspective images enables immersive exploration of real-world scenes. Existing novel-view synthesis (NVS) methods often combine 3D reconstruction with video diffusion priors, but generate perspective videos with a narrow field of view. Current 360° generative models either perform only panoramic outpainting or require a panorama as input, so they cannot use multiple unordered perspective images. We propose Surround, which generates camera-controllable 360° video from a variable number of unordered perspective images by fine-tuning a pretrained video diffusion model with minimal changes. Like recent perspective methods, Surround conditions on point-cloud renders instead of Plucker rays for more accurate camera control with less post-trai</p></div>]]></description>
-    </item>
-    <item>
-      <title>[DeepSeek] 🌐 Open source, as always. DeepSeek-V4.1-Flash-1214 is now available on: 🤗 Hugging Face: https://...</title>
-      <link>https://x.com/deepseek_ai/status/2132452707676094917</link>
-      <guid isPermaLink="false">efeb59c3941a8367</guid>
-      <pubDate>Mon, 14 Dec 2026 12:28:39 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：DeepSeek 延续开源策略，新模型 V4.1-Flash-1214 免费开放，社区可直接获取使用。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：发布 DeepSeek-V4.1-Flash-1214，已上架 Hugging Face 与 ModelScope 两大平台。</p>
-<p style='margin:4px 0'><strong>用途</strong>：开发者可从上述平台下载模型进行构建与二次开发，适合关注开源大模型的人群。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：DeepSeek）· <a href='https://x.com/deepseek_ai/status/2132452707676094917'>查看原文 ↗</a></p><p style='margin:0'>🌐 Open source, as always. DeepSeek-V4.1-Flash-1214 is now available on: 🤗 Hugging Face huggingface.co/deepseek-ai/De… 55 🔹 ModelScop modelscope.cn/models/deepsee… mF5 Happy building! 🐳 5/5 💬 207 🔄 728 ❤️ 8040 👀 575523 📊 1085 ⚡ Powered by xgo.ing</p></div>]]></description>
-    </item>
-    <item>
-      <title>[DeepSeek] 🔬 Building towards recursive self-improvement V4.1-Flash-1214 strengthens key capabilities needed ...</title>
-      <link>https://x.com/deepseek_ai/status/2132452704144458070</link>
-      <guid isPermaLink="false">848bd49698689eef</guid>
-      <pubDate>Mon, 14 Dec 2026 12:28:38 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：向递归自我改进（RSI）迈进的标志性发布：让模型掌握为自身训练服务的内核开发与框架设计能力。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：发布V4.1-Flash-1214，自建两内部基准：RSI-Infra-Bench考分布式/RL基础设施等，Ascend-Kernel-Bench考昇腾950DT内核编写。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合关注AI自训练闭环、RL基础设施与昇腾算力适配的研发团队及研究者，评估模型自训练任务表现。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：DeepSeek）· <a href='https://x.com/deepseek_ai/status/2132452704144458070'>查看原文 ↗</a></p><p style='margin:0'>🔬 Building towards recursive self-improvement V4.1-Flash-1214 strengthens key capabilities needed for its own training, including kernel development and framework design. To measure these capabilities, we built two internal benchmarks: 🔹 Internal-RSI-Infra-Bench covers distributed parallelism &amp; communication, RL infrastructure, agent harness development, fault-tolerant storage, and failure diagnosis &amp; performance troubleshooting in large-scale clusters. 🔹 Internal-Ascend-Kernel-Bench specifically evaluates the ability to write complex kernels for Ascend 950DT accelerators. Here&#x27;s how V4.1-Flash-1214 performs on these self-training tasks. 4/5 💬 70 🔄 317 ❤️ 4165 👀 666006 📊 533 ⚡ Powered by xgo.ing</p></div>]]></description>
-    </item>
-    <item>
-      <title>[DeepSeek] ✨ Vibe coding, leveled up From a simple idea to a complete project, V4.1-Flash-1214 takes another s...</title>
-      <link>https://x.com/deepseek_ai/status/2132452701372125495</link>
-      <guid isPermaLink="false">e23cd4f3eff9d1db</guid>
-      <pubDate>Mon, 14 Dec 2026 12:28:37 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：DeepSeek 更新 V4.1-Flash-1214，展示 vibe coding 能力再进阶，模型可从想法直达完整项目。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：仅需极简提示词加少量参考，即可从视频重建复杂动态 3D 场景。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合创意原型与快速开发的 vibe coding 用户，及关注视频转 3D 的开发者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：DeepSeek）· <a href='https://x.com/deepseek_ai/status/2132452701372125495'>查看原文 ↗</a></p><p style='margin:0'>✨ Vibe coding, leveled up From a simple idea to a complete project, V4.1-Flash-1214 takes another step forward. With minimal prompting and just a few references, it can now recreate complex, dynamic scenes from videos in 3D. 3/5 Your browser does not support the video tag. 🔗 View on Twitter Your browser does not support the video tag. 🔗 View on Twitter 💬 62 🔄 93 ❤️ 2756 👀 427978 📊 306 ⚡ Powered by xgo.ing</p></div>]]></description>
-    </item>
-    <item>
-      <title>[DeepSeek] 🖥️ Computer Use Agent: Let DeepSeek take the wheel V4.1-Flash-1214 brings major improvements to lo...</title>
-      <link>https://x.com/deepseek_ai/status/2132452697710457175</link>
-      <guid isPermaLink="false">12831ee757d2b872</guid>
-      <pubDate>Mon, 14 Dec 2026 12:28:36 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：DeepSeek 切入 Computer Use 赛道，模型能直接操控电脑完成长程任务，是迈向自主 Agent 的关键一步。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：V4.1-Flash-1214 显著增强长程电脑使用能力，配合合适的 Agent 框架与授权，可读取屏幕、后台操作电脑并完成复杂任务。</p>
-<p style='margin:4px 0'><strong>用途</strong>：官方已发布接入指南；适合需要桌面任务自动化、构建 Agent 应用的开发者与效率型用户关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：DeepSeek）· <a href='https://x.com/deepseek_ai/status/2132452697710457175'>查看原文 ↗</a></p><p style='margin:0'>🖥️ Computer Use Agent: Let DeepSeek take the wheel V4.1-Flash-1214 brings major improvements to long-horizon computer use. With the right agent framework, permissions and clear instructions, it can read your screen, operate your computer in the background and complete complex tasks for you. 📖 Setup guide api-docs.deepseek.com/guides/compute… Lh 2/5 Your browser does not support the video tag. 🔗 View on Twitter Your browser does not support the video tag. 🔗 View on Twitter 💬 92 🔄 170 ❤️ 4040 👀 587027 📊 507 ⚡ Powered by xgo.ing</p></div>]]></description>
-    </item>
-    <item>
-      <title>[BAIR Blog] BAIR at CDC 2026</title>
-      <link>https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026/</link>
-      <guid isPermaLink="false">df29b1b2d382ce38</guid>
-      <pubDate>Mon, 14 Dec 2026 09:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：BAIR 携 30 篇论文亮相控制领域顶会 CDC 2026，体现伯克利在决策与控制方向的研究实力。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：会议 12 月 15–18 日在檀香山举行，论文覆盖安全学习、预测控制、机器人与多智能体，另有 28 场分会主持及 14 日工作坊。</p>
-<p style='margin:4px 0'><strong>用途</strong>：控制与机器人方向研究者可按逐日日程追踪伯克利论文时间、工作坊及分会主席安排。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：BAIR Blog）· <a href='https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026/'>查看原文 ↗</a></p><p style='margin:0'>The 65th IEEE Conference on Decision and Control (CDC) takes place December 15–18, 2026, at the Hilton Hawaiian Village in Honolulu, Hawaiʻi, preceded by workshops on December 14. Berkeley researchers are presenting 30 papers on topics including safe learning, predictive control, robotics, and multi-agent systems. Browse the day-by-day schedule below for papers with Berkeley-affiliated authors, along with workshop participation and session-chair roles listed in the official program. December 15–18, 2026 Honolulu, Hawaiʻi All times HST · UTC−10 30 Papers With Berkeley-affiliated authors 28 Sessions Including Berkeley chair roles 4 Conference days December 15–18 1 Workshop day December 14 Mon Dec 14 Tue Dec 15 Wed Dec 16 Thu Dec 17 Fri Dec 18 Workshops Dec 14 · Main conference Dec 15–18 All times are local to Honolulu (HST, UTC−10). Session windows appear at left; individual paper times an</p></div>]]></description>
-    </item>
-    <item>
-      <title>[BAIR Blog] Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization</title>
-      <link>https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/</link>
-      <guid isPermaLink="false">fd37c576c976553e</guid>
-      <pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：首次给出神经元级标度律，揭示跨模型通用神经元随规模的增长规律，为理解单语义化与叠加提供新视角。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：在语言与视觉模型中识别Rosetta神经元，发现其数量呈次线性幂律、选择性随规模增强，并建立关联叠加的解析模型。</p>
-<p style='margin:4px 0'><strong>用途</strong>：面向可解释性研究，适合追踪模型规模扩大时通用特征分布与多义/单语义演化的研究者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：BAIR Blog）· <a href='https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/'>查看原文 ↗</a></p><p style='margin:0'>Figure 1. A neuron-level scaling law. We study how neuron populations scale using Rosetta Neurons ( Dravid*, Gandelsman* et al., 2023 ): “universal” MLP neurons that recur across different models. We identify these neurons separately within language and vision models, and observe that their population follows a sublinear power law in model size (total number of MLP neurons). This means they grow in absolute count but occupy a shrinking fraction of the total neuron population. We further observe a Neuron Polarization Effect : Rosetta Neurons become more selective with scale, consistent with increasing monosemanticity, separating from a growing non-Rosetta population that remains polysemantic. We develop an analytical model tying these trends to superposition. Each cloud represents the neurons in one model. Blue dots are Rosetta Neurons, each connected to its match in the other model. Hove</p></div>]]></description>
-    </item>
-    <item>
-      <title>[BAIR Blog] Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators</title>
-      <link>https://bair.berkeley.edu/blog/2026/12/13/fdfo/</link>
-      <guid isPermaLink="false">bd6a60f156159c55</guid>
-      <pubDate>Sun, 13 Dec 2026 09:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为扩散图像生成器提供简单、有依据的 RL 后训练新方法，无需 CFG 即可对齐人类偏好。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出 FDFO 在线 RL 算法，采样成对轨迹，将流速度拉向更优图像方向，降低更新方差。</p>
-<p style='margin:4px 0'><strong>用途</strong>：实验显示其收敛更快、奖励更高、伪影更少，适合流式/扩散生成模型的偏好后训练。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：BAIR Blog）· <a href='https://bair.berkeley.edu/blog/2026/12/13/fdfo/'>查看原文 ↗</a></p><p style='margin:0'>Epoch 0 Epoch 50 Results from before and after our human preference RL post-training. No CFG is used in either image. We set out to find a simple, grounded RL post-training method for diffusion image generators. We made a few observations about the structure of diffusion flows that lead to Finite Difference Flow Optimization (FDFO), a new online RL algorithm that reduces variance in the model updates by sampling paired trajectories and pulling the flow velocity in the direction of the more favorable image. In our experiments, FDFO converges faster, reaches higher rewards, and produces fewer artifacts than current solutions. Diffusion models fit the distribution of their training data conservatively. This means they assign non-zero likelihood to images that are near the data manifold but not on it, resulting in a distribution that envelops the natural image manifold but produces many low-</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] vHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture (↑1)</title>
-      <link>https://huggingface.co/papers/2612.20556</link>
-      <guid isPermaLink="false">26e8e293f733b863</guid>
-      <pubDate>Sat, 12 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Agent harness 缺陷会静默破坏 LLM 推理与本地执行，其定义的“异步安全”是新正确性属性，Pi 与 DeepSeek Harness 均曾因此反复修 bug。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出 vHarness，借鉴微内核思想，将小而稳定的 harness 核心与庞大易变的生态（UI、插件）分离并对核心做形式化验证。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合构建或维护 Agent harness 的开发者，防范工具结果错配、取消后工具未撤销等异步 bug 导致的 token 浪费与误操作。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.20556'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.20556 · upvotes=1
-Agent harnesses control what large language models (LLMs) see and what they can do on a user&#x27;s machine. Bugs in a harness can silently corrupt agent reasoning and local execution. E.g., mis-paired tool results can cause repeated work that burns tokens without progress, while unrevoked tool calls can modify files after user cancellation. Preventing these failures requires async safety, a new correctness property we define for agent harnesses. However, achieving async safety is as error-prone as concurrent programming: events can mutate shared control state while a handler waits on I/O. Existing harnesses such as Pi and DeepSeek Harness have repeatedly fixed bugs that violate async safety. We observe that while harness ecosystems (e.g., UIs and plugins) are massive and evolve rapidly, the st</p></div>]]></description>
     </item>
   </channel>
 </rss>

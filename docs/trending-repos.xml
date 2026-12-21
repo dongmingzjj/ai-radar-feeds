@@ -5,8 +5,26 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml</link>
     <description>Trendshift 实时趋势/Signal + GitHub Trending + 近 30 天新热 AI 仓库 + HelloGitHub</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 21 Dec 2026 03:17:45 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 06:18:06 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Trendshift Daily] twobirdsfly/Hentai-Park</title>
+      <link>https://github.com/twobirdsfly/Hentai-Park</link>
+      <guid isPermaLink="false">f73f5b1946a61b39</guid>
+      <pubDate>Mon, 21 Dec 2026 06:15:47 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该仓库登上 Trendshift 每日趋势榜，属近期受关注项目；从仓库名看涉及成人向内容，定位需谨慎评估。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文正文仅含无效 HTML 片段，未提供任何功能、技术方案或数据描述，仅能确认仓库名与链接。</p>
+<p style='margin:4px 0'><strong>用途</strong>：信息不足，建议直接访问 GitHub 链接查看 README 再判断；适合需要追踪趋势信号的用户参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/twobirdsfly/Hentai-Park'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] Sudhendra/pretrain-index</title>
+      <link>https://github.com/Sudhendra/pretrain-index</link>
+      <guid isPermaLink="false">860312c558eb3871</guid>
+      <pubDate>Mon, 21 Dec 2026 06:15:47 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：来源正文缺失，仅能确认仓库名 pretrain-index，核心价值暂无法评估。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：抓取内容仅剩网页样式代码，未含 README 或任何功能描述。</p>
+<p style='margin:4px 0'><strong>用途</strong>：需直接访问 GitHub 链接核实；对预训练索引方向感兴趣者可自行关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/Sudhendra/pretrain-index'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
     <item>
       <title>[Trendshift Daily] useagenthq/useagent</title>
       <link>https://github.com/useagenthq/useagent</link>

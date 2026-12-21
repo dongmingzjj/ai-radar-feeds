@@ -5,8 +5,26 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml</link>
     <description>Simon Willison / Lil'Log / Anthropic Eng / DeepMind / Google Research / BAIR / TLDR AI / Ollama / HN / r/LocalLLaMA</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 21 Dec 2026 03:17:45 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 06:18:06 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[HN Show] Show HN: Nanosimulations.com - Public case to accelerate molecular manufacturing</title>
+      <link>https://nanosimulations.com/</link>
+      <guid isPermaLink="false">cf4a7fe5f806ff24</guid>
+      <pubDate>Mon, 21 Dec 2026 05:50:34 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将分子制造相关案例公开化，为这一前沿领域提供可借鉴的参考，推动其加速发展。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：上线 Nanosimulations.com，发布面向分子制造的公开案例，旨在加速该领域进展。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合关注分子制造、纳米技术的开发者与研究者查看、借鉴或参与讨论。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://nanosimulations.com/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Everyone's building agents. I built a daily sanity checkbox</title>
+      <link>https://cozyrocks.com/host/ShareChallenge?challengeId=6b28aff4a39507af4b2c0e99</link>
+      <guid isPermaLink="false">eac2346da296bb68</guid>
+      <pubDate>Mon, 21 Dec 2026 04:52:08 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：在 AI Agent 热潮中反向做极简产品，用“每日理智打卡”对抗工具焦虑。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：作者未追风开发 Agent，而是上线了一个每日勾选式的 sanity check 挑战页面。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合想每天自检状态、习惯或专注点的人；产品与极简工具爱好者可关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://cozyrocks.com/host/ShareChallenge?challengeId=6b28aff4a39507af4b2c0e99'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[HN Show] Show HN: A Daily Bible Study Planner for the Faithful</title>
       <link>https://befaithfultoday.com/bible-study-planner</link>

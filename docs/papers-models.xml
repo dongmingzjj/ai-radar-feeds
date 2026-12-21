@@ -5,7 +5,7 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml</link>
     <description>Hugging Face Daily Papers + HF Blog + OpenAI / Anthropic / Qwen / DeepSeek / Google AI / xAI 官方动态</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 21 Dec 2026 03:17:45 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 06:18:06 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>[Google AI Blog] Google’s 2026 year in review: Research breakthroughs for the agentic era</title>
@@ -97,6 +97,26 @@
 <p style='margin:4px 0'><strong>做了什么</strong>：提出WorldWalker，扩展通用编码智能体构建WWH导航框架，针对长时程探索迷路、误认相似目标等问题。</p>
 <p style='margin:4px 0'><strong>用途</strong>：面向需要导航能力的通用智能体开发，关注具身AI与通用智能体结合的研究者值得参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.30215'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.30215 · upvotes=2
 Recent advances in embodied AI demonstrate the navigation capabilities of vision-language models (VLMs). However, many specialized vision-and-language navigation (VLN) systems use fixed, task-specific interaction loops, limiting their ability to adapt to complex, long-horizon navigation and to general-purpose tasks beyond navigation. Even with a harness designed to help them complete navigation tasks, frontier VLMs still exhibit failures such as losing their bearings during extended exploration or stopping prematurely after mistaking a visually similar candidate for the intended target. We introduce WorldWalker, an approach for equipping general-purpose agents with embodied navigation capabilities. We build WorldWalker-Harness (WWH) by extending a general coding agent with navigation capab</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Drift-WAM: Tailoring Video and Action Objectives for One-Step World-Action Models (↑1)</title>
+      <link>https://huggingface.co/papers/2612.29867</link>
+      <guid isPermaLink="false">4eb5382c700c7fde</guid>
+      <pubDate>Thu, 17 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：解决单步动作采样使 RoboTwin 2.0 成功率从 93.1% 降至 68.9% 的问题，且无需预训练多步教师。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：视频分支提出未来视频对齐（FVA），将单遍特征对齐真实未来；动作分支对各动作分量分别施加漂移损失。</p>
+<p style='margin:4px 0'><strong>用途</strong>：面向需低延迟的机器人操控与世界-动作模型训练，关注具身智能推理加速的研究者值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.29867'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.29867 · upvotes=1
+We introduce Drift-WAM, a method for training one-step world-action models (WAMs) without a pretrained multi-step teacher. Recent efficient WAMs compute video features in a single pass, but iterative action sampling still dominates latency, and sampling actions in one step lowers the success rate on RoboTwin 2.0 from 93.1% to 68.9%. We address this drop by tailoring each branch&#x27;s objective to its role in one-step control. For the video branch, we find that action prediction depends on how much of the future its single-pass features capture rather than on the quality of the generated video, and propose Future Video Alignment (FVA), which aligns these features with those computed from the ground-truth future. For the action branch, a drifting loss applied separately to each action component </p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] PITA: Unified Multimodal Flow Modeling in Raw Pixel Space (↑10)</title>
+      <link>https://huggingface.co/papers/2612.30448</link>
+      <guid isPermaLink="false">26f62de4e3195285</guid>
+      <pubDate>Thu, 17 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：摆脱外部视觉编解码器与冻结潜空间限制，让单一Transformer直接在原始像素上统一建模图像与文本流。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出PITA，通过双向双教师对齐将几何与语义先验注入中间层，配合稳定单次像素-文本流建模及置信度门控并行文本解码。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合需要降低部署开销、保留空间结构与语义的多模态生成研究者和统一流模型实践者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.30448'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.30448 · upvotes=10
+Unified continuous multimodal flows model images and text inside a single flow-matching Transformer, yet existing methods still operate in frozen latent spaces through external visual codecs. This design imposes a single-encoder trade-off between spatial structure and semantics, adds deployment overhead, and relies on lossy fixed-resolution representations. In this work, we propose PITA, a unified continuous multimodal flow operating directly on raw pixels without external visual encoders or decoders at inference. During training, PITA internalizes complementary geometric and semantic priors into a middle Transformer layer through bidirectional dual-teacher alignment, paired with stabilized single-pass pixel-text flow modeling and confidence-gated parallel text decoding. Controlled compari</p></div>]]></description>
     </item>
     <item>
       <title>[Hugging Face Blog] Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch</title>
@@ -213,6 +233,26 @@ World models offer a scalable way to generate autonomous driving scenarios for p
 Modern software and terminal agents are post-trained and evaluated inside uniform &quot;greenhouse&quot; containers with permissive defaults, creating a structural train-inference environment mismatch that hides whether models can genuinely adapt to heterogeneous hosts. We introduce TwinEnv-Bench, a counterfactual benchmark of 93 scripting, systems, and data-engineering tasks paired across baseline and single-variable shifted Linux sandboxes under identical explicit-contract prompts, workspaces, and host-isolated verifiers, contrasting error-surfacing interactive-exposed shifts against sample-silent yet host-discoverable deployment-latent shifts. Across nine frontier models and 5,022 paired trajectories, 99.0% baseline competence collapses to 48.3% End-to-End Target Pass@1 and 33.6% strict three-run</p></div>]]></description>
     </item>
     <item>
+      <title>[HF Daily Papers] Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training (↑12)</title>
+      <link>https://huggingface.co/papers/2612.29491</link>
+      <guid isPermaLink="false">a827a05fc724e0c2</guid>
+      <pubDate>Wed, 16 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：破解长程智能体轨迹获取昂贵、依赖人工构建可执行环境合成的瓶颈，从自然网页语料实现规模化生产。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：筛查3.17亿网页记录，编译出115万条经审计、源锚定的真实多步轨迹，并以两个算子沿任务内依赖距离与多任务组合两轴扩展为长程监督。</p>
+<p style='margin:4px 0'><strong>用途</strong>：为智能体中训练提供长程训练数据来源；从事智能体训练与数据合成研究的团队最值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.29491'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.29491 · upvotes=12
+Long-horizon agent trajectories are expensive to obtain because most existing pipelines synthesize them in manually engineered executable environments. We present Web2LongTraj, a corpus-first pipeline that mines natural web corpora for real multi-step problem-solving records and compiles them into source-grounded agent trajectories, with actions and outcomes constrained by the source and observations audited for machine-output form. Screening 317 million web records, Web2LongTraj first yields 1.15 million audited trajectories. We then propose two operators that expand short trajectories into long-horizon supervision along two axes: within-task dependency distance and multi-task composition. AnchorStretch extends dependency distances within a trajectory: it first identifies an early premise</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Uni-MapX: Metric Point Clouds as Shared State for Robot-Use Agents (↑1)</title>
+      <link>https://huggingface.co/papers/2612.22483</link>
+      <guid isPermaLink="false">3b307d8749e9e8d6</guid>
+      <pubDate>Wed, 16 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：让语言模型机器人智能体突破“图像无度量”瓶颈，实现毫米级精确操作且无需深度传感器。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：以腕部RGB相机在线构建度量3D点云作为共享状态：点含精度与时效、剔除矛盾点；控制器据此预演，规划器按度量查询。</p>
+<p style='margin:4px 0'><strong>用途</strong>：RoboDojo任务零专项训练达98.58/100，适合具身智能与机器人操作研究者参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.22483'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.22483 · upvotes=1
+Language models can now operate robots: they look through the robot&#x27;s cameras, write control code, and read back what happened. Yet manipulation is metric. A plug meets its socket within millimetres, and images do not say where things are. We present Uni-MapX, a robot-use agent whose perception, planning and manipulation share one state: a metric 3D point cloud built online from RGB wrist-camera motion, without a depth sensor. Each point records its precision and recency; contradicted points are removed, and unseen space stays empty. The controller acts and previews against this cloud, while the planner queries it as measurements and metric views before committing to motion. On the RoboDojo Agent tasks without task-specific training, Uni-MapX scores 98.58/100 with GPT-6.3 Astra (98.7% succ</p></div>]]></description>
+    </item>
+    <item>
       <title>[Anthropic News] Advancing the Model Hardware Standard with Arm</title>
       <link>https://www.anthropic.com/news/model-hardware-standard-arm</link>
       <guid isPermaLink="false">7393a4b486c4823e</guid>
@@ -307,6 +347,16 @@ Generating camera-controllable 360° video from a few perspective images enables
 Agent harnesses control what large language models (LLMs) see and what they can do on a user&#x27;s machine. Bugs in a harness can silently corrupt agent reasoning and local execution. E.g., mis-paired tool results can cause repeated work that burns tokens without progress, while unrevoked tool calls can modify files after user cancellation. Preventing these failures requires async safety, a new correctness property we define for agent harnesses. However, achieving async safety is as error-prone as concurrent programming: events can mutate shared control state while a handler waits on I/O. Existing harnesses such as Pi and DeepSeek Harness have repeatedly fixed bugs that violate async safety. We observe that while harness ecosystems (e.g., UIs and plugins) are massive and evolve rapidly, the st</p></div>]]></description>
     </item>
     <item>
+      <title>[HF Daily Papers] CAESR-Bench: Benchmarking Coding Agents for Executable Scene Replication (↑0)</title>
+      <link>https://huggingface.co/papers/2612.19738</link>
+      <guid isPermaLink="false">75260112f49f1678</guid>
+      <pubDate>Fri, 11 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：首次系统量化编码智能体构建“可执行场景复刻”的能力，兼顾视觉保真与交互可靠性评估空白。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出CAESR-Bench基准，独立评估重建、仿真、控制、诊断四大能力，设12个任务族共60个任务。</p>
+<p style='margin:4px 0'><strong>用途</strong>：用于评测编码智能体的场景复刻短板，智能体及具身仿真方向研究者与开发者最值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.19738'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.19738 · upvotes=0
+Executable digital scene replicas for a target scene provide scalable environments for data generation, model training, and interactive experimentation. Coding agents offer a promising route to building these scene replicas by combining visual observation, code generation, and tool use. A useful scene replica requires not only 3D/4D visual fidelity, but also faithful responses to new inputs and reliable support for planning and control. This motivates our question: How far are Coding Agents from building faithful, Executable Scene Replicas (CAESR) of target scenes? We introduce \benchmark{} (pronounced as ``Caesar Bench&#x27;&#x27;), which independently assesses four complementary capabilities: Reconstruction, Simulation, Control, and Diagnosis, through twelve task families and sixty tasks across fi</p></div>]]></description>
+    </item>
+    <item>
       <title>[xAI] SpaceX Super Intelligence is a Leader in the latest IDC MarketScape for Agentic Coding and Software ...</title>
       <link>https://x.com/SpaceXSI/status/2131119334655238649</link>
       <guid isPermaLink="false">443cd2595811eeb1</guid>
@@ -334,6 +384,26 @@ Agent harnesses control what large language models (LLMs) see and what they can 
 <p style='margin:4px 0'><strong>用途</strong>：地方政府、社区居民及电力监管方评估 AI 数据中心项目时，可作为企业社区责任参考基准。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：xAI）· <a href='https://x.com/SpaceXSI/status/2131050536346505375'>查看原文 ↗</a></p><p style='margin:0'>Our commitments to every community where we build: 1. We pay for the power we use and don’t raise residential electric bills 2. We create jobs, add to the local tax base and invest in the economic development of communities 3. We work to protect the local environment and preserve wildlife 4. We strive to be as transparent as possible and publicly communicate our plans 💬 17 🔄 75 ❤️ 633 👀 38880 📊 78 ⚡ Powered by xgo.ing</p></div>]]></description>
     </item>
     <item>
+      <title>[HF Daily Papers] Demystifying Thinking With Images (↑1)</title>
+      <link>https://huggingface.co/papers/2612.12272</link>
+      <guid isPermaLink="false">f4f326978f0d3ee2</guid>
+      <pubDate>Mon, 07 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：首次系统揭示 Thinking With Images（定位-裁剪-聚焦图像辅助推理）的生效机制，澄清其真实收益边界。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：对 Thyme SFT、DeepEyes、Chain-of-Focus 三框架，在13个基准上系统消融测试时、SFT 与 RL 各阶段组件。</p>
+<p style='margin:4px 0'><strong>用途</strong>：多模态推理研究者可据此判断 TWI 各组件的实际价值，优化 RL 训练配方。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.12272'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.12272 · upvotes=1
+Thinking With Images (TWI) -- grounding a region, focusing on it through a cropped view, and referring to that view in subsequent reasoning -- is now a standard component of multimodal intelligence. With supervised fine-tuning (SFT) and reinforcement learning (RL), TWI consistently improves performance across a wide range of benchmarks. Despite its effectiveness, the mechanism behind these improvements is poorly understood. In this work, we demystify TWI by systematically ablating each of its components at test time, during SFT and during RL across three representative frameworks (Thyme SFT, DeepEyes and Chain-of-Focus), on thirteen benchmarks and on a set of images evaluated at controlled resolutions, and further examine the reduced-input RL recipe of HART. Our findings narrow the scope o</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents (↑23)</title>
+      <link>https://huggingface.co/papers/2612.10994</link>
+      <guid isPermaLink="false">80ed6620e3b1c0a8</guid>
+      <pubDate>Mon, 07 Dec 2026 07:52:03 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：让终端智能体的训练任务随模型短板自动演化，突破人工任务设计的扩展瓶颈。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出RTE：从模型已有任务尝试中定位缺失操作与可练习的中间状态，经技能嫁接、状态嫁接生成新任务并逐轮递归，由Environment Builder实现、Verifier Author据公开指令写测试。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于终端智能体的自动环境扩展与训练；关注Agent自动课程设计、自我改进训练的研究者值得参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.10994'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.10994 · upvotes=23
+Environment scaling expands the set of executable tasks available for training terminal agents. We introduce Recursive Task Evolution (RTE), which uses a model&#x27;s attempts on existing tasks to decide what to build next. A terminal agent&#x27;s attempts can reveal operations it misses and intermediate states where it could use more practice. Recursive Task Evolution uses these signals to decide what new training tasks should require and where they should begin. Skill grafting adapts an existing task to require a skill the model struggles to apply, while state grafting builds a new task from an intermediate state the model reached. Tasks constructed in one round can seed the next. An Environment Builder implements each change, and a separate Verifier Author writes tests from the public instruction</p></div>]]></description>
+    </item>
+    <item>
       <title>[HF Daily Papers] LQ-Molecule: Modeling all-atom biomolecular dynamics (↑4)</title>
       <link>https://huggingface.co/papers/2612.11317</link>
       <guid isPermaLink="false">cfa0a095a9591b02</guid>
@@ -342,6 +412,16 @@ Agent harnesses control what large language models (LLMs) see and what they can 
 <p style='margin:4px 0'><strong>做了什么</strong>：提出非马尔可夫生成模型，将多尺度记忆机制嵌入双轨时空扩散架构，建模蛋白、蛋白-配体复合物及核酸全原子动力学。</p>
 <p style='margin:4px 0'><strong>用途</strong>：基于显式溶剂溶质轨迹训练，可从单个结构生成数百纳秒轨迹，适合结构生物学与分子动力学研究者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.11317'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.11317 · upvotes=4
 Advances in biomolecular structure prediction have transformed structural biology, yet understanding the finite-temperature dynamics underlying molecular recognition, conformational transitions and biological function remains a central challenge. Here we introduce LQ-Molecule, a non-Markovian generative model of all-atom dynamics for proteins, non-covalent protein-ligand complexes and nucleic acids. Inspired by the history dependence arising from integrating out solvent degrees of freedom, LQ-Molecule incorporates a multiscale memory mechanism into a dual-track spatiotemporal diffusion architecture. Trained on explicit-solvent solute trajectories, LQ-Molecule generates multi-hundred-nanosecond trajectories from a single structure (without external equilibration or user-supplied multiple se</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] TurboReflect: Infrastructure Optimization for Efficient Agentic Reflection (↑0)</title>
+      <link>https://huggingface.co/papers/2612.27680</link>
+      <guid isPermaLink="false">3f664f85ef63f80e</guid>
+      <pubDate>Sat, 14 Nov 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：代理式反思通过链式生成、反馈、精化提升LLM可靠性，但推理成本成倍增长，系统级优化是降本关键。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出TurboReflect——免训练、模型无关，将反思程序作为整体加速：程序级复用前序KV缓存避免冗余prefill，并配合KV缓存量化。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于部署多阶段反思式LLM推理的场景，关注推理基础设施与成本的工程团队最值得参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.27680'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.27680 · upvotes=0
+Agentic reflection improves the reliability of large language models (LLMs) by chaining generation, feedback, and refinement stages over a shared context, while multiplying their inference cost. However, efficient agentic reflection faces two coupled challenges: inference engines run each stage as an independent request, causing redundant prefill of the shared context, and accelerating redundant decoding under KV cache quantization incurs deployment-dependent verification time over this context that can cancel its gains. We propose TurboReflect, a training-free, model-agnostic system that accelerates each reflection program as one unit. For the first challenge, program-level context reuse resumes each later stage from its predecessor&#x27;s KV cache in place, KV cache quantization fits more res</p></div>]]></description>
     </item>
     <item>
       <title>[Qwen Blog] Qwen3Guard: Real-time Safety for Your Token Stream</title>
