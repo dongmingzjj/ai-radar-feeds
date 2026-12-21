@@ -5,8 +5,62 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml</link>
     <description>精选 AI 一手信源与趋势仓库订阅源（Trendshift / GitHub Trending / HF Daily Papers / 模型与工程博客），每条保留原文并附 GLM-5.3-Flash 结构化中文导读。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 21 Dec 2026 15:18:36 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 18:19:19 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[GH Trending Daily] scenario-labs/skills (Python · 102 stars today)</title>
+      <link>https://github.com/scenario-labs/skills</link>
+      <guid isPermaLink="false">38892c6b8f6d4833</guid>
+      <pubDate>Mon, 21 Dec 2026 18:17:28 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：让任意 AI 智能体直接产出生产级图像、视频、音频与 3D 内容，打通创意生成工作流。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：技能自动选模型、消费前先报价，经 Scenario MCP 保证角色与品牌一致，并驱动 Blender、Maya、Unreal 等软件。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合游戏、影视、3D 内容团队将多媒体资产生成接入智能体工作流使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/scenario-labs/skills'>查看原文 ↗</a></p><p style='margin:0'>Python · 102 stars today — Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Hugging Face Blog] Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters</title>
+      <link>https://huggingface.co/blog/LiquidAI/lfm3-dflash2</link>
+      <guid isPermaLink="false">998b7d74e04c2835</guid>
+      <pubDate>Mon, 21 Dec 2026 18:12:39 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：LFM3 在笔记本和手机等端侧设备上最高提速 4.5 倍，推动端侧大模型推理更实用。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：为 LFM3 引入 DFlash2 drafter（起草模型）加速推理，实现最高 4.5 倍的性能提升。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合需要在笔记本、手机上部署 LFM3 的开发者，详情见 Hugging Face 博客。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Hugging Face Blog）· <a href='https://huggingface.co/blog/LiquidAI/lfm3-dflash2'>查看原文 ↗</a></p><p style='margin:0'>Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: A Herdr-inspired browser where everything is a customisable mod</title>
+      <link>https://describebrowser.com/</link>
+      <guid isPermaLink="false">a7412a9a62af5b2f</guid>
+      <pubDate>Mon, 21 Dec 2026 17:57:34 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：提出“一切皆 mod”的浏览器理念，把浏览器功能与界面彻底模块化，值得关注浏览器形态创新的方向。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：受 Herdr 启发开发 Describe 浏览器，将浏览器各部分设计为可自定义替换的 mod 组件。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合喜欢深度定制浏览体验、探索模块化浏览器理念的开发者与极客，可访问官网了解试用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://describebrowser.com/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Hugging Face Blog] From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano</title>
+      <link>https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck</link>
+      <guid isPermaLink="false">3a5b9ca7c2980d78</guid>
+      <pubDate>Mon, 21 Dec 2026 17:08:49 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：展示从自然语言提示到智能体实际控制机器人动作的完整链路，打通仿真与边缘部署两端。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：基于 NVIDIA Isaac Sim 仿真环境与 Jetson Orin Nano 边缘硬件，实现对 Microduck 的智能体控制。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合机器人开发、具身智能与边缘 AI 从业者参考“提示→动作”的智能体控制实践方案。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Hugging Face Blog）· <a href='https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck'>查看原文 ↗</a></p><p style='margin:0'>From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Werk by n8n – Open-source desktop app for running coding agents</title>
+      <link>https://github.com/n8n-io/werk</link>
+      <guid isPermaLink="false">0d503a51aebb5928</guid>
+      <pubDate>Mon, 21 Dec 2026 16:21:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：自动化平台 n8n 团队推出开源桌面应用 Werk，为运行 AI 编码代理提供专门工具，值得关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：发布开源桌面端应用，核心功能是运行编码代理，代码已在 GitHub 开放。</p>
+<p style='margin:4px 0'><strong>用途</strong>：需要在桌面环境中运行、管理 AI 编码代理的开发者，可从 GitHub 获取使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/n8n-io/werk'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[OpenAI News] Introducing OpenAI Voyager</title>
+      <link>https://openai.com/index/voyager</link>
+      <guid isPermaLink="false">ad37755d489c8e1a</guid>
+      <pubDate>Mon, 21 Dec 2026 14:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：OpenAI 推出专项计划 Voyager，向企业与研究者开放其下一代重大 AI 能力突破。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：发布新项目 Voyager，为公司和研究人员提供接触前沿 AI 能力的访问通道。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于解决长期存在难题、实现此前不可能成果，企业与研究者值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：OpenAI News）· <a href='https://openai.com/index/voyager'>查看原文 ↗</a></p><p style='margin:0'>OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.</p></div>]]></description>
+    </item>
     <item>
       <title>[GH Trending Daily] NVIDIA/garak (Python · 647 stars today)</title>
       <link>https://github.com/NVIDIA/garak</link>
@@ -107,6 +161,15 @@
 <p style='margin:4px 0'><strong>用途</strong>：需直接访问 GitHub 链接核实；对预训练索引方向感兴趣者可自行关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/Sudhendra/pretrain-index'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
     </item>
     <item>
+      <title>[OpenAI News] GPT-Ada helps physicists make progress on decades-old problems</title>
+      <link>https://openai.com/index/gpt-ada-physics</link>
+      <guid isPermaLink="false">0852f6fc36670b1b</guid>
+      <pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：AI 辅助物理学研究取得实质进展，有望攻克数十年悬而未决的难题。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：物理学家在两篇预印本中用 GPT-Ada 建模加速膨胀的宇宙，并推进标准模型的实时模拟。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合关注 AI for Science 的研究者与理论物理学家参考借鉴。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：OpenAI News）· <a href='https://openai.com/index/gpt-ada-physics'>查看原文 ↗</a></p><p style='margin:0'>In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.</p></div>]]></description>
+    </item>
+    <item>
       <title>[HN Show] Show HN: Nanosimulations.com - Public case to accelerate molecular manufacturing</title>
       <link>https://nanosimulations.com/</link>
       <guid isPermaLink="false">cf4a7fe5f806ff24</guid>
@@ -114,6 +177,15 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将分子制造相关案例公开化，为这一前沿领域提供可借鉴的参考，推动其加速发展。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：上线 Nanosimulations.com，发布面向分子制造的公开案例，旨在加速该领域进展。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合关注分子制造、纳米技术的开发者与研究者查看、借鉴或参与讨论。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://nanosimulations.com/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[OpenAI News] The next generation of game development</title>
+      <link>https://openai.com/index/next-generation-game-development</link>
+      <guid isPermaLink="false">3473ef4d1c7ac127</guid>
+      <pubDate>Mon, 21 Dec 2026 05:44:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：OpenAI 用自家模型两周打造两款完整游戏，验证 AI 深度参与游戏开发的可行性。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：采用 GPT-Ada 在两周内开发两款游戏：与电影人协作改编 CRITTERZ，并从零构建 Bite Size Town。</p>
+<p style='margin:4px 0'><strong>用途</strong>：游戏开发者与创意团队可参考此流程，用 AI 加速原型制作与内容迭代。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：OpenAI News）· <a href='https://openai.com/index/next-generation-game-development'>查看原文 ↗</a></p><p style='margin:0'>OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.</p></div>]]></description>
     </item>
     <item>
       <title>[HN Show] Show HN: Everyone's building agents. I built a daily sanity checkbox</title>
@@ -195,6 +267,15 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：登上 Trendshift 热榜的开源仓库，主题指向“无损缩放”，热度信号值得关注。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：原文抓取内容为空（仅残留页面样式代码），具体技术方案无法确认。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合关注无损缩放/画质增强方向者，自行访问仓库获取实际功能详情。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/waychefprize/lossless-scaling'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[TLDR AI] Gemini Helium ⚡, Muse Glimmer 1.5 💻, GPT-Live-1.2 🎥</title>
+      <link>https://tldr.tech/ai/2026-12-21</link>
+      <guid isPermaLink="false">a953ad287f09f633</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Gemini Helium、Muse Glimmer 1.5、GPT-Live-1.2 三款AI产品同日更新，反映多条产品线并行推进。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：TLDR AI 2026-12-21 期刊汇总了这三项发布，正文仅列名称，未提供具体参数与功能细节。</p>
+<p style='margin:4px 0'><strong>用途</strong>：关注 Gemini、Muse、GPT 系列动态的用户可点原文链接查看各版本的详细更新内容。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：TLDR AI）· <a href='https://tldr.tech/ai/2026-12-21'>查看原文 ↗</a></p><p style='margin:0'>Gemini Helium ⚡, Muse Glimmer 1.5 💻, GPT-Live-1.2 🎥</p></div>]]></description>
     </item>
     <item>
       <title>[HN Show] Show HN: 108-Lecture ML Book with 53k MathML and 165 Figures in 1 Offline HTML</title>
@@ -584,6 +665,15 @@
 <p style='margin:4px 0'><strong>用途</strong>：关注欧盟数字监管、搜索数据政策与隐私保护的研究者及政策制定者值得参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Google Research）· <a href='https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/'>查看原文 ↗</a></p><p style='margin:0'>Machine Intelligence</p></div>]]></description>
     </item>
     <item>
+      <title>[HN Show] Show HN: Rumio Assets, the physics layer for SIM-ready objects</title>
+      <link>https://tryrumio.com/assets</link>
+      <guid isPermaLink="false">117d97bc3348b7cf</guid>
+      <pubDate>Fri, 18 Dec 2026 21:41:34 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为仿真就绪（SIM-ready）对象提供统一物理层，指向降低 3D/仿真对象接入物理能力门槛的方向。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：作者发布 Rumio Assets，定位为面向 SIM-ready 对象的物理层（原帖暂无技术细节，仅有讨论入口）。</p>
+<p style='margin:4px 0'><strong>用途</strong>：从事仿真、数字孪生或 3D 交互开发的团队可访问其站点与 HN 评论区进一步了解与验证。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://tryrumio.com/assets'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
       <title>[Simon Willison] Search open data portals and import data into Datasette (Datasette Advent Day 18)</title>
       <link>https://simonwillison.net/2026/Dec/18/search-open-data-portals/</link>
       <guid isPermaLink="false">7933390ea7515511</guid>
@@ -853,100 +943,6 @@ Small-scale language model pretraining routinely guides billion-parameter recipe
 <p style='margin:4px 0'><strong>做了什么</strong>：构建事实级溯源的MergeWorld基准，结合OLMo-2-1B控制实验与五个1.5B-8B真实合并验证保留不对称性。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合做模型合并、微调集成的研究者与工程师，评估合并后模型是否丢失父模型独有能力。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.30467'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.30467 · upvotes=2
 Does weight averaging of fine-tuned language models genuinely combine each parent&#x27;s specialized knowledge, or does it preserve shared capabilities while quietly erasing branch-exclusive facts? We investigate this retention asymmetry, where flat loss barriers and strong overall scores mask selective forgetting: a merged Llama-3-8B checkpoint beats both parents on aggregate candidate-strip accuracy while losing 33-49% of parent-exclusive items. We introduce MergeWorld, a controlled environment with exact fact-level provenance, paired with controlled OLMo-2-1B interventions and five 1.5B-8B fine-tuned merges. Across controlled and real merges, we uncover pervasive Silent Exclusive-Fact Loss: equal-weight averaging retains only 29-47% of branch-exclusive facts in MergeWorld, a selective drop t</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] CoTWatch: Activation Oracles as Chain-of-Thought Monitors (↑3)</title>
-      <link>https://huggingface.co/papers/2612.30946</link>
-      <guid isPermaLink="false">8db9204d75fe76f1</guid>
-      <pubDate>Thu, 17 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将激活预言机引入思维链监控，为检测潜在危险的推理过程提供安全评诂新路径。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：构建 CoTWatch 基准，含 7 项推理中段监控任务及多语言切分，评估 AO 信息提取与分布偏移鲁棒性。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合 LLM 安全研究者，用于评估和选型基于激活预言机的思维链监控方案。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.30946'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.30946 · upvotes=3
-Activation oracles (AOs) are models trained to answer natural-language questions about a model&#x27;s activations. Here, we investigate to what extent activation oracles are suitable as chain-of-thought (CoT) monitors to flag potentially dangerous reasoning traces. Crucially, we study AOs&#x27; efficacy on CoT-related tasks, whether AOs are able to extract more information than surfaced in the reasoning trace, and to what extent trained monitors are robust against distribution shift. To facilitate our experiments, we introduce CoTWatch, a benchmark of seven mid-reasoning monitoring tasks labeled by the monitored model&#x27;s own behavior, with a multilingual split in Chinese, German, Persian, and Swahili. Our results show that existing AOs encode more information than their supplied answers -- which we c</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Hugging Face Blog] Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch</title>
-      <link>https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</link>
-      <guid isPermaLink="false">6682d2781142fd73</guid>
-      <pubDate>Thu, 17 Dec 2026 17:52:43 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：IBM Granite 推出 Granite Switch，主打与前沿大模型协同增强，为大小模型搭配使用提供了新选择。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：在 Hugging Face 发布 Granite Switch 4.1.2，定位为辅助、增强前沿模型能力的配套模型。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合需要让专用模型与前沿大模型配合工作的团队，可前往 Hugging Face 博客了解及获取模型。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Hugging Face Blog）· <a href='https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2'>查看原文 ↗</a></p><p style='margin:0'>Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Tiny Camera with Lidar and SLAM for drones and robots</title>
-      <link>https://mightycamera.com/pro</link>
-      <guid isPermaLink="false">5131ca44a5f60abd</guid>
-      <pubDate>Thu, 17 Dec 2026 17:41:40 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：把激光雷达与SLAM集成进微型相机，有望降低无人机和机器人空间感知方案的门槛与复杂度。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：开发者在HN发布MightyCamera Pro——一款带LiDAR、支持SLAM的微型相机模块，用于定位与建图。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合无人机、机器人及自主导航领域开发者关注，可考察其避障、导航等感知场景的适配性。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://mightycamera.com/pro'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Google AI Blog] Introducing EmbeddingGemma for Biomedicine</title>
-      <link>https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/</link>
-      <guid isPermaLink="false">46be169062de5c1e</guid>
-      <pubDate>Thu, 17 Dec 2026 17:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Google 推出面向生物医学的嵌入模型，支持私有部署与多模态处理，推动医疗科研中隐私保护的 AI 检索与分类。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：发布 EmbeddingGemma 生物医学版，支持文本、图像与单细胞数据的统一嵌入，用于构建私有多模态搜索与分类。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合需隐私保护的医疗及生物机构构建跨模态检索、分类应用，医疗信息化与生物信息开发者值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Google AI Blog）· <a href='https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/'>查看原文 ↗</a></p><p style='margin:0'>Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Google AI Blog] Try the new Google Finance app on iOS for real-time market data and instant insights.</title>
-      <link>https://blog.google/products-and-platforms/products/search/google-finance-ios-app/</link>
-      <guid isPermaLink="false">5f2ff78ded257554</guid>
-      <pubDate>Thu, 17 Dec 2026 17:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Google Finance 新应用登陆 iOS，把实时行情与 AI 洞察整合到移动端，值得关注。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：推出 iOS 版应用，支持实时市场数据跟踪投资组合，并提供即时 AI 洞察。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合 iOS 用户随时监控持仓、获取市场分析；下载应用即可体验。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Google AI Blog）· <a href='https://blog.google/products-and-platforms/products/search/google-finance-ios-app/'>查看原文 ↗</a></p><p style='margin:0'>The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Google AI Blog] What artists taught us about creative tools in 2026</title>
-      <link>https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/</link>
-      <guid isPermaLink="false">2473ed668fb48d2e</guid>
-      <pubDate>Thu, 17 Dec 2026 14:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Google 总结艺术家对 AI 创作工具的真实需求，为工具开发提供方向参考。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：梳理 2026 年导演、音乐人、设计师与策展人的反馈，提炼出 4 条要点。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合关注 AI 创作工具演进的开发者、产品团队及创意从业者阅读。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Google AI Blog）· <a href='https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/'>查看原文 ↗</a></p><p style='margin:0'>Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Benchmarking Embodied Fluid Intelligence (↑9)</title>
-      <link>https://huggingface.co/papers/2612.29393</link>
-      <guid isPermaLink="false">eb2e943d26a9dbc7</guid>
-      <pubDate>Thu, 17 Dec 2026 13:51:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：填补具身流体智能评测空白，量化衡量模型从第一人称视角在陌生3D环境中推断并利用可行动结构的能力。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：发布Flint基准，含283个沉浸式物理谜题；智能体仅凭视觉、无特权信息，需自行推断目标并操纵环境机制完成。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合评测具身智能体的泛化推理能力；结果显示前沿模型成功率从25.6%发生剧变，具身AI研究者值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.29393'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.29393 · upvotes=9
-We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person perspective in immersive three-dimensional environments. We present Flint, a benchmark of 283 physical puzzles staged in immersive environments. The agent perceives each environment from first-person perspective, using vision, with no privileged information. The agent must infer the environment&#x27;s objective from the layout and appearance of the environment itself -- and then achieve the objective by physically manipulating the environment&#x27;s mechanisms. Our experimental results indicate that embodied fluid intelligence in frontier models has undergone a dramatic transformation. The success rate of frontier models on Flint went from 25.6% </p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] A^2-JEPA: From Continuation to Consequences, Learning Action Dynamics in JEPA World Models (↑7)</title>
-      <link>https://huggingface.co/papers/2612.28528</link>
-      <guid isPermaLink="false">2266ce50c029542e</guid>
-      <pubDate>Thu, 17 Dec 2026 07:24:06 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：指出专家演示训练的 JEPA 世界模型学到的是“延续”而非“后果”，难以泛化到专家轨迹之外的目标，切中现有方法忽视的数据局限。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出 A^2-JEPA 框架，数据采集时扰动专家动作以暴露不同动作的后果（动作激发），并用逆动力学推断实际执行的动作（动作推断）。</p>
-<p style='margin:4px 0'><strong>用途</strong>：面向潜在空间目标条件规划与世界模型训练；研究机器人学习、JEPA 及世界模型泛化的人值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.28528'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.28528 · upvotes=7
-Joint-embedding predictive architecture (JEPA) world models have proven effective for goal-conditioned planning in latent space. However, they are often trained on expert demonstrations, limiting their ability to generalize to goals beyond expert trajectories. Most existing methods improve the planner or the model, but leave this data limitation unaddressed. We argue that expert-trained models learn continuation rather than consequences, because the expert&#x27;s action is almost entirely determined by the state. We propose A^2-JEPA, a framework that combines action excitation with action inference. Action excitation perturbs the expert&#x27;s commands during data collection to expose the consequences of different actions, while action inference uses inverse dynamics to predict the executed actions </p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis (↑12)</title>
-      <link>https://huggingface.co/papers/2612.28290</link>
-      <guid isPermaLink="false">426c7becedfaf9fd</guid>
-      <pubDate>Thu, 17 Dec 2026 04:52:55 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：破解搜索智能体训练痛点——真实搜索反复执行成本高，且训练题目随智能体能力提升而失效，使训练始终落在能力前沿。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：基于 Qwen3.5-35B-A3B 训练 Cirrus-Search-35B，用自身搜索反馈合成下一轮训练问题，并构建 6.45 亿文档本地环境模拟真实网页搜索以降本。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合研发需长程检索、证据判断与工具选择能力的搜索智能体的团队；关注自提升式后训练与任务合成方法的研究者值得参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.28290'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.28290 · upvotes=12
-Search lets agents investigate questions beyond their training data by combining evidence across pages. Post-training can teach agents to retain findings over long searches, judge when the evidence supports an answer, and choose tools and queries to fill gaps. Developing these skills, however, requires repeated, potentially costly searches and questions that remain challenging as the agent improves. We therefore train Cirrus-Search-35B from Qwen3.5-35B-A3B, using its own searches to refine the questions it trains on next. To reduce costs, we build a local environment that approximates live web search over 645 million documents so the agent can generalize to live search. During question synthesis, evidence graphs from hyperlinked Wikipedia articles supply clues, and local searches gauge que</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Anthropic News] Introducing Claude Conjectures</title>
-      <link>https://www.anthropic.com/conjectures</link>
-      <guid isPermaLink="false">cad17b176b83a1c0</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：AI 大规模参与科学发现——Claude 挖掘公共科学数据，产出数万条生物学候选发现，开放共享并配套巨额资助。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：Anthropic 科学家与 Claude 协作检索公共科学数据中的显著模式，筛选最有前景的想法形成开放目录，并提供最高 1 亿美元资助。</p>
-<p style='margin:4px 0'><strong>用途</strong>：生物学领域科研人员可在开放目录中选取候选发现、申请资助，开展实验验证与深入研究。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Anthropic News）· <a href='https://www.anthropic.com/conjectures'>查看原文 ↗</a></p><p style='margin:0'>Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.</p></div>]]></description>
     </item>
   </channel>
 </rss>

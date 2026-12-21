@@ -5,8 +5,53 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml</link>
     <description>Hugging Face Daily Papers + HF Blog + OpenAI / Anthropic / Qwen / DeepSeek / Google AI / xAI 官方动态</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 21 Dec 2026 15:18:36 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 18:19:19 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Hugging Face Blog] Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters</title>
+      <link>https://huggingface.co/blog/LiquidAI/lfm3-dflash2</link>
+      <guid isPermaLink="false">998b7d74e04c2835</guid>
+      <pubDate>Mon, 21 Dec 2026 18:12:39 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：LFM3 在笔记本和手机等端侧设备上最高提速 4.5 倍，推动端侧大模型推理更实用。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：为 LFM3 引入 DFlash2 drafter（起草模型）加速推理，实现最高 4.5 倍的性能提升。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合需要在笔记本、手机上部署 LFM3 的开发者，详情见 Hugging Face 博客。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Hugging Face Blog）· <a href='https://huggingface.co/blog/LiquidAI/lfm3-dflash2'>查看原文 ↗</a></p><p style='margin:0'>Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Hugging Face Blog] From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano</title>
+      <link>https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck</link>
+      <guid isPermaLink="false">3a5b9ca7c2980d78</guid>
+      <pubDate>Mon, 21 Dec 2026 17:08:49 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：展示从自然语言提示到智能体实际控制机器人动作的完整链路，打通仿真与边缘部署两端。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：基于 NVIDIA Isaac Sim 仿真环境与 Jetson Orin Nano 边缘硬件，实现对 Microduck 的智能体控制。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合机器人开发、具身智能与边缘 AI 从业者参考“提示→动作”的智能体控制实践方案。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Hugging Face Blog）· <a href='https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck'>查看原文 ↗</a></p><p style='margin:0'>From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano</p></div>]]></description>
+    </item>
+    <item>
+      <title>[OpenAI News] Introducing OpenAI Voyager</title>
+      <link>https://openai.com/index/voyager</link>
+      <guid isPermaLink="false">ad37755d489c8e1a</guid>
+      <pubDate>Mon, 21 Dec 2026 14:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：OpenAI 推出专项计划 Voyager，向企业与研究者开放其下一代重大 AI 能力突破。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：发布新项目 Voyager，为公司和研究人员提供接触前沿 AI 能力的访问通道。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于解决长期存在难题、实现此前不可能成果，企业与研究者值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：OpenAI News）· <a href='https://openai.com/index/voyager'>查看原文 ↗</a></p><p style='margin:0'>OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[OpenAI News] GPT-Ada helps physicists make progress on decades-old problems</title>
+      <link>https://openai.com/index/gpt-ada-physics</link>
+      <guid isPermaLink="false">0852f6fc36670b1b</guid>
+      <pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：AI 辅助物理学研究取得实质进展，有望攻克数十年悬而未决的难题。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：物理学家在两篇预印本中用 GPT-Ada 建模加速膨胀的宇宙，并推进标准模型的实时模拟。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合关注 AI for Science 的研究者与理论物理学家参考借鉴。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：OpenAI News）· <a href='https://openai.com/index/gpt-ada-physics'>查看原文 ↗</a></p><p style='margin:0'>In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[OpenAI News] The next generation of game development</title>
+      <link>https://openai.com/index/next-generation-game-development</link>
+      <guid isPermaLink="false">3473ef4d1c7ac127</guid>
+      <pubDate>Mon, 21 Dec 2026 05:44:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：OpenAI 用自家模型两周打造两款完整游戏，验证 AI 深度参与游戏开发的可行性。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：采用 GPT-Ada 在两周内开发两款游戏：与电影人协作改编 CRITTERZ，并从零构建 Bite Size Town。</p>
+<p style='margin:4px 0'><strong>用途</strong>：游戏开发者与创意团队可参考此流程，用 AI 加速原型制作与内容迭代。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：OpenAI News）· <a href='https://openai.com/index/next-generation-game-development'>查看原文 ↗</a></p><p style='margin:0'>OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.</p></div>]]></description>
+    </item>
     <item>
       <title>[Google AI Blog] Google’s 2026 year in review: Research breakthroughs for the agentic era</title>
       <link>https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/</link>
@@ -199,6 +244,36 @@ Does weight averaging of fine-tuned language models genuinely combine each paren
 Activation oracles (AOs) are models trained to answer natural-language questions about a model&#x27;s activations. Here, we investigate to what extent activation oracles are suitable as chain-of-thought (CoT) monitors to flag potentially dangerous reasoning traces. Crucially, we study AOs&#x27; efficacy on CoT-related tasks, whether AOs are able to extract more information than surfaced in the reasoning trace, and to what extent trained monitors are robust against distribution shift. To facilitate our experiments, we introduce CoTWatch, a benchmark of seven mid-reasoning monitoring tasks labeled by the monitored model&#x27;s own behavior, with a multilingual split in Chinese, German, Persian, and Swahili. Our results show that existing AOs encode more information than their supplied answers -- which we c</p></div>]]></description>
     </item>
     <item>
+      <title>[HF Daily Papers] jina-embeddings-v5.1-omni: Improving Embeddings Across Tasks and Modalities (↑1)</title>
+      <link>https://huggingface.co/papers/2612.31221</link>
+      <guid isPermaLink="false">db8e292c88320c5d</guid>
+      <pubDate>Thu, 17 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Jina 发布两个全模态嵌入模型（0.95B/1.56B），统一覆盖文本、图像、文档、视频、音频五种模态。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：在 v5-omni 基础上分阶段继续训练，训练模态投影器并为视觉/音频编码器加 LoRA，用文档选择性自蒸馏防遗忘。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合构建跨模态检索、搜索与分类系统的开发者，五个基准（MTEB 等）验证效果可参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.31221'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.31221 · upvotes=1
+We introduce jina-embeddings-v5.1-omni-nano (0.95B parameters) and jina-embeddings-v5.1-omni-small (1.56B), two omni-modal embedding models for text, image, documents, video and audio. We evaluate both models on five benchmarks spanning text, image, audio, video and mixed modalities (MTEB Multilingual v2, MIEB, MAEB, MVEB and MMEB-V3). We extend jina-embeddings-v5-omni through staged continued training while mitigating forgetting of existing capabilities. Whereas v5-omni trains only modality projectors, we further train the projectors, introduce LoRA adapters into the vision and audio encoders, and adapt the text task LoRAs. Document-selective self-distillation preserves visual document retrieval, and supervised and label-anchored contrastive losses improve classification. We also expand t</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Spinning Straw into Gold: Small Amounts of Synthetic Derivations Improve Reasoning in Instruction-Tuned Models (↑1)</title>
+      <link>https://huggingface.co/papers/2612.04365</link>
+      <guid isPermaLink="false">628b11618550c4fe</guid>
+      <pubDate>Thu, 17 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：证明由短程序生成、构造即正确且不含世界知识的合成推理数据，能低成本大幅提升指令微调模型的演绎推理能力。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：用程序生成多跳演绎问题及解，替换指令数据中5-40%，使Qwen2.5-7B在ProofWriter提升至多15分，超越同语料14B/32B模型。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合需增强模型多步推理、逻辑链训练的团队；对研究合成数据替代模型生成数据者最有参考价值。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.04365'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.04365 · upvotes=1
+Synthetic instruction-tuning data is usually written by another language model. We study the opposite extreme, multi-hop deduction problems and solutions written by a short program, which are correct by construction and contain no world knowledge. Replacing 5-40% of an instruction-tuning mixture with such documents raises the accuracy of Qwen2.5-7B on ProofWriter at depth 3 by up to 15 points, above Qwen2.5-14B and 32B trained on the same corpus, and by up to 6.4 points on FOLIO, 6.7 on the multi-step subtasks of BIG-Bench Hard and 4.4 on GPQA-Diamond, while general benchmarks stay mostly unchanged. With 1% of the mixture, 93-98% of the model&#x27;s derivations for held-out 25-step problems are correct, against 0.3% for the baseline. The same number of additional model-written reasoning example</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions (↑1)</title>
+      <link>https://huggingface.co/papers/2612.31328</link>
+      <guid isPermaLink="false">480099fb29f96ad8</guid>
+      <pubDate>Thu, 17 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：绕过构建和运行在线 RL 环境这一瓶颈，让 LLM 智能体直接从离线交互记录中做 on-policy 强化学习。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：将离线轨迹转为自监督任务——把动作或观测替换为合理替代项，奖励策略在单次响应中识别出被替换处。</p>
+<p style='margin:4px 0'><strong>用途</strong>：在智能体基准上优于行为克隆与世界模型基线，可作在线 RL 的有效初始化，适合智能体 RL 研究者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.31328'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.31328 · upvotes=1
+Online reinforcement learning (RL) has driven progress in large language model (LLM) agents, but building and running RL environments that faithfully simulate real-world workflows has become a bottleneck. We propose SOLO, a framework for on-policy RL from recorded interactions (i.e., offline trajectories) without building or simulating such environments. Our key idea is to turn offline trajectories into self-supervised tasks that train agents to reason about how actions play out in the environment. Specifically, we replace random actions or observations with plausible alternatives and reward the policy for identifying them in a single response. Across agent benchmarks, SOLO outperforms behavior cloning and world modeling baselines and provides an effective initialization for online RL. Mor</p></div>]]></description>
+    </item>
+    <item>
       <title>[Hugging Face Blog] Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch</title>
       <link>https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</link>
       <guid isPermaLink="false">6682d2781142fd73</guid>
@@ -233,6 +308,16 @@ Activation oracles (AOs) are models trained to answer natural-language questions
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Google 总结艺术家对 AI 创作工具的真实需求，为工具开发提供方向参考。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：梳理 2026 年导演、音乐人、设计师与策展人的反馈，提炼出 4 条要点。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合关注 AI 创作工具演进的开发者、产品团队及创意从业者阅读。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Google AI Blog）· <a href='https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/'>查看原文 ↗</a></p><p style='margin:0'>Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking (↑1)</title>
+      <link>https://huggingface.co/papers/2612.29448</link>
+      <guid isPermaLink="false">75e5cba77155dcbb</guid>
+      <pubDate>Thu, 17 Dec 2026 13:59:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：破解GRPO随机采样需求与视频流匹配模型确定性ODE生成的根本冲突，绕开低效收敛慢的ODE转SDE方案。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出RankGPO组内策略优化算法，直接从同一prompt生成样本间的相对排序（listwise ranking）学习，实现奖励对齐。</p>
+<p style='margin:4px 0'><strong>用途</strong>：面向视频流匹配/扩散模型的对齐训练场景，适合研究视频生成后训练与策略优化的团队关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.29448'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.29448 · upvotes=1
+Group Relative Policy Optimization (GRPO) has driven remarkable progress in aligning large language models, but extending it to video diffusion models remains a severe bottleneck. The most efficient video samplers are flow-matching models built on deterministic ODE-based generative processes, and this determinism fundamentally conflicts with the stochastic sampling that GRPO&#x27;s policy-gradient framework requires. Existing work bridges the gap through ODE-to-SDE conversion, transforming the deterministic ODE into an equivalent SDE to inject the noise GRPO needs, but the resulting samplers are inefficient and converge slowly. We propose a groupwise policy optimization algorithm that directly learns from the relative ranking among samples drawn from the same prompt. Intuitively, the model is t</p></div>]]></description>
     </item>
     <item>
       <title>[HF Daily Papers] Benchmarking Embodied Fluid Intelligence (↑9)</title>
@@ -447,6 +532,16 @@ Generating camera-controllable 360° video from a few perspective images enables
 <p style='margin:4px 0'><strong>用途</strong>：官方已发布接入指南；适合需要桌面任务自动化、构建 Agent 应用的开发者与效率型用户关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：DeepSeek）· <a href='https://x.com/deepseek_ai/status/2132452697710457175'>查看原文 ↗</a></p><p style='margin:0'>🖥️ Computer Use Agent: Let DeepSeek take the wheel V4.1-Flash-1214 brings major improvements to long-horizon computer use. With the right agent framework, permissions and clear instructions, it can read your screen, operate your computer in the background and complete complex tasks for you. 📖 Setup guide api-docs.deepseek.com/guides/compute… Lh 2/5 Your browser does not support the video tag. 🔗 View on Twitter Your browser does not support the video tag. 🔗 View on Twitter 💬 92 🔄 170 ❤️ 4040 👀 587027 📊 507 ⚡ Powered by xgo.ing</p></div>]]></description>
     </item>
     <item>
+      <title>[HF Daily Papers] GenMap: Scaling Feed-Forward 3D Reconstruction with Video Generative Priors (↑1)</title>
+      <link>https://huggingface.co/papers/2612.22925</link>
+      <guid isPermaLink="false">f3562efa57b2ccc2</guid>
+      <pubDate>Sun, 13 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：证明视频扩散模型比DINO类图像编码器更适合作为前馈3D重建基础，且容量越大几何精度增益越显著。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出GenMap，结合预训练视频扩散Transformer与直接几何解码，单次前向从稀疏无位姿图像联合预测几何、相机位姿、内参与真实尺度。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于多视角3D重建与相机标定场景，关注可扩展自监督与几何预测的研究者值得留意。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.22925'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.22925 · upvotes=1
+Most multi-view feed-forward 3D reconstruction models build on image encoders pretrained through self-distillation (e.g., DINO). We show that video diffusion models offer a stronger foundation for scaling 3D reconstruction, delivering greater gains in geometric accuracy as pretrained model capacity increases. Video generation provides scalable self-supervision for learning relationships across observations, but transferring these priors to multi-view geometric prediction requires an effective architecture. We introduce GenMap, a feed-forward model that combines pretrained video diffusion transformers with direct geometric decoding to jointly predict scene geometry, camera poses, intrinsics, and metric scale from sparse, unposed images in a single forward pass. Using the same training data,</p></div>]]></description>
+    </item>
+    <item>
       <title>[HF Daily Papers] vHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture (↑1)</title>
       <link>https://huggingface.co/papers/2612.20556</link>
       <guid isPermaLink="false">26e8e293f733b863</guid>
@@ -484,100 +579,6 @@ Recent studies suggest that pretrained video generation models already have visu
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：xAI 旗下 Grok Build 在 IDC MarketScape 智能体编程与软件工程技术评测中获评领导者，标志其进入该领域第一梯队。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：构建 Grok Build 一体化智能体软件开发平台，覆盖从编辑器到云端智能体的完整开发流程。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合开发者用智能体方式完成软件编码与工程任务；评测详情可查阅 grok.com 上的 IDC 摘录。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：xAI）· <a href='https://x.com/SpaceXSI/status/2131119334655238649'>查看原文 ↗</a></p><p style='margin:0'>SpaceX Super Intelligence is a Leader in the latest IDC MarketScape for Agentic Coding and Software Engineering Technologies. We believe it reflects what we’re building with Grok Build: one platform for agentic software development, from the editor to cloud agents. Access our excerpt to learn more: grok.com/resources/idc-… 💬 183 🔄 267 ❤️ 2604 👀 14844248 📊 426 ⚡ Powered by xgo.ing</p></div>]]></description>
-    </item>
-    <item>
-      <title>[xAI] We’re building superintelligence to create a more exciting and abundant future for humanity. It star...</title>
-      <link>https://x.com/SpaceXSI/status/2131050534261887128</link>
-      <guid isPermaLink="false">5a69017c9b6b0e66</guid>
-      <pubDate>Thu, 10 Dec 2026 15:36:55 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：xAI/SpaceX 公开超级智能与超算园区建设的社区承诺，凸显其对社会影响的表态。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：宣布各园区预计社区投资 1640 亿美元、税收贡献约 16 亿美元，并发布详细承诺页面。</p>
-<p style='margin:4px 0'><strong>用途</strong>：关注 AI 基础设施落地、政企关系与社区责任的人士可查阅 spacex.com/updates 了解详情。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：xAI）· <a href='https://x.com/SpaceXSI/status/2131050534261887128'>查看原文 ↗</a></p><p style='margin:0'>We’re building superintelligence to create a more exciting and abundant future for humanity. It starts with the communities where we build. Across our campuses, our projected community investment is $164 billion, with estimated tax contributions totaling $1.6 billion. SpaceX @SpaceX We build the world’s largest supercomputers to better understand the universe, advance scientific discovery, and create a more exciting and abundant future for humanity. We’re committed to delivering long-lasting value for the communities where we build our supercomputer campuses. Today, we&#x27;re sharing our commitments to every community where we build → spacex.com/updates#superc… 🔗 View Quoted Tweet 💬 149 🔄 448 ❤️ 4331 👀 183804 📊 433 ⚡ Powered by xgo.ing</p></div>]]></description>
-    </item>
-    <item>
-      <title>[xAI] Our commitments to every community where we build: 1. We pay for the power we use and don’t raise r...</title>
-      <link>https://x.com/SpaceXSI/status/2131050536346505375</link>
-      <guid isPermaLink="false">358a88f8110e58f3</guid>
-      <pubDate>Thu, 10 Dec 2026 15:36:55 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：AI 数据中心耗电引发社区争议，xAI 公开四项建厂承诺，回应电力与环境关切。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：公布经营地四原则：自付电费不涨居民电价、创就业增税收、保护环境与野生动物、公开透明沟通规划。</p>
-<p style='margin:4px 0'><strong>用途</strong>：地方政府、社区居民及电力监管方评估 AI 数据中心项目时，可作为企业社区责任参考基准。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：xAI）· <a href='https://x.com/SpaceXSI/status/2131050536346505375'>查看原文 ↗</a></p><p style='margin:0'>Our commitments to every community where we build: 1. We pay for the power we use and don’t raise residential electric bills 2. We create jobs, add to the local tax base and invest in the economic development of communities 3. We work to protect the local environment and preserve wildlife 4. We strive to be as transparent as possible and publicly communicate our plans 💬 17 🔄 75 ❤️ 633 👀 38880 📊 78 ⚡ Powered by xgo.ing</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Demystifying Thinking With Images (↑1)</title>
-      <link>https://huggingface.co/papers/2612.12272</link>
-      <guid isPermaLink="false">f4f326978f0d3ee2</guid>
-      <pubDate>Mon, 07 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：首次系统揭示 Thinking With Images（定位-裁剪-聚焦图像辅助推理）的生效机制，澄清其真实收益边界。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：对 Thyme SFT、DeepEyes、Chain-of-Focus 三框架，在13个基准上系统消融测试时、SFT 与 RL 各阶段组件。</p>
-<p style='margin:4px 0'><strong>用途</strong>：多模态推理研究者可据此判断 TWI 各组件的实际价值，优化 RL 训练配方。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.12272'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.12272 · upvotes=1
-Thinking With Images (TWI) -- grounding a region, focusing on it through a cropped view, and referring to that view in subsequent reasoning -- is now a standard component of multimodal intelligence. With supervised fine-tuning (SFT) and reinforcement learning (RL), TWI consistently improves performance across a wide range of benchmarks. Despite its effectiveness, the mechanism behind these improvements is poorly understood. In this work, we demystify TWI by systematically ablating each of its components at test time, during SFT and during RL across three representative frameworks (Thyme SFT, DeepEyes and Chain-of-Focus), on thirteen benchmarks and on a set of images evaluated at controlled resolutions, and further examine the reduced-input RL recipe of HART. Our findings narrow the scope o</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents (↑23)</title>
-      <link>https://huggingface.co/papers/2612.10994</link>
-      <guid isPermaLink="false">80ed6620e3b1c0a8</guid>
-      <pubDate>Mon, 07 Dec 2026 07:52:03 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：让终端智能体的训练任务随模型短板自动演化，突破人工任务设计的扩展瓶颈。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出RTE：从模型已有任务尝试中定位缺失操作与可练习的中间状态，经技能嫁接、状态嫁接生成新任务并逐轮递归，由Environment Builder实现、Verifier Author据公开指令写测试。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用于终端智能体的自动环境扩展与训练；关注Agent自动课程设计、自我改进训练的研究者值得参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.10994'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.10994 · upvotes=23
-Environment scaling expands the set of executable tasks available for training terminal agents. We introduce Recursive Task Evolution (RTE), which uses a model&#x27;s attempts on existing tasks to decide what to build next. A terminal agent&#x27;s attempts can reveal operations it misses and intermediate states where it could use more practice. Recursive Task Evolution uses these signals to decide what new training tasks should require and where they should begin. Skill grafting adapts an existing task to require a skill the model struggles to apply, while state grafting builds a new task from an intermediate state the model reached. Tasks constructed in one round can seed the next. An Environment Builder implements each change, and a separate Verifier Author writes tests from the public instruction</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] LQ-Molecule: Modeling all-atom biomolecular dynamics (↑4)</title>
-      <link>https://huggingface.co/papers/2612.11317</link>
-      <guid isPermaLink="false">cfa0a095a9591b02</guid>
-      <pubDate>Sun, 06 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：结构预测已成熟，但分子识别、构象转变等有限温动力学理解仍是核心挑战，该工作直击此缺口。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出非马尔可夫生成模型，将多尺度记忆机制嵌入双轨时空扩散架构，建模蛋白、蛋白-配体复合物及核酸全原子动力学。</p>
-<p style='margin:4px 0'><strong>用途</strong>：基于显式溶剂溶质轨迹训练，可从单个结构生成数百纳秒轨迹，适合结构生物学与分子动力学研究者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.11317'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.11317 · upvotes=4
-Advances in biomolecular structure prediction have transformed structural biology, yet understanding the finite-temperature dynamics underlying molecular recognition, conformational transitions and biological function remains a central challenge. Here we introduce LQ-Molecule, a non-Markovian generative model of all-atom dynamics for proteins, non-covalent protein-ligand complexes and nucleic acids. Inspired by the history dependence arising from integrating out solvent degrees of freedom, LQ-Molecule incorporates a multiscale memory mechanism into a dual-track spatiotemporal diffusion architecture. Trained on explicit-solvent solute trajectories, LQ-Molecule generates multi-hundred-nanosecond trajectories from a single structure (without external equilibration or user-supplied multiple se</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] TurboReflect: Infrastructure Optimization for Efficient Agentic Reflection (↑0)</title>
-      <link>https://huggingface.co/papers/2612.27680</link>
-      <guid isPermaLink="false">3f664f85ef63f80e</guid>
-      <pubDate>Sat, 14 Nov 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：代理式反思通过链式生成、反馈、精化提升LLM可靠性，但推理成本成倍增长，系统级优化是降本关键。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出TurboReflect——免训练、模型无关，将反思程序作为整体加速：程序级复用前序KV缓存避免冗余prefill，并配合KV缓存量化。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用于部署多阶段反思式LLM推理的场景，关注推理基础设施与成本的工程团队最值得参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.27680'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.27680 · upvotes=0
-Agentic reflection improves the reliability of large language models (LLMs) by chaining generation, feedback, and refinement stages over a shared context, while multiplying their inference cost. However, efficient agentic reflection faces two coupled challenges: inference engines run each stage as an independent request, causing redundant prefill of the shared context, and accelerating redundant decoding under KV cache quantization incurs deployment-dependent verification time over this context that can cancel its gains. We propose TurboReflect, a training-free, model-agnostic system that accelerates each reflection program as one unit. For the first challenge, program-level context reuse resumes each later stage from its predecessor&#x27;s KV cache in place, KV cache quantization fits more res</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Qwen Blog] Qwen3Guard: Real-time Safety for Your Token Stream</title>
-      <link>https://qwenlm.github.io/blog/qwen3guard/</link>
-      <guid isPermaLink="false">68bd679db613b3f9</guid>
-      <pubDate>Mon, 22 Sep 2025 20:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Qwen 家族首个安全护栏模型，在主流安全基准上达到 SOTA，为大模型交互安全提供系统化方案。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：基于 Qwen3 基座针对安全分类微调，可对提示词与响应进行实时检测，输出风险等级和风险类别。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用于 AI 对话内容审核，支持中英及多语言场景，值得构建 LLM 应用安全防护的团队关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Qwen Blog）· <a href='https://qwenlm.github.io/blog/qwen3guard/'>查看原文 ↗</a></p><p style='margin:0'>Tech Report GitHub Hugging Face ModelScope DISCORD Introduction We are excited to introduce Qwen3Guard, the first safety guardrail model in the Qwen family. Built upon the powerful Qwen3 foundation models and fine-tuned specifically for safety classificatoin, Qwen3Guard ensures responsible AI interactions by delivering precise safety detection for both prompts and responses, complete with risk levels and categorized classifications for accurate moderation. Qwen3Guard achieves state-of-the-art performance on major safety benchmarks, demonstrating strong capabilities in both prompt and response classification tasks across English, Chinese, and multilingual environments.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Qwen Blog] Qwen-Image-Edit: Image Editing with Higher Quality and Efficiency</title>
-      <link>https://qwenlm.github.io/blog/qwen-image-edit/</link>
-      <guid isPermaLink="false">92c54ba82456f620</guid>
-      <pubDate>Mon, 18 Aug 2025 17:30:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Qwen-Image 的图像编辑版本，将模型特有的精准文字渲染能力延伸至编辑任务，为高质量图像编辑提供新选择。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：基于 20B Qwen-Image 构建，输入图像同时送入 Qwen2.5-VL 做视觉语义控制、VAE 编码器做外观控制，兼顾语义与外观编辑。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合需要精准编辑图内文字、同时控制语义与外观的设计与开发场景，可通过 Qwen Chat、GitHub、Hugging Face 等渠道使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Qwen Blog）· <a href='https://qwenlm.github.io/blog/qwen-image-edit/'>查看原文 ↗</a></p><p style='margin:0'>QWEN CHAT GITHUB HUGGING FACE MODELSCOPE DISCORD We are excited to introduce Qwen-Image-Edit, the image editing version of Qwen-Image. Built upon our 20B Qwen-Image model, Qwen-Image-Edit successfully extends Qwen-Image’s unique text rendering capabilities to image editing tasks, enabling precise text editing. Furthermore, Qwen-Image-Edit simultaneously feeds the input image into Qwen2.5-VL (for visual semantic control) and the VAE Encoder (for visual appearance control), achieving capabilities in both semantic and appearance editing.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Qwen Blog] Qwen-Image: Crafting with Native Text Rendering</title>
-      <link>https://qwenlm.github.io/blog/qwen-image/</link>
-      <guid isPermaLink="false">cd9564bfe39f49ac</guid>
-      <pubDate>Mon, 04 Aug 2025 14:08:30 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Qwen 发布 20B 级 MMDiT 图像基础模型，重点突破文生图中最难的复杂文字精准渲染。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：基于 MMDiT 架构，支持多行排版、段落级语义与细粒度文字渲染，并实现精确图像编辑。</p>
-<p style='margin:4px 0'><strong>用途</strong>：可在 Qwen Chat 选择“图像生成”体验，适合需要长段落文字嵌入图像的场景。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Qwen Blog）· <a href='https://qwenlm.github.io/blog/qwen-image/'>查看原文 ↗</a></p><p style='margin:0'>GITHUB HUGGING FACE MODELSCOPE DEMO DISCORD We are thrilled to release Qwen-Image, a 20B MMDiT image foundation model that achieves significant advances in complex text rendering and precise image editing. To try the latest model, feel free to visit Qwen Chat and choose “Image Generation”. The key features include: Superior Text Rendering: Qwen-Image excels at complex text rendering, including multi-line layouts, paragraph-level semantics, and fine-grained details. It supports both alphabetic languages (e.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Qwen Blog] GSPO: Towards Scalable Reinforcement Learning for Language Models</title>
-      <link>https://qwenlm.github.io/blog/gspo/</link>
-      <guid isPermaLink="false">0f78e7013f6a7f67</guid>
-      <pubDate>Sun, 27 Jul 2025 07:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：强化学习是提升大模型推理能力与规模化的关键路径，但 GRPO 等现有算法长训练易崩溃，稳定性成为 RL 扩展的核心瓶颈。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：Qwen 团队提出组序列策略优化算法 GSPO，解决 GRPO 等算法在长训练中的不稳定及不可逆模型坍塌问题。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用于对 LLM 进行大规模 RL 训练的场景，可支撑算力增加下的持续性能提升，值得 RL 训练实践者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Qwen Blog）· <a href='https://qwenlm.github.io/blog/gspo/'>查看原文 ↗</a></p><p style='margin:0'>PAPER DISCORD Introduction Reinforcement Learning (RL) has emerged as a pivotal paradigm for scaling language models and enhancing their deep reasoning and problem-solving capabilities. To scale RL, the foremost prerequisite is maintaining stable and robust training dynamics. However, we observe that existing RL algorithms (such as GRPO) exhibit severe instability issues during long training and lead to irreversible model collapse, hindering further performance improvements with increased compute. To enable successful RL scaling, we propose the Group Sequence Policy Optimization (GSPO) algorithm.</p></div>]]></description>
     </item>
   </channel>
 </rss>
