@@ -1,4 +1,15 @@
 {
+  "8f3ca8ff3ee7d27c": {
+    "guid": "8f3ca8ff3ee7d27c",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "waychefprize/lossless-scaling",
+    "link": "https://github.com/waychefprize/lossless-scaling",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1797812128.360529,
+    "ai_summary": "- **意义**：登上 Trendshift 热榜的开源仓库，主题指向“无损缩放”，热度信号值得关注。\n- **做了什么**：原文抓取内容为空（仅残留页面样式代码），具体技术方案无法确认。\n- **用途**：适合关注无损缩放/画质增强方向者，自行访问仓库获取实际功能详情。"
+  },
   "c9e96afb8c8d86f2": {
     "guid": "c9e96afb8c8d86f2",
     "source_id": "trendshift-home",
@@ -835,6 +846,28 @@
     "published": 1753599600.0,
     "ai_summary": "- **意义**：强化学习是提升大模型推理能力与规模化的关键路径，但 GRPO 等现有算法长训练易崩溃，稳定性成为 RL 扩展的核心瓶颈。\n- **做了什么**：Qwen 团队提出组序列策略优化算法 GSPO，解决 GRPO 等算法在长训练中的不稳定及不可逆模型坍塌问题。\n- **用途**：适用于对 LLM 进行大规模 RL 训练的场景，可支撑算力增加下的持续性能提升，值得 RL 训练实践者关注。"
   },
+  "257febe4e180204c": {
+    "guid": "257febe4e180204c",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: 108-Lecture ML Book with 53k MathML and 165 Figures in 1 Offline HTML",
+    "link": "https://kestreldevtools.site/ml108.html",
+    "original_text": "Comments",
+    "published": 1797810871.0,
+    "ai_summary": "- **意义**：把完整的机器学习教材打包成单个离线 HTML，兼顾数学排版与便携分发，值得关注。\n- **做了什么**：构建 108 讲的机器学习书，内嵌 5.3 万条 MathML 公式与 165 幅插图。\n- **用途**：想离线系统学 ML 的读者，浏览器打开单文件即可阅读，无需联网或额外安装。"
+  },
+  "dea9c4561c9abcbf": {
+    "guid": "dea9c4561c9abcbf",
+    "source_id": "simon-willison",
+    "source_name": "Simon Willison",
+    "channel": "ai-engineering",
+    "title": "The Web Component (Datasette Advent Day 20)",
+    "link": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+    "original_text": "The <datasette-lite> Web Component (Datasette Advent Day 20) Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works. Until recently, self-hosting Datasette Lite on your own site has been an undocumented and convoluted process. I've just released a datasette-lite npm package which turns Datasette Lite into a reusable Web Component - something you can install with npm or load directly from a CDN. The new Datasette Lite Web Component configuration tool provides a UI for configuring Datasette Lite plus copy-paste HTML you can drop into any application to load it from UNPKG and display your own data. Tags: youtube , datasette , web-components , datasette-lite",
+    "published": 1797807017.0,
+    "ai_summary": "- **意义**：将纯浏览器端运行的 Datasette Lite 封装为标准 Web Component，大幅降低自托管门槛。\n- **做了什么**：发布 datasette-lite npm 包，支持 npm 安装或从 CDN/UNPKG 直接加载，并推出配套配置工具生成可复制的嵌入 HTML。\n- **用途**：开发者可将组件嵌入任意网页展示自己的数据（基于 Pyodide/WebAssembly），适合前端数据可视化场景。"
+  },
   "ca2a4de0df6b8336": {
     "guid": "ca2a4de0df6b8336",
     "source_id": "hn-show",
@@ -988,6 +1021,17 @@
     "original_text": "Health & Bioscience",
     "published": 1797612837.0,
     "ai_summary": "- **意义**：直指 AI 原型开发中的“瓶颈”，为加速模型快速原型化提供了新思路，值得 AI 工具链领域关注。\n- **做了什么**：Google Research 推出 Model Specializer 工具，目标是实现更快速的 AI 模型原型构建。\n- **用途**：适用于需要快速搭建与迭代验证模型原型的 AI 研发场景，研究者与工程师可重点关注。"
+  },
+  "200ead73b7e07e84": {
+    "guid": "200ead73b7e07e84",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Which way should your coffee lid hole point?",
+    "link": "https://suvakov.github.io/vibes/CoffeeCupNavigation/index.html",
+    "original_text": "Comments",
+    "published": 1797604905.0,
+    "ai_summary": "- **意义**：把“杯盖饮用孔朝哪”这个日常小问题做成可交互网页，趣味性与科普性兼备。\n- **做了什么**：作者搭建网页，探讨外带咖啡杯盖饮用孔朝向不同方向的差异与更优选择。\n- **用途**：适合对趣味可视化、生活小物理感兴趣的人在线体验；咖啡爱好者尤佳。"
   },
   "e8e23f59c71326ef": {
     "guid": "e8e23f59c71326ef",

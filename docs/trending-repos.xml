@@ -5,8 +5,17 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml</link>
     <description>Trendshift 实时趋势/Signal + GitHub Trending + 近 30 天新热 AI 仓库 + HelloGitHub</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 20 Dec 2026 21:15:15 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 00:16:15 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Trendshift Daily] waychefprize/lossless-scaling</title>
+      <link>https://github.com/waychefprize/lossless-scaling</link>
+      <guid isPermaLink="false">8f3ca8ff3ee7d27c</guid>
+      <pubDate>Mon, 21 Dec 2026 00:15:28 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：登上 Trendshift 热榜的开源仓库，主题指向“无损缩放”，热度信号值得关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文抓取内容为空（仅残留页面样式代码），具体技术方案无法确认。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合关注无损缩放/画质增强方向者，自行访问仓库获取实际功能详情。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/waychefprize/lossless-scaling'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
     <item>
       <title>[Trendshift Daily] Leonxlnx/cinetic</title>
       <link>https://github.com/Leonxlnx/cinetic</link>

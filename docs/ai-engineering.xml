@@ -5,8 +5,26 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml</link>
     <description>Simon Willison / Lil'Log / Anthropic Eng / DeepMind / Google Research / BAIR / TLDR AI / Ollama / HN / r/LocalLLaMA</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 20 Dec 2026 21:15:15 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 00:16:15 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[HN Show] Show HN: 108-Lecture ML Book with 53k MathML and 165 Figures in 1 Offline HTML</title>
+      <link>https://kestreldevtools.site/ml108.html</link>
+      <guid isPermaLink="false">257febe4e180204c</guid>
+      <pubDate>Sun, 20 Dec 2026 23:54:31 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：把完整的机器学习教材打包成单个离线 HTML，兼顾数学排版与便携分发，值得关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：构建 108 讲的机器学习书，内嵌 5.3 万条 MathML 公式与 165 幅插图。</p>
+<p style='margin:4px 0'><strong>用途</strong>：想离线系统学 ML 的读者，浏览器打开单文件即可阅读，无需联网或额外安装。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://kestreldevtools.site/ml108.html'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Simon Willison] The Web Component (Datasette Advent Day 20)</title>
+      <link>https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/</link>
+      <guid isPermaLink="false">dea9c4561c9abcbf</guid>
+      <pubDate>Sun, 20 Dec 2026 22:50:17 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将纯浏览器端运行的 Datasette Lite 封装为标准 Web Component，大幅降低自托管门槛。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：发布 datasette-lite npm 包，支持 npm 安装或从 CDN/UNPKG 直接加载，并推出配套配置工具生成可复制的嵌入 HTML。</p>
+<p style='margin:4px 0'><strong>用途</strong>：开发者可将组件嵌入任意网页展示自己的数据（基于 Pyodide/WebAssembly），适合前端数据可视化场景。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/'>查看原文 ↗</a></p><p style='margin:0'>The &lt;datasette-lite&gt; Web Component (Datasette Advent Day 20) Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works. Until recently, self-hosting Datasette Lite on your own site has been an undocumented and convoluted process. I&#x27;ve just released a datasette-lite npm package which turns Datasette Lite into a reusable Web Component - something you can install with npm or load directly from a CDN. The new Datasette Lite Web Component configuration tool provides a UI for configuring Datasette Lite plus copy-paste HTML you can drop into any application to load it from UNPKG and display your own data. Tags: youtube , datasette , web-components , datasette-lite</p></div>]]></description>
+    </item>
     <item>
       <title>[HN Show] Show HN: Open list of 51 direct cancellation links and refund dispute scripts</title>
       <link>https://github.com/hitxueliang/cancel-without-pain</link>
@@ -132,6 +150,15 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：直指 AI 原型开发中的“瓶颈”，为加速模型快速原型化提供了新思路，值得 AI 工具链领域关注。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：Google Research 推出 Model Specializer 工具，目标是实现更快速的 AI 模型原型构建。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适用于需要快速搭建与迭代验证模型原型的 AI 研发场景，研究者与工程师可重点关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Google Research）· <a href='https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/'>查看原文 ↗</a></p><p style='margin:0'>Health &amp; Bioscience</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Which way should your coffee lid hole point?</title>
+      <link>https://suvakov.github.io/vibes/CoffeeCupNavigation/index.html</link>
+      <guid isPermaLink="false">200ead73b7e07e84</guid>
+      <pubDate>Fri, 18 Dec 2026 14:41:45 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：把“杯盖饮用孔朝哪”这个日常小问题做成可交互网页，趣味性与科普性兼备。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：作者搭建网页，探讨外带咖啡杯盖饮用孔朝向不同方向的差异与更优选择。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合对趣味可视化、生活小物理感兴趣的人在线体验；咖啡爱好者尤佳。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://suvakov.github.io/vibes/CoffeeCupNavigation/index.html'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
     <item>
       <title>[HN Show] Show HN: Supergif – Rethinking GIF compression 38 years later</title>
