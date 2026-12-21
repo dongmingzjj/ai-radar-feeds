@@ -5,8 +5,17 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml</link>
     <description>Simon Willison / Lil'Log / Anthropic Eng / DeepMind / Google Research / BAIR / TLDR AI / Ollama / HN / r/LocalLLaMA</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 21 Dec 2026 06:18:06 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 09:17:50 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[HN Show] Show HN: Hermes Studio (3D DES, crowd, and experimental fire/smoke simulator)</title>
+      <link>https://github.com/SouKot/HERMES-Studio</link>
+      <guid isPermaLink="false">7523c03c08f0f76d</guid>
+      <pubDate>Mon, 21 Dec 2026 06:36:15 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：开源的 3D 离散事件仿真工具，将人群与火灾/烟雾模拟集成于一体，较为少见。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：构建了支持 3D 可视化的 DES 环境，包含人群模拟及实验性的火焰烟雾效果。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合疏散演练、场地规划及仿真教学演示；开发者和安全研究人员可在 GitHub 试用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/SouKot/HERMES-Studio'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[HN Show] Show HN: Nanosimulations.com - Public case to accelerate molecular manufacturing</title>
       <link>https://nanosimulations.com/</link>
