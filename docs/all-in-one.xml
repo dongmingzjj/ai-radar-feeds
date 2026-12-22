@@ -5,8 +5,26 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml</link>
     <description>精选 AI 一手信源与趋势仓库订阅源（Trendshift / GitHub Trending / HF Daily Papers / 模型与工程博客），每条保留原文并附 GLM-5.3-Flash 结构化中文导读。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 22 Dec 2026 03:21:28 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 06:20:48 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[HN Show] Show HN: Spindle – A turntable wallpaper for macOS, written in Rust</title>
+      <link>https://github.com/svviitzerland/spindle</link>
+      <guid isPermaLink="false">97aedc2cb86026d2</guid>
+      <pubDate>Tue, 22 Dec 2026 05:47:37 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：展示 Rust 在 macOS 桌面个性化领域的趣味应用，是社区原创的创意小项目。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：用 Rust 开发了一款黑胶唱机风格的 macOS 壁纸 Spindle，代码开源在 GitHub。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合想自定义 Mac 桌面的用户，也为 Rust 桌面开发爱好者提供参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/svviitzerland/spindle'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals</title>
+      <link>https://github.com/day50-dev/unrefuse</link>
+      <guid isPermaLink="false">7f2dda6d1e3efdb8</guid>
+      <pubDate>Tue, 22 Dec 2026 03:39:25 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：缓解 AI 编码代理因模型拒答而中断工作流的问题，让任务得以继续执行。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：为 Pi、Claude Code 和 OpenCode 提供插件，在命中拒答时自动切换。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合 Claude Code 等编码代理的日常用户，装插件即可减少拒答打断。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/day50-dev/unrefuse'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[Trendshift Daily] iffiX/neutrino</title>
       <link>https://github.com/iffiX/neutrino</link>
@@ -872,6 +890,26 @@
 <p style='margin:4px 0'><strong>用途</strong>：适合关注AI争议、跨学科AI沟通的研究者与管理阅读，理解为何AI辩论难以达成共识。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/19/maciej-ceglowski/'>查看原文 ↗</a></p><p style='margin:0'>There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyright violations into bad student writing. It was hard to argue across this code/text divide without sounding condescending or like a cult member. — Maciej Cegłowski , Notes From Atop the AI Summit Tags: maciej-ceglowski , coding-agents , generative-ai , ai , llms</p></div>]]></description>
     </item>
     <item>
+      <title>[HF Daily Papers] From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses (↑1)</title>
+      <link>https://huggingface.co/papers/2612.33053</link>
+      <guid isPermaLink="false">f7f1ed4a0f455fac</guid>
+      <pubDate>Sat, 19 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为智能体递归自我改进（RSI）提供可行路径，无需更新模型参数即可持续增强能力。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出行为量规作为中间规范，分离“该做什么”与harness“如何实现”，涵盖期望行为、适用场景及边界约束。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合构建自进化智能体系统的研发者，用于自动化演进智能体harness框架。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.33053'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.33053 · upvotes=1
+Large language model (LLM) agents increasingly rely on external agent harnesses that manage context, tools, and execution strategies beyond the underlying model. Automated harness evolution offers a practical path toward recursive self-improvement (RSI) for self-evolving agents, continually enhancing agent capabilities without updating model parameters. Although existing approaches leverage execution evidence and structured feedback to iteratively modify agent systems, they typically lack an intermediate behavioral specification that separates what the agent should do from how the harness realizes it. Such a specification should capture desired behaviors, applicable contexts, and boundary constraints while remaining independent of specific harness implementations. We propose rubric-guided </p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Pixel Perceiver: Turning Latent Video Diffusion Transformers into Pixel-Space Generators (↑1)</title>
+      <link>https://huggingface.co/papers/2612.32684</link>
+      <guid isPermaLink="false">793dd179aa577bae</guid>
+      <pubDate>Sat, 19 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：突破潜在视频生成清晰度受自编码器重建上限的瓶颈，无需从零训练昂贵的像素空间模型。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：将预训练潜在视频扩散 Transformer 的自编码器与 patch 嵌入替换为 Pixel Perceiver，输出内容与运动 token，保留语义及时序知识。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合追求更清晰视频输出的团队，低成本复用现有潜在模型权重升级为像素空间生成器。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.32684'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.32684 · upvotes=1
+Video diffusion models generate in the latent space from a separately trained autoencoder. Therefore, their outputs can never be sharper than what autoencoder reconstructs. Although generating raw pixels removes this ceiling, pixel-space models learn semantics slowly and training pixel video from scratch is extremely expensive. We instead turn a pretrained latent video model into a pixel-space model, keeping its semantic and temporal knowledge while dropping the autoencoder. Our Pixel Perceiver replaces the autoencoder and patch embedding of any latent video diffusion transformer, compressing video patches across time into one order-invariant content token for persistent appearance and a few time-anchored motion tokens for temporal changes at each spatial position. It preserves the backbon</p></div>]]></description>
+    </item>
+    <item>
       <title>[Google Research] Why Europe’s search data sharing mandate puts users’ privacy at risk</title>
       <link>https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/</link>
       <guid isPermaLink="false">5908e83ed9cf0818</guid>
@@ -897,42 +935,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为仿真就绪（SIM-ready）对象提供统一物理层，指向降低 3D/仿真对象接入物理能力门槛的方向。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：作者发布 Rumio Assets，定位为面向 SIM-ready 对象的物理层（原帖暂无技术细节，仅有讨论入口）。</p>
 <p style='margin:4px 0'><strong>用途</strong>：从事仿真、数字孪生或 3D 交互开发的团队可访问其站点与 HN 评论区进一步了解与验证。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://tryrumio.com/assets'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Simon Willison] Search open data portals and import data into Datasette (Datasette Advent Day 18)</title>
-      <link>https://simonwillison.net/2026/Dec/18/search-open-data-portals/</link>
-      <guid isPermaLink="false">7933390ea7515511</guid>
-      <pubDate>Fri, 18 Dec 2026 21:31:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：打通政府开放数据门户到数据库分析的链路，浏览器内即可完成搜索与导入。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：发布两个 Datasette 插件：import-from-url 支持从 URL 导入 CSV/TSV/JSON；open-data-search 搜索 Socrata 门户并预填导入表单。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合需要快速获取公开政府数据的分析师与记者；可在 Datasette Lite 中直接试用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/18/search-open-data-portals/'>查看原文 ↗</a></p><p style='margin:0'>Search open data portals and import data into Datasette (Datasette Advent Day 18) Two new plugins for Datasette Advent today: datasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table datasette-open-data-search searches Socrata government open data portals for URLs to data, then pre-populates the import-from-url form to kick off those imports. You can try them out directly in Datasette Lite in your browser. Tags: open-data , youtube , datasette , datasette-lite</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: ForkScript – Algebraic effects and branching in a JavaScript VM</title>
-      <link>https://forkscript.com/</link>
-      <guid isPermaLink="false">29cf51f9391601aa</guid>
-      <pubDate>Fri, 18 Dec 2026 20:36:57 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将代数效应与分支执行引入 JavaScript 生态，为副作用管理和控制流提供语言级新方案。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：发布 ForkScript，在 JavaScript 虚拟机层面实现代数效应（algebraic effects）与分支机制。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合对编程语言设计、效应系统和分支计算感兴趣的开发者试用评估。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://forkscript.com/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Simon Willison] datasette-import-from-url 0.1a1</title>
-      <link>https://simonwillison.net/2026/Dec/18/datasette-import-from-url/</link>
-      <guid isPermaLink="false">43025382e3344ae5</guid>
-      <pubDate>Fri, 18 Dec 2026 19:58:31 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Datasette 新插件 import-from-url 发布首个 alpha 版，扩展其数据导入能力，值得关注。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：发布 datasette-import-from-url 0.1a1，系当日降临节日志视频演示的两个新 Datasette 插件之一。</p>
-<p style='margin:4px 0'><strong>用途</strong>：面向 Datasette 用户，可用于从 URL 导入数据；插件开发者亦可参考其实现。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/18/datasette-import-from-url/'>查看原文 ↗</a></p><p style='margin:0'>Release: datasette-import-from-url 0.1a1 The other of the two new plugins demonstrated in today&#x27;s advent video . Tags: datasette</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)</title>
-      <link>https://github.com/V3sr/chonk.cpp</link>
-      <guid isPermaLink="false">b3def1f63b7f6718</guid>
-      <pubDate>Fri, 18 Dec 2026 19:57:18 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：单张 RTX 3090 实现 107.9 tok/s 运行 95B 级模型，展示了消费级显卡跑大模型的可能性。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：作者开源了 chonk.cpp 项目，实现 Mistral 5 Nano（95B）在单卡上的高速本地推理。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合想在本地消费级 GPU 上部署大模型、关注推理速度优化的开发者与研究者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/V3sr/chonk.cpp'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
   </channel>
 </rss>

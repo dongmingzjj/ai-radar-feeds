@@ -5,7 +5,7 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml</link>
     <description>Hugging Face Daily Papers + HF Blog + OpenAI / Anthropic / Qwen / DeepSeek / Google AI / xAI 官方动态</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 22 Dec 2026 03:21:28 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 06:20:48 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>[xAI] Safe superintelligence takes rigorous engineering and standards that hold up across models and the s...</title>
@@ -114,6 +114,46 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Anthropic 首次为前沿模型自我改进设“限速”，探索从机制上控制 AI 能力跃升节奏的安全治理路径。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：将一个新前沿模型隔离 14 天、暂不用于能力研究，并公开复盘这段“限速”试点的经验。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合 AI 实验室借鉴模型发布与自我改进约束策略，安全治理与政策研究者尤应关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Anthropic News）· <a href='https://www.anthropic.com/news/piloting-a-speed-limit'>查看原文 ↗</a></p><p style='margin:0'>What we learned from holding a new frontier model back from capabilities research for 14 days.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses (↑1)</title>
+      <link>https://huggingface.co/papers/2612.33053</link>
+      <guid isPermaLink="false">f7f1ed4a0f455fac</guid>
+      <pubDate>Sat, 19 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为智能体递归自我改进（RSI）提供可行路径，无需更新模型参数即可持续增强能力。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出行为量规作为中间规范，分离“该做什么”与harness“如何实现”，涵盖期望行为、适用场景及边界约束。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合构建自进化智能体系统的研发者，用于自动化演进智能体harness框架。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.33053'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.33053 · upvotes=1
+Large language model (LLM) agents increasingly rely on external agent harnesses that manage context, tools, and execution strategies beyond the underlying model. Automated harness evolution offers a practical path toward recursive self-improvement (RSI) for self-evolving agents, continually enhancing agent capabilities without updating model parameters. Although existing approaches leverage execution evidence and structured feedback to iteratively modify agent systems, they typically lack an intermediate behavioral specification that separates what the agent should do from how the harness realizes it. Such a specification should capture desired behaviors, applicable contexts, and boundary constraints while remaining independent of specific harness implementations. We propose rubric-guided </p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Pixel Perceiver: Turning Latent Video Diffusion Transformers into Pixel-Space Generators (↑1)</title>
+      <link>https://huggingface.co/papers/2612.32684</link>
+      <guid isPermaLink="false">793dd179aa577bae</guid>
+      <pubDate>Sat, 19 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：突破潜在视频生成清晰度受自编码器重建上限的瓶颈，无需从零训练昂贵的像素空间模型。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：将预训练潜在视频扩散 Transformer 的自编码器与 patch 嵌入替换为 Pixel Perceiver，输出内容与运动 token，保留语义及时序知识。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合追求更清晰视频输出的团队，低成本复用现有潜在模型权重升级为像素空间生成器。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.32684'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.32684 · upvotes=1
+Video diffusion models generate in the latent space from a separately trained autoencoder. Therefore, their outputs can never be sharper than what autoencoder reconstructs. Although generating raw pixels removes this ceiling, pixel-space models learn semantics slowly and training pixel video from scratch is extremely expensive. We instead turn a pretrained latent video model into a pixel-space model, keeping its semantic and temporal knowledge while dropping the autoencoder. Our Pixel Perceiver replaces the autoencoder and patch embedding of any latent video diffusion transformer, compressing video patches across time into one order-invariant content token for persistent appearance and a few time-anchored motion tokens for temporal changes at each spatial position. It preserves the backbon</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] MiaodaBench: Benchmarking End-to-End Application Construction (↑1)</title>
+      <link>https://huggingface.co/papers/2612.32326</link>
+      <guid isPermaLink="false">87167d4c0e41c472</guid>
+      <pubDate>Fri, 18 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：现有基准偏重函数合成或单页生成，该基准首次衡量代理端到端交付可运行应用的能力。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：从 Miaoda 生产流量脱敏去重，构建 184 个任务，覆盖五类应用，附 PRD、评分细则、难度分级及容器化评测环境。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合评测编码代理端到端应用构建能力的研究者与开发团队。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.32326'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.32326 · upvotes=1
+Coding agents increasingly build complete applications from natural-language prompts, yet existing benchmarks evaluate function synthesis, repository issue fixing, or single-page web generation under holistic preference, leaving end-to-end delivery of runnable, well-designed applications unmeasured. We present MiaodaBench, distilled under strict desensitization and deduplication from production traffic of Miaoda, a commercial no-code application-generation platform, across five categories: web apps, tools, games, mini programs, and mobile apps. MiaodaBench provides (i) 184 tasks from anonymized user requests, each pairing the raw query with a structured Product Requirements Document (PRD), an operational rubric, and a difficulty tier (D1-D4); (ii) a containerized construction harness reimp</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Riemann-8K: Mining a Riemann Hypothesis Formalization for High-Quality Verified Training Data (↑7)</title>
+      <link>https://huggingface.co/papers/2612.32252</link>
+      <guid isPermaLink="false">98baf6587bb9e9c4</guid>
+      <pubDate>Fri, 18 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：从Claude辅助的黎曼猜想证明（1700万+行Lean库）中挖掘经形式化验证的高质量训练数据，兼具历史价值与方法论创新。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：重放证明恢复中间步骤的目标与可用事实，将未完成证明转为题目；4个教师模型作答并经Lean验证，得8058条演示、覆盖4139定理的Riemann-8K。</p>
+<p style='margin:4px 0'><strong>用途</strong>：微调3个开源模型后，在4个公开基准的全部12组对比中，训练后单次尝试成功率超过训练前4次；适合形式化数学与验证推理研究者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.32252'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.32252 · upvotes=7
+In November 2026, Levent Alpöge released a proof of the Riemann hypothesis developed with Claude, ending a 167-year search. The accompanying library spans more than 17 million lines of Lean. Replaying a proof in this library up to a chosen step recovers both the goal and the facts available to prove it. We use this context to turn intermediate theorems and unfinished proofs into training problems. Four teacher models propose solutions, which we verify in Lean against the original statement. The resulting dataset, Riemann-8K, pairs reasoning with verified formal answers in 8,058 demonstrations drawn from 4,139 theorems. We fine-tune three open-weight models and evaluate them on four public benchmarks. In all twelve comparisons, one attempt after training succeeds more often than four attemp</p></div>]]></description>
     </item>
     <item>
       <title>[Google AI Blog] Google’s 2026 year in review: Research breakthroughs for the agentic era</title>
@@ -347,6 +387,16 @@ Online reinforcement learning (RL) has driven progress in large language model (
 General embodied navigation requires a robot to understand requests in any form and reach the right place in any environment. We present Etak, which combines an off-the-shelf vision-language model (VLM) and an off-the-shelf VLN model. At its core is Evolving Associative Memory (EAM), built on the insight that environment knowledge should stay close to raw experience and evolve with every task. EAM keeps the robot&#x27;s trajectories, raw frames, and task outcomes. It associates fragments from different trajectories by semantic region to infer routes the robot has never traveled in full, and each new task confirms or corrects these associations. An agentic navigation harness lets the VLM supervise the whole task while the VLN model executes local goals, and multi-level verification catches and c</p></div>]]></description>
     </item>
     <item>
+      <title>[HF Daily Papers] StateFlow: Modeling Out-of-Sight State Evolution of Video World Model (↑2)</title>
+      <link>https://huggingface.co/papers/2612.31529</link>
+      <guid isPermaLink="false">20697012bb2fb750</guid>
+      <pubDate>Thu, 17 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：现有世界模型多关注静态场景，该工作首次系统研究“视野外状态演化”，即离开视野的事物回来时状态如何变化。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出 StateFlow，用按相机位姿和时间索引的时空感知记忆选取历史帧提供时空覆盖，并设计两阶段训练课程。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合视频世界模型、长时一致性生成研究方向，关注视野外状态预测与静态属性一致性的研究者值得留意。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.31529'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.31529 · upvotes=2
+Current world models can predict future videos conditioned on control signals and historical observations, but mostly focus on static scenes and fail to model how the world evolves out of sight. We study Out-of-Sight State Evolution, predicting how previously observed states have progressed when they return to view, requiring plausible state evolution and consistent static attributes. To address this, we propose StateFlow. First, Space-Time Aware Memory organizes historical frames in a spatio-temporal space indexed by camera pose and time. When generating each chunk, we select frames to maximize spatio-temporal coverage, providing spatial context and temporal evidence for consistent, plausible state prediction. Second, we introduce a two-stage training curriculum: video-splicing pretrainin</p></div>]]></description>
+    </item>
+    <item>
       <title>[Hugging Face Blog] Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch</title>
       <link>https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</link>
       <guid isPermaLink="false">6682d2781142fd73</guid>
@@ -529,54 +579,6 @@ Using invariant-gated multi-model discovery paired with bare-kernel Lean 4.37.0 
 <p style='margin:4px 0'><strong>做了什么</strong>：审计809个会话与44份记录，发现自动压缩将死坐标与未证“不可能”结论复制进重启，提出Amnesic Orchestration方法。</p>
 <p style='margin:4px 0'><strong>用途</strong>：面向自主数学发现/研究系统开发者，指导以小token预算编排多模型代理，规避上下文污染与浪费。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.29781'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.29781 · upvotes=2
 Current autonomous research systems follow two designs: single-model extended thinking that runs one continuous reasoning trace for hours per problem, or context-engineered multi-agent loops that pass growing narrative summaries across turns. We audit 809 long-context sessions (74,175 planner steps, 123,786 tool calls) and 44 cross-platform transcripts (82.14 MB). Exact file-edit recall stays flat through 510k active prompt tokens (98.11% above 500k versus 98.34% at 100k to 200k, r = +0.0081). Long sessions stall from Frame Lock. Past 200k transcript characters, one untested reduction stop cuts subsequent tool calls by 32.4%, and auto-compaction copies dead coordinate choices and unproved impossibility claims into every restart. We present Amnesic Orchestration, an operating method impleme</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Supercharging Visual Generation: Observations, Insights, and Recipes for Scaling Diffusion Reinforcement Learning (↑1)</title>
-      <link>https://huggingface.co/papers/2612.26994</link>
-      <guid isPermaLink="false">66dc4473881010b4</guid>
-      <pubDate>Wed, 16 Dec 2026 12:18:49 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：系统回答扩散强化学习为何高效、稳定、可扩展，直击视觉生成 RL 训练低效、超参敏感、不稳定的痛点。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：以连续时空策略优化视角统一现有范式，从反直觉实验观察提炼通用心智模型，揭示机制与局限并给出扩展配方。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合视觉生成与扩散模型 RL 研究者、工程师，用于理解训练不稳根源、优化超参数与训练流程。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.26994'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.26994 · upvotes=1
-Reinforcement learning (RL) is emerging as a powerful way to push visual generation beyond the capabilities acquired through pretraining. Yet scaling diffusion RL remains challenging: training can be prohibitively inefficient, highly sensitive to hyperparameters, or unexpectedly unstable. Despite rapid algorithmic progress, a fundamental understanding of what makes diffusion RL efficient, stable, and scalable remains largely underexplored. In this work, we firstly provide an overview of existing paradigms, and then take a unified view of diffusion RL through the lens of policy optimization in continuous time and space. Starting from a series of counterintuitive experimental observations, we develop a common mental model that reveals the underlying mechanisms, fundamental limitations, and d</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Anthropic News] Advancing the Model Hardware Standard with Arm</title>
-      <link>https://www.anthropic.com/news/model-hardware-standard-arm</link>
-      <guid isPermaLink="false">7393a4b486c4823e</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：推动AI智能体从数字界面扩展到操控物理世界，与Arm合作为硬件标准化落地提供生态基础。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：Anthropic联合Arm与HHMI Janelia，通过Model Hardware Standard扩大智能体可操作的物理设备范围。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用于需Agent操控实体硬件的场景；硬件厂商、机器人与Agent开发者最值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Anthropic News）· <a href='https://www.anthropic.com/news/model-hardware-standard-arm'>查看原文 ↗</a></p><p style='margin:0'>We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Can Weight-Space Programming Replace GRPO for LLM Post-Training? (↑5)</title>
-      <link>https://huggingface.co/papers/2612.25872</link>
-      <guid isPermaLink="false">928d2628efb9a532</guid>
-      <pubDate>Tue, 15 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：首次在匹配协议下检验权重空间编程能否替代GRPO做LLM后训练，结论是否定，澄清了WSP的能力边界。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：跨多语言模型与四个推理基准对比WSP与GRPO，提出格式-内容拆分（FCS）指标，区分解析修复与真实内容提升。</p>
-<p style='margin:4px 0'><strong>用途</strong>：供选型后训练方法的团队参考；WSP仅修复未解析/截断答案，解析题上20组设置仅1组提升，GRPO提升12组。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.25872'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.25872 · upvotes=5
-Weight-space programming (WSP) has recently gained rapid traction for enabling frontier LLM agents to directly edit models&#x27; weights without gradients, raising the question of whether it can replace reinforcement learning for post-training. To investigate this, we evaluate WSP against GRPO under a matched protocol across language models and four reasoning benchmarks, introducing the Format-Content Split (FCS) to disentangle recovering unparsed correct answers from genuine content improvements. Experiments show that WSP functions as a format and termination repair rather than a substitute for GRPO. Specifically, WSP gains stem from questions whose base answer is unparsed or truncated; on questions with a parsed base answer, WSP improves only one of 20 settings, whereas GRPO improves 12. Abla</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Anthropic News] Policy principles for embedding independent evaluators in frontier AI companies</title>
-      <link>https://www.anthropic.com/news/policy-principles-embedded-evaluators</link>
-      <guid isPermaLink="false">4d6631aeafd09e98</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为前沿AI公司引入第三方独立评估的立法提供政策框架，推动AI安全监管落地。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出七项政策原则，涵盖评估者访问权限、独立性、公开报告及政府行动。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合政策制定者、监管机构与AI安全研究者参考，用于设计评估相关法律法规。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Anthropic News）· <a href='https://www.anthropic.com/news/policy-principles-embedded-evaluators'>查看原文 ↗</a></p><p style='margin:0'>Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety (↑1)</title>
-      <link>https://huggingface.co/papers/2612.23707</link>
-      <guid isPermaLink="false">56345bbf730e5cea</guid>
-      <pubDate>Mon, 14 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：首次将在线自博弈用于多轮安全对齐，解决静态数据集随模型更新而失效（off-policy）的问题。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出 PARRY，由同一模型派生攻击者与防御者，通过多智能体强化学习协同训练。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合大模型安全团队构建动态多轮攻防评测与训练，抵御逐步诱导式越狱攻击。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.23707'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.23707 · upvotes=1
-Language models may refuse a harmful request when asked outright, but will often respond when an adversary decomposes the goal across multiple turns and adapts each follow-up to the model&#x27;s prior replies. Static multi-turn safety datasets become off-policy as the defender updates. Online self-play eliminates this distribution shift by generating attacks against the current model throughout training, yet existing safety self-play methods are restricted to single-turn interactions and often share weights across roles, allowing attacker updates to directly modify the defender. We introduce PARRY, the first framework to apply online self-play to multi-turn safety alignment, in which an attacker and a defender derived from the same language model are co-trained with multi-agent reinforcement le</p></div>]]></description>
     </item>
   </channel>
 </rss>

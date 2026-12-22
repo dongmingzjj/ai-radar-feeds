@@ -824,6 +824,50 @@
     "published": 1797811200.0,
     "ai_summary": "- **意义**：Anthropic 首次为前沿模型自我改进设“限速”，探索从机制上控制 AI 能力跃升节奏的安全治理路径。\n- **做了什么**：将一个新前沿模型隔离 14 天、暂不用于能力研究，并公开复盘这段“限速”试点的经验。\n- **用途**：适合 AI 实验室借鉴模型发布与自我改进约束策略，安全治理与政策研究者尤应关注。"
   },
+  "f7f1ed4a0f455fac": {
+    "guid": "f7f1ed4a0f455fac",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses (↑1)",
+    "link": "https://huggingface.co/papers/2612.33053",
+    "original_text": "arXiv:2612.33053 · upvotes=1\nLarge language model (LLM) agents increasingly rely on external agent harnesses that manage context, tools, and execution strategies beyond the underlying model. Automated harness evolution offers a practical path toward recursive self-improvement (RSI) for self-evolving agents, continually enhancing agent capabilities without updating model parameters. Although existing approaches leverage execution evidence and structured feedback to iteratively modify agent systems, they typically lack an intermediate behavioral specification that separates what the agent should do from how the harness realizes it. Such a specification should capture desired behaviors, applicable contexts, and boundary constraints while remaining independent of specific harness implementations. We propose rubric-guided ",
+    "published": 1797706800.0,
+    "ai_summary": "- **意义**：为智能体递归自我改进（RSI）提供可行路径，无需更新模型参数即可持续增强能力。\n- **做了什么**：提出行为量规作为中间规范，分离“该做什么”与harness“如何实现”，涵盖期望行为、适用场景及边界约束。\n- **用途**：适合构建自进化智能体系统的研发者，用于自动化演进智能体harness框架。"
+  },
+  "793dd179aa577bae": {
+    "guid": "793dd179aa577bae",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Pixel Perceiver: Turning Latent Video Diffusion Transformers into Pixel-Space Generators (↑1)",
+    "link": "https://huggingface.co/papers/2612.32684",
+    "original_text": "arXiv:2612.32684 · upvotes=1\nVideo diffusion models generate in the latent space from a separately trained autoencoder. Therefore, their outputs can never be sharper than what autoencoder reconstructs. Although generating raw pixels removes this ceiling, pixel-space models learn semantics slowly and training pixel video from scratch is extremely expensive. We instead turn a pretrained latent video model into a pixel-space model, keeping its semantic and temporal knowledge while dropping the autoencoder. Our Pixel Perceiver replaces the autoencoder and patch embedding of any latent video diffusion transformer, compressing video patches across time into one order-invariant content token for persistent appearance and a few time-anchored motion tokens for temporal changes at each spatial position. It preserves the backbon",
+    "published": 1797706800.0,
+    "ai_summary": "- **意义**：突破潜在视频生成清晰度受自编码器重建上限的瓶颈，无需从零训练昂贵的像素空间模型。\n- **做了什么**：将预训练潜在视频扩散 Transformer 的自编码器与 patch 嵌入替换为 Pixel Perceiver，输出内容与运动 token，保留语义及时序知识。\n- **用途**：适合追求更清晰视频输出的团队，低成本复用现有潜在模型权重升级为像素空间生成器。"
+  },
+  "87167d4c0e41c472": {
+    "guid": "87167d4c0e41c472",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "MiaodaBench: Benchmarking End-to-End Application Construction (↑1)",
+    "link": "https://huggingface.co/papers/2612.32326",
+    "original_text": "arXiv:2612.32326 · upvotes=1\nCoding agents increasingly build complete applications from natural-language prompts, yet existing benchmarks evaluate function synthesis, repository issue fixing, or single-page web generation under holistic preference, leaving end-to-end delivery of runnable, well-designed applications unmeasured. We present MiaodaBench, distilled under strict desensitization and deduplication from production traffic of Miaoda, a commercial no-code application-generation platform, across five categories: web apps, tools, games, mini programs, and mobile apps. MiaodaBench provides (i) 184 tasks from anonymized user requests, each pairing the raw query with a structured Product Requirements Document (PRD), an operational rubric, and a difficulty tier (D1-D4); (ii) a containerized construction harness reimp",
+    "published": 1797620400.0,
+    "ai_summary": "- **意义**：现有基准偏重函数合成或单页生成，该基准首次衡量代理端到端交付可运行应用的能力。\n- **做了什么**：从 Miaoda 生产流量脱敏去重，构建 184 个任务，覆盖五类应用，附 PRD、评分细则、难度分级及容器化评测环境。\n- **用途**：适合评测编码代理端到端应用构建能力的研究者与开发团队。"
+  },
+  "98baf6587bb9e9c4": {
+    "guid": "98baf6587bb9e9c4",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Riemann-8K: Mining a Riemann Hypothesis Formalization for High-Quality Verified Training Data (↑7)",
+    "link": "https://huggingface.co/papers/2612.32252",
+    "original_text": "arXiv:2612.32252 · upvotes=7\nIn November 2026, Levent Alpöge released a proof of the Riemann hypothesis developed with Claude, ending a 167-year search. The accompanying library spans more than 17 million lines of Lean. Replaying a proof in this library up to a chosen step recovers both the goal and the facts available to prove it. We use this context to turn intermediate theorems and unfinished proofs into training problems. Four teacher models propose solutions, which we verify in Lean against the original statement. The resulting dataset, Riemann-8K, pairs reasoning with verified formal answers in 8,058 demonstrations drawn from 4,139 theorems. We fine-tune three open-weight models and evaluate them on four public benchmarks. In all twelve comparisons, one attempt after training succeeds more often than four attemp",
+    "published": 1797620400.0,
+    "ai_summary": "- **意义**：从Claude辅助的黎曼猜想证明（1700万+行Lean库）中挖掘经形式化验证的高质量训练数据，兼具历史价值与方法论创新。\n- **做了什么**：重放证明恢复中间步骤的目标与可用事实，将未完成证明转为题目；4个教师模型作答并经Lean验证，得8058条演示、覆盖4139定理的Riemann-8K。\n- **用途**：微调3个开源模型后，在4个公开基准的全部12组对比中，训练后单次尝试成功率超过训练前4次；适合形式化数学与验证推理研究者关注。"
+  },
   "a899645a1a4176d6": {
     "guid": "a899645a1a4176d6",
     "source_id": "google-ai-blog",
@@ -1087,6 +1131,17 @@
     "original_text": "arXiv:2612.30218 · upvotes=0\nGeneral embodied navigation requires a robot to understand requests in any form and reach the right place in any environment. We present Etak, which combines an off-the-shelf vision-language model (VLM) and an off-the-shelf VLN model. At its core is Evolving Associative Memory (EAM), built on the insight that environment knowledge should stay close to raw experience and evolve with every task. EAM keeps the robot's trajectories, raw frames, and task outcomes. It associates fragments from different trajectories by semantic region to infer routes the robot has never traveled in full, and each new task confirms or corrects these associations. An agentic navigation harness lets the VLM supervise the whole task while the VLN model executes local goals, and multi-level verification catches and c",
     "published": 1797534000.0,
     "ai_summary": "- **意义**：迈向通用具身导航，让机器人在任意环境理解任意形式请求并到达目标，环境知识随任务持续积累。\n- **做了什么**：组合现成VLM与VLN模型，提出进化联想记忆（EAM）：按语义区域关联不同轨迹片段、推断未走完路线并随任务演进；VLM监督、VLN执行局部目标。\n- **用途**：适用于需跨环境泛化的机器人导航研究与部署，最值得具身智能与VLN方向研究者关注。"
+  },
+  "20697012bb2fb750": {
+    "guid": "20697012bb2fb750",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "StateFlow: Modeling Out-of-Sight State Evolution of Video World Model (↑2)",
+    "link": "https://huggingface.co/papers/2612.31529",
+    "original_text": "arXiv:2612.31529 · upvotes=2\nCurrent world models can predict future videos conditioned on control signals and historical observations, but mostly focus on static scenes and fail to model how the world evolves out of sight. We study Out-of-Sight State Evolution, predicting how previously observed states have progressed when they return to view, requiring plausible state evolution and consistent static attributes. To address this, we propose StateFlow. First, Space-Time Aware Memory organizes historical frames in a spatio-temporal space indexed by camera pose and time. When generating each chunk, we select frames to maximize spatio-temporal coverage, providing spatial context and temporal evidence for consistent, plausible state prediction. Second, we introduce a two-stage training curriculum: video-splicing pretrainin",
+    "published": 1797534000.0,
+    "ai_summary": "- **意义**：现有世界模型多关注静态场景，该工作首次系统研究“视野外状态演化”，即离开视野的事物回来时状态如何变化。\n- **做了什么**：提出 StateFlow，用按相机位姿和时间索引的时空感知记忆选取历史帧提供时空覆盖，并设计两阶段训练课程。\n- **用途**：适合视频世界模型、长时一致性生成研究方向，关注视野外状态预测与静态属性一致性的研究者值得留意。"
   },
   "6682d2781142fd73": {
     "guid": "6682d2781142fd73",
@@ -1484,6 +1539,16 @@
     "published": 1797015600.0,
     "ai_summary": "- **意义**：让单张插画无需人工分层绑定即可成为可交互2D角色，省去传统rig制作流程。\n- **做了什么**：用VLM与图像模型代理自动构建并修复分层贴图、骨骼与物理参数，以生成视频为动作参照实时渲染模拟。\n- **用途**：面向VTubing、视觉小说与2D游戏，角色可跟随视频动作并响应面部捕捉等交互。"
   },
+  "cf0d03bcc945ecb1": {
+    "guid": "cf0d03bcc945ecb1",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Sys0.5: Decoupling Action Generation from Physical Execution for Dexterous Manipulation (↑1)",
+    "link": "https://huggingface.co/papers/2612.19876",
+    "original_text": "arXiv:2612.19876 · upvotes=1\nRemote robot APIs can bring general-purpose foundation models to robots with modest onboard compute, but their responses are long and variable, with a median response time of 845 ms in one measured configuration. This timing mismatch is especially consequential in contact-rich dexterous manipulation, where fingertip support and friction can shift within tens of milliseconds, potentially causing an object to slip before the next action chunk arrives. We hypothesize that learning physical execution separately from action generation can improve control, reduce reliance on frequent upstream inference, and preserve the benefits of stronger guidance. To bridge this execution gap between black-box action generation (System 1) and low-level motor control (System 0), we introduce Sys0.5, a 319k-par",
+    "published": 1797015600.0
+  },
   "443cd2595811eeb1": {
     "guid": "443cd2595811eeb1",
     "source_id": "xai-x",
@@ -1637,6 +1702,28 @@
     "original_text": "PAPER DISCORD Introduction Reinforcement Learning (RL) has emerged as a pivotal paradigm for scaling language models and enhancing their deep reasoning and problem-solving capabilities. To scale RL, the foremost prerequisite is maintaining stable and robust training dynamics. However, we observe that existing RL algorithms (such as GRPO) exhibit severe instability issues during long training and lead to irreversible model collapse, hindering further performance improvements with increased compute. To enable successful RL scaling, we propose the Group Sequence Policy Optimization (GSPO) algorithm.",
     "published": 1753599600.0,
     "ai_summary": "- **意义**：强化学习是提升大模型推理能力与规模化的关键路径，但 GRPO 等现有算法长训练易崩溃，稳定性成为 RL 扩展的核心瓶颈。\n- **做了什么**：Qwen 团队提出组序列策略优化算法 GSPO，解决 GRPO 等算法在长训练中的不稳定及不可逆模型坍塌问题。\n- **用途**：适用于对 LLM 进行大规模 RL 训练的场景，可支撑算力增加下的持续性能提升，值得 RL 训练实践者关注。"
+  },
+  "97aedc2cb86026d2": {
+    "guid": "97aedc2cb86026d2",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Spindle – A turntable wallpaper for macOS, written in Rust",
+    "link": "https://github.com/svviitzerland/spindle",
+    "original_text": "Comments",
+    "published": 1797918457.0,
+    "ai_summary": "- **意义**：展示 Rust 在 macOS 桌面个性化领域的趣味应用，是社区原创的创意小项目。\n- **做了什么**：用 Rust 开发了一款黑胶唱机风格的 macOS 壁纸 Spindle，代码开源在 GitHub。\n- **用途**：适合想自定义 Mac 桌面的用户，也为 Rust 桌面开发爱好者提供参考。"
+  },
+  "7f2dda6d1e3efdb8": {
+    "guid": "7f2dda6d1e3efdb8",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals",
+    "link": "https://github.com/day50-dev/unrefuse",
+    "original_text": "Comments",
+    "published": 1797910765.0,
+    "ai_summary": "- **意义**：缓解 AI 编码代理因模型拒答而中断工作流的问题，让任务得以继续执行。\n- **做了什么**：为 Pi、Claude Code 和 OpenCode 提供插件，在命中拒答时自动切换。\n- **用途**：适合 Claude Code 等编码代理的日常用户，装插件即可减少拒答打断。"
   },
   "8b33ba750c8170bb": {
     "guid": "8b33ba750c8170bb",

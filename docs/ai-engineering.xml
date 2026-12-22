@@ -5,8 +5,26 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml</link>
     <description>Simon Willison / Lil'Log / Anthropic Eng / DeepMind / Google Research / BAIR / TLDR AI / Ollama / HN / r/LocalLLaMA</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 22 Dec 2026 03:21:28 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 06:20:48 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[HN Show] Show HN: Spindle – A turntable wallpaper for macOS, written in Rust</title>
+      <link>https://github.com/svviitzerland/spindle</link>
+      <guid isPermaLink="false">97aedc2cb86026d2</guid>
+      <pubDate>Tue, 22 Dec 2026 05:47:37 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：展示 Rust 在 macOS 桌面个性化领域的趣味应用，是社区原创的创意小项目。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：用 Rust 开发了一款黑胶唱机风格的 macOS 壁纸 Spindle，代码开源在 GitHub。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合想自定义 Mac 桌面的用户，也为 Rust 桌面开发爱好者提供参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/svviitzerland/spindle'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals</title>
+      <link>https://github.com/day50-dev/unrefuse</link>
+      <guid isPermaLink="false">7f2dda6d1e3efdb8</guid>
+      <pubDate>Tue, 22 Dec 2026 03:39:25 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：缓解 AI 编码代理因模型拒答而中断工作流的问题，让任务得以继续执行。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：为 Pi、Claude Code 和 OpenCode 提供插件，在命中拒答时自动切换。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合 Claude Code 等编码代理的日常用户，装插件即可减少拒答打断。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/day50-dev/unrefuse'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[HN Show] Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS</title>
       <link>https://mesmer.tools/free-tools/tts-generator</link>
@@ -528,24 +546,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：梳理递归自我改进（RSI）的理论源头与现代形态，是理解前沿实验室研发加速的关键框架。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：追溯I.J. Good与Yudkowsky的RSI概念，定义其现代实现——改写权重或改进训练与部署管线以产出更强后继模型。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合AI研究者与安全从业者，关注自我改进反馈循环如何驱动Anthropic、OpenAI等实验室研究提速。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Lil&#x27;Log）· <a href='https://lilianweng.github.io/posts/2026-07-04-harness/'>查看原文 ↗</a></p><p style='margin:0'>The concept of recursive self-improvement (RSI) dates back to I. J. Good (1965) , where he defined an “ultraintelligent machine” as a system that can surpass humans in all intellectual activities and design better machines to improve itself. Yudkowsky (2008) used the phrase “recursive self-improvement” for a specific feedback loop: an AI uses its current intelligence to improve the cognitive machinery that produces its intelligence. This feedback loop in modern AI may indicate the model rewriting its own weights directly, or more broadly the model improves the training pipeline and the deployment system , which in turn enables a better successor model with improved performance across economically valuable tasks. The speed of research development in AI has been shown to drastically accelerated in frontier labs ( Anthropic ; OpenAI ).</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Lil'Log] Scaling Laws, Carefully</title>
-      <link>https://lilianweng.github.io/posts/2026-06-24-scaling-laws/</link>
-      <guid isPermaLink="false">dc2f18560aea9a4d</guid>
-      <pubDate>Wed, 24 Jun 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Scaling laws 是深度学习最关键的经验发现之一，揭示了损失随规模可预测下降的规律。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：梳理缩放定律：损失 L 随模型规模 N、数据量 D、算力 C 呈幂律下降，log-log 图上为直线。</p>
-<p style='margin:4px 0'><strong>用途</strong>：作为描述算力-损失-模型-数据关系的框架，核心用于在 N 与 D 间最优分配算力，适合训练决策者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Lil&#x27;Log）· <a href='https://lilianweng.github.io/posts/2026-06-24-scaling-laws/'>查看原文 ↗</a></p><p style='margin:0'>Scaling laws are one of the most critical empirical findings in deep learning. The observation is simple in form: the training loss $L$ decreases predictably as we scale up model size $N$, dataset size $D$, and compute $C$, following a power-law curve, which appears as a straight line on a log-log plot. We can view scaling laws as a framework for describing the relationship between compute, loss, model size and data; at its core, it is about how to allocate precious compute optimally between $N$ and $D$.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Lil'Log] Why We Think</title>
-      <link>https://lilianweng.github.io/posts/2025-05-01-thinking/</link>
-      <guid isPermaLink="false">19df75a0b76637b9</guid>
-      <pubDate>Thu, 01 May 2025 00:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：测试时计算与思维链显著提升模型性能，理解其原理是推理研究的核心问题。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：Lilian Weng 系统综述如何有效利用测试时算力（“思考时间”）及其起效原因。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合大模型推理方向研究者与工程师跟进测试时扩展的最新进展与开放问题。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Lil&#x27;Log）· <a href='https://lilianweng.github.io/posts/2025-05-01-thinking/'>查看原文 ↗</a></p><p style='margin:0'>Special thanks to John Schulman for a lot of super valuable feedback and direct edits on this post. Test time compute ( Graves et al. 2016 , Ling, et al. 2017 , Cobbe et al. 2021 ) and Chain-of-thought (CoT) ( Wei et al. 2022 , Nye et al. 2021 ), have led to significant improvements in model performance, while raising many research questions. This post aims to review recent developments in how to effectively use test-time compute (i.e. “thinking time”) and why it helps.</p></div>]]></description>
     </item>
   </channel>
 </rss>
