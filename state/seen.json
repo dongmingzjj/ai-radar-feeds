@@ -1506,6 +1506,72 @@
     "published": 1753599600.0,
     "ai_summary": "- **意义**：强化学习是提升大模型推理能力与规模化的关键路径，但 GRPO 等现有算法长训练易崩溃，稳定性成为 RL 扩展的核心瓶颈。\n- **做了什么**：Qwen 团队提出组序列策略优化算法 GSPO，解决 GRPO 等算法在长训练中的不稳定及不可逆模型坍塌问题。\n- **用途**：适用于对 LLM 进行大规模 RL 训练的场景，可支撑算力增加下的持续性能提升，值得 RL 训练实践者关注。"
   },
+  "685a6434e9126ddd": {
+    "guid": "685a6434e9126ddd",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: A Pokemon Gameplay Simulator",
+    "link": "https://eskibars.github.io/visualizations/retro/pokemon.html",
+    "original_text": "Comments",
+    "published": 1797897766.0,
+    "ai_summary": "- **意义**：将宝可梦玩法以网页模拟器形式呈现，为直观理解游戏机制提供开放可访问的载体。\n- **做了什么**：开发者在 GitHub Pages 上发布了宝可梦玩法模拟器网页，可在浏览器直接打开体验。\n- **用途**：适合宝可梦粉丝、游戏机制研究者及模拟与可视化爱好者试用参考。"
+  },
+  "45221af5577caafd": {
+    "guid": "45221af5577caafd",
+    "source_id": "simon-willison",
+    "source_name": "Simon Willison",
+    "channel": "ai-engineering",
+    "title": "Quoting Artificial Analysis",
+    "link": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+    "original_text": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable 5.2 and up 10 points from Opus 5.5. It is strong at every effort level: Opus 5.6 (low) scores higher than Opus 5.5 (max) (59 vs. 55). — Artificial Analysis Tags: anthropic , claude , artificial-analysis , llm-pricing , generative-ai , ai , llms",
+    "published": 1797897572.0,
+    "ai_summary": "- **意义**：Claude Opus 5.6 登顶 Artificial Analysis 智能指数榜首，任务成本不到前冠军 Fable 5.2 的一半。\n- **做了什么**：Anthropic 发布 Opus 5.6 与 Sonnet 5.6；Opus 5.6（max）得 65 分，较上代 Opus 5.5 提升 10 分。\n- **用途**：Opus 5.6 低档得分 59 已超上代满档 55，适合关注大模型选型与成本效益的开发者参考。"
+  },
+  "bbcffe9c0446516c": {
+    "guid": "bbcffe9c0446516c",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Davinci3D – AI agents build parts in Blender, checked to 0.02 mm",
+    "link": "https://github.com/lordamdal/davinci3d",
+    "original_text": "Comments",
+    "published": 1797896994.0,
+    "ai_summary": "- **意义**：探索AI代理自动生成可制造3D零件的路径，用尺寸校验保证模型可信，值得关注。\n- **做了什么**：让AI代理在Blender中自动构建零件几何，输出结果经0.02mm精度校验。\n- **用途**：适合3D打印与快速原型开发者，可从GitHub仓库试用或参与改进。"
+  },
+  "2113274f2c9ae68b": {
+    "guid": "2113274f2c9ae68b",
+    "source_id": "simon-willison",
+    "source_name": "Simon Willison",
+    "channel": "ai-engineering",
+    "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+    "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+    "original_text": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use during the holiday period. The release is overshadowed by Anthropic's recent announcement of new restrictions on how their models can be used, best expressed in this tweet by Anthropic co-founder Sam McCandlish: Starting with our next Opus model, we’ll block research on LLM pretraining. [...] In particular, models are getting increasingly capable at discovering compute multipliers: algorithms that allow developers to build even more powerful models with the same amount of compute. If compute multipliers became trivial to discover, the risks of powerful AI would spread fast. ",
+    "published": 1797896859.0,
+    "ai_summary": "- **意义**：能力大升级与使用限制收紧同时落地，Anthropic 首次禁止模型用于 LLM 预训练研究，信号意义显著。\n- **做了什么**：发布 Sonnet 5.6 与 Opus 5.6，价格持平上代、能力大幅提升，假期提供 2 倍用量及免费重置；下代 Opus 起屏蔽预训练研究。\n- **用途**：订阅者可趁假期加倍额度实测新模型；需模型选型或关注 AI 使用政策的开发者、研究者应重点跟踪。"
+  },
+  "78ba93a804b64cf7": {
+    "guid": "78ba93a804b64cf7",
+    "source_id": "bair-blog",
+    "source_name": "BAIR Blog",
+    "channel": "ai-engineering",
+    "title": "Hardening Neural Networks for Space",
+    "link": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+    "original_text": "With recent excitement on deploying new computing platforms to space, it is clear that future deep learning models will increasingly be run in extremely hostile environments—places where the hardware itself is hard to protect, like spacecraft, particle detectors, and reactors. A model’s weights, stored in memory, remain susceptible to degradation from a high-energy particle that can flip bits and silently change the model’s performance. We introduce Projection Healing , a runtime defense that detects this damage and repairs both the weights and activations at inference time, without keeping extra copies of the network. On commodity hardware, it gives roughly a 2× increase in survivability. This post is based on the paper A Radiation-Hardened, Fault-Aware Quantized Neural Network That Self-Heals . Where these failures show up. High-radiation settings such as particle accelerators at CERN ",
+    "published": 1797888600.0,
+    "ai_summary": "- **意义**：高能粒子可翻转内存位、静默损伤模型权重，该工作为太空等极端环境部署深度学习提供可靠性保障。\n- **做了什么**：提出 Projection Healing 运行时防御，在推理时检测并修复权重与激活值损伤，无需额外网络副本，商用硬件上存活率约提升 2 倍。\n- **用途**：适用于航天器、粒子探测器、反应堆等高辐射场景的 AI 部署，适合关注太空计算与模型可靠性的研究者。"
+  },
+  "1f4f90c2cb7f77e8": {
+    "guid": "1f4f90c2cb7f77e8",
+    "source_id": "bair-blog",
+    "source_name": "BAIR Blog",
+    "channel": "ai-engineering",
+    "title": "Learning Continually from Inference Compute",
+    "link": "https://bair.berkeley.edu/blog/2026/12/21/population-serving/",
+    "original_text": "Figure 1. Population serving. Left: today, every user is served the exact same model, and the compute spent serving it is not reused. Right: we propose population serving, where (1) we add a small amount of Gaussian noise to a common source model \\(\\theta_t\\) to create a population of \\(N\\) perturbations and serve users a population of models instead of a single model, (2) each perturbation serves its own users and is scored on the traffic it receives, and (3) the perturbations are periodically merged into a new source model \\(\\theta_{t+1}\\), from which a fresh population is drawn and served in the next serving window. TL;DR A deployed model can continually learn from the inference compute it already uses. We present a new inference paradigm called population serving : instead of serving every user the exact same weights, serve a population of \\(N\\) perturbations of a common model, score",
+    "published": 1797886440.0,
+    "ai_summary": "- **意义**：让已部署模型能持续利用推理算力自我学习，突破静态部署模型无法从服务流量中进化的局限。\n- **做了什么**：提出 population serving：对源模型加高斯噪声生成 N 个扰动并行服务各用户，按其接收流量评分，定期合并为新源模型迭代。\n- **用途**：适用于大规模在线模型部署与持续优化，做推理服务和在线学习的工程与研究者最值得关注。"
+  },
   "2c7e4ac0935d0071": {
     "guid": "2c7e4ac0935d0071",
     "source_id": "simon-willison",

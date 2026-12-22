@@ -5,8 +5,53 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml</link>
     <description>精选 AI 一手信源与趋势仓库订阅源（Trendshift / GitHub Trending / HF Daily Papers / 模型与工程博客），每条保留原文并附 GLM-5.3-Flash 结构化中文导读。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 21 Dec 2026 21:19:34 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 00:19:22 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[HN Show] Show HN: A Pokemon Gameplay Simulator</title>
+      <link>https://eskibars.github.io/visualizations/retro/pokemon.html</link>
+      <guid isPermaLink="false">685a6434e9126ddd</guid>
+      <pubDate>Tue, 22 Dec 2026 00:02:46 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将宝可梦玩法以网页模拟器形式呈现，为直观理解游戏机制提供开放可访问的载体。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：开发者在 GitHub Pages 上发布了宝可梦玩法模拟器网页，可在浏览器直接打开体验。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合宝可梦粉丝、游戏机制研究者及模拟与可视化爱好者试用参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://eskibars.github.io/visualizations/retro/pokemon.html'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Simon Willison] Quoting Artificial Analysis</title>
+      <link>https://simonwillison.net/2026/Dec/21/artificial-analysis/</link>
+      <guid isPermaLink="false">45221af5577caafd</guid>
+      <pubDate>Mon, 21 Dec 2026 23:59:32 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Claude Opus 5.6 登顶 Artificial Analysis 智能指数榜首，任务成本不到前冠军 Fable 5.2 的一半。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：Anthropic 发布 Opus 5.6 与 Sonnet 5.6；Opus 5.6（max）得 65 分，较上代 Opus 5.5 提升 10 分。</p>
+<p style='margin:4px 0'><strong>用途</strong>：Opus 5.6 低档得分 59 已超上代满档 55，适合关注大模型选型与成本效益的开发者参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/21/artificial-analysis/'>查看原文 ↗</a></p><p style='margin:0'>Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable 5.2 and up 10 points from Opus 5.5. It is strong at every effort level: Opus 5.6 (low) scores higher than Opus 5.5 (max) (59 vs. 55). — Artificial Analysis Tags: anthropic , claude , artificial-analysis , llm-pricing , generative-ai , ai , llms</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Davinci3D – AI agents build parts in Blender, checked to 0.02 mm</title>
+      <link>https://github.com/lordamdal/davinci3d</link>
+      <guid isPermaLink="false">bbcffe9c0446516c</guid>
+      <pubDate>Mon, 21 Dec 2026 23:49:54 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：探索AI代理自动生成可制造3D零件的路径，用尺寸校验保证模型可信，值得关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：让AI代理在Blender中自动构建零件几何，输出结果经0.02mm精度校验。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合3D打印与快速原型开发者，可从GitHub仓库试用或参与改进。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/lordamdal/davinci3d'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Simon Willison] Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you</title>
+      <link>https://simonwillison.net/2026/Dec/21/claude-5-6/</link>
+      <guid isPermaLink="false">2113274f2c9ae68b</guid>
+      <pubDate>Mon, 21 Dec 2026 23:47:39 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：能力大升级与使用限制收紧同时落地，Anthropic 首次禁止模型用于 LLM 预训练研究，信号意义显著。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：发布 Sonnet 5.6 与 Opus 5.6，价格持平上代、能力大幅提升，假期提供 2 倍用量及免费重置；下代 Opus 起屏蔽预训练研究。</p>
+<p style='margin:4px 0'><strong>用途</strong>：订阅者可趁假期加倍额度实测新模型；需模型选型或关注 AI 使用政策的开发者、研究者应重点跟踪。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/21/claude-5-6/'>查看原文 ↗</a></p><p style='margin:0'>Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They&#x27;re accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use during the holiday period. The release is overshadowed by Anthropic&#x27;s recent announcement of new restrictions on how their models can be used, best expressed in this tweet by Anthropic co-founder Sam McCandlish: Starting with our next Opus model, we’ll block research on LLM pretraining. [...] In particular, models are getting increasingly capable at discovering compute multipliers: algorithms that allow developers to build even more powerful models with the same amount of compute. If compute multipliers became trivial to discover, the risks of powerful AI would spread fast. </p></div>]]></description>
+    </item>
+    <item>
+      <title>[BAIR Blog] Hardening Neural Networks for Space</title>
+      <link>https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/</link>
+      <guid isPermaLink="false">78ba93a804b64cf7</guid>
+      <pubDate>Mon, 21 Dec 2026 21:30:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：高能粒子可翻转内存位、静默损伤模型权重，该工作为太空等极端环境部署深度学习提供可靠性保障。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出 Projection Healing 运行时防御，在推理时检测并修复权重与激活值损伤，无需额外网络副本，商用硬件上存活率约提升 2 倍。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于航天器、粒子探测器、反应堆等高辐射场景的 AI 部署，适合关注太空计算与模型可靠性的研究者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：BAIR Blog）· <a href='https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/'>查看原文 ↗</a></p><p style='margin:0'>With recent excitement on deploying new computing platforms to space, it is clear that future deep learning models will increasingly be run in extremely hostile environments—places where the hardware itself is hard to protect, like spacecraft, particle detectors, and reactors. A model’s weights, stored in memory, remain susceptible to degradation from a high-energy particle that can flip bits and silently change the model’s performance. We introduce Projection Healing , a runtime defense that detects this damage and repairs both the weights and activations at inference time, without keeping extra copies of the network. On commodity hardware, it gives roughly a 2× increase in survivability. This post is based on the paper A Radiation-Hardened, Fault-Aware Quantized Neural Network That Self-Heals . Where these failures show up. High-radiation settings such as particle accelerators at CERN </p></div>]]></description>
+    </item>
     <item>
       <title>[Trendshift Daily] debpalash/VoiceStudio</title>
       <link>https://github.com/debpalash/VoiceStudio</link>
@@ -15,6 +60,15 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该项目登上 Trendshift 趋势榜，显示近期 GitHub 社区关注度上升；从名称看与语音/音频方向相关。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：原文仅捕获到 HTML 片段，未能获取该项目的具体功能描述与技术方案细节。</p>
 <p style='margin:4px 0'><strong>用途</strong>：对语音开发或趋势开源项目感兴趣者可访问仓库链接，以 README 和源码为准了解详情。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/debpalash/VoiceStudio'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[BAIR Blog] Learning Continually from Inference Compute</title>
+      <link>https://bair.berkeley.edu/blog/2026/12/21/population-serving/</link>
+      <guid isPermaLink="false">1f4f90c2cb7f77e8</guid>
+      <pubDate>Mon, 21 Dec 2026 20:54:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：让已部署模型能持续利用推理算力自我学习，突破静态部署模型无法从服务流量中进化的局限。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出 population serving：对源模型加高斯噪声生成 N 个扰动并行服务各用户，按其接收流量评分，定期合并为新源模型迭代。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于大规模在线模型部署与持续优化，做推理服务和在线学习的工程与研究者最值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：BAIR Blog）· <a href='https://bair.berkeley.edu/blog/2026/12/21/population-serving/'>查看原文 ↗</a></p><p style='margin:0'>Figure 1. Population serving. Left: today, every user is served the exact same model, and the compute spent serving it is not reused. Right: we propose population serving, where (1) we add a small amount of Gaussian noise to a common source model \(\theta_t\) to create a population of \(N\) perturbations and serve users a population of models instead of a single model, (2) each perturbation serves its own users and is scored on the traffic it receives, and (3) the perturbations are periodically merged into a new source model \(\theta_{t+1}\), from which a fresh population is drawn and served in the next serving window. TL;DR A deployed model can continually learn from the inference compute it already uses. We present a new inference paradigm called population serving : instead of serving every user the exact same weights, serve a population of \(N\) perturbations of a common model, score</p></div>]]></description>
     </item>
     <item>
       <title>[Simon Willison] Datasette Files (Datasette Advent Day 21)</title>
@@ -879,60 +933,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：AI 对话从语音实时交互升级到“边看、边听、边说”，视觉成为实时交互的一部分。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：OpenAI 发布 GPT-Live-1.2，为 ChatGPT 和 API 引入全双工视频，可边看你分享的内容边实时应答。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合边演示边提问、实时视觉问答等场景；需要实时视频交互的用户和开发者值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：OpenAI News）· <a href='https://openai.com/index/introducing-gpt-live-1-2'>查看原文 ↗</a></p><p style='margin:0'>GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Hugging Face Blog] Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters</title>
-      <link>https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts</link>
-      <guid isPermaLink="false">fb2f923794bca9d1</guid>
-      <pubDate>Fri, 18 Dec 2026 05:00:13 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：提示词语言是影响 NVIDIA Nemotron 3.5 Transcribe 阿拉伯语语音识别效果的关键且易被忽视的因素。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：围绕该模型的阿拉伯语 ASR，分析提示词使用语言不同对识别表现的影响并给出实践指引。</p>
-<p style='margin:4px 0'><strong>用途</strong>：供用该模型做阿拉伯语或多语言语音转写的开发者参考，据此调整提示词语言以提升效果。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Hugging Face Blog）· <a href='https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts'>查看原文 ↗</a></p><p style='margin:0'>Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Hugging Face Blog] The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level</title>
-      <link>https://huggingface.co/blog/qwen4-harness-adapters</link>
-      <guid isPermaLink="false">a3dc655bc6e5d0be</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：单一 LoRA 适配器即可覆盖各级推理水平的智能体编程，降低微调与部署成本。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：Hugging Face 发布 Qwen4 harness 适配器，一个 LoRA 即可在不同推理档位下实现高效智能体编码。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合需要在智能体编码任务中按推理强度灵活使用 Qwen4 的开发者关注与部署。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Hugging Face Blog）· <a href='https://huggingface.co/blog/qwen4-harness-adapters'>查看原文 ↗</a></p><p style='margin:0'>The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level</p></div>]]></description>
-    </item>
-    <item>
-      <title>[OpenAI News] How a small wealth firm puts ChatGPT, Codex, and dots to work</title>
-      <link>https://openai.com/business/customer-stories/abundance-wealth-counselors</link>
-      <guid isPermaLink="false">16c08392abd5e9d5</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：小型财富管理公司借助 AI 实现日常运营自动化，展示 AI 在传统金融服务业的落地路径。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：用 ChatGPT 自动化文书处理，用 Codex 构建定制工具，并提前发现潜在问题。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合关注 AI 落地的中小型财富管理、咨询机构及金融服务从业者参考借鉴。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：OpenAI News）· <a href='https://openai.com/business/customer-stories/abundance-wealth-counselors'>查看原文 ↗</a></p><p style='margin:0'>Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Anthropic News] Expanding our safeguards on AI research</title>
-      <link>https://www.anthropic.com/news/expanding-safeguards-ai-research</link>
-      <guid isPermaLink="false">fc89d3f259756fd9</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Anthropic 主动限制前沿模型研发，是“负责任扩展政策”（RSP）实际落地的标志性安全治理案例。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：责任扩展官 Sam McCandlish 宣布：暂停下一代 Opus 模型的预训练研究，并放缓 Claude 在 LLM 研发能力上的提升速度。</p>
-<p style='margin:4px 0'><strong>用途</strong>：关注 AI 安全治理、前沿模型能力管控的研究者与政策制定者，可将其作为 RSP 执行范例参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Anthropic News）· <a href='https://www.anthropic.com/news/expanding-safeguards-ai-research'>查看原文 ↗</a></p><p style='margin:0'>Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[TLDR AI] Mistral 5 🚀, Inkling Interaction 👀, Perplexity for Engineering 🧑‍💻</title>
-      <link>https://tldr.tech/ai/2026-12-18</link>
-      <guid isPermaLink="false">2419a06cfa01175f</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：本期汇总三条AI主线动态——Mistral新模型、交互方向新项目、Perplexity进军工程领域，覆盖模型与应用两层。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：标题显示Mistral 5正式发布、Inkling Interaction项目亮相、Perplexity推出面向工程场景的产品。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合追踪大模型发布、人机交互研究与AI开发者工具的读者，点击链接查看各条详情。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：TLDR AI）· <a href='https://tldr.tech/ai/2026-12-18'>查看原文 ↗</a></p><p style='margin:0'>Mistral 5 🚀, Inkling Interaction 👀, Perplexity for Engineering 🧑‍💻</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Hugging Face Blog] Adding segmentation and text-free pointing to vLLM for Molmo 3</title>
-      <link>https://huggingface.co/blog/allenai/molmo3-vllm</link>
-      <guid isPermaLink="false">c61c8ecdfd0e534a</guid>
-      <pubDate>Thu, 17 Dec 2026 19:24:18 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：让 Molmo 3 的视觉定位与分割能力接入 vLLM 高性能推理引擎，降低部署门槛。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：为 vLLM 适配 Molmo 3，新增图像分割与免文本指向两项视觉能力支持。</p>
-<p style='margin:4px 0'><strong>用途</strong>：需要目标指点、区域分割等视觉定位任务的开发者，可在 vLLM 中直接部署调用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Hugging Face Blog）· <a href='https://huggingface.co/blog/allenai/molmo3-vllm'>查看原文 ↗</a></p><p style='margin:0'>Adding segmentation and text-free pointing to vLLM for Molmo 3</p></div>]]></description>
     </item>
   </channel>
 </rss>
