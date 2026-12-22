@@ -5,8 +5,17 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml</link>
     <description>Trendshift 实时趋势/Signal + GitHub Trending + 近 30 天新热 AI 仓库 + HelloGitHub</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 22 Dec 2026 18:22:59 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 21:23:17 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Trendshift Daily] kalil0321/reverse-api-engineer</title>
+      <link>https://github.com/kalil0321/reverse-api-engineer</link>
+      <guid isPermaLink="false">cfddcd9dd1d9cbfd</guid>
+      <pubDate>Tue, 22 Dec 2026 21:21:48 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：项目定位为 API 逆向工程工具，价值在于帮助分析与还原未知接口的调用逻辑。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文仅抓取到仓库标题，正文为 HTML 碎片，具体技术方案与功能细节无法确认。</p>
+<p style='margin:4px 0'><strong>用途</strong>：可能适合需对接无文档接口、抓包调试或接口复现的开发者；详情需查阅仓库。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/kalil0321/reverse-api-engineer'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
     <item>
       <title>[GH Trending Weekly] danieldaeschle/rusty-teams (Rust · 2,750 stars this week)</title>
       <link>https://github.com/danieldaeschle/rusty-teams</link>
@@ -564,15 +573,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该项目登上 Trendshift Daily 趋势榜，短期内在 GitHub 获得关注，值得留意。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：原文仅含仓库链接与页面片段，未提供项目功能或技术方案的说明。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合关注开源趋势的开发者，直接访问仓库查看 README 了解详情。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/emberian/swarmholler'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] sai2fast/zword</title>
-      <link>https://github.com/sai2fast/zword</link>
-      <guid isPermaLink="false">ac0a9574384315d3</guid>
-      <pubDate>Sun, 20 Dec 2026 09:02:50 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该项目登上 Trendshift Daily 热榜，是近期在 GitHub 上获得关注的开源仓库，值得关注。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：原文仅提供仓库链接（sai2fast/zword），未附项目介绍或技术细节，具体功能需查看仓库。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合追踪 GitHub 热门项目的人点击链接了解详情；原文信息有限，建议以仓库 README 为准。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/sai2fast/zword'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
     </item>
   </channel>
 </rss>

@@ -5,8 +5,26 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml</link>
     <description>Simon Willison / Lil'Log / Anthropic Eng / DeepMind / Google Research / BAIR / TLDR AI / Ollama / HN / r/LocalLLaMA</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 22 Dec 2026 18:22:59 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 21:23:17 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[HN Show] Show HN: Lone Lisp, a Freestanding Lisp for Linux</title>
+      <link>https://github.com/lone-lang/lone</link>
+      <guid isPermaLink="false">a6f00c3648c05cd4</guid>
+      <pubDate>Tue, 22 Dec 2026 18:58:47 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Lone Lisp 是面向 Linux 的“独立式”Lisp 实现，为不依赖常规运行时的 Lisp 方案提供了新选择。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：作者开源了该项目，实现了可在 Linux 上以独立方式运行的 Lisp 语言环境。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合关注 Lisp、系统编程与最小化运行时的开发者；代码见 GitHub 的 lone-lang/lone 仓库。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/lone-lang/lone'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Walk through Apple's first office</title>
+      <link>https://www.designshippers.com/apple/#walk</link>
+      <guid isPermaLink="false">c5e3af46782e94a7</guid>
+      <pubDate>Tue, 22 Dec 2026 17:47:17 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：以线上漫游的形式保存并展示苹果第一间办公室这一早期历史场景，兼具史料价值与怀旧趣味。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：在 Designshippers 网站发布了一个网页，提供对苹果首间办公室的可走览（walkthrough）浏览。</p>
+<p style='margin:4px 0'><strong>用途</strong>：对苹果早期历史或科技考古感兴趣的读者，可直接在浏览器打开链接在线体验。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://www.designshippers.com/apple/#walk'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[HN Show] Show HN: Paraph – Self-hosted Google Docs-style collaboration for Markdown</title>
       <link>https://github.com/mr-karan/paraph</link>
@@ -528,24 +546,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：TLDR AI 本期汇总 OpenAI Skydive、Gemini 智能体、DeepSeek Flash 三项动态，三家头部厂商同日发声，值得快速扫描。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：原文仅披露三个项目名称及主题标识（📅、⚡），未给出具体功能、技术方案或数据细节。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合追踪 OpenAI、Google、DeepSeek 进展的读者；完整内容需点击原文链接 tldr.tech/ai/2026-12-15 查看。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：TLDR AI）· <a href='https://tldr.tech/ai/2026-12-15'>查看原文 ↗</a></p><p style='margin:0'>OpenAI&#x27;s Skydive 🪂, Gemini agent 📅, DeepSeek Flash ⚡</p></div>]]></description>
-    </item>
-    <item>
-      <title>[BAIR Blog] BAIR at CDC 2026</title>
-      <link>https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026/</link>
-      <guid isPermaLink="false">df29b1b2d382ce38</guid>
-      <pubDate>Mon, 14 Dec 2026 09:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：BAIR 携 30 篇论文亮相控制领域顶会 CDC 2026，体现伯克利在决策与控制方向的研究实力。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：会议 12 月 15–18 日在檀香山举行，论文覆盖安全学习、预测控制、机器人与多智能体，另有 28 场分会主持及 14 日工作坊。</p>
-<p style='margin:4px 0'><strong>用途</strong>：控制与机器人方向研究者可按逐日日程追踪伯克利论文时间、工作坊及分会主席安排。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：BAIR Blog）· <a href='https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026/'>查看原文 ↗</a></p><p style='margin:0'>The 65th IEEE Conference on Decision and Control (CDC) takes place December 15–18, 2026, at the Hilton Hawaiian Village in Honolulu, Hawaiʻi, preceded by workshops on December 14. Berkeley researchers are presenting 30 papers on topics including safe learning, predictive control, robotics, and multi-agent systems. Browse the day-by-day schedule below for papers with Berkeley-affiliated authors, along with workshop participation and session-chair roles listed in the official program. December 15–18, 2026 Honolulu, Hawaiʻi All times HST · UTC−10 30 Papers With Berkeley-affiliated authors 28 Sessions Including Berkeley chair roles 4 Conference days December 15–18 1 Workshop day December 14 Mon Dec 14 Tue Dec 15 Wed Dec 16 Thu Dec 17 Fri Dec 18 Workshops Dec 14 · Main conference Dec 15–18 All times are local to Honolulu (HST, UTC−10). Session windows appear at left; individual paper times an</p></div>]]></description>
-    </item>
-    <item>
-      <title>[BAIR Blog] Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization</title>
-      <link>https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/</link>
-      <guid isPermaLink="false">fd37c576c976553e</guid>
-      <pubDate>Mon, 14 Dec 2026 08:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：首次给出神经元级标度律，揭示跨模型通用神经元随规模的增长规律，为理解单语义化与叠加提供新视角。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：在语言与视觉模型中识别Rosetta神经元，发现其数量呈次线性幂律、选择性随规模增强，并建立关联叠加的解析模型。</p>
-<p style='margin:4px 0'><strong>用途</strong>：面向可解释性研究，适合追踪模型规模扩大时通用特征分布与多义/单语义演化的研究者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：BAIR Blog）· <a href='https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/'>查看原文 ↗</a></p><p style='margin:0'>Figure 1. A neuron-level scaling law. We study how neuron populations scale using Rosetta Neurons ( Dravid*, Gandelsman* et al., 2023 ): “universal” MLP neurons that recur across different models. We identify these neurons separately within language and vision models, and observe that their population follows a sublinear power law in model size (total number of MLP neurons). This means they grow in absolute count but occupy a shrinking fraction of the total neuron population. We further observe a Neuron Polarization Effect : Rosetta Neurons become more selective with scale, consistent with increasing monosemanticity, separating from a growing non-Rosetta population that remains polysemantic. We develop an analytical model tying these trends to superposition. Each cloud represents the neurons in one model. Blue dots are Rosetta Neurons, each connected to its match in the other model. Hove</p></div>]]></description>
     </item>
   </channel>
 </rss>

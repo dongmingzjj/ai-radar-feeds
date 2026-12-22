@@ -5,8 +5,26 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml</link>
     <description>Hugging Face Daily Papers + HF Blog + OpenAI / Anthropic / Qwen / DeepSeek / Google AI / xAI 官方动态</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 22 Dec 2026 18:22:59 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 21:23:17 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[OpenAI News] The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra</title>
+      <link>https://openai.com/index/chatgpt-financial-services-updates</link>
+      <guid isPermaLink="false">6921d9f4b8df263f</guid>
+      <pubDate>Tue, 22 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：OpenAI 推出金融行业专用 ChatGPT 并升级至 GPT-6.3 Astra，显示 AI 正深耕专业金融服务场景。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：强化金融推理与金融搜索能力，新增公司筛选工具，并扩充金融数据覆盖。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合金融分析、公司研究与行业筛选，金融机构从业者最值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：OpenAI News）· <a href='https://openai.com/index/chatgpt-financial-services-updates'>查看原文 ↗</a></p><p style='margin:0'>Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[OpenAI News] An update on OpenAI’s approach to safety cases</title>
+      <link>https://openai.com/index/openai-safety-cases-update</link>
+      <guid isPermaLink="false">2d807b063b54739e</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：OpenAI 公开其决定前沿模型训练“启停”的安全决策机制，是前沿实验室安全治理的重要参照。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：OpenAI 阐述以安全案例评估对齐、遏制与监控三方面，作为启动或暂停训练的判断依据。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合 AI 安全研究者、监管者与模型开发团队了解大模型训练前的风险评估实践。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：OpenAI News）· <a href='https://openai.com/index/openai-safety-cases-update'>查看原文 ↗</a></p><p style='margin:0'>OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.</p></div>]]></description>
+    </item>
     <item>
       <title>[OpenAI News] Opening an OpenAI Office in Canada</title>
       <link>https://openai.com/index/opening-an-openai-office-in-canada</link>
@@ -265,6 +283,16 @@ Looped Transformers increase the effective depth of large language models (LLMs)
 How well open-weight models handle long-running agentic work depends on co-designing post-training data, environments, agent harnesses, and reinforcement learning (RL) infrastructure. We present INTELLECT-4, a 284B-parameter Mixture-of-Experts model post-trained from DeepSeek-V4-Flash-Base on a single unified stack spanning data generation, supervised fine-tuning, asynchronous RL (1,130 steps, 9.5 days on 456 B200 GPUs), and evaluation. We open-source the model weights on Hugging Face alongside the core stack: prime-rl, verifiers, and prime-agent. We train INTELLECT-4 in prime-agent, so it operates natively as a recursive language model (RLM): writing Python in a persistent kernel, calling tools from code, compacting context beyond the context window, and delegating subtasks to sub-agents.</p></div>]]></description>
     </item>
     <item>
+      <title>[HF Daily Papers] Turath-Nusantara: A Clean-Room Unicode 16.0 Benchmark and Neuro-Symbolic Toolkit for Kitab Kuning, Pegon, Jawi, and Pesantren Makna Gandul (↑0)</title>
+      <link>https://huggingface.co/papers/2612.34617</link>
+      <guid isPermaLink="false">d2f4233c720b8306</guid>
+      <pubDate>Sun, 20 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：填补东南亚伊斯兰文献（Kitab Kuning、Pegon、Jawi 等）被现代 LLM 长期忽视的空白。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：发布洁净室 Apache-2.0 基准与神经符号工具包，解决现有基准割裂、阿拉伯语标音器破坏 Pegon/Jawi 码点的问题。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合研究东南亚古典伊斯兰文本 OCR、转写、标音及 Makna Gandul 解析的开发者与文献数字化项目。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.34617'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.34617 · upvotes=0
+Southeast Asian Islamic textual heritage, spanning unvocalized Classical Arabic (Kitab Kuning Gundul), Javanese/Sundanese/Madurese Aksara Pegon, Malay Aksara Jawi, and Pesantren interlinear grammatical glosses (Makna Gandul / rumuz), remains severely underserved by modern large language models (LLMs). Existing benchmarks fragment this ecosystem into disconnected silos: indigenous script benchmarks evaluate OCR and transliteration without Classical Arabic diacritization (Auto-Tashkeel) or Makna Gandul parsing, while Arabic diacritizers silently corrupt Pegon and Jawi codepoints (collapsing Pegon ga U+06AE vs. DBP Jawi U+0762, Pegon nya U+06D1 vs. Jawi U+06BD, or stripping the official Unicode 16.0 Pegon pepet U+0897). We introduce Turath-Nusantara v0.2, a clean-room Apache-2.0 benchmark of </p></div>]]></description>
+    </item>
+    <item>
       <title>[HF Daily Papers] From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses (↑1)</title>
       <link>https://huggingface.co/papers/2612.33053</link>
       <guid isPermaLink="false">f7f1ed4a0f455fac</guid>
@@ -353,6 +381,16 @@ End-to-end full-duplex speech models continuously process incoming audio and aut
 <p style='margin:4px 0'><strong>做了什么</strong>：在 4B-27B 模型上评测自主权重编辑代理，KL 漂移最多降 94% 且保住任务准确率，但无法从零习得新技能。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适用于修复微调导致的通用推理/安全对齐损伤，适合关注模型微调与对齐修复的研究者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.31817'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.31817 · upvotes=1
 LoRA fine-tuning rapidly adapts open-weight language models to new domains, but often harms general reasoning, instruction following, and safety alignment. Recent weight-space programming agents perform gradient-free weight updates based on internal activations to correct small synthetic bugs, yet it remained unclear whether they scale to multi-billion-parameter LLMs or yield a reusable algorithm. We evaluate autonomous weight-editing agents on 4B-27B LLMs for programmatic CAD generation under a held-out evaluation protocol. Gradient-free weight editing fails to bootstrap new CAD skills from scratch, but effectively corrects catastrophic fine-tuning drift on 4B, 8B, and 27B models, reducing general-text KL drift by up to 94% while maintaining task accuracy. Auditing these runs shows that i</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] HistoDelta: Forecasting Serial Histology by Learning Only What Changes (↑1)</title>
+      <link>https://huggingface.co/papers/2612.31846</link>
+      <guid isPermaLink="false">2f16c43b484ffc26</guid>
+      <pubDate>Fri, 18 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：连续切片在切取染色前结果未知且昂贵，若能预测下一张切片的变化，可提前预览、降低成本。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出仅学习“变化”的世界模型，解决配对切片稀缺、“无变化”高分假象及生成器变化过大失真问题。</p>
+<p style='margin:4px 0'><strong>用途</strong>：病理科在加染或深切前预览下一张切片，适合数字病理与切片预测方向研究者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.31846'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.31846 · upvotes=1
+Pathologists cut serial sections for extra stains and deeper levels, yet each costly section stays unknown until it is cut and stained. A world model that forecasts, from the current section, how the next one changes could preview it before cutting. However, registered serial sections are scarce, which limits the training of such a model. Directly training an image generator on these few pairs raises two problems: (a) Adjacent sections share most of their structure, so a forecast that predicts no change still scores high on image similarity. (b) Designed for realism, the generators we test predict changes that are too large and off the true direction. Their unscaled single samples thus lie farther from the true section in feature space than the current section does. To address these proble</p></div>]]></description>
     </item>
     <item>
       <title>[Google AI Blog] Google’s 2026 year in review: Research breakthroughs for the agentic era</title>
@@ -544,46 +582,6 @@ Does weight averaging of fine-tuned language models genuinely combine each paren
 <p style='margin:4px 0'><strong>做了什么</strong>：构建 CoTWatch 基准，含 7 项推理中段监控任务及多语言切分，评估 AO 信息提取与分布偏移鲁棒性。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合 LLM 安全研究者，用于评估和选型基于激活预言机的思维链监控方案。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.30946'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.30946 · upvotes=3
 Activation oracles (AOs) are models trained to answer natural-language questions about a model&#x27;s activations. Here, we investigate to what extent activation oracles are suitable as chain-of-thought (CoT) monitors to flag potentially dangerous reasoning traces. Crucially, we study AOs&#x27; efficacy on CoT-related tasks, whether AOs are able to extract more information than surfaced in the reasoning trace, and to what extent trained monitors are robust against distribution shift. To facilitate our experiments, we introduce CoTWatch, a benchmark of seven mid-reasoning monitoring tasks labeled by the monitored model&#x27;s own behavior, with a multilingual split in Chinese, German, Persian, and Swahili. Our results show that existing AOs encode more information than their supplied answers -- which we c</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] jina-embeddings-v5.1-omni: Improving Embeddings Across Tasks and Modalities (↑1)</title>
-      <link>https://huggingface.co/papers/2612.31221</link>
-      <guid isPermaLink="false">db8e292c88320c5d</guid>
-      <pubDate>Thu, 17 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Jina 发布两个全模态嵌入模型（0.95B/1.56B），统一覆盖文本、图像、文档、视频、音频五种模态。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：在 v5-omni 基础上分阶段继续训练，训练模态投影器并为视觉/音频编码器加 LoRA，用文档选择性自蒸馏防遗忘。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合构建跨模态检索、搜索与分类系统的开发者，五个基准（MTEB 等）验证效果可参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.31221'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.31221 · upvotes=1
-We introduce jina-embeddings-v5.1-omni-nano (0.95B parameters) and jina-embeddings-v5.1-omni-small (1.56B), two omni-modal embedding models for text, image, documents, video and audio. We evaluate both models on five benchmarks spanning text, image, audio, video and mixed modalities (MTEB Multilingual v2, MIEB, MAEB, MVEB and MMEB-V3). We extend jina-embeddings-v5-omni through staged continued training while mitigating forgetting of existing capabilities. Whereas v5-omni trains only modality projectors, we further train the projectors, introduce LoRA adapters into the vision and audio encoders, and adapt the text task LoRAs. Document-selective self-distillation preserves visual document retrieval, and supervised and label-anchored contrastive losses improve classification. We also expand t</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Spinning Straw into Gold: Small Amounts of Synthetic Derivations Improve Reasoning in Instruction-Tuned Models (↑1)</title>
-      <link>https://huggingface.co/papers/2612.04365</link>
-      <guid isPermaLink="false">628b11618550c4fe</guid>
-      <pubDate>Thu, 17 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：证明由短程序生成、构造即正确且不含世界知识的合成推理数据，能低成本大幅提升指令微调模型的演绎推理能力。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：用程序生成多跳演绎问题及解，替换指令数据中5-40%，使Qwen2.5-7B在ProofWriter提升至多15分，超越同语料14B/32B模型。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合需增强模型多步推理、逻辑链训练的团队；对研究合成数据替代模型生成数据者最有参考价值。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.04365'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.04365 · upvotes=1
-Synthetic instruction-tuning data is usually written by another language model. We study the opposite extreme, multi-hop deduction problems and solutions written by a short program, which are correct by construction and contain no world knowledge. Replacing 5-40% of an instruction-tuning mixture with such documents raises the accuracy of Qwen2.5-7B on ProofWriter at depth 3 by up to 15 points, above Qwen2.5-14B and 32B trained on the same corpus, and by up to 6.4 points on FOLIO, 6.7 on the multi-step subtasks of BIG-Bench Hard and 4.4 on GPQA-Diamond, while general benchmarks stay mostly unchanged. With 1% of the mixture, 93-98% of the model&#x27;s derivations for held-out 25-step problems are correct, against 0.3% for the baseline. The same number of additional model-written reasoning example</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions (↑1)</title>
-      <link>https://huggingface.co/papers/2612.31328</link>
-      <guid isPermaLink="false">480099fb29f96ad8</guid>
-      <pubDate>Thu, 17 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：绕过构建和运行在线 RL 环境这一瓶颈，让 LLM 智能体直接从离线交互记录中做 on-policy 强化学习。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：将离线轨迹转为自监督任务——把动作或观测替换为合理替代项，奖励策略在单次响应中识别出被替换处。</p>
-<p style='margin:4px 0'><strong>用途</strong>：在智能体基准上优于行为克隆与世界模型基线，可作在线 RL 的有效初始化，适合智能体 RL 研究者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.31328'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.31328 · upvotes=1
-Online reinforcement learning (RL) has driven progress in large language model (LLM) agents, but building and running RL environments that faithfully simulate real-world workflows has become a bottleneck. We propose SOLO, a framework for on-policy RL from recorded interactions (i.e., offline trajectories) without building or simulating such environments. Our key idea is to turn offline trajectories into self-supervised tasks that train agents to reason about how actions play out in the environment. Specifically, we replace random actions or observations with plausible alternatives and reward the policy for identifying them in a single response. Across agent benchmarks, SOLO outperforms behavior cloning and world modeling baselines and provides an effective initialization for online RL. Mor</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Etak: General Embodied Navigation with Evolving Associative Memory and Agentic Harness (↑0)</title>
-      <link>https://huggingface.co/papers/2612.30218</link>
-      <guid isPermaLink="false">53bed2e4806f28d3</guid>
-      <pubDate>Thu, 17 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：迈向通用具身导航，让机器人在任意环境理解任意形式请求并到达目标，环境知识随任务持续积累。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：组合现成VLM与VLN模型，提出进化联想记忆（EAM）：按语义区域关联不同轨迹片段、推断未走完路线并随任务演进；VLM监督、VLN执行局部目标。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用于需跨环境泛化的机器人导航研究与部署，最值得具身智能与VLN方向研究者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.30218'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.30218 · upvotes=0
-General embodied navigation requires a robot to understand requests in any form and reach the right place in any environment. We present Etak, which combines an off-the-shelf vision-language model (VLM) and an off-the-shelf VLN model. At its core is Evolving Associative Memory (EAM), built on the insight that environment knowledge should stay close to raw experience and evolve with every task. EAM keeps the robot&#x27;s trajectories, raw frames, and task outcomes. It associates fragments from different trajectories by semantic region to infer routes the robot has never traveled in full, and each new task confirms or corrects these associations. An agentic navigation harness lets the VLM supervise the whole task while the VLN model executes local goals, and multi-level verification catches and c</p></div>]]></description>
     </item>
   </channel>
 </rss>

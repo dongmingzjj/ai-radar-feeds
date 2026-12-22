@@ -1,4 +1,15 @@
 {
+  "cfddcd9dd1d9cbfd": {
+    "guid": "cfddcd9dd1d9cbfd",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "kalil0321/reverse-api-engineer",
+    "link": "https://github.com/kalil0321/reverse-api-engineer",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1797974508.630138,
+    "ai_summary": "- **意义**：项目定位为 API 逆向工程工具，价值在于帮助分析与还原未知接口的调用逻辑。\n- **做了什么**：原文仅抓取到仓库标题，正文为 HTML 碎片，具体技术方案与功能细节无法确认。\n- **用途**：可能适合需对接无文档接口、抓包调试或接口复现的开发者；详情需查阅仓库。"
+  },
   "c6581d06d8fa6a14": {
     "guid": "c6581d06d8fa6a14",
     "source_id": "gh-trending-weekly",
@@ -802,6 +813,28 @@
     "published": 1795591731.0,
     "ai_summary": "- **意义**：证明大模型推理可彻底脱离 Linux/CUDA/OS，在 UEFI Ring-0 裸机上运行，探索极致性能边界。\n- **做了什么**：纯 x86-64 NASM + SM86 SASS 编写自进化 AI OS，单卡 RTX 3090 跑 Qwen4-35B-A3B：150 tok/s、64K 上下文占 22 GB 显存。\n- **用途**：面向系统底层与推理性能研究者；UEFI 直接启动，含 Tiny C + 热重载便于实验扩展。"
   },
+  "6921d9f4b8df263f": {
+    "guid": "6921d9f4b8df263f",
+    "source_id": "openai-news",
+    "source_name": "OpenAI News",
+    "channel": "papers-models",
+    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "link": "https://openai.com/index/chatgpt-financial-services-updates",
+    "original_text": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+    "published": 1797966000.0,
+    "ai_summary": "- **意义**：OpenAI 推出金融行业专用 ChatGPT 并升级至 GPT-6.3 Astra，显示 AI 正深耕专业金融服务场景。\n- **做了什么**：强化金融推理与金融搜索能力，新增公司筛选工具，并扩充金融数据覆盖。\n- **用途**：适合金融分析、公司研究与行业筛选，金融机构从业者最值得关注。"
+  },
+  "2d807b063b54739e": {
+    "guid": "2d807b063b54739e",
+    "source_id": "openai-news",
+    "source_name": "OpenAI News",
+    "channel": "papers-models",
+    "title": "An update on OpenAI’s approach to safety cases",
+    "link": "https://openai.com/index/openai-safety-cases-update",
+    "original_text": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+    "published": 1797940800.0,
+    "ai_summary": "- **意义**：OpenAI 公开其决定前沿模型训练“启停”的安全决策机制，是前沿实验室安全治理的重要参照。\n- **做了什么**：OpenAI 阐述以安全案例评估对齐、遏制与监控三方面，作为启动或暂停训练的判断依据。\n- **用途**：适合 AI 安全研究者、监管者与模型开发团队了解大模型训练前的风险评估实践。"
+  },
   "6f45fe3ce6e1426d": {
     "guid": "6f45fe3ce6e1426d",
     "source_id": "openai-news",
@@ -1099,6 +1132,17 @@
     "published": 1797793200.0,
     "ai_summary": "- **意义**：开源284B MoE模型及全套训练栈，证明开放权重模型也能胜任长时程智能体任务。\n- **做了什么**：基于DeepSeek-V4-Flash-Base后训练，456块B200上9.5天完成1130步异步RL，开源权重与prime-rl、verifiers、prime-agent。\n- **用途**：原生递归语言模型，可持久内核写Python、代码调工具、压缩上下文、委派子任务，适合智能体研究与开发。"
   },
+  "d2f4233c720b8306": {
+    "guid": "d2f4233c720b8306",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Turath-Nusantara: A Clean-Room Unicode 16.0 Benchmark and Neuro-Symbolic Toolkit for Kitab Kuning, Pegon, Jawi, and Pesantren Makna Gandul (↑0)",
+    "link": "https://huggingface.co/papers/2612.34617",
+    "original_text": "arXiv:2612.34617 · upvotes=0\nSoutheast Asian Islamic textual heritage, spanning unvocalized Classical Arabic (Kitab Kuning Gundul), Javanese/Sundanese/Madurese Aksara Pegon, Malay Aksara Jawi, and Pesantren interlinear grammatical glosses (Makna Gandul / rumuz), remains severely underserved by modern large language models (LLMs). Existing benchmarks fragment this ecosystem into disconnected silos: indigenous script benchmarks evaluate OCR and transliteration without Classical Arabic diacritization (Auto-Tashkeel) or Makna Gandul parsing, while Arabic diacritizers silently corrupt Pegon and Jawi codepoints (collapsing Pegon ga U+06AE vs. DBP Jawi U+0762, Pegon nya U+06D1 vs. Jawi U+06BD, or stripping the official Unicode 16.0 Pegon pepet U+0897). We introduce Turath-Nusantara v0.2, a clean-room Apache-2.0 benchmark of ",
+    "published": 1797793200.0,
+    "ai_summary": "- **意义**：填补东南亚伊斯兰文献（Kitab Kuning、Pegon、Jawi 等）被现代 LLM 长期忽视的空白。\n- **做了什么**：发布洁净室 Apache-2.0 基准与神经符号工具包，解决现有基准割裂、阿拉伯语标音器破坏 Pegon/Jawi 码点的问题。\n- **用途**：适合研究东南亚古典伊斯兰文本 OCR、转写、标音及 Makna Gandul 解析的开发者与文献数字化项目。"
+  },
   "f7f1ed4a0f455fac": {
     "guid": "f7f1ed4a0f455fac",
     "source_id": "hf-daily-papers",
@@ -1197,6 +1241,17 @@
     "original_text": "arXiv:2612.31817 · upvotes=1\nLoRA fine-tuning rapidly adapts open-weight language models to new domains, but often harms general reasoning, instruction following, and safety alignment. Recent weight-space programming agents perform gradient-free weight updates based on internal activations to correct small synthetic bugs, yet it remained unclear whether they scale to multi-billion-parameter LLMs or yield a reusable algorithm. We evaluate autonomous weight-editing agents on 4B-27B LLMs for programmatic CAD generation under a held-out evaluation protocol. Gradient-free weight editing fails to bootstrap new CAD skills from scratch, but effectively corrects catastrophic fine-tuning drift on 4B, 8B, and 27B models, reducing general-text KL drift by up to 94% while maintaining task accuracy. Auditing these runs shows that i",
     "published": 1797620400.0,
     "ai_summary": "- **意义**：验证无梯度权重编辑可规模化修复 LoRA 微调漂移，为挽救通用能力退化提供新路径。\n- **做了什么**：在 4B-27B 模型上评测自主权重编辑代理，KL 漂移最多降 94% 且保住任务准确率，但无法从零习得新技能。\n- **用途**：适用于修复微调导致的通用推理/安全对齐损伤，适合关注模型微调与对齐修复的研究者。"
+  },
+  "2f16c43b484ffc26": {
+    "guid": "2f16c43b484ffc26",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "HistoDelta: Forecasting Serial Histology by Learning Only What Changes (↑1)",
+    "link": "https://huggingface.co/papers/2612.31846",
+    "original_text": "arXiv:2612.31846 · upvotes=1\nPathologists cut serial sections for extra stains and deeper levels, yet each costly section stays unknown until it is cut and stained. A world model that forecasts, from the current section, how the next one changes could preview it before cutting. However, registered serial sections are scarce, which limits the training of such a model. Directly training an image generator on these few pairs raises two problems: (a) Adjacent sections share most of their structure, so a forecast that predicts no change still scores high on image similarity. (b) Designed for realism, the generators we test predict changes that are too large and off the true direction. Their unscaled single samples thus lie farther from the true section in feature space than the current section does. To address these proble",
+    "published": 1797620400.0,
+    "ai_summary": "- **意义**：连续切片在切取染色前结果未知且昂贵，若能预测下一张切片的变化，可提前预览、降低成本。\n- **做了什么**：提出仅学习“变化”的世界模型，解决配对切片稀缺、“无变化”高分假象及生成器变化过大失真问题。\n- **用途**：病理科在加染或深切前预览下一张切片，适合数字病理与切片预测方向研究者关注。"
   },
   "a899645a1a4176d6": {
     "guid": "a899645a1a4176d6",
@@ -1494,6 +1549,28 @@
     "original_text": "arXiv:2612.30011 · upvotes=4\nCapturing view- and time-dependent appearance with explicit Gaussian models can be costly when every primitive receives a full angular-temporal basis. Gaussians contribute unequally to rendered images, and their needs for directional and temporal variation differ. Uniform allocation therefore devotes storage and computation to capacity that may do little for reconstruction. Useful extensions are hard to identify before fitting them, because motion and residual magnitude are indirect cues, and updates to different Gaussians can interact. We introduce Flash4DGS, which activates appearance capacity only after verifying that a concrete joint update improves rendering. Starting from base color, we probe candidate four-dimensional spherical-harmonic (4DSH) bands with zero coefficients, preservin",
     "published": 1797534000.0,
     "ai_summary": "- **意义**：解决4D高斯渲染中每个基元均获完整角向-时间外观基的高成本问题，实现更快、更紧凑的动态场景渲染。\n- **做了什么**：提出Flash4dGS，仅在验证具体联合更新确能提升渲染后才激活外观容量：从基色起步，以零系数探测候选4D球谐频带。\n- **用途**：适用于动态场景的高效渲染与紧凑建模，关注实时4D重建及存储/算力受限部署的开发者值得参考。"
+  },
+  "1eeb011f8bfcee95": {
+    "guid": "1eeb011f8bfcee95",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "NusaStack: An Open Zero-PyTorch Sovereign Indonesian AI Suite and NusaBench 1.0 Zero-Leakage Benchmarks (↑0)",
+    "link": "https://huggingface.co/papers/2612.31735",
+    "original_text": "arXiv:2612.31735 · upvotes=0\nProduction Indonesian AI deployments across enterprises, education, law, primary care, GovTech engineering, agriculture, and public services fail systematically under off-the-shelf English-centric model stacks due to short context limits, unredacted national identifiers violating Indonesia's Personal Data Protection Law (UU PDP No. 27/2022), dialect and code-switching collapse, domain hallucination, and edge quantization instability. We present NusaStack v2.4 and NusaBench 1.0, an open-weight, zero-PyTorch 15-model sovereign Indonesian AI suite spanning 12-genre multimodal document OCR (NusaDoc v3.0: 3.01%->95.14% exact record, 99.52% field accuracy across n=432 with standalone Q4_K_M + mmproj GGUF), speech ASR/TTS (NusaVoice, NusaSpeak), UU-PDP privacy guardrails (TamengNusa: 0.9756 ONNX ",
+    "published": 1797534000.0,
+    "ai_summary": "- **意义**：针对英语中心模型栈在印尼场景的系统性失效，提供开源主权化、符合UU PDP数据保护法的替代方案。\n- **做了什么**：发布零PyTorch套件NusaStack v2.4与零泄漏基准NusaBench，OCR精度3.01%→95.14%，含ASR/TTS与隐私护栏。\n- **用途**：适用于印尼政企、教育、法律、医疗、农业等本地化部署，关注数据主权与端侧量化（GGUF/ONNX）的团队。"
+  },
+  "0d0c324dd1a3a1e7": {
+    "guid": "0d0c324dd1a3a1e7",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "What Formal and Natural-Language Representations of Mathematics Share: A Lean-Verified Analysis through the Lens of the Platonic Representation Hypothesis (↑0)",
+    "link": "https://huggingface.co/papers/2612.31683",
+    "original_text": "arXiv:2612.31683 · upvotes=0\nIf two theorems have similar representations in Lean, do their English descriptions also have similar representations? This study examines how far this agreement depends on the names of mathematical constants and on the logical structure of the statements. The analysis uses 8,000 mathlib theorems and five frozen encoders applied to both Lean and English, giving 25 encoder pairs. Linear centered kernel alignment (CKA) measures how closely the two sets of representations agree on which theorems are similar. In the main sample of 4,000 theorems, mean CKA was 0.406 for single observations and 0.636 after a reliability correction based on multiple versions of each theorem (CKA*). Hypotheses, criteria and decision rules were fixed before the main analysis. On 1,713 theorems, three interventions ",
+    "published": 1797534000.0,
+    "ai_summary": "- **意义**：以Lean验证量化形式数学与英文描述的表征相似性一致性，为柏拉图表征假说提供数学领域证据。\n- **做了什么**：对8,000条mathlib定理、5个冻结编码器组成25对Lean-英文表征，CKA均值0.406，可靠性校正后达0.636；并在1,713条定理上做3项干预检验常数名与逻辑结构的影响。\n- **用途**：适合AI4Math、表征学习研究者，评估编码器跨形式-自然语言对齐能力及预注册分析范式参考。"
   },
   "6682d2781142fd73": {
     "guid": "6682d2781142fd73",
@@ -2056,6 +2133,17 @@
     "published": 1794682800.0,
     "ai_summary": "- **意义**：代理式反思通过链式生成、反馈、精化提升LLM可靠性，但推理成本成倍增长，系统级优化是降本关键。\n- **做了什么**：提出TurboReflect——免训练、模型无关，将反思程序作为整体加速：程序级复用前序KV缓存避免冗余prefill，并配合KV缓存量化。\n- **用途**：适用于部署多阶段反思式LLM推理的场景，关注推理基础设施与成本的工程团队最值得参考。"
   },
+  "d7511d7dd419ff1c": {
+    "guid": "d7511d7dd419ff1c",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "The Cost of Sounding Different: Accent Bias in Audio Language Models (↑2)",
+    "link": "https://huggingface.co/papers/2612.35377",
+    "original_text": "arXiv:2612.35377 · upvotes=2\nAudio language models (LMs) are now integrated into high-stakes, decision-oriented settings: hiring pipelines, oral assessments, and language proficiency tests. Prior work in natural language processing has primarily focused on how LMs respond to socially-driven textual variation. With the growing use of LMs that natively process audio, similar robustness and fairness issues arise for speech variation. In our work, we examine how accent variation in English inputs affects audio LMs' assessments of speakers. We evaluate six audio LMs on speech across five accent groups: American, British, Chinese, Indian, and Nigerian English. We find that several LMs assign lower speech delivery scores to Chinese- and Nigerian-accented speakers, regardless of content quality. At the individual level, deliv",
+    "published": 1793991600.0,
+    "ai_summary": "- **意义**：音频语言模型已用于招聘、口语考试等高风险决策，口音偏见可能造成对非母语者的系统性不公。\n- **做了什么**：评估6个音频模型对美、英、中、印、尼日利亚五种英语口音的评分，发现部分模型给中式和尼日利亚口音更低表达分，与内容质量无关。\n- **用途**：适合语音AI公平性审计，教育测评、招聘等依赖音频模型的机构与开发者应关注。"
+  },
   "68bd679db613b3f9": {
     "guid": "68bd679db613b3f9",
     "source_id": "qwen-blog",
@@ -2099,6 +2187,28 @@
     "original_text": "PAPER DISCORD Introduction Reinforcement Learning (RL) has emerged as a pivotal paradigm for scaling language models and enhancing their deep reasoning and problem-solving capabilities. To scale RL, the foremost prerequisite is maintaining stable and robust training dynamics. However, we observe that existing RL algorithms (such as GRPO) exhibit severe instability issues during long training and lead to irreversible model collapse, hindering further performance improvements with increased compute. To enable successful RL scaling, we propose the Group Sequence Policy Optimization (GSPO) algorithm.",
     "published": 1753599600.0,
     "ai_summary": "- **意义**：强化学习是提升大模型推理能力与规模化的关键路径，但 GRPO 等现有算法长训练易崩溃，稳定性成为 RL 扩展的核心瓶颈。\n- **做了什么**：Qwen 团队提出组序列策略优化算法 GSPO，解决 GRPO 等算法在长训练中的不稳定及不可逆模型坍塌问题。\n- **用途**：适用于对 LLM 进行大规模 RL 训练的场景，可支撑算力增加下的持续性能提升，值得 RL 训练实践者关注。"
+  },
+  "a6f00c3648c05cd4": {
+    "guid": "a6f00c3648c05cd4",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Lone Lisp, a Freestanding Lisp for Linux",
+    "link": "https://github.com/lone-lang/lone",
+    "original_text": "Comments",
+    "published": 1797965927.0,
+    "ai_summary": "- **意义**：Lone Lisp 是面向 Linux 的“独立式”Lisp 实现，为不依赖常规运行时的 Lisp 方案提供了新选择。\n- **做了什么**：作者开源了该项目，实现了可在 Linux 上以独立方式运行的 Lisp 语言环境。\n- **用途**：适合关注 Lisp、系统编程与最小化运行时的开发者；代码见 GitHub 的 lone-lang/lone 仓库。"
+  },
+  "c5e3af46782e94a7": {
+    "guid": "c5e3af46782e94a7",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Walk through Apple's first office",
+    "link": "https://www.designshippers.com/apple/#walk",
+    "original_text": "Comments",
+    "published": 1797961637.0,
+    "ai_summary": "- **意义**：以线上漫游的形式保存并展示苹果第一间办公室这一早期历史场景，兼具史料价值与怀旧趣味。\n- **做了什么**：在 Designshippers 网站发布了一个网页，提供对苹果首间办公室的可走览（walkthrough）浏览。\n- **用途**：对苹果早期历史或科技考古感兴趣的读者，可直接在浏览器打开链接在线体验。"
   },
   "32e3783a2192e04e": {
     "guid": "32e3783a2192e04e",

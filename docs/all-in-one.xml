@@ -5,8 +5,44 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml</link>
     <description>精选 AI 一手信源与趋势仓库订阅源（Trendshift / GitHub Trending / HF Daily Papers / 模型与工程博客），每条保留原文并附 GLM-5.3-Flash 结构化中文导读。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 22 Dec 2026 18:22:59 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 21:23:17 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Trendshift Daily] kalil0321/reverse-api-engineer</title>
+      <link>https://github.com/kalil0321/reverse-api-engineer</link>
+      <guid isPermaLink="false">cfddcd9dd1d9cbfd</guid>
+      <pubDate>Tue, 22 Dec 2026 21:21:48 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：项目定位为 API 逆向工程工具，价值在于帮助分析与还原未知接口的调用逻辑。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文仅抓取到仓库标题，正文为 HTML 碎片，具体技术方案与功能细节无法确认。</p>
+<p style='margin:4px 0'><strong>用途</strong>：可能适合需对接无文档接口、抓包调试或接口复现的开发者；详情需查阅仓库。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/kalil0321/reverse-api-engineer'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[OpenAI News] The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra</title>
+      <link>https://openai.com/index/chatgpt-financial-services-updates</link>
+      <guid isPermaLink="false">6921d9f4b8df263f</guid>
+      <pubDate>Tue, 22 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：OpenAI 推出金融行业专用 ChatGPT 并升级至 GPT-6.3 Astra，显示 AI 正深耕专业金融服务场景。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：强化金融推理与金融搜索能力，新增公司筛选工具，并扩充金融数据覆盖。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合金融分析、公司研究与行业筛选，金融机构从业者最值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：OpenAI News）· <a href='https://openai.com/index/chatgpt-financial-services-updates'>查看原文 ↗</a></p><p style='margin:0'>Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Lone Lisp, a Freestanding Lisp for Linux</title>
+      <link>https://github.com/lone-lang/lone</link>
+      <guid isPermaLink="false">a6f00c3648c05cd4</guid>
+      <pubDate>Tue, 22 Dec 2026 18:58:47 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Lone Lisp 是面向 Linux 的“独立式”Lisp 实现，为不依赖常规运行时的 Lisp 方案提供了新选择。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：作者开源了该项目，实现了可在 Linux 上以独立方式运行的 Lisp 语言环境。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合关注 Lisp、系统编程与最小化运行时的开发者；代码见 GitHub 的 lone-lang/lone 仓库。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/lone-lang/lone'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Walk through Apple's first office</title>
+      <link>https://www.designshippers.com/apple/#walk</link>
+      <guid isPermaLink="false">c5e3af46782e94a7</guid>
+      <pubDate>Tue, 22 Dec 2026 17:47:17 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：以线上漫游的形式保存并展示苹果第一间办公室这一早期历史场景，兼具史料价值与怀旧趣味。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：在 Designshippers 网站发布了一个网页，提供对苹果首间办公室的可走览（walkthrough）浏览。</p>
+<p style='margin:4px 0'><strong>用途</strong>：对苹果早期历史或科技考古感兴趣的读者，可直接在浏览器打开链接在线体验。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://www.designshippers.com/apple/#walk'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[HN Show] Show HN: Paraph – Self-hosted Google Docs-style collaboration for Markdown</title>
       <link>https://github.com/mr-karan/paraph</link>
@@ -114,6 +150,15 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：仓库名含&quot;awesome&quot;，推测为 AI Agent 技能资源的精选清单，值得关注其聚合价值。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：从命名看，该项目收集整理面向智能体的技能模块；原文未提供更多细节。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合开发 AI Agent 的开发者作为查找可复用技能与资源的入口。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/sickn33/agentic-awesome-skills'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[OpenAI News] An update on OpenAI’s approach to safety cases</title>
+      <link>https://openai.com/index/openai-safety-cases-update</link>
+      <guid isPermaLink="false">2d807b063b54739e</guid>
+      <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：OpenAI 公开其决定前沿模型训练“启停”的安全决策机制，是前沿实验室安全治理的重要参照。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：OpenAI 阐述以安全案例评估对齐、遏制与监控三方面，作为启动或暂停训练的判断依据。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合 AI 安全研究者、监管者与模型开发团队了解大模型训练前的风险评估实践。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：OpenAI News）· <a href='https://openai.com/index/openai-safety-cases-update'>查看原文 ↗</a></p><p style='margin:0'>OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.</p></div>]]></description>
     </item>
     <item>
       <title>[HN Show] Show HN: Security monitoring your customers can rely on</title>
@@ -841,6 +886,16 @@ Looped Transformers increase the effective depth of large language models (LLMs)
 How well open-weight models handle long-running agentic work depends on co-designing post-training data, environments, agent harnesses, and reinforcement learning (RL) infrastructure. We present INTELLECT-4, a 284B-parameter Mixture-of-Experts model post-trained from DeepSeek-V4-Flash-Base on a single unified stack spanning data generation, supervised fine-tuning, asynchronous RL (1,130 steps, 9.5 days on 456 B200 GPUs), and evaluation. We open-source the model weights on Hugging Face alongside the core stack: prime-rl, verifiers, and prime-agent. We train INTELLECT-4 in prime-agent, so it operates natively as a recursive language model (RLM): writing Python in a persistent kernel, calling tools from code, compacting context beyond the context window, and delegating subtasks to sub-agents.</p></div>]]></description>
     </item>
     <item>
+      <title>[HF Daily Papers] Turath-Nusantara: A Clean-Room Unicode 16.0 Benchmark and Neuro-Symbolic Toolkit for Kitab Kuning, Pegon, Jawi, and Pesantren Makna Gandul (↑0)</title>
+      <link>https://huggingface.co/papers/2612.34617</link>
+      <guid isPermaLink="false">d2f4233c720b8306</guid>
+      <pubDate>Sun, 20 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：填补东南亚伊斯兰文献（Kitab Kuning、Pegon、Jawi 等）被现代 LLM 长期忽视的空白。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：发布洁净室 Apache-2.0 基准与神经符号工具包，解决现有基准割裂、阿拉伯语标音器破坏 Pegon/Jawi 码点的问题。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合研究东南亚古典伊斯兰文本 OCR、转写、标音及 Makna Gandul 解析的开发者与文献数字化项目。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.34617'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.34617 · upvotes=0
+Southeast Asian Islamic textual heritage, spanning unvocalized Classical Arabic (Kitab Kuning Gundul), Javanese/Sundanese/Madurese Aksara Pegon, Malay Aksara Jawi, and Pesantren interlinear grammatical glosses (Makna Gandul / rumuz), remains severely underserved by modern large language models (LLMs). Existing benchmarks fragment this ecosystem into disconnected silos: indigenous script benchmarks evaluate OCR and transliteration without Classical Arabic diacritization (Auto-Tashkeel) or Makna Gandul parsing, while Arabic diacritizers silently corrupt Pegon and Jawi codepoints (collapsing Pegon ga U+06AE vs. DBP Jawi U+0762, Pegon nya U+06D1 vs. Jawi U+06BD, or stripping the official Unicode 16.0 Pegon pepet U+0897). We introduce Turath-Nusantara v0.2, a clean-room Apache-2.0 benchmark of </p></div>]]></description>
+    </item>
+    <item>
       <title>[Trendshift Daily] Leonxlnx/cinetic</title>
       <link>https://github.com/Leonxlnx/cinetic</link>
       <guid isPermaLink="false">c9e96afb8c8d86f2</guid>
@@ -866,60 +921,6 @@ How well open-weight models handle long-running agentic work depends on co-desig
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Google Research 官方新仓库上线即登 GitHub 日榜（今日 357 星），热度信号明确，值得关注。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：来源信息有限，仅确认其为 Python 项目；具体方案与功能需查阅仓库 README 确认。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合追踪 Google 前沿研究、希望第一时间评估新开源工具的研究者与工程师。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/google-research/harness2'>查看原文 ↗</a></p><p style='margin:0'>Python · 357 stars today — </p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Daily] antirez/ds4 (C · 202 stars today)</title>
-      <link>https://github.com/antirez/ds4</link>
-      <guid isPermaLink="false">2d53d8039a4844b9</guid>
-      <pubDate>Sun, 20 Dec 2026 15:13:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Redis 作者 antirez 推出 DeepSeek 4 Flash/PRO 本地推理引擎，让大模型可在自有设备上离线运行。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：用 C 语言实现覆盖 Metal、CUDA、ROCm 三大 GPU 后端的推理引擎，同时支持苹果、NVIDIA 与 AMD 硬件。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合想在 Mac/N 卡/A 卡上本地部署 DeepSeek 4 的开发者与研究者；单日获 202 stars，热度高。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/antirez/ds4'>查看原文 ↗</a></p><p style='margin:0'>C · 202 stars today — DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Daily] 1jehuang/jcode (Rust · 180 stars today)</title>
-      <link>https://github.com/1jehuang/jcode</link>
-      <guid isPermaLink="false">34de31f665a2b23d</guid>
-      <pubDate>Sun, 20 Dec 2026 15:13:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Rust 实现的高性能编码 Agent 运行框架，今日获 180 星，聚焦重型多 Agent 开发场景。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：用 Rust 构建编码 Agent harness，专为繁重的多 Agent 协作开发工作流设计以提升性能。</p>
-<p style='margin:4px 0'><strong>用途</strong>：需要大规模运行多 Agent 编码任务的团队和 AI 开发工具链构建者值得关注与部署。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/1jehuang/jcode'>查看原文 ↗</a></p><p style='margin:0'>Rust · 180 stars today — High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Daily] ag-ui-protocol/ag-ui (TypeScript · 94 stars today)</title>
-      <link>https://github.com/ag-ui-protocol/ag-ui</link>
-      <guid isPermaLink="false">7df71792c1129cac</guid>
-      <pubDate>Sun, 20 Dec 2026 15:13:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为 Agent 与用户界面交互建立标准协议，推动智能体能力直接进入前端应用层。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：推出 AG-UI 协议（TypeScript 实现），定义 Agent 接入前端应用的交互规范。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合需要在 Web 前端集成 AI Agent 的开发者与相关框架作者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/ag-ui-protocol/ag-ui'>查看原文 ↗</a></p><p style='margin:0'>TypeScript · 94 stars today — AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] khanhduytran0/3uFPSync</title>
-      <link>https://github.com/khanhduytran0/3uFPSync</link>
-      <guid isPermaLink="false">1ac5fae4b6e1069d</guid>
-      <pubDate>Sun, 20 Dec 2026 15:13:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：khanhduytran0（LiveContainer 作者）新开源项目，名称指向 3uTools 场景的 FPS 同步，值得留意。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：原文仅含仓库名与链接，正文为空页面片段，未披露具体功能或技术方案。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合关注 iOS 工具与帧率解锁的用户，自行访问 GitHub 仓库核实详情。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/khanhduytran0/3uFPSync'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Open list of 51 direct cancellation links and refund dispute scripts</title>
-      <link>https://github.com/hitxueliang/cancel-without-pain</link>
-      <guid isPermaLink="false">ca2a4de0df6b8336</guid>
-      <pubDate>Sun, 20 Dec 2026 14:40:15 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将分散在多家服务商的退订入口与退款维权话术集中开源，降低用户取消订阅、追回扣费的时间成本。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：整理出 51 个服务的直达取消链接，并附上退款争议申诉脚本供直接套用。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合被订阅自动扣费困扰的用户快速退订追款，也可作为消费维权话术参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/hitxueliang/cancel-without-pain'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] google/GNM</title>
-      <link>https://github.com/google/GNM</link>
-      <guid isPermaLink="false">5351afe426e8d63b</guid>
-      <pubDate>Sun, 20 Dec 2026 12:13:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Google 旗下开源项目 GNM 登上 Trendshift Daily 趋势榜，近期受社区关注。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：抓取到的原文仅含页面样式代码片段，未提供项目简介或技术细节。</p>
-<p style='margin:4px 0'><strong>用途</strong>：具体功能暂无法确认，建议直接访问 GitHub 仓库核实后再决定是否跟进。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/google/GNM'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
     </item>
   </channel>
 </rss>
