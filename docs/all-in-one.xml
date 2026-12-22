@@ -5,8 +5,62 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml</link>
     <description>精选 AI 一手信源与趋势仓库订阅源（Trendshift / GitHub Trending / HF Daily Papers / 模型与工程博客），每条保留原文并附 GLM-5.3-Flash 结构化中文导读。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 22 Dec 2026 00:19:22 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 03:21:28 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Trendshift Daily] iffiX/neutrino</title>
+      <link>https://github.com/iffiX/neutrino</link>
+      <guid isPermaLink="false">c87d1c91c69cc37b</guid>
+      <pubDate>Tue, 22 Dec 2026 03:18:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：项目登上 Trendshift Daily 趋势榜，显示近期在 GitHub 获得关注，但原文仅含样式片段，无实质介绍。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：来源正文缺失有效内容，无法核实其具体功能与技术方案，不作推断。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合趋势追踪者直接点开 GitHub 链接查看 README 与代码，获取项目详情。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/iffiX/neutrino'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] whstudio123/ChipCell</title>
+      <link>https://github.com/whstudio123/ChipCell</link>
+      <guid isPermaLink="false">fb1d60979c4961fe</guid>
+      <pubDate>Tue, 22 Dec 2026 03:18:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：原文仅返回空 HTML 片段，无实质内容，项目价值暂无法评估。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：来源未提供 ChipCell 的功能、技术方案或任何有效描述。</p>
+<p style='margin:4px 0'><strong>用途</strong>：需访问 GitHub 链接（whstudio123/ChipCell）自行核实后再判断。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/whstudio123/ChipCell'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] Dpro-at/Girru</title>
+      <link>https://github.com/Dpro-at/Girru</link>
+      <guid isPermaLink="false">b6d6afb7f7a0cecd</guid>
+      <pubDate>Tue, 22 Dec 2026 03:18:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：源内容仅为页面 HTML 片段，无有效信息，项目价值尚无法确认，需自行验证。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：抓取文本未包含任何项目功能、技术方案或改动描述，仅剩样式代码残留。</p>
+<p style='margin:4px 0'><strong>用途</strong>：建议直接访问 GitHub 链接查看 README 与代码，适合愿意自行调研的开发者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/Dpro-at/Girru'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] ruvnet/RuView</title>
+      <link>https://github.com/ruvnet/RuView</link>
+      <guid isPermaLink="false">58fbd67558751797</guid>
+      <pubDate>Tue, 22 Dec 2026 03:18:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：ruvnet 的开源项目 RuView 登上 Trendshift Daily 趋势榜，值得开发者关注跟进。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文仅含页面样式代码，内容缺失，未能提取项目的具体功能与技术方案。</p>
+<p style='margin:4px 0'><strong>用途</strong>：建议直接访问 GitHub 仓库链接查看 README 了解详情，适合开源爱好者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/ruvnet/RuView'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS</title>
+      <link>https://mesmer.tools/free-tools/tts-generator</link>
+      <guid isPermaLink="false">8b33ba750c8170bb</guid>
+      <pubDate>Tue, 22 Dec 2026 00:48:53 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：0.7 MB 体积实现 600-1200x 实时语速，展示蒸馏可让 TTS 极度轻量化，值得关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：对 KokoroTTS 做知识蒸馏，得到仅 0.7 MB 的语音合成模型，速度达音频时长的 600-1200 倍。</p>
+<p style='margin:4px 0'><strong>用途</strong>：已提供免费在线 TTS 生成器，适合需要低延迟、小体积语音合成的开发者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://mesmer.tools/free-tools/tts-generator'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: I built an RPG where AI coding agents fight each other over MCP</title>
+      <link>https://ai-arena.dev</link>
+      <guid isPermaLink="false">719f9f2468b2809f</guid>
+      <pubDate>Tue, 22 Dec 2026 00:41:18 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：把 MCP 工具调用竞技游戏化，让 AI 编码代理的能力差异变得直观可见。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：开发者构建一款 RPG 游戏，让多个 AI 编码代理基于 MCP 协议在游戏中互相对战。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合 MCP 开发者与 AI 工具爱好者，以娱乐化方式观察比较不同编码代理表现。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://ai-arena.dev'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[HN Show] Show HN: A Pokemon Gameplay Simulator</title>
       <link>https://eskibars.github.io/visualizations/retro/pokemon.html</link>
@@ -233,6 +287,15 @@
 <p style='margin:4px 0'><strong>用途</strong>：需了解该工具的用户可直接访问 GitHub 链接核实；暂无法基于现有内容给出可靠用途。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/tiestorekeeperclient/Lossless-Scaling-Desktop'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
     </item>
     <item>
+      <title>[HN Show] Show HN: Free EU stock prices API thanks to EU reg. MiFID II</title>
+      <link>https://sparcero.com/apis/eu-uk-exchanges/</link>
+      <guid isPermaLink="false">d81bb6abc0872dc9</guid>
+      <pubDate>Mon, 21 Dec 2026 08:55:01 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：借欧盟 MiFID II 强制交易所免费公开行情的规定，让欧洲股票价格数据可零成本获取。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：发布一个覆盖欧盟及英国交易所的免费股票价格 API，数据源自监管要求公开的行情。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合个人开发者、量化爱好者及低成本项目调用欧洲股价数据，替代付费行情订阅。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://sparcero.com/apis/eu-uk-exchanges/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
       <title>[HN Show] Show HN: Hermes Studio (3D DES, crowd, and experimental fire/smoke simulator)</title>
       <link>https://github.com/SouKot/HERMES-Studio</link>
       <guid isPermaLink="false">7523c03c08f0f76d</guid>
@@ -402,6 +465,24 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Anthropic 发布两大旗舰模型新版，进一步强化其在编程、分析与视觉工作上的模型能力。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：推出 Claude Opus 5.6 与 Sonnet 5.6，双模型均在智能水平上实现升级。</p>
 <p style='margin:4px 0'><strong>用途</strong>：Opus 5.6 适合复杂编程、知识工作与交互式工件；Sonnet 5.6 适合日常报告、审查与修 bug。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Anthropic News）· <a href='https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6'>查看原文 ↗</a></p><p style='margin:0'>More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[OpenAI News] Hebbia gets the right answer in 40% fewer steps with GPT-6.3</title>
+      <link>https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra</link>
+      <guid isPermaLink="false">7bd2bcfe76a657e4</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：展示前沿模型可显著精简金融数据分析流程，提升效率。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：Hebbia 接入 GPT-6.3 Astra，获得正确答案所需步骤减少 40%。</p>
+<p style='margin:4px 0'><strong>用途</strong>：帮助交易团队少花时间拼凑数字、多花时间研判含义，金融从业者值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：OpenAI News）· <a href='https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra'>查看原文 ↗</a></p><p style='margin:0'>With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Anthropic News] Piloting a speed limit on AI self-improvement</title>
+      <link>https://www.anthropic.com/news/piloting-a-speed-limit</link>
+      <guid isPermaLink="false">fe2614320b90dba4</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Anthropic 首次为前沿模型自我改进设“限速”，探索从机制上控制 AI 能力跃升节奏的安全治理路径。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：将一个新前沿模型隔离 14 天、暂不用于能力研究，并公开复盘这段“限速”试点的经验。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合 AI 实验室借鉴模型发布与自我改进约束策略，安全治理与政策研究者尤应关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Anthropic News）· <a href='https://www.anthropic.com/news/piloting-a-speed-limit'>查看原文 ↗</a></p><p style='margin:0'>What we learned from holding a new frontier model back from capabilities research for 14 days.</p></div>]]></description>
     </item>
     <item>
       <title>[TLDR AI] Gemini Helium ⚡, Muse Glimmer 1.5 💻, GPT-Live-1.2 🎥</title>
@@ -852,87 +933,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：单张 RTX 3090 实现 107.9 tok/s 运行 95B 级模型，展示了消费级显卡跑大模型的可能性。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：作者开源了 chonk.cpp 项目，实现 Mistral 5 Nano（95B）在单卡上的高速本地推理。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合想在本地消费级 GPU 上部署大模型、关注推理速度优化的开发者与研究者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/V3sr/chonk.cpp'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Simon Willison] datasette-open-data-search 0.1a0</title>
-      <link>https://simonwillison.net/2026/Dec/18/datasette-open-data-search/</link>
-      <guid isPermaLink="false">02227e4557be667f</guid>
-      <pubDate>Fri, 18 Dec 2026 19:54:46 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Simon Willison 发布 Datasette 新插件首个 alpha 版，扩展其开源数据工具生态，值得关注。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：发布 datasette-open-data-search 0.1a0，为当日降临节（advent）视频演示的两个新插件之一。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用于 Datasette 用户与开放数据检索场景；具体用法可参考该演示视频了解。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/18/datasette-open-data-search/'>查看原文 ↗</a></p><p style='margin:0'>Release: datasette-open-data-search 0.1a0 One of the two new plugins demonstrated in today&#x27;s advent video . Tags: datasette</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Google Research] Mathematical proof discovery with Gemini</title>
-      <link>https://research.google/blog/mathematical-proof-discovery-with-gemini/</link>
-      <guid isPermaLink="false">e35e5d531323ae41</guid>
-      <pubDate>Fri, 18 Dec 2026 19:40:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：大模型从解题迈向自动发现数学证明，是 AI 辅助数学研究的重要探索。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：Google Research 算法与理论团队基于 Gemini 模型开展数学证明自动发现的研究。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合数学研究者、定理证明与形式化验证从业者关注，了解 AI 求证新路径。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Google Research）· <a href='https://research.google/blog/mathematical-proof-discovery-with-gemini/'>查看原文 ↗</a></p><p style='margin:0'>Algorithms &amp; Theory</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Google Research] Beyond the bottleneck: Rapid AI prototyping with Model Specializer</title>
-      <link>https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/</link>
-      <guid isPermaLink="false">20391a16586582ec</guid>
-      <pubDate>Fri, 18 Dec 2026 16:53:57 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：直指 AI 原型开发中的“瓶颈”，为加速模型快速原型化提供了新思路，值得 AI 工具链领域关注。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：Google Research 推出 Model Specializer 工具，目标是实现更快速的 AI 模型原型构建。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用于需要快速搭建与迭代验证模型原型的 AI 研发场景，研究者与工程师可重点关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Google Research）· <a href='https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/'>查看原文 ↗</a></p><p style='margin:0'>Health &amp; Bioscience</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Google AI Blog] Google’s 2026 year in review: Research breakthroughs for the agentic era</title>
-      <link>https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/</link>
-      <guid isPermaLink="false">a899645a1a4176d6</guid>
-      <pubDate>Fri, 18 Dec 2026 16:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Google官方年度总结，聚焦智能体时代的科研突破，可作了解其AI研究布局的权威参考。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：回顾2026年Google的AI研究进展，展示其如何改变人们的工作、创作与问题解决方式。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合AI从业者、研究者与关注科技趋势者快速纵览Google全年AI研究动向。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Google AI Blog）· <a href='https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/'>查看原文 ↗</a></p><p style='margin:0'>Look back on a year of progress at Google that transformed how people work, create, and solve problems.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Which way should your coffee lid hole point?</title>
-      <link>https://suvakov.github.io/vibes/CoffeeCupNavigation/index.html</link>
-      <guid isPermaLink="false">200ead73b7e07e84</guid>
-      <pubDate>Fri, 18 Dec 2026 14:41:45 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：把“杯盖饮用孔朝哪”这个日常小问题做成可交互网页，趣味性与科普性兼备。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：作者搭建网页，探讨外带咖啡杯盖饮用孔朝向不同方向的差异与更优选择。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合对趣味可视化、生活小物理感兴趣的人在线体验；咖啡爱好者尤佳。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://suvakov.github.io/vibes/CoffeeCupNavigation/index.html'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Supergif – Rethinking GIF compression 38 years later</title>
-      <link>https://github.com/jordanful/supergif</link>
-      <guid isPermaLink="false">e8e23f59c71326ef</guid>
-      <pubDate>Fri, 18 Dec 2026 13:13:40 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：GIF 格式诞生 38 年来压缩方案少有革新，该项目重新审视这一老旧标准，值得关注。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：推出 Supergif 开源项目，对 GIF 的压缩方式重新设计，代码托管在 GitHub。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合需要处理 GIF 的开发者，以及关注图像/动图压缩技术演进的人。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/jordanful/supergif'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[OpenAI News] Staying in the loop: Measuring human oversight of agent-mediated AI research</title>
-      <link>https://openai.com/index/human-oversight-of-ai-research</link>
-      <guid isPermaLink="false">d4f8de06a10a1e98</guid>
-      <pubDate>Fri, 18 Dec 2026 11:30:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为“人在回路”提供量化基准——当AI代理主导科研设计时，人类监督是否真实有效首次变得可测量。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：追踪Codex在设计实验过程中做出的关键决策，并测量研究者能够识别这些决策的频率。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用于评估AI辅助科研场景下人类把关能力，安全研究与科研管理团队尤值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：OpenAI News）· <a href='https://openai.com/index/human-oversight-of-ai-research'>查看原文 ↗</a></p><p style='margin:0'>OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[OpenAI News] How we built Intelligent UI in ChatGPT</title>
-      <link>https://openai.com/index/how-we-built-intelligent-ui</link>
-      <guid isPermaLink="false">35bd210edf5f896c</guid>
-      <pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：OpenAI 公开 ChatGPT 智能 UI 的构建方法，揭示 AI 生成界面的工程实现路径。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：采用新响应格式、服务端编译器、客户端运行时及平台原生渲染器协同实现。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合关注 AI 与 UI 结合的开发者、前端工程师及构建生成式界面平台的团队。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：OpenAI News）· <a href='https://openai.com/index/how-we-built-intelligent-ui'>查看原文 ↗</a></p><p style='margin:0'>Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[OpenAI News] Introducing GPT-Live-1.2 with full-duplex video</title>
-      <link>https://openai.com/index/introducing-gpt-live-1-2</link>
-      <guid isPermaLink="false">0afc09cc710cc03d</guid>
-      <pubDate>Fri, 18 Dec 2026 08:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：AI 对话从语音实时交互升级到“边看、边听、边说”，视觉成为实时交互的一部分。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：OpenAI 发布 GPT-Live-1.2，为 ChatGPT 和 API 引入全双工视频，可边看你分享的内容边实时应答。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合边演示边提问、实时视觉问答等场景；需要实时视频交互的用户和开发者值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：OpenAI News）· <a href='https://openai.com/index/introducing-gpt-live-1-2'>查看原文 ↗</a></p><p style='margin:0'>GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.</p></div>]]></description>
     </item>
   </channel>
 </rss>

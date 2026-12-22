@@ -1,4 +1,48 @@
 {
+  "c87d1c91c69cc37b": {
+    "guid": "c87d1c91c69cc37b",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "iffiX/neutrino",
+    "link": "https://github.com/iffiX/neutrino",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1797909538.441865,
+    "ai_summary": "- **意义**：项目登上 Trendshift Daily 趋势榜，显示近期在 GitHub 获得关注，但原文仅含样式片段，无实质介绍。\n- **做了什么**：来源正文缺失有效内容，无法核实其具体功能与技术方案，不作推断。\n- **用途**：适合趋势追踪者直接点开 GitHub 链接查看 README 与代码，获取项目详情。"
+  },
+  "fb1d60979c4961fe": {
+    "guid": "fb1d60979c4961fe",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "whstudio123/ChipCell",
+    "link": "https://github.com/whstudio123/ChipCell",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1797909538.441775,
+    "ai_summary": "- **意义**：原文仅返回空 HTML 片段，无实质内容，项目价值暂无法评估。\n- **做了什么**：来源未提供 ChipCell 的功能、技术方案或任何有效描述。\n- **用途**：需访问 GitHub 链接（whstudio123/ChipCell）自行核实后再判断。"
+  },
+  "b6d6afb7f7a0cecd": {
+    "guid": "b6d6afb7f7a0cecd",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "Dpro-at/Girru",
+    "link": "https://github.com/Dpro-at/Girru",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1797909538.441248,
+    "ai_summary": "- **意义**：源内容仅为页面 HTML 片段，无有效信息，项目价值尚无法确认，需自行验证。\n- **做了什么**：抓取文本未包含任何项目功能、技术方案或改动描述，仅剩样式代码残留。\n- **用途**：建议直接访问 GitHub 链接查看 README 与代码，适合愿意自行调研的开发者。"
+  },
+  "58fbd67558751797": {
+    "guid": "58fbd67558751797",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "ruvnet/RuView",
+    "link": "https://github.com/ruvnet/RuView",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1797909538.441084,
+    "ai_summary": "- **意义**：ruvnet 的开源项目 RuView 登上 Trendshift Daily 趋势榜，值得开发者关注跟进。\n- **做了什么**：原文仅含页面样式代码，内容缺失，未能提取项目的具体功能与技术方案。\n- **用途**：建议直接访问 GitHub 仓库链接查看 README 了解详情，适合开源爱好者。"
+  },
   "214a50a1122a87ff": {
     "guid": "214a50a1122a87ff",
     "source_id": "trendshift-home",
@@ -758,6 +802,28 @@
     "published": 1797811200.0,
     "ai_summary": "- **意义**：Anthropic 发布两大旗舰模型新版，进一步强化其在编程、分析与视觉工作上的模型能力。\n- **做了什么**：推出 Claude Opus 5.6 与 Sonnet 5.6，双模型均在智能水平上实现升级。\n- **用途**：Opus 5.6 适合复杂编程、知识工作与交互式工件；Sonnet 5.6 适合日常报告、审查与修 bug。"
   },
+  "7bd2bcfe76a657e4": {
+    "guid": "7bd2bcfe76a657e4",
+    "source_id": "openai-news",
+    "source_name": "OpenAI News",
+    "channel": "papers-models",
+    "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+    "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+    "original_text": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+    "published": 1797811200.0,
+    "ai_summary": "- **意义**：展示前沿模型可显著精简金融数据分析流程，提升效率。\n- **做了什么**：Hebbia 接入 GPT-6.3 Astra，获得正确答案所需步骤减少 40%。\n- **用途**：帮助交易团队少花时间拼凑数字、多花时间研判含义，金融从业者值得关注。"
+  },
+  "fe2614320b90dba4": {
+    "guid": "fe2614320b90dba4",
+    "source_id": "anthropic-news",
+    "source_name": "Anthropic News",
+    "channel": "papers-models",
+    "title": "Piloting a speed limit on AI self-improvement",
+    "link": "https://www.anthropic.com/news/piloting-a-speed-limit",
+    "original_text": "What we learned from holding a new frontier model back from capabilities research for 14 days.",
+    "published": 1797811200.0,
+    "ai_summary": "- **意义**：Anthropic 首次为前沿模型自我改进设“限速”，探索从机制上控制 AI 能力跃升节奏的安全治理路径。\n- **做了什么**：将一个新前沿模型隔离 14 天、暂不用于能力研究，并公开复盘这段“限速”试点的经验。\n- **用途**：适合 AI 实验室借鉴模型发布与自我改进约束策略，安全治理与政策研究者尤应关注。"
+  },
   "a899645a1a4176d6": {
     "guid": "a899645a1a4176d6",
     "source_id": "google-ai-blog",
@@ -1011,6 +1077,17 @@
     "published": 1797534000.0,
     "ai_summary": "- **意义**：绕过构建和运行在线 RL 环境这一瓶颈，让 LLM 智能体直接从离线交互记录中做 on-policy 强化学习。\n- **做了什么**：将离线轨迹转为自监督任务——把动作或观测替换为合理替代项，奖励策略在单次响应中识别出被替换处。\n- **用途**：在智能体基准上优于行为克隆与世界模型基线，可作在线 RL 的有效初始化，适合智能体 RL 研究者。"
   },
+  "53bed2e4806f28d3": {
+    "guid": "53bed2e4806f28d3",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Etak: General Embodied Navigation with Evolving Associative Memory and Agentic Harness (↑0)",
+    "link": "https://huggingface.co/papers/2612.30218",
+    "original_text": "arXiv:2612.30218 · upvotes=0\nGeneral embodied navigation requires a robot to understand requests in any form and reach the right place in any environment. We present Etak, which combines an off-the-shelf vision-language model (VLM) and an off-the-shelf VLN model. At its core is Evolving Associative Memory (EAM), built on the insight that environment knowledge should stay close to raw experience and evolve with every task. EAM keeps the robot's trajectories, raw frames, and task outcomes. It associates fragments from different trajectories by semantic region to infer routes the robot has never traveled in full, and each new task confirms or corrects these associations. An agentic navigation harness lets the VLM supervise the whole task while the VLN model executes local goals, and multi-level verification catches and c",
+    "published": 1797534000.0,
+    "ai_summary": "- **意义**：迈向通用具身导航，让机器人在任意环境理解任意形式请求并到达目标，环境知识随任务持续积累。\n- **做了什么**：组合现成VLM与VLN模型，提出进化联想记忆（EAM）：按语义区域关联不同轨迹片段、推断未走完路线并随任务演进；VLM监督、VLN执行局部目标。\n- **用途**：适用于需跨环境泛化的机器人导航研究与部署，最值得具身智能与VLN方向研究者关注。"
+  },
   "6682d2781142fd73": {
     "guid": "6682d2781142fd73",
     "source_id": "hf-blog",
@@ -1220,6 +1297,17 @@
     "published": 1797447600.0,
     "ai_summary": "- **意义**：实证挑战“长上下文=强推理”——编辑召回在51万token内持平（98.11% vs 98.34%），长会话反因Frame Lock停滞。\n- **做了什么**：审计809个会话与44份记录，发现自动压缩将死坐标与未证“不可能”结论复制进重启，提出Amnesic Orchestration方法。\n- **用途**：面向自主数学发现/研究系统开发者，指导以小token预算编排多模型代理，规避上下文污染与浪费。"
   },
+  "66dc4473881010b4": {
+    "guid": "66dc4473881010b4",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Supercharging Visual Generation: Observations, Insights, and Recipes for Scaling Diffusion Reinforcement Learning (↑1)",
+    "link": "https://huggingface.co/papers/2612.26994",
+    "original_text": "arXiv:2612.26994 · upvotes=1\nReinforcement learning (RL) is emerging as a powerful way to push visual generation beyond the capabilities acquired through pretraining. Yet scaling diffusion RL remains challenging: training can be prohibitively inefficient, highly sensitive to hyperparameters, or unexpectedly unstable. Despite rapid algorithmic progress, a fundamental understanding of what makes diffusion RL efficient, stable, and scalable remains largely underexplored. In this work, we firstly provide an overview of existing paradigms, and then take a unified view of diffusion RL through the lens of policy optimization in continuous time and space. Starting from a series of counterintuitive experimental observations, we develop a common mental model that reveals the underlying mechanisms, fundamental limitations, and d",
+    "published": 1797423529.0,
+    "ai_summary": "- **意义**：系统回答扩散强化学习为何高效、稳定、可扩展，直击视觉生成 RL 训练低效、超参敏感、不稳定的痛点。\n- **做了什么**：以连续时空策略优化视角统一现有范式，从反直觉实验观察提炼通用心智模型，揭示机制与局限并给出扩展配方。\n- **用途**：适合视觉生成与扩散模型 RL 研究者、工程师，用于理解训练不稳根源、优化超参数与训练流程。"
+  },
   "7393a4b486c4823e": {
     "guid": "7393a4b486c4823e",
     "source_id": "anthropic-news",
@@ -1352,6 +1440,17 @@
     "published": 1797102000.0,
     "ai_summary": "- **意义**：Agent harness 缺陷会静默破坏 LLM 推理与本地执行，其定义的“异步安全”是新正确性属性，Pi 与 DeepSeek Harness 均曾因此反复修 bug。\n- **做了什么**：提出 vHarness，借鉴微内核思想，将小而稳定的 harness 核心与庞大易变的生态（UI、插件）分离并对核心做形式化验证。\n- **用途**：适合构建或维护 Agent harness 的开发者，防范工具结果错配、取消后工具未撤销等异步 bug 导致的 token 浪费与误操作。"
   },
+  "1d7fc1d93b5683d9": {
+    "guid": "1d7fc1d93b5683d9",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Solving Tasks or Building Spaghetti Repositories? SpaghettiCodeBench: Benchmarking Repository Maintainability Beyond Task Completion (↑3)",
+    "link": "https://huggingface.co/papers/2612.25624",
+    "original_text": "arXiv:2612.25624 · upvotes=3\nCoding agents increasingly build repositories whose code becomes the starting point for future work, yet benchmarks usually score only passing immediate tests. This overlooks verbose, duplicated, or tangled spaghetti code until a later maintainer must understand or extend it. To measure downstream maintainability directly, we present SpaghettiCodeBench, a two-stage benchmark that decouples from-zero repository construction from independent maintenance. Across 30 task families, builders construct repositories over cumulative requirements, and independent maintainers then solve future maintenance tasks under a fixed 20-turn budget on each repository and a clean reference. We evaluate maintainability primarily through maintenance success (Future Pass@20) and token cost relative to the referen",
+    "published": 1797102000.0,
+    "ai_summary": "- **意义**：现有基准只看任务是否通过，忽视冗余混乱的“意大利面条式”代码；该基准首次直接衡量编码智能体产出的下游可维护性。\n- **做了什么**：两阶段基准，在 30 个任务族中构建者按累积需求建仓库，独立维护者以 20 轮预算解维护任务，用 Future Pass@20 和 token 成本评估。\n- **用途**：用于评估编码智能体生成仓库的长期质量，智能体开发者与基准评测研究者最值得关注。"
+  },
   "75260112f49f1678": {
     "guid": "75260112f49f1678",
     "source_id": "hf-daily-papers",
@@ -1374,6 +1473,17 @@
     "published": 1797015600.0,
     "ai_summary": "- **意义**：质疑“视频生成模型经后训练即可习得推理”的流行结论，揭示其可能只是拟合熟悉的任务模式。\n- **做了什么**：构建 VideoGym 基准，设七个泛化层级并逐帧验证，测试基座与后训练模型的推理泛化表现。\n- **用途**：适合研究视频模型推理与泛化的学者，用于区分真实推理能力与任务模式记忆。"
   },
+  "60adc244170f8018": {
+    "guid": "60adc244170f8018",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Waifu2D: We Animate Illustrations For You (↑0)",
+    "link": "https://huggingface.co/papers/2612.20310",
+    "original_text": "arXiv:2612.20310 · upvotes=0\nIn VTubing, visual novels and 2D games, illustrated characters are animated through hand-built rigs. An artist cuts the image into layers and keyframes how each deforms. Image-to-video models skip this labor but output fixed clips that cannot react to input. We present Waifu2D, an agentic system that turns one illustration into an executable, interactive 2D character by using a generated video as a motion reference. In Asset Preparation, a harness has VLM and image-model agents build and repair layered textures, a rig and physical parameters until checks pass or a repeated failure reaches the limit, and Rendering & Simulation executes them in real time. The resulting characters follow the motion of the video and respond to interactions beyond it, including face capture. Unlike prior decomp",
+    "published": 1797015600.0,
+    "ai_summary": "- **意义**：让单张插画无需人工分层绑定即可成为可交互2D角色，省去传统rig制作流程。\n- **做了什么**：用VLM与图像模型代理自动构建并修复分层贴图、骨骼与物理参数，以生成视频为动作参照实时渲染模拟。\n- **用途**：面向VTubing、视觉小说与2D游戏，角色可跟随视频动作并响应面部捕捉等交互。"
+  },
   "443cd2595811eeb1": {
     "guid": "443cd2595811eeb1",
     "source_id": "xai-x",
@@ -1384,6 +1494,17 @@
     "original_text": "SpaceX Super Intelligence is a Leader in the latest IDC MarketScape for Agentic Coding and Software Engineering Technologies. We believe it reflects what we’re building with Grok Build: one platform for agentic software development, from the editor to cloud agents. Access our excerpt to learn more: grok.com/resources/idc-… 💬 183 🔄 267 ❤️ 2604 👀 14844248 📊 426 ⚡ Powered by xgo.ing",
     "published": 1796933418.0,
     "ai_summary": "- **意义**：xAI 旗下 Grok Build 在 IDC MarketScape 智能体编程与软件工程技术评测中获评领导者，标志其进入该领域第一梯队。\n- **做了什么**：构建 Grok Build 一体化智能体软件开发平台，覆盖从编辑器到云端智能体的完整开发流程。\n- **用途**：适合开发者用智能体方式完成软件编码与工程任务；评测详情可查阅 grok.com 上的 IDC 摘录。"
+  },
+  "76354a19fbbbe495": {
+    "guid": "76354a19fbbbe495",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery (↑8)",
+    "link": "https://huggingface.co/papers/2612.18102",
+    "original_text": "arXiv:2612.18102 · upvotes=8\nLLM agents are increasingly used to audit software repositories, yet benchmarking agentic vulnerability discovery is limited by its data sources: evaluations on known CVEs risk pre-training contamination, and existing synthetic corpora often lack realism. More fundamentally, with inflexible designs and outcome-only evaluation, prior benchmarks mostly reveal which models find more vulnerabilities, while providing limited insight into why auditing agents find some and miss others. We introduce CyberPlayground, a controllable, realistic, and challenging benchmark to systematically evaluate repository-level agentic vulnerability discovery. CyberPlayground comprises 178 audit tasks and 501 synthesized vulnerabilities across 90 real-world open-source projects. Rather than transplanting known CVE",
+    "published": 1796929200.0,
+    "ai_summary": "- **意义**：解决已知CVE易受预训练污染、合成语料缺乏真实性的评估难题，使审计Agent的能力与失败原因可被系统诊断。\n- **做了什么**：构建可控、真实的仓库级基准，含178个审计任务、501个合成漏洞，覆盖90个真实开源项目，且不移植已知CVE。\n- **用途**：适合安全研究者与Agent开发者评估模型漏洞发现能力，并分析其找到或遗漏漏洞的具体原因。"
   },
   "5a69017c9b6b0e66": {
     "guid": "5a69017c9b6b0e66",
@@ -1451,6 +1572,17 @@
     "published": 1796410800.0,
     "ai_summary": "- **意义**：智能家居协作推理中，视频嵌入仍可能泄露身份、位置及跨录像关联，隐私风险值得关注。\n- **做了什么**：提出端侧小型VLM编码器生成隐私保护嵌入供云端解码器使用，引入Linkability Suppression Loss抑制录像间关联，同时保留动作任务信息。\n- **用途**：适用于需本地脱敏视频理解的智能家居场景，做隐私保护多模态推理的研究者可重点关注。"
   },
+  "ba6beb79eb3d67db": {
+    "guid": "ba6beb79eb3d67db",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Mind the Gap: Unraveling Cross-Modal Interference and Evidence Attribution in Omni Models (↑3)",
+    "link": "https://huggingface.co/papers/2612.19105",
+    "original_text": "arXiv:2612.19105 · upvotes=3\nOmni models possess diverse perceptual capabilities, yet whether they can jointly use the evidence required by a question and distinguish it from cross-modal distractions remains insufficiently understood. To assess this ability, we introduce OEABench, a fine-grained evidence attribution benchmark comprising 5,154 questions across ten directed tasks involving visual content, speech semantics, non-speech sounds, and paralinguistic attributes. Guided by Minimal Sufficient Evidence Sets, we use controlled audiovisual composition to construct questions requiring associations between cue and answer evidence from different modalities, enabling targeted assessment of joint understanding across evidence combinations. Option provenance annotations distinguish segment-association errors, intra-modal",
+    "published": 1795978800.0,
+    "ai_summary": "- **意义**：首次系统评估全模态模型能否联合利用跨模态证据并区分干扰，填补该能力评估空白。\n- **做了什么**：构建 OEABench 基准，含 5,154 道题、十个任务，基于最小充分证据集以受控音视频组合生成跨模态关联问答，并标注选项来源以区分错误类型。\n- **用途**：供多模态研究者定向诊断全模态模型在证据组合理解上的短板，指导模型改进。"
+  },
   "3f664f85ef63f80e": {
     "guid": "3f664f85ef63f80e",
     "source_id": "hf-daily-papers",
@@ -1505,6 +1637,28 @@
     "original_text": "PAPER DISCORD Introduction Reinforcement Learning (RL) has emerged as a pivotal paradigm for scaling language models and enhancing their deep reasoning and problem-solving capabilities. To scale RL, the foremost prerequisite is maintaining stable and robust training dynamics. However, we observe that existing RL algorithms (such as GRPO) exhibit severe instability issues during long training and lead to irreversible model collapse, hindering further performance improvements with increased compute. To enable successful RL scaling, we propose the Group Sequence Policy Optimization (GSPO) algorithm.",
     "published": 1753599600.0,
     "ai_summary": "- **意义**：强化学习是提升大模型推理能力与规模化的关键路径，但 GRPO 等现有算法长训练易崩溃，稳定性成为 RL 扩展的核心瓶颈。\n- **做了什么**：Qwen 团队提出组序列策略优化算法 GSPO，解决 GRPO 等算法在长训练中的不稳定及不可逆模型坍塌问题。\n- **用途**：适用于对 LLM 进行大规模 RL 训练的场景，可支撑算力增加下的持续性能提升，值得 RL 训练实践者关注。"
+  },
+  "8b33ba750c8170bb": {
+    "guid": "8b33ba750c8170bb",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
+    "link": "https://mesmer.tools/free-tools/tts-generator",
+    "original_text": "Comments",
+    "published": 1797900533.0,
+    "ai_summary": "- **意义**：0.7 MB 体积实现 600-1200x 实时语速，展示蒸馏可让 TTS 极度轻量化，值得关注。\n- **做了什么**：对 KokoroTTS 做知识蒸馏，得到仅 0.7 MB 的语音合成模型，速度达音频时长的 600-1200 倍。\n- **用途**：已提供免费在线 TTS 生成器，适合需要低延迟、小体积语音合成的开发者。"
+  },
+  "719f9f2468b2809f": {
+    "guid": "719f9f2468b2809f",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: I built an RPG where AI coding agents fight each other over MCP",
+    "link": "https://ai-arena.dev",
+    "original_text": "Comments",
+    "published": 1797900078.0,
+    "ai_summary": "- **意义**：把 MCP 工具调用竞技游戏化，让 AI 编码代理的能力差异变得直观可见。\n- **做了什么**：开发者构建一款 RPG 游戏，让多个 AI 编码代理基于 MCP 协议在游戏中互相对战。\n- **用途**：适合 MCP 开发者与 AI 工具爱好者，以娱乐化方式观察比较不同编码代理表现。"
   },
   "685a6434e9126ddd": {
     "guid": "685a6434e9126ddd",
@@ -1615,6 +1769,17 @@
     "original_text": "Comments",
     "published": 1797870060.0,
     "ai_summary": "- **意义**：自动化平台 n8n 团队推出开源桌面应用 Werk，为运行 AI 编码代理提供专门工具，值得关注。\n- **做了什么**：发布开源桌面端应用，核心功能是运行编码代理，代码已在 GitHub 开放。\n- **用途**：需要在桌面环境中运行、管理 AI 编码代理的开发者，可从 GitHub 获取使用。"
+  },
+  "d81bb6abc0872dc9": {
+    "guid": "d81bb6abc0872dc9",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
+    "link": "https://sparcero.com/apis/eu-uk-exchanges/",
+    "original_text": "Comments",
+    "published": 1797843301.0,
+    "ai_summary": "- **意义**：借欧盟 MiFID II 强制交易所免费公开行情的规定，让欧洲股票价格数据可零成本获取。\n- **做了什么**：发布一个覆盖欧盟及英国交易所的免费股票价格 API，数据源自监管要求公开的行情。\n- **用途**：适合个人开发者、量化爱好者及低成本项目调用欧洲股价数据，替代付费行情订阅。"
   },
   "7523c03c08f0f76d": {
     "guid": "7523c03c08f0f76d",

@@ -5,8 +5,26 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml</link>
     <description>Simon Willison / Lil'Log / Anthropic Eng / DeepMind / Google Research / BAIR / TLDR AI / Ollama / HN / r/LocalLLaMA</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 22 Dec 2026 00:19:22 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 03:21:28 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[HN Show] Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS</title>
+      <link>https://mesmer.tools/free-tools/tts-generator</link>
+      <guid isPermaLink="false">8b33ba750c8170bb</guid>
+      <pubDate>Tue, 22 Dec 2026 00:48:53 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：0.7 MB 体积实现 600-1200x 实时语速，展示蒸馏可让 TTS 极度轻量化，值得关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：对 KokoroTTS 做知识蒸馏，得到仅 0.7 MB 的语音合成模型，速度达音频时长的 600-1200 倍。</p>
+<p style='margin:4px 0'><strong>用途</strong>：已提供免费在线 TTS 生成器，适合需要低延迟、小体积语音合成的开发者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://mesmer.tools/free-tools/tts-generator'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: I built an RPG where AI coding agents fight each other over MCP</title>
+      <link>https://ai-arena.dev</link>
+      <guid isPermaLink="false">719f9f2468b2809f</guid>
+      <pubDate>Tue, 22 Dec 2026 00:41:18 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：把 MCP 工具调用竞技游戏化，让 AI 编码代理的能力差异变得直观可见。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：开发者构建一款 RPG 游戏，让多个 AI 编码代理基于 MCP 协议在游戏中互相对战。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合 MCP 开发者与 AI 工具爱好者，以娱乐化方式观察比较不同编码代理表现。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://ai-arena.dev'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[HN Show] Show HN: A Pokemon Gameplay Simulator</title>
       <link>https://eskibars.github.io/visualizations/retro/pokemon.html</link>
@@ -96,6 +114,15 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：自动化平台 n8n 团队推出开源桌面应用 Werk，为运行 AI 编码代理提供专门工具，值得关注。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：发布开源桌面端应用，核心功能是运行编码代理，代码已在 GitHub 开放。</p>
 <p style='margin:4px 0'><strong>用途</strong>：需要在桌面环境中运行、管理 AI 编码代理的开发者，可从 GitHub 获取使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/n8n-io/werk'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Free EU stock prices API thanks to EU reg. MiFID II</title>
+      <link>https://sparcero.com/apis/eu-uk-exchanges/</link>
+      <guid isPermaLink="false">d81bb6abc0872dc9</guid>
+      <pubDate>Mon, 21 Dec 2026 08:55:01 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：借欧盟 MiFID II 强制交易所免费公开行情的规定，让欧洲股票价格数据可零成本获取。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：发布一个覆盖欧盟及英国交易所的免费股票价格 API，数据源自监管要求公开的行情。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合个人开发者、量化爱好者及低成本项目调用欧洲股价数据，替代付费行情订阅。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://sparcero.com/apis/eu-uk-exchanges/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
     <item>
       <title>[HN Show] Show HN: Hermes Studio (3D DES, crowd, and experimental fire/smoke simulator)</title>

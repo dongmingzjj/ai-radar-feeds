@@ -5,7 +5,7 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml</link>
     <description>Hugging Face Daily Papers + HF Blog + OpenAI / Anthropic / Qwen / DeepSeek / Google AI / xAI 官方动态</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 22 Dec 2026 00:19:22 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 03:21:28 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>[xAI] Safe superintelligence takes rigorous engineering and standards that hold up across models and the s...</title>
@@ -96,6 +96,24 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Anthropic 发布两大旗舰模型新版，进一步强化其在编程、分析与视觉工作上的模型能力。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：推出 Claude Opus 5.6 与 Sonnet 5.6，双模型均在智能水平上实现升级。</p>
 <p style='margin:4px 0'><strong>用途</strong>：Opus 5.6 适合复杂编程、知识工作与交互式工件；Sonnet 5.6 适合日常报告、审查与修 bug。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Anthropic News）· <a href='https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6'>查看原文 ↗</a></p><p style='margin:0'>More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[OpenAI News] Hebbia gets the right answer in 40% fewer steps with GPT-6.3</title>
+      <link>https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra</link>
+      <guid isPermaLink="false">7bd2bcfe76a657e4</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：展示前沿模型可显著精简金融数据分析流程，提升效率。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：Hebbia 接入 GPT-6.3 Astra，获得正确答案所需步骤减少 40%。</p>
+<p style='margin:4px 0'><strong>用途</strong>：帮助交易团队少花时间拼凑数字、多花时间研判含义，金融从业者值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：OpenAI News）· <a href='https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra'>查看原文 ↗</a></p><p style='margin:0'>With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Anthropic News] Piloting a speed limit on AI self-improvement</title>
+      <link>https://www.anthropic.com/news/piloting-a-speed-limit</link>
+      <guid isPermaLink="false">fe2614320b90dba4</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Anthropic 首次为前沿模型自我改进设“限速”，探索从机制上控制 AI 能力跃升节奏的安全治理路径。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：将一个新前沿模型隔离 14 天、暂不用于能力研究，并公开复盘这段“限速”试点的经验。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合 AI 实验室借鉴模型发布与自我改进约束策略，安全治理与政策研究者尤应关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Anthropic News）· <a href='https://www.anthropic.com/news/piloting-a-speed-limit'>查看原文 ↗</a></p><p style='margin:0'>What we learned from holding a new frontier model back from capabilities research for 14 days.</p></div>]]></description>
     </item>
     <item>
       <title>[Google AI Blog] Google’s 2026 year in review: Research breakthroughs for the agentic era</title>
@@ -319,6 +337,16 @@ Synthetic instruction-tuning data is usually written by another language model. 
 Online reinforcement learning (RL) has driven progress in large language model (LLM) agents, but building and running RL environments that faithfully simulate real-world workflows has become a bottleneck. We propose SOLO, a framework for on-policy RL from recorded interactions (i.e., offline trajectories) without building or simulating such environments. Our key idea is to turn offline trajectories into self-supervised tasks that train agents to reason about how actions play out in the environment. Specifically, we replace random actions or observations with plausible alternatives and reward the policy for identifying them in a single response. Across agent benchmarks, SOLO outperforms behavior cloning and world modeling baselines and provides an effective initialization for online RL. Mor</p></div>]]></description>
     </item>
     <item>
+      <title>[HF Daily Papers] Etak: General Embodied Navigation with Evolving Associative Memory and Agentic Harness (↑0)</title>
+      <link>https://huggingface.co/papers/2612.30218</link>
+      <guid isPermaLink="false">53bed2e4806f28d3</guid>
+      <pubDate>Thu, 17 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：迈向通用具身导航，让机器人在任意环境理解任意形式请求并到达目标，环境知识随任务持续积累。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：组合现成VLM与VLN模型，提出进化联想记忆（EAM）：按语义区域关联不同轨迹片段、推断未走完路线并随任务演进；VLM监督、VLN执行局部目标。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于需跨环境泛化的机器人导航研究与部署，最值得具身智能与VLN方向研究者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.30218'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.30218 · upvotes=0
+General embodied navigation requires a robot to understand requests in any form and reach the right place in any environment. We present Etak, which combines an off-the-shelf vision-language model (VLM) and an off-the-shelf VLN model. At its core is Evolving Associative Memory (EAM), built on the insight that environment knowledge should stay close to raw experience and evolve with every task. EAM keeps the robot&#x27;s trajectories, raw frames, and task outcomes. It associates fragments from different trajectories by semantic region to infer routes the robot has never traveled in full, and each new task confirms or corrects these associations. An agentic navigation harness lets the VLM supervise the whole task while the VLN model executes local goals, and multi-level verification catches and c</p></div>]]></description>
+    </item>
+    <item>
       <title>[Hugging Face Blog] Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch</title>
       <link>https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</link>
       <guid isPermaLink="false">6682d2781142fd73</guid>
@@ -503,6 +531,16 @@ Using invariant-gated multi-model discovery paired with bare-kernel Lean 4.37.0 
 Current autonomous research systems follow two designs: single-model extended thinking that runs one continuous reasoning trace for hours per problem, or context-engineered multi-agent loops that pass growing narrative summaries across turns. We audit 809 long-context sessions (74,175 planner steps, 123,786 tool calls) and 44 cross-platform transcripts (82.14 MB). Exact file-edit recall stays flat through 510k active prompt tokens (98.11% above 500k versus 98.34% at 100k to 200k, r = +0.0081). Long sessions stall from Frame Lock. Past 200k transcript characters, one untested reduction stop cuts subsequent tool calls by 32.4%, and auto-compaction copies dead coordinate choices and unproved impossibility claims into every restart. We present Amnesic Orchestration, an operating method impleme</p></div>]]></description>
     </item>
     <item>
+      <title>[HF Daily Papers] Supercharging Visual Generation: Observations, Insights, and Recipes for Scaling Diffusion Reinforcement Learning (↑1)</title>
+      <link>https://huggingface.co/papers/2612.26994</link>
+      <guid isPermaLink="false">66dc4473881010b4</guid>
+      <pubDate>Wed, 16 Dec 2026 12:18:49 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：系统回答扩散强化学习为何高效、稳定、可扩展，直击视觉生成 RL 训练低效、超参敏感、不稳定的痛点。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：以连续时空策略优化视角统一现有范式，从反直觉实验观察提炼通用心智模型，揭示机制与局限并给出扩展配方。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合视觉生成与扩散模型 RL 研究者、工程师，用于理解训练不稳根源、优化超参数与训练流程。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.26994'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.26994 · upvotes=1
+Reinforcement learning (RL) is emerging as a powerful way to push visual generation beyond the capabilities acquired through pretraining. Yet scaling diffusion RL remains challenging: training can be prohibitively inefficient, highly sensitive to hyperparameters, or unexpectedly unstable. Despite rapid algorithmic progress, a fundamental understanding of what makes diffusion RL efficient, stable, and scalable remains largely underexplored. In this work, we firstly provide an overview of existing paradigms, and then take a unified view of diffusion RL through the lens of policy optimization in continuous time and space. Starting from a series of counterintuitive experimental observations, we develop a common mental model that reveals the underlying mechanisms, fundamental limitations, and d</p></div>]]></description>
+    </item>
+    <item>
       <title>[Anthropic News] Advancing the Model Hardware Standard with Arm</title>
       <link>https://www.anthropic.com/news/model-hardware-standard-arm</link>
       <guid isPermaLink="false">7393a4b486c4823e</guid>
@@ -539,44 +577,6 @@ Weight-space programming (WSP) has recently gained rapid traction for enabling f
 <p style='margin:4px 0'><strong>做了什么</strong>：提出 PARRY，由同一模型派生攻击者与防御者，通过多智能体强化学习协同训练。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合大模型安全团队构建动态多轮攻防评测与训练，抵御逐步诱导式越狱攻击。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.23707'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.23707 · upvotes=1
 Language models may refuse a harmful request when asked outright, but will often respond when an adversary decomposes the goal across multiple turns and adapts each follow-up to the model&#x27;s prior replies. Static multi-turn safety datasets become off-policy as the defender updates. Online self-play eliminates this distribution shift by generating attacks against the current model throughout training, yet existing safety self-play methods are restricted to single-turn interactions and often share weights across roles, allowing attacker updates to directly modify the defender. We introduce PARRY, the first framework to apply online self-play to multi-turn safety alignment, in which an attacker and a defender derived from the same language model are co-trained with multi-agent reinforcement le</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] FEAL: The First Exam for Agentic Laboratories (↑52)</title>
-      <link>https://huggingface.co/papers/2612.25628</link>
-      <guid isPermaLink="false">bdc31c904454b90f</guid>
-      <pubDate>Mon, 14 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：实验室智能体日益自主操作设备与决策，急需评估其能否安全可靠地独立开展实验。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出首个智能体实验室考试 FEAL，考察通用科学与安全能力，如选择有效测量、检测失败。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用于评估与改进实验室自主智能体的可靠性，实验室自动化与智能体安全研究者应关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.25628'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.25628 · upvotes=52
-AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data. In some laboratories, agents now operate equipment and decide what to measure next. That autonomy requires agents to recognize when a measurement has failed. An agent counting cells, for example, might report zero from a blank microscope image without checking whether the stain worked. To evaluate how reliably and safely agents can conduct laboratory experiments on their own, we introduce the First Exam for Agentic Laboratories (FEAL). FEAL tests general scientific and safety competence rather than skill with a specific instrument interface. It evaluates whether agents maintain an evidence-grounded experimental state by selecting informative measurements, detectin</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning (↑3)</title>
-      <link>https://huggingface.co/papers/2612.22924</link>
-      <guid isPermaLink="false">4b23ffe95896f6e1</guid>
-      <pubDate>Mon, 14 Dec 2026 13:55:40 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：突破现有局限——NVS 方法仅能生成窄视野视频，360°生成模型又需全景图输入；实现了从稀疏透视图生成可控360°视频。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：以点云渲染替代 Plucker 射线作为3D条件，仅做少量改动微调预训练视频扩散模型，支持数量可变的无序透视图输入。</p>
-<p style='margin:4px 0'><strong>用途</strong>：面向真实场景沉浸式探索（如VR内容），从事视频生成、新视角合成与3D视觉的研究者值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.22924'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.22924 · upvotes=3
-Generating camera-controllable 360° video from a few perspective images enables immersive exploration of real-world scenes. Existing novel-view synthesis (NVS) methods often combine 3D reconstruction with video diffusion priors, but generate perspective videos with a narrow field of view. Current 360° generative models either perform only panoramic outpainting or require a panorama as input, so they cannot use multiple unordered perspective images. We propose Surround, which generates camera-controllable 360° video from a variable number of unordered perspective images by fine-tuning a pretrained video diffusion model with minimal changes. Like recent perspective methods, Surround conditions on point-cloud renders instead of Plucker rays for more accurate camera control with less post-trai</p></div>]]></description>
-    </item>
-    <item>
-      <title>[DeepSeek] 🌐 Open source, as always. DeepSeek-V4.1-Flash-1214 is now available on: 🤗 Hugging Face: https://...</title>
-      <link>https://x.com/deepseek_ai/status/2132452707676094917</link>
-      <guid isPermaLink="false">efeb59c3941a8367</guid>
-      <pubDate>Mon, 14 Dec 2026 12:28:39 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：DeepSeek 延续开源策略，新模型 V4.1-Flash-1214 免费开放，社区可直接获取使用。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：发布 DeepSeek-V4.1-Flash-1214，已上架 Hugging Face 与 ModelScope 两大平台。</p>
-<p style='margin:4px 0'><strong>用途</strong>：开发者可从上述平台下载模型进行构建与二次开发，适合关注开源大模型的人群。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：DeepSeek）· <a href='https://x.com/deepseek_ai/status/2132452707676094917'>查看原文 ↗</a></p><p style='margin:0'>🌐 Open source, as always. DeepSeek-V4.1-Flash-1214 is now available on: 🤗 Hugging Face huggingface.co/deepseek-ai/De… 55 🔹 ModelScop modelscope.cn/models/deepsee… mF5 Happy building! 🐳 5/5 💬 207 🔄 728 ❤️ 8040 👀 575523 📊 1085 ⚡ Powered by xgo.ing</p></div>]]></description>
-    </item>
-    <item>
-      <title>[DeepSeek] 🔬 Building towards recursive self-improvement V4.1-Flash-1214 strengthens key capabilities needed ...</title>
-      <link>https://x.com/deepseek_ai/status/2132452704144458070</link>
-      <guid isPermaLink="false">848bd49698689eef</guid>
-      <pubDate>Mon, 14 Dec 2026 12:28:38 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：向递归自我改进（RSI）迈进的标志性发布：让模型掌握为自身训练服务的内核开发与框架设计能力。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：发布V4.1-Flash-1214，自建两内部基准：RSI-Infra-Bench考分布式/RL基础设施等，Ascend-Kernel-Bench考昇腾950DT内核编写。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合关注AI自训练闭环、RL基础设施与昇腾算力适配的研发团队及研究者，评估模型自训练任务表现。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：DeepSeek）· <a href='https://x.com/deepseek_ai/status/2132452704144458070'>查看原文 ↗</a></p><p style='margin:0'>🔬 Building towards recursive self-improvement V4.1-Flash-1214 strengthens key capabilities needed for its own training, including kernel development and framework design. To measure these capabilities, we built two internal benchmarks: 🔹 Internal-RSI-Infra-Bench covers distributed parallelism &amp; communication, RL infrastructure, agent harness development, fault-tolerant storage, and failure diagnosis &amp; performance troubleshooting in large-scale clusters. 🔹 Internal-Ascend-Kernel-Bench specifically evaluates the ability to write complex kernels for Ascend 950DT accelerators. Here&#x27;s how V4.1-Flash-1214 performs on these self-training tasks. 4/5 💬 70 🔄 317 ❤️ 4165 👀 666006 📊 533 ⚡ Powered by xgo.ing</p></div>]]></description>
     </item>
   </channel>
 </rss>
