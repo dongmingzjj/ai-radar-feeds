@@ -5,8 +5,71 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml</link>
     <description>Trendshift 实时趋势/Signal + GitHub Trending + 近 30 天新热 AI 仓库 + HelloGitHub</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 22 Dec 2026 09:22:15 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 12:23:05 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[GH Trending Weekly] danieldaeschle/rusty-teams (Rust · 2,750 stars this week)</title>
+      <link>https://github.com/danieldaeschle/rusty-teams</link>
+      <guid isPermaLink="false">c6581d06d8fa6a14</guid>
+      <pubDate>Tue, 22 Dec 2026 12:20:39 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：官方 Teams 客户端臃肿缓慢，Rust 原生替代切中痛点，周增 2,750 星显示需求旺盛。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：用 Rust 构建快速、原生的 Microsoft Teams 聊天客户端。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合日常依赖 Teams 聊天、追求轻量流畅体验的用户尝试。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Weekly）· <a href='https://github.com/danieldaeschle/rusty-teams'>查看原文 ↗</a></p><p style='margin:0'>Rust · 2,750 stars this week — A fast, native Microsoft Teams chat client.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Weekly] deepseek-ai/3FS (C++ · 830 stars this week)</title>
+      <link>https://github.com/deepseek-ai/3FS</link>
+      <guid isPermaLink="false">995298906ba69aa3</guid>
+      <pubDate>Tue, 22 Dec 2026 12:20:39 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：DeepSeek 开源的高性能分布式文件系统，针对 AI 训练与推理工作负载的核心挑战，值得关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：以 C++ 构建分布式文件系统，专为解决 AI 训练和推理场景下的数据存取难题而设计。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于 AI 训练/推理的大规模数据存储需求；从事大模型基础设施建设的团队最值得重点关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Weekly）· <a href='https://github.com/deepseek-ai/3FS'>查看原文 ↗</a></p><p style='margin:0'>C++ · 830 stars this week — A high-performance distributed file system designed to address the challenges of AI training and inference workloads.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] google/skills (Python · 109 stars today)</title>
+      <link>https://github.com/google/skills</link>
+      <guid isPermaLink="false">10ce9851da5c0f99</guid>
+      <pubDate>Tue, 22 Dec 2026 12:20:39 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：谷歌官方为 AI Agent 发布技能库，标志其加入 Agent 技能生态建设，值得关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：开源一套 Python 编写的 Agent Skills，供智能体调用谷歌产品与技术相关能力。</p>
+<p style='margin:4px 0'><strong>用途</strong>：构建 AI Agent 的开发者可借此为智能体接入谷歌生态；适合跟踪 Agent 工具链的人。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/google/skills'>查看原文 ↗</a></p><p style='margin:0'>Python · 109 stars today — Agent Skills for Google products and technologies</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] kalil0321/reverse-api-engineer (Python · 341 stars today)</title>
+      <link>https://github.com/kalil0321/reverse-api-engineer</link>
+      <guid isPermaLink="false">7907d231e97bdad0</guid>
+      <pubDate>Tue, 22 Dec 2026 12:20:39 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：把任意网站逆向为类型化 API 客户端，大幅降低抓包与接口分析的门槛。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：开源 Python 工具，自动逆向网站并生成带类型定义的 API 客户端，今日获 341 stars。</p>
+<p style='margin:4px 0'><strong>用途</strong>：兼容 Claude Code、Codex、Cursor、OpenCode，适合爬虫与第三方接口集成开发者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/kalil0321/reverse-api-engineer'>查看原文 ↗</a></p><p style='margin:0'>Python · 341 stars today — Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] deepseek-ai/3FS (C++ · 568 stars today)</title>
+      <link>https://github.com/deepseek-ai/3FS</link>
+      <guid isPermaLink="false">0dc9e6dfa1babda3</guid>
+      <pubDate>Tue, 22 Dec 2026 12:20:39 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：DeepSeek 开源 3FS 高性能分布式文件系统，直击 AI 训练与推理的存储瓶颈，单日获 568 星。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：基于 C++ 构建分布式文件系统，专门针对 AI 训练与推理工作负载的存储挑战设计。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合搭建 AI 基础设施的数据存储层，分布式存储工程师与 AI 平台团队值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/deepseek-ai/3FS'>查看原文 ↗</a></p><p style='margin:0'>C++ · 568 stars today — A high-performance distributed file system designed to address the challenges of AI training and inference workloads.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] NVIDIA/NOCA (Python · 3,282 stars today)</title>
+      <link>https://github.com/NVIDIA/NOCA</link>
+      <guid isPermaLink="false">e80ed6d8204263ec</guid>
+      <pubDate>Tue, 22 Dec 2026 12:20:39 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：NVIDIA开源计算机操作代理NOCA，单日获3282星，切中隔离环境自动化操作需求。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提供计算机使用代理与CLI工具，可在隔离目标机上执行桌面、浏览器和终端工作流。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合需自动化桌面/浏览器/终端任务的开发者及agent研究者，关注安全隔离运行场景。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/NVIDIA/NOCA'>查看原文 ↗</a></p><p style='margin:0'>Python · 3,282 stars today — NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] sickn33/agentic-awesome-skills</title>
+      <link>https://github.com/sickn33/agentic-awesome-skills</link>
+      <guid isPermaLink="false">1c5b58f1859bd88e</guid>
+      <pubDate>Tue, 22 Dec 2026 12:20:39 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：仓库名含&quot;awesome&quot;，推测为 AI Agent 技能资源的精选清单，值得关注其聚合价值。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：从命名看，该项目收集整理面向智能体的技能模块；原文未提供更多细节。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合开发 AI Agent 的开发者作为查找可复用技能与资源的入口。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/sickn33/agentic-awesome-skills'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
     <item>
       <title>[Trendshift Daily] ZhuLinsen/daily_stock_analysis</title>
       <link>https://github.com/ZhuLinsen/daily_stock_analysis</link>
@@ -510,69 +573,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该项目登上 Trendshift Daily 热榜，是近期在 GitHub 上获得关注的开源仓库，值得关注。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：原文仅提供仓库链接（sai2fast/zword），未附项目介绍或技术细节，具体功能需查看仓库。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合追踪 GitHub 热门项目的人点击链接了解详情；原文信息有限，建议以仓库 README 为准。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/sai2fast/zword'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] anthropics/rattle</title>
-      <link>https://github.com/anthropics/rattle</link>
-      <guid isPermaLink="false">ec7f818000eae585</guid>
-      <pubDate>Sun, 20 Dec 2026 09:02:50 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Anthropic 新仓库 rattle 登上 Trendshift 热榜，反映其近期获得社区较高关注度。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：原文仅剩页面样式片段、内容被截断，项目具体功能与技术方案无法确认。</p>
-<p style='margin:4px 0'><strong>用途</strong>：建议直接访问仓库链接查看 README；关注 Anthropic 开源动态的开发者适用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/anthropics/rattle'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] Bndrwe/bob</title>
-      <link>https://github.com/Bndrwe/bob</link>
-      <guid isPermaLink="false">0b8f6b95a9a86c4b</guid>
-      <pubDate>Sun, 20 Dec 2026 09:02:50 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该项目登上 Trendshift Daily 趋势榜，显示近期关注度上升，值得关注。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：原文仅含页面片段（HTML 代码），未提供任何功能或技术说明可提取。</p>
-<p style='margin:4px 0'><strong>用途</strong>：建议直接访问 GitHub 链接查看 README</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/Bndrwe/bob'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] the-shop/mitnc</title>
-      <link>https://github.com/the-shop/mitnc</link>
-      <guid isPermaLink="false">ca1e8405ecd07919</guid>
-      <pubDate>Sun, 20 Dec 2026 09:02:50 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：the-shop/mitnc 仓库登上 Trendshift Daily 趋势榜，表明其近期关注度在上升。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：原文仅提供仓库名与链接，未附功能或技术描述，无法确认具体改动内容。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合追踪 GitHub trending 项目的开发者，点击链接查看仓库详情。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/the-shop/mitnc'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH New AI Repos (30d)] walidboulanouar/freefall (★34701)</title>
-      <link>https://github.com/walidboulanouar/freefall</link>
-      <guid isPermaLink="false">f212ce9519523995</guid>
-      <pubDate>Tue, 15 Dec 2026 00:03:35 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：自称 OpenAI Skydive 的头号开源替代，上线约一月即获 3.4 万+ star，反映语音操作代理的开源需求旺盛。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：基于 Python 构建 macOS 语音+屏幕代理，用户开口说话即自动点击操作，且可接入任意模型。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合 macOS 用户以语音驱动电脑操作；关注跨模型兼容代理方案的开发者尤值得一试。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH New AI Repos (30d)）· <a href='https://github.com/walidboulanouar/freefall'>查看原文 ↗</a></p><p style='margin:0'>★34701 · Python · created 2026-12-15 — The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH New AI Repos (30d)] 51bodila/all-uncensored-ai (★8184)</title>
-      <link>https://github.com/51bodila/all-uncensored-ai</link>
-      <guid isPermaLink="false">6bd98e82dbd93ada</guid>
-      <pubDate>Thu, 10 Dec 2026 16:25:28 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：大幅降低本地运行无审查模型的门槛，一条命令即完成检测、选型与配置，主打免费、离线、隐私。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：一条命令检测设备性能，自动挑选排名最优模型，在 Ollama 中安装并调参，支持电脑与手机。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合想在本地或离线环境私有部署大模型的个人用户及对隐私敏感的使用场景。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH New AI Repos (30d)）· <a href='https://github.com/51bodila/all-uncensored-ai'>查看原文 ↗</a></p><p style='margin:0'>★8184 · Python · created 2026-12-10 — Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH New AI Repos (30d)] HKUDS/Game-Anything (★8603)</title>
-      <link>https://github.com/HKUDS/Game-Anything</link>
-      <guid isPermaLink="false">bbe71ec01e598ed9</guid>
-      <pubDate>Sun, 06 Dec 2026 05:12:35 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：主打“玩游戏、学一切”的游戏化学习项目，上线约一个月即获 8600+ 星，热度突出。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：HKUDS 开源的 JavaScript 项目，以游戏为载体帮助用户学习各类知识。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合对游戏化学习感兴趣的开发者与学习者，可克隆体验或参与二次开发。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH New AI Repos (30d)）· <a href='https://github.com/HKUDS/Game-Anything'>查看原文 ↗</a></p><p style='margin:0'>★8603 · JavaScript · created 2026-12-06 — Game-Anything: Play Games. Learn Anything</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH New AI Repos (30d)] wrong-nebula/sculta (★33448)</title>
-      <link>https://github.com/wrong-nebula/sculta</link>
-      <guid isPermaLink="false">894a2550c28ca0c0</guid>
-      <pubDate>Wed, 02 Dec 2026 18:09:07 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：发布约一个月即获3.3万星，以1.2 MB纯Rust体量为AI代理提供独立于headless Blender的开源3D建模引擎。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：纯Rust实现B-rep建模核心，提供CLI与MCP server两种接口，无需Blender即可运行。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合在AI代理/LLM工作流中集成程序化3D建模的开发者，经MCP协议或命令行调用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH New AI Repos (30d)）· <a href='https://github.com/wrong-nebula/sculta'>查看原文 ↗</a></p><p style='margin:0'>★33448 · Rust · created 2026-12-02 — A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server</p></div>]]></description>
     </item>
   </channel>
 </rss>

@@ -5,7 +5,7 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml</link>
     <description>Hugging Face Daily Papers + HF Blog + OpenAI / Anthropic / Qwen / DeepSeek / Google AI / xAI 官方动态</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 22 Dec 2026 09:22:15 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 12:23:05 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>[xAI] Safe superintelligence takes rigorous engineering and standards that hold up across models and the s...</title>
@@ -166,6 +166,66 @@ Vision-language models (VLMs) have emerged as native robot-use agents (RUAs). Gi
 Hybrid reasoning models, which may either answer directly or reason first, have become widely adopted, allowing a single model to trade inference cost for accuracy on demand. For such models, reasoning often significantly improves accuracy, yet may cost thousands of additional generated tokens per query. Recently, weight-space programming (WSP) has been shown to correct reasoning failures of hybrid models by directly editing their weights, without any training. However, whether WSP may transfer the accuracy of reasoning to a model&#x27;s non-thinking mode remains unexplored. To fill this gap, we evaluate 42 WSP configurations, spanning steering vectors and weight edits, and show that none closes the gap between the two modes; for Qwen3-1.7B on GSM8K, the best raises non-thinking accuracy by jus</p></div>]]></description>
     </item>
     <item>
+      <title>[HF Daily Papers] SciDet-Bench: Benchmarking AI-Generated Text Detection in Academic Writing (↑4)</title>
+      <link>https://huggingface.co/papers/2612.35160</link>
+      <guid isPermaLink="false">7a80858a5d2dc26c</guid>
+      <pubDate>Sun, 20 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：揭示学术场景AI文本检测的严峻现状——27个检测器中仅3个在5%误报率下召回率超50%。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：构建SciDet-Bench：8个生成器对同1000段人写文本执行4类学术写作任务，6个人性化工具再改写。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于评估AI检测器在学术写作中的鲁棒性，检测工具开发者、期刊编辑与出版方值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.35160'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.35160 · upvotes=4
+In academic writing, researchers use large language models to draft new passages and revise existing prose. These diverse uses blur the boundary between human and AI writing, complicating the detection of AI-generated academic text. Despite extensive research on AI-generated text detection, existing evaluations offer limited insight into how different writing practices and subsequent revisions affect detectability. To address this gap, we introduce SciDet-Bench, a benchmark in which eight generators perform four academic writing tasks on the same 1,000 human-written paragraphs, and six humanizers independently rewrite the resulting AI-generated passages. Our evaluation reveals that only 3 of 27 detectors achieve an overall recall above 50% at a 5% false-positive rate. A closer look at reca</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Measuring progress in embodied AI for autonomous scientific experimentation (↑2)</title>
+      <link>https://huggingface.co/papers/2612.35038</link>
+      <guid isPermaLink="false">faf355500173093c</guid>
+      <pubDate>Sun, 20 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：弥合计算型AI科学家与自动驾驶实验室两条割裂路径，首次量化具身智能执行实验并产出证据的能力。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：推出LabAtlas基准：8学科45个可复现仿真实验，配功能仪器、理化过程模型、多机器人及独立验证。</p>
+<p style='margin:4px 0'><strong>用途</strong>：评测显示执行-证据缺口，最优代理仅完成57.8%协议；适合自动驾驶实验室与具身AI研究者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.35038'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.35038 · upvotes=2
+Artificial intelligence advances scientific discovery along two disconnected tracks: computational AI scientists reasoning over literature and code, and self-driving laboratories built on bespoke automation. Can embodied agents execute a prescribed experiment and produce the evidence needed to answer its scientific question? Here we introduce LabAtlas, a physics-grounded benchmark of 45 reproducible simulated experiments across eight disciplines, pairing functional instruments, physical-chemical process models and diverse robots with independent verification. Evaluating eight frontier coding agents reveals a clear execution-evidence gap. The leading system completes 57.8% of protocols (26 of 45). On protocols requiring observations, 29.6% of trials meeting all object-handling and apparatus</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] UniMixer-V2: Co-Scaling Feature Interaction and Sequence Modeling in Recommenders (↑1)</title>
+      <link>https://huggingface.co/papers/2612.34300</link>
+      <guid isPermaLink="false">8805a27c7d594648</guid>
+      <pubDate>Sun, 20 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：针对推荐排序模型中特征交互与序列建模长期割裂、难以联合优化的痛点，实现两者协同扩展。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出UniMixer-V2，含nUniMixer框架放宽全局/局部混合矩阵约束，以nUniMixer-Seq实现协同扩展。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合设计工业级推荐排序模型，值得推荐算法工程师及关注两方向融合的研究者参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.34300'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.34300 · upvotes=1
+Ranking models in recommender systems have long been developed along two major directions: feature interaction and sequence modeling. However, they have largely developed independently. This separation makes their joint optimization difficult. The feature interaction module cannot directly perceive the sequence modeling process. Meanwhile, the preceding sequence modeling module may not align with the subsequent feature interactions, which hinders the co-scaling of sequential behaviors and non-sequential features. In this work, using the advantages of UniMixer&#x27;s unified theoretical framework, we propose UniMixer-V2, which includes a normalized UniMixer (nUniMixer) framework to relax the constraints on the global and local mixing matrices, an nUniMixer-Seq architecture to achieve the co-scal</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Hy World 3: Towards High-Resolution, Large-Scale, and Editable 3D Worlds Generation (↑2)</title>
+      <link>https://huggingface.co/papers/2612.34622</link>
+      <guid isPermaLink="false">863d9e8d24f49dec</guid>
+      <pubDate>Sun, 20 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将多模态世界模型推进至高分辨率、大规模、可编辑的3D世界生成，统一视觉合成、空间表征与目标操控。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：设计生成器、重建器、组合器三模块：生成全景与高分辨率新视角，重建几何精确的3D表示，并用编码智能体编辑组合场景。</p>
+<p style='margin:4px 0'><strong>用途</strong>：支持大型3D场景创建、探索、交互与下游仿真，世界模型及3D生成研究者值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.34622'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.34622 · upvotes=2
+We introduce Hy-World 3, a multimodal world model that systematically advances Hy-World 2 toward high-resolution, large-scale, and editable 3D world generation. Generating such worlds requires connecting visual synthesis, faithful spatial representations, and goal-directed manipulation. Hy-World 3 brings these capabilities together through three complementary modules: generator, reconstructor, and composer. The generator produces panoramas and high-resolution novel views to support the creation and exploration of expansive 3D scenes. The reconstructor produces geometrically accurate and visually faithful 3D representations, providing a spatial foundation for interaction and downstream simulation. The composer uses coding agents to edit and decompose reconstructed scenes and integrate mesh </p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Getting It Right, Under Constraint: Evaluating and Improving LLM Creativity (↑1)</title>
+      <link>https://huggingface.co/papers/2612.35267</link>
+      <guid isPermaLink="false">416d7c474f417418</guid>
+      <pubDate>Sun, 20 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：揭示现有LLM创造力基准不稳定且未体现“约束下解题”的心理学定义，仅换无关数字即致模型掉6.1–12.3分。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：构建OMEGA-CONSTRAINT与OMNI-MATH-CONSTRAINT，为每题生成禁用原解法、限制长度、禁用符号等约束版本，并引入工具访问等情境因素。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合研究者在约束条件下更稳定地评估与提升LLM创造力及解题能力。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.35267'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.35267 · upvotes=1
+One psychological account defines creativity as constrained problem solving, shaped by five situational factors: pressure, pleasure, opportunity, prototypes (earlier works to imitate and transform), and helpers. Current creativity benchmarks for large language models (LLMs) vary none of these factors. Their evaluation either scores correctness with the conventional route open or closes it without comparing against an unconstrained counterpart, and we find it is unstable: swapping incidental numbers alone costs models 6.1 to 12.3 points on OMEGA. We therefore build OMEGA-CONSTRAINT and OMNI-MATH-CONSTRAINT, pairing each problem with versions that ban the reference solution&#x27;s method, cap its length, or forbid a character of its notation. We then add tool access as opportunity, threats as pre</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] DragAV: Motion-Controllable Joint Audio-Video Generation (↑1)</title>
+      <link>https://huggingface.co/papers/2612.34078</link>
+      <guid isPermaLink="false">fb342adc43764faa</guid>
+      <pubDate>Sun, 20 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：解决联合音视频生成中音频与指定运动时序不一致的问题，实现声画同步的运动控制。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：为视频与音频分别提供对齐的运动信号（运动记忆token、音频帧率级运动学token），并构建50万片段的DragAV-500K数据集。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于需精确控制画面轨迹与声音时机同步的音视频生成，值得多模态生成研究者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.34078'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.34078 · upvotes=1
+We present DragAV, a motion-control framework for joint audio-video generation. Existing motion conditions are aligned only with the video tokens, so in a joint model the audio is constrained only indirectly and its sound timing is often inconsistent with the specified motion. DragAV instead provides each modality with motion signals aligned with its own tokens. For the video, motion memory tokens compress the trajectory condition into a small set of tokens, and a trajectory-anchored correspondence loss aligns internal attention with the trajectories. For the audio, kinematics tokens encode the trajectories at the audio frame rate and are visible only to the audio. Since no public data pairs trajectories with motion-induced audio, we construct DragAV-500K, an open dataset of 500K clips wit</p></div>]]></description>
+    </item>
+    <item>
       <title>[HF Daily Papers] From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses (↑1)</title>
       <link>https://huggingface.co/papers/2612.33053</link>
       <guid isPermaLink="false">f7f1ed4a0f455fac</guid>
@@ -224,6 +284,16 @@ In November 2026, Levent Alpöge released a proof of the Riemann hypothesis deve
 <p style='margin:4px 0'><strong>做了什么</strong>：提出 IntentLoc，以高层语义查询赋予检测器意图理解能力，并用 Crosshair Attention 逐步定位小型 GUI 元素。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适用于 GUI 自动化智能体的元素定位；同等骨干与训练数据下优于纯坐标方法，适合研究者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.32063'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.32063 · upvotes=2
 Currently, Vision-Language Model (VLM)-based GUI agents formulate grounding as coordinate prediction, forcing the model to learn a mapping from spatial locations to discrete coordinate tokens without explicit spatial supervision. To address this limitation, we revisit GUI grounding from a spatial detection perspective and find that existing object detectors propose GUI-element-like regions but rarely rank the intended one first, i.e., they lack high-level intent understanding. We therefore propose IntentLoc, an intent-level object detection model that uses high-level semantic queries to equip a detector with intent understanding ability and introduces Crosshair Attention to progressively locate small GUI targets. Under the same backbone and training data, IntentLoc-GUI outperforms pure coo</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] LiveAct: A Lightweight Agentic Full-Duplex Speech-to-Speech Framework (↑2)</title>
+      <link>https://huggingface.co/papers/2612.32383</link>
+      <guid isPermaLink="false">ade949f0bbc97b93</guid>
+      <pubDate>Fri, 18 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：让全双工语音模型具备智能体工具执行能力，且仅需1,082小时语音训练，远低于数万小时的既有方案。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出轻量级框架LiveAct，将话轮控制与异步工具执行解耦，兼顾秒级即时响应与长程推理。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于构建实时语音助手与语音智能体；关注全双工对话、语音工具调用架构的研究者值得留意。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.32383'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.32383 · upvotes=2
+End-to-end full-duplex speech models continuously process incoming audio and autonomously decide when to listen and speak, enabling more natural interaction than turn-based cascades. However, full-duplex dialogue demands second-level immediacy, whereas agentic tasks require long-horizon reasoning, schema binding, and variable-latency tool execution. Existing approaches either embed tools inside monolithic acoustic models, which scales poorly under spoken disfluency, or train collaborative architectures with tens of thousands of hours of supervised fine-tuning and costly reinforcement learning. We propose LiveAct, a lightweight agentic full-duplex framework that decouples floor control from asynchronous tool execution while utilizing only 1,082 hours of speech. LiveAct combines a minimalist</p></div>]]></description>
     </item>
     <item>
       <title>[Google AI Blog] Google’s 2026 year in review: Research breakthroughs for the agentic era</title>
@@ -467,6 +537,16 @@ General embodied navigation requires a robot to understand requests in any form 
 Current world models can predict future videos conditioned on control signals and historical observations, but mostly focus on static scenes and fail to model how the world evolves out of sight. We study Out-of-Sight State Evolution, predicting how previously observed states have progressed when they return to view, requiring plausible state evolution and consistent static attributes. To address this, we propose StateFlow. First, Space-Time Aware Memory organizes historical frames in a spatio-temporal space indexed by camera pose and time. When generating each chunk, we select frames to maximize spatio-temporal coverage, providing spatial context and temporal evidence for consistent, plausible state prediction. Second, we introduce a two-stage training curriculum: video-splicing pretrainin</p></div>]]></description>
     </item>
     <item>
+      <title>[HF Daily Papers] Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges (↑5)</title>
+      <link>https://huggingface.co/papers/2612.31362</link>
+      <guid isPermaLink="false">f2ab0512d1477f24</guid>
+      <pubDate>Thu, 17 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：空间智能是通往AGI的基础支柱，涵盖感知、表征、推理与行动，系统性梳理极具价值。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：推出五部分体系化手册，融合计算机视觉、NLP、3D/4D建模、机器人学与认知推理的前沿综述。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合研究者与工程师把握领域全景与趋势，可作为入门或选题方向时的参考工具书。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.31362'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.31362 · upvotes=5
+The pursuit of spatial intelligence, i.e., enabling agents to perceive, represent, reason about, and act within complex environments, is a foundational pillar on the path toward Artificial General Intelligence (AGI). From embodied perception to multimodal understanding and interactive world modeling, spatial intelligence spans a broad range of research domains and applications. This handbook offers a systematic and forward-looking overview of spatial intelligence, bridging insights across computer vision, natural language processing, 3D/4D modeling, robotics, and cognitive reasoning. We organize it into five parts. Part I motivates why spatial intelligence matters now, traces how the representation of space has evolved, and gives a working definition. Part II lays the groundwork in Spatial</p></div>]]></description>
+    </item>
+    <item>
       <title>[Hugging Face Blog] Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch</title>
       <link>https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</link>
       <guid isPermaLink="false">6682d2781142fd73</guid>
@@ -501,84 +581,6 @@ Current world models can predict future videos conditioned on control signals an
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Google 总结艺术家对 AI 创作工具的真实需求，为工具开发提供方向参考。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：梳理 2026 年导演、音乐人、设计师与策展人的反馈，提炼出 4 条要点。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合关注 AI 创作工具演进的开发者、产品团队及创意从业者阅读。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Google AI Blog）· <a href='https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/'>查看原文 ↗</a></p><p style='margin:0'>Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking (↑1)</title>
-      <link>https://huggingface.co/papers/2612.29448</link>
-      <guid isPermaLink="false">75e5cba77155dcbb</guid>
-      <pubDate>Thu, 17 Dec 2026 13:59:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：破解GRPO随机采样需求与视频流匹配模型确定性ODE生成的根本冲突，绕开低效收敛慢的ODE转SDE方案。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出RankGPO组内策略优化算法，直接从同一prompt生成样本间的相对排序（listwise ranking）学习，实现奖励对齐。</p>
-<p style='margin:4px 0'><strong>用途</strong>：面向视频流匹配/扩散模型的对齐训练场景，适合研究视频生成后训练与策略优化的团队关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.29448'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.29448 · upvotes=1
-Group Relative Policy Optimization (GRPO) has driven remarkable progress in aligning large language models, but extending it to video diffusion models remains a severe bottleneck. The most efficient video samplers are flow-matching models built on deterministic ODE-based generative processes, and this determinism fundamentally conflicts with the stochastic sampling that GRPO&#x27;s policy-gradient framework requires. Existing work bridges the gap through ODE-to-SDE conversion, transforming the deterministic ODE into an equivalent SDE to inject the noise GRPO needs, but the resulting samplers are inefficient and converge slowly. We propose a groupwise policy optimization algorithm that directly learns from the relative ranking among samples drawn from the same prompt. Intuitively, the model is t</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Benchmarking Embodied Fluid Intelligence (↑9)</title>
-      <link>https://huggingface.co/papers/2612.29393</link>
-      <guid isPermaLink="false">eb2e943d26a9dbc7</guid>
-      <pubDate>Thu, 17 Dec 2026 13:51:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：填补具身流体智能评测空白，量化衡量模型从第一人称视角在陌生3D环境中推断并利用可行动结构的能力。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：发布Flint基准，含283个沉浸式物理谜题；智能体仅凭视觉、无特权信息，需自行推断目标并操纵环境机制完成。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合评测具身智能体的泛化推理能力；结果显示前沿模型成功率从25.6%发生剧变，具身AI研究者值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.29393'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.29393 · upvotes=9
-We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person perspective in immersive three-dimensional environments. We present Flint, a benchmark of 283 physical puzzles staged in immersive environments. The agent perceives each environment from first-person perspective, using vision, with no privileged information. The agent must infer the environment&#x27;s objective from the layout and appearance of the environment itself -- and then achieve the objective by physically manipulating the environment&#x27;s mechanisms. Our experimental results indicate that embodied fluid intelligence in frontier models has undergone a dramatic transformation. The success rate of frontier models on Flint went from 25.6% </p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] A^2-JEPA: From Continuation to Consequences, Learning Action Dynamics in JEPA World Models (↑7)</title>
-      <link>https://huggingface.co/papers/2612.28528</link>
-      <guid isPermaLink="false">2266ce50c029542e</guid>
-      <pubDate>Thu, 17 Dec 2026 07:24:06 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：指出专家演示训练的 JEPA 世界模型学到的是“延续”而非“后果”，难以泛化到专家轨迹之外的目标，切中现有方法忽视的数据局限。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出 A^2-JEPA 框架，数据采集时扰动专家动作以暴露不同动作的后果（动作激发），并用逆动力学推断实际执行的动作（动作推断）。</p>
-<p style='margin:4px 0'><strong>用途</strong>：面向潜在空间目标条件规划与世界模型训练；研究机器人学习、JEPA 及世界模型泛化的人值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.28528'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.28528 · upvotes=7
-Joint-embedding predictive architecture (JEPA) world models have proven effective for goal-conditioned planning in latent space. However, they are often trained on expert demonstrations, limiting their ability to generalize to goals beyond expert trajectories. Most existing methods improve the planner or the model, but leave this data limitation unaddressed. We argue that expert-trained models learn continuation rather than consequences, because the expert&#x27;s action is almost entirely determined by the state. We propose A^2-JEPA, a framework that combines action excitation with action inference. Action excitation perturbs the expert&#x27;s commands during data collection to expose the consequences of different actions, while action inference uses inverse dynamics to predict the executed actions </p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis (↑12)</title>
-      <link>https://huggingface.co/papers/2612.28290</link>
-      <guid isPermaLink="false">426c7becedfaf9fd</guid>
-      <pubDate>Thu, 17 Dec 2026 04:52:55 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：破解搜索智能体训练痛点——真实搜索反复执行成本高，且训练题目随智能体能力提升而失效，使训练始终落在能力前沿。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：基于 Qwen3.5-35B-A3B 训练 Cirrus-Search-35B，用自身搜索反馈合成下一轮训练问题，并构建 6.45 亿文档本地环境模拟真实网页搜索以降本。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合研发需长程检索、证据判断与工具选择能力的搜索智能体的团队；关注自提升式后训练与任务合成方法的研究者值得参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.28290'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.28290 · upvotes=12
-Search lets agents investigate questions beyond their training data by combining evidence across pages. Post-training can teach agents to retain findings over long searches, judge when the evidence supports an answer, and choose tools and queries to fill gaps. Developing these skills, however, requires repeated, potentially costly searches and questions that remain challenging as the agent improves. We therefore train Cirrus-Search-35B from Qwen3.5-35B-A3B, using its own searches to refine the questions it trains on next. To reduce costs, we build a local environment that approximates live web search over 645 million documents so the agent can generalize to live search. During question synthesis, evidence graphs from hyperlinked Wikipedia articles supply clues, and local searches gauge que</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Anthropic News] Introducing Claude Conjectures</title>
-      <link>https://www.anthropic.com/conjectures</link>
-      <guid isPermaLink="false">cad17b176b83a1c0</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：AI 大规模参与科学发现——Claude 挖掘公共科学数据，产出数万条生物学候选发现，开放共享并配套巨额资助。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：Anthropic 科学家与 Claude 协作检索公共科学数据中的显著模式，筛选最有前景的想法形成开放目录，并提供最高 1 亿美元资助。</p>
-<p style='margin:4px 0'><strong>用途</strong>：生物学领域科研人员可在开放目录中选取候选发现、申请资助，开展实验验证与深入研究。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Anthropic News）· <a href='https://www.anthropic.com/conjectures'>查看原文 ↗</a></p><p style='margin:0'>Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[xAI] SI should benefit everyone. We welcome the commission’s proposal as a starting point and look forwar...</title>
-      <link>https://x.com/SpaceXSI/status/2133323371790430604</link>
-      <guid isPermaLink="false">d783b40a2a86a628</guid>
-      <pubDate>Wed, 16 Dec 2026 22:08:21 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：民主党发布“AI权利法案”监管草案，xAI方表态欢迎并愿参与完善，或成美国AI立法起点。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：框架针对危险AI模型监管，涵盖约束数据中心、保护儿童、强化AI企业问责三方面。</p>
-<p style='margin:4px 0'><strong>用途</strong>：关注美国AI监管立法走向的政策研究者与AI企业合规团队最值得跟踪。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：xAI）· <a href='https://x.com/SpaceXSI/status/2133323371790430604'>查看原文 ↗</a></p><p style='margin:0'>SI should benefit everyone. We welcome the commission’s proposal as a starting point and look forward to working with its authors and Congressional leaders in the months ahead. Team Hakeem @teamhakeemhq BREAKING: Democrats unveil ‘AI Bill of Rights’ to regulate dangerous AI models. The groundbreaking framework would rein in data centers, safeguard children and hold AI companies accountable. 🔗 View Quoted Tweet 💬 206 🔄 139 ❤️ 1471 👀 137065 📊 244 ⚡ Powered by xgo.ing</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] BSM Atlas: Forces and Matter Beyond the Standard Model (↑1)</title>
-      <link>https://huggingface.co/papers/2612.27739</link>
-      <guid isPermaLink="false">08e24e7bafe004b3</guid>
-      <pubDate>Wed, 16 Dec 2026 20:36:40 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：首个AI构建的超标准模型理论系统图谱，量化揭示粒子物理研究注意力高度集中于少数理论。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：用AI代理从146,066篇hep-ph论文提取场清单，编目11,688个理论、258种规范代数及关联文献。</p>
-<p style='margin:4px 0'><strong>用途</strong>：理论/唯象研究者可按理论或关键词检索bsm-atlas.org，发掘冷门理论与选题方向。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.27739'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.27739 · upvotes=1
-Forces and matter are the defining ingredients of the Standard Model and serve as a starting point for classifying its extensions in the BSM Atlas: bsm-atlas.org. Each entry records a theory&#x27;s gauge algebra, the Lorentz and gauge representations of its matter fields, and their multiplicities, together with references to the papers that study it. To build the atlas, we used AI agents to extract field inventories from all 146,066 papers whose primary arXiv category was hep-ph as of November 2026. The resulting catalogue contains 11,688 distinct theories across 258 gauge algebras. We find that scientific attention is highly concentrated, with the ten most studied theories collectively appearing in two thirds of the 31,307 linked papers. A keyword search of the linked papers&#x27; titles and abstra</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies (↑5)</title>
-      <link>https://huggingface.co/papers/2612.29367</link>
-      <guid isPermaLink="false">f396b94dd35edf6f</guid>
-      <pubDate>Wed, 16 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：现有驾驶世界模型多基于安全数据训练、偏向生成安全推演，DangerWorld填补了安全关键场景生成的空白。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出可控安全关键世界模型，以视觉历史、自车元动作和安全标签为条件生成安全/危险驾驶未来，并用少量真实危险视频适配预训练模型，从正常驾驶历史生成危险续段以扩充训练数据。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用于自动驾驶策略的训练与评估，值得从事安全仿真与世界模型研究的团队关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.29367'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.29367 · upvotes=5
-World models offer a scalable way to generate autonomous driving scenarios for policy training and evaluation. However, current world models are predominantly trained on safe driving clips and are therefore biased towards generating nominally safe future rollouts, even when the observed driving history indicates unsafe behavior in safety-critical scenarios. To address this, we present DangerWorld, a controllable safety-critical world model that can generate safe and unsafe driving futures conditioned on visual history, ego meta-action, and a desired safety label. Specifically, we first adapt a pretrained world model to a limited collection of real unsafe videos and use it to generate hazardous continuations from nominal driving histories, expanding the available safety-critical training da</p></div>]]></description>
     </item>
   </channel>
 </rss>

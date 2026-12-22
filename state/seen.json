@@ -1,4 +1,81 @@
 {
+  "c6581d06d8fa6a14": {
+    "guid": "c6581d06d8fa6a14",
+    "source_id": "gh-trending-weekly",
+    "source_name": "GH Trending Weekly",
+    "channel": "trending-repos",
+    "title": "danieldaeschle/rusty-teams (Rust · 2,750 stars this week)",
+    "link": "https://github.com/danieldaeschle/rusty-teams",
+    "original_text": "Rust · 2,750 stars this week — A fast, native Microsoft Teams chat client.",
+    "published": 1797942039.833888,
+    "ai_summary": "- **意义**：官方 Teams 客户端臃肿缓慢，Rust 原生替代切中痛点，周增 2,750 星显示需求旺盛。\n- **做了什么**：用 Rust 构建快速、原生的 Microsoft Teams 聊天客户端。\n- **用途**：适合日常依赖 Teams 聊天、追求轻量流畅体验的用户尝试。"
+  },
+  "995298906ba69aa3": {
+    "guid": "995298906ba69aa3",
+    "source_id": "gh-trending-weekly",
+    "source_name": "GH Trending Weekly",
+    "channel": "trending-repos",
+    "title": "deepseek-ai/3FS (C++ · 830 stars this week)",
+    "link": "https://github.com/deepseek-ai/3FS",
+    "original_text": "C++ · 830 stars this week — A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+    "published": 1797942039.83355,
+    "ai_summary": "- **意义**：DeepSeek 开源的高性能分布式文件系统，针对 AI 训练与推理工作负载的核心挑战，值得关注。\n- **做了什么**：以 C++ 构建分布式文件系统，专为解决 AI 训练和推理场景下的数据存取难题而设计。\n- **用途**：适用于 AI 训练/推理的大规模数据存储需求；从事大模型基础设施建设的团队最值得重点关注。"
+  },
+  "10ce9851da5c0f99": {
+    "guid": "10ce9851da5c0f99",
+    "source_id": "gh-trending-daily",
+    "source_name": "GH Trending Daily",
+    "channel": "trending-repos",
+    "title": "google/skills (Python · 109 stars today)",
+    "link": "https://github.com/google/skills",
+    "original_text": "Python · 109 stars today — Agent Skills for Google products and technologies",
+    "published": 1797942039.447043,
+    "ai_summary": "- **意义**：谷歌官方为 AI Agent 发布技能库，标志其加入 Agent 技能生态建设，值得关注。\n- **做了什么**：开源一套 Python 编写的 Agent Skills，供智能体调用谷歌产品与技术相关能力。\n- **用途**：构建 AI Agent 的开发者可借此为智能体接入谷歌生态；适合跟踪 Agent 工具链的人。"
+  },
+  "7907d231e97bdad0": {
+    "guid": "7907d231e97bdad0",
+    "source_id": "gh-trending-daily",
+    "source_name": "GH Trending Daily",
+    "channel": "trending-repos",
+    "title": "kalil0321/reverse-api-engineer (Python · 341 stars today)",
+    "link": "https://github.com/kalil0321/reverse-api-engineer",
+    "original_text": "Python · 341 stars today — Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+    "published": 1797942039.44658,
+    "ai_summary": "- **意义**：把任意网站逆向为类型化 API 客户端，大幅降低抓包与接口分析的门槛。\n- **做了什么**：开源 Python 工具，自动逆向网站并生成带类型定义的 API 客户端，今日获 341 stars。\n- **用途**：兼容 Claude Code、Codex、Cursor、OpenCode，适合爬虫与第三方接口集成开发者。"
+  },
+  "0dc9e6dfa1babda3": {
+    "guid": "0dc9e6dfa1babda3",
+    "source_id": "gh-trending-daily",
+    "source_name": "GH Trending Daily",
+    "channel": "trending-repos",
+    "title": "deepseek-ai/3FS (C++ · 568 stars today)",
+    "link": "https://github.com/deepseek-ai/3FS",
+    "original_text": "C++ · 568 stars today — A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+    "published": 1797942039.446109,
+    "ai_summary": "- **意义**：DeepSeek 开源 3FS 高性能分布式文件系统，直击 AI 训练与推理的存储瓶颈，单日获 568 星。\n- **做了什么**：基于 C++ 构建分布式文件系统，专门针对 AI 训练与推理工作负载的存储挑战设计。\n- **用途**：适合搭建 AI 基础设施的数据存储层，分布式存储工程师与 AI 平台团队值得关注。"
+  },
+  "e80ed6d8204263ec": {
+    "guid": "e80ed6d8204263ec",
+    "source_id": "gh-trending-daily",
+    "source_name": "GH Trending Daily",
+    "channel": "trending-repos",
+    "title": "NVIDIA/NOCA (Python · 3,282 stars today)",
+    "link": "https://github.com/NVIDIA/NOCA",
+    "original_text": "Python · 3,282 stars today — NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+    "published": 1797942039.445197,
+    "ai_summary": "- **意义**：NVIDIA开源计算机操作代理NOCA，单日获3282星，切中隔离环境自动化操作需求。\n- **做了什么**：提供计算机使用代理与CLI工具，可在隔离目标机上执行桌面、浏览器和终端工作流。\n- **用途**：适合需自动化桌面/浏览器/终端任务的开发者及agent研究者，关注安全隔离运行场景。"
+  },
+  "1c5b58f1859bd88e": {
+    "guid": "1c5b58f1859bd88e",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "sickn33/agentic-awesome-skills",
+    "link": "https://github.com/sickn33/agentic-awesome-skills",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1797942039.021325,
+    "ai_summary": "- **意义**：仓库名含\"awesome\"，推测为 AI Agent 技能资源的精选清单，值得关注其聚合价值。\n- **做了什么**：从命名看，该项目收集整理面向智能体的技能模块；原文未提供更多细节。\n- **用途**：适合开发 AI Agent 的开发者作为查找可复用技能与资源的入口。"
+  },
   "57efa9b29f4f214f": {
     "guid": "57efa9b29f4f214f",
     "source_id": "trendshift-home",
@@ -912,6 +989,72 @@
     "published": 1797793200.0,
     "ai_summary": "- **意义**：首次系统检验权重空间编程能否把混合推理模型的思考精度迁移到非思考模式——结论是不能，关键在于控制“何时思考”。\n- **做了什么**：评估42种WSP配置（转向向量与权重编辑），均无法弥合两模式差距，Qwen3-1.7B在GSM8K上最佳提升仍有限；提出激活微推解码。\n- **用途**：适合研究高效推理与无训练权重编辑的团队，用于在推理成本与精度间权衡、决定何时触发思考。"
   },
+  "7a80858a5d2dc26c": {
+    "guid": "7a80858a5d2dc26c",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "SciDet-Bench: Benchmarking AI-Generated Text Detection in Academic Writing (↑4)",
+    "link": "https://huggingface.co/papers/2612.35160",
+    "original_text": "arXiv:2612.35160 · upvotes=4\nIn academic writing, researchers use large language models to draft new passages and revise existing prose. These diverse uses blur the boundary between human and AI writing, complicating the detection of AI-generated academic text. Despite extensive research on AI-generated text detection, existing evaluations offer limited insight into how different writing practices and subsequent revisions affect detectability. To address this gap, we introduce SciDet-Bench, a benchmark in which eight generators perform four academic writing tasks on the same 1,000 human-written paragraphs, and six humanizers independently rewrite the resulting AI-generated passages. Our evaluation reveals that only 3 of 27 detectors achieve an overall recall above 50% at a 5% false-positive rate. A closer look at reca",
+    "published": 1797793200.0,
+    "ai_summary": "- **意义**：揭示学术场景AI文本检测的严峻现状——27个检测器中仅3个在5%误报率下召回率超50%。\n- **做了什么**：构建SciDet-Bench：8个生成器对同1000段人写文本执行4类学术写作任务，6个人性化工具再改写。\n- **用途**：适用于评估AI检测器在学术写作中的鲁棒性，检测工具开发者、期刊编辑与出版方值得关注。"
+  },
+  "faf355500173093c": {
+    "guid": "faf355500173093c",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Measuring progress in embodied AI for autonomous scientific experimentation (↑2)",
+    "link": "https://huggingface.co/papers/2612.35038",
+    "original_text": "arXiv:2612.35038 · upvotes=2\nArtificial intelligence advances scientific discovery along two disconnected tracks: computational AI scientists reasoning over literature and code, and self-driving laboratories built on bespoke automation. Can embodied agents execute a prescribed experiment and produce the evidence needed to answer its scientific question? Here we introduce LabAtlas, a physics-grounded benchmark of 45 reproducible simulated experiments across eight disciplines, pairing functional instruments, physical-chemical process models and diverse robots with independent verification. Evaluating eight frontier coding agents reveals a clear execution-evidence gap. The leading system completes 57.8% of protocols (26 of 45). On protocols requiring observations, 29.6% of trials meeting all object-handling and apparatus",
+    "published": 1797793200.0,
+    "ai_summary": "- **意义**：弥合计算型AI科学家与自动驾驶实验室两条割裂路径，首次量化具身智能执行实验并产出证据的能力。\n- **做了什么**：推出LabAtlas基准：8学科45个可复现仿真实验，配功能仪器、理化过程模型、多机器人及独立验证。\n- **用途**：评测显示执行-证据缺口，最优代理仅完成57.8%协议；适合自动驾驶实验室与具身AI研究者。"
+  },
+  "8805a27c7d594648": {
+    "guid": "8805a27c7d594648",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "UniMixer-V2: Co-Scaling Feature Interaction and Sequence Modeling in Recommenders (↑1)",
+    "link": "https://huggingface.co/papers/2612.34300",
+    "original_text": "arXiv:2612.34300 · upvotes=1\nRanking models in recommender systems have long been developed along two major directions: feature interaction and sequence modeling. However, they have largely developed independently. This separation makes their joint optimization difficult. The feature interaction module cannot directly perceive the sequence modeling process. Meanwhile, the preceding sequence modeling module may not align with the subsequent feature interactions, which hinders the co-scaling of sequential behaviors and non-sequential features. In this work, using the advantages of UniMixer's unified theoretical framework, we propose UniMixer-V2, which includes a normalized UniMixer (nUniMixer) framework to relax the constraints on the global and local mixing matrices, an nUniMixer-Seq architecture to achieve the co-scal",
+    "published": 1797793200.0,
+    "ai_summary": "- **意义**：针对推荐排序模型中特征交互与序列建模长期割裂、难以联合优化的痛点，实现两者协同扩展。\n- **做了什么**：提出UniMixer-V2，含nUniMixer框架放宽全局/局部混合矩阵约束，以nUniMixer-Seq实现协同扩展。\n- **用途**：适合设计工业级推荐排序模型，值得推荐算法工程师及关注两方向融合的研究者参考。"
+  },
+  "863d9e8d24f49dec": {
+    "guid": "863d9e8d24f49dec",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Hy World 3: Towards High-Resolution, Large-Scale, and Editable 3D Worlds Generation (↑2)",
+    "link": "https://huggingface.co/papers/2612.34622",
+    "original_text": "arXiv:2612.34622 · upvotes=2\nWe introduce Hy-World 3, a multimodal world model that systematically advances Hy-World 2 toward high-resolution, large-scale, and editable 3D world generation. Generating such worlds requires connecting visual synthesis, faithful spatial representations, and goal-directed manipulation. Hy-World 3 brings these capabilities together through three complementary modules: generator, reconstructor, and composer. The generator produces panoramas and high-resolution novel views to support the creation and exploration of expansive 3D scenes. The reconstructor produces geometrically accurate and visually faithful 3D representations, providing a spatial foundation for interaction and downstream simulation. The composer uses coding agents to edit and decompose reconstructed scenes and integrate mesh ",
+    "published": 1797793200.0,
+    "ai_summary": "- **意义**：将多模态世界模型推进至高分辨率、大规模、可编辑的3D世界生成，统一视觉合成、空间表征与目标操控。\n- **做了什么**：设计生成器、重建器、组合器三模块：生成全景与高分辨率新视角，重建几何精确的3D表示，并用编码智能体编辑组合场景。\n- **用途**：支持大型3D场景创建、探索、交互与下游仿真，世界模型及3D生成研究者值得关注。"
+  },
+  "416d7c474f417418": {
+    "guid": "416d7c474f417418",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Getting It Right, Under Constraint: Evaluating and Improving LLM Creativity (↑1)",
+    "link": "https://huggingface.co/papers/2612.35267",
+    "original_text": "arXiv:2612.35267 · upvotes=1\nOne psychological account defines creativity as constrained problem solving, shaped by five situational factors: pressure, pleasure, opportunity, prototypes (earlier works to imitate and transform), and helpers. Current creativity benchmarks for large language models (LLMs) vary none of these factors. Their evaluation either scores correctness with the conventional route open or closes it without comparing against an unconstrained counterpart, and we find it is unstable: swapping incidental numbers alone costs models 6.1 to 12.3 points on OMEGA. We therefore build OMEGA-CONSTRAINT and OMNI-MATH-CONSTRAINT, pairing each problem with versions that ban the reference solution's method, cap its length, or forbid a character of its notation. We then add tool access as opportunity, threats as pre",
+    "published": 1797793200.0,
+    "ai_summary": "- **意义**：揭示现有LLM创造力基准不稳定且未体现“约束下解题”的心理学定义，仅换无关数字即致模型掉6.1–12.3分。\n- **做了什么**：构建OMEGA-CONSTRAINT与OMNI-MATH-CONSTRAINT，为每题生成禁用原解法、限制长度、禁用符号等约束版本，并引入工具访问等情境因素。\n- **用途**：适合研究者在约束条件下更稳定地评估与提升LLM创造力及解题能力。"
+  },
+  "fb342adc43764faa": {
+    "guid": "fb342adc43764faa",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "DragAV: Motion-Controllable Joint Audio-Video Generation (↑1)",
+    "link": "https://huggingface.co/papers/2612.34078",
+    "original_text": "arXiv:2612.34078 · upvotes=1\nWe present DragAV, a motion-control framework for joint audio-video generation. Existing motion conditions are aligned only with the video tokens, so in a joint model the audio is constrained only indirectly and its sound timing is often inconsistent with the specified motion. DragAV instead provides each modality with motion signals aligned with its own tokens. For the video, motion memory tokens compress the trajectory condition into a small set of tokens, and a trajectory-anchored correspondence loss aligns internal attention with the trajectories. For the audio, kinematics tokens encode the trajectories at the audio frame rate and are visible only to the audio. Since no public data pairs trajectories with motion-induced audio, we construct DragAV-500K, an open dataset of 500K clips wit",
+    "published": 1797793200.0,
+    "ai_summary": "- **意义**：解决联合音视频生成中音频与指定运动时序不一致的问题，实现声画同步的运动控制。\n- **做了什么**：为视频与音频分别提供对齐的运动信号（运动记忆token、音频帧率级运动学token），并构建50万片段的DragAV-500K数据集。\n- **用途**：适用于需精确控制画面轨迹与声音时机同步的音视频生成，值得多模态生成研究者关注。"
+  },
   "f7f1ed4a0f455fac": {
     "guid": "f7f1ed4a0f455fac",
     "source_id": "hf-daily-papers",
@@ -977,6 +1120,17 @@
     "original_text": "arXiv:2612.32063 · upvotes=2\nCurrently, Vision-Language Model (VLM)-based GUI agents formulate grounding as coordinate prediction, forcing the model to learn a mapping from spatial locations to discrete coordinate tokens without explicit spatial supervision. To address this limitation, we revisit GUI grounding from a spatial detection perspective and find that existing object detectors propose GUI-element-like regions but rarely rank the intended one first, i.e., they lack high-level intent understanding. We therefore propose IntentLoc, an intent-level object detection model that uses high-level semantic queries to equip a detector with intent understanding ability and introduces Crosshair Attention to progressively locate small GUI targets. Under the same backbone and training data, IntentLoc-GUI outperforms pure coo",
     "published": 1797620400.0,
     "ai_summary": "- **意义**：将 GUI 定位从坐标预测重构为意图级目标检测，弥补 VLM 坐标预测缺乏显式空间监督的不足。\n- **做了什么**：提出 IntentLoc，以高层语义查询赋予检测器意图理解能力，并用 Crosshair Attention 逐步定位小型 GUI 元素。\n- **用途**：适用于 GUI 自动化智能体的元素定位；同等骨干与训练数据下优于纯坐标方法，适合研究者关注。"
+  },
+  "ade949f0bbc97b93": {
+    "guid": "ade949f0bbc97b93",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "LiveAct: A Lightweight Agentic Full-Duplex Speech-to-Speech Framework (↑2)",
+    "link": "https://huggingface.co/papers/2612.32383",
+    "original_text": "arXiv:2612.32383 · upvotes=2\nEnd-to-end full-duplex speech models continuously process incoming audio and autonomously decide when to listen and speak, enabling more natural interaction than turn-based cascades. However, full-duplex dialogue demands second-level immediacy, whereas agentic tasks require long-horizon reasoning, schema binding, and variable-latency tool execution. Existing approaches either embed tools inside monolithic acoustic models, which scales poorly under spoken disfluency, or train collaborative architectures with tens of thousands of hours of supervised fine-tuning and costly reinforcement learning. We propose LiveAct, a lightweight agentic full-duplex framework that decouples floor control from asynchronous tool execution while utilizing only 1,082 hours of speech. LiveAct combines a minimalist",
+    "published": 1797620400.0,
+    "ai_summary": "- **意义**：让全双工语音模型具备智能体工具执行能力，且仅需1,082小时语音训练，远低于数万小时的既有方案。\n- **做了什么**：提出轻量级框架LiveAct，将话轮控制与异步工具执行解耦，兼顾秒级即时响应与长程推理。\n- **用途**：适用于构建实时语音助手与语音智能体；关注全双工对话、语音工具调用架构的研究者值得留意。"
   },
   "a899645a1a4176d6": {
     "guid": "a899645a1a4176d6",
@@ -1252,6 +1406,17 @@
     "original_text": "arXiv:2612.31529 · upvotes=2\nCurrent world models can predict future videos conditioned on control signals and historical observations, but mostly focus on static scenes and fail to model how the world evolves out of sight. We study Out-of-Sight State Evolution, predicting how previously observed states have progressed when they return to view, requiring plausible state evolution and consistent static attributes. To address this, we propose StateFlow. First, Space-Time Aware Memory organizes historical frames in a spatio-temporal space indexed by camera pose and time. When generating each chunk, we select frames to maximize spatio-temporal coverage, providing spatial context and temporal evidence for consistent, plausible state prediction. Second, we introduce a two-stage training curriculum: video-splicing pretrainin",
     "published": 1797534000.0,
     "ai_summary": "- **意义**：现有世界模型多关注静态场景，该工作首次系统研究“视野外状态演化”，即离开视野的事物回来时状态如何变化。\n- **做了什么**：提出 StateFlow，用按相机位姿和时间索引的时空感知记忆选取历史帧提供时空覆盖，并设计两阶段训练课程。\n- **用途**：适合视频世界模型、长时一致性生成研究方向，关注视野外状态预测与静态属性一致性的研究者值得留意。"
+  },
+  "f2ab0512d1477f24": {
+    "guid": "f2ab0512d1477f24",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges (↑5)",
+    "link": "https://huggingface.co/papers/2612.31362",
+    "original_text": "arXiv:2612.31362 · upvotes=5\nThe pursuit of spatial intelligence, i.e., enabling agents to perceive, represent, reason about, and act within complex environments, is a foundational pillar on the path toward Artificial General Intelligence (AGI). From embodied perception to multimodal understanding and interactive world modeling, spatial intelligence spans a broad range of research domains and applications. This handbook offers a systematic and forward-looking overview of spatial intelligence, bridging insights across computer vision, natural language processing, 3D/4D modeling, robotics, and cognitive reasoning. We organize it into five parts. Part I motivates why spatial intelligence matters now, traces how the representation of space has evolved, and gives a working definition. Part II lays the groundwork in Spatial",
+    "published": 1797534000.0,
+    "ai_summary": "- **意义**：空间智能是通往AGI的基础支柱，涵盖感知、表征、推理与行动，系统性梳理极具价值。\n- **做了什么**：推出五部分体系化手册，融合计算机视觉、NLP、3D/4D建模、机器人学与认知推理的前沿综述。\n- **用途**：适合研究者与工程师把握领域全景与趋势，可作为入门或选题方向时的参考工具书。"
   },
   "6682d2781142fd73": {
     "guid": "6682d2781142fd73",
@@ -1824,6 +1989,17 @@
     "original_text": "PAPER DISCORD Introduction Reinforcement Learning (RL) has emerged as a pivotal paradigm for scaling language models and enhancing their deep reasoning and problem-solving capabilities. To scale RL, the foremost prerequisite is maintaining stable and robust training dynamics. However, we observe that existing RL algorithms (such as GRPO) exhibit severe instability issues during long training and lead to irreversible model collapse, hindering further performance improvements with increased compute. To enable successful RL scaling, we propose the Group Sequence Policy Optimization (GSPO) algorithm.",
     "published": 1753599600.0,
     "ai_summary": "- **意义**：强化学习是提升大模型推理能力与规模化的关键路径，但 GRPO 等现有算法长训练易崩溃，稳定性成为 RL 扩展的核心瓶颈。\n- **做了什么**：Qwen 团队提出组序列策略优化算法 GSPO，解决 GRPO 等算法在长训练中的不稳定及不可逆模型坍塌问题。\n- **用途**：适用于对 LLM 进行大规模 RL 训练的场景，可支撑算力增加下的持续性能提升，值得 RL 训练实践者关注。"
+  },
+  "0e27cc0d640f9b9d": {
+    "guid": "0e27cc0d640f9b9d",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Security monitoring your customers can rely on",
+    "link": "https://vibe-eval.com/",
+    "original_text": "Comments",
+    "published": 1797936758.0,
+    "ai_summary": "- **意义**：主打“客户可信赖”的安全监控新品，切中安全产品透明度与可信度这一痛点。\n- **做了什么**：作者在 Show HN 发布该项目，原文仅附链接，未披露具体技术方案与功能细节。\n- **用途**：有安全监控需求的团队可访问官网了解详情；关注安全 SaaS 的人值得留意。"
   },
   "89a6a9d331e52e67": {
     "guid": "89a6a9d331e52e67",

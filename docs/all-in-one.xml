@@ -5,8 +5,80 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml</link>
     <description>精选 AI 一手信源与趋势仓库订阅源（Trendshift / GitHub Trending / HF Daily Papers / 模型与工程博客），每条保留原文并附 GLM-5.3-Flash 结构化中文导读。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 22 Dec 2026 09:22:15 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 12:23:05 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[GH Trending Weekly] danieldaeschle/rusty-teams (Rust · 2,750 stars this week)</title>
+      <link>https://github.com/danieldaeschle/rusty-teams</link>
+      <guid isPermaLink="false">c6581d06d8fa6a14</guid>
+      <pubDate>Tue, 22 Dec 2026 12:20:39 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：官方 Teams 客户端臃肿缓慢，Rust 原生替代切中痛点，周增 2,750 星显示需求旺盛。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：用 Rust 构建快速、原生的 Microsoft Teams 聊天客户端。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合日常依赖 Teams 聊天、追求轻量流畅体验的用户尝试。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Weekly）· <a href='https://github.com/danieldaeschle/rusty-teams'>查看原文 ↗</a></p><p style='margin:0'>Rust · 2,750 stars this week — A fast, native Microsoft Teams chat client.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Weekly] deepseek-ai/3FS (C++ · 830 stars this week)</title>
+      <link>https://github.com/deepseek-ai/3FS</link>
+      <guid isPermaLink="false">995298906ba69aa3</guid>
+      <pubDate>Tue, 22 Dec 2026 12:20:39 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：DeepSeek 开源的高性能分布式文件系统，针对 AI 训练与推理工作负载的核心挑战，值得关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：以 C++ 构建分布式文件系统，专为解决 AI 训练和推理场景下的数据存取难题而设计。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于 AI 训练/推理的大规模数据存储需求；从事大模型基础设施建设的团队最值得重点关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Weekly）· <a href='https://github.com/deepseek-ai/3FS'>查看原文 ↗</a></p><p style='margin:0'>C++ · 830 stars this week — A high-performance distributed file system designed to address the challenges of AI training and inference workloads.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] google/skills (Python · 109 stars today)</title>
+      <link>https://github.com/google/skills</link>
+      <guid isPermaLink="false">10ce9851da5c0f99</guid>
+      <pubDate>Tue, 22 Dec 2026 12:20:39 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：谷歌官方为 AI Agent 发布技能库，标志其加入 Agent 技能生态建设，值得关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：开源一套 Python 编写的 Agent Skills，供智能体调用谷歌产品与技术相关能力。</p>
+<p style='margin:4px 0'><strong>用途</strong>：构建 AI Agent 的开发者可借此为智能体接入谷歌生态；适合跟踪 Agent 工具链的人。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/google/skills'>查看原文 ↗</a></p><p style='margin:0'>Python · 109 stars today — Agent Skills for Google products and technologies</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] kalil0321/reverse-api-engineer (Python · 341 stars today)</title>
+      <link>https://github.com/kalil0321/reverse-api-engineer</link>
+      <guid isPermaLink="false">7907d231e97bdad0</guid>
+      <pubDate>Tue, 22 Dec 2026 12:20:39 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：把任意网站逆向为类型化 API 客户端，大幅降低抓包与接口分析的门槛。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：开源 Python 工具，自动逆向网站并生成带类型定义的 API 客户端，今日获 341 stars。</p>
+<p style='margin:4px 0'><strong>用途</strong>：兼容 Claude Code、Codex、Cursor、OpenCode，适合爬虫与第三方接口集成开发者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/kalil0321/reverse-api-engineer'>查看原文 ↗</a></p><p style='margin:0'>Python · 341 stars today — Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] deepseek-ai/3FS (C++ · 568 stars today)</title>
+      <link>https://github.com/deepseek-ai/3FS</link>
+      <guid isPermaLink="false">0dc9e6dfa1babda3</guid>
+      <pubDate>Tue, 22 Dec 2026 12:20:39 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：DeepSeek 开源 3FS 高性能分布式文件系统，直击 AI 训练与推理的存储瓶颈，单日获 568 星。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：基于 C++ 构建分布式文件系统，专门针对 AI 训练与推理工作负载的存储挑战设计。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合搭建 AI 基础设施的数据存储层，分布式存储工程师与 AI 平台团队值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/deepseek-ai/3FS'>查看原文 ↗</a></p><p style='margin:0'>C++ · 568 stars today — A high-performance distributed file system designed to address the challenges of AI training and inference workloads.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] NVIDIA/NOCA (Python · 3,282 stars today)</title>
+      <link>https://github.com/NVIDIA/NOCA</link>
+      <guid isPermaLink="false">e80ed6d8204263ec</guid>
+      <pubDate>Tue, 22 Dec 2026 12:20:39 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：NVIDIA开源计算机操作代理NOCA，单日获3282星，切中隔离环境自动化操作需求。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提供计算机使用代理与CLI工具，可在隔离目标机上执行桌面、浏览器和终端工作流。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合需自动化桌面/浏览器/终端任务的开发者及agent研究者，关注安全隔离运行场景。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/NVIDIA/NOCA'>查看原文 ↗</a></p><p style='margin:0'>Python · 3,282 stars today — NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] sickn33/agentic-awesome-skills</title>
+      <link>https://github.com/sickn33/agentic-awesome-skills</link>
+      <guid isPermaLink="false">1c5b58f1859bd88e</guid>
+      <pubDate>Tue, 22 Dec 2026 12:20:39 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：仓库名含&quot;awesome&quot;，推测为 AI Agent 技能资源的精选清单，值得关注其聚合价值。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：从命名看，该项目收集整理面向智能体的技能模块；原文未提供更多细节。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合开发 AI Agent 的开发者作为查找可复用技能与资源的入口。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/sickn33/agentic-awesome-skills'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Security monitoring your customers can rely on</title>
+      <link>https://vibe-eval.com/</link>
+      <guid isPermaLink="false">0e27cc0d640f9b9d</guid>
+      <pubDate>Tue, 22 Dec 2026 10:52:38 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：主打“客户可信赖”的安全监控新品，切中安全产品透明度与可信度这一痛点。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：作者在 Show HN 发布该项目，原文仅附链接，未披露具体技术方案与功能细节。</p>
+<p style='margin:4px 0'><strong>用途</strong>：有安全监控需求的团队可访问官网了解详情；关注安全 SaaS 的人值得留意。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://vibe-eval.com/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[Trendshift Daily] ZhuLinsen/daily_stock_analysis</title>
       <link>https://github.com/ZhuLinsen/daily_stock_analysis</link>
@@ -616,6 +688,66 @@ Vision-language models (VLMs) have emerged as native robot-use agents (RUAs). Gi
 Hybrid reasoning models, which may either answer directly or reason first, have become widely adopted, allowing a single model to trade inference cost for accuracy on demand. For such models, reasoning often significantly improves accuracy, yet may cost thousands of additional generated tokens per query. Recently, weight-space programming (WSP) has been shown to correct reasoning failures of hybrid models by directly editing their weights, without any training. However, whether WSP may transfer the accuracy of reasoning to a model&#x27;s non-thinking mode remains unexplored. To fill this gap, we evaluate 42 WSP configurations, spanning steering vectors and weight edits, and show that none closes the gap between the two modes; for Qwen3-1.7B on GSM8K, the best raises non-thinking accuracy by jus</p></div>]]></description>
     </item>
     <item>
+      <title>[HF Daily Papers] SciDet-Bench: Benchmarking AI-Generated Text Detection in Academic Writing (↑4)</title>
+      <link>https://huggingface.co/papers/2612.35160</link>
+      <guid isPermaLink="false">7a80858a5d2dc26c</guid>
+      <pubDate>Sun, 20 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：揭示学术场景AI文本检测的严峻现状——27个检测器中仅3个在5%误报率下召回率超50%。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：构建SciDet-Bench：8个生成器对同1000段人写文本执行4类学术写作任务，6个人性化工具再改写。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于评估AI检测器在学术写作中的鲁棒性，检测工具开发者、期刊编辑与出版方值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.35160'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.35160 · upvotes=4
+In academic writing, researchers use large language models to draft new passages and revise existing prose. These diverse uses blur the boundary between human and AI writing, complicating the detection of AI-generated academic text. Despite extensive research on AI-generated text detection, existing evaluations offer limited insight into how different writing practices and subsequent revisions affect detectability. To address this gap, we introduce SciDet-Bench, a benchmark in which eight generators perform four academic writing tasks on the same 1,000 human-written paragraphs, and six humanizers independently rewrite the resulting AI-generated passages. Our evaluation reveals that only 3 of 27 detectors achieve an overall recall above 50% at a 5% false-positive rate. A closer look at reca</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Measuring progress in embodied AI for autonomous scientific experimentation (↑2)</title>
+      <link>https://huggingface.co/papers/2612.35038</link>
+      <guid isPermaLink="false">faf355500173093c</guid>
+      <pubDate>Sun, 20 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：弥合计算型AI科学家与自动驾驶实验室两条割裂路径，首次量化具身智能执行实验并产出证据的能力。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：推出LabAtlas基准：8学科45个可复现仿真实验，配功能仪器、理化过程模型、多机器人及独立验证。</p>
+<p style='margin:4px 0'><strong>用途</strong>：评测显示执行-证据缺口，最优代理仅完成57.8%协议；适合自动驾驶实验室与具身AI研究者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.35038'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.35038 · upvotes=2
+Artificial intelligence advances scientific discovery along two disconnected tracks: computational AI scientists reasoning over literature and code, and self-driving laboratories built on bespoke automation. Can embodied agents execute a prescribed experiment and produce the evidence needed to answer its scientific question? Here we introduce LabAtlas, a physics-grounded benchmark of 45 reproducible simulated experiments across eight disciplines, pairing functional instruments, physical-chemical process models and diverse robots with independent verification. Evaluating eight frontier coding agents reveals a clear execution-evidence gap. The leading system completes 57.8% of protocols (26 of 45). On protocols requiring observations, 29.6% of trials meeting all object-handling and apparatus</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] UniMixer-V2: Co-Scaling Feature Interaction and Sequence Modeling in Recommenders (↑1)</title>
+      <link>https://huggingface.co/papers/2612.34300</link>
+      <guid isPermaLink="false">8805a27c7d594648</guid>
+      <pubDate>Sun, 20 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：针对推荐排序模型中特征交互与序列建模长期割裂、难以联合优化的痛点，实现两者协同扩展。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出UniMixer-V2，含nUniMixer框架放宽全局/局部混合矩阵约束，以nUniMixer-Seq实现协同扩展。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合设计工业级推荐排序模型，值得推荐算法工程师及关注两方向融合的研究者参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.34300'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.34300 · upvotes=1
+Ranking models in recommender systems have long been developed along two major directions: feature interaction and sequence modeling. However, they have largely developed independently. This separation makes their joint optimization difficult. The feature interaction module cannot directly perceive the sequence modeling process. Meanwhile, the preceding sequence modeling module may not align with the subsequent feature interactions, which hinders the co-scaling of sequential behaviors and non-sequential features. In this work, using the advantages of UniMixer&#x27;s unified theoretical framework, we propose UniMixer-V2, which includes a normalized UniMixer (nUniMixer) framework to relax the constraints on the global and local mixing matrices, an nUniMixer-Seq architecture to achieve the co-scal</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Hy World 3: Towards High-Resolution, Large-Scale, and Editable 3D Worlds Generation (↑2)</title>
+      <link>https://huggingface.co/papers/2612.34622</link>
+      <guid isPermaLink="false">863d9e8d24f49dec</guid>
+      <pubDate>Sun, 20 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将多模态世界模型推进至高分辨率、大规模、可编辑的3D世界生成，统一视觉合成、空间表征与目标操控。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：设计生成器、重建器、组合器三模块：生成全景与高分辨率新视角，重建几何精确的3D表示，并用编码智能体编辑组合场景。</p>
+<p style='margin:4px 0'><strong>用途</strong>：支持大型3D场景创建、探索、交互与下游仿真，世界模型及3D生成研究者值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.34622'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.34622 · upvotes=2
+We introduce Hy-World 3, a multimodal world model that systematically advances Hy-World 2 toward high-resolution, large-scale, and editable 3D world generation. Generating such worlds requires connecting visual synthesis, faithful spatial representations, and goal-directed manipulation. Hy-World 3 brings these capabilities together through three complementary modules: generator, reconstructor, and composer. The generator produces panoramas and high-resolution novel views to support the creation and exploration of expansive 3D scenes. The reconstructor produces geometrically accurate and visually faithful 3D representations, providing a spatial foundation for interaction and downstream simulation. The composer uses coding agents to edit and decompose reconstructed scenes and integrate mesh </p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Getting It Right, Under Constraint: Evaluating and Improving LLM Creativity (↑1)</title>
+      <link>https://huggingface.co/papers/2612.35267</link>
+      <guid isPermaLink="false">416d7c474f417418</guid>
+      <pubDate>Sun, 20 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：揭示现有LLM创造力基准不稳定且未体现“约束下解题”的心理学定义，仅换无关数字即致模型掉6.1–12.3分。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：构建OMEGA-CONSTRAINT与OMNI-MATH-CONSTRAINT，为每题生成禁用原解法、限制长度、禁用符号等约束版本，并引入工具访问等情境因素。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合研究者在约束条件下更稳定地评估与提升LLM创造力及解题能力。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.35267'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.35267 · upvotes=1
+One psychological account defines creativity as constrained problem solving, shaped by five situational factors: pressure, pleasure, opportunity, prototypes (earlier works to imitate and transform), and helpers. Current creativity benchmarks for large language models (LLMs) vary none of these factors. Their evaluation either scores correctness with the conventional route open or closes it without comparing against an unconstrained counterpart, and we find it is unstable: swapping incidental numbers alone costs models 6.1 to 12.3 points on OMEGA. We therefore build OMEGA-CONSTRAINT and OMNI-MATH-CONSTRAINT, pairing each problem with versions that ban the reference solution&#x27;s method, cap its length, or forbid a character of its notation. We then add tool access as opportunity, threats as pre</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] DragAV: Motion-Controllable Joint Audio-Video Generation (↑1)</title>
+      <link>https://huggingface.co/papers/2612.34078</link>
+      <guid isPermaLink="false">fb342adc43764faa</guid>
+      <pubDate>Sun, 20 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：解决联合音视频生成中音频与指定运动时序不一致的问题，实现声画同步的运动控制。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：为视频与音频分别提供对齐的运动信号（运动记忆token、音频帧率级运动学token），并构建50万片段的DragAV-500K数据集。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于需精确控制画面轨迹与声音时机同步的音视频生成，值得多模态生成研究者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.34078'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.34078 · upvotes=1
+We present DragAV, a motion-control framework for joint audio-video generation. Existing motion conditions are aligned only with the video tokens, so in a joint model the audio is constrained only indirectly and its sound timing is often inconsistent with the specified motion. DragAV instead provides each modality with motion signals aligned with its own tokens. For the video, motion memory tokens compress the trajectory condition into a small set of tokens, and a trajectory-anchored correspondence loss aligns internal attention with the trajectories. For the audio, kinematics tokens encode the trajectories at the audio frame rate and are visible only to the audio. Since no public data pairs trajectories with motion-induced audio, we construct DragAV-500K, an open dataset of 500K clips wit</p></div>]]></description>
+    </item>
+    <item>
       <title>[Trendshift Daily] Leonxlnx/cinetic</title>
       <link>https://github.com/Leonxlnx/cinetic</link>
       <guid isPermaLink="false">c9e96afb8c8d86f2</guid>
@@ -785,159 +917,6 @@ Hybrid reasoning models, which may either answer directly or reason first, have 
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将“机器人操作系统”理念落地于汽车，开源方案让 300+ 款车获得升级版驾驶辅助，今日 382 星。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：以 Python 为主的机器人操作系统项目，核心功能是为 300+ 支持车型升级驾驶辅助系统。</p>
 <p style='margin:4px 0'><strong>用途</strong>：关注自动驾驶与机器人系统开发的工程师，可将其部署至支持车型体验增强辅助驾驶。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/commaai/openpilot'>查看原文 ↗</a></p><p style='margin:0'>Python · 382 stars today — openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Daily] mattpocock/skills (Shell · 1,170 stars today)</title>
-      <link>https://github.com/mattpocock/skills</link>
-      <guid isPermaLink="false">cf8af9a4502ac28d</guid>
-      <pubDate>Sun, 20 Dec 2026 09:02:51 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'>Let me analyze this. The source is GitHub Trending Daily. The project is mattpocock/skills, Shell language, 1,170 stars today. Description: &quot;Skills for Real Engineers. Straight from my .agents directory.&quot;</p>
-<p style='margin:4px 0'>Matt Pocock is a well-known TypeScript educator. The project appears to be a collection of skills (likely Claude Code / AI agent skills) from his .agents directory — &quot;Skills for Real Engineers.&quot;</p>
-<p style='margin:4px 0'>I need to output 3 lines in Chinese, strictly following the format:</p>
-<p style='margin:4px 0'><strong>意义</strong>: one sentence on core significance</p>
-<p style='margin:4px 0'><strong>做了什么</strong>: one sentence summarizing content</p>
-<p style='margin:4px 0'><strong>用途</strong>: one sentence on applicable scenarios</p>
-<p style='margin:4px 0'>Each line no more than 60 characters (Chinese characters). Based strictly on provided content, no fabricated numbers or features. I can mention 1,170 stars today since it&#x27;s mentioned. The link is given but I probably shouldn&#x27;t add markdown links beyond what&#x27;s needed — actually format doesn&#x27;t ask for link. Keep it tight.</p>
-<p style='margin:4px 0'>Draft:</p>
-<p style='margin:4px 0'><strong>意义</strong>：Matt Pocock 开源的 AI Agent 技能库，单日 1,170 星，反映工程师对规范化 agent 配置的需求。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：作者直接公开其 .agents 目录中的技能配置，面向真实工程实践。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合想为 Claude Code 等 AI 编码工具配置技能的工程师直接参考或套用。</p>
-<p style='margin:4px 0'>Wait — should I mention &quot;Claude Code&quot;? The content doesn&#x27;t mention it. &quot;Skills&quot; and &quot;.agents directory&quot; strongly implies agent skills (Claude Code uses .claude/skills, but .agents is his own directory). To avoid fabrication, I should be careful. The description says &quot;Skills for Real Engineers. Straight from my .agents directory.&quot; So I can say it&#x27;s a collection of agent skills from his personal .agents directory, Shell scripts. Language is Shell — that&#x27;s mentioned.</p>
-<p style='margin:4px 0'>Let me count characters to stay under 60 per line.</p>
-<p style='margin:4px 0'>Line 1: &quot;TypeScript 教育者 Matt Pocock 开源的 AI Agent 技能集，单日获 1,170 星，热度高。&quot; — hmm, &quot;TypeScript 教育者&quot; — is that fabricating? Matt Pocock is known as TypeScript educator but the source doesn&#x27;t say that. Strictly based on content: it says mattpocock/skills, Shell, 1,170 stars today, &quot;Skills for Real Engineers. Straight from my .agents directory.&quot; I shouldn&#x27;t add his TS background since instructions say don&#x27;t fabricate features/numbers; background info might be acceptable but safer to stick to given content.</p>
-<p style='margin:4px 0'>Line 1: &quot;知名开发者开源的 Agent 技能集单日冲上 1,170 星，显示工程化 AI 技能配置受关注。&quot; — &quot;知名开发者&quot; is an inference. Fine-ish, but keep minimal.</p>
-<p style='margin:4px 0'>Maybe:</p>
-<p style='margin:4px 0'><strong>意义</strong>：开源个人 .agents</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/mattpocock/skills'>查看原文 ↗</a></p><p style='margin:0'>Shell · 1,170 stars today — Skills for Real Engineers. Straight from my .agents directory.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Daily] HiveForensics-AI/knolo-core (JavaScript · 21 stars today)</title>
-      <link>https://github.com/HiveForensics-AI/knolo-core</link>
-      <guid isPermaLink="false">28f04d201846ca42</guid>
-      <pubDate>Sun, 20 Dec 2026 09:02:51 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为 AI Agent 间知识共享提供可验证机制，让知识来源与实际使用可追溯、可证明。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：将知识打包为便携可验证的 Knowledge Image，按 digest 锁定，经 MCP 本地挂载并证明所用内容；本地优先、确定性、无需向量库。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用于多 Agent 协作与知识审计场景，构建此类系统的开发者值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/HiveForensics-AI/knolo-core'>查看原文 ↗</a></p><p style='margin:0'>JavaScript · 21 stars today — The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Daily] sickn33/agentic-awesome-skills (Python · 91 stars today)</title>
-      <link>https://github.com/sickn33/agentic-awesome-skills</link>
-      <guid isPermaLink="false">d9919420aa921323</guid>
-      <pubDate>Sun, 20 Dec 2026 09:02:51 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：聚合 3,823+ 个可复用 AI 智能体技能，跨 Claude Code、Cursor 等多种工具共享，降低重复造轮子成本。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提供大型技能目录；AAS Core 支持本地目录发现、智能体自主选择与计划预览，配套 CLI</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/sickn33/agentic-awesome-skills'>查看原文 ↗</a></p><p style='margin:0'>Python · 91 stars today — 3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Daily] Leonxlnx/cinetic (TypeScript · 1,319 stars today)</title>
-      <link>https://github.com/Leonxlnx/cinetic</link>
-      <guid isPermaLink="false">714f33d127c2299f</guid>
-      <pubDate>Sun, 20 Dec 2026 09:02:51 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：用代码驱动电影级发布影片与动效创作，让 AI 编码代理当“导演”，代表设计工作代码化的新方向。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：基于 TypeScript 构建，以代码形式生成 cinematic 发布影片和动态设计，可由编码智能体编排执行。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合开发者或产品团队快速产出产品发布视频、开场动画，最值得关注的是使用 AI 编码代理的用户。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/Leonxlnx/cinetic'>查看原文 ↗</a></p><p style='margin:0'>TypeScript · 1,319 stars today — Cinematic launch films and motion design from code, directed by your coding agent.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Daily] google/GNM (Python · 351 stars today)</title>
-      <link>https://github.com/google/GNM</link>
-      <guid isPermaLink="false">599e532553bae603</guid>
-      <pubDate>Sun, 20 Dec 2026 09:02:51 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Google 开源参数化人体模型与感知栈生态，为人体的数字化建模提供开放标准。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：构建开放的参数化人体模型生态，首个组件为 GNM Head 头部模型。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用于 3D 人体感知与数字人研发，值得人体建模、视觉方向开发者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/google/GNM'>查看原文 ↗</a></p><p style='margin:0'>Python · 351 stars today — An open ecosystem of parametric human models and perception stacks, starting with GNM Head.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] NVIDIA/NOCA</title>
-      <link>https://github.com/NVIDIA/NOCA</link>
-      <guid isPermaLink="false">7c7a8479067ced91</guid>
-      <pubDate>Sun, 20 Dec 2026 09:02:50 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：NVIDIA 旗下仓库 NOCA 登上 Trendshift 每日热榜，官方新项目值得关注。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：原文正文缺失，仅残留 HTML 片段，具体功能与技术方案无法确认。</p>
-<p style='margin:4px 0'><strong>用途</strong>：详情需访问 GitHub 链接查看，适合</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/NVIDIA/NOCA'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] jonathanmuller/NoModem</title>
-      <link>https://github.com/jonathanmuller/NoModem</link>
-      <guid isPermaLink="false">8e9f65c478aa035a</guid>
-      <pubDate>Sun, 20 Dec 2026 09:02:50 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：NoModem 登上 Trendshift 每日趋势榜，近期受关注，但原文正文缺失，具体价值待查证。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：来源仅含仓库名 jonathanmuller/NoModem 与链接，正文为网页残留代码，未提供任何功能描述。</p>
-<p style='margin:4px 0'><strong>用途</strong>：建议直接访问 GitHub 链接查看 README 获取详情，适合关注趋势项目者自行核实。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/jonathanmuller/NoModem'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] KrisWuli006/k-graph-saas</title>
-      <link>https://github.com/KrisWuli006/k-graph-saas</link>
-      <guid isPermaLink="false">3d433b42fb9662b5</guid>
-      <pubDate>Sun, 20 Dec 2026 09:02:50 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'>Let me analyze this request. The source content is extremely sparse - it&#x27;s from a GitHub repository &quot;KrisWuli006/k-graph-saas&quot; on Trendshift Daily, but the actual content is just some HTML fragments (&quot;ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;) which is leftover markup from a webpage scrape, not meaningful content.</p>
-<p style='margin:4px 0'>The instruction says: &quot;严格基于上面提供的内容，不要编造未提及的数字或功能&quot; (Strictly based on the content provided above, do not fabricate numbers or features not mentioned).</p>
-<p style='margin:4px 0'>So I only know:</p>
-<p style='margin:4px 0'>Repo name: k-graph-saas</p>
-<p style='margin:4px 0'>Owner: KrisWuli006</p>
-<p style='margin:4px 0'>It appeared on Trendshift Daily (a GitHub trending tracker)</p>
-<p style='margin:4px 0'>The content itself is corrupted/empty HTML fragments</p>
-<p style='margin:4px 0'>From the name alone, I can infer it&#x27;s likely a knowledge graph SaaS project, but the instruction says not to fabricate. However, the format demands 3 bullet points. I need to be honest about the limited information while still being useful.</p>
-<p style='margin:4px 0'>The best approach: state what&#x27;s verifiable - it&#x27;s a GitHub project trending on Trendshift Daily, named k-graph-saas, by KrisWuli006. I can note the name suggests a knowledge graph SaaS but should be careful. Actually, &quot;k-graph-saas&quot; - &quot;k-graph&quot; likely means knowledge graph, &quot;saas&quot; means SaaS. Inferring from the repo name itself is reasonable and not fabricating numbers or features - it&#x27;s a light inference. But the instruction is strict: &quot;严格基于上面提供的内容，不要编造未提及的数字或功能&quot; - don&#x27;t fabricate numbers or functions not mentioned. The name inference is a gray area. I think mentioning it as an inference (&quot;从命名看&quot;) is acceptable and honest, but I should flag that the original content is incomplete/failed to load.</p>
-<p style='margin:4px 0'>Given the persona: 克制、精准 - restrained and precise. I should output the 3-line format as demanded, being honest about the information gap.</p>
-<p style='margin:4px 0'>Let me draft:</p>
-<p style='margin:4px 0'><strong>意义</strong>：该项目登上 Trendshift 每日趋势榜，说明近期在 GitHub 上获得关注度，值得留意。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：仓库名为 k-graph-saas（作者 KrisWuli006），从命名推测为知识图谱类 SaaS 项目；原文仅剩页面碎片，具体功能未提供。</p>
-<p style='margin:4px 0'><strong>用途</strong>：对知识图谱/SaaS 方向感兴趣者可访问仓库链接查看详情；因原始内容缺失，暂无法给出更具体说明。</p>
-<p style='margin:4px 0'>Each line should be under 60 characters. Let me check:</p>
-<p style='margin:4px 0'>Line 1: &quot;该项目登上 Trendshift 每日趋势榜，说明近期在 GitHub 上获得关注度，值得留意。&quot; - roughly 40 chars, fine.</p>
-<p style='margin:4px 0'>Line 2: &quot;仓库名为 k-graph-saas（作者 KrisWuli006），从命名推测为</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/KrisWuli006/k-graph-saas'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] emberian/swarmholler</title>
-      <link>https://github.com/emberian/swarmholler</link>
-      <guid isPermaLink="false">95c996e6e4e01306</guid>
-      <pubDate>Sun, 20 Dec 2026 09:02:50 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该项目登上 Trendshift Daily 趋势榜，短期内在 GitHub 获得关注，值得留意。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：原文仅含仓库链接与页面片段，未提供项目功能或技术方案的说明。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合关注开源趋势的开发者，直接访问仓库查看 README 了解详情。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/emberian/swarmholler'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] sai2fast/zword</title>
-      <link>https://github.com/sai2fast/zword</link>
-      <guid isPermaLink="false">ac0a9574384315d3</guid>
-      <pubDate>Sun, 20 Dec 2026 09:02:50 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该项目登上 Trendshift Daily 热榜，是近期在 GitHub 上获得关注的开源仓库，值得关注。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：原文仅提供仓库链接（sai2fast/zword），未附项目介绍或技术细节，具体功能需查看仓库。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合追踪 GitHub 热门项目的人点击链接了解详情；原文信息有限，建议以仓库 README 为准。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/sai2fast/zword'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] anthropics/rattle</title>
-      <link>https://github.com/anthropics/rattle</link>
-      <guid isPermaLink="false">ec7f818000eae585</guid>
-      <pubDate>Sun, 20 Dec 2026 09:02:50 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Anthropic 新仓库 rattle 登上 Trendshift 热榜，反映其近期获得社区较高关注度。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：原文仅剩页面样式片段、内容被截断，项目具体功能与技术方案无法确认。</p>
-<p style='margin:4px 0'><strong>用途</strong>：建议直接访问仓库链接查看 README；关注 Anthropic 开源动态的开发者适用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/anthropics/rattle'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] Bndrwe/bob</title>
-      <link>https://github.com/Bndrwe/bob</link>
-      <guid isPermaLink="false">0b8f6b95a9a86c4b</guid>
-      <pubDate>Sun, 20 Dec 2026 09:02:50 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该项目登上 Trendshift Daily 趋势榜，显示近期关注度上升，值得关注。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：原文仅含页面片段（HTML 代码），未提供任何功能或技术说明可提取。</p>
-<p style='margin:4px 0'><strong>用途</strong>：建议直接访问 GitHub 链接查看 README</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/Bndrwe/bob'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] the-shop/mitnc</title>
-      <link>https://github.com/the-shop/mitnc</link>
-      <guid isPermaLink="false">ca1e8405ecd07919</guid>
-      <pubDate>Sun, 20 Dec 2026 09:02:50 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：the-shop/mitnc 仓库登上 Trendshift Daily 趋势榜，表明其近期关注度在上升。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：原文仅提供仓库名与链接，未附功能或技术描述，无法确认具体改动内容。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合追踪 GitHub trending 项目的开发者，点击链接查看仓库详情。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/the-shop/mitnc'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip</title>
-      <link>https://github.com/gianklug/esp-dect</link>
-      <guid isPermaLink="false">4d6e237f4f7c881e</guid>
-      <pubDate>Sun, 20 Dec 2026 02:43:03 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：仅用 $5 的 ESP32-S3 搭建 DECT 无绳电话基站，无需专用 DECT 芯片，大幅降低硬件门槛。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：开源项目 ESP-DECT，在 ESP32-S3 上实现 DECT 基站功能，代码托管于 GitHub。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合嵌入式与无线通信开发者、低成本语音/无绳电话系统爱好者研究或二次开发。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/gianklug/esp-dect'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
   </channel>
 </rss>

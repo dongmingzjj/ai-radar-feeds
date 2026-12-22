@@ -5,8 +5,17 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml</link>
     <description>Simon Willison / Lil'Log / Anthropic Eng / DeepMind / Google Research / BAIR / TLDR AI / Ollama / HN / r/LocalLLaMA</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 22 Dec 2026 09:22:15 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 12:23:05 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[HN Show] Show HN: Security monitoring your customers can rely on</title>
+      <link>https://vibe-eval.com/</link>
+      <guid isPermaLink="false">0e27cc0d640f9b9d</guid>
+      <pubDate>Tue, 22 Dec 2026 10:52:38 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：主打“客户可信赖”的安全监控新品，切中安全产品透明度与可信度这一痛点。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：作者在 Show HN 发布该项目，原文仅附链接，未披露具体技术方案与功能细节。</p>
+<p style='margin:4px 0'><strong>用途</strong>：有安全监控需求的团队可访问官网了解详情；关注安全 SaaS 的人值得留意。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://vibe-eval.com/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[HN Show] Show HN: Hyvector – a modern SVG editor, released at the worst possible time</title>
       <link>https://news.ycombinator.com/item?id=51003559</link>
@@ -537,15 +546,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Ollama 首次引入语音模型支持，将本地模型生态从文本扩展到语音合成领域。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：首发集成 Gradium 的 Phonon 模型，支持五种语言、数十种音色的流式语音生成，在 Apple Silicon 上速度超实时 100 倍。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合本地文字转语音场景，如语音助手、无障碍朗读；关注本地 TTS 的开发者值得上手。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Ollama Blog）· <a href='https://ollama.com/blog/speech-models'>查看原文 ↗</a></p><p style='margin:0'>Ollama now supports speech models, starting with Phonon from Gradium. Read text aloud in five languages and dozens of voices, streamed as it is generated, over 100 times faster than real time on Apple Silicon.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Ollama Blog] Clef is available on Ollama's cloud</title>
-      <link>https://ollama.com/blog/clef</link>
-      <guid isPermaLink="false">448f6667def9cb49</guid>
-      <pubDate>Mon, 19 Oct 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Cloudflare 的 27B 多模态决策模型 Clef 进入 Ollama 生态，决策类大模型获取门槛进一步降低。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：Clef 现已上架 Ollama，用户可通过本地部署或 Ollama 云端两种方式直接运行该模型。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合需要在本地或云端运行多模态决策任务的开发者与企业，经 Ollama 即可调用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Ollama Blog）· <a href='https://ollama.com/blog/clef'>查看原文 ↗</a></p><p style='margin:0'>Clef, a 27B multimodal decision model from Cloudflare, is now available on Ollama. Run it locally or on Ollama&#x27;s cloud.</p></div>]]></description>
     </item>
   </channel>
 </rss>
