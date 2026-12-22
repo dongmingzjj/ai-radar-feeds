@@ -5,8 +5,26 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml</link>
     <description>Simon Willison / Lil'Log / Anthropic Eng / DeepMind / Google Research / BAIR / TLDR AI / Ollama / HN / r/LocalLLaMA</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 22 Dec 2026 12:23:05 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 15:22:13 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[HN Show] Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control</title>
+      <link>https://apollo.rokas.dev/</link>
+      <guid isPermaLink="false">bb51f37db9f3e3f1</guid>
+      <pubDate>Tue, 22 Dec 2026 14:07:34 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将航天历史氛围融入专注音乐，是兼具怀旧与生产力的创意音频产品。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：开发了可无限播放的专注音乐，混入阿波罗11号任务控制中心的语音。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合需要背景音助专注的工作者与航天迷，访问网站即可在线收听。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://apollo.rokas.dev/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Google DeepMind] Bringing real-time security oversight to AI agents</title>
+      <link>https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/</link>
+      <guid isPermaLink="false">6a64955016ea3c1c</guid>
+      <pubDate>Tue, 22 Dec 2026 14:02:46 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：随着AI智能体自主性增强，实时安全监督成为部署风险管控的关键方向，DeepMind率先给出内置方案。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：发布内置安全监督智能体的早期评估，介绍其对AI智能体行为进行实时安全监督的思路与表现。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合需要安全部署智能体的开发者与安全团队参考，用于了解智能体实时监督的早期实践。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Google DeepMind）· <a href='https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/'>查看原文 ↗</a></p><p style='margin:0'>An early assessment of Google DeepMind’s built-in security oversight agent.</p></div>]]></description>
+    </item>
     <item>
       <title>[HN Show] Show HN: Security monitoring your customers can rely on</title>
       <link>https://vibe-eval.com/</link>
@@ -69,6 +87,15 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将宝可梦玩法以网页模拟器形式呈现，为直观理解游戏机制提供开放可访问的载体。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：开发者在 GitHub Pages 上发布了宝可梦玩法模拟器网页，可在浏览器直接打开体验。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合宝可梦粉丝、游戏机制研究者及模拟与可视化爱好者试用参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://eskibars.github.io/visualizations/retro/pokemon.html'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[TLDR AI] Opus 5.6 🚀, OpenAI Voyager 🔒, GPT-6.2 Cyber 🔐</title>
+      <link>https://tldr.tech/ai/2026-12-22</link>
+      <guid isPermaLink="false">aa37eb0dcd74744e</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：本期聚焦三大模型动向，分别指向新版本发布、涉密项目曝光与安全专用模型，值得关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：标题显示 Opus 5.6 已发布、OpenAI Voyager 为涉密项目、GPT-6.2 Cyber 面向网络安全场景。</p>
+<p style='margin:4px 0'><strong>用途</strong>：正文详情未提供，适合追踪前沿模型版本与 AI 安全方向的从业者点击原文链接核实。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：TLDR AI）· <a href='https://tldr.tech/ai/2026-12-22'>查看原文 ↗</a></p><p style='margin:0'>Opus 5.6 🚀, OpenAI Voyager 🔒, GPT-6.2 Cyber 🔐</p></div>]]></description>
     </item>
     <item>
       <title>[Simon Willison] Quoting Artificial Analysis</title>
@@ -519,33 +546,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：前缀缓存让开源模型在长对话代理任务中保持快速，是提升长程代理工作负载效率的关键。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：Ollama 阐述缓存复用机制：提示词、工具调用与推理路由共同决定模型能复用多少计算工作。</p>
 <p style='margin:4px 0'><strong>用途</strong>：面向构建编程代理的开发者，指导如何优化长会话下代理的响应速度。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Ollama Blog）· <a href='https://ollama.com/blog/open-models-long-horizon-agents'>查看原文 ↗</a></p><p style='margin:0'>Prefix caching helps coding agents stay fast as conversations grow. Prompts, tool calls, and inference routing determine how much work the model can reuse.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Anthropic Engineering] Building strong safety evaluations</title>
-      <link>https://www.anthropic.com/research/building-strong-safety-evaluations</link>
-      <guid isPermaLink="false">21b118b9cffc9c89</guid>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：安全评估是衡量 AI 模型风险的关键手段，Anthropic 公开自身方法论，为该领域提供可借鉴的实践标准。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：基于内部经验，给出安全评估的设计、运行与结果报告三个环节的具体建议。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合 AI 安全团队、评估开发者和模型发布审核方参考，用于搭建或改进自有评测流程。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Anthropic Engineering）· <a href='https://www.anthropic.com/research/building-strong-safety-evaluations'>查看原文 ↗</a></p><p style='margin:0'>Recommendations for designing, running, and reporting safety evaluations, based on our own experiences.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Anthropic Engineering] The components of agent memory</title>
-      <link>https://www.anthropic.com/research/components-of-agent-memory</link>
-      <guid isPermaLink="false">b20d88fe1b26e5a4</guid>
-      <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：让 agent 从经验中学习的关键在于：在不知道下一步之前，先判断什么值得记住。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：拆解 agent 记忆的组成组件，提出类似“做梦”（dreaming）的机制来组织记忆并修正错误。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合构建具备长期记忆与持续学习能力的 AI Agent 的工程师与研究者参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Anthropic Engineering）· <a href='https://www.anthropic.com/research/components-of-agent-memory'>查看原文 ↗</a></p><p style='margin:0'>For Claude to learn from experience, it has to decide what’s worth remembering before it knows what’s next. Here’s how “dreaming” helps it organize memory and correct mistakes.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Ollama Blog] Speech models in Ollama</title>
-      <link>https://ollama.com/blog/speech-models</link>
-      <guid isPermaLink="false">7cd7136e736a111f</guid>
-      <pubDate>Sat, 24 Oct 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Ollama 首次引入语音模型支持，将本地模型生态从文本扩展到语音合成领域。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：首发集成 Gradium 的 Phonon 模型，支持五种语言、数十种音色的流式语音生成，在 Apple Silicon 上速度超实时 100 倍。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合本地文字转语音场景，如语音助手、无障碍朗读；关注本地 TTS 的开发者值得上手。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Ollama Blog）· <a href='https://ollama.com/blog/speech-models'>查看原文 ↗</a></p><p style='margin:0'>Ollama now supports speech models, starting with Phonon from Gradium. Read text aloud in five languages and dozens of voices, streamed as it is generated, over 100 times faster than real time on Apple Silicon.</p></div>]]></description>
     </item>
   </channel>
 </rss>

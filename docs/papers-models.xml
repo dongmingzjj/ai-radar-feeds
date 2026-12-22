@@ -5,8 +5,17 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml</link>
     <description>Hugging Face Daily Papers + HF Blog + OpenAI / Anthropic / Qwen / DeepSeek / Google AI / xAI 官方动态</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 22 Dec 2026 12:23:05 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 15:22:13 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[OpenAI News] Opening an OpenAI Office in Canada</title>
+      <link>https://openai.com/index/opening-an-openai-office-in-canada</link>
+      <guid isPermaLink="false">6f45fe3ce6e1426d</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：OpenAI 在多伦多开设办公室，是其加速国际化扩张与本地人才布局的明确信号。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：在多伦多设立办公室并本地招聘；文中举例加拿大企业用 AI 管理库存、审阅财务文件。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合关注 OpenAI 扩张动向的从业者，及探索库存、财务文档 AI 落地的企业参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：OpenAI News）· <a href='https://openai.com/index/opening-an-openai-office-in-canada'>查看原文 ↗</a></p><p style='margin:0'>OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.</p></div>]]></description>
+    </item>
     <item>
       <title>[xAI] Safe superintelligence takes rigorous engineering and standards that hold up across models and the s...</title>
       <link>https://x.com/SpaceXSI/status/2135090250452173173</link>
@@ -226,6 +235,16 @@ One psychological account defines creativity as constrained problem solving, sha
 We present DragAV, a motion-control framework for joint audio-video generation. Existing motion conditions are aligned only with the video tokens, so in a joint model the audio is constrained only indirectly and its sound timing is often inconsistent with the specified motion. DragAV instead provides each modality with motion signals aligned with its own tokens. For the video, motion memory tokens compress the trajectory condition into a small set of tokens, and a trajectory-anchored correspondence loss aligns internal attention with the trajectories. For the audio, kinematics tokens encode the trajectories at the audio frame rate and are visible only to the audio. Since no public data pairs trajectories with motion-induced audio, we construct DragAV-500K, an open dataset of 500K clips wit</p></div>]]></description>
     </item>
     <item>
+      <title>[HF Daily Papers] Where Thought Meets the World: Anatomy of Embodied Agent Harnesses (↑0)</title>
+      <link>https://huggingface.co/papers/2612.33998</link>
+      <guid isPermaLink="false">8b4c866f485fdb1a</guid>
+      <pubDate>Sun, 20 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：首次为具身智能体的运行时系统建立统一架构视角，弥补机器人领域运行机制长期碎片化、缺乏统一框架的空白。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出“具身智能体框架”概念，系统剖析其与纯数字框架的差异：连续动力学、部分可观测、本体异构与不可逆风险。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合机器人系统开发者与具身智能研究者，用于设计和评估支撑基础模型可靠物理运行的运行时架构。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.33998'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.33998 · upvotes=0
+Foundation models, including language, vision-language, visuomotor, and world-action models, have substantially expanded the capabilities of robotic systems. However, translating conditional model predictions into reliable physical operation depends on the surrounding runtime system, which we refer to as the embodied agent harness. Unlike purely digital agent harnesses in discrete, largely reversible software environments, embodied harnesses mediate interaction with the physical world under continuous dynamics, partial observability, embodiment heterogeneity, and irreversible risks. Yet the runtime mechanisms that support embodied agents remain fragmented across robotic pipelines and implementation appendices, without a unified architectural perspective. This work establishes the embodied </p></div>]]></description>
+    </item>
+    <item>
       <title>[HF Daily Papers] From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses (↑1)</title>
       <link>https://huggingface.co/papers/2612.33053</link>
       <guid isPermaLink="false">f7f1ed4a0f455fac</guid>
@@ -254,6 +273,16 @@ Video diffusion models generate in the latent space from a separately trained au
 <p style='margin:4px 0'><strong>做了什么</strong>：直接优化变形路径的噪声潜变量以最小化帧间平滑度目标，采用零阶优化把扩散采样当黑盒，免求导，路径由端点噪声球面插值初始化。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合需要图像渐变/变形效果的创意工作流，也值得关注黑盒优化扩散模型的研究者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.33102'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.33102 · upvotes=2
 Text-to-image diffusion models possess vast knowledge of our visual world, however unlocking this prior for the task of image morphing remains a significant challenge. Here, we introduce DNPMorph, a diffusion-based morphing method that utilizes a pretrained diffusion model and, unlike existing methods, directly optimizes the noise latents of a morph path so as to minimize smoothness objectives on the corresponding diffusion-generated frames. To make path-level optimization practical, we use a type of zero-order optimization strategy which does not require differentiating through the diffusion sampling process, essentially treating it as a black box. The path is initialized by spherical linear interpolation between the initial noises corresponding to the user-provided endpoint images, and i</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality (↑30)</title>
+      <link>https://huggingface.co/papers/2612.33656</link>
+      <guid isPermaLink="false">de1637d41eb5bcd7</guid>
+      <pubDate>Sat, 19 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：揭示代码检索基准将有效替代实现误标为负例，导致模型能力被系统性低估、跨模型比较失真。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：审计 6 个基准共 11,861 组查询-代码对，发现 58.9%–92.6% 正例缺失；改用单一 LLM 裁判按固定提示统一重标各模型 top-10 候选。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于修复代码检索评测与训练的标注标准，最值得嵌入模型开发者与基准构建者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.33656'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.33656 · upvotes=30
+Text-code embeddings underpin modern code intelligence systems, but progress in this area is held back by a systemic problem: code retrieval benchmarks routinely treat valid alternative implementations as negatives, making cross-model comparison unstable and depressing measured performance. In a six-benchmark audit of 11{,}861 sampled query-code pairs, between 58.9% and 92.6% of candidates marked as relevant by GPT-5.4 are absent from the original positive labels. To address this evaluation inconsistency, we adopt a unified protocol in which a single LLM judge re-annotates the top-10 retrieved candidates for every model under a fixed prompt, replacing heterogeneous annotation protocols with a consistent semantic standard. Applying a related idea at training time, we use a smaller LLM-super</p></div>]]></description>
     </item>
     <item>
       <title>[HF Daily Papers] MiaodaBench: Benchmarking End-to-End Application Construction (↑1)</title>
@@ -294,6 +323,16 @@ Currently, Vision-Language Model (VLM)-based GUI agents formulate grounding as c
 <p style='margin:4px 0'><strong>做了什么</strong>：提出轻量级框架LiveAct，将话轮控制与异步工具执行解耦，兼顾秒级即时响应与长程推理。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适用于构建实时语音助手与语音智能体；关注全双工对话、语音工具调用架构的研究者值得留意。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.32383'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.32383 · upvotes=2
 End-to-end full-duplex speech models continuously process incoming audio and autonomously decide when to listen and speak, enabling more natural interaction than turn-based cascades. However, full-duplex dialogue demands second-level immediacy, whereas agentic tasks require long-horizon reasoning, schema binding, and variable-latency tool execution. Existing approaches either embed tools inside monolithic acoustic models, which scales poorly under spoken disfluency, or train collaborative architectures with tens of thousands of hours of supervised fine-tuning and costly reinforcement learning. We propose LiveAct, a lightweight agentic full-duplex framework that decouples floor control from asynchronous tool execution while utilizing only 1,082 hours of speech. LiveAct combines a minimalist</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] From Weight-Space Surgery to Contrastive Filtering: Post-Hoc Repair of LoRA Fine-Tuning Drift (↑1)</title>
+      <link>https://huggingface.co/papers/2612.31817</link>
+      <guid isPermaLink="false">d69848800d181a10</guid>
+      <pubDate>Fri, 18 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：验证无梯度权重编辑可规模化修复 LoRA 微调漂移，为挽救通用能力退化提供新路径。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：在 4B-27B 模型上评测自主权重编辑代理，KL 漂移最多降 94% 且保住任务准确率，但无法从零习得新技能。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于修复微调导致的通用推理/安全对齐损伤，适合关注模型微调与对齐修复的研究者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.31817'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.31817 · upvotes=1
+LoRA fine-tuning rapidly adapts open-weight language models to new domains, but often harms general reasoning, instruction following, and safety alignment. Recent weight-space programming agents perform gradient-free weight updates based on internal activations to correct small synthetic bugs, yet it remained unclear whether they scale to multi-billion-parameter LLMs or yield a reusable algorithm. We evaluate autonomous weight-editing agents on 4B-27B LLMs for programmatic CAD generation under a held-out evaluation protocol. Gradient-free weight editing fails to bootstrap new CAD skills from scratch, but effectively corrects catastrophic fine-tuning drift on 4B, 8B, and 27B models, reducing general-text KL drift by up to 94% while maintaining task accuracy. Auditing these runs shows that i</p></div>]]></description>
     </item>
     <item>
       <title>[Google AI Blog] Google’s 2026 year in review: Research breakthroughs for the agentic era</title>
@@ -545,42 +584,6 @@ Current world models can predict future videos conditioned on control signals an
 <p style='margin:4px 0'><strong>做了什么</strong>：推出五部分体系化手册，融合计算机视觉、NLP、3D/4D建模、机器人学与认知推理的前沿综述。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合研究者与工程师把握领域全景与趋势，可作为入门或选题方向时的参考工具书。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.31362'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.31362 · upvotes=5
 The pursuit of spatial intelligence, i.e., enabling agents to perceive, represent, reason about, and act within complex environments, is a foundational pillar on the path toward Artificial General Intelligence (AGI). From embodied perception to multimodal understanding and interactive world modeling, spatial intelligence spans a broad range of research domains and applications. This handbook offers a systematic and forward-looking overview of spatial intelligence, bridging insights across computer vision, natural language processing, 3D/4D modeling, robotics, and cognitive reasoning. We organize it into five parts. Part I motivates why spatial intelligence matters now, traces how the representation of space has evolved, and gives a working definition. Part II lays the groundwork in Spatial</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Hugging Face Blog] Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch</title>
-      <link>https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</link>
-      <guid isPermaLink="false">6682d2781142fd73</guid>
-      <pubDate>Thu, 17 Dec 2026 17:52:43 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：IBM Granite 推出 Granite Switch，主打与前沿大模型协同增强，为大小模型搭配使用提供了新选择。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：在 Hugging Face 发布 Granite Switch 4.1.2，定位为辅助、增强前沿模型能力的配套模型。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合需要让专用模型与前沿大模型配合工作的团队，可前往 Hugging Face 博客了解及获取模型。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Hugging Face Blog）· <a href='https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2'>查看原文 ↗</a></p><p style='margin:0'>Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Google AI Blog] Introducing EmbeddingGemma for Biomedicine</title>
-      <link>https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/</link>
-      <guid isPermaLink="false">46be169062de5c1e</guid>
-      <pubDate>Thu, 17 Dec 2026 17:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Google 推出面向生物医学的嵌入模型，支持私有部署与多模态处理，推动医疗科研中隐私保护的 AI 检索与分类。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：发布 EmbeddingGemma 生物医学版，支持文本、图像与单细胞数据的统一嵌入，用于构建私有多模态搜索与分类。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合需隐私保护的医疗及生物机构构建跨模态检索、分类应用，医疗信息化与生物信息开发者值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Google AI Blog）· <a href='https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/'>查看原文 ↗</a></p><p style='margin:0'>Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Google AI Blog] Try the new Google Finance app on iOS for real-time market data and instant insights.</title>
-      <link>https://blog.google/products-and-platforms/products/search/google-finance-ios-app/</link>
-      <guid isPermaLink="false">5f2ff78ded257554</guid>
-      <pubDate>Thu, 17 Dec 2026 17:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Google Finance 新应用登陆 iOS，把实时行情与 AI 洞察整合到移动端，值得关注。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：推出 iOS 版应用，支持实时市场数据跟踪投资组合，并提供即时 AI 洞察。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合 iOS 用户随时监控持仓、获取市场分析；下载应用即可体验。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Google AI Blog）· <a href='https://blog.google/products-and-platforms/products/search/google-finance-ios-app/'>查看原文 ↗</a></p><p style='margin:0'>The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Google AI Blog] What artists taught us about creative tools in 2026</title>
-      <link>https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/</link>
-      <guid isPermaLink="false">2473ed668fb48d2e</guid>
-      <pubDate>Thu, 17 Dec 2026 14:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Google 总结艺术家对 AI 创作工具的真实需求，为工具开发提供方向参考。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：梳理 2026 年导演、音乐人、设计师与策展人的反馈，提炼出 4 条要点。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合关注 AI 创作工具演进的开发者、产品团队及创意从业者阅读。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Google AI Blog）· <a href='https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/'>查看原文 ↗</a></p><p style='margin:0'>Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.</p></div>]]></description>
     </item>
   </channel>
 </rss>

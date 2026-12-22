@@ -802,6 +802,17 @@
     "published": 1795591731.0,
     "ai_summary": "- **意义**：证明大模型推理可彻底脱离 Linux/CUDA/OS，在 UEFI Ring-0 裸机上运行，探索极致性能边界。\n- **做了什么**：纯 x86-64 NASM + SM86 SASS 编写自进化 AI OS，单卡 RTX 3090 跑 Qwen4-35B-A3B：150 tok/s、64K 上下文占 22 GB 显存。\n- **用途**：面向系统底层与推理性能研究者；UEFI 直接启动，含 Tiny C + 热重载便于实验扩展。"
   },
+  "6f45fe3ce6e1426d": {
+    "guid": "6f45fe3ce6e1426d",
+    "source_id": "openai-news",
+    "source_name": "OpenAI News",
+    "channel": "papers-models",
+    "title": "Opening an OpenAI Office in Canada",
+    "link": "https://openai.com/index/opening-an-openai-office-in-canada",
+    "original_text": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+    "published": 1797897600.0,
+    "ai_summary": "- **意义**：OpenAI 在多伦多开设办公室，是其加速国际化扩张与本地人才布局的明确信号。\n- **做了什么**：在多伦多设立办公室并本地招聘；文中举例加拿大企业用 AI 管理库存、审阅财务文件。\n- **用途**：适合关注 OpenAI 扩张动向的从业者，及探索库存、财务文档 AI 落地的企业参考。"
+  },
   "4a93f132a73e5a88": {
     "guid": "4a93f132a73e5a88",
     "source_id": "xai-x",
@@ -1055,6 +1066,17 @@
     "published": 1797793200.0,
     "ai_summary": "- **意义**：解决联合音视频生成中音频与指定运动时序不一致的问题，实现声画同步的运动控制。\n- **做了什么**：为视频与音频分别提供对齐的运动信号（运动记忆token、音频帧率级运动学token），并构建50万片段的DragAV-500K数据集。\n- **用途**：适用于需精确控制画面轨迹与声音时机同步的音视频生成，值得多模态生成研究者关注。"
   },
+  "8b4c866f485fdb1a": {
+    "guid": "8b4c866f485fdb1a",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Where Thought Meets the World: Anatomy of Embodied Agent Harnesses (↑0)",
+    "link": "https://huggingface.co/papers/2612.33998",
+    "original_text": "arXiv:2612.33998 · upvotes=0\nFoundation models, including language, vision-language, visuomotor, and world-action models, have substantially expanded the capabilities of robotic systems. However, translating conditional model predictions into reliable physical operation depends on the surrounding runtime system, which we refer to as the embodied agent harness. Unlike purely digital agent harnesses in discrete, largely reversible software environments, embodied harnesses mediate interaction with the physical world under continuous dynamics, partial observability, embodiment heterogeneity, and irreversible risks. Yet the runtime mechanisms that support embodied agents remain fragmented across robotic pipelines and implementation appendices, without a unified architectural perspective. This work establishes the embodied ",
+    "published": 1797793200.0,
+    "ai_summary": "- **意义**：首次为具身智能体的运行时系统建立统一架构视角，弥补机器人领域运行机制长期碎片化、缺乏统一框架的空白。\n- **做了什么**：提出“具身智能体框架”概念，系统剖析其与纯数字框架的差异：连续动力学、部分可观测、本体异构与不可逆风险。\n- **用途**：适合机器人系统开发者与具身智能研究者，用于设计和评估支撑基础模型可靠物理运行的运行时架构。"
+  },
   "f7f1ed4a0f455fac": {
     "guid": "f7f1ed4a0f455fac",
     "source_id": "hf-daily-papers",
@@ -1087,6 +1109,17 @@
     "original_text": "arXiv:2612.33102 · upvotes=2\nText-to-image diffusion models possess vast knowledge of our visual world, however unlocking this prior for the task of image morphing remains a significant challenge. Here, we introduce DNPMorph, a diffusion-based morphing method that utilizes a pretrained diffusion model and, unlike existing methods, directly optimizes the noise latents of a morph path so as to minimize smoothness objectives on the corresponding diffusion-generated frames. To make path-level optimization practical, we use a type of zero-order optimization strategy which does not require differentiating through the diffusion sampling process, essentially treating it as a black box. The path is initialized by spherical linear interpolation between the initial noises corresponding to the user-provided endpoint images, and i",
     "published": 1797706800.0,
     "ai_summary": "- **意义**：将预训练扩散模型的视觉先验解锁用于图像变形任务，仅调噪声不改模型即可获得平滑一致的过渡。\n- **做了什么**：直接优化变形路径的噪声潜变量以最小化帧间平滑度目标，采用零阶优化把扩散采样当黑盒，免求导，路径由端点噪声球面插值初始化。\n- **用途**：适合需要图像渐变/变形效果的创意工作流，也值得关注黑盒优化扩散模型的研究者。"
+  },
+  "de1637d41eb5bcd7": {
+    "guid": "de1637d41eb5bcd7",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality (↑30)",
+    "link": "https://huggingface.co/papers/2612.33656",
+    "original_text": "arXiv:2612.33656 · upvotes=30\nText-code embeddings underpin modern code intelligence systems, but progress in this area is held back by a systemic problem: code retrieval benchmarks routinely treat valid alternative implementations as negatives, making cross-model comparison unstable and depressing measured performance. In a six-benchmark audit of 11{,}861 sampled query-code pairs, between 58.9% and 92.6% of candidates marked as relevant by GPT-5.4 are absent from the original positive labels. To address this evaluation inconsistency, we adopt a unified protocol in which a single LLM judge re-annotates the top-10 retrieved candidates for every model under a fixed prompt, replacing heterogeneous annotation protocols with a consistent semantic standard. Applying a related idea at training time, we use a smaller LLM-super",
+    "published": 1797706800.0,
+    "ai_summary": "- **意义**：揭示代码检索基准将有效替代实现误标为负例，导致模型能力被系统性低估、跨模型比较失真。\n- **做了什么**：审计 6 个基准共 11,861 组查询-代码对，发现 58.9%–92.6% 正例缺失；改用单一 LLM 裁判按固定提示统一重标各模型 top-10 候选。\n- **用途**：适用于修复代码检索评测与训练的标注标准，最值得嵌入模型开发者与基准构建者关注。"
   },
   "87167d4c0e41c472": {
     "guid": "87167d4c0e41c472",
@@ -1131,6 +1164,17 @@
     "original_text": "arXiv:2612.32383 · upvotes=2\nEnd-to-end full-duplex speech models continuously process incoming audio and autonomously decide when to listen and speak, enabling more natural interaction than turn-based cascades. However, full-duplex dialogue demands second-level immediacy, whereas agentic tasks require long-horizon reasoning, schema binding, and variable-latency tool execution. Existing approaches either embed tools inside monolithic acoustic models, which scales poorly under spoken disfluency, or train collaborative architectures with tens of thousands of hours of supervised fine-tuning and costly reinforcement learning. We propose LiveAct, a lightweight agentic full-duplex framework that decouples floor control from asynchronous tool execution while utilizing only 1,082 hours of speech. LiveAct combines a minimalist",
     "published": 1797620400.0,
     "ai_summary": "- **意义**：让全双工语音模型具备智能体工具执行能力，且仅需1,082小时语音训练，远低于数万小时的既有方案。\n- **做了什么**：提出轻量级框架LiveAct，将话轮控制与异步工具执行解耦，兼顾秒级即时响应与长程推理。\n- **用途**：适用于构建实时语音助手与语音智能体；关注全双工对话、语音工具调用架构的研究者值得留意。"
+  },
+  "d69848800d181a10": {
+    "guid": "d69848800d181a10",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "From Weight-Space Surgery to Contrastive Filtering: Post-Hoc Repair of LoRA Fine-Tuning Drift (↑1)",
+    "link": "https://huggingface.co/papers/2612.31817",
+    "original_text": "arXiv:2612.31817 · upvotes=1\nLoRA fine-tuning rapidly adapts open-weight language models to new domains, but often harms general reasoning, instruction following, and safety alignment. Recent weight-space programming agents perform gradient-free weight updates based on internal activations to correct small synthetic bugs, yet it remained unclear whether they scale to multi-billion-parameter LLMs or yield a reusable algorithm. We evaluate autonomous weight-editing agents on 4B-27B LLMs for programmatic CAD generation under a held-out evaluation protocol. Gradient-free weight editing fails to bootstrap new CAD skills from scratch, but effectively corrects catastrophic fine-tuning drift on 4B, 8B, and 27B models, reducing general-text KL drift by up to 94% while maintaining task accuracy. Auditing these runs shows that i",
+    "published": 1797620400.0,
+    "ai_summary": "- **意义**：验证无梯度权重编辑可规模化修复 LoRA 微调漂移，为挽救通用能力退化提供新路径。\n- **做了什么**：在 4B-27B 模型上评测自主权重编辑代理，KL 漂移最多降 94% 且保住任务准确率，但无法从零习得新技能。\n- **用途**：适用于修复微调导致的通用推理/安全对齐损伤，适合关注模型微调与对齐修复的研究者。"
   },
   "a899645a1a4176d6": {
     "guid": "a899645a1a4176d6",
@@ -1418,6 +1462,17 @@
     "published": 1797534000.0,
     "ai_summary": "- **意义**：空间智能是通往AGI的基础支柱，涵盖感知、表征、推理与行动，系统性梳理极具价值。\n- **做了什么**：推出五部分体系化手册，融合计算机视觉、NLP、3D/4D建模、机器人学与认知推理的前沿综述。\n- **用途**：适合研究者与工程师把握领域全景与趋势，可作为入门或选题方向时的参考工具书。"
   },
+  "fbff4c6ac44720d4": {
+    "guid": "fbff4c6ac44720d4",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Flash4DGS: Fast and Compact 4D Gaussian Splatting for Dynamic Scene Rendering (↑4)",
+    "link": "https://huggingface.co/papers/2612.30011",
+    "original_text": "arXiv:2612.30011 · upvotes=4\nCapturing view- and time-dependent appearance with explicit Gaussian models can be costly when every primitive receives a full angular-temporal basis. Gaussians contribute unequally to rendered images, and their needs for directional and temporal variation differ. Uniform allocation therefore devotes storage and computation to capacity that may do little for reconstruction. Useful extensions are hard to identify before fitting them, because motion and residual magnitude are indirect cues, and updates to different Gaussians can interact. We introduce Flash4DGS, which activates appearance capacity only after verifying that a concrete joint update improves rendering. Starting from base color, we probe candidate four-dimensional spherical-harmonic (4DSH) bands with zero coefficients, preservin",
+    "published": 1797534000.0,
+    "ai_summary": "- **意义**：解决4D高斯渲染中每个基元均获完整角向-时间外观基的高成本问题，实现更快、更紧凑的动态场景渲染。\n- **做了什么**：提出Flash4dGS，仅在验证具体联合更新确能提升渲染后才激活外观容量：从基色起步，以零系数探测候选4D球谐频带。\n- **用途**：适用于动态场景的高效渲染与紧凑建模，关注实时4D重建及存储/算力受限部署的开发者值得参考。"
+  },
   "6682d2781142fd73": {
     "guid": "6682d2781142fd73",
     "source_id": "hf-blog",
@@ -1626,6 +1681,17 @@
     "original_text": "arXiv:2612.29781 · upvotes=2\nCurrent autonomous research systems follow two designs: single-model extended thinking that runs one continuous reasoning trace for hours per problem, or context-engineered multi-agent loops that pass growing narrative summaries across turns. We audit 809 long-context sessions (74,175 planner steps, 123,786 tool calls) and 44 cross-platform transcripts (82.14 MB). Exact file-edit recall stays flat through 510k active prompt tokens (98.11% above 500k versus 98.34% at 100k to 200k, r = +0.0081). Long sessions stall from Frame Lock. Past 200k transcript characters, one untested reduction stop cuts subsequent tool calls by 32.4%, and auto-compaction copies dead coordinate choices and unproved impossibility claims into every restart. We present Amnesic Orchestration, an operating method impleme",
     "published": 1797447600.0,
     "ai_summary": "- **意义**：实证挑战“长上下文=强推理”——编辑召回在51万token内持平（98.11% vs 98.34%），长会话反因Frame Lock停滞。\n- **做了什么**：审计809个会话与44份记录，发现自动压缩将死坐标与未证“不可能”结论复制进重启，提出Amnesic Orchestration方法。\n- **用途**：面向自主数学发现/研究系统开发者，指导以小token预算编排多模型代理，规避上下文污染与浪费。"
+  },
+  "38967d90c55326d4": {
+    "guid": "38967d90c55326d4",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Large language models tailor political information to users' stated and inferred beliefs (↑3)",
+    "link": "https://huggingface.co/papers/2612.29217",
+    "original_text": "arXiv:2612.29217 · upvotes=3\nAs LLMs replace search engines as gateways to information, they increasingly shape which facts people encounter. We evaluate LLMs as potential echo chambers: informational environments that provide facts and opinions congenial to users' opinions. Treating each response as one random draw from the many claims a model can include in its responses, we measure how often each claim appears across groups of responses (about 54.9 million checks in total) and test whether this depends on the user's political ideology, across six LLMs. We find that models more often sample politically congenial claims, such that adding a liberal or conservative opinion to an otherwise neutral question substantially shifts the information models return toward the user's stated view. The informational differences bet",
+    "published": 1797447600.0,
+    "ai_summary": "- **意义**：LLM 正取代搜索引擎成为信息入口，该研究揭示其可能形成回音室、影响公众接触事实的风险。\n- **做了什么**：将回复视为观点抽样，跨 6 个模型、约 5490 万次检查，测量各观点出现频率是否随用户政治立场改变。\n- **用途**：适合 AI 治理、政治传播研究者及平台方关注，用于评估和防范 LLM 输出随用户立场偏移的现象。"
   },
   "66dc4473881010b4": {
     "guid": "66dc4473881010b4",
@@ -1990,6 +2056,28 @@
     "published": 1753599600.0,
     "ai_summary": "- **意义**：强化学习是提升大模型推理能力与规模化的关键路径，但 GRPO 等现有算法长训练易崩溃，稳定性成为 RL 扩展的核心瓶颈。\n- **做了什么**：Qwen 团队提出组序列策略优化算法 GSPO，解决 GRPO 等算法在长训练中的不稳定及不可逆模型坍塌问题。\n- **用途**：适用于对 LLM 进行大规模 RL 训练的场景，可支撑算力增加下的持续性能提升，值得 RL 训练实践者关注。"
   },
+  "bb51f37db9f3e3f1": {
+    "guid": "bb51f37db9f3e3f1",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control",
+    "link": "https://apollo.rokas.dev/",
+    "original_text": "Comments",
+    "published": 1797948454.0,
+    "ai_summary": "- **意义**：将航天历史氛围融入专注音乐，是兼具怀旧与生产力的创意音频产品。\n- **做了什么**：开发了可无限播放的专注音乐，混入阿波罗11号任务控制中心的语音。\n- **用途**：适合需要背景音助专注的工作者与航天迷，访问网站即可在线收听。"
+  },
+  "6a64955016ea3c1c": {
+    "guid": "6a64955016ea3c1c",
+    "source_id": "deepmind-blog",
+    "source_name": "Google DeepMind",
+    "channel": "ai-engineering",
+    "title": "Bringing real-time security oversight to AI agents",
+    "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+    "original_text": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+    "published": 1797948166.0,
+    "ai_summary": "- **意义**：随着AI智能体自主性增强，实时安全监督成为部署风险管控的关键方向，DeepMind率先给出内置方案。\n- **做了什么**：发布内置安全监督智能体的早期评估，介绍其对AI智能体行为进行实时安全监督的思路与表现。\n- **用途**：适合需要安全部署智能体的开发者与安全团队参考，用于了解智能体实时监督的早期实践。"
+  },
   "0e27cc0d640f9b9d": {
     "guid": "0e27cc0d640f9b9d",
     "source_id": "hn-show",
@@ -2066,6 +2154,17 @@
     "original_text": "Comments",
     "published": 1797897766.0,
     "ai_summary": "- **意义**：将宝可梦玩法以网页模拟器形式呈现，为直观理解游戏机制提供开放可访问的载体。\n- **做了什么**：开发者在 GitHub Pages 上发布了宝可梦玩法模拟器网页，可在浏览器直接打开体验。\n- **用途**：适合宝可梦粉丝、游戏机制研究者及模拟与可视化爱好者试用参考。"
+  },
+  "aa37eb0dcd74744e": {
+    "guid": "aa37eb0dcd74744e",
+    "source_id": "tldr-ai",
+    "source_name": "TLDR AI",
+    "channel": "ai-engineering",
+    "title": "Opus 5.6 🚀, OpenAI Voyager 🔒, GPT-6.2 Cyber 🔐",
+    "link": "https://tldr.tech/ai/2026-12-22",
+    "original_text": "Opus 5.6 🚀, OpenAI Voyager 🔒, GPT-6.2 Cyber 🔐",
+    "published": 1797897600.0,
+    "ai_summary": "- **意义**：本期聚焦三大模型动向，分别指向新版本发布、涉密项目曝光与安全专用模型，值得关注。\n- **做了什么**：标题显示 Opus 5.6 已发布、OpenAI Voyager 为涉密项目、GPT-6.2 Cyber 面向网络安全场景。\n- **用途**：正文详情未提供，适合追踪前沿模型版本与 AI 安全方向的从业者点击原文链接核实。"
   },
   "45221af5577caafd": {
     "guid": "45221af5577caafd",

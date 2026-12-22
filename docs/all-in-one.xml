@@ -5,8 +5,26 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml</link>
     <description>精选 AI 一手信源与趋势仓库订阅源（Trendshift / GitHub Trending / HF Daily Papers / 模型与工程博客），每条保留原文并附 GLM-5.3-Flash 结构化中文导读。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 22 Dec 2026 12:23:05 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 15:22:13 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[HN Show] Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control</title>
+      <link>https://apollo.rokas.dev/</link>
+      <guid isPermaLink="false">bb51f37db9f3e3f1</guid>
+      <pubDate>Tue, 22 Dec 2026 14:07:34 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将航天历史氛围融入专注音乐，是兼具怀旧与生产力的创意音频产品。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：开发了可无限播放的专注音乐，混入阿波罗11号任务控制中心的语音。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合需要背景音助专注的工作者与航天迷，访问网站即可在线收听。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://apollo.rokas.dev/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Google DeepMind] Bringing real-time security oversight to AI agents</title>
+      <link>https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/</link>
+      <guid isPermaLink="false">6a64955016ea3c1c</guid>
+      <pubDate>Tue, 22 Dec 2026 14:02:46 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：随着AI智能体自主性增强，实时安全监督成为部署风险管控的关键方向，DeepMind率先给出内置方案。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：发布内置安全监督智能体的早期评估，介绍其对AI智能体行为进行实时安全监督的思路与表现。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合需要安全部署智能体的开发者与安全团队参考，用于了解智能体实时监督的早期实践。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Google DeepMind）· <a href='https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/'>查看原文 ↗</a></p><p style='margin:0'>An early assessment of Google DeepMind’s built-in security oversight agent.</p></div>]]></description>
+    </item>
     <item>
       <title>[GH Trending Weekly] danieldaeschle/rusty-teams (Rust · 2,750 stars this week)</title>
       <link>https://github.com/danieldaeschle/rusty-teams</link>
@@ -195,6 +213,24 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将宝可梦玩法以网页模拟器形式呈现，为直观理解游戏机制提供开放可访问的载体。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：开发者在 GitHub Pages 上发布了宝可梦玩法模拟器网页，可在浏览器直接打开体验。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合宝可梦粉丝、游戏机制研究者及模拟与可视化爱好者试用参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://eskibars.github.io/visualizations/retro/pokemon.html'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[OpenAI News] Opening an OpenAI Office in Canada</title>
+      <link>https://openai.com/index/opening-an-openai-office-in-canada</link>
+      <guid isPermaLink="false">6f45fe3ce6e1426d</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：OpenAI 在多伦多开设办公室，是其加速国际化扩张与本地人才布局的明确信号。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：在多伦多设立办公室并本地招聘；文中举例加拿大企业用 AI 管理库存、审阅财务文件。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合关注 OpenAI 扩张动向的从业者，及探索库存、财务文档 AI 落地的企业参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：OpenAI News）· <a href='https://openai.com/index/opening-an-openai-office-in-canada'>查看原文 ↗</a></p><p style='margin:0'>OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[TLDR AI] Opus 5.6 🚀, OpenAI Voyager 🔒, GPT-6.2 Cyber 🔐</title>
+      <link>https://tldr.tech/ai/2026-12-22</link>
+      <guid isPermaLink="false">aa37eb0dcd74744e</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：本期聚焦三大模型动向，分别指向新版本发布、涉密项目曝光与安全专用模型，值得关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：标题显示 Opus 5.6 已发布、OpenAI Voyager 为涉密项目、GPT-6.2 Cyber 面向网络安全场景。</p>
+<p style='margin:4px 0'><strong>用途</strong>：正文详情未提供，适合追踪前沿模型版本与 AI 安全方向的从业者点击原文链接核实。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：TLDR AI）· <a href='https://tldr.tech/ai/2026-12-22'>查看原文 ↗</a></p><p style='margin:0'>Opus 5.6 🚀, OpenAI Voyager 🔒, GPT-6.2 Cyber 🔐</p></div>]]></description>
     </item>
     <item>
       <title>[Simon Willison] Quoting Artificial Analysis</title>
@@ -748,6 +784,16 @@ One psychological account defines creativity as constrained problem solving, sha
 We present DragAV, a motion-control framework for joint audio-video generation. Existing motion conditions are aligned only with the video tokens, so in a joint model the audio is constrained only indirectly and its sound timing is often inconsistent with the specified motion. DragAV instead provides each modality with motion signals aligned with its own tokens. For the video, motion memory tokens compress the trajectory condition into a small set of tokens, and a trajectory-anchored correspondence loss aligns internal attention with the trajectories. For the audio, kinematics tokens encode the trajectories at the audio frame rate and are visible only to the audio. Since no public data pairs trajectories with motion-induced audio, we construct DragAV-500K, an open dataset of 500K clips wit</p></div>]]></description>
     </item>
     <item>
+      <title>[HF Daily Papers] Where Thought Meets the World: Anatomy of Embodied Agent Harnesses (↑0)</title>
+      <link>https://huggingface.co/papers/2612.33998</link>
+      <guid isPermaLink="false">8b4c866f485fdb1a</guid>
+      <pubDate>Sun, 20 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：首次为具身智能体的运行时系统建立统一架构视角，弥补机器人领域运行机制长期碎片化、缺乏统一框架的空白。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出“具身智能体框架”概念，系统剖析其与纯数字框架的差异：连续动力学、部分可观测、本体异构与不可逆风险。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合机器人系统开发者与具身智能研究者，用于设计和评估支撑基础模型可靠物理运行的运行时架构。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.33998'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.33998 · upvotes=0
+Foundation models, including language, vision-language, visuomotor, and world-action models, have substantially expanded the capabilities of robotic systems. However, translating conditional model predictions into reliable physical operation depends on the surrounding runtime system, which we refer to as the embodied agent harness. Unlike purely digital agent harnesses in discrete, largely reversible software environments, embodied harnesses mediate interaction with the physical world under continuous dynamics, partial observability, embodiment heterogeneity, and irreversible risks. Yet the runtime mechanisms that support embodied agents remain fragmented across robotic pipelines and implementation appendices, without a unified architectural perspective. This work establishes the embodied </p></div>]]></description>
+    </item>
+    <item>
       <title>[Trendshift Daily] Leonxlnx/cinetic</title>
       <link>https://github.com/Leonxlnx/cinetic</link>
       <guid isPermaLink="false">c9e96afb8c8d86f2</guid>
@@ -872,51 +918,6 @@ We present DragAV, a motion-control framework for joint audio-video generation. 
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：OpenAI 官方插件仓库单周获 3,634 星、登上 GitHub 周趋势，凸显 AI 插件生态的高热度。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：OpenAI 以 JavaScript 在 GitHub 公开其插件（Plugins）项目，代码与相关资料集中于该仓库。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合开发者浏览代码、跟进更新并参与贡献，构建 AI 插件生态者尤其值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Weekly）· <a href='https://github.com/openai/plugins'>查看原文 ↗</a></p><p style='margin:0'>JavaScript · 3,634 stars this week — OpenAI Plugins</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Weekly] twobirdsfly/Hentai-Park (TypeScript · 11,441 stars this week)</title>
-      <link>https://github.com/twobirdsfly/Hentai-Park</link>
-      <guid isPermaLink="false">1fdc9d30ab13054f</guid>
-      <pubDate>Sun, 20 Dec 2026 09:02:52 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将分散的成人内容源整合进单一客户端，本周获 1.1 万+ stars，反映聚合类工具的高需求。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：以 TypeScript 构建跨平台客户端，聚合图集、视频、音声、小说与游戏资源，支持搜索、排行榜、订阅追更与离线下载。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合成年用户统一访问多源内容并注重隐私保护；开发者可参考其多类型资源聚合与跨端架构。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Weekly）· <a href='https://github.com/twobirdsfly/Hentai-Park'>查看原文 ↗</a></p><p style='margin:0'>TypeScript · 11,441 stars this week — 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Weekly] BitterSecurity/Decepticon (Python · 9,188 stars this week)</title>
-      <link>https://github.com/BitterSecurity/Decepticon</link>
-      <guid isPermaLink="false">65731ccc7ce88a08</guid>
-      <pubDate>Sun, 20 Dec 2026 09:02:52 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：面向红队的自主黑客智能体冲上周趋势榜，反映安全攻防自动化成为热点方向。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：用 Python 构建面向红队的自主攻击智能体，本周获 9,188 stars。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用于授权红队演练等安全测试场景，安全从业者值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Weekly）· <a href='https://github.com/BitterSecurity/Decepticon'>查看原文 ↗</a></p><p style='margin:0'>Python · 9,188 stars this week — Autonomous Hacking Agent for Red Team</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Daily] NVIDIA/physicsnemo (Python · 304 stars today)</title>
-      <link>https://github.com/NVIDIA/physicsnemo</link>
-      <guid isPermaLink="false">f42f8761f143ae6b</guid>
-      <pubDate>Sun, 20 Dec 2026 09:02:51 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：NVIDIA 开源 PhysicsNeMo 框架，为物理 AI 模型开发提供统一方案，单日获 304 星，热度高。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提供端到端开源框架，覆盖物理 AI 模型的研究、实现、训练到部署全流程。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合科学计算与物理仿真 AI 研究者，基于 Python 快速构建、训练并部署前沿物理 AI 模型。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/NVIDIA/physicsnemo'>查看原文 ↗</a></p><p style='margin:0'>Python · 304 stars today — PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Daily] fastrepl/anarlog (Rust · 595 stars today)</title>
-      <link>https://github.com/fastrepl/anarlog</link>
-      <guid isPermaLink="false">39bd2c13c4100360</guid>
-      <pubDate>Sun, 20 Dec 2026 09:02:51 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：隐私优先的本地 AI 会议记事本，为 Granola 提供开源替代，解决会议数据上云的隐私顾虑。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：用 Rust/GPUI 构建开源记事本，免会议机器人监听，数据存本地 SQLite，支持 BYOK 自带密钥。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合需要私密会议记录的用户，及关注本地优先 AI 应用与 GPUI 框架的开发者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/fastrepl/anarlog'>查看原文 ↗</a></p><p style='margin:0'>Rust · 595 stars today — Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Daily] commaai/openpilot (Python · 382 stars today)</title>
-      <link>https://github.com/commaai/openpilot</link>
-      <guid isPermaLink="false">fea4e6fc7ac23b14</guid>
-      <pubDate>Sun, 20 Dec 2026 09:02:51 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将“机器人操作系统”理念落地于汽车，开源方案让 300+ 款车获得升级版驾驶辅助，今日 382 星。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：以 Python 为主的机器人操作系统项目，核心功能是为 300+ 支持车型升级驾驶辅助系统。</p>
-<p style='margin:4px 0'><strong>用途</strong>：关注自动驾驶与机器人系统开发的工程师，可将其部署至支持车型体验增强辅助驾驶。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/commaai/openpilot'>查看原文 ↗</a></p><p style='margin:0'>Python · 382 stars today — openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.</p></div>]]></description>
     </item>
   </channel>
 </rss>
