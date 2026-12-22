@@ -1,4 +1,37 @@
 {
+  "57efa9b29f4f214f": {
+    "guid": "57efa9b29f4f214f",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "ZhuLinsen/daily_stock_analysis",
+    "link": "https://github.com/ZhuLinsen/daily_stock_analysis",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1797931199.238446,
+    "ai_summary": "- **意义**：GitHub 上每日股票分析开源项目登上 Trendshift，反映开发者与投资者对股票研究工具的持续需求。\n- **做了什么**：项目围绕每日股票分析展开；原文未给出具体技术方案与功能细节，需查看仓库了解。\n- **用途**：适合关注每日行情研究的投资者与开发者，可访问 GitHub 仓库查看代码与使用方式。"
+  },
+  "88883dc999d13718": {
+    "guid": "88883dc999d13718",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "Moh4696/300-free-resource-websites",
+    "link": "https://github.com/Moh4696/300-free-resource-websites",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1797931199.238231,
+    "ai_summary": "- **意义**：一份汇总 300 个免费资源网站的清单仓库，为寻找免费工具与素材提供一站式入口。\n- **做了什么**：在 GitHub 上整理并收录 300 个免费资源网站的链接列表，便于集中浏览查阅。\n- **用途**：适合开发者、设计师等需要免费资源的用户，直接浏览清单跳转使用。"
+  },
+  "bfbbbe313a4af10f": {
+    "guid": "bfbbbe313a4af10f",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "21ar/open-ui",
+    "link": "https://github.com/21ar/open-ui",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1797931199.238128,
+    "ai_summary": "- **意义**：21ar 的 open-ui 项目登上 Trendshift Daily 趋势源，值得关注其热度来源。\n- **做了什么**：抓取正文缺失，仅剩样式片段；从仓库名推断为开源 UI 相关项目，具体方案待确认。\n- **用途**：适合对开源 UI 感兴趣的开发者直接访问仓库链接查看 README 获取详情。"
+  },
   "c87d1c91c69cc37b": {
     "guid": "c87d1c91c69cc37b",
     "source_id": "trendshift-home",
@@ -824,6 +857,61 @@
     "published": 1797811200.0,
     "ai_summary": "- **意义**：Anthropic 首次为前沿模型自我改进设“限速”，探索从机制上控制 AI 能力跃升节奏的安全治理路径。\n- **做了什么**：将一个新前沿模型隔离 14 天、暂不用于能力研究，并公开复盘这段“限速”试点的经验。\n- **用途**：适合 AI 实验室借鉴模型发布与自我改进约束策略，安全治理与政策研究者尤应关注。"
   },
+  "9a5f918e9781e63a": {
+    "guid": "9a5f918e9781e63a",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications? (↑3)",
+    "link": "https://huggingface.co/papers/2612.33947",
+    "original_text": "arXiv:2612.33947 · upvotes=3\nCoding agents have made substantial progress in bug fixing and feature development, yet their ability to independently build complete, real-world software remains insufficiently evaluated. Existing benchmarks either rely on predefined codebases and specifications, restrict black-box reconstruction to CLI tools, or evaluate isolated UI rendering rather than complete end-to-end workflows. To close this gap, we introduce ProgramBench Pro, a benchmark of 37 mature applications spanning 5 categories: full-stack web, browser front-end, desktop document, desktop media, and terminal TUI. Agents explore reference software through a black-box interface and build an independent implementation within eight hours, without access to source code, feature lists, or hidden tests. Evaluation is organized in",
+    "published": 1797793200.0,
+    "ai_summary": "- **意义**：编程代理在修 bug、加功能上已进步显著，但从零独立复现完整真实软件的能力此前缺乏系统评测。\n- **做了什么**：构建含 37 个成熟应用、覆盖全栈 Web/前端/桌面文档/桌面媒体/终端 TUI 五类的基准；代理仅凭黑盒交互，在 8 小时内无源码、无功能清单、无隐藏测试地独立复现实现。\n- **用途**：适合评测和对比编程代理端到端构建真实 GUI 应用的能力，关注 AI 编程代理研发与评测的研究者、工具开发者最值得参考。"
+  },
+  "59c6310458221686": {
+    "guid": "59c6310458221686",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Clicking the Past: When Screen History Misdirects Computer-Use Agents (↑1)",
+    "link": "https://huggingface.co/papers/2612.33907",
+    "original_text": "arXiv:2612.33907 · upvotes=1\nComputer-use agents (CUAs) are shifting from static screenshots to desktop video streams (e.g., OpenAI's Skydive). We uncover clicking the past: prepending screen history to the current frame pulls clicks toward where a moved target used to be. Discarding history hides targets with vanished cues, yet across 3B-397B open-weight models, clicking the past persists on settled screens and misdirects clicks in live web apps. On vanished cues, Qwen3-VL-8B names all 100 targets but hits only 2/100 current boxes. Attention masking traces this interference primarily to prefill, where earlier visual keys contaminate current-screen states before decoding. We propose Decoupled Grounding: the same frozen model reads history to identify the target, then grounds the click on the current frame alone. Acros",
+    "published": 1797793200.0,
+    "ai_summary": "- **意义**：揭示视频流驱动的计算机操作代理存在“点击过去”的系统性缺陷，为业界从静态截图转向视频流的趋势提供关键警示。\n- **做了什么**：在3B-397B开源模型上证实历史帧污染点击（Qwen3-VL-8B识别100目标仅命中2/100），溯源至prefill注意力污染，提出解耦定位：读历史识目标、仅据当前帧定点击。\n- **用途**：面向GUI/桌面自动化智能体开发者：可作评测基准诊断模型，其冻结模型解耦推理策略可免训练修复点击漂移。"
+  },
+  "3bfbec9fc233481a": {
+    "guid": "3bfbec9fc233481a",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Datum: A Simple yet Surprisingly Strong Baseline for Native Robot-Use Agents (↑2)",
+    "link": "https://huggingface.co/papers/2612.35146",
+    "original_text": "arXiv:2612.35146 · upvotes=2\nWe study how to post-train open-weight vision-language models as native robot-use agents (RUAs) that generate text commands directly from images, robot state, and instructions. PEAR trained a 27B vision-language model using online reinforcement learning (RL) in simulation and demonstrated zero-shot transfer to real robots. However, when we applied the same approach to Qwen3.5-4B on LIBERO, the model succeeded in only 4 of 1,952 attempts, too few for a single policy update. To address this cold-start problem, we introduce Datum, a simple approach to supervised fine-tuning (SFT) that requires neither human demonstrations nor a stronger teacher model. Datum uses simulator state to generate scripted demonstrations that provide supervision for both reasoning and actions. We augment these demons",
+    "published": 1797793200.0,
+    "ai_summary": "- **意义**：揭示小模型机器人智能体在线RL冷启动几乎失效（LIBERO上仅4/1952成功），并提供无需人工示范的强基线。\n- **做了什么**：提出Datum，利用仿真器状态自动生成脚本化示范做SFT，同时监督推理与动作，无需人工演示或更强教师模型。\n- **用途**：适合想在仿真环境（如LIBERO）后训练开源视觉语言模型为原生机器人使用智能体的研究者。"
+  },
+  "cf1b0915fadf6437": {
+    "guid": "cf1b0915fadf6437",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Keep Moving, Robot (↑8)",
+    "link": "https://huggingface.co/papers/2612.35234",
+    "original_text": "arXiv:2612.35234 · upvotes=8\nVision-language models (VLMs) have emerged as native robot-use agents (RUAs). Given camera views, robot states, and a language instruction, an RUA can directly generate one end-effector (EEF) command per inference. In a typical synchronous loop, the robot observes the effect of each motion and waits for the VLM to decode the next command, disrupting motion continuity. Even if the VLM responds instantly, conventional controllers may still require the robot to stop at intermediate targets, compromising motion smoothness. To keep the robot moving, we propose AsyncRUA, an asynchronous framework for native RUAs that improves both motion continuity and smoothness. With Speculative Forecasting, the VLM drafts the next command while the robot executes the current one. The robot can thus start exec",
+    "published": 1797793200.0,
+    "ai_summary": "- **意义**：VLM 机器人智能体受同步“走-停”循环制约，运动不连续；异步化是提升真实机器人操作流畅性的关键方向。\n- **做了什么**：提出 AsyncRUA 异步框架，利用 Speculative Forecasting 让 VLM 在机器人执行当前指令时并行起草下一条端执行器命令。\n- **用途**：面向基于 VLM 的机器人操作（RUA）研究者与开发者，适用于需连续平滑运动的机器人控制场景。"
+  },
+  "8df5f9d5a1a4edaf": {
+    "guid": "8df5f9d5a1a4edaf",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Weight-Space Programming Doesn't Replace Thinking, But It Can Decide When to Think: Steerable Activation Nudge Decoding (↑2)",
+    "link": "https://huggingface.co/papers/2612.35187",
+    "original_text": "arXiv:2612.35187 · upvotes=2\nHybrid reasoning models, which may either answer directly or reason first, have become widely adopted, allowing a single model to trade inference cost for accuracy on demand. For such models, reasoning often significantly improves accuracy, yet may cost thousands of additional generated tokens per query. Recently, weight-space programming (WSP) has been shown to correct reasoning failures of hybrid models by directly editing their weights, without any training. However, whether WSP may transfer the accuracy of reasoning to a model's non-thinking mode remains unexplored. To fill this gap, we evaluate 42 WSP configurations, spanning steering vectors and weight edits, and show that none closes the gap between the two modes; for Qwen3-1.7B on GSM8K, the best raises non-thinking accuracy by jus",
+    "published": 1797793200.0,
+    "ai_summary": "- **意义**：首次系统检验权重空间编程能否把混合推理模型的思考精度迁移到非思考模式——结论是不能，关键在于控制“何时思考”。\n- **做了什么**：评估42种WSP配置（转向向量与权重编辑），均无法弥合两模式差距，Qwen3-1.7B在GSM8K上最佳提升仍有限；提出激活微推解码。\n- **用途**：适合研究高效推理与无训练权重编辑的团队，用于在推理成本与精度间权衡、决定何时触发思考。"
+  },
   "f7f1ed4a0f455fac": {
     "guid": "f7f1ed4a0f455fac",
     "source_id": "hf-daily-papers",
@@ -846,6 +934,17 @@
     "published": 1797706800.0,
     "ai_summary": "- **意义**：突破潜在视频生成清晰度受自编码器重建上限的瓶颈，无需从零训练昂贵的像素空间模型。\n- **做了什么**：将预训练潜在视频扩散 Transformer 的自编码器与 patch 嵌入替换为 Pixel Perceiver，输出内容与运动 token，保留语义及时序知识。\n- **用途**：适合追求更清晰视频输出的团队，低成本复用现有潜在模型权重升级为像素空间生成器。"
   },
+  "c1b6b235248ad5b5": {
+    "guid": "c1b6b235248ad5b5",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "DNPMorph: Direct Noise-Path Optimization for Smooth and Consistent Diffusion Morphing (↑2)",
+    "link": "https://huggingface.co/papers/2612.33102",
+    "original_text": "arXiv:2612.33102 · upvotes=2\nText-to-image diffusion models possess vast knowledge of our visual world, however unlocking this prior for the task of image morphing remains a significant challenge. Here, we introduce DNPMorph, a diffusion-based morphing method that utilizes a pretrained diffusion model and, unlike existing methods, directly optimizes the noise latents of a morph path so as to minimize smoothness objectives on the corresponding diffusion-generated frames. To make path-level optimization practical, we use a type of zero-order optimization strategy which does not require differentiating through the diffusion sampling process, essentially treating it as a black box. The path is initialized by spherical linear interpolation between the initial noises corresponding to the user-provided endpoint images, and i",
+    "published": 1797706800.0,
+    "ai_summary": "- **意义**：将预训练扩散模型的视觉先验解锁用于图像变形任务，仅调噪声不改模型即可获得平滑一致的过渡。\n- **做了什么**：直接优化变形路径的噪声潜变量以最小化帧间平滑度目标，采用零阶优化把扩散采样当黑盒，免求导，路径由端点噪声球面插值初始化。\n- **用途**：适合需要图像渐变/变形效果的创意工作流，也值得关注黑盒优化扩散模型的研究者。"
+  },
   "87167d4c0e41c472": {
     "guid": "87167d4c0e41c472",
     "source_id": "hf-daily-papers",
@@ -867,6 +966,17 @@
     "original_text": "arXiv:2612.32252 · upvotes=7\nIn November 2026, Levent Alpöge released a proof of the Riemann hypothesis developed with Claude, ending a 167-year search. The accompanying library spans more than 17 million lines of Lean. Replaying a proof in this library up to a chosen step recovers both the goal and the facts available to prove it. We use this context to turn intermediate theorems and unfinished proofs into training problems. Four teacher models propose solutions, which we verify in Lean against the original statement. The resulting dataset, Riemann-8K, pairs reasoning with verified formal answers in 8,058 demonstrations drawn from 4,139 theorems. We fine-tune three open-weight models and evaluate them on four public benchmarks. In all twelve comparisons, one attempt after training succeeds more often than four attemp",
     "published": 1797620400.0,
     "ai_summary": "- **意义**：从Claude辅助的黎曼猜想证明（1700万+行Lean库）中挖掘经形式化验证的高质量训练数据，兼具历史价值与方法论创新。\n- **做了什么**：重放证明恢复中间步骤的目标与可用事实，将未完成证明转为题目；4个教师模型作答并经Lean验证，得8058条演示、覆盖4139定理的Riemann-8K。\n- **用途**：微调3个开源模型后，在4个公开基准的全部12组对比中，训练后单次尝试成功率超过训练前4次；适合形式化数学与验证推理研究者关注。"
+  },
+  "18c3caefdbcf61a7": {
+    "guid": "18c3caefdbcf61a7",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Reframing GUI Grounding as Intent-Level Object Detection (↑2)",
+    "link": "https://huggingface.co/papers/2612.32063",
+    "original_text": "arXiv:2612.32063 · upvotes=2\nCurrently, Vision-Language Model (VLM)-based GUI agents formulate grounding as coordinate prediction, forcing the model to learn a mapping from spatial locations to discrete coordinate tokens without explicit spatial supervision. To address this limitation, we revisit GUI grounding from a spatial detection perspective and find that existing object detectors propose GUI-element-like regions but rarely rank the intended one first, i.e., they lack high-level intent understanding. We therefore propose IntentLoc, an intent-level object detection model that uses high-level semantic queries to equip a detector with intent understanding ability and introduces Crosshair Attention to progressively locate small GUI targets. Under the same backbone and training data, IntentLoc-GUI outperforms pure coo",
+    "published": 1797620400.0,
+    "ai_summary": "- **意义**：将 GUI 定位从坐标预测重构为意图级目标检测，弥补 VLM 坐标预测缺乏显式空间监督的不足。\n- **做了什么**：提出 IntentLoc，以高层语义查询赋予检测器意图理解能力，并用 Crosshair Attention 逐步定位小型 GUI 元素。\n- **用途**：适用于 GUI 自动化智能体的元素定位；同等骨干与训练数据下优于纯坐标方法，适合研究者关注。"
   },
   "a899645a1a4176d6": {
     "guid": "a899645a1a4176d6",
@@ -1547,7 +1657,8 @@
     "title": "Sys0.5: Decoupling Action Generation from Physical Execution for Dexterous Manipulation (↑1)",
     "link": "https://huggingface.co/papers/2612.19876",
     "original_text": "arXiv:2612.19876 · upvotes=1\nRemote robot APIs can bring general-purpose foundation models to robots with modest onboard compute, but their responses are long and variable, with a median response time of 845 ms in one measured configuration. This timing mismatch is especially consequential in contact-rich dexterous manipulation, where fingertip support and friction can shift within tens of milliseconds, potentially causing an object to slip before the next action chunk arrives. We hypothesize that learning physical execution separately from action generation can improve control, reduce reliance on frequent upstream inference, and preserve the benefits of stronger guidance. To bridge this execution gap between black-box action generation (System 1) and low-level motor control (System 0), we introduce Sys0.5, a 319k-par",
-    "published": 1797015600.0
+    "published": 1797015600.0,
+    "ai_summary": "- **意义**：直指远程大模型驱动机器人的实时执行断层——约845ms的响应延迟难以满足接触密集型灵巧操作需求。\n- **做了什么**：提出Sys0.5（319k参数），解耦动作生成（System 1）与底层控制（System 0），独立学习物理执行，减少对上游推理的依赖。\n- **用途**：适用于机载算力有限的机器人调用远程基础模型API的场景，灵巧操作与机器人控制研究者值得关注。"
   },
   "443cd2595811eeb1": {
     "guid": "443cd2595811eeb1",
@@ -1648,6 +1759,17 @@
     "published": 1795978800.0,
     "ai_summary": "- **意义**：首次系统评估全模态模型能否联合利用跨模态证据并区分干扰，填补该能力评估空白。\n- **做了什么**：构建 OEABench 基准，含 5,154 道题、十个任务，基于最小充分证据集以受控音视频组合生成跨模态关联问答，并标注选项来源以区分错误类型。\n- **用途**：供多模态研究者定向诊断全模态模型在证据组合理解上的短板，指导模型改进。"
   },
+  "597c0656cfbf706f": {
+    "guid": "597c0656cfbf706f",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "GameCrafter: An Agentic Framework for Multi-Gameplay Game World Generation (↑0)",
+    "link": "https://huggingface.co/papers/2612.31544",
+    "original_text": "arXiv:2612.31544 · upvotes=0\nRecent advances in generative models and agentic workflows make it increasingly feasible to automate game creation. Existing systems, however, mostly produce isolated assets, scenes, or games built around a single gameplay pattern, and a scene that looks right is often not playable. We present GameCrafter, an agentic framework that turns a prompt into an editable Unreal Engine world in which exploration and boss combat run in one shared runtime and can be viewed from first-person, third-person, and 2.5D cameras. GameCrafter coordinates specialist agents and tools (Tripo, Blender, and Unreal Engine) through a shared specification and an artifact dependency graph, builds environments and characters together with the executable structure they need, such as route plans, whitebox proxies, rigs,",
+    "published": 1795374000.0,
+    "ai_summary": "- **意义**：推动AI游戏创作从孤立素材转向可玩整体世界，解决“看着对却玩不了”的可玩性难题。\n- **做了什么**：以共享规范和依赖图协调Agent与Tripo/Blender/UE，把提示词转为可编辑UE世界，探索与Boss战同运行时、支持三种视角。\n- **用途**：为游戏快速原型生成可玩世界，适合游戏开发者、AIGC与多智能体工作流研究者。"
+  },
   "3f664f85ef63f80e": {
     "guid": "3f664f85ef63f80e",
     "source_id": "hf-daily-papers",
@@ -1702,6 +1824,17 @@
     "original_text": "PAPER DISCORD Introduction Reinforcement Learning (RL) has emerged as a pivotal paradigm for scaling language models and enhancing their deep reasoning and problem-solving capabilities. To scale RL, the foremost prerequisite is maintaining stable and robust training dynamics. However, we observe that existing RL algorithms (such as GRPO) exhibit severe instability issues during long training and lead to irreversible model collapse, hindering further performance improvements with increased compute. To enable successful RL scaling, we propose the Group Sequence Policy Optimization (GSPO) algorithm.",
     "published": 1753599600.0,
     "ai_summary": "- **意义**：强化学习是提升大模型推理能力与规模化的关键路径，但 GRPO 等现有算法长训练易崩溃，稳定性成为 RL 扩展的核心瓶颈。\n- **做了什么**：Qwen 团队提出组序列策略优化算法 GSPO，解决 GRPO 等算法在长训练中的不稳定及不可逆模型坍塌问题。\n- **用途**：适用于对 LLM 进行大规模 RL 训练的场景，可支撑算力增加下的持续性能提升，值得 RL 训练实践者关注。"
+  },
+  "89a6a9d331e52e67": {
+    "guid": "89a6a9d331e52e67",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Hyvector – a modern SVG editor, released at the worst possible time",
+    "link": "https://news.ycombinator.com/item?id=51003559",
+    "original_text": "Comments",
+    "published": 1797929077.0,
+    "ai_summary": "- **意义**：一款定位现代化的 SVG 编辑器公开发布，作者自称赶上最糟上线时机，仍值得设计工具领域关注。\n- **做了什么**：作者发布 Hyvector，一个全新的现代 SVG 矢量图形编辑器。\n- **用途**：需要绘制或编辑 SVG 图形的设计师、前端开发者可试用并反馈。"
   },
   "97aedc2cb86026d2": {
     "guid": "97aedc2cb86026d2",

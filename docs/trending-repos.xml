@@ -5,8 +5,35 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml</link>
     <description>Trendshift 实时趋势/Signal + GitHub Trending + 近 30 天新热 AI 仓库 + HelloGitHub</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 22 Dec 2026 06:20:48 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 09:22:15 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Trendshift Daily] ZhuLinsen/daily_stock_analysis</title>
+      <link>https://github.com/ZhuLinsen/daily_stock_analysis</link>
+      <guid isPermaLink="false">57efa9b29f4f214f</guid>
+      <pubDate>Tue, 22 Dec 2026 09:19:59 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：GitHub 上每日股票分析开源项目登上 Trendshift，反映开发者与投资者对股票研究工具的持续需求。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：项目围绕每日股票分析展开；原文未给出具体技术方案与功能细节，需查看仓库了解。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合关注每日行情研究的投资者与开发者，可访问 GitHub 仓库查看代码与使用方式。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/ZhuLinsen/daily_stock_analysis'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] Moh4696/300-free-resource-websites</title>
+      <link>https://github.com/Moh4696/300-free-resource-websites</link>
+      <guid isPermaLink="false">88883dc999d13718</guid>
+      <pubDate>Tue, 22 Dec 2026 09:19:59 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：一份汇总 300 个免费资源网站的清单仓库，为寻找免费工具与素材提供一站式入口。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：在 GitHub 上整理并收录 300 个免费资源网站的链接列表，便于集中浏览查阅。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合开发者、设计师等需要免费资源的用户，直接浏览清单跳转使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/Moh4696/300-free-resource-websites'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] 21ar/open-ui</title>
+      <link>https://github.com/21ar/open-ui</link>
+      <guid isPermaLink="false">bfbbbe313a4af10f</guid>
+      <pubDate>Tue, 22 Dec 2026 09:19:59 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：21ar 的 open-ui 项目登上 Trendshift Daily 趋势源，值得关注其热度来源。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：抓取正文缺失，仅剩样式片段；从仓库名推断为开源 UI 相关项目，具体方案待确认。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合对开源 UI 感兴趣的开发者直接访问仓库链接查看 README 获取详情。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/21ar/open-ui'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
     <item>
       <title>[Trendshift Daily] iffiX/neutrino</title>
       <link>https://github.com/iffiX/neutrino</link>
@@ -546,36 +573,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：发布约一个月即获3.3万星，以1.2 MB纯Rust体量为AI代理提供独立于headless Blender的开源3D建模引擎。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：纯Rust实现B-rep建模核心，提供CLI与MCP server两种接口，无需Blender即可运行。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合在AI代理/LLM工作流中集成程序化3D建模的开发者，经MCP协议或命令行调用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH New AI Repos (30d)）· <a href='https://github.com/wrong-nebula/sculta'>查看原文 ↗</a></p><p style='margin:0'>★33448 · Rust · created 2026-12-02 — A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HelloGitHub] baidu-baige/LoongSage (Python)</title>
-      <link>https://github.com/baidu-baige/LoongSage</link>
-      <guid isPermaLink="false">9a26b14dab9aa504</guid>
-      <pubDate>Fri, 27 Nov 2026 20:24:11 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为大模型强化学习提供工业级方案，降低前沿模型 Agentic RL 训练门槛。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：开源轻量易用的 Agentic RL 框架，含经数千卡时验证的开箱即用配方，持续适配 DeepSeek V4.1(QAT)、ERN 等新模型。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合需训练或微调前沿大模型的工程团队，可直接采用其验证配方上手。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HelloGitHub）· <a href='https://github.com/baidu-baige/LoongSage'>查看原文 ↗</a></p><p style='margin:0'>轻量易用的大模型强化学习框架
-这是一款面向前沿大模型的工业级高效 Agentic RL 框架，提供经过数千卡时验证的开箱即用配方，持续覆盖最新的 DeepSeek V4.1(QAT)、ERN</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HelloGitHub] setube/github-chinese (TypeScript)</title>
-      <link>https://github.com/setube/github-chinese</link>
-      <guid isPermaLink="false">38470cad7d292fee</guid>
-      <pubDate>Fri, 27 Nov 2026 08:11:37 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：降低中文用户使用 GitHub 的语言门槛，兼顾功能增强，提升浏览与操作效率。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：开发浏览器插件，实现 GitHub 界面随页面切换实时汉化，并集成下载加速、搜索结果过滤、图片预览、文件夹打包下载。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合中文开发者日常浏览 GitHub 时安装使用，支持 Chrome、Edge 等浏览器。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HelloGitHub）· <a href='https://github.com/setube/github-chinese'>查看原文 ↗</a></p><p style='margin:0'>GitHub 界面汉化与增强插件
-这是一款将 GitHub 界面翻译成中文的浏览器插件，可跟随页面切换实时翻译，支持下载加速、搜索结果过滤、图片预览和文件夹打包下载，适用于 Chrome、Edg</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HelloGitHub] t8y2/motty (Go)</title>
-      <link>https://github.com/t8y2/motty</link>
-      <guid isPermaLink="false">775905d2c1c65c80</guid>
-      <pubDate>Fri, 27 Nov 2026 08:11:37 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：在 SSH 客户端中融入 AI 助手，且摆脱 Electron 臃肿架构，为远程运维提供轻量化新选择。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：用 Go 编写桌面客户端，将终端、SFTP、端口转发、远程桌面与 AI 助手整合进单窗口。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合运维和开发者集中管理远程服务器；关注轻量 SSH 工具与 AI 辅助操作的用户可试用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HelloGitHub）· <a href='https://github.com/t8y2/motty'>查看原文 ↗</a></p><p style='margin:0'>集成 AI 助手的远程连接工具
-这是一款用 Go 编写的桌面 SSH 客户端，不依赖 Electron 和内嵌浏览器。它把终端、SFTP 文件面板、端口转发、远程桌面和 AI 助手放在同一个窗</p></div>]]></description>
     </item>
   </channel>
 </rss>

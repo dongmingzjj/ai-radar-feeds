@@ -5,8 +5,17 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml</link>
     <description>Simon Willison / Lil'Log / Anthropic Eng / DeepMind / Google Research / BAIR / TLDR AI / Ollama / HN / r/LocalLLaMA</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 22 Dec 2026 06:20:48 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 09:22:15 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[HN Show] Show HN: Hyvector – a modern SVG editor, released at the worst possible time</title>
+      <link>https://news.ycombinator.com/item?id=51003559</link>
+      <guid isPermaLink="false">89a6a9d331e52e67</guid>
+      <pubDate>Tue, 22 Dec 2026 08:44:37 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：一款定位现代化的 SVG 编辑器公开发布，作者自称赶上最糟上线时机，仍值得设计工具领域关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：作者发布 Hyvector，一个全新的现代 SVG 矢量图形编辑器。</p>
+<p style='margin:4px 0'><strong>用途</strong>：需要绘制或编辑 SVG 图形的设计师、前端开发者可试用并反馈。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://news.ycombinator.com/item?id=51003559'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[HN Show] Show HN: Spindle – A turntable wallpaper for macOS, written in Rust</title>
       <link>https://github.com/svviitzerland/spindle</link>
@@ -537,15 +546,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Cloudflare 的 27B 多模态决策模型 Clef 进入 Ollama 生态，决策类大模型获取门槛进一步降低。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：Clef 现已上架 Ollama，用户可通过本地部署或 Ollama 云端两种方式直接运行该模型。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合需要在本地或云端运行多模态决策任务的开发者与企业，经 Ollama 即可调用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Ollama Blog）· <a href='https://ollama.com/blog/clef'>查看原文 ↗</a></p><p style='margin:0'>Clef, a 27B multimodal decision model from Cloudflare, is now available on Ollama. Run it locally or on Ollama&#x27;s cloud.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Lil'Log] Harness Engineering for Self-Improvement</title>
-      <link>https://lilianweng.github.io/posts/2026-07-04-harness/</link>
-      <guid isPermaLink="false">5c6e5dc309201617</guid>
-      <pubDate>Sat, 04 Jul 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：梳理递归自我改进（RSI）的理论源头与现代形态，是理解前沿实验室研发加速的关键框架。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：追溯I.J. Good与Yudkowsky的RSI概念，定义其现代实现——改写权重或改进训练与部署管线以产出更强后继模型。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合AI研究者与安全从业者，关注自我改进反馈循环如何驱动Anthropic、OpenAI等实验室研究提速。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Lil&#x27;Log）· <a href='https://lilianweng.github.io/posts/2026-07-04-harness/'>查看原文 ↗</a></p><p style='margin:0'>The concept of recursive self-improvement (RSI) dates back to I. J. Good (1965) , where he defined an “ultraintelligent machine” as a system that can surpass humans in all intellectual activities and design better machines to improve itself. Yudkowsky (2008) used the phrase “recursive self-improvement” for a specific feedback loop: an AI uses its current intelligence to improve the cognitive machinery that produces its intelligence. This feedback loop in modern AI may indicate the model rewriting its own weights directly, or more broadly the model improves the training pipeline and the deployment system , which in turn enables a better successor model with improved performance across economically valuable tasks. The speed of research development in AI has been shown to drastically accelerated in frontier labs ( Anthropic ; OpenAI ).</p></div>]]></description>
     </item>
   </channel>
 </rss>
