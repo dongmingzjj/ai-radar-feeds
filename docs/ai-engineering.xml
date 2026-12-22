@@ -5,8 +5,35 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml</link>
     <description>Simon Willison / Lil'Log / Anthropic Eng / DeepMind / Google Research / BAIR / TLDR AI / Ollama / HN / r/LocalLLaMA</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 22 Dec 2026 15:22:13 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 18:22:59 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[HN Show] Show HN: Paraph – Self-hosted Google Docs-style collaboration for Markdown</title>
+      <link>https://github.com/mr-karan/paraph</link>
+      <guid isPermaLink="false">32e3783a2192e04e</guid>
+      <pubDate>Tue, 22 Dec 2026 17:33:23 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为 Markdown 协作编辑提供开源自托管方案，摆脱对 Google Docs 等云服务的依赖。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：作者 mr-karan 开发了 Paraph，实现类似 Google Docs 的 Markdown 在线协作体验。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合需要协作编辑 Markdown 且重视数据自托管的团队和个人，可从 GitHub 获取部署。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/mr-karan/paraph'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Google Research] Embedding-free topic discovery in Google Shopping</title>
+      <link>https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/</link>
+      <guid isPermaLink="false">ae981f1eb6fe9db6</guid>
+      <pubDate>Tue, 22 Dec 2026 15:57:40 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Google Shopping 探索“无嵌入向量”的主题发现，为商品语料理解提供了不依赖 embedding 的替代路径。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：Google Research 在 Google Shopping 场景中提出一种不使用嵌入的主题发现方法，归入其机器智能研究。</p>
+<p style='margin:4px 0'><strong>用途</strong>：从事电商搜索、推荐与商品目录主题挖掘的团队，可参考这种免嵌入的建模思路。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Google Research）· <a href='https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/'>查看原文 ↗</a></p><p style='margin:0'>Machine Intelligence</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Native macOS Immich App</title>
+      <link>https://semblense.ricobeck.de</link>
+      <guid isPermaLink="false">b4e4854b3d941c7d</guid>
+      <pubDate>Tue, 22 Dec 2026 15:53:08 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Immich 作为热门自托管照片服务此前缺桌面客户端，原生 macOS 应用填补了这一空白。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：开发者发布了 Semblense，一款以原生方式连接自托管 Immich 服务器的 macOS 应用。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合在 Mac 上访问自建 Immich 相册的用户；自托管照片库玩家最值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://semblense.ricobeck.de'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[HN Show] Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control</title>
       <link>https://apollo.rokas.dev/</link>
@@ -519,33 +546,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：首次给出神经元级标度律，揭示跨模型通用神经元随规模的增长规律，为理解单语义化与叠加提供新视角。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：在语言与视觉模型中识别Rosetta神经元，发现其数量呈次线性幂律、选择性随规模增强，并建立关联叠加的解析模型。</p>
 <p style='margin:4px 0'><strong>用途</strong>：面向可解释性研究，适合追踪模型规模扩大时通用特征分布与多义/单语义演化的研究者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：BAIR Blog）· <a href='https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/'>查看原文 ↗</a></p><p style='margin:0'>Figure 1. A neuron-level scaling law. We study how neuron populations scale using Rosetta Neurons ( Dravid*, Gandelsman* et al., 2023 ): “universal” MLP neurons that recur across different models. We identify these neurons separately within language and vision models, and observe that their population follows a sublinear power law in model size (total number of MLP neurons). This means they grow in absolute count but occupy a shrinking fraction of the total neuron population. We further observe a Neuron Polarization Effect : Rosetta Neurons become more selective with scale, consistent with increasing monosemanticity, separating from a growing non-Rosetta population that remains polysemantic. We develop an analytical model tying these trends to superposition. Each cloud represents the neurons in one model. Blue dots are Rosetta Neurons, each connected to its match in the other model. Hove</p></div>]]></description>
-    </item>
-    <item>
-      <title>[BAIR Blog] Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators</title>
-      <link>https://bair.berkeley.edu/blog/2026/12/13/fdfo/</link>
-      <guid isPermaLink="false">bd6a60f156159c55</guid>
-      <pubDate>Sun, 13 Dec 2026 09:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为扩散图像生成器提供简单、有依据的 RL 后训练新方法，无需 CFG 即可对齐人类偏好。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出 FDFO 在线 RL 算法，采样成对轨迹，将流速度拉向更优图像方向，降低更新方差。</p>
-<p style='margin:4px 0'><strong>用途</strong>：实验显示其收敛更快、奖励更高、伪影更少，适合流式/扩散生成模型的偏好后训练。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：BAIR Blog）· <a href='https://bair.berkeley.edu/blog/2026/12/13/fdfo/'>查看原文 ↗</a></p><p style='margin:0'>Epoch 0 Epoch 50 Results from before and after our human preference RL post-training. No CFG is used in either image. We set out to find a simple, grounded RL post-training method for diffusion image generators. We made a few observations about the structure of diffusion flows that lead to Finite Difference Flow Optimization (FDFO), a new online RL algorithm that reduces variance in the model updates by sampling paired trajectories and pulling the flow velocity in the direction of the more favorable image. In our experiments, FDFO converges faster, reaches higher rewards, and produces fewer artifacts than current solutions. Diffusion models fit the distribution of their training data conservatively. This means they assign non-zero likelihood to images that are near the data manifold but not on it, resulting in a distribution that envelops the natural image manifold but produces many low-</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Anthropic Engineering] Migrating our Messages API to Rust</title>
-      <link>https://www.anthropic.com/research/migrating-api-to-rust</link>
-      <guid isPermaLink="false">c66a636173eb6ec1</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Anthropic 将核心 Messages API 从 Python 迁移到 Rust，展示了 AI 公司在生产 API 层的语言选型实践。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：将 Messages API 服务端实现从 Python 重写为 Rust，并分享迁移过程经验。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合评估 Python 服务性能瓶颈、权衡 Rust 重写成本与收益的后端工程团队参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Anthropic Engineering）· <a href='https://www.anthropic.com/research/migrating-api-to-rust'>查看原文 ↗</a></p><p style='margin:0'>How we migrated our Messages API from Python to Rust.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Ollama Blog] Making open models work for long-horizon agentic workloads</title>
-      <link>https://ollama.com/blog/open-models-long-horizon-agents</link>
-      <guid isPermaLink="false">479668e9fc29da95</guid>
-      <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：前缀缓存让开源模型在长对话代理任务中保持快速，是提升长程代理工作负载效率的关键。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：Ollama 阐述缓存复用机制：提示词、工具调用与推理路由共同决定模型能复用多少计算工作。</p>
-<p style='margin:4px 0'><strong>用途</strong>：面向构建编程代理的开发者，指导如何优化长会话下代理的响应速度。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Ollama Blog）· <a href='https://ollama.com/blog/open-models-long-horizon-agents'>查看原文 ↗</a></p><p style='margin:0'>Prefix caching helps coding agents stay fast as conversations grow. Prompts, tool calls, and inference routing determine how much work the model can reuse.</p></div>]]></description>
     </item>
   </channel>
 </rss>

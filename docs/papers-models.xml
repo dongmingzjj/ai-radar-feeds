@@ -5,7 +5,7 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml</link>
     <description>Hugging Face Daily Papers + HF Blog + OpenAI / Anthropic / Qwen / DeepSeek / Google AI / xAI 官方动态</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 22 Dec 2026 15:22:13 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 18:22:59 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>[OpenAI News] Opening an OpenAI Office in Canada</title>
@@ -243,6 +243,26 @@ We present DragAV, a motion-control framework for joint audio-video generation. 
 <p style='margin:4px 0'><strong>做了什么</strong>：提出“具身智能体框架”概念，系统剖析其与纯数字框架的差异：连续动力学、部分可观测、本体异构与不可逆风险。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合机器人系统开发者与具身智能研究者，用于设计和评估支撑基础模型可靠物理运行的运行时架构。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.33998'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.33998 · upvotes=0
 Foundation models, including language, vision-language, visuomotor, and world-action models, have substantially expanded the capabilities of robotic systems. However, translating conditional model predictions into reliable physical operation depends on the surrounding runtime system, which we refer to as the embodied agent harness. Unlike purely digital agent harnesses in discrete, largely reversible software environments, embodied harnesses mediate interaction with the physical world under continuous dynamics, partial observability, embodiment heterogeneity, and irreversible risks. Yet the runtime mechanisms that support embodied agents remain fragmented across robotic pipelines and implementation appendices, without a unified architectural perspective. This work establishes the embodied </p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] OmegaLoop: Towards Scalable Deep Looping in Language Models (↑0)</title>
+      <link>https://huggingface.co/papers/2612.35519</link>
+      <guid isPermaLink="false">f2de2f99c6207779</guid>
+      <pubDate>Sun, 20 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：针对循环深度收益递减、延迟线性增长的问题，探索让循环成为LLM可靠高效的扩展维度。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出OmegaLoop统一训练方案，利用并复用跨循环中间状态，使每次额外循环稳定提升准确率且控制延迟。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合关注参数高效扩展、循环Transformer训练的研究者，用于不增参数加深LLM有效深度。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.35519'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.35519 · upvotes=0
+Looped Transformers increase the effective depth of large language models (LLMs) without adding parameters. Although prior work has shown promising results, loop depth (i.e., the number of iterations) has not yet proven to be a reliable and efficient scaling axis for LLMs. Controlled studies show that gains from additional loops diminish rapidly, whereas decoding latency grows roughly linearly with loop depth. For looping to scale efficiently, each additional loop should reliably improve accuracy without incurring excessive latency. To address these challenges, we introduce OmegaLoop, a unified recipe for training looped LLMs. OmegaLoop is built on the insight that intermediate states across loops can not only lay the foundation for progressively accurate predictions, but also be reused to</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Intellect-4 (↑17)</title>
+      <link>https://huggingface.co/papers/2612.35428</link>
+      <guid isPermaLink="false">8bb3e8935f71409e</guid>
+      <pubDate>Sun, 20 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：开源284B MoE模型及全套训练栈，证明开放权重模型也能胜任长时程智能体任务。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：基于DeepSeek-V4-Flash-Base后训练，456块B200上9.5天完成1130步异步RL，开源权重与prime-rl、verifiers、prime-agent。</p>
+<p style='margin:4px 0'><strong>用途</strong>：原生递归语言模型，可持久内核写Python、代码调工具、压缩上下文、委派子任务，适合智能体研究与开发。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.35428'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.35428 · upvotes=17
+How well open-weight models handle long-running agentic work depends on co-designing post-training data, environments, agent harnesses, and reinforcement learning (RL) infrastructure. We present INTELLECT-4, a 284B-parameter Mixture-of-Experts model post-trained from DeepSeek-V4-Flash-Base on a single unified stack spanning data generation, supervised fine-tuning, asynchronous RL (1,130 steps, 9.5 days on 456 B200 GPUs), and evaluation. We open-source the model weights on Hugging Face alongside the core stack: prime-rl, verifiers, and prime-agent. We train INTELLECT-4 in prime-agent, so it operates natively as a recursive language model (RLM): writing Python in a persistent kernel, calling tools from code, compacting context beyond the context window, and delegating subtasks to sub-agents.</p></div>]]></description>
     </item>
     <item>
       <title>[HF Daily Papers] From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses (↑1)</title>
@@ -564,26 +584,6 @@ Online reinforcement learning (RL) has driven progress in large language model (
 <p style='margin:4px 0'><strong>做了什么</strong>：组合现成VLM与VLN模型，提出进化联想记忆（EAM）：按语义区域关联不同轨迹片段、推断未走完路线并随任务演进；VLM监督、VLN执行局部目标。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适用于需跨环境泛化的机器人导航研究与部署，最值得具身智能与VLN方向研究者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.30218'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.30218 · upvotes=0
 General embodied navigation requires a robot to understand requests in any form and reach the right place in any environment. We present Etak, which combines an off-the-shelf vision-language model (VLM) and an off-the-shelf VLN model. At its core is Evolving Associative Memory (EAM), built on the insight that environment knowledge should stay close to raw experience and evolve with every task. EAM keeps the robot&#x27;s trajectories, raw frames, and task outcomes. It associates fragments from different trajectories by semantic region to infer routes the robot has never traveled in full, and each new task confirms or corrects these associations. An agentic navigation harness lets the VLM supervise the whole task while the VLN model executes local goals, and multi-level verification catches and c</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] StateFlow: Modeling Out-of-Sight State Evolution of Video World Model (↑2)</title>
-      <link>https://huggingface.co/papers/2612.31529</link>
-      <guid isPermaLink="false">20697012bb2fb750</guid>
-      <pubDate>Thu, 17 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：现有世界模型多关注静态场景，该工作首次系统研究“视野外状态演化”，即离开视野的事物回来时状态如何变化。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出 StateFlow，用按相机位姿和时间索引的时空感知记忆选取历史帧提供时空覆盖，并设计两阶段训练课程。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合视频世界模型、长时一致性生成研究方向，关注视野外状态预测与静态属性一致性的研究者值得留意。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.31529'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.31529 · upvotes=2
-Current world models can predict future videos conditioned on control signals and historical observations, but mostly focus on static scenes and fail to model how the world evolves out of sight. We study Out-of-Sight State Evolution, predicting how previously observed states have progressed when they return to view, requiring plausible state evolution and consistent static attributes. To address this, we propose StateFlow. First, Space-Time Aware Memory organizes historical frames in a spatio-temporal space indexed by camera pose and time. When generating each chunk, we select frames to maximize spatio-temporal coverage, providing spatial context and temporal evidence for consistent, plausible state prediction. Second, we introduce a two-stage training curriculum: video-splicing pretrainin</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges (↑5)</title>
-      <link>https://huggingface.co/papers/2612.31362</link>
-      <guid isPermaLink="false">f2ab0512d1477f24</guid>
-      <pubDate>Thu, 17 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：空间智能是通往AGI的基础支柱，涵盖感知、表征、推理与行动，系统性梳理极具价值。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：推出五部分体系化手册，融合计算机视觉、NLP、3D/4D建模、机器人学与认知推理的前沿综述。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合研究者与工程师把握领域全景与趋势，可作为入门或选题方向时的参考工具书。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.31362'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.31362 · upvotes=5
-The pursuit of spatial intelligence, i.e., enabling agents to perceive, represent, reason about, and act within complex environments, is a foundational pillar on the path toward Artificial General Intelligence (AGI). From embodied perception to multimodal understanding and interactive world modeling, spatial intelligence spans a broad range of research domains and applications. This handbook offers a systematic and forward-looking overview of spatial intelligence, bridging insights across computer vision, natural language processing, 3D/4D modeling, robotics, and cognitive reasoning. We organize it into five parts. Part I motivates why spatial intelligence matters now, traces how the representation of space has evolved, and gives a working definition. Part II lays the groundwork in Spatial</p></div>]]></description>
     </item>
   </channel>
 </rss>

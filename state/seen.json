@@ -1077,6 +1077,28 @@
     "published": 1797793200.0,
     "ai_summary": "- **意义**：首次为具身智能体的运行时系统建立统一架构视角，弥补机器人领域运行机制长期碎片化、缺乏统一框架的空白。\n- **做了什么**：提出“具身智能体框架”概念，系统剖析其与纯数字框架的差异：连续动力学、部分可观测、本体异构与不可逆风险。\n- **用途**：适合机器人系统开发者与具身智能研究者，用于设计和评估支撑基础模型可靠物理运行的运行时架构。"
   },
+  "f2de2f99c6207779": {
+    "guid": "f2de2f99c6207779",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "OmegaLoop: Towards Scalable Deep Looping in Language Models (↑0)",
+    "link": "https://huggingface.co/papers/2612.35519",
+    "original_text": "arXiv:2612.35519 · upvotes=0\nLooped Transformers increase the effective depth of large language models (LLMs) without adding parameters. Although prior work has shown promising results, loop depth (i.e., the number of iterations) has not yet proven to be a reliable and efficient scaling axis for LLMs. Controlled studies show that gains from additional loops diminish rapidly, whereas decoding latency grows roughly linearly with loop depth. For looping to scale efficiently, each additional loop should reliably improve accuracy without incurring excessive latency. To address these challenges, we introduce OmegaLoop, a unified recipe for training looped LLMs. OmegaLoop is built on the insight that intermediate states across loops can not only lay the foundation for progressively accurate predictions, but also be reused to",
+    "published": 1797793200.0,
+    "ai_summary": "- **意义**：针对循环深度收益递减、延迟线性增长的问题，探索让循环成为LLM可靠高效的扩展维度。\n- **做了什么**：提出OmegaLoop统一训练方案，利用并复用跨循环中间状态，使每次额外循环稳定提升准确率且控制延迟。\n- **用途**：适合关注参数高效扩展、循环Transformer训练的研究者，用于不增参数加深LLM有效深度。"
+  },
+  "8bb3e8935f71409e": {
+    "guid": "8bb3e8935f71409e",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Intellect-4 (↑17)",
+    "link": "https://huggingface.co/papers/2612.35428",
+    "original_text": "arXiv:2612.35428 · upvotes=17\nHow well open-weight models handle long-running agentic work depends on co-designing post-training data, environments, agent harnesses, and reinforcement learning (RL) infrastructure. We present INTELLECT-4, a 284B-parameter Mixture-of-Experts model post-trained from DeepSeek-V4-Flash-Base on a single unified stack spanning data generation, supervised fine-tuning, asynchronous RL (1,130 steps, 9.5 days on 456 B200 GPUs), and evaluation. We open-source the model weights on Hugging Face alongside the core stack: prime-rl, verifiers, and prime-agent. We train INTELLECT-4 in prime-agent, so it operates natively as a recursive language model (RLM): writing Python in a persistent kernel, calling tools from code, compacting context beyond the context window, and delegating subtasks to sub-agents.",
+    "published": 1797793200.0,
+    "ai_summary": "- **意义**：开源284B MoE模型及全套训练栈，证明开放权重模型也能胜任长时程智能体任务。\n- **做了什么**：基于DeepSeek-V4-Flash-Base后训练，456块B200上9.5天完成1130步异步RL，开源权重与prime-rl、verifiers、prime-agent。\n- **用途**：原生递归语言模型，可持久内核写Python、代码调工具、压缩上下文、委派子任务，适合智能体研究与开发。"
+  },
   "f7f1ed4a0f455fac": {
     "guid": "f7f1ed4a0f455fac",
     "source_id": "hf-daily-papers",
@@ -1759,6 +1781,17 @@
     "published": 1797274800.0,
     "ai_summary": "- **意义**：实验室智能体日益自主操作设备与决策，急需评估其能否安全可靠地独立开展实验。\n- **做了什么**：提出首个智能体实验室考试 FEAL，考察通用科学与安全能力，如选择有效测量、检测失败。\n- **用途**：适用于评估与改进实验室自主智能体的可靠性，实验室自动化与智能体安全研究者应关注。"
   },
+  "595c0f3a25ef3575": {
+    "guid": "595c0f3a25ef3575",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Don't Restart the Loop: Carrying State in Looped Diffusion Language Models (↑0)",
+    "link": "https://huggingface.co/papers/2612.24815",
+    "original_text": "arXiv:2612.24815 · upvotes=0\nLooped diffusion language models combine masked diffusion, which unmasks a sequence over many denoising steps, with looped transformers, which apply the same block of layers several times. They iterate along two axes, over denoising steps and over loop iterations within each step, and along each, more iterations buy quality at the cost of speed. In their standard form, however, both axes meet the same bottleneck: only the partially unmasked sequence passes from one denoising step to the next, while the final hidden states and predictions at the positions that stay masked, and the state of the loop, are discarded. Carries relieve this bottleneck by passing the discarded state on to the next step: horizontal carries, developed for non-looped models, pass on the final hidden states or predict",
+    "published": 1797274800.0,
+    "ai_summary": "- **意义**：指出循环扩散语言模型在去噪步和循环迭代两轴上均因状态被丢弃而受限，“携带”机制可改善质量与速度的权衡。\n- **做了什么**：提出携带机制，如横向携带将本被丢弃的最终隐状态或预测传入下一步，而非仅传递部分去掩码序列。\n- **用途**：适用于掩码扩散+循环Transformer的生成模型研究与优化，值得关注迭代式文本生成的效率提升者。"
+  },
   "4b23ffe95896f6e1": {
     "guid": "4b23ffe95896f6e1",
     "source_id": "hf-daily-papers",
@@ -1913,6 +1946,17 @@
     "published": 1796929200.0,
     "ai_summary": "- **意义**：解决已知CVE易受预训练污染、合成语料缺乏真实性的评估难题，使审计Agent的能力与失败原因可被系统诊断。\n- **做了什么**：构建可控、真实的仓库级基准，含178个审计任务、501个合成漏洞，覆盖90个真实开源项目，且不移植已知CVE。\n- **用途**：适合安全研究者与Agent开发者评估模型漏洞发现能力，并分析其找到或遗漏漏洞的具体原因。"
   },
+  "071ade09d798e5b9": {
+    "guid": "071ade09d798e5b9",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "ITDRBench: An Agent in a China Shop (↑0)",
+    "link": "https://huggingface.co/papers/2612.18871",
+    "original_text": "arXiv:2612.18871 · upvotes=0\nIn a live incident, a defensive agent must manage the tension between acting quickly to contain the attacker and keeping production workloads running. A change can be urgent before the agent knows which services it could disrupt. Checking dependencies can narrow the response and protect those services. The attacker can still cause damage or take data during those checks. In an identity breach, the same access can let an intruder take data and let an application serve legitimate requests. ITDRBench tracks exports and service health during the response. From the state at report submission, it checks for further exports and separately observes service health under continued demand. Across 11 simulated enterprise incidents, only 2 of 429 agent attempts passed every grading check. Some agents s",
+    "published": 1796929200.0,
+    "ai_summary": "- **意义**：首个评测防御智能体“快速遏制vs业务连续性”权衡的基准，429次尝试仅2次全通过，暴露实战短板。\n- **做了什么**：提出ITDRBench，模拟11起企业身份入侵事件，在持续需求下同时监测数据外泄与服务健康并评分。\n- **用途**：供安全团队与智能体开发者评估自动化事件响应系统，识别其在真实生产环境下的风险盲区。"
+  },
   "5a69017c9b6b0e66": {
     "guid": "5a69017c9b6b0e66",
     "source_id": "xai-x",
@@ -2055,6 +2099,39 @@
     "original_text": "PAPER DISCORD Introduction Reinforcement Learning (RL) has emerged as a pivotal paradigm for scaling language models and enhancing their deep reasoning and problem-solving capabilities. To scale RL, the foremost prerequisite is maintaining stable and robust training dynamics. However, we observe that existing RL algorithms (such as GRPO) exhibit severe instability issues during long training and lead to irreversible model collapse, hindering further performance improvements with increased compute. To enable successful RL scaling, we propose the Group Sequence Policy Optimization (GSPO) algorithm.",
     "published": 1753599600.0,
     "ai_summary": "- **意义**：强化学习是提升大模型推理能力与规模化的关键路径，但 GRPO 等现有算法长训练易崩溃，稳定性成为 RL 扩展的核心瓶颈。\n- **做了什么**：Qwen 团队提出组序列策略优化算法 GSPO，解决 GRPO 等算法在长训练中的不稳定及不可逆模型坍塌问题。\n- **用途**：适用于对 LLM 进行大规模 RL 训练的场景，可支撑算力增加下的持续性能提升，值得 RL 训练实践者关注。"
+  },
+  "32e3783a2192e04e": {
+    "guid": "32e3783a2192e04e",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Paraph – Self-hosted Google Docs-style collaboration for Markdown",
+    "link": "https://github.com/mr-karan/paraph",
+    "original_text": "Comments",
+    "published": 1797960803.0,
+    "ai_summary": "- **意义**：为 Markdown 协作编辑提供开源自托管方案，摆脱对 Google Docs 等云服务的依赖。\n- **做了什么**：作者 mr-karan 开发了 Paraph，实现类似 Google Docs 的 Markdown 在线协作体验。\n- **用途**：适合需要协作编辑 Markdown 且重视数据自托管的团队和个人，可从 GitHub 获取部署。"
+  },
+  "ae981f1eb6fe9db6": {
+    "guid": "ae981f1eb6fe9db6",
+    "source_id": "google-research",
+    "source_name": "Google Research",
+    "channel": "ai-engineering",
+    "title": "Embedding-free topic discovery in Google Shopping",
+    "link": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
+    "original_text": "Machine Intelligence",
+    "published": 1797955060.0,
+    "ai_summary": "- **意义**：Google Shopping 探索“无嵌入向量”的主题发现，为商品语料理解提供了不依赖 embedding 的替代路径。\n- **做了什么**：Google Research 在 Google Shopping 场景中提出一种不使用嵌入的主题发现方法，归入其机器智能研究。\n- **用途**：从事电商搜索、推荐与商品目录主题挖掘的团队，可参考这种免嵌入的建模思路。"
+  },
+  "b4e4854b3d941c7d": {
+    "guid": "b4e4854b3d941c7d",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Native macOS Immich App",
+    "link": "https://semblense.ricobeck.de",
+    "original_text": "Comments",
+    "published": 1797954788.0,
+    "ai_summary": "- **意义**：Immich 作为热门自托管照片服务此前缺桌面客户端，原生 macOS 应用填补了这一空白。\n- **做了什么**：开发者发布了 Semblense，一款以原生方式连接自托管 Immich 服务器的 macOS 应用。\n- **用途**：适合在 Mac 上访问自建 Immich 相册的用户；自托管照片库玩家最值得关注。"
   },
   "bb51f37db9f3e3f1": {
     "guid": "bb51f37db9f3e3f1",

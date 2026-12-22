@@ -5,8 +5,35 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml</link>
     <description>精选 AI 一手信源与趋势仓库订阅源（Trendshift / GitHub Trending / HF Daily Papers / 模型与工程博客），每条保留原文并附 GLM-5.3-Flash 结构化中文导读。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 22 Dec 2026 15:22:13 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 18:22:59 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[HN Show] Show HN: Paraph – Self-hosted Google Docs-style collaboration for Markdown</title>
+      <link>https://github.com/mr-karan/paraph</link>
+      <guid isPermaLink="false">32e3783a2192e04e</guid>
+      <pubDate>Tue, 22 Dec 2026 17:33:23 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为 Markdown 协作编辑提供开源自托管方案，摆脱对 Google Docs 等云服务的依赖。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：作者 mr-karan 开发了 Paraph，实现类似 Google Docs 的 Markdown 在线协作体验。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合需要协作编辑 Markdown 且重视数据自托管的团队和个人，可从 GitHub 获取部署。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/mr-karan/paraph'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Google Research] Embedding-free topic discovery in Google Shopping</title>
+      <link>https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/</link>
+      <guid isPermaLink="false">ae981f1eb6fe9db6</guid>
+      <pubDate>Tue, 22 Dec 2026 15:57:40 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Google Shopping 探索“无嵌入向量”的主题发现，为商品语料理解提供了不依赖 embedding 的替代路径。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：Google Research 在 Google Shopping 场景中提出一种不使用嵌入的主题发现方法，归入其机器智能研究。</p>
+<p style='margin:4px 0'><strong>用途</strong>：从事电商搜索、推荐与商品目录主题挖掘的团队，可参考这种免嵌入的建模思路。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Google Research）· <a href='https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/'>查看原文 ↗</a></p><p style='margin:0'>Machine Intelligence</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Native macOS Immich App</title>
+      <link>https://semblense.ricobeck.de</link>
+      <guid isPermaLink="false">b4e4854b3d941c7d</guid>
+      <pubDate>Tue, 22 Dec 2026 15:53:08 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Immich 作为热门自托管照片服务此前缺桌面客户端，原生 macOS 应用填补了这一空白。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：开发者发布了 Semblense，一款以原生方式连接自托管 Immich 服务器的 macOS 应用。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合在 Mac 上访问自建 Immich 相册的用户；自托管照片库玩家最值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://semblense.ricobeck.de'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[HN Show] Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control</title>
       <link>https://apollo.rokas.dev/</link>
@@ -794,6 +821,26 @@ We present DragAV, a motion-control framework for joint audio-video generation. 
 Foundation models, including language, vision-language, visuomotor, and world-action models, have substantially expanded the capabilities of robotic systems. However, translating conditional model predictions into reliable physical operation depends on the surrounding runtime system, which we refer to as the embodied agent harness. Unlike purely digital agent harnesses in discrete, largely reversible software environments, embodied harnesses mediate interaction with the physical world under continuous dynamics, partial observability, embodiment heterogeneity, and irreversible risks. Yet the runtime mechanisms that support embodied agents remain fragmented across robotic pipelines and implementation appendices, without a unified architectural perspective. This work establishes the embodied </p></div>]]></description>
     </item>
     <item>
+      <title>[HF Daily Papers] OmegaLoop: Towards Scalable Deep Looping in Language Models (↑0)</title>
+      <link>https://huggingface.co/papers/2612.35519</link>
+      <guid isPermaLink="false">f2de2f99c6207779</guid>
+      <pubDate>Sun, 20 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：针对循环深度收益递减、延迟线性增长的问题，探索让循环成为LLM可靠高效的扩展维度。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出OmegaLoop统一训练方案，利用并复用跨循环中间状态，使每次额外循环稳定提升准确率且控制延迟。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合关注参数高效扩展、循环Transformer训练的研究者，用于不增参数加深LLM有效深度。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.35519'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.35519 · upvotes=0
+Looped Transformers increase the effective depth of large language models (LLMs) without adding parameters. Although prior work has shown promising results, loop depth (i.e., the number of iterations) has not yet proven to be a reliable and efficient scaling axis for LLMs. Controlled studies show that gains from additional loops diminish rapidly, whereas decoding latency grows roughly linearly with loop depth. For looping to scale efficiently, each additional loop should reliably improve accuracy without incurring excessive latency. To address these challenges, we introduce OmegaLoop, a unified recipe for training looped LLMs. OmegaLoop is built on the insight that intermediate states across loops can not only lay the foundation for progressively accurate predictions, but also be reused to</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Intellect-4 (↑17)</title>
+      <link>https://huggingface.co/papers/2612.35428</link>
+      <guid isPermaLink="false">8bb3e8935f71409e</guid>
+      <pubDate>Sun, 20 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：开源284B MoE模型及全套训练栈，证明开放权重模型也能胜任长时程智能体任务。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：基于DeepSeek-V4-Flash-Base后训练，456块B200上9.5天完成1130步异步RL，开源权重与prime-rl、verifiers、prime-agent。</p>
+<p style='margin:4px 0'><strong>用途</strong>：原生递归语言模型，可持久内核写Python、代码调工具、压缩上下文、委派子任务，适合智能体研究与开发。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.35428'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.35428 · upvotes=17
+How well open-weight models handle long-running agentic work depends on co-designing post-training data, environments, agent harnesses, and reinforcement learning (RL) infrastructure. We present INTELLECT-4, a 284B-parameter Mixture-of-Experts model post-trained from DeepSeek-V4-Flash-Base on a single unified stack spanning data generation, supervised fine-tuning, asynchronous RL (1,130 steps, 9.5 days on 456 B200 GPUs), and evaluation. We open-source the model weights on Hugging Face alongside the core stack: prime-rl, verifiers, and prime-agent. We train INTELLECT-4 in prime-agent, so it operates natively as a recursive language model (RLM): writing Python in a persistent kernel, calling tools from code, compacting context beyond the context window, and delegating subtasks to sub-agents.</p></div>]]></description>
+    </item>
+    <item>
       <title>[Trendshift Daily] Leonxlnx/cinetic</title>
       <link>https://github.com/Leonxlnx/cinetic</link>
       <guid isPermaLink="false">c9e96afb8c8d86f2</guid>
@@ -873,51 +920,6 @@ Foundation models, including language, vision-language, visuomotor, and world-ac
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Google 旗下开源项目 GNM 登上 Trendshift Daily 趋势榜，近期受社区关注。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：抓取到的原文仅含页面样式代码片段，未提供项目简介或技术细节。</p>
 <p style='margin:4px 0'><strong>用途</strong>：具体功能暂无法确认，建议直接访问 GitHub 仓库核实后再决定是否跟进。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/google/GNM'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: A web browser for going down rabbit holes</title>
-      <link>https://news.ycombinator.com/item?id=50975131</link>
-      <guid isPermaLink="false">1876fe8c7e6837ed</guid>
-      <pubDate>Sun, 20 Dec 2026 09:50:06 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将“顺藤摸瓜”式的好奇心探索作为浏览器核心设计目标，区别于任务导向的主流产品。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：作者在 Show HN 发布一款专为追踪关联话题、深度探索链式内容而设计的网页浏览器。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合研究、学习及满足好奇心场景；关注探索型浏览工具的用户值得试用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://news.ycombinator.com/item?id=50975131'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Weekly] Ray-lea/Argus (Rust · 11,610 stars this week)</title>
-      <link>https://github.com/Ray-lea/Argus</link>
-      <guid isPermaLink="false">eb89b8f0219e66a6</guid>
-      <pubDate>Sun, 20 Dec 2026 09:02:52 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Rust + GPUI 打造的现代 Windows 任务管理器，单周 11,610 星，显示对更现代系统工具的需求。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：基于 Rust 与 GPUI Kit 框架重新实现 Windows 任务管理器，提供现代化界面体验。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合想替代系统自带任务管理器的 Windows 用户，以及关注 Rust GUI 开发的开发者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Weekly）· <a href='https://github.com/Ray-lea/Argus'>查看原文 ↗</a></p><p style='margin:0'>Rust · 11,610 stars this week — 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Weekly] shanraisshan/claude-code-best-practice (HTML · 4,166 stars this week)</title>
-      <link>https://github.com/shanraisshan/claude-code-best-practice</link>
-      <guid isPermaLink="false">20ccf2b872167f87</guid>
-      <pubDate>Sun, 20 Dec 2026 09:02:52 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Claude Code 最佳实践合集本周获 4,166 星登热榜，反映开发者对 AI 编程方法论的迫切需求。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：以 HTML 文档形式汇总实践经验，主张从 vibe coding 转向 agentic engineering。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合 Claude Code 使用者参考，改进提示与工作流，让 AI 编程更可控、更工程化。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Weekly）· <a href='https://github.com/shanraisshan/claude-code-best-practice'>查看原文 ↗</a></p><p style='margin:0'>HTML · 4,166 stars this week — from vibe coding to agentic engineering - practice makes claude perfect</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Weekly] mksglu/context-mode (JavaScript · 5,515 stars this week)</title>
-      <link>https://github.com/mksglu/context-mode</link>
-      <guid isPermaLink="false">f46a3160c7e243d8</guid>
-      <pubDate>Sun, 20 Dec 2026 09:02:52 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：本地免费开源插件，将工具输出挡在代理上下文之外且零遥测，直击上下文浪费痛点。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：用沙箱隔离工具输出，配合 SQLite FTS5 按需检索，上下文字节减少 99%。</p>
-<p style='margin:4px 0'><strong>用途</strong>：兼容 Claude Code、Codex、Gemini CLI 等 11 个编码代理，适合重度代理开发者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Weekly）· <a href='https://github.com/mksglu/context-mode'>查看原文 ↗</a></p><p style='margin:0'>JavaScript · 5,515 stars this week — Free, local plugin that keeps tool output out of your coding agent&#x27;s context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Weekly] openai/plugins (JavaScript · 3,634 stars this week)</title>
-      <link>https://github.com/openai/plugins</link>
-      <guid isPermaLink="false">8a50204f9e18c56a</guid>
-      <pubDate>Sun, 20 Dec 2026 09:02:52 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：OpenAI 官方插件仓库单周获 3,634 星、登上 GitHub 周趋势，凸显 AI 插件生态的高热度。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：OpenAI 以 JavaScript 在 GitHub 公开其插件（Plugins）项目，代码与相关资料集中于该仓库。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合开发者浏览代码、跟进更新并参与贡献，构建 AI 插件生态者尤其值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Weekly）· <a href='https://github.com/openai/plugins'>查看原文 ↗</a></p><p style='margin:0'>JavaScript · 3,634 stars this week — OpenAI Plugins</p></div>]]></description>
     </item>
   </channel>
 </rss>
