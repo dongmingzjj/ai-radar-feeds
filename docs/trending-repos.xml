@@ -5,8 +5,17 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml</link>
     <description>Trendshift 实时趋势/Signal + GitHub Trending + 近 30 天新热 AI 仓库 + HelloGitHub</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 22 Dec 2026 21:23:17 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 00:23:15 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Trendshift Daily] HuhDept/WinRust</title>
+      <link>https://github.com/HuhDept/WinRust</link>
+      <guid isPermaLink="false">e67c9d7a37972b98</guid>
+      <pubDate>Wed, 23 Dec 2026 00:21:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该项目登上 Trendshift Daily 趋势榜，名称暗示 Windows 相关 Rust 项目，但原文未提供实质内容，价值待核实。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：抓取的原文仅为残留的 CSS 类名片段，无任何功能、技术或改动描述，具体内容不明。</p>
+<p style='margin:4px 0'><strong>用途</strong>：感兴趣者请直接访问 GitHub 链接查看 README，本条导读仅供参考，勿作为评估依据。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/HuhDept/WinRust'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
     <item>
       <title>[Trendshift Daily] kalil0321/reverse-api-engineer</title>
       <link>https://github.com/kalil0321/reverse-api-engineer</link>
@@ -564,15 +573,6 @@
 <p style='margin:4px 0'>Each line should be under 60 characters. Let me check:</p>
 <p style='margin:4px 0'>Line 1: &quot;该项目登上 Trendshift 每日趋势榜，说明近期在 GitHub 上获得关注度，值得留意。&quot; - roughly 40 chars, fine.</p>
 <p style='margin:4px 0'>Line 2: &quot;仓库名为 k-graph-saas（作者 KrisWuli006），从命名推测为</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/KrisWuli006/k-graph-saas'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] emberian/swarmholler</title>
-      <link>https://github.com/emberian/swarmholler</link>
-      <guid isPermaLink="false">95c996e6e4e01306</guid>
-      <pubDate>Sun, 20 Dec 2026 09:02:50 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该项目登上 Trendshift Daily 趋势榜，短期内在 GitHub 获得关注，值得留意。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：原文仅含仓库链接与页面片段，未提供项目功能或技术方案的说明。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合关注开源趋势的开发者，直接访问仓库查看 README 了解详情。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/emberian/swarmholler'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
     </item>
   </channel>
 </rss>

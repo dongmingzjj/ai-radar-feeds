@@ -5,8 +5,35 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml</link>
     <description>Simon Willison / Lil'Log / Anthropic Eng / DeepMind / Google Research / BAIR / TLDR AI / Ollama / HN / r/LocalLLaMA</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 22 Dec 2026 21:23:17 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 00:23:15 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Simon Willison] datasette-export-database 0.3a3</title>
+      <link>https://simonwillison.net/2026/Dec/22/datasette-export-database/</link>
+      <guid isPermaLink="false">9fd9a2052c4e744f</guid>
+      <pubDate>Tue, 22 Dec 2026 23:57:20 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该 Datasette 插件修复了恶意文件名可触发代码执行的安全漏洞，且由 Claude Opus 5.6 发现，体现 AI 辅助审查价值。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：发布 0.3a3 版，修复导出含恶意文件名的数据库时可能导致代码执行的 bug（issue #8）。</p>
+<p style='margin:4px 0'><strong>用途</strong>：使用 Datasette 数据库导出插件的用户应升级；关注 AI 发现安全漏洞案例者值得参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/22/datasette-export-database/'>查看原文 ↗</a></p><p style='margin:0'>Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Simon Willison] llm-anthropic 0.32</title>
+      <link>https://simonwillison.net/2026/Dec/22/llm-anthropic/</link>
+      <guid isPermaLink="false">03d50b2d680d8885</guid>
+      <pubDate>Tue, 22 Dec 2026 23:53:09 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Simon Willison 的 LLM 命令行工具 Anthropic 插件更新，跟进最新 Claude 模型系列。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：发布 llm-anthropic 0.32 版本，新增支持 claude-opus-5.6 和 claude-sonnet-5.6 两个模型。</p>
+<p style='margin:4px 0'><strong>用途</strong>：通过 LLM 工具调用 Anthropic 模型的开发者可升级此插件，在命令行中使用新模型。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/22/llm-anthropic/'>查看原文 ↗</a></p><p style='margin:0'>Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Simon Willison] asgi-gzip 0.4</title>
+      <link>https://simonwillison.net/2026/Dec/22/asgi-gzip/</link>
+      <guid isPermaLink="false">85e4b8d3a11aea83</guid>
+      <pubDate>Tue, 22 Dec 2026 23:49:26 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：独立移植 Starlette 的 gzip 压缩中间件，并用刮取机制监控上游变化，便于持续保持同步。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：0.4 版跟进 Starlette 最新实现，大响应的压缩任务改为在线程中运行（Pyodide 因不支持多线程除外）。</p>
+<p style='margin:4px 0'><strong>用途</strong>：为不依赖 Starlette 全栈的 ASGI 应用提供 gzip 响应压缩，Pyodide 浏览器环境亦可使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/22/asgi-gzip/'>查看原文 ↗</a></p><p style='margin:0'>Release: asgi-gzip 0.4 My asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me to changes in that library. This release catches up to Starlette&#x27;s most recent implementation , including running compression tasks for large responses in a thread (except for in Pyodide, since that platform doesn&#x27;t support additional threads). Tags: starlette , gzip , asgi , pyodide</p></div>]]></description>
+    </item>
     <item>
       <title>[HN Show] Show HN: Lone Lisp, a Freestanding Lisp for Linux</title>
       <link>https://github.com/lone-lang/lone</link>
@@ -195,6 +222,15 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为 Datasette 补齐文件存储与管理能力，让该数据浏览工具可直接处理文件附件。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：推出 datasette-files 插件，支持 BLOB 表、文件系统、S3 等对象存储三种方式；文件可挂到已有行，或按上传批次自动建表。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合需为数据行附加文件或批量导入文件的场景；可在 Datasette Lite 浏览器中直接试用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/21/datasette-files/'>查看原文 ↗</a></p><p style='margin:0'>Datasette Files (Datasette Advent Day 21) datasette-files is a plugin that adds file storage and management to Datasette. File content is stored in a BLOB table, on the filesystem, or in object storage using plugins like datasette-files-s3 . Files can be attached to existing rows, or you can populate a table automatically with a row for every file in an uploaded batch. You can preview it in your browser using Datasette Lite. Tags: youtube , datasette , datasette-lite</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: BreadPilot Update v0.6.1 – 3D electronics lab for Pico and Arduino Uno</title>
+      <link>https://github.com/Prestical/BreadPilot</link>
+      <guid isPermaLink="false">d5c9eefd2b8baa7f</guid>
+      <pubDate>Mon, 21 Dec 2026 19:21:41 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：以 3D 虚拟实验室的形式降低硬件学习门槛，无需实体器件也能练习电路搭建。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：开源项目 BreadPilot 发布 v0.6.1 更新，定位为面向 Raspberry Pi Pico 与 Arduino Uno 的 3D 电子实验室。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合电子初学者和教学场景，可在动手接线前用软件搭建预演电路；代码托管于 GitHub。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/Prestical/BreadPilot'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
     <item>
       <title>[HN Show] Show HN: Detect suspicious use of valid credentials from proxy logs</title>
@@ -510,42 +546,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Google DeepMind 推出两款新模型，将自然对话能力推向新前沿，是实时语音交互方向的重要进展。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：发布 Gemini Live 1 与 Gemini Live Duplex 1，聚焦实现更自然的实时对话体验。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适用于语音助手等实时对话场景；关注对话式 AI 演进的开发者与产品团队值得跟踪。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Google DeepMind）· <a href='https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/'>查看原文 ↗</a></p><p style='margin:0'>Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Google DeepMind] Advancing frontier cyber defense with Gemini Titanium</title>
-      <link>https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/</link>
-      <guid isPermaLink="false">7f797fcfef1e7bee</guid>
-      <pubDate>Wed, 16 Dec 2026 16:00:35 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：DeepMind 将 Gemini Titanium 投入网络安全防御，显示前沿 AI 能力正向网络防御领域延伸。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：Google DeepMind 发布 Gemini Titanium，旨在推进前沿级别的网络安全防御能力。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用于网络安全防御场景；安全团队与关注 AI 安全落地的研究者最值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Google DeepMind）· <a href='https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/'>查看原文 ↗</a></p><p style='margin:0'>Advancing frontier cyber defense with Gemini Titanium</p></div>]]></description>
-    </item>
-    <item>
-      <title>[TLDR AI] Gemini Decision 2 🧠, Lyria 4 🎵, Beal proof 🧮</title>
-      <link>https://tldr.tech/ai/2026-12-16</link>
-      <guid isPermaLink="false">92ad17f0ff7dce88</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：谷歌迭代 Gemini Decision 2 与音乐模型 Lyria 4，叠加 Beal 猜想证明进展，横跨 AI 与数学前沿。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：本期速报三项：新版 Gemini 模型、Lyria 4 音乐生成模型、Beal 猜想证明成果。</p>
-<p style='margin:4px 0'><strong>用途</strong>：追踪大模型迭代、AI 音乐创作与数论动态的研究者与从业者值得速览。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：TLDR AI）· <a href='https://tldr.tech/ai/2026-12-16'>查看原文 ↗</a></p><p style='margin:0'>Gemini Decision 2 🧠, Lyria 4 🎵, Beal proof 🧮</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Google DeepMind] Lyria 4: Evolving music generation into co-production</title>
-      <link>https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/</link>
-      <guid isPermaLink="false">1080d7e98a0edb77</guid>
-      <pubDate>Tue, 15 Dec 2026 18:01:30 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：DeepMind 将 AI 音乐能力从单纯“生成”推进到人机共同制作阶段，值得关注 AI 音乐工具的演进方向。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：发布 Lyria 4 音乐生成模型，定位从一次性生成内容转向与创作者协作完成音乐制作。</p>
-<p style='margin:4px 0'><strong>用途</strong>：面向音乐人与创作者，用于在创作流程中与 AI 协作共同制作音乐作品。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Google DeepMind）· <a href='https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/'>查看原文 ↗</a></p><p style='margin:0'>Lyria 4: Evolving music generation into co-production</p></div>]]></description>
-    </item>
-    <item>
-      <title>[TLDR AI] OpenAI's Skydive 🪂, Gemini agent 📅, DeepSeek Flash ⚡</title>
-      <link>https://tldr.tech/ai/2026-12-15</link>
-      <guid isPermaLink="false">eaeb77bf3e0407ff</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：TLDR AI 本期汇总 OpenAI Skydive、Gemini 智能体、DeepSeek Flash 三项动态，三家头部厂商同日发声，值得快速扫描。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：原文仅披露三个项目名称及主题标识（📅、⚡），未给出具体功能、技术方案或数据细节。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合追踪 OpenAI、Google、DeepSeek 进展的读者；完整内容需点击原文链接 tldr.tech/ai/2026-12-15 查看。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：TLDR AI）· <a href='https://tldr.tech/ai/2026-12-15'>查看原文 ↗</a></p><p style='margin:0'>OpenAI&#x27;s Skydive 🪂, Gemini agent 📅, DeepSeek Flash ⚡</p></div>]]></description>
     </item>
   </channel>
 </rss>

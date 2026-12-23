@@ -5,8 +5,17 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml</link>
     <description>Hugging Face Daily Papers + HF Blog + OpenAI / Anthropic / Qwen / DeepSeek / Google AI / xAI 官方动态</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 22 Dec 2026 21:23:17 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 00:23:15 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[xAI] SpaceXSI is a Leader in The Forrester Wave™ for Agentic Development Platforms, Q4 2026. We receive...</title>
+      <link>https://x.com/SpaceXSI/status/2135486869874081979</link>
+      <guid isPermaLink="false">4dea39018cbc69a2</guid>
+      <pubDate>Tue, 22 Dec 2026 21:25:19 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：获评 Forrester Wave™ 智能体开发平台（2026 Q4）领导者，其企业级 Agent 开发平台竞争力获权威评估背书。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：在现有产品与战略两大类获最高总分，安全合规、跨 Agent 与 SDLC 的多智能体编排、模型选择/可移植/路由评分居首。</p>
+<p style='margin:4px 0'><strong>用途</strong>：正在选型企业级智能体开发平台、重视安全合规与多 Agent 编排能力的团队，可参考其发布报告。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：xAI）· <a href='https://x.com/SpaceXSI/status/2135486869874081979'>查看原文 ↗</a></p><p style='margin:0'>SpaceXSI is a Leader in The Forrester Wave™ for Agentic Development Platforms, Q4 2026. We received the highest overall scores for both the Current Offering and Strategy categories. This included top scores for criteria such as Security, Privacy, and Compliance Controls; Multiagent Orchestration Across Agents and SDLC; and Model Choice, Portability, and Routing. Read the report: grok.com/resources/forr… 💬 41 🔄 89 ❤️ 746 👀 172717 📊 111 ⚡ Powered by xgo.ing</p></div>]]></description>
+    </item>
     <item>
       <title>[OpenAI News] The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra</title>
       <link>https://openai.com/index/chatgpt-financial-services-updates</link>
@@ -393,6 +402,16 @@ LoRA fine-tuning rapidly adapts open-weight language models to new domains, but 
 Pathologists cut serial sections for extra stains and deeper levels, yet each costly section stays unknown until it is cut and stained. A world model that forecasts, from the current section, how the next one changes could preview it before cutting. However, registered serial sections are scarce, which limits the training of such a model. Directly training an image generator on these few pairs raises two problems: (a) Adjacent sections share most of their structure, so a forecast that predicts no change still scores high on image similarity. (b) Designed for realism, the generators we test predict changes that are too large and off the true direction. Their unscaled single samples thus lie farther from the true section in feature space than the current section does. To address these proble</p></div>]]></description>
     </item>
     <item>
+      <title>[HF Daily Papers] Rosace: Serving Many Few-Step Diffusion Models for Image Generation and Editing (↑1)</title>
+      <link>https://huggingface.co/papers/2612.32299</link>
+      <guid isPermaLink="false">96acbcda70495155</guid>
+      <pubDate>Fri, 18 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：少步蒸馏模型（4-8步）的SLO松弛仅亚秒级，固定绑定GPU或按需加载权重两类现有方案均失效，该系统填补空白。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出Rosace系统服务大量少步扩散模型，应对跨模型突发需求与VLM编码、DiT去噪、VAE解码各阶段成本不均的调度难题。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合托管海量图像生成/编辑模型的model-as-a-service平台，供多模型共享GPU的服务架构设计者参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.32299'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.32299 · upvotes=1
+Model-as-a-service platforms serve a growing catalog of image generation and editing models, many of which are now distilled from 50-100 denoising steps down to 4-8. Serving such catalogs on shared GPUs requires adapting GPU allocation to bursty demand across models and uneven costs across each model&#x27;s VLM encode, DiT denoise, and VAE decode stages. But a model can run only on GPUs that hold its weights, and GPU memory cannot hold enough replicas of every model to cover its bursts. Existing systems therefore either bind models to fixed GPUs, limiting where a burst can be served, or load weights from host memory on demand, which fits the service-level objective (SLO) slack of 50-step models but exceeds the sub-second slack of few-step ones. We present Rosace, a system for serving many few-s</p></div>]]></description>
+    </item>
+    <item>
       <title>[Google AI Blog] Google’s 2026 year in review: Research breakthroughs for the agentic era</title>
       <link>https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/</link>
       <guid isPermaLink="false">a899645a1a4176d6</guid>
@@ -562,26 +581,6 @@ Feed-forward reconstruction models such as VGGT perform well on small- and mediu
 <p style='margin:4px 0'><strong>做了什么</strong>：结合形式化界、四个公开多种子套件与受控交叉网格，建立统一评估框架，证明单次运行的checkpoint差异无法在少种子预算下替代多种子实验。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合用小模型筛选预训练配方/架构的研究者，判断何时必须跑多种子、何时少种子代理排名可支持扩大规模。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.30317'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.30317 · upvotes=2
 Small-scale language model pretraining routinely guides billion-parameter recipe and architecture choices, yet cost-saving shortcuts often obscure random seed noise. Separating genuine gains from seed noise hinges on three sequential questions: whether cross-seed variance can be estimated from one run, which random sources multi-seed runs must vary, and when few-seed proxy rankings support scaling up. Combining formal bounds with four public multi-seed suites and a controlled crossed grid, we link these stages into one evaluation framework. (1) Within-run checkpoint spread cannot certify high cross-task correlation at few-seed budgets, and its error-bar bias flips sign between discrete accuracy and log-perplexity even after linear detrending, requiring direct multi-seed runs. (2) Two-way v</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Weight Averaging Silently Drops Exclusive Knowledge: Retention and Allocation in Language Model Merging (↑2)</title>
-      <link>https://huggingface.co/papers/2612.30467</link>
-      <guid isPermaLink="false">1b00c7544a3a9aff</guid>
-      <pubDate>Thu, 17 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：揭示模型合并中被高分掩盖的“静默独占知识丢失”，权重平均仅保留29-47%分支独占事实。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：构建事实级溯源的MergeWorld基准，结合OLMo-2-1B控制实验与五个1.5B-8B真实合并验证保留不对称性。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合做模型合并、微调集成的研究者与工程师，评估合并后模型是否丢失父模型独有能力。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.30467'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.30467 · upvotes=2
-Does weight averaging of fine-tuned language models genuinely combine each parent&#x27;s specialized knowledge, or does it preserve shared capabilities while quietly erasing branch-exclusive facts? We investigate this retention asymmetry, where flat loss barriers and strong overall scores mask selective forgetting: a merged Llama-3-8B checkpoint beats both parents on aggregate candidate-strip accuracy while losing 33-49% of parent-exclusive items. We introduce MergeWorld, a controlled environment with exact fact-level provenance, paired with controlled OLMo-2-1B interventions and five 1.5B-8B fine-tuned merges. Across controlled and real merges, we uncover pervasive Silent Exclusive-Fact Loss: equal-weight averaging retains only 29-47% of branch-exclusive facts in MergeWorld, a selective drop t</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] CoTWatch: Activation Oracles as Chain-of-Thought Monitors (↑3)</title>
-      <link>https://huggingface.co/papers/2612.30946</link>
-      <guid isPermaLink="false">8db9204d75fe76f1</guid>
-      <pubDate>Thu, 17 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将激活预言机引入思维链监控，为检测潜在危险的推理过程提供安全评诂新路径。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：构建 CoTWatch 基准，含 7 项推理中段监控任务及多语言切分，评估 AO 信息提取与分布偏移鲁棒性。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合 LLM 安全研究者，用于评估和选型基于激活预言机的思维链监控方案。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.30946'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.30946 · upvotes=3
-Activation oracles (AOs) are models trained to answer natural-language questions about a model&#x27;s activations. Here, we investigate to what extent activation oracles are suitable as chain-of-thought (CoT) monitors to flag potentially dangerous reasoning traces. Crucially, we study AOs&#x27; efficacy on CoT-related tasks, whether AOs are able to extract more information than surfaced in the reasoning trace, and to what extent trained monitors are robust against distribution shift. To facilitate our experiments, we introduce CoTWatch, a benchmark of seven mid-reasoning monitoring tasks labeled by the monitored model&#x27;s own behavior, with a multilingual split in Chinese, German, Persian, and Swahili. Our results show that existing AOs encode more information than their supplied answers -- which we c</p></div>]]></description>
     </item>
   </channel>
 </rss>

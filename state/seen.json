@@ -1,4 +1,15 @@
 {
+  "e67c9d7a37972b98": {
+    "guid": "e67c9d7a37972b98",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "HuhDept/WinRust",
+    "link": "https://github.com/HuhDept/WinRust",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1797985318.272087,
+    "ai_summary": "- **意义**：该项目登上 Trendshift Daily 趋势榜，名称暗示 Windows 相关 Rust 项目，但原文未提供实质内容，价值待核实。\n- **做了什么**：抓取的原文仅为残留的 CSS 类名片段，无任何功能、技术或改动描述，具体内容不明。\n- **用途**：感兴趣者请直接访问 GitHub 链接查看 README，本条导读仅供参考，勿作为评估依据。"
+  },
   "cfddcd9dd1d9cbfd": {
     "guid": "cfddcd9dd1d9cbfd",
     "source_id": "trendshift-home",
@@ -813,6 +824,17 @@
     "published": 1795591731.0,
     "ai_summary": "- **意义**：证明大模型推理可彻底脱离 Linux/CUDA/OS，在 UEFI Ring-0 裸机上运行，探索极致性能边界。\n- **做了什么**：纯 x86-64 NASM + SM86 SASS 编写自进化 AI OS，单卡 RTX 3090 跑 Qwen4-35B-A3B：150 tok/s、64K 上下文占 22 GB 显存。\n- **用途**：面向系统底层与推理性能研究者；UEFI 直接启动，含 Tiny C + 热重载便于实验扩展。"
   },
+  "4dea39018cbc69a2": {
+    "guid": "4dea39018cbc69a2",
+    "source_id": "xai-x",
+    "source_name": "xAI",
+    "channel": "papers-models",
+    "title": "SpaceXSI is a Leader in The Forrester Wave™ for Agentic Development Platforms, Q4 2026. We receive...",
+    "link": "https://x.com/SpaceXSI/status/2135486869874081979",
+    "original_text": "SpaceXSI is a Leader in The Forrester Wave™ for Agentic Development Platforms, Q4 2026. We received the highest overall scores for both the Current Offering and Strategy categories. This included top scores for criteria such as Security, Privacy, and Compliance Controls; Multiagent Orchestration Across Agents and SDLC; and Model Choice, Portability, and Routing. Read the report: grok.com/resources/forr… 💬 41 🔄 89 ❤️ 746 👀 172717 📊 111 ⚡ Powered by xgo.ing",
+    "published": 1797974719.0,
+    "ai_summary": "- **意义**：获评 Forrester Wave™ 智能体开发平台（2026 Q4）领导者，其企业级 Agent 开发平台竞争力获权威评估背书。\n- **做了什么**：在现有产品与战略两大类获最高总分，安全合规、跨 Agent 与 SDLC 的多智能体编排、模型选择/可移植/路由评分居首。\n- **用途**：正在选型企业级智能体开发平台、重视安全合规与多 Agent 编排能力的团队，可参考其发布报告。"
+  },
   "6921d9f4b8df263f": {
     "guid": "6921d9f4b8df263f",
     "source_id": "openai-news",
@@ -1252,6 +1274,17 @@
     "original_text": "arXiv:2612.31846 · upvotes=1\nPathologists cut serial sections for extra stains and deeper levels, yet each costly section stays unknown until it is cut and stained. A world model that forecasts, from the current section, how the next one changes could preview it before cutting. However, registered serial sections are scarce, which limits the training of such a model. Directly training an image generator on these few pairs raises two problems: (a) Adjacent sections share most of their structure, so a forecast that predicts no change still scores high on image similarity. (b) Designed for realism, the generators we test predict changes that are too large and off the true direction. Their unscaled single samples thus lie farther from the true section in feature space than the current section does. To address these proble",
     "published": 1797620400.0,
     "ai_summary": "- **意义**：连续切片在切取染色前结果未知且昂贵，若能预测下一张切片的变化，可提前预览、降低成本。\n- **做了什么**：提出仅学习“变化”的世界模型，解决配对切片稀缺、“无变化”高分假象及生成器变化过大失真问题。\n- **用途**：病理科在加染或深切前预览下一张切片，适合数字病理与切片预测方向研究者关注。"
+  },
+  "96acbcda70495155": {
+    "guid": "96acbcda70495155",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Rosace: Serving Many Few-Step Diffusion Models for Image Generation and Editing (↑1)",
+    "link": "https://huggingface.co/papers/2612.32299",
+    "original_text": "arXiv:2612.32299 · upvotes=1\nModel-as-a-service platforms serve a growing catalog of image generation and editing models, many of which are now distilled from 50-100 denoising steps down to 4-8. Serving such catalogs on shared GPUs requires adapting GPU allocation to bursty demand across models and uneven costs across each model's VLM encode, DiT denoise, and VAE decode stages. But a model can run only on GPUs that hold its weights, and GPU memory cannot hold enough replicas of every model to cover its bursts. Existing systems therefore either bind models to fixed GPUs, limiting where a burst can be served, or load weights from host memory on demand, which fits the service-level objective (SLO) slack of 50-step models but exceeds the sub-second slack of few-step ones. We present Rosace, a system for serving many few-s",
+    "published": 1797620400.0,
+    "ai_summary": "- **意义**：少步蒸馏模型（4-8步）的SLO松弛仅亚秒级，固定绑定GPU或按需加载权重两类现有方案均失效，该系统填补空白。\n- **做了什么**：提出Rosace系统服务大量少步扩散模型，应对跨模型突发需求与VLM编码、DiT去噪、VAE解码各阶段成本不均的调度难题。\n- **用途**：适合托管海量图像生成/编辑模型的model-as-a-service平台，供多模型共享GPU的服务架构设计者参考。"
   },
   "a899645a1a4176d6": {
     "guid": "a899645a1a4176d6",
@@ -2188,6 +2221,39 @@
     "published": 1753599600.0,
     "ai_summary": "- **意义**：强化学习是提升大模型推理能力与规模化的关键路径，但 GRPO 等现有算法长训练易崩溃，稳定性成为 RL 扩展的核心瓶颈。\n- **做了什么**：Qwen 团队提出组序列策略优化算法 GSPO，解决 GRPO 等算法在长训练中的不稳定及不可逆模型坍塌问题。\n- **用途**：适用于对 LLM 进行大规模 RL 训练的场景，可支撑算力增加下的持续性能提升，值得 RL 训练实践者关注。"
   },
+  "9fd9a2052c4e744f": {
+    "guid": "9fd9a2052c4e744f",
+    "source_id": "simon-willison",
+    "source_name": "Simon Willison",
+    "channel": "ai-engineering",
+    "title": "datasette-export-database 0.3a3",
+    "link": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+    "original_text": "Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.",
+    "published": 1797983840.0,
+    "ai_summary": "- **意义**：该 Datasette 插件修复了恶意文件名可触发代码执行的安全漏洞，且由 Claude Opus 5.6 发现，体现 AI 辅助审查价值。\n- **做了什么**：发布 0.3a3 版，修复导出含恶意文件名的数据库时可能导致代码执行的 bug（issue #8）。\n- **用途**：使用 Datasette 数据库导出插件的用户应升级；关注 AI 发现安全漏洞案例者值得参考。"
+  },
+  "03d50b2d680d8885": {
+    "guid": "03d50b2d680d8885",
+    "source_id": "simon-willison",
+    "source_name": "Simon Willison",
+    "channel": "ai-engineering",
+    "title": "llm-anthropic 0.32",
+    "link": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+    "original_text": "Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude",
+    "published": 1797983589.0,
+    "ai_summary": "- **意义**：Simon Willison 的 LLM 命令行工具 Anthropic 插件更新，跟进最新 Claude 模型系列。\n- **做了什么**：发布 llm-anthropic 0.32 版本，新增支持 claude-opus-5.6 和 claude-sonnet-5.6 两个模型。\n- **用途**：通过 LLM 工具调用 Anthropic 模型的开发者可升级此插件，在命令行中使用新模型。"
+  },
+  "85e4b8d3a11aea83": {
+    "guid": "85e4b8d3a11aea83",
+    "source_id": "simon-willison",
+    "source_name": "Simon Willison",
+    "channel": "ai-engineering",
+    "title": "asgi-gzip 0.4",
+    "link": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
+    "original_text": "Release: asgi-gzip 0.4 My asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me to changes in that library. This release catches up to Starlette's most recent implementation , including running compression tasks for large responses in a thread (except for in Pyodide, since that platform doesn't support additional threads). Tags: starlette , gzip , asgi , pyodide",
+    "published": 1797983366.0,
+    "ai_summary": "- **意义**：独立移植 Starlette 的 gzip 压缩中间件，并用刮取机制监控上游变化，便于持续保持同步。\n- **做了什么**：0.4 版跟进 Starlette 最新实现，大响应的压缩任务改为在线程中运行（Pyodide 因不支持多线程除外）。\n- **用途**：为不依赖 Starlette 全栈的 ASGI 应用提供 gzip 响应压缩，Pyodide 浏览器环境亦可使用。"
+  },
   "a6f00c3648c05cd4": {
     "guid": "a6f00c3648c05cd4",
     "source_id": "hn-show",
@@ -2418,6 +2484,17 @@
     "original_text": "Datasette Files (Datasette Advent Day 21) datasette-files is a plugin that adds file storage and management to Datasette. File content is stored in a BLOB table, on the filesystem, or in object storage using plugins like datasette-files-s3 . Files can be attached to existing rows, or you can populate a table automatically with a row for every file in an uploaded batch. You can preview it in your browser using Datasette Lite. Tags: youtube , datasette , datasette-lite",
     "published": 1797884871.0,
     "ai_summary": "- **意义**：为 Datasette 补齐文件存储与管理能力，让该数据浏览工具可直接处理文件附件。\n- **做了什么**：推出 datasette-files 插件，支持 BLOB 表、文件系统、S3 等对象存储三种方式；文件可挂到已有行，或按上传批次自动建表。\n- **用途**：适合需为数据行附加文件或批量导入文件的场景；可在 Datasette Lite 浏览器中直接试用。"
+  },
+  "d5c9eefd2b8baa7f": {
+    "guid": "d5c9eefd2b8baa7f",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: BreadPilot Update v0.6.1 – 3D electronics lab for Pico and Arduino Uno",
+    "link": "https://github.com/Prestical/BreadPilot",
+    "original_text": "Comments",
+    "published": 1797880901.0,
+    "ai_summary": "- **意义**：以 3D 虚拟实验室的形式降低硬件学习门槛，无需实体器件也能练习电路搭建。\n- **做了什么**：开源项目 BreadPilot 发布 v0.6.1 更新，定位为面向 Raspberry Pi Pico 与 Arduino Uno 的 3D 电子实验室。\n- **用途**：适合电子初学者和教学场景，可在动手接线前用软件搭建预演电路；代码托管于 GitHub。"
   },
   "3a638bcafc089876": {
     "guid": "3a638bcafc089876",
