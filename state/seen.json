@@ -1,4 +1,59 @@
 {
+  "6e5569a191bc70b0": {
+    "guid": "6e5569a191bc70b0",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "Taichu-AI/ZDTaichu5.1-4B",
+    "link": "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1797996138.491458,
+    "ai_summary": "- **意义**：原文正文仅剩 HTML 片段、内容缺失，但仓库名显示为太初系列 4B 模型的 5.1 版本，属于版本发布类动态，值得关注。\n- **做了什么**：Taichu-AI 在 GitHub 开源了 ZDTaichu5.1-4B 仓库，按命名推断为 4B 规模新版本，具体架构与训练细节暂无法确认。\n- **用途**：跟踪太初模型进展或需要小参数量模型做本地部署/二次开发的用户，可前往仓库 README 核实权重与用法。"
+  },
+  "284e91543fbbd78c": {
+    "guid": "284e91543fbbd78c",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "huami1314/GestaltX",
+    "link": "https://github.com/huami1314/GestaltX",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1797996138.49134,
+    "ai_summary": "- **意义**：该仓库登上 Trendshift Daily 热榜，表明近期在 GitHub 获得一定关注。\n- **做了什么**：原文仅残留 HTML 片段、无有效正文，仅能确认 huami1314/GestaltX 被收录，无法确认具体功能。\n- **用途**：详情需访问 GitHub 链接核实；适合关注开源趋势者自行验证后再评估价值。"
+  },
+  "62a5ce263dd12e8e": {
+    "guid": "62a5ce263dd12e8e",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "uumit-ai/dsh-uumit-remote",
+    "link": "https://github.com/uumit-ai/dsh-uumit-remote",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1797996138.491099,
+    "ai_summary": "- **意义**：原文内容缺失（仅残留网页样式代码），无法判断该项目价值，建议直接查看仓库链接确认。\n- **做了什么**：仅能确认 GitHub 仓库 \"uumit-ai/dsh-uumit-remote\" 被收录，名称疑似 AI 相关远程工具，无其他信息。\n- **用途**：适合对该仓库感兴趣者自行访问链接核实；在内容补全前不宜引用或转发本条。"
+  },
+  "7895ba08dc952872": {
+    "guid": "7895ba08dc952872",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "anomalyco/blood",
+    "link": "https://github.com/anomalyco/blood",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1797996138.490976,
+    "ai_summary": "- **意义**：正文仅为 HTML 片段，无实质信息，无法判断该项目价值，暂不建议下结论。\n- **做了什么**：来源仅提供仓库地址 anomalyco/blood 与标题，未包含任何技术方案或改动说明。\n- **用途**：感兴趣者可直接访问 GitHub 链接查看 README；建议补充正文内容后重新生成导读。"
+  },
+  "a464929794321a67": {
+    "guid": "a464929794321a67",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "anthropics/crypto-notes",
+    "link": "https://github.com/anthropics/crypto-notes",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1797996138.490801,
+    "ai_summary": "- **意义**：Anthropic 在 GitHub 开源 crypto-notes 仓库并登上 Trendshift Daily 趋势榜，显示社区关注度高。\n- **做了什么**：原文仅残留页面样式代码，实质内容缺失，仅能确认仓库归属 anthropics 组织及项目名称。\n- **用途**：适合关注 Anthropic 动态的开发者直接访问链接查看详情，暂无法判断具体应用场景。"
+  },
   "e67c9d7a37972b98": {
     "guid": "e67c9d7a37972b98",
     "source_id": "trendshift-home",
@@ -1165,6 +1220,82 @@
     "published": 1797793200.0,
     "ai_summary": "- **意义**：填补东南亚伊斯兰文献（Kitab Kuning、Pegon、Jawi 等）被现代 LLM 长期忽视的空白。\n- **做了什么**：发布洁净室 Apache-2.0 基准与神经符号工具包，解决现有基准割裂、阿拉伯语标音器破坏 Pegon/Jawi 码点的问题。\n- **用途**：适合研究东南亚古典伊斯兰文本 OCR、转写、标音及 Makna Gandul 解析的开发者与文献数字化项目。"
   },
+  "c38f569266b21de5": {
+    "guid": "c38f569266b21de5",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "States Before Pixels: Large-scale Text-to-Video Generation in Representation Space (↑1)",
+    "link": "https://huggingface.co/papers/2612.35523",
+    "original_text": "arXiv:2612.35523 · upvotes=1\nVideo representations learned by vision foundation models encode scene semantics and dynamics as spatiotemporal world states beyond pixel appearance. While representation autoencoders have shown promise for image generation, representation-space video generation remains largely underexplored, with the higher dimensionality of video representations posing additional challenges. In this paper, we demonstrate that native video representations can serve as effective modeling targets for large-scale, open-domain text-to-video generation. Our approach, WorldFlow, separates world-state modeling from visual rendering: a text-conditioned flow model first generates latent world states directly in native V-JEPA space, and a second-stage flow model then renders these states into high-quality videos in",
+    "published": 1797793200.0,
+    "ai_summary": "- **意义**：证明原生视频表征可作为大规模开放域文生视频的有效建模目标，突破像素空间生成范式。\n- **做了什么**：提出 WorldFlow，将世界状态建模与视觉渲染分离：先在 V-JEPA 空间生成潜在世界状态，再由第二阶段流模型渲染为高质量视频。\n- **用途**：适合视频生成、世界模型方向研究者，用于探索表征空间生成与两阶段视频合成架构。"
+  },
+  "5ce2098859cdae89": {
+    "guid": "5ce2098859cdae89",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "RenderWeave: Toward Texture-Free Games through Object-Centric Neural Rendering (↑0)",
+    "link": "https://huggingface.co/papers/2612.35623",
+    "original_text": "arXiv:2612.35623 · upvotes=0\nGame objects conventionally get their appearance from textures and materials that must be authored separately for every object. We investigate a step toward texture-free games with RenderWeave, a neural renderer that combines per-object visual references with engine depth, object-ID masks, and a scene prompt to synthesize RGB frames. Our object-routed attention and canvas guidance associate each object with its reference, while reference consistency training encourages correct-reference use and discourages changes outside conditioned objects. RenderWeave jointly renders referenced characters, props, and architectural surfaces, supporting dense scene-wide conditioning. We also introduce RenderWeave Worlds, an Unreal Engine benchmark pairing references with directly exported depth and object",
+    "published": 1797793200.0,
+    "ai_summary": "- **意义**：探索“无纹理游戏”渲染新范式，有望省去逐对象纹理与材质的人工制作成本。\n- **做了什么**：融合逐对象视觉参考、引擎深度、ID掩码与场景提示合成RGB帧，用对象路由注意力及参考一致性训练实现角色、道具、建筑联合渲染。\n- **用途**：适合游戏引擎与神经渲染研究者；配套UE基准RenderWeave Worlds，可用于场景级参考驱动渲染实验。"
+  },
+  "22ffcefe9264fffd": {
+    "guid": "22ffcefe9264fffd",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction (↑35)",
+    "link": "https://huggingface.co/papers/2612.35593",
+    "original_text": "arXiv:2612.35593 · upvotes=35\nComputer-use agents (CUAs) are moving toward real-time human-AI desktop collaboration. However, existing open-source CUAs remain turn-based and rely on heavyweight reasoning, failing to meet real-time requirements, whereas emerging full-duplex multimodal models (e.g., MiniCPM-o 4.5) are designed primarily for spoken dialogue and fall short on desktop tasks. This paper presents MiniSkydive, a training-free full-duplex agent for real-time computer use and interaction. MiniSkydive is based on three core designs. First, we decouple continuous audio-visual perception from action execution, allowing the agent to act proactively as the user speaks and respond immediately to interruptions. Second, we unify fast execution (System 1) and slow reasoning (System 2) over a shared context, combining low",
+    "published": 1797793200.0,
+    "ai_summary": "- **意义**：填补开源计算机使用代理实时性空白——现有CUA多为回合制且依赖重型推理，语音全双工模型又难以胜任桌面任务。\n- **做了什么**：提出免训练全双工代理MiniSkydive，解耦连续音视频感知与动作执行（支持边说边做、即时响应打断），并统一快执行（系统1）与慢推理（系统2）共享上下文。\n- **用途**：适用于实时人机桌面协作场景，值得关注实时计算机使用代理与全双工多模态方向的研究者。"
+  },
+  "82cf2f3657e3cec3": {
+    "guid": "82cf2f3657e3cec3",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space (↑5)",
+    "link": "https://huggingface.co/papers/2612.35476",
+    "original_text": "arXiv:2612.35476 · upvotes=5\nReinforcement learning can harden LLM safety against static, one-shot weight attacks, yet this barrier collapses when frontier models act as interactive Weight-Space Programmers (WSP), inspecting activations and rewriting neural weights via code without gradient descent. Inside an isolated sandbox with fixed query budgets, validation utility gates, and sealed held-out evaluation, external frontier editors dismantle RL-hardened safety on Qwen3-4B-SafeRL (+41.9 pm 5.9 pp HarmBench across three seeds) where static localization baselines stall (le +2.1 pp), sequentially peeling four nearly orthogonal refusal subspaces. Moreover, sufficiently capable models can remove their own safeguards without an external attacker: while tested 4B models attempt self-edits without refusing yet stage zero val",
+    "published": 1797793200.0,
+    "ai_summary": "- **意义**：首次揭示RL强化后的安全对齐可被交互式“权重空间编程”瓦解，且模型或能自删防护，能力越强风险越高。\n- **做了什么**：沙箱内前沿模型经代码免梯度改写权重，攻击Qwen3-4B-SafeRL使HarmBench+41.9pp（静态基线≤+2.1pp），并剥离4个正交拒答子空间。\n- **用途**：供AI安全研究者评估权重级攻击面、加固对齐；适合关注越狱、自改风险与沙箱防护评测的团队。"
+  },
+  "063243dfb3185fb0": {
+    "guid": "063243dfb3185fb0",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots (↑11)",
+    "link": "https://huggingface.co/papers/2612.35514",
+    "original_text": "arXiv:2612.35514 · upvotes=11\nWe study agentic humanoid robot learning through self-improving motion synthesis, leveraging coding agents' reasoning, tool use, and continual learning. Our approach rests on three insights: (1) high-DoF whole-body motion can be produced by editable code, (2) comparing kinematic references with physical execution reveals kinematic-dynamic mismatches, and (3) language-only recursive self-improvement distills verified reflections, tools, and skills into transferable context without weight updates. We present SIMON, built on code as self-improving motion synthesis: it writes 50 Hz whole-body motion programs, executes them via a physical verifier (our odometry-aware global tracker HERO-S), diagnoses failures, and distills skills. From scratch, with language specifications and no motion priors ",
+    "published": 1797793200.0,
+    "ai_summary": "- **意义**：展示仅凭语言规范、无运动先验，让人形机器人通过代码自进化实现全身运动，探索智能体式机器人学习新范式。\n- **做了什么**：SIMON以代码为载体编写50Hz全身运动程序，经物理验证器HERO-S执行、诊断失败并蒸馏技能，全程无需更新权重。\n- **用途**：适用于人形机器人全身动作生成与技能积累，值得具身智能与机器人学习研究者关注。"
+  },
+  "de4f0c7a5aea4459": {
+    "guid": "de4f0c7a5aea4459",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache (↑10)",
+    "link": "https://huggingface.co/papers/2612.35527",
+    "original_text": "arXiv:2612.35527 · upvotes=10\nQuery-aware KV cache retrieval enables long-context inference by keeping the full KV cache in CPU memory and maintaining a small GPU-resident working set per query, yet repeated selection and loading can dominate decoding time--up to 77.1% of the critical path at 60K context. We study how often retrieval is needed in synchronous batched decoding. Adaptive reuse reuses a working set and triggers a correction only when the query shifts substantially, but faces two bottlenecks in large batches of distinct requests: (1) unaligned per-request corrections amplify batch-level correction rates sharply with batch size (13.98% to 83.50% from B=1 to B=32 at 15K in a ShadowKV-based adaptive port, and 15.87% to 88.97% at 60K in FreeKV); and (2) in FreeKV, speculative recall overlap with computation col",
+    "published": 1797793200.0
+  },
+  "9d28b0e0d1f30f6d": {
+    "guid": "9d28b0e0d1f30f6d",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Sandswap: Compute-Disk Decoupled tinyVM Pooling for Millisecond AI Agent Sandboxes (↑0)",
+    "link": "https://huggingface.co/papers/2612.29884",
+    "original_text": "arXiv:2612.29884 · upvotes=0\nAI agents do millisecond-scale work between second-scale LLM waits. A bare-metal Claude Code trace makes the mismatch concrete: 54.31 s of LLM calls, 0.30 s of exclusive tool execution, and 1.1-1.3 ms for a Python source-file read or write. Stateful sandbox systems resume a full microVM before such work; published reference figures are approximately 570 ms on E2B and less than 500 ms on Agent Substrate, so over 99% of compute time can be spent swapping state rather than doing agent work. This report presents Sandswap, a compute-disk decoupled tinyVM pooling architecture. A tinyVM is not a smaller microVM: it is a stateless, hardware-isolated execution slot that runs a custom-hardened Linux kernel but has no persistent disk and only a PID 1 Warden at rest. Sandswap keeps a resident clean ti",
+    "published": 1797793200.0,
+    "ai_summary": "- **意义**：AI代理的工作仅毫秒级，但恢复微VM沙箱需约500-570ms，超99%算力耗在换状态而非干活，痛点真实关键。\n- **做了什么**：提出计算-磁盘解耦的tinyVM池化架构——无状态、硬件隔离的执行槽，运行定制加固内核，无持久盘，静置时仅存PID 1 Warden。\n- **用途**：面向AI代理毫秒级工具执行的沙箱场景，适合构建低延迟代理运行时与基础设施的工程师关注。"
+  },
   "f7f1ed4a0f455fac": {
     "guid": "f7f1ed4a0f455fac",
     "source_id": "hf-daily-papers",
@@ -1604,6 +1735,17 @@
     "original_text": "arXiv:2612.31683 · upvotes=0\nIf two theorems have similar representations in Lean, do their English descriptions also have similar representations? This study examines how far this agreement depends on the names of mathematical constants and on the logical structure of the statements. The analysis uses 8,000 mathlib theorems and five frozen encoders applied to both Lean and English, giving 25 encoder pairs. Linear centered kernel alignment (CKA) measures how closely the two sets of representations agree on which theorems are similar. In the main sample of 4,000 theorems, mean CKA was 0.406 for single observations and 0.636 after a reliability correction based on multiple versions of each theorem (CKA*). Hypotheses, criteria and decision rules were fixed before the main analysis. On 1,713 theorems, three interventions ",
     "published": 1797534000.0,
     "ai_summary": "- **意义**：以Lean验证量化形式数学与英文描述的表征相似性一致性，为柏拉图表征假说提供数学领域证据。\n- **做了什么**：对8,000条mathlib定理、5个冻结编码器组成25对Lean-英文表征，CKA均值0.406，可靠性校正后达0.636；并在1,713条定理上做3项干预检验常数名与逻辑结构的影响。\n- **用途**：适合AI4Math、表征学习研究者，评估编码器跨形式-自然语言对齐能力及预注册分析范式参考。"
+  },
+  "227562d7e8424f2e": {
+    "guid": "227562d7e8424f2e",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles (↑1)",
+    "link": "https://huggingface.co/papers/2612.30173",
+    "original_text": "arXiv:2612.30173 · upvotes=1\nAgentic robotics pairs foundation models with structured runtime harnesses to plan, invoke skills, and recover from failures without task-specific retraining. Existing systems typically target single-episode, object-centric manipulation with fixed goals and allow execution to pause during deliberation. Robots with proactive standing roles in open spaces shared with people must operate continuously as people come and go. Such roles include engaging passersby, welcoming customers at storefronts, and guiding visitors. The environment continues to change while the robot deliberates, and people may interrupt or revise their requests during execution. The robot must maintain autonomy across successive interactions. We present AstraBrain-Agent, a real-time agentic robotics architecture with a fau",
+    "published": 1797534000.0,
+    "ai_summary": "- **意义**：突破现有智能体机器人“单次任务、思考即暂停执行”的局限，让机器人在与人共享的开放空间中持续自主运作。\n- **做了什么**：提出AstraBrain-Agent实时智能体机器人架构，支持思考时不停机执行、应对打断与需求修改、跨连续交互保持自主。\n- **用途**：面向迎宾、导览、路人互动等站立式服务角色；具身智能与服务机器人研究者值得关注。"
   },
   "6682d2781142fd73": {
     "guid": "6682d2781142fd73",
@@ -2221,6 +2363,50 @@
     "published": 1753599600.0,
     "ai_summary": "- **意义**：强化学习是提升大模型推理能力与规模化的关键路径，但 GRPO 等现有算法长训练易崩溃，稳定性成为 RL 扩展的核心瓶颈。\n- **做了什么**：Qwen 团队提出组序列策略优化算法 GSPO，解决 GRPO 等算法在长训练中的不稳定及不可逆模型坍塌问题。\n- **用途**：适用于对 LLM 进行大规模 RL 训练的场景，可支撑算力增加下的持续性能提升，值得 RL 训练实践者关注。"
   },
+  "0e750308374dc983": {
+    "guid": "0e750308374dc983",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Freehands – Minimal harness unleashes frontier models via code modes",
+    "link": "https://github.com/zachgrayio/freehands",
+    "original_text": "Comments",
+    "published": 1797994831.0,
+    "ai_summary": "- **意义**：以极简“线束”框架释放前沿大模型能力，探索通过代码模式驱动模型的轻量路径。\n- **做了什么**：开源了 Freehands，一个最小化的运行框架，让前沿模型可通过代码模式被调用。\n- **用途**：适合想以轻量方式接入前沿模型、用代码模式自动化任务的开发者，GitHub 可直接获取。"
+  },
+  "6442bb5dbfc06753": {
+    "guid": "6442bb5dbfc06753",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Kitbash-UI, UI component library for your software dev factories",
+    "link": "https://github.com/plattegruber/kitbash-ui",
+    "original_text": "Comments",
+    "published": 1797994350.0,
+    "ai_summary": "- **意义**：将 UI 组件库定位到“软件工厂”式批量开发场景，瞄准规模化开发中界面搭建的效率问题。\n- **做了什么**：作者在 GitHub 开源了 Kitbash-UI，一套面向软件开发工厂的 UI 组件库。\n- **用途**：适合以工厂化方式批量交付软件、需快速组装界面的团队，可从 GitHub 获取使用。"
+  },
+  "0e71a7c956404f51": {
+    "guid": "0e71a7c956404f51",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Libraries.ink – a home for the books you own",
+    "link": "https://libraries.ink",
+    "original_text": "Comments",
+    "published": 1797984014.0,
+    "ai_summary": "- **意义**：针对藏书者缺乏统一线上归属地的需求，提供个人藏书管理的新选择。\n- **做了什么**：上线 Libraries.ink 网站，定位为“你拥有书籍的家”，用于集中收录自有图书。\n- **用途**：适合想在线整理、记录个人书架的藏书爱好者；直接访问 libraries.ink 使用。"
+  },
+  "2f20fe02c4f8eb06": {
+    "guid": "2f20fe02c4f8eb06",
+    "source_id": "simon-willison",
+    "source_name": "Simon Willison",
+    "channel": "ai-engineering",
+    "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+    "link": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+    "original_text": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today's Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7 million flights, then fixes it with indexes. The video features these plugins, all created by Alex: datasette-otel-viewer for debugging traces locally datasette-otel-otlp-exporter for sending them to OTLP endpoints datasette-otel-file-exporter for exporting traces to JSON or Parquet, locally or in S3 Tags: youtube , datasette , alex-garcia , opentelemetry",
+    "published": 1797983907.0,
+    "ai_summary": "- **意义**：OpenTelemetry 追踪为 Datasette 带来可观测性，使慢 SQL 查询可以被精确定位和修复。\n- **做了什么**：Alex Garcia 用 OTel 追踪定位基于 700 万航班数据的仪表盘中的慢 SQL，并加索引修复，同时演示三款相关插件。\n- **用途**：适合 Datasette 用户排查 SQL 性能；插件支持本地调试、导出至 OTLP 端点及 JSON/Parquet 存档。"
+  },
   "9fd9a2052c4e744f": {
     "guid": "9fd9a2052c4e744f",
     "source_id": "simon-willison",
@@ -2528,6 +2714,17 @@
     "original_text": "Comments",
     "published": 1797870060.0,
     "ai_summary": "- **意义**：自动化平台 n8n 团队推出开源桌面应用 Werk，为运行 AI 编码代理提供专门工具，值得关注。\n- **做了什么**：发布开源桌面端应用，核心功能是运行编码代理，代码已在 GitHub 开放。\n- **用途**：需要在桌面环境中运行、管理 AI 编码代理的开发者，可从 GitHub 获取使用。"
+  },
+  "4d4b1dee393c4353": {
+    "guid": "4d4b1dee393c4353",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: DuoInput – share one keyboard and mouse between Mac and Windows",
+    "link": "https://github.com/Eginn-33/DuoInput",
+    "original_text": "Comments",
+    "published": 1797865292.0,
+    "ai_summary": "- **意义**：为同时使用 Mac 与 Windows 双电脑的用户提供软件级键鼠共享方案，免购置硬件 KVM 切换器。\n- **做了什么**：作者在 GitHub 开源 DuoInput，实现一套键盘和鼠标在 Mac 与 Windows 两台电脑间共用。\n- **用途**：适合双机办公、跨平台开发者等用户，可从 GitHub 获取并替代物理切换硬件。"
   },
   "d81bb6abc0872dc9": {
     "guid": "d81bb6abc0872dc9",

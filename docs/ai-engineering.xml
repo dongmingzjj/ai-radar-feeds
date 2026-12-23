@@ -5,8 +5,44 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml</link>
     <description>Simon Willison / Lil'Log / Anthropic Eng / DeepMind / Google Research / BAIR / TLDR AI / Ollama / HN / r/LocalLLaMA</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 23 Dec 2026 00:23:15 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 03:25:40 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[HN Show] Show HN: Freehands – Minimal harness unleashes frontier models via code modes</title>
+      <link>https://github.com/zachgrayio/freehands</link>
+      <guid isPermaLink="false">0e750308374dc983</guid>
+      <pubDate>Wed, 23 Dec 2026 03:00:31 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：以极简“线束”框架释放前沿大模型能力，探索通过代码模式驱动模型的轻量路径。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：开源了 Freehands，一个最小化的运行框架，让前沿模型可通过代码模式被调用。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合想以轻量方式接入前沿模型、用代码模式自动化任务的开发者，GitHub 可直接获取。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/zachgrayio/freehands'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Kitbash-UI, UI component library for your software dev factories</title>
+      <link>https://github.com/plattegruber/kitbash-ui</link>
+      <guid isPermaLink="false">6442bb5dbfc06753</guid>
+      <pubDate>Wed, 23 Dec 2026 02:52:30 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将 UI 组件库定位到“软件工厂”式批量开发场景，瞄准规模化开发中界面搭建的效率问题。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：作者在 GitHub 开源了 Kitbash-UI，一套面向软件开发工厂的 UI 组件库。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合以工厂化方式批量交付软件、需快速组装界面的团队，可从 GitHub 获取使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/plattegruber/kitbash-ui'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Libraries.ink – a home for the books you own</title>
+      <link>https://libraries.ink</link>
+      <guid isPermaLink="false">0e71a7c956404f51</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:14 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：针对藏书者缺乏统一线上归属地的需求，提供个人藏书管理的新选择。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：上线 Libraries.ink 网站，定位为“你拥有书籍的家”，用于集中收录自有图书。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合想在线整理、记录个人书架的藏书爱好者；直接访问 libraries.ink 使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://libraries.ink'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Simon Willison] Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)</title>
+      <link>https://simonwillison.net/2026/Dec/22/opentelemetry-traces/</link>
+      <guid isPermaLink="false">2f20fe02c4f8eb06</guid>
+      <pubDate>Tue, 22 Dec 2026 23:58:27 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：OpenTelemetry 追踪为 Datasette 带来可观测性，使慢 SQL 查询可以被精确定位和修复。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：Alex Garcia 用 OTel 追踪定位基于 700 万航班数据的仪表盘中的慢 SQL，并加索引修复，同时演示三款相关插件。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合 Datasette 用户排查 SQL 性能；插件支持本地调试、导出至 OTLP 端点及 JSON/Parquet 存档。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/22/opentelemetry-traces/'>查看原文 ↗</a></p><p style='margin:0'>Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today&#x27;s Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7 million flights, then fixes it with indexes. The video features these plugins, all created by Alex: datasette-otel-viewer for debugging traces locally datasette-otel-otlp-exporter for sending them to OTLP endpoints datasette-otel-file-exporter for exporting traces to JSON or Parquet, locally or in S3 Tags: youtube , datasette , alex-garcia , opentelemetry</p></div>]]></description>
+    </item>
     <item>
       <title>[Simon Willison] datasette-export-database 0.3a3</title>
       <link>https://simonwillison.net/2026/Dec/22/datasette-export-database/</link>
@@ -260,6 +296,15 @@
 <p style='margin:4px 0'><strong>用途</strong>：需要在桌面环境中运行、管理 AI 编码代理的开发者，可从 GitHub 获取使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/n8n-io/werk'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
     <item>
+      <title>[HN Show] Show HN: DuoInput – share one keyboard and mouse between Mac and Windows</title>
+      <link>https://github.com/Eginn-33/DuoInput</link>
+      <guid isPermaLink="false">4d4b1dee393c4353</guid>
+      <pubDate>Mon, 21 Dec 2026 15:01:32 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为同时使用 Mac 与 Windows 双电脑的用户提供软件级键鼠共享方案，免购置硬件 KVM 切换器。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：作者在 GitHub 开源 DuoInput，实现一套键盘和鼠标在 Mac 与 Windows 两台电脑间共用。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合双机办公、跨平台开发者等用户，可从 GitHub 获取并替代物理切换硬件。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/Eginn-33/DuoInput'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
       <title>[HN Show] Show HN: Free EU stock prices API thanks to EU reg. MiFID II</title>
       <link>https://sparcero.com/apis/eu-uk-exchanges/</link>
       <guid isPermaLink="false">d81bb6abc0872dc9</guid>
@@ -501,51 +546,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：把“杯盖饮用孔朝哪”这个日常小问题做成可交互网页，趣味性与科普性兼备。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：作者搭建网页，探讨外带咖啡杯盖饮用孔朝向不同方向的差异与更优选择。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合对趣味可视化、生活小物理感兴趣的人在线体验；咖啡爱好者尤佳。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://suvakov.github.io/vibes/CoffeeCupNavigation/index.html'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Supergif – Rethinking GIF compression 38 years later</title>
-      <link>https://github.com/jordanful/supergif</link>
-      <guid isPermaLink="false">e8e23f59c71326ef</guid>
-      <pubDate>Fri, 18 Dec 2026 13:13:40 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：GIF 格式诞生 38 年来压缩方案少有革新，该项目重新审视这一老旧标准，值得关注。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：推出 Supergif 开源项目，对 GIF 的压缩方式重新设计，代码托管在 GitHub。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合需要处理 GIF 的开发者，以及关注图像/动图压缩技术演进的人。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/jordanful/supergif'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[TLDR AI] Mistral 5 🚀, Inkling Interaction 👀, Perplexity for Engineering 🧑‍💻</title>
-      <link>https://tldr.tech/ai/2026-12-18</link>
-      <guid isPermaLink="false">2419a06cfa01175f</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：本期汇总三条AI主线动态——Mistral新模型、交互方向新项目、Perplexity进军工程领域，覆盖模型与应用两层。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：标题显示Mistral 5正式发布、Inkling Interaction项目亮相、Perplexity推出面向工程场景的产品。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合追踪大模型发布、人机交互研究与AI开发者工具的读者，点击链接查看各条详情。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：TLDR AI）· <a href='https://tldr.tech/ai/2026-12-18'>查看原文 ↗</a></p><p style='margin:0'>Mistral 5 🚀, Inkling Interaction 👀, Perplexity for Engineering 🧑‍💻</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Tiny Camera with Lidar and SLAM for drones and robots</title>
-      <link>https://mightycamera.com/pro</link>
-      <guid isPermaLink="false">5131ca44a5f60abd</guid>
-      <pubDate>Thu, 17 Dec 2026 17:41:40 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：把激光雷达与SLAM集成进微型相机，有望降低无人机和机器人空间感知方案的门槛与复杂度。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：开发者在HN发布MightyCamera Pro——一款带LiDAR、支持SLAM的微型相机模块，用于定位与建图。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合无人机、机器人及自主导航领域开发者关注，可考察其避障、导航等感知场景的适配性。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://mightycamera.com/pro'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[TLDR AI] Gemini Titanium 🔐, Muse Video 2 🎬, Jev 1.16 💡</title>
-      <link>https://tldr.tech/ai/2026-12-17</link>
-      <guid isPermaLink="false">31dfd018a1d49393</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：TLDR AI 本期汇总三则动态——Gemini Titanium、Muse Video 2、Jev 1.16，值得跟进后续细节。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：来源仅披露名称：Gemini Titanium（含安全暗示）、Muse Video 2（视频方向）、Jev 更新至 1.16。</p>
-<p style='margin:4px 0'><strong>用途</strong>：具体功能需查看原文链接；适合想追踪新模型与视频工具动态的读者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：TLDR AI）· <a href='https://tldr.tech/ai/2026-12-17'>查看原文 ↗</a></p><p style='margin:0'>Gemini Titanium 🔐, Muse Video 2 🎬, Jev 1.16 💡</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Google DeepMind] Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1</title>
-      <link>https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/</link>
-      <guid isPermaLink="false">15067bbd146871b1</guid>
-      <pubDate>Wed, 16 Dec 2026 20:03:38 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Google DeepMind 推出两款新模型，将自然对话能力推向新前沿，是实时语音交互方向的重要进展。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：发布 Gemini Live 1 与 Gemini Live Duplex 1，聚焦实现更自然的实时对话体验。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用于语音助手等实时对话场景；关注对话式 AI 演进的开发者与产品团队值得跟踪。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Google DeepMind）· <a href='https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/'>查看原文 ↗</a></p><p style='margin:0'>Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1</p></div>]]></description>
     </item>
   </channel>
 </rss>

@@ -5,8 +5,53 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml</link>
     <description>Trendshift 实时趋势/Signal + GitHub Trending + 近 30 天新热 AI 仓库 + HelloGitHub</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 23 Dec 2026 00:23:15 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 03:25:40 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Trendshift Daily] Taichu-AI/ZDTaichu5.1-4B</title>
+      <link>https://github.com/Taichu-AI/ZDTaichu5.1-4B</link>
+      <guid isPermaLink="false">6e5569a191bc70b0</guid>
+      <pubDate>Wed, 23 Dec 2026 03:22:18 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：原文正文仅剩 HTML 片段、内容缺失，但仓库名显示为太初系列 4B 模型的 5.1 版本，属于版本发布类动态，值得关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：Taichu-AI 在 GitHub 开源了 ZDTaichu5.1-4B 仓库，按命名推断为 4B 规模新版本，具体架构与训练细节暂无法确认。</p>
+<p style='margin:4px 0'><strong>用途</strong>：跟踪太初模型进展或需要小参数量模型做本地部署/二次开发的用户，可前往仓库 README 核实权重与用法。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/Taichu-AI/ZDTaichu5.1-4B'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] huami1314/GestaltX</title>
+      <link>https://github.com/huami1314/GestaltX</link>
+      <guid isPermaLink="false">284e91543fbbd78c</guid>
+      <pubDate>Wed, 23 Dec 2026 03:22:18 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该仓库登上 Trendshift Daily 热榜，表明近期在 GitHub 获得一定关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文仅残留 HTML 片段、无有效正文，仅能确认 huami1314/GestaltX 被收录，无法确认具体功能。</p>
+<p style='margin:4px 0'><strong>用途</strong>：详情需访问 GitHub 链接核实；适合关注开源趋势者自行验证后再评估价值。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/huami1314/GestaltX'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] uumit-ai/dsh-uumit-remote</title>
+      <link>https://github.com/uumit-ai/dsh-uumit-remote</link>
+      <guid isPermaLink="false">62a5ce263dd12e8e</guid>
+      <pubDate>Wed, 23 Dec 2026 03:22:18 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：原文内容缺失（仅残留网页样式代码），无法判断该项目价值，建议直接查看仓库链接确认。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：仅能确认 GitHub 仓库 &quot;uumit-ai/dsh-uumit-remote&quot; 被收录，名称疑似 AI 相关远程工具，无其他信息。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合对该仓库感兴趣者自行访问链接核实；在内容补全前不宜引用或转发本条。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/uumit-ai/dsh-uumit-remote'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] anomalyco/blood</title>
+      <link>https://github.com/anomalyco/blood</link>
+      <guid isPermaLink="false">7895ba08dc952872</guid>
+      <pubDate>Wed, 23 Dec 2026 03:22:18 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：正文仅为 HTML 片段，无实质信息，无法判断该项目价值，暂不建议下结论。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：来源仅提供仓库地址 anomalyco/blood 与标题，未包含任何技术方案或改动说明。</p>
+<p style='margin:4px 0'><strong>用途</strong>：感兴趣者可直接访问 GitHub 链接查看 README；建议补充正文内容后重新生成导读。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/anomalyco/blood'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] anthropics/crypto-notes</title>
+      <link>https://github.com/anthropics/crypto-notes</link>
+      <guid isPermaLink="false">a464929794321a67</guid>
+      <pubDate>Wed, 23 Dec 2026 03:22:18 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Anthropic 在 GitHub 开源 crypto-notes 仓库并登上 Trendshift Daily 趋势榜，显示社区关注度高。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文仅残留页面样式代码，实质内容缺失，仅能确认仓库归属 anthropics 组织及项目名称。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合关注 Anthropic 动态的开发者直接访问链接查看详情，暂无法判断具体应用场景。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/anthropics/crypto-notes'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
     <item>
       <title>[Trendshift Daily] HuhDept/WinRust</title>
       <link>https://github.com/HuhDept/WinRust</link>
@@ -514,65 +559,6 @@
       <pubDate>Sun, 20 Dec 2026 09:02:51 +0000</pubDate>
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：聚合 3,823+ 个可复用 AI 智能体技能，跨 Claude Code、Cursor 等多种工具共享，降低重复造轮子成本。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：提供大型技能目录；AAS Core 支持本地目录发现、智能体自主选择与计划预览，配套 CLI</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/sickn33/agentic-awesome-skills'>查看原文 ↗</a></p><p style='margin:0'>Python · 91 stars today — 3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Daily] Leonxlnx/cinetic (TypeScript · 1,319 stars today)</title>
-      <link>https://github.com/Leonxlnx/cinetic</link>
-      <guid isPermaLink="false">714f33d127c2299f</guid>
-      <pubDate>Sun, 20 Dec 2026 09:02:51 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：用代码驱动电影级发布影片与动效创作，让 AI 编码代理当“导演”，代表设计工作代码化的新方向。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：基于 TypeScript 构建，以代码形式生成 cinematic 发布影片和动态设计，可由编码智能体编排执行。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合开发者或产品团队快速产出产品发布视频、开场动画，最值得关注的是使用 AI 编码代理的用户。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/Leonxlnx/cinetic'>查看原文 ↗</a></p><p style='margin:0'>TypeScript · 1,319 stars today — Cinematic launch films and motion design from code, directed by your coding agent.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Daily] google/GNM (Python · 351 stars today)</title>
-      <link>https://github.com/google/GNM</link>
-      <guid isPermaLink="false">599e532553bae603</guid>
-      <pubDate>Sun, 20 Dec 2026 09:02:51 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Google 开源参数化人体模型与感知栈生态，为人体的数字化建模提供开放标准。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：构建开放的参数化人体模型生态，首个组件为 GNM Head 头部模型。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用于 3D 人体感知与数字人研发，值得人体建模、视觉方向开发者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/google/GNM'>查看原文 ↗</a></p><p style='margin:0'>Python · 351 stars today — An open ecosystem of parametric human models and perception stacks, starting with GNM Head.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] NVIDIA/NOCA</title>
-      <link>https://github.com/NVIDIA/NOCA</link>
-      <guid isPermaLink="false">7c7a8479067ced91</guid>
-      <pubDate>Sun, 20 Dec 2026 09:02:50 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：NVIDIA 旗下仓库 NOCA 登上 Trendshift 每日热榜，官方新项目值得关注。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：原文正文缺失，仅残留 HTML 片段，具体功能与技术方案无法确认。</p>
-<p style='margin:4px 0'><strong>用途</strong>：详情需访问 GitHub 链接查看，适合</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/NVIDIA/NOCA'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] jonathanmuller/NoModem</title>
-      <link>https://github.com/jonathanmuller/NoModem</link>
-      <guid isPermaLink="false">8e9f65c478aa035a</guid>
-      <pubDate>Sun, 20 Dec 2026 09:02:50 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：NoModem 登上 Trendshift 每日趋势榜，近期受关注，但原文正文缺失，具体价值待查证。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：来源仅含仓库名 jonathanmuller/NoModem 与链接，正文为网页残留代码，未提供任何功能描述。</p>
-<p style='margin:4px 0'><strong>用途</strong>：建议直接访问 GitHub 链接查看 README 获取详情，适合关注趋势项目者自行核实。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/jonathanmuller/NoModem'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] KrisWuli006/k-graph-saas</title>
-      <link>https://github.com/KrisWuli006/k-graph-saas</link>
-      <guid isPermaLink="false">3d433b42fb9662b5</guid>
-      <pubDate>Sun, 20 Dec 2026 09:02:50 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'>Let me analyze this request. The source content is extremely sparse - it&#x27;s from a GitHub repository &quot;KrisWuli006/k-graph-saas&quot; on Trendshift Daily, but the actual content is just some HTML fragments (&quot;ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;) which is leftover markup from a webpage scrape, not meaningful content.</p>
-<p style='margin:4px 0'>The instruction says: &quot;严格基于上面提供的内容，不要编造未提及的数字或功能&quot; (Strictly based on the content provided above, do not fabricate numbers or features not mentioned).</p>
-<p style='margin:4px 0'>So I only know:</p>
-<p style='margin:4px 0'>Repo name: k-graph-saas</p>
-<p style='margin:4px 0'>Owner: KrisWuli006</p>
-<p style='margin:4px 0'>It appeared on Trendshift Daily (a GitHub trending tracker)</p>
-<p style='margin:4px 0'>The content itself is corrupted/empty HTML fragments</p>
-<p style='margin:4px 0'>From the name alone, I can infer it&#x27;s likely a knowledge graph SaaS project, but the instruction says not to fabricate. However, the format demands 3 bullet points. I need to be honest about the limited information while still being useful.</p>
-<p style='margin:4px 0'>The best approach: state what&#x27;s verifiable - it&#x27;s a GitHub project trending on Trendshift Daily, named k-graph-saas, by KrisWuli006. I can note the name suggests a knowledge graph SaaS but should be careful. Actually, &quot;k-graph-saas&quot; - &quot;k-graph&quot; likely means knowledge graph, &quot;saas&quot; means SaaS. Inferring from the repo name itself is reasonable and not fabricating numbers or features - it&#x27;s a light inference. But the instruction is strict: &quot;严格基于上面提供的内容，不要编造未提及的数字或功能&quot; - don&#x27;t fabricate numbers or functions not mentioned. The name inference is a gray area. I think mentioning it as an inference (&quot;从命名看&quot;) is acceptable and honest, but I should flag that the original content is incomplete/failed to load.</p>
-<p style='margin:4px 0'>Given the persona: 克制、精准 - restrained and precise. I should output the 3-line format as demanded, being honest about the information gap.</p>
-<p style='margin:4px 0'>Let me draft:</p>
-<p style='margin:4px 0'><strong>意义</strong>：该项目登上 Trendshift 每日趋势榜，说明近期在 GitHub 上获得关注度，值得留意。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：仓库名为 k-graph-saas（作者 KrisWuli006），从命名推测为知识图谱类 SaaS 项目；原文仅剩页面碎片，具体功能未提供。</p>
-<p style='margin:4px 0'><strong>用途</strong>：对知识图谱/SaaS 方向感兴趣者可访问仓库链接查看详情；因原始内容缺失，暂无法给出更具体说明。</p>
-<p style='margin:4px 0'>Each line should be under 60 characters. Let me check:</p>
-<p style='margin:4px 0'>Line 1: &quot;该项目登上 Trendshift 每日趋势榜，说明近期在 GitHub 上获得关注度，值得留意。&quot; - roughly 40 chars, fine.</p>
-<p style='margin:4px 0'>Line 2: &quot;仓库名为 k-graph-saas（作者 KrisWuli006），从命名推测为</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/KrisWuli006/k-graph-saas'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
     </item>
   </channel>
 </rss>

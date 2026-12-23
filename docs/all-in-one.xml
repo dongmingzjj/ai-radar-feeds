@@ -5,8 +5,71 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml</link>
     <description>精选 AI 一手信源与趋势仓库订阅源（Trendshift / GitHub Trending / HF Daily Papers / 模型与工程博客），每条保留原文并附 GLM-5.3-Flash 结构化中文导读。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 23 Dec 2026 00:23:15 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 03:25:40 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Trendshift Daily] Taichu-AI/ZDTaichu5.1-4B</title>
+      <link>https://github.com/Taichu-AI/ZDTaichu5.1-4B</link>
+      <guid isPermaLink="false">6e5569a191bc70b0</guid>
+      <pubDate>Wed, 23 Dec 2026 03:22:18 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：原文正文仅剩 HTML 片段、内容缺失，但仓库名显示为太初系列 4B 模型的 5.1 版本，属于版本发布类动态，值得关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：Taichu-AI 在 GitHub 开源了 ZDTaichu5.1-4B 仓库，按命名推断为 4B 规模新版本，具体架构与训练细节暂无法确认。</p>
+<p style='margin:4px 0'><strong>用途</strong>：跟踪太初模型进展或需要小参数量模型做本地部署/二次开发的用户，可前往仓库 README 核实权重与用法。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/Taichu-AI/ZDTaichu5.1-4B'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] huami1314/GestaltX</title>
+      <link>https://github.com/huami1314/GestaltX</link>
+      <guid isPermaLink="false">284e91543fbbd78c</guid>
+      <pubDate>Wed, 23 Dec 2026 03:22:18 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该仓库登上 Trendshift Daily 热榜，表明近期在 GitHub 获得一定关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文仅残留 HTML 片段、无有效正文，仅能确认 huami1314/GestaltX 被收录，无法确认具体功能。</p>
+<p style='margin:4px 0'><strong>用途</strong>：详情需访问 GitHub 链接核实；适合关注开源趋势者自行验证后再评估价值。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/huami1314/GestaltX'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] uumit-ai/dsh-uumit-remote</title>
+      <link>https://github.com/uumit-ai/dsh-uumit-remote</link>
+      <guid isPermaLink="false">62a5ce263dd12e8e</guid>
+      <pubDate>Wed, 23 Dec 2026 03:22:18 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：原文内容缺失（仅残留网页样式代码），无法判断该项目价值，建议直接查看仓库链接确认。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：仅能确认 GitHub 仓库 &quot;uumit-ai/dsh-uumit-remote&quot; 被收录，名称疑似 AI 相关远程工具，无其他信息。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合对该仓库感兴趣者自行访问链接核实；在内容补全前不宜引用或转发本条。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/uumit-ai/dsh-uumit-remote'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] anomalyco/blood</title>
+      <link>https://github.com/anomalyco/blood</link>
+      <guid isPermaLink="false">7895ba08dc952872</guid>
+      <pubDate>Wed, 23 Dec 2026 03:22:18 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：正文仅为 HTML 片段，无实质信息，无法判断该项目价值，暂不建议下结论。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：来源仅提供仓库地址 anomalyco/blood 与标题，未包含任何技术方案或改动说明。</p>
+<p style='margin:4px 0'><strong>用途</strong>：感兴趣者可直接访问 GitHub 链接查看 README；建议补充正文内容后重新生成导读。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/anomalyco/blood'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] anthropics/crypto-notes</title>
+      <link>https://github.com/anthropics/crypto-notes</link>
+      <guid isPermaLink="false">a464929794321a67</guid>
+      <pubDate>Wed, 23 Dec 2026 03:22:18 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Anthropic 在 GitHub 开源 crypto-notes 仓库并登上 Trendshift Daily 趋势榜，显示社区关注度高。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文仅残留页面样式代码，实质内容缺失，仅能确认仓库归属 anthropics 组织及项目名称。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合关注 Anthropic 动态的开发者直接访问链接查看详情，暂无法判断具体应用场景。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/anthropics/crypto-notes'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Freehands – Minimal harness unleashes frontier models via code modes</title>
+      <link>https://github.com/zachgrayio/freehands</link>
+      <guid isPermaLink="false">0e750308374dc983</guid>
+      <pubDate>Wed, 23 Dec 2026 03:00:31 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：以极简“线束”框架释放前沿大模型能力，探索通过代码模式驱动模型的轻量路径。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：开源了 Freehands，一个最小化的运行框架，让前沿模型可通过代码模式被调用。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合想以轻量方式接入前沿模型、用代码模式自动化任务的开发者，GitHub 可直接获取。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/zachgrayio/freehands'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Kitbash-UI, UI component library for your software dev factories</title>
+      <link>https://github.com/plattegruber/kitbash-ui</link>
+      <guid isPermaLink="false">6442bb5dbfc06753</guid>
+      <pubDate>Wed, 23 Dec 2026 02:52:30 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将 UI 组件库定位到“软件工厂”式批量开发场景，瞄准规模化开发中界面搭建的效率问题。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：作者在 GitHub 开源了 Kitbash-UI，一套面向软件开发工厂的 UI 组件库。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合以工厂化方式批量交付软件、需快速组装界面的团队，可从 GitHub 获取使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/plattegruber/kitbash-ui'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[Trendshift Daily] HuhDept/WinRust</title>
       <link>https://github.com/HuhDept/WinRust</link>
@@ -15,6 +78,24 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该项目登上 Trendshift Daily 趋势榜，名称暗示 Windows 相关 Rust 项目，但原文未提供实质内容，价值待核实。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：抓取的原文仅为残留的 CSS 类名片段，无任何功能、技术或改动描述，具体内容不明。</p>
 <p style='margin:4px 0'><strong>用途</strong>：感兴趣者请直接访问 GitHub 链接查看 README，本条导读仅供参考，勿作为评估依据。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/HuhDept/WinRust'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Libraries.ink – a home for the books you own</title>
+      <link>https://libraries.ink</link>
+      <guid isPermaLink="false">0e71a7c956404f51</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:14 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：针对藏书者缺乏统一线上归属地的需求，提供个人藏书管理的新选择。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：上线 Libraries.ink 网站，定位为“你拥有书籍的家”，用于集中收录自有图书。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合想在线整理、记录个人书架的藏书爱好者；直接访问 libraries.ink 使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://libraries.ink'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Simon Willison] Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)</title>
+      <link>https://simonwillison.net/2026/Dec/22/opentelemetry-traces/</link>
+      <guid isPermaLink="false">2f20fe02c4f8eb06</guid>
+      <pubDate>Tue, 22 Dec 2026 23:58:27 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：OpenTelemetry 追踪为 Datasette 带来可观测性，使慢 SQL 查询可以被精确定位和修复。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：Alex Garcia 用 OTel 追踪定位基于 700 万航班数据的仪表盘中的慢 SQL，并加索引修复，同时演示三款相关插件。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合 Datasette 用户排查 SQL 性能；插件支持本地调试、导出至 OTLP 端点及 JSON/Parquet 存档。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/22/opentelemetry-traces/'>查看原文 ↗</a></p><p style='margin:0'>Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today&#x27;s Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7 million flights, then fixes it with indexes. The video features these plugins, all created by Alex: datasette-otel-viewer for debugging traces locally datasette-otel-otlp-exporter for sending them to OTLP endpoints datasette-otel-file-exporter for exporting traces to JSON or Parquet, locally or in S3 Tags: youtube , datasette , alex-garcia , opentelemetry</p></div>]]></description>
     </item>
     <item>
       <title>[Simon Willison] datasette-export-database 0.3a3</title>
@@ -494,6 +575,15 @@
 <p style='margin:4px 0'><strong>用途</strong>：适合希望提升 AI 使用效率的用户按场景查阅、直接套用提示词。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Google AI Blog）· <a href='https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/'>查看原文 ↗</a></p><p style='margin:0'>Here are 70 of Google&#x27;s most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.</p></div>]]></description>
     </item>
     <item>
+      <title>[HN Show] Show HN: DuoInput – share one keyboard and mouse between Mac and Windows</title>
+      <link>https://github.com/Eginn-33/DuoInput</link>
+      <guid isPermaLink="false">4d4b1dee393c4353</guid>
+      <pubDate>Mon, 21 Dec 2026 15:01:32 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为同时使用 Mac 与 Windows 双电脑的用户提供软件级键鼠共享方案，免购置硬件 KVM 切换器。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：作者在 GitHub 开源 DuoInput，实现一套键盘和鼠标在 Mac 与 Windows 两台电脑间共用。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合双机办公、跨平台开发者等用户，可从 GitHub 获取并替代物理切换硬件。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/Eginn-33/DuoInput'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
       <title>[OpenAI News] Introducing OpenAI Voyager</title>
       <link>https://openai.com/index/voyager</link>
       <guid isPermaLink="false">ad37755d489c8e1a</guid>
@@ -818,106 +908,6 @@ Coding agents have made substantial progress in bug fixing and feature developme
 <p style='margin:4px 0'><strong>做了什么</strong>：在3B-397B开源模型上证实历史帧污染点击（Qwen3-VL-8B识别100目标仅命中2/100），溯源至prefill注意力污染，提出解耦定位：读历史识目标、仅据当前帧定点击。</p>
 <p style='margin:4px 0'><strong>用途</strong>：面向GUI/桌面自动化智能体开发者：可作评测基准诊断模型，其冻结模型解耦推理策略可免训练修复点击漂移。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.33907'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.33907 · upvotes=1
 Computer-use agents (CUAs) are shifting from static screenshots to desktop video streams (e.g., OpenAI&#x27;s Skydive). We uncover clicking the past: prepending screen history to the current frame pulls clicks toward where a moved target used to be. Discarding history hides targets with vanished cues, yet across 3B-397B open-weight models, clicking the past persists on settled screens and misdirects clicks in live web apps. On vanished cues, Qwen3-VL-8B names all 100 targets but hits only 2/100 current boxes. Attention masking traces this interference primarily to prefill, where earlier visual keys contaminate current-screen states before decoding. We propose Decoupled Grounding: the same frozen model reads history to identify the target, then grounds the click on the current frame alone. Acros</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Datum: A Simple yet Surprisingly Strong Baseline for Native Robot-Use Agents (↑2)</title>
-      <link>https://huggingface.co/papers/2612.35146</link>
-      <guid isPermaLink="false">3bfbec9fc233481a</guid>
-      <pubDate>Sun, 20 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：揭示小模型机器人智能体在线RL冷启动几乎失效（LIBERO上仅4/1952成功），并提供无需人工示范的强基线。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出Datum，利用仿真器状态自动生成脚本化示范做SFT，同时监督推理与动作，无需人工演示或更强教师模型。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合想在仿真环境（如LIBERO）后训练开源视觉语言模型为原生机器人使用智能体的研究者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.35146'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.35146 · upvotes=2
-We study how to post-train open-weight vision-language models as native robot-use agents (RUAs) that generate text commands directly from images, robot state, and instructions. PEAR trained a 27B vision-language model using online reinforcement learning (RL) in simulation and demonstrated zero-shot transfer to real robots. However, when we applied the same approach to Qwen3.5-4B on LIBERO, the model succeeded in only 4 of 1,952 attempts, too few for a single policy update. To address this cold-start problem, we introduce Datum, a simple approach to supervised fine-tuning (SFT) that requires neither human demonstrations nor a stronger teacher model. Datum uses simulator state to generate scripted demonstrations that provide supervision for both reasoning and actions. We augment these demons</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Keep Moving, Robot (↑8)</title>
-      <link>https://huggingface.co/papers/2612.35234</link>
-      <guid isPermaLink="false">cf1b0915fadf6437</guid>
-      <pubDate>Sun, 20 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：VLM 机器人智能体受同步“走-停”循环制约，运动不连续；异步化是提升真实机器人操作流畅性的关键方向。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出 AsyncRUA 异步框架，利用 Speculative Forecasting 让 VLM 在机器人执行当前指令时并行起草下一条端执行器命令。</p>
-<p style='margin:4px 0'><strong>用途</strong>：面向基于 VLM 的机器人操作（RUA）研究者与开发者，适用于需连续平滑运动的机器人控制场景。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.35234'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.35234 · upvotes=8
-Vision-language models (VLMs) have emerged as native robot-use agents (RUAs). Given camera views, robot states, and a language instruction, an RUA can directly generate one end-effector (EEF) command per inference. In a typical synchronous loop, the robot observes the effect of each motion and waits for the VLM to decode the next command, disrupting motion continuity. Even if the VLM responds instantly, conventional controllers may still require the robot to stop at intermediate targets, compromising motion smoothness. To keep the robot moving, we propose AsyncRUA, an asynchronous framework for native RUAs that improves both motion continuity and smoothness. With Speculative Forecasting, the VLM drafts the next command while the robot executes the current one. The robot can thus start exec</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Weight-Space Programming Doesn't Replace Thinking, But It Can Decide When to Think: Steerable Activation Nudge Decoding (↑2)</title>
-      <link>https://huggingface.co/papers/2612.35187</link>
-      <guid isPermaLink="false">8df5f9d5a1a4edaf</guid>
-      <pubDate>Sun, 20 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：首次系统检验权重空间编程能否把混合推理模型的思考精度迁移到非思考模式——结论是不能，关键在于控制“何时思考”。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：评估42种WSP配置（转向向量与权重编辑），均无法弥合两模式差距，Qwen3-1.7B在GSM8K上最佳提升仍有限；提出激活微推解码。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合研究高效推理与无训练权重编辑的团队，用于在推理成本与精度间权衡、决定何时触发思考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.35187'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.35187 · upvotes=2
-Hybrid reasoning models, which may either answer directly or reason first, have become widely adopted, allowing a single model to trade inference cost for accuracy on demand. For such models, reasoning often significantly improves accuracy, yet may cost thousands of additional generated tokens per query. Recently, weight-space programming (WSP) has been shown to correct reasoning failures of hybrid models by directly editing their weights, without any training. However, whether WSP may transfer the accuracy of reasoning to a model&#x27;s non-thinking mode remains unexplored. To fill this gap, we evaluate 42 WSP configurations, spanning steering vectors and weight edits, and show that none closes the gap between the two modes; for Qwen3-1.7B on GSM8K, the best raises non-thinking accuracy by jus</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] SciDet-Bench: Benchmarking AI-Generated Text Detection in Academic Writing (↑4)</title>
-      <link>https://huggingface.co/papers/2612.35160</link>
-      <guid isPermaLink="false">7a80858a5d2dc26c</guid>
-      <pubDate>Sun, 20 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：揭示学术场景AI文本检测的严峻现状——27个检测器中仅3个在5%误报率下召回率超50%。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：构建SciDet-Bench：8个生成器对同1000段人写文本执行4类学术写作任务，6个人性化工具再改写。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用于评估AI检测器在学术写作中的鲁棒性，检测工具开发者、期刊编辑与出版方值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.35160'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.35160 · upvotes=4
-In academic writing, researchers use large language models to draft new passages and revise existing prose. These diverse uses blur the boundary between human and AI writing, complicating the detection of AI-generated academic text. Despite extensive research on AI-generated text detection, existing evaluations offer limited insight into how different writing practices and subsequent revisions affect detectability. To address this gap, we introduce SciDet-Bench, a benchmark in which eight generators perform four academic writing tasks on the same 1,000 human-written paragraphs, and six humanizers independently rewrite the resulting AI-generated passages. Our evaluation reveals that only 3 of 27 detectors achieve an overall recall above 50% at a 5% false-positive rate. A closer look at reca</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Measuring progress in embodied AI for autonomous scientific experimentation (↑2)</title>
-      <link>https://huggingface.co/papers/2612.35038</link>
-      <guid isPermaLink="false">faf355500173093c</guid>
-      <pubDate>Sun, 20 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：弥合计算型AI科学家与自动驾驶实验室两条割裂路径，首次量化具身智能执行实验并产出证据的能力。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：推出LabAtlas基准：8学科45个可复现仿真实验，配功能仪器、理化过程模型、多机器人及独立验证。</p>
-<p style='margin:4px 0'><strong>用途</strong>：评测显示执行-证据缺口，最优代理仅完成57.8%协议；适合自动驾驶实验室与具身AI研究者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.35038'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.35038 · upvotes=2
-Artificial intelligence advances scientific discovery along two disconnected tracks: computational AI scientists reasoning over literature and code, and self-driving laboratories built on bespoke automation. Can embodied agents execute a prescribed experiment and produce the evidence needed to answer its scientific question? Here we introduce LabAtlas, a physics-grounded benchmark of 45 reproducible simulated experiments across eight disciplines, pairing functional instruments, physical-chemical process models and diverse robots with independent verification. Evaluating eight frontier coding agents reveals a clear execution-evidence gap. The leading system completes 57.8% of protocols (26 of 45). On protocols requiring observations, 29.6% of trials meeting all object-handling and apparatus</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] UniMixer-V2: Co-Scaling Feature Interaction and Sequence Modeling in Recommenders (↑1)</title>
-      <link>https://huggingface.co/papers/2612.34300</link>
-      <guid isPermaLink="false">8805a27c7d594648</guid>
-      <pubDate>Sun, 20 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：针对推荐排序模型中特征交互与序列建模长期割裂、难以联合优化的痛点，实现两者协同扩展。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出UniMixer-V2，含nUniMixer框架放宽全局/局部混合矩阵约束，以nUniMixer-Seq实现协同扩展。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合设计工业级推荐排序模型，值得推荐算法工程师及关注两方向融合的研究者参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.34300'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.34300 · upvotes=1
-Ranking models in recommender systems have long been developed along two major directions: feature interaction and sequence modeling. However, they have largely developed independently. This separation makes their joint optimization difficult. The feature interaction module cannot directly perceive the sequence modeling process. Meanwhile, the preceding sequence modeling module may not align with the subsequent feature interactions, which hinders the co-scaling of sequential behaviors and non-sequential features. In this work, using the advantages of UniMixer&#x27;s unified theoretical framework, we propose UniMixer-V2, which includes a normalized UniMixer (nUniMixer) framework to relax the constraints on the global and local mixing matrices, an nUniMixer-Seq architecture to achieve the co-scal</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Hy World 3: Towards High-Resolution, Large-Scale, and Editable 3D Worlds Generation (↑2)</title>
-      <link>https://huggingface.co/papers/2612.34622</link>
-      <guid isPermaLink="false">863d9e8d24f49dec</guid>
-      <pubDate>Sun, 20 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将多模态世界模型推进至高分辨率、大规模、可编辑的3D世界生成，统一视觉合成、空间表征与目标操控。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：设计生成器、重建器、组合器三模块：生成全景与高分辨率新视角，重建几何精确的3D表示，并用编码智能体编辑组合场景。</p>
-<p style='margin:4px 0'><strong>用途</strong>：支持大型3D场景创建、探索、交互与下游仿真，世界模型及3D生成研究者值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.34622'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.34622 · upvotes=2
-We introduce Hy-World 3, a multimodal world model that systematically advances Hy-World 2 toward high-resolution, large-scale, and editable 3D world generation. Generating such worlds requires connecting visual synthesis, faithful spatial representations, and goal-directed manipulation. Hy-World 3 brings these capabilities together through three complementary modules: generator, reconstructor, and composer. The generator produces panoramas and high-resolution novel views to support the creation and exploration of expansive 3D scenes. The reconstructor produces geometrically accurate and visually faithful 3D representations, providing a spatial foundation for interaction and downstream simulation. The composer uses coding agents to edit and decompose reconstructed scenes and integrate mesh </p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Getting It Right, Under Constraint: Evaluating and Improving LLM Creativity (↑1)</title>
-      <link>https://huggingface.co/papers/2612.35267</link>
-      <guid isPermaLink="false">416d7c474f417418</guid>
-      <pubDate>Sun, 20 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：揭示现有LLM创造力基准不稳定且未体现“约束下解题”的心理学定义，仅换无关数字即致模型掉6.1–12.3分。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：构建OMEGA-CONSTRAINT与OMNI-MATH-CONSTRAINT，为每题生成禁用原解法、限制长度、禁用符号等约束版本，并引入工具访问等情境因素。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合研究者在约束条件下更稳定地评估与提升LLM创造力及解题能力。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.35267'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.35267 · upvotes=1
-One psychological account defines creativity as constrained problem solving, shaped by five situational factors: pressure, pleasure, opportunity, prototypes (earlier works to imitate and transform), and helpers. Current creativity benchmarks for large language models (LLMs) vary none of these factors. Their evaluation either scores correctness with the conventional route open or closes it without comparing against an unconstrained counterpart, and we find it is unstable: swapping incidental numbers alone costs models 6.1 to 12.3 points on OMEGA. We therefore build OMEGA-CONSTRAINT and OMNI-MATH-CONSTRAINT, pairing each problem with versions that ban the reference solution&#x27;s method, cap its length, or forbid a character of its notation. We then add tool access as opportunity, threats as pre</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] DragAV: Motion-Controllable Joint Audio-Video Generation (↑1)</title>
-      <link>https://huggingface.co/papers/2612.34078</link>
-      <guid isPermaLink="false">fb342adc43764faa</guid>
-      <pubDate>Sun, 20 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：解决联合音视频生成中音频与指定运动时序不一致的问题，实现声画同步的运动控制。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：为视频与音频分别提供对齐的运动信号（运动记忆token、音频帧率级运动学token），并构建50万片段的DragAV-500K数据集。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用于需精确控制画面轨迹与声音时机同步的音视频生成，值得多模态生成研究者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.34078'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.34078 · upvotes=1
-We present DragAV, a motion-control framework for joint audio-video generation. Existing motion conditions are aligned only with the video tokens, so in a joint model the audio is constrained only indirectly and its sound timing is often inconsistent with the specified motion. DragAV instead provides each modality with motion signals aligned with its own tokens. For the video, motion memory tokens compress the trajectory condition into a small set of tokens, and a trajectory-anchored correspondence loss aligns internal attention with the trajectories. For the audio, kinematics tokens encode the trajectories at the audio frame rate and are visible only to the audio. Since no public data pairs trajectories with motion-induced audio, we construct DragAV-500K, an open dataset of 500K clips wit</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Where Thought Meets the World: Anatomy of Embodied Agent Harnesses (↑0)</title>
-      <link>https://huggingface.co/papers/2612.33998</link>
-      <guid isPermaLink="false">8b4c866f485fdb1a</guid>
-      <pubDate>Sun, 20 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：首次为具身智能体的运行时系统建立统一架构视角，弥补机器人领域运行机制长期碎片化、缺乏统一框架的空白。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出“具身智能体框架”概念，系统剖析其与纯数字框架的差异：连续动力学、部分可观测、本体异构与不可逆风险。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合机器人系统开发者与具身智能研究者，用于设计和评估支撑基础模型可靠物理运行的运行时架构。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.33998'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.33998 · upvotes=0
-Foundation models, including language, vision-language, visuomotor, and world-action models, have substantially expanded the capabilities of robotic systems. However, translating conditional model predictions into reliable physical operation depends on the surrounding runtime system, which we refer to as the embodied agent harness. Unlike purely digital agent harnesses in discrete, largely reversible software environments, embodied harnesses mediate interaction with the physical world under continuous dynamics, partial observability, embodiment heterogeneity, and irreversible risks. Yet the runtime mechanisms that support embodied agents remain fragmented across robotic pipelines and implementation appendices, without a unified architectural perspective. This work establishes the embodied </p></div>]]></description>
     </item>
   </channel>
 </rss>

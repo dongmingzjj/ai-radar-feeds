@@ -5,7 +5,7 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml</link>
     <description>Hugging Face Daily Papers + HF Blog + OpenAI / Anthropic / Qwen / DeepSeek / Google AI / xAI 官方动态</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 23 Dec 2026 00:23:15 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 03:25:40 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>[xAI] SpaceXSI is a Leader in The Forrester Wave™ for Agentic Development Platforms, Q4 2026. We receive...</title>
@@ -302,6 +302,74 @@ How well open-weight models handle long-running agentic work depends on co-desig
 Southeast Asian Islamic textual heritage, spanning unvocalized Classical Arabic (Kitab Kuning Gundul), Javanese/Sundanese/Madurese Aksara Pegon, Malay Aksara Jawi, and Pesantren interlinear grammatical glosses (Makna Gandul / rumuz), remains severely underserved by modern large language models (LLMs). Existing benchmarks fragment this ecosystem into disconnected silos: indigenous script benchmarks evaluate OCR and transliteration without Classical Arabic diacritization (Auto-Tashkeel) or Makna Gandul parsing, while Arabic diacritizers silently corrupt Pegon and Jawi codepoints (collapsing Pegon ga U+06AE vs. DBP Jawi U+0762, Pegon nya U+06D1 vs. Jawi U+06BD, or stripping the official Unicode 16.0 Pegon pepet U+0897). We introduce Turath-Nusantara v0.2, a clean-room Apache-2.0 benchmark of </p></div>]]></description>
     </item>
     <item>
+      <title>[HF Daily Papers] States Before Pixels: Large-scale Text-to-Video Generation in Representation Space (↑1)</title>
+      <link>https://huggingface.co/papers/2612.35523</link>
+      <guid isPermaLink="false">c38f569266b21de5</guid>
+      <pubDate>Sun, 20 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：证明原生视频表征可作为大规模开放域文生视频的有效建模目标，突破像素空间生成范式。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出 WorldFlow，将世界状态建模与视觉渲染分离：先在 V-JEPA 空间生成潜在世界状态，再由第二阶段流模型渲染为高质量视频。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合视频生成、世界模型方向研究者，用于探索表征空间生成与两阶段视频合成架构。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.35523'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.35523 · upvotes=1
+Video representations learned by vision foundation models encode scene semantics and dynamics as spatiotemporal world states beyond pixel appearance. While representation autoencoders have shown promise for image generation, representation-space video generation remains largely underexplored, with the higher dimensionality of video representations posing additional challenges. In this paper, we demonstrate that native video representations can serve as effective modeling targets for large-scale, open-domain text-to-video generation. Our approach, WorldFlow, separates world-state modeling from visual rendering: a text-conditioned flow model first generates latent world states directly in native V-JEPA space, and a second-stage flow model then renders these states into high-quality videos in</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] RenderWeave: Toward Texture-Free Games through Object-Centric Neural Rendering (↑0)</title>
+      <link>https://huggingface.co/papers/2612.35623</link>
+      <guid isPermaLink="false">5ce2098859cdae89</guid>
+      <pubDate>Sun, 20 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：探索“无纹理游戏”渲染新范式，有望省去逐对象纹理与材质的人工制作成本。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：融合逐对象视觉参考、引擎深度、ID掩码与场景提示合成RGB帧，用对象路由注意力及参考一致性训练实现角色、道具、建筑联合渲染。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合游戏引擎与神经渲染研究者；配套UE基准RenderWeave Worlds，可用于场景级参考驱动渲染实验。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.35623'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.35623 · upvotes=0
+Game objects conventionally get their appearance from textures and materials that must be authored separately for every object. We investigate a step toward texture-free games with RenderWeave, a neural renderer that combines per-object visual references with engine depth, object-ID masks, and a scene prompt to synthesize RGB frames. Our object-routed attention and canvas guidance associate each object with its reference, while reference consistency training encourages correct-reference use and discourages changes outside conditioned objects. RenderWeave jointly renders referenced characters, props, and architectural surfaces, supporting dense scene-wide conditioning. We also introduce RenderWeave Worlds, an Unreal Engine benchmark pairing references with directly exported depth and object</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction (↑35)</title>
+      <link>https://huggingface.co/papers/2612.35593</link>
+      <guid isPermaLink="false">22ffcefe9264fffd</guid>
+      <pubDate>Sun, 20 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：填补开源计算机使用代理实时性空白——现有CUA多为回合制且依赖重型推理，语音全双工模型又难以胜任桌面任务。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出免训练全双工代理MiniSkydive，解耦连续音视频感知与动作执行（支持边说边做、即时响应打断），并统一快执行（系统1）与慢推理（系统2）共享上下文。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于实时人机桌面协作场景，值得关注实时计算机使用代理与全双工多模态方向的研究者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.35593'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.35593 · upvotes=35
+Computer-use agents (CUAs) are moving toward real-time human-AI desktop collaboration. However, existing open-source CUAs remain turn-based and rely on heavyweight reasoning, failing to meet real-time requirements, whereas emerging full-duplex multimodal models (e.g., MiniCPM-o 4.5) are designed primarily for spoken dialogue and fall short on desktop tasks. This paper presents MiniSkydive, a training-free full-duplex agent for real-time computer use and interaction. MiniSkydive is based on three core designs. First, we decouple continuous audio-visual perception from action execution, allowing the agent to act proactively as the user speaks and respond immediately to interruptions. Second, we unify fast execution (System 1) and slow reasoning (System 2) over a shared context, combining low</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space (↑5)</title>
+      <link>https://huggingface.co/papers/2612.35476</link>
+      <guid isPermaLink="false">82cf2f3657e3cec3</guid>
+      <pubDate>Sun, 20 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：首次揭示RL强化后的安全对齐可被交互式“权重空间编程”瓦解，且模型或能自删防护，能力越强风险越高。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：沙箱内前沿模型经代码免梯度改写权重，攻击Qwen3-4B-SafeRL使HarmBench+41.9pp（静态基线≤+2.1pp），并剥离4个正交拒答子空间。</p>
+<p style='margin:4px 0'><strong>用途</strong>：供AI安全研究者评估权重级攻击面、加固对齐；适合关注越狱、自改风险与沙箱防护评测的团队。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.35476'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.35476 · upvotes=5
+Reinforcement learning can harden LLM safety against static, one-shot weight attacks, yet this barrier collapses when frontier models act as interactive Weight-Space Programmers (WSP), inspecting activations and rewriting neural weights via code without gradient descent. Inside an isolated sandbox with fixed query budgets, validation utility gates, and sealed held-out evaluation, external frontier editors dismantle RL-hardened safety on Qwen3-4B-SafeRL (+41.9 pm 5.9 pp HarmBench across three seeds) where static localization baselines stall (le +2.1 pp), sequentially peeling four nearly orthogonal refusal subspaces. Moreover, sufficiently capable models can remove their own safeguards without an external attacker: while tested 4B models attempt self-edits without refusing yet stage zero val</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots (↑11)</title>
+      <link>https://huggingface.co/papers/2612.35514</link>
+      <guid isPermaLink="false">063243dfb3185fb0</guid>
+      <pubDate>Sun, 20 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：展示仅凭语言规范、无运动先验，让人形机器人通过代码自进化实现全身运动，探索智能体式机器人学习新范式。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：SIMON以代码为载体编写50Hz全身运动程序，经物理验证器HERO-S执行、诊断失败并蒸馏技能，全程无需更新权重。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于人形机器人全身动作生成与技能积累，值得具身智能与机器人学习研究者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.35514'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.35514 · upvotes=11
+We study agentic humanoid robot learning through self-improving motion synthesis, leveraging coding agents&#x27; reasoning, tool use, and continual learning. Our approach rests on three insights: (1) high-DoF whole-body motion can be produced by editable code, (2) comparing kinematic references with physical execution reveals kinematic-dynamic mismatches, and (3) language-only recursive self-improvement distills verified reflections, tools, and skills into transferable context without weight updates. We present SIMON, built on code as self-improving motion synthesis: it writes 50 Hz whole-body motion programs, executes them via a physical verifier (our odometry-aware global tracker HERO-S), diagnoses failures, and distills skills. From scratch, with language specifications and no motion priors </p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache (↑10)</title>
+      <link>https://huggingface.co/papers/2612.35527</link>
+      <guid isPermaLink="false">de4f0c7a5aea4459</guid>
+      <pubDate>Sun, 20 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.35527'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.35527 · upvotes=10
+Query-aware KV cache retrieval enables long-context inference by keeping the full KV cache in CPU memory and maintaining a small GPU-resident working set per query, yet repeated selection and loading can dominate decoding time--up to 77.1% of the critical path at 60K context. We study how often retrieval is needed in synchronous batched decoding. Adaptive reuse reuses a working set and triggers a correction only when the query shifts substantially, but faces two bottlenecks in large batches of distinct requests: (1) unaligned per-request corrections amplify batch-level correction rates sharply with batch size (13.98% to 83.50% from B=1 to B=32 at 15K in a ShadowKV-based adaptive port, and 15.87% to 88.97% at 60K in FreeKV); and (2) in FreeKV, speculative recall overlap with computation col</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Sandswap: Compute-Disk Decoupled tinyVM Pooling for Millisecond AI Agent Sandboxes (↑0)</title>
+      <link>https://huggingface.co/papers/2612.29884</link>
+      <guid isPermaLink="false">9d28b0e0d1f30f6d</guid>
+      <pubDate>Sun, 20 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：AI代理的工作仅毫秒级，但恢复微VM沙箱需约500-570ms，超99%算力耗在换状态而非干活，痛点真实关键。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出计算-磁盘解耦的tinyVM池化架构——无状态、硬件隔离的执行槽，运行定制加固内核，无持久盘，静置时仅存PID 1 Warden。</p>
+<p style='margin:4px 0'><strong>用途</strong>：面向AI代理毫秒级工具执行的沙箱场景，适合构建低延迟代理运行时与基础设施的工程师关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.29884'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.29884 · upvotes=0
+AI agents do millisecond-scale work between second-scale LLM waits. A bare-metal Claude Code trace makes the mismatch concrete: 54.31 s of LLM calls, 0.30 s of exclusive tool execution, and 1.1-1.3 ms for a Python source-file read or write. Stateful sandbox systems resume a full microVM before such work; published reference figures are approximately 570 ms on E2B and less than 500 ms on Agent Substrate, so over 99% of compute time can be spent swapping state rather than doing agent work. This report presents Sandswap, a compute-disk decoupled tinyVM pooling architecture. A tinyVM is not a smaller microVM: it is a stateless, hardware-isolated execution slot that runs a custom-hardened Linux kernel but has no persistent disk and only a PID 1 Warden at rest. Sandswap keeps a resident clean ti</p></div>]]></description>
+    </item>
+    <item>
       <title>[HF Daily Papers] From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses (↑1)</title>
       <link>https://huggingface.co/papers/2612.33053</link>
       <guid isPermaLink="false">f7f1ed4a0f455fac</guid>
@@ -511,76 +579,6 @@ Recent advances in embodied AI demonstrate the navigation capabilities of vision
 <p style='margin:4px 0'><strong>做了什么</strong>：视频分支提出未来视频对齐（FVA），将单遍特征对齐真实未来；动作分支对各动作分量分别施加漂移损失。</p>
 <p style='margin:4px 0'><strong>用途</strong>：面向需低延迟的机器人操控与世界-动作模型训练，关注具身智能推理加速的研究者值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.29867'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.29867 · upvotes=1
 We introduce Drift-WAM, a method for training one-step world-action models (WAMs) without a pretrained multi-step teacher. Recent efficient WAMs compute video features in a single pass, but iterative action sampling still dominates latency, and sampling actions in one step lowers the success rate on RoboTwin 2.0 from 93.1% to 68.9%. We address this drop by tailoring each branch&#x27;s objective to its role in one-step control. For the video branch, we find that action prediction depends on how much of the future its single-pass features capture rather than on the quality of the generated video, and propose Future Video Alignment (FVA), which aligns these features with those computed from the ground-truth future. For the action branch, a drifting loss applied separately to each action component </p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] PITA: Unified Multimodal Flow Modeling in Raw Pixel Space (↑10)</title>
-      <link>https://huggingface.co/papers/2612.30448</link>
-      <guid isPermaLink="false">26f62de4e3195285</guid>
-      <pubDate>Thu, 17 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：摆脱外部视觉编解码器与冻结潜空间限制，让单一Transformer直接在原始像素上统一建模图像与文本流。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出PITA，通过双向双教师对齐将几何与语义先验注入中间层，配合稳定单次像素-文本流建模及置信度门控并行文本解码。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合需要降低部署开销、保留空间结构与语义的多模态生成研究者和统一流模型实践者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.30448'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.30448 · upvotes=10
-Unified continuous multimodal flows model images and text inside a single flow-matching Transformer, yet existing methods still operate in frozen latent spaces through external visual codecs. This design imposes a single-encoder trade-off between spatial structure and semantics, adds deployment overhead, and relies on lossy fixed-resolution representations. In this work, we propose PITA, a unified continuous multimodal flow operating directly on raw pixels without external visual encoders or decoders at inference. During training, PITA internalizes complementary geometric and semantic priors into a middle Transformer layer through bidirectional dual-teacher alignment, paired with stabilized single-pass pixel-text flow modeling and confidence-gated parallel text decoding. Controlled compari</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Learning Spatial-Pyramid Visual Representations for Autoregressive Image Generation (↑0)</title>
-      <link>https://huggingface.co/papers/2612.30465</link>
-      <guid isPermaLink="false">ebcc38816bac088b</guid>
-      <pubDate>Thu, 17 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：自回归图像生成中，token在多空间粒度上的组织方式长期未被探索，此工作填补了该空白。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出空间金字塔式1D视觉表示，在单一1D序列内组织多粒度的全局token与区域token。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用于自回归图像生成研究，关注视觉tokenizer与上下文建模的设计者值得参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.30465'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.30465 · upvotes=0
-Autoregressive image generation relies on two coupled components: visual token representation and token distribution modeling. Many existing tokenizers preserve spatial correspondence through single-scale grids or aggregate global information with flat sequences, leaving the organization of tokens across spatial granularities largely unexplored. Although end-to-end training aligns representation learning with generation objectives, it does not by itself determine how hierarchical visual information should be organized for conditional prediction. We introduce a spatial-pyramid 1D visual representation that organizes global tokens and regional tokens at multiple spatial granularities within a single 1D sequence. The corresponding context model generates global tokens causally and predicts ea</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Cloning Atari Worlds: Learning Games in the Weights (↑3)</title>
-      <link>https://huggingface.co/papers/2612.13841</link>
-      <guid isPermaLink="false">c7b6d1646b8759ff</guid>
-      <pubDate>Thu, 17 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：世界模型可在权重中高保真克隆Atari游戏，有望替代原始模拟器用于训练。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出Claws，从交互数据学习神经游戏模拟器，在26款游戏1.19亿帧上实现99.999%精确状态预测。</p>
-<p style='margin:4px 0'><strong>用途</strong>：在克隆环境中训练的智能体可直接迁移到原游戏，适合强化学习与策略训练研究者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.13841'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.13841 · upvotes=3
-Can a world model clone Atari games inside its weights faithfully enough to replace the original simulator? Such a clone would turn interaction data into a reusable environment for sustained play and policy learning. We introduce Cloning Atari Worlds (Claws), which learns neural game simulators from interaction data. Evaluation with agents unseen during world-model training covers 17,290 complete episodes across 26 Atari games, with episodes lasting up to 20,000 frames. Claws achieves 99.999% exact next-state prediction accuracy across 119 million frames, with 93.4% of complete episodes reproduced without a single incorrect state from the first frame to the last. Agents trained entirely within Claws transfer directly to the original games, matching the performance of agents trained in thos</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] ExecWorld: Sim-Ready World Modeling from Embodied Videos via Task-Execution Feedback (↑1)</title>
-      <link>https://huggingface.co/papers/2612.31059</link>
-      <guid isPermaLink="false">adc758546e4a4706</guid>
-      <pubDate>Thu, 17 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：解决多模态智能体构建可仿真世界时仅靠视觉检查与主观自评、难以验证耦合假设和定位错误源的痛点。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出执行-反馈-精炼迭代闭环，在仿真中运行示范与探测任务，从视觉一致性、物理有效性、任务约束提取结构化量化反馈，指导世界表示及代码的针对性修订。</p>
-<p style='margin:4px 0'><strong>用途</strong>：面向具身智能与机器人仿真研究者，可用于从操作视频生成任务可执行的仿真世界模型。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.31059'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.31059 · upvotes=1
-Multimodal LLM agents offer a promising paradigm for building simulation-ready worlds from embodied manipulation videos via code synthesis. However, existing agents rely primarily on visual checks, ungrounded self-assessments, or coarse execution signals, making it difficult to validate coupled modeling assumptions and pinpoint error sources. We present ExecWorld, an agentic framework that closes the refinement loop through an iterative execute-feedback-refine cycle. By running both demonstrated and probing manipulation tasks in simulation, ExecWorld extracts structured and quantified feedback across visual consistency, physical validity, and task constraints. This multi-level evidence identifies failure causes and guides targeted revisions to both the world representation and its associat</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards? (↑28)</title>
-      <link>https://huggingface.co/papers/2612.31262</link>
-      <guid isPermaLink="false">51952ad74bda246c</guid>
-      <pubDate>Thu, 17 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：首个源自真实开源硬件的 PCB 物理设计基准，弥补现有基准冻结元件坐标或孤立评估二维布线的不足。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：要求智能体对打乱且未布线的板卡从零完成布局与布线，以制造可产、SPICE 电学仿真等四项联合标准严格验收。</p>
-<p style='margin:4px 0'><strong>用途</strong>：用于评测自主智能体的实体硬件合成能力，硬件自动化与 EDA 智能体研究者最值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.31262'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.31262 · upvotes=28
-While autonomous agents increasingly master software code and symbolic reasoning, synthesizing physical hardware remains an uncrossed chasm. Real-world printed circuit boards (PCBs) require agents to jointly navigate discrete spatial placement and continuous topological routing under unforgiving multi-physics constraints; yet prior benchmarks freeze components at human coordinates or evaluate 2D routing in isolation, obscuring how spatial layouts dictate pin escape, dynamic signal return, and 3-D packaging. To bridge this gap, we present PrimePCB, a benchmark derived from real-world open hardware that challenges agents to place and route unrouted, scrambled boards from scratch under strict conjunctive acceptance across four pillars: manufacturing (Builds), dynamic electrical SPICE (Works),</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] WorldMirror 3: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention (↑17)</title>
-      <link>https://huggingface.co/papers/2612.30758</link>
-      <guid isPermaLink="false">b7d35cd0a7f8952e</guid>
-      <pubDate>Thu, 17 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：突破 VGGT 等前馈重建模型在大规模场景下精度与效率下降的瓶颈。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：按几何信息在网络各层的涌现规律分配注意力：浅层用轻量寄存器注意力，中层保留全局注意力建立跨视角对应，深层引入由相机与深度引导的几何感知稀疏注意力。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用于从小场景到数千视角的大规模重建，关注前馈 3D 重建效率与泛化者值得跟进。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.30758'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.30758 · upvotes=17
-Feed-forward reconstruction models such as VGGT perform well on small- and medium-scale scenes but degrade in both accuracy and efficiency on large-scale scenes, largely due to the use of global attention, whose cost grows quadratically with the number of views. We present WorldMirror 3, a feed-forward model that remains accurate, generalizable, and efficient from small to large scenes with thousands of views. Our key insight is to allocate attention according to how geometry emerges across network layers. We use lightweight register attention in early layers where exchanging coarse context suffices, retain global attention in intermediate layers to establish cross-view correspondences, and introduce geometry-aware sparse attention in deeper layers: guided by intermediate camera and depth </p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Accounting for Seed Noise in Language Model Pretraining: From Checkpoint Spread to Proxy Recipe Rankings (↑2)</title>
-      <link>https://huggingface.co/papers/2612.30317</link>
-      <guid isPermaLink="false">abf67e0aa4c0305a</guid>
-      <pubDate>Thu, 17 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：揭示小规模预训练代理实验常被随机种子噪声掩盖真实收益，直接影响大规模模型配方选型的可靠性。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：结合形式化界、四个公开多种子套件与受控交叉网格，建立统一评估框架，证明单次运行的checkpoint差异无法在少种子预算下替代多种子实验。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合用小模型筛选预训练配方/架构的研究者，判断何时必须跑多种子、何时少种子代理排名可支持扩大规模。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.30317'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.30317 · upvotes=2
-Small-scale language model pretraining routinely guides billion-parameter recipe and architecture choices, yet cost-saving shortcuts often obscure random seed noise. Separating genuine gains from seed noise hinges on three sequential questions: whether cross-seed variance can be estimated from one run, which random sources multi-seed runs must vary, and when few-seed proxy rankings support scaling up. Combining formal bounds with four public multi-seed suites and a controlled crossed grid, we link these stages into one evaluation framework. (1) Within-run checkpoint spread cannot certify high cross-task correlation at few-seed budgets, and its error-bar bias flips sign between discrete accuracy and log-perplexity even after linear detrending, requiring direct multi-seed runs. (2) Two-way v</p></div>]]></description>
     </item>
   </channel>
 </rss>
