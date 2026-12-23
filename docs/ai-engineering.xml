@@ -5,8 +5,26 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml</link>
     <description>Simon Willison / Lil'Log / Anthropic Eng / DeepMind / Google Research / BAIR / TLDR AI / Ollama / HN / r/LocalLLaMA</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 23 Dec 2026 09:25:03 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 12:24:41 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Simon Willison] Quoting Boris Cherny</title>
+      <link>https://simonwillison.net/2026/Dec/23/boris-cherny/</link>
+      <guid isPermaLink="false">f4c2e1ceda035ab7</guid>
+      <pubDate>Wed, 23 Dec 2026 10:29:47 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Claude Code 上线 15 个月内，Anthropic 内部 AI 生成代码占比从个位数升至超 80%、如今近 100%，被视为“软件奇点”的实证。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：Boris Cherny 披露其团队因迭代加速（六个月路线图完成周期从 4-6 个月缩至 1 个月）而放弃长期路线图，转向持续改进迭代流程、动态决定方向。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合工程管理者与 AI 编程工具团队参考，用于评估智能体对研发节奏、人机分工与长期规划方式的颠覆性影响。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/23/boris-cherny/'>查看原文 ↗</a></p><p style='margin:0'>When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year. [...] When I started the Claude Code team, we built six-month roadmaps to plot the course for where the product is going. Our first roadmap took 4-6 months to complete; the one after took 2-3 months; then one month; we have since given up on long-term roadmapping, and instead focus on improving our process for iterating and figuring out what to build next. — Boris Cherny , We are entering the software singularity Tags: coding-agents , anthropic , claude , generative-ai , boris-cherny , ai , llms , ai-assisted-programming</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Rarewords – How rare is your voacbulary?</title>
+      <link>https://pzlgames.com/games/rarewords/</link>
+      <guid isPermaLink="false">f031ff409f88ba0b</guid>
+      <pubDate>Wed, 23 Dec 2026 08:34:17 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将词汇量测试游戏化，为评估个人词汇稀有程度提供一种趣味化、可交互的新方式。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：开发者发布了一款网页词汇测验游戏，根据用户输入的词语评估其词汇的稀有程度。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合词汇爱好者、文字游戏玩家或语言学习者在浏览器中直接体验并自测词汇水平。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://pzlgames.com/games/rarewords/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[HN Show] Show HN: Rattle Litewait</title>
       <link>https://github.com/hoxxveny/rattle-litewait</link>
@@ -528,24 +546,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Datasette 新插件 import-from-url 发布首个 alpha 版，扩展其数据导入能力，值得关注。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：发布 datasette-import-from-url 0.1a1，系当日降临节日志视频演示的两个新 Datasette 插件之一。</p>
 <p style='margin:4px 0'><strong>用途</strong>：面向 Datasette 用户，可用于从 URL 导入数据；插件开发者亦可参考其实现。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/18/datasette-import-from-url/'>查看原文 ↗</a></p><p style='margin:0'>Release: datasette-import-from-url 0.1a1 The other of the two new plugins demonstrated in today&#x27;s advent video . Tags: datasette</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)</title>
-      <link>https://github.com/V3sr/chonk.cpp</link>
-      <guid isPermaLink="false">b3def1f63b7f6718</guid>
-      <pubDate>Fri, 18 Dec 2026 19:57:18 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：单张 RTX 3090 实现 107.9 tok/s 运行 95B 级模型，展示了消费级显卡跑大模型的可能性。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：作者开源了 chonk.cpp 项目，实现 Mistral 5 Nano（95B）在单卡上的高速本地推理。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合想在本地消费级 GPU 上部署大模型、关注推理速度优化的开发者与研究者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/V3sr/chonk.cpp'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Simon Willison] datasette-open-data-search 0.1a0</title>
-      <link>https://simonwillison.net/2026/Dec/18/datasette-open-data-search/</link>
-      <guid isPermaLink="false">02227e4557be667f</guid>
-      <pubDate>Fri, 18 Dec 2026 19:54:46 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Simon Willison 发布 Datasette 新插件首个 alpha 版，扩展其开源数据工具生态，值得关注。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：发布 datasette-open-data-search 0.1a0，为当日降临节（advent）视频演示的两个新插件之一。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用于 Datasette 用户与开放数据检索场景；具体用法可参考该演示视频了解。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/18/datasette-open-data-search/'>查看原文 ↗</a></p><p style='margin:0'>Release: datasette-open-data-search 0.1a0 One of the two new plugins demonstrated in today&#x27;s advent video . Tags: datasette</p></div>]]></description>
     </item>
   </channel>
 </rss>

@@ -1055,6 +1055,50 @@
     "published": 1797879600.0,
     "ai_summary": "- **意义**：绕开T2I/T2V扩散骨干的时序不稳与细节失控问题，证明纯视觉数据训练生成式视频修复可行。\n- **做了什么**：提出原生纯视觉视频修复模型VOVR，不依赖文本-视觉预训练骨干，直接在视觉数据上训练。\n- **用途**：面向视频超分与低质视频修复场景，适合关注视频生成与复原方向的研究者。"
   },
+  "fc4f3d40f38e2afd": {
+    "guid": "fc4f3d40f38e2afd",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Whole-Body Coordination in Mobile Manipulation: When, How, and to What End? (↑3)",
+    "link": "https://huggingface.co/papers/2612.37522",
+    "original_text": "arXiv:2612.37522 · upvotes=3\nWe focus on whole-body coordination, a central problem in mobile manipulation. Body motion shapes what the hands can reach and exert, while physical interaction constrains how the body can move. For example, a good position for reaching a door handle may leave little room to pull it open, so the robot must start off to one side or move back as it pulls. Prior surveys largely study mobile manipulation by embodiment, planning method, or learning paradigm in isolation rather than comparing how systems coordinate. That comparison is pressing as module boundaries blur: robot-use agents issue motion commands via tools or code, learned policies assist task planning, and whole-body controllers handle more coordinated motion. Reviewing wheeled, legged, and hybrid robots, we ask how coordination res",
+    "published": 1797879600.0,
+    "ai_summary": "- **意义**：现有综述多按本体、规划或学习范式孤立分类，本文首次聚焦“全身协调”横向比较，恰逢模块边界模糊之际。\n- **做了什么**：综述轮式、腿式及混合机器人，分析身体运动与物理交互如何相互制约，探讨何时、如何及为何协调。\n- **用途**：适合移动操作、机器人智能体与全身控制方向的研究者，作为系统对比与方案选型参考。"
+  },
+  "332076bc90290b63": {
+    "guid": "332076bc90290b63",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Context, Not Craft: Situational Context Outweighs Prompting Techniques in LLM Decision Support (↑1)",
+    "link": "https://huggingface.co/papers/2612.36623",
+    "original_text": "arXiv:2612.36623 · upvotes=1\nCan better prompts compensate for missing information when managers consult large language models (LLMs) on decisions? Prompting advice has shifted toward context engineering, yet the relative weight of situational information, prompting techniques and model choice remains unclear for decisions without a single objectively correct answer. In a fully crossed experiment, three frontier LLMs (April 2026 versions) answered 20 expert-validated operational decision scenarios under three role framings, two levels of situational context and three prompting techniques. The 1,080 recommendations were coded for decision-process quality (PrOACT, 0-5), blind to model and technique, with 25% independently double-coded. Differences between scenarios accounted for more variance (28%) than all prompt and m",
+    "published": 1797879600.0,
+    "ai_summary": "- **意义**：实证表明LLM决策支持中情境信息比提示技巧更关键，为“上下文工程”提供量化依据，挑战提示词优化优先的流行观点。\n- **做了什么**：3个前沿模型×20个专家验证场景×3种角色框架×2档情境×3种提示技术全交叉，1080条建议经PrOACT框架盲评，场景差异解释28%方差。\n- **用途**：供用LLM辅助运营决策的管理者参考——与其精雕提示词，不如优先补充充分的业务情境信息。"
+  },
+  "79ed56a23c0fb1a8": {
+    "guid": "79ed56a23c0fb1a8",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Close encounters: decentralized multi-agent policy learning for contact-rich embodied interaction (↑2)",
+    "link": "https://huggingface.co/papers/2612.37736",
+    "original_text": "arXiv:2612.37736 · upvotes=2\nContact-rich interaction is central to physical assistance and close cooperation, yet poses a challenging coordination problem: agents must make intentional contact, avoid interpenetration, and continually adapt to one another while using only partial, egocentric observations. We formulate this problem as a decentralized multi-agent control task involving two virtual human agents. Each agent has access to partial egocentric observations and fine-grained contact goals specified by body-surface marker pairs. Collaboration emerges through online multi-agent reinforcement learning (MARL) of a single policy that serves both agents across all tasks. We learn this coordination without captured two-person interaction data by introducing a shared latent action space for planning and control. Both a",
+    "published": 1797879600.0,
+    "ai_summary": "- **意义**：让虚拟人无需采集双人交互数据即可学会近距离身体接触协作，破解物理辅助中的多智能体协调难题。\n- **做了什么**：将问题建模为去中心化双虚拟人控制任务，通过共享潜动作空间与在线MARL训练单一策略供两智能体复用。\n- **用途**：面向物理辅助、近距离人机协作等仿真场景，关注多智能体强化学习与具身交互的研究者值得留意。"
+  },
+  "cdae56387c88dfe7": {
+    "guid": "cdae56387c88dfe7",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Camsistency: Consistent Multi-Trajectory Video Re-Rendering via Training-Free Attention Routing (↑4)",
+    "link": "https://huggingface.co/papers/2612.37715",
+    "original_text": "arXiv:2612.37715 · upvotes=4\nCamera-controlled video diffusion models re-render a monocular video of a dynamic scene along a novel camera trajectory. Along multiple trajectories, however, they generate each view independently, and the views are inconsistent in the unobserved regions, those not visible in the input video. Existing approaches either train on scarce multi-view video data or warp the views with error-prone depth. We present Camsistency, a training-free framework that adds no geometry estimation to the backbone, and instead uses the geometric correspondences implicit in its attention. Our key insight is that the attention of a frozen camera-controlled model already separates unobserved from observed content, and locates the corresponding content in a previously generated view. Building on this, a grounding",
+    "published": 1797879600.0,
+    "ai_summary": "- **意义**：免训练解决相机控制视频多轨迹重渲染时未观测区域不一致问题，无需额外几何估计或稀缺多视角数据。\n- **做了什么**：发现冻结模型注意力已能区分未观测内容并定位已生成视图中的对应区域，据此路由注意力实现多视图一致。\n- **用途**：适用于单目动态场景沿多条相机轨迹的一致性重渲染，值得视频生成与免训练编辑方向研究者关注。"
+  },
   "998b7d74e04c2835": {
     "guid": "998b7d74e04c2835",
     "source_id": "hf-blog",
@@ -1461,6 +1505,16 @@
     "original_text": "arXiv:2612.34425 · upvotes=1\nMemory-based search agents compress interaction histories into compact memories, limiting context growth during multi-turn search. However, useful evidence can be omitted or distorted during memory updates, so successful retrieval alone does not ensure that later turns can use it. Outcome-level supervision does not explicitly distinguish the contributions of individual search-memory conversations to the retained state. To address this gap, we introduce Messi, a reinforcement learning framework that couples retained-state reward design with conversation-level credit assignment. Specifically, Messi defines a memory-state reward based on changes in answerability across consecutive memories, using gold-answer likelihood under a frozen reader to evaluate what remains useful after compression ra",
     "published": 1797793200.0,
     "ai_summary": "- **意义**：解决记忆型搜索智能体压缩历史时证据丢失或失真、结果级监督无法区分各轮对话贡献的问题。\n- **做了什么**：提出Messi强化学习框架，以相邻记忆间可答性变化（冻结阅读器下的金标答案似然）为记忆状态奖励，并做对话级信用分配。\n- **用途**：面向多轮搜索智能体的RL训练场景，关注记忆压缩与信用分配的研究者值得参考。"
+  },
+  "fddd2ada4f7d2d7b": {
+    "guid": "fddd2ada4f7d2d7b",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Plans, Not Positions: Discrete Step Codes as Compact, Editable Text Latents (↑1)",
+    "link": "https://huggingface.co/papers/2612.34680",
+    "original_text": "arXiv:2612.34680 · upvotes=1\nConcept models first write a compact latent that fixes what an answer will say, then decode it into text. They are judged by that text, which hides whether a failure lies in the latent or in the generator that predicts it. We measure the two apart. Decoding the encoded reference answer, we ask how many entropy-coded bits a latent needs to reach a given task score, and whether changing one symbol changes only the text it describes. We also propose Discrete Step Codes (DiSC): one discrete gist code per answer and a small trace code per step, learned by reconstruction through a decoder that writes all steps in parallel. What a code is attached to matters. On grade-school derivations, the same model at the same size recovers 47.9% of the answers when its codes follow the steps and 17.2% when t",
+    "published": 1797793200.0
   },
   "f7f1ed4a0f455fac": {
     "guid": "f7f1ed4a0f455fac",
@@ -1946,6 +2000,17 @@
     "published": 1797534000.0,
     "ai_summary": "- **意义**：为训练开源VLM机器人操控代理提供了可行配方，回应开源方案缺失的空白。\n- **做了什么**：提出AuroRUA，用互补工具集harness搭配反思微调ReF^2T，让代理从自身错误恢复轨迹中学习。\n- **用途**：机器人操控与代理训练研究者可借鉴其自我训练思路，提升开源代理任务执行能力。"
   },
+  "fa24fc4f0b0af586": {
+    "guid": "fa24fc4f0b0af586",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "When Shared Inputs Prevent Heavy Tails from Slowing Model Selection: A Minimax Separation (↑1)",
+    "link": "https://huggingface.co/papers/2612.30107",
+    "original_text": "arXiv:2612.30107 · upvotes=1\nSelecting among models with similar performance can require many evaluations, especially when rare large losses affect their ranking. We study how evaluating models on common inputs changes the optimal rate of selection by Expected Shortfall (ES), the average loss over a fixed upper-tail fraction, and what remains achievable from independent evaluations. For K candidates and one reference, we characterize model selection under synchronized evaluation on common inputs and independent evaluation, using the same marginal loss distributions and n observations per model. The reference loss has a bounded pth moment, with 1<p<2, while differences between candidate and reference losses on the same input have uniformly bounded L^r norms, with 2le rleinfty. Over this class with fixed moment bounds, ",
+    "published": 1797534000.0,
+    "ai_summary": "- **意义**：揭示在重尾罕见大损失拖慢选型时，共享输入评估能否改变基于 ES 的最优选择速率，属理论空白。\n- **做了什么**：在参考损失 p 阶矩有界、候选与参考损失差 L^r 范数一致有界下，对 K 个候选刻画同步评估与独立评估的极小极大分离。\n- **用途**：适合在性能相近、损失重尾的候选模型间做选型的研究者，为评估输入设计提供理论依据。"
+  },
   "6682d2781142fd73": {
     "guid": "6682d2781142fd73",
     "source_id": "hf-blog",
@@ -2165,6 +2230,17 @@
     "original_text": "arXiv:2612.29217 · upvotes=3\nAs LLMs replace search engines as gateways to information, they increasingly shape which facts people encounter. We evaluate LLMs as potential echo chambers: informational environments that provide facts and opinions congenial to users' opinions. Treating each response as one random draw from the many claims a model can include in its responses, we measure how often each claim appears across groups of responses (about 54.9 million checks in total) and test whether this depends on the user's political ideology, across six LLMs. We find that models more often sample politically congenial claims, such that adding a liberal or conservative opinion to an otherwise neutral question substantially shifts the information models return toward the user's stated view. The informational differences bet",
     "published": 1797447600.0,
     "ai_summary": "- **意义**：LLM 正取代搜索引擎成为信息入口，该研究揭示其可能形成回音室、影响公众接触事实的风险。\n- **做了什么**：将回复视为观点抽样，跨 6 个模型、约 5490 万次检查，测量各观点出现频率是否随用户政治立场改变。\n- **用途**：适合 AI 治理、政治传播研究者及平台方关注，用于评估和防范 LLM 输出随用户立场偏移的现象。"
+  },
+  "9d5cb1277c4a3f4e": {
+    "guid": "9d5cb1277c4a3f4e",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "NeuraTensor: Binary Spikes as the Input of a Selective State-Space Layer, and the Cost of a Narrow Surrogate Gradient (↑1)",
+    "link": "https://huggingface.co/papers/2612.36984",
+    "original_text": "arXiv:2612.36984 · upvotes=1\nNeuraTensor is an open-source PyTorch library for sequence models in which a layer of leaky integrate-and-fire neurons feeds a selective state-space layer: the binary spike vector is the only input of that layer and also sets its step size and projections. We describe the block and its implementation and measure a 414,436-parameter instance against an LSTM, a GRU and a Transformer of the same size on two byte-level corpora, with one training recipe and five seeds. As released (version 4.3.0), the spiking model is the worst of the group on Tiny Shakespeare, at 2.650 +/- 0.034 bits per byte against 2.474 +/- 0.064 for the Transformer, while the same block without spikes is the best, at 2.358 +/- 0.013. A study of 84 variants of the neuron layer traces most of that gap to how the neurons are ",
+    "published": 1797447600.0,
+    "ai_summary": "- **意义**：开源 PyTorch 库将 LIF 脉冲神经元与选择性状态空间层结合，并实证替代梯度过窄是性能瓶颈。\n- **做了什么**：二值脉冲作为 SSM 层唯一输入并定步长/投影；带脉冲版最差（2.650 bpb），去脉冲版最好（2.358）。\n- **用途**：适合神经形态计算与序列建模研究者；84 个神经元变体实验可指导替代梯度设计。"
   },
   "66dc4473881010b4": {
     "guid": "66dc4473881010b4",
@@ -2572,6 +2648,28 @@
     "original_text": "PAPER DISCORD Introduction Reinforcement Learning (RL) has emerged as a pivotal paradigm for scaling language models and enhancing their deep reasoning and problem-solving capabilities. To scale RL, the foremost prerequisite is maintaining stable and robust training dynamics. However, we observe that existing RL algorithms (such as GRPO) exhibit severe instability issues during long training and lead to irreversible model collapse, hindering further performance improvements with increased compute. To enable successful RL scaling, we propose the Group Sequence Policy Optimization (GSPO) algorithm.",
     "published": 1753599600.0,
     "ai_summary": "- **意义**：强化学习是提升大模型推理能力与规模化的关键路径，但 GRPO 等现有算法长训练易崩溃，稳定性成为 RL 扩展的核心瓶颈。\n- **做了什么**：Qwen 团队提出组序列策略优化算法 GSPO，解决 GRPO 等算法在长训练中的不稳定及不可逆模型坍塌问题。\n- **用途**：适用于对 LLM 进行大规模 RL 训练的场景，可支撑算力增加下的持续性能提升，值得 RL 训练实践者关注。"
+  },
+  "f4c2e1ceda035ab7": {
+    "guid": "f4c2e1ceda035ab7",
+    "source_id": "simon-willison",
+    "source_name": "Simon Willison",
+    "channel": "ai-engineering",
+    "title": "Quoting Boris Cherny",
+    "link": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+    "original_text": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year. [...] When I started the Claude Code team, we built six-month roadmaps to plot the course for where the product is going. Our first roadmap took 4-6 months to complete; the one after took 2-3 months; then one month; we have since given up on long-term roadmapping, and instead focus on improving our process for iterating and figuring out what to build next. — Boris Cherny , We are entering the software singularity Tags: coding-agents , anthropic , claude , generative-ai , boris-cherny , ai , llms , ai-assisted-programming",
+    "published": 1798021787.0,
+    "ai_summary": "- **意义**：Claude Code 上线 15 个月内，Anthropic 内部 AI 生成代码占比从个位数升至超 80%、如今近 100%，被视为“软件奇点”的实证。\n- **做了什么**：Boris Cherny 披露其团队因迭代加速（六个月路线图完成周期从 4-6 个月缩至 1 个月）而放弃长期路线图，转向持续改进迭代流程、动态决定方向。\n- **用途**：适合工程管理者与 AI 编程工具团队参考，用于评估智能体对研发节奏、人机分工与长期规划方式的颠覆性影响。"
+  },
+  "f031ff409f88ba0b": {
+    "guid": "f031ff409f88ba0b",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Rarewords – How rare is your voacbulary?",
+    "link": "https://pzlgames.com/games/rarewords/",
+    "original_text": "Comments",
+    "published": 1798014857.0,
+    "ai_summary": "- **意义**：将词汇量测试游戏化，为评估个人词汇稀有程度提供一种趣味化、可交互的新方式。\n- **做了什么**：开发者发布了一款网页词汇测验游戏，根据用户输入的词语评估其词汇的稀有程度。\n- **用途**：适合词汇爱好者、文字游戏玩家或语言学习者在浏览器中直接体验并自测词汇水平。"
   },
   "c95a9a004b70a483": {
     "guid": "c95a9a004b70a483",
