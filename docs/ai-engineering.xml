@@ -5,8 +5,26 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml</link>
     <description>Simon Willison / Lil'Log / Anthropic Eng / DeepMind / Google Research / BAIR / TLDR AI / Ollama / HN / r/LocalLLaMA</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 23 Dec 2026 06:24:17 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 09:25:03 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[HN Show] Show HN: Rattle Litewait</title>
+      <link>https://github.com/hoxxveny/rattle-litewait</link>
+      <guid isPermaLink="false">c95a9a004b70a483</guid>
+      <pubDate>Wed, 23 Dec 2026 08:26:46 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：HN 新秀项目，从名称推断主打“轻量等待”方向的工具库，可作为新开源工具快速甄别候选。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：作者在 GitHub 开源 Rattle Litewait 并征集反馈，帖文未附说明，技术细节需自行查阅仓库源码。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合想尝鲜轻量库、能读源码评估的开发者；可通过仓库 issue 提问或参与早期迭代。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/hoxxveny/rattle-litewait'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Elda – Erlang with a simpler syntax and a live-reloading shell</title>
+      <link>https://github.com/otthe/elda</link>
+      <guid isPermaLink="false">6438facd6aa3ffa7</guid>
+      <pubDate>Wed, 23 Dec 2026 07:13:13 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为公认语法门槛较高的 Erlang 提供更简化的写法，降低开发者接触 Erlang 生态的难度。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：作者推出 Elda，即采用更简单语法的 Erlang，并附带一个支持代码热重载（live-reloading）的交互式 shell。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合想以交互方式尝试 Erlang、又不愿直接面对其原生语法的学习者与开发者，可通过 GitHub 获取。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/otthe/elda'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[HN Show] Show HN: Freehands – Minimal harness unleashes frontier models via code modes</title>
       <link>https://github.com/zachgrayio/freehands</link>
@@ -114,6 +132,15 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Immich 作为热门自托管照片服务此前缺桌面客户端，原生 macOS 应用填补了这一空白。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：开发者发布了 Semblense，一款以原生方式连接自托管 Immich 服务器的 macOS 应用。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合在 Mac 上访问自建 Immich 相册的用户；自托管照片库玩家最值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://semblense.ricobeck.de'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Random Earth – Spin the globe and zoom in on a random place on Earth</title>
+      <link>https://random.earth/</link>
+      <guid isPermaLink="false">a33d0eaf64fa1e1c</guid>
+      <pubDate>Tue, 22 Dec 2026 15:53:07 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将随机性引入地理探索，用趣味互动方式激发人们对地球上陌生地点的好奇心。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：开发者发布了网页应用 Random Earth：旋转地球仪即可随机定位并缩放到某处。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合猎奇探索、寻找旅行灵感、地理课堂演示，或作为休闲放松的小工具。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://random.earth/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
     <item>
       <title>[HN Show] Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control</title>
@@ -519,33 +546,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Simon Willison 发布 Datasette 新插件首个 alpha 版，扩展其开源数据工具生态，值得关注。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：发布 datasette-open-data-search 0.1a0，为当日降临节（advent）视频演示的两个新插件之一。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适用于 Datasette 用户与开放数据检索场景；具体用法可参考该演示视频了解。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/18/datasette-open-data-search/'>查看原文 ↗</a></p><p style='margin:0'>Release: datasette-open-data-search 0.1a0 One of the two new plugins demonstrated in today&#x27;s advent video . Tags: datasette</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Google Research] Mathematical proof discovery with Gemini</title>
-      <link>https://research.google/blog/mathematical-proof-discovery-with-gemini/</link>
-      <guid isPermaLink="false">e35e5d531323ae41</guid>
-      <pubDate>Fri, 18 Dec 2026 19:40:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：大模型从解题迈向自动发现数学证明，是 AI 辅助数学研究的重要探索。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：Google Research 算法与理论团队基于 Gemini 模型开展数学证明自动发现的研究。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合数学研究者、定理证明与形式化验证从业者关注，了解 AI 求证新路径。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Google Research）· <a href='https://research.google/blog/mathematical-proof-discovery-with-gemini/'>查看原文 ↗</a></p><p style='margin:0'>Algorithms &amp; Theory</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Google Research] Beyond the bottleneck: Rapid AI prototyping with Model Specializer</title>
-      <link>https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/</link>
-      <guid isPermaLink="false">20391a16586582ec</guid>
-      <pubDate>Fri, 18 Dec 2026 16:53:57 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：直指 AI 原型开发中的“瓶颈”，为加速模型快速原型化提供了新思路，值得 AI 工具链领域关注。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：Google Research 推出 Model Specializer 工具，目标是实现更快速的 AI 模型原型构建。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用于需要快速搭建与迭代验证模型原型的 AI 研发场景，研究者与工程师可重点关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Google Research）· <a href='https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/'>查看原文 ↗</a></p><p style='margin:0'>Health &amp; Bioscience</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Which way should your coffee lid hole point?</title>
-      <link>https://suvakov.github.io/vibes/CoffeeCupNavigation/index.html</link>
-      <guid isPermaLink="false">200ead73b7e07e84</guid>
-      <pubDate>Fri, 18 Dec 2026 14:41:45 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：把“杯盖饮用孔朝哪”这个日常小问题做成可交互网页，趣味性与科普性兼备。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：作者搭建网页，探讨外带咖啡杯盖饮用孔朝向不同方向的差异与更优选择。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合对趣味可视化、生活小物理感兴趣的人在线体验；咖啡爱好者尤佳。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://suvakov.github.io/vibes/CoffeeCupNavigation/index.html'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
   </channel>
 </rss>

@@ -5,8 +5,17 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml</link>
     <description>Trendshift 实时趋势/Signal + GitHub Trending + 近 30 天新热 AI 仓库 + HelloGitHub</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 23 Dec 2026 06:24:17 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 09:25:03 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Trendshift Daily] hacksider/Deep-Live-Cam</title>
+      <link>https://github.com/hacksider/Deep-Live-Cam</link>
+      <guid isPermaLink="false">98ccc9a830d6b5f1</guid>
+      <pubDate>Wed, 23 Dec 2026 09:22:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：开源实时深度伪造（换脸）摄像头工具登上 Trendshift 趋势榜，实时人脸替换技术热度高、争议大。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：项目 Deep-Live-Cam，主打基于网络摄像头画面的实时换脸，属轻量级深度伪造开源方案。</p>
+<p style='margin:4px 0'><strong>用途</strong>：可用于直播与视频特效创作；关注深度伪造滥用与 AI 伦理风控的人士尤其值得留意。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/hacksider/Deep-Live-Cam'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
     <item>
       <title>[Trendshift Daily] cloudspannerecosystem/spannercg</title>
       <link>https://github.com/cloudspannerecosystem/spannercg</link>
@@ -537,29 +546,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将“机器人操作系统”理念落地于汽车，开源方案让 300+ 款车获得升级版驾驶辅助，今日 382 星。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：以 Python 为主的机器人操作系统项目，核心功能是为 300+ 支持车型升级驾驶辅助系统。</p>
 <p style='margin:4px 0'><strong>用途</strong>：关注自动驾驶与机器人系统开发的工程师，可将其部署至支持车型体验增强辅助驾驶。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/commaai/openpilot'>查看原文 ↗</a></p><p style='margin:0'>Python · 382 stars today — openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Daily] mattpocock/skills (Shell · 1,170 stars today)</title>
-      <link>https://github.com/mattpocock/skills</link>
-      <guid isPermaLink="false">cf8af9a4502ac28d</guid>
-      <pubDate>Sun, 20 Dec 2026 09:02:51 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'>Let me analyze this. The source is GitHub Trending Daily. The project is mattpocock/skills, Shell language, 1,170 stars today. Description: &quot;Skills for Real Engineers. Straight from my .agents directory.&quot;</p>
-<p style='margin:4px 0'>Matt Pocock is a well-known TypeScript educator. The project appears to be a collection of skills (likely Claude Code / AI agent skills) from his .agents directory — &quot;Skills for Real Engineers.&quot;</p>
-<p style='margin:4px 0'>I need to output 3 lines in Chinese, strictly following the format:</p>
-<p style='margin:4px 0'><strong>意义</strong>: one sentence on core significance</p>
-<p style='margin:4px 0'><strong>做了什么</strong>: one sentence summarizing content</p>
-<p style='margin:4px 0'><strong>用途</strong>: one sentence on applicable scenarios</p>
-<p style='margin:4px 0'>Each line no more than 60 characters (Chinese characters). Based strictly on provided content, no fabricated numbers or features. I can mention 1,170 stars today since it&#x27;s mentioned. The link is given but I probably shouldn&#x27;t add markdown links beyond what&#x27;s needed — actually format doesn&#x27;t ask for link. Keep it tight.</p>
-<p style='margin:4px 0'>Draft:</p>
-<p style='margin:4px 0'><strong>意义</strong>：Matt Pocock 开源的 AI Agent 技能库，单日 1,170 星，反映工程师对规范化 agent 配置的需求。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：作者直接公开其 .agents 目录中的技能配置，面向真实工程实践。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合想为 Claude Code 等 AI 编码工具配置技能的工程师直接参考或套用。</p>
-<p style='margin:4px 0'>Wait — should I mention &quot;Claude Code&quot;? The content doesn&#x27;t mention it. &quot;Skills&quot; and &quot;.agents directory&quot; strongly implies agent skills (Claude Code uses .claude/skills, but .agents is his own directory). To avoid fabrication, I should be careful. The description says &quot;Skills for Real Engineers. Straight from my .agents directory.&quot; So I can say it&#x27;s a collection of agent skills from his personal .agents directory, Shell scripts. Language is Shell — that&#x27;s mentioned.</p>
-<p style='margin:4px 0'>Let me count characters to stay under 60 per line.</p>
-<p style='margin:4px 0'>Line 1: &quot;TypeScript 教育者 Matt Pocock 开源的 AI Agent 技能集，单日获 1,170 星，热度高。&quot; — hmm, &quot;TypeScript 教育者&quot; — is that fabricating? Matt Pocock is known as TypeScript educator but the source doesn&#x27;t say that. Strictly based on content: it says mattpocock/skills, Shell, 1,170 stars today, &quot;Skills for Real Engineers. Straight from my .agents directory.&quot; I shouldn&#x27;t add his TS background since instructions say don&#x27;t fabricate features/numbers; background info might be acceptable but safer to stick to given content.</p>
-<p style='margin:4px 0'>Line 1: &quot;知名开发者开源的 Agent 技能集单日冲上 1,170 星，显示工程化 AI 技能配置受关注。&quot; — &quot;知名开发者&quot; is an inference. Fine-ish, but keep minimal.</p>
-<p style='margin:4px 0'>Maybe:</p>
-<p style='margin:4px 0'><strong>意义</strong>：开源个人 .agents</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/mattpocock/skills'>查看原文 ↗</a></p><p style='margin:0'>Shell · 1,170 stars today — Skills for Real Engineers. Straight from my .agents directory.</p></div>]]></description>
     </item>
   </channel>
 </rss>
