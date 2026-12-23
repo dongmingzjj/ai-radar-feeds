@@ -5,8 +5,44 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml</link>
     <description>精选 AI 一手信源与趋势仓库订阅源（Trendshift / GitHub Trending / HF Daily Papers / 模型与工程博客），每条保留原文并附 GLM-5.3-Flash 结构化中文导读。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 23 Dec 2026 12:24:41 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 15:25:34 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Trendshift Daily] PycKamil/skyfall</title>
+      <link>https://github.com/PycKamil/skyfall</link>
+      <guid isPermaLink="false">58fb996733089399</guid>
+      <pubDate>Wed, 23 Dec 2026 15:23:48 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：源内容仅含网页样式片段，无有效描述，项目核心价值暂无法判断。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文抓取不完整（仅 CSS 类名），未提及项目功能或技术方案。</p>
+<p style='margin:4px 0'><strong>用途</strong>：建议直接访问 GitHub 链接查看 README，确认内容后再决定是否关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/PycKamil/skyfall'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Google Research] Transforming raw NMR spectra into precise molecular structures</title>
+      <link>https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/</link>
+      <guid isPermaLink="false">12222dea0524c964</guid>
+      <pubDate>Wed, 23 Dec 2026 15:21:10 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将原始核磁共振谱自动解析为精确分子结构，有望加速化学与药物研发中的结构鉴定流程。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：Google Research 提出一种方法，可直接把原始 NMR 光谱转换为精确的分子结构。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合化学、制药及材料领域研究者，用于从光谱数据快速确定分子结构。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Google Research）· <a href='https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/'>查看原文 ↗</a></p><p style='margin:0'>General Science</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB</title>
+      <link>https://github.com/erfanzar/inferrex</link>
+      <guid isPermaLink="false">b93bb53bd0eda888</guid>
+      <pubDate>Wed, 23 Dec 2026 13:43:24 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：在 Apple 芯片上以 23 GiB 内存运行 95B 参数 MoE 模型，体现本地大模型推理的内存效率突破。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：用 Rust 与 Metal 4.1 构建 LLM 推理引擎 Inferrax，运行 95B MoE 模型仅需 23 GiB 内存。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合想在 Mac 上本地部署超大 MoE 模型的开发者，代码已开源于 GitHub 可直接试用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/erfanzar/inferrex'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Cubicles</title>
+      <link>https://karimmaassen.com/cubicles/</link>
+      <guid isPermaLink="false">fd6c755784f870d9</guid>
+      <pubDate>Wed, 23 Dec 2026 11:58:33 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：这是一则 Show HN 新项目发布帖，项目名为 Cubicles，可关注社区早期反馈。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：作者公开发布 Cubicles 项目页面并征集 HN 评论；帖子正文未附项目细节描述。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合对新品孵化感兴趣的读者点击链接查看源码或演示，并参与评论讨论。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://karimmaassen.com/cubicles/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[Simon Willison] Quoting Boris Cherny</title>
       <link>https://simonwillison.net/2026/Dec/23/boris-cherny/</link>
@@ -152,6 +188,15 @@
 <p style='margin:4px 0'><strong>用途</strong>：适合想在线整理、记录个人书架的藏书爱好者；直接访问 libraries.ink 使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://libraries.ink'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
     <item>
+      <title>[TLDR AI] METR’s Anthropic report 📝, Mistral Discovery 🔬, Devin on iPhone 📱, agent oversight gaps 🔐</title>
+      <link>https://tldr.tech/ai/2026-12-23</link>
+      <guid isPermaLink="false">d5196fb8727236d8</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：METR 发布 Anthropic 评估报告、Mistral 推出 Discovery、Devin 登陆 iPhone，同时聚焦智能体监督缺口。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：TLDR AI 本期汇总四则动态：Anthropic 评估报告、Mistral Discovery 发布、Devin 移动端上线、智能体监督问题剖析。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合关注模型能力评估、新模型动态、智能体移动端使用与 AI 安全治理的从业者快速浏览。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：TLDR AI）· <a href='https://tldr.tech/ai/2026-12-23'>查看原文 ↗</a></p><p style='margin:0'>METR’s Anthropic report 📝, Mistral Discovery 🔬, Devin on iPhone 📱, agent oversight gaps 🔐</p></div>]]></description>
+    </item>
+    <item>
       <title>[Simon Willison] Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)</title>
       <link>https://simonwillison.net/2026/Dec/22/opentelemetry-traces/</link>
       <guid isPermaLink="false">2f20fe02c4f8eb06</guid>
@@ -267,6 +312,15 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将随机性引入地理探索，用趣味互动方式激发人们对地球上陌生地点的好奇心。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：开发者发布了网页应用 Random Earth：旋转地球仪即可随机定位并缩放到某处。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合猎奇探索、寻找旅行灵感、地理课堂演示，或作为休闲放松的小工具。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://random.earth/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: A benchmark for Libc string/memory functions</title>
+      <link>https://github.com/ClickHouse/libcBench</link>
+      <guid isPermaLink="false">0de96ac1207ae6ad</guid>
+      <pubDate>Tue, 22 Dec 2026 14:25:01 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：libc 字符串/内存函数是性能敏感软件的基础，缺乏公开基准难以客观比较各实现优劣。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：ClickHouse 开源了 libcBench，针对 libc 字符串/内存函数的基准测试项目。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合数据库、高性能计算开发者及 libc 维护者评估和优化底层函数性能。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/ClickHouse/libcBench'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
     <item>
       <title>[HN Show] Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control</title>
@@ -713,6 +767,26 @@ Contact-rich interaction is central to physical assistance and close cooperation
 Camera-controlled video diffusion models re-render a monocular video of a dynamic scene along a novel camera trajectory. Along multiple trajectories, however, they generate each view independently, and the views are inconsistent in the unobserved regions, those not visible in the input video. Existing approaches either train on scarce multi-view video data or warp the views with error-prone depth. We present Camsistency, a training-free framework that adds no geometry estimation to the backbone, and instead uses the geometric correspondences implicit in its attention. Our key insight is that the attention of a frozen camera-controlled model already separates unobserved from observed content, and locates the corresponding content in a previously generated view. Building on this, a grounding</p></div>]]></description>
     </item>
     <item>
+      <title>[HF Daily Papers] VoxWM: A Self-Evolving Voxel World Model (↑3)</title>
+      <link>https://huggingface.co/papers/2612.37697</link>
+      <guid isPermaLink="false">0330757207465d44</guid>
+      <pubDate>Mon, 21 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：解耦记忆、物理与外观，突破现有世界模型有界滚动导致的空间持久性差、观测漂移等瓶颈。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出VoxWM，以无界显式全局体素图为唯一跨模块状态接口，确定性存储精确寻址，独立神经算子（VoxGen空间扩展、VoxEvolve离屏演化、无状态单帧渲染）经离散体素读写通信。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于交互式世界模拟、可编辑虚拟场景生成；关注世界模型与具身智能的研究者值得留意。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.37697'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.37697 · upvotes=3
+Interactive world models struggle to combine unbounded spatial persistence, faithful editing, autonomous dynamics, and drift-free observation because existing video and coupled 3D-state pipelines entangle memory, physics, and appearance inside bounded rollouts. We introduce VoxWM (Self-Evolving Voxel World Model), a decoupled paradigm centered on an unbounded, explicit Global Voxel Map as the sole cross-module and cross-frame state interface. Deterministic external storage handles spatial addressing and user interaction exactly, while independent neural operators--communicating strictly via discrete voxel reads and writes--perform neighbor-conditioned spatial expansion (VoxGen), autonomous off-screen physical evolution with static-preservation gating (VoxEvolve), and stateless single-frame</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Count the Books, Not the Words: Scaling Laws for Neural PDE Surrogates in Physics (↑0)</title>
+      <link>https://huggingface.co/papers/2612.25545</link>
+      <guid isPermaLink="false">a61c6e2c112bdbea</guid>
+      <pubDate>Mon, 21 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：首次系统检验语言模型的 Chinchilla 缩放律不适用于神经 PDE 代理模型，宽度扩展会早早失效。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：将网格点计为 token，训练 1.3M–1.05B 参数的 ISLA，发现误差在约 38M 参数即平台化，且跨种子、架构与数据集均成立。</p>
+<p style='margin:4px 0'><strong>用途</strong>：为 CFD/PDE 代理模型的参数配置与算力分配提供依据，适合科学机器学习与仿真代理研究者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.25545'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.25545 · upvotes=0
+Language models have well-known scaling laws, popularized as &quot;Chinchilla-optimal scaling&quot;: grow the model with the data, at about 20 tokens per parameter. We test the rule on ISLA, a transformer for boundary-driven PDEs, trained at 1.3M to 1.05B parameters on 7 to 2,011 simulation cases, AeroZoo&#x27;s 3D flow problems. Counting each case&#x27;s millions of volume mesh points (interior points) as tokens, the rule predicts a 640M-parameter model that grows with the data. Instead, we find that parameters added by width stop helping early: at 12 layers and fixed steps, the error stops improving beyond noise near 38M parameters at every training-set size. This plateau holds with three seeds, retuned learning rates, stronger weight decay, a second architecture, 48 layers, and a second dataset, DrivAerML </p></div>]]></description>
+    </item>
+    <item>
       <title>[GH Trending Daily] scenario-labs/skills (Python · 102 stars today)</title>
       <link>https://github.com/scenario-labs/skills</link>
       <guid isPermaLink="false">38892c6b8f6d4833</guid>
@@ -846,78 +920,6 @@ Camera-controlled video diffusion models re-render a monocular video of a dynami
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：来源正文被截断，无实质内容，该项目价值与细节无法评估，仅能从名称推断。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：从仓库名看是面向成人题材（Futanari）韩漫的 AI 生成工具，其余技术信息未知。</p>
 <p style='margin:4px 0'><strong>用途</strong>：信息不足，建议直接查阅 GitHub 原页核实功能、许可与平台合规性后再评估。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/erlansandi76/AI-Futa-Manhwa-Generator'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] tiestorekeeperclient/Lossless-Scaling-Desktop</title>
-      <link>https://github.com/tiestorekeeperclient/Lossless-Scaling-Desktop</link>
-      <guid isPermaLink="false">8d81b0d9effb3d35</guid>
-      <pubDate>Mon, 21 Dec 2026 09:15:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：仅知仓库名为 Lossless-Scaling-Desktop，疑与 Lossless Scaling 桌面端相关，但正文缺失，价值待确认。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：来源仅返回一段无语义的 HTML 片段，未包含项目说明、技术方案或任何改动信息。</p>
-<p style='margin:4px 0'><strong>用途</strong>：需了解该工具的用户可直接访问 GitHub 链接核实；暂无法基于现有内容给出可靠用途。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/tiestorekeeperclient/Lossless-Scaling-Desktop'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Free EU stock prices API thanks to EU reg. MiFID II</title>
-      <link>https://sparcero.com/apis/eu-uk-exchanges/</link>
-      <guid isPermaLink="false">d81bb6abc0872dc9</guid>
-      <pubDate>Mon, 21 Dec 2026 08:55:01 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：借欧盟 MiFID II 强制交易所免费公开行情的规定，让欧洲股票价格数据可零成本获取。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：发布一个覆盖欧盟及英国交易所的免费股票价格 API，数据源自监管要求公开的行情。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合个人开发者、量化爱好者及低成本项目调用欧洲股价数据，替代付费行情订阅。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://sparcero.com/apis/eu-uk-exchanges/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Hermes Studio (3D DES, crowd, and experimental fire/smoke simulator)</title>
-      <link>https://github.com/SouKot/HERMES-Studio</link>
-      <guid isPermaLink="false">7523c03c08f0f76d</guid>
-      <pubDate>Mon, 21 Dec 2026 06:36:15 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：开源的 3D 离散事件仿真工具，将人群与火灾/烟雾模拟集成于一体，较为少见。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：构建了支持 3D 可视化的 DES 环境，包含人群模拟及实验性的火焰烟雾效果。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合疏散演练、场地规划及仿真教学演示；开发者和安全研究人员可在 GitHub 试用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/SouKot/HERMES-Studio'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] twobirdsfly/Hentai-Park</title>
-      <link>https://github.com/twobirdsfly/Hentai-Park</link>
-      <guid isPermaLink="false">f73f5b1946a61b39</guid>
-      <pubDate>Mon, 21 Dec 2026 06:15:47 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该仓库登上 Trendshift 每日趋势榜，属近期受关注项目；从仓库名看涉及成人向内容，定位需谨慎评估。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：原文正文仅含无效 HTML 片段，未提供任何功能、技术方案或数据描述，仅能确认仓库名与链接。</p>
-<p style='margin:4px 0'><strong>用途</strong>：信息不足，建议直接访问 GitHub 链接查看 README 再判断；适合需要追踪趋势信号的用户参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/twobirdsfly/Hentai-Park'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] Sudhendra/pretrain-index</title>
-      <link>https://github.com/Sudhendra/pretrain-index</link>
-      <guid isPermaLink="false">860312c558eb3871</guid>
-      <pubDate>Mon, 21 Dec 2026 06:15:47 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：来源正文缺失，仅能确认仓库名 pretrain-index，核心价值暂无法评估。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：抓取内容仅剩网页样式代码，未含 README 或任何功能描述。</p>
-<p style='margin:4px 0'><strong>用途</strong>：需直接访问 GitHub 链接核实；对预训练索引方向感兴趣者可自行关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/Sudhendra/pretrain-index'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[OpenAI News] GPT-Ada helps physicists make progress on decades-old problems</title>
-      <link>https://openai.com/index/gpt-ada-physics</link>
-      <guid isPermaLink="false">0852f6fc36670b1b</guid>
-      <pubDate>Mon, 21 Dec 2026 06:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：AI 辅助物理学研究取得实质进展，有望攻克数十年悬而未决的难题。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：物理学家在两篇预印本中用 GPT-Ada 建模加速膨胀的宇宙，并推进标准模型的实时模拟。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合关注 AI for Science 的研究者与理论物理学家参考借鉴。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：OpenAI News）· <a href='https://openai.com/index/gpt-ada-physics'>查看原文 ↗</a></p><p style='margin:0'>In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Nanosimulations.com - Public case to accelerate molecular manufacturing</title>
-      <link>https://nanosimulations.com/</link>
-      <guid isPermaLink="false">cf4a7fe5f806ff24</guid>
-      <pubDate>Mon, 21 Dec 2026 05:50:34 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将分子制造相关案例公开化，为这一前沿领域提供可借鉴的参考，推动其加速发展。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：上线 Nanosimulations.com，发布面向分子制造的公开案例，旨在加速该领域进展。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合关注分子制造、纳米技术的开发者与研究者查看、借鉴或参与讨论。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://nanosimulations.com/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[OpenAI News] The next generation of game development</title>
-      <link>https://openai.com/index/next-generation-game-development</link>
-      <guid isPermaLink="false">3473ef4d1c7ac127</guid>
-      <pubDate>Mon, 21 Dec 2026 05:44:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：OpenAI 用自家模型两周打造两款完整游戏，验证 AI 深度参与游戏开发的可行性。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：采用 GPT-Ada 在两周内开发两款游戏：与电影人协作改编 CRITTERZ，并从零构建 Bite Size Town。</p>
-<p style='margin:4px 0'><strong>用途</strong>：游戏开发者与创意团队可参考此流程，用 AI 加速原型制作与内容迭代。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：OpenAI News）· <a href='https://openai.com/index/next-generation-game-development'>查看原文 ↗</a></p><p style='margin:0'>OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.</p></div>]]></description>
     </item>
   </channel>
 </rss>

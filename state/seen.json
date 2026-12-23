@@ -1,4 +1,15 @@
 {
+  "58fb996733089399": {
+    "guid": "58fb996733089399",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "PycKamil/skyfall",
+    "link": "https://github.com/PycKamil/skyfall",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798039428.19891,
+    "ai_summary": "- **意义**：源内容仅含网页样式片段，无有效描述，项目核心价值暂无法判断。\n- **做了什么**：原文抓取不完整（仅 CSS 类名），未提及项目功能或技术方案。\n- **用途**：建议直接访问 GitHub 链接查看 README，确认内容后再决定是否关注。"
+  },
   "98ccc9a830d6b5f1": {
     "guid": "98ccc9a830d6b5f1",
     "source_id": "trendshift-home",
@@ -1099,6 +1110,28 @@
     "published": 1797879600.0,
     "ai_summary": "- **意义**：免训练解决相机控制视频多轨迹重渲染时未观测区域不一致问题，无需额外几何估计或稀缺多视角数据。\n- **做了什么**：发现冻结模型注意力已能区分未观测内容并定位已生成视图中的对应区域，据此路由注意力实现多视图一致。\n- **用途**：适用于单目动态场景沿多条相机轨迹的一致性重渲染，值得视频生成与免训练编辑方向研究者关注。"
   },
+  "0330757207465d44": {
+    "guid": "0330757207465d44",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "VoxWM: A Self-Evolving Voxel World Model (↑3)",
+    "link": "https://huggingface.co/papers/2612.37697",
+    "original_text": "arXiv:2612.37697 · upvotes=3\nInteractive world models struggle to combine unbounded spatial persistence, faithful editing, autonomous dynamics, and drift-free observation because existing video and coupled 3D-state pipelines entangle memory, physics, and appearance inside bounded rollouts. We introduce VoxWM (Self-Evolving Voxel World Model), a decoupled paradigm centered on an unbounded, explicit Global Voxel Map as the sole cross-module and cross-frame state interface. Deterministic external storage handles spatial addressing and user interaction exactly, while independent neural operators--communicating strictly via discrete voxel reads and writes--perform neighbor-conditioned spatial expansion (VoxGen), autonomous off-screen physical evolution with static-preservation gating (VoxEvolve), and stateless single-frame",
+    "published": 1797879600.0,
+    "ai_summary": "- **意义**：解耦记忆、物理与外观，突破现有世界模型有界滚动导致的空间持久性差、观测漂移等瓶颈。\n- **做了什么**：提出VoxWM，以无界显式全局体素图为唯一跨模块状态接口，确定性存储精确寻址，独立神经算子（VoxGen空间扩展、VoxEvolve离屏演化、无状态单帧渲染）经离散体素读写通信。\n- **用途**：适用于交互式世界模拟、可编辑虚拟场景生成；关注世界模型与具身智能的研究者值得留意。"
+  },
+  "a61c6e2c112bdbea": {
+    "guid": "a61c6e2c112bdbea",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Count the Books, Not the Words: Scaling Laws for Neural PDE Surrogates in Physics (↑0)",
+    "link": "https://huggingface.co/papers/2612.25545",
+    "original_text": "arXiv:2612.25545 · upvotes=0\nLanguage models have well-known scaling laws, popularized as \"Chinchilla-optimal scaling\": grow the model with the data, at about 20 tokens per parameter. We test the rule on ISLA, a transformer for boundary-driven PDEs, trained at 1.3M to 1.05B parameters on 7 to 2,011 simulation cases, AeroZoo's 3D flow problems. Counting each case's millions of volume mesh points (interior points) as tokens, the rule predicts a 640M-parameter model that grows with the data. Instead, we find that parameters added by width stop helping early: at 12 layers and fixed steps, the error stops improving beyond noise near 38M parameters at every training-set size. This plateau holds with three seeds, retuned learning rates, stronger weight decay, a second architecture, 48 layers, and a second dataset, DrivAerML ",
+    "published": 1797879600.0,
+    "ai_summary": "- **意义**：首次系统检验语言模型的 Chinchilla 缩放律不适用于神经 PDE 代理模型，宽度扩展会早早失效。\n- **做了什么**：将网格点计为 token，训练 1.3M–1.05B 参数的 ISLA，发现误差在约 38M 参数即平台化，且跨种子、架构与数据集均成立。\n- **用途**：为 CFD/PDE 代理模型的参数配置与算力分配提供依据，适合科学机器学习与仿真代理研究者关注。"
+  },
   "998b7d74e04c2835": {
     "guid": "998b7d74e04c2835",
     "source_id": "hf-blog",
@@ -1514,7 +1547,8 @@
     "title": "Plans, Not Positions: Discrete Step Codes as Compact, Editable Text Latents (↑1)",
     "link": "https://huggingface.co/papers/2612.34680",
     "original_text": "arXiv:2612.34680 · upvotes=1\nConcept models first write a compact latent that fixes what an answer will say, then decode it into text. They are judged by that text, which hides whether a failure lies in the latent or in the generator that predicts it. We measure the two apart. Decoding the encoded reference answer, we ask how many entropy-coded bits a latent needs to reach a given task score, and whether changing one symbol changes only the text it describes. We also propose Discrete Step Codes (DiSC): one discrete gist code per answer and a small trace code per step, learned by reconstruction through a decoder that writes all steps in parallel. What a code is attached to matters. On grade-school derivations, the same model at the same size recovers 47.9% of the answers when its codes follow the steps and 17.2% when t",
-    "published": 1797793200.0
+    "published": 1797793200.0,
+    "ai_summary": "- **意义**：将概念模型中“潜变量”与“解码器”的失败归因分开评估，并证明离散编码附着到推理步骤上可大幅提升效果。\n- **做了什么**：提出 DiSC——每答案一个离散主旨码、每步一个小轨迹码，经并行解码器重构学习，用熵编码比特数衡量潜变量效率。\n- **用途**：适合研究可编辑文本潜变量、推理可解释性的人员；面向年级数学推导等分步解题任务。"
   },
   "f7f1ed4a0f455fac": {
     "guid": "f7f1ed4a0f455fac",
@@ -2077,6 +2111,17 @@
     "published": 1797515460.0,
     "ai_summary": "- **意义**：填补具身流体智能评测空白，量化衡量模型从第一人称视角在陌生3D环境中推断并利用可行动结构的能力。\n- **做了什么**：发布Flint基准，含283个沉浸式物理谜题；智能体仅凭视觉、无特权信息，需自行推断目标并操纵环境机制完成。\n- **用途**：适合评测具身智能体的泛化推理能力；结果显示前沿模型成功率从25.6%发生剧变，具身AI研究者值得关注。"
   },
+  "9998793ca2784ee2": {
+    "guid": "9998793ca2784ee2",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "WAMology: What Matters in World Action Modeling (↑1)",
+    "link": "https://huggingface.co/papers/2612.29375",
+    "original_text": "arXiv:2612.29375 · upvotes=1\nWorld action models (WAMs) jointly predict future video and actions, typically building on pretrained language-conditioned video models to yield generalist robot policies. Because WAMs are expensive to train, their numerous design choices remain largely under-studied, and new models often inherit them from prior work. We perform a large-scale study of WAMs, training over 200 policies and running over 3 million closed-loop trials on four benchmarks: LIBERO-based suites, RoboDojo, RoboLab, and MolmoSpaces. We first disentangle the three components that define WAMs: video pretraining, the joint video loss, and the conditioning of actions on the predicted future. Our findings show that, first, removing the video loss barely affects LIBERO but reduces RoboLab success from 38% to 3% when trainin",
+    "published": 1797515250.0,
+    "ai_summary": "- **意义**：首次大规模系统研究世界动作模型（WAM）的设计选择，填补昂贵训练下设计经验空白。\n- **做了什么**：训练200余个策略、300万+闭环试验，解构视频预训练、联合视频损失与动作条件化三要素。\n- **用途**：为机器人学习研究者提供设计依据，避免试错成本，指导WAM训练决策。"
+  },
   "2266ce50c029542e": {
     "guid": "2266ce50c029542e",
     "source_id": "hf-daily-papers",
@@ -2241,6 +2286,17 @@
     "original_text": "arXiv:2612.36984 · upvotes=1\nNeuraTensor is an open-source PyTorch library for sequence models in which a layer of leaky integrate-and-fire neurons feeds a selective state-space layer: the binary spike vector is the only input of that layer and also sets its step size and projections. We describe the block and its implementation and measure a 414,436-parameter instance against an LSTM, a GRU and a Transformer of the same size on two byte-level corpora, with one training recipe and five seeds. As released (version 4.3.0), the spiking model is the worst of the group on Tiny Shakespeare, at 2.650 +/- 0.034 bits per byte against 2.474 +/- 0.064 for the Transformer, while the same block without spikes is the best, at 2.358 +/- 0.013. A study of 84 variants of the neuron layer traces most of that gap to how the neurons are ",
     "published": 1797447600.0,
     "ai_summary": "- **意义**：开源 PyTorch 库将 LIF 脉冲神经元与选择性状态空间层结合，并实证替代梯度过窄是性能瓶颈。\n- **做了什么**：二值脉冲作为 SSM 层唯一输入并定步长/投影；带脉冲版最差（2.650 bpb），去脉冲版最好（2.358）。\n- **用途**：适合神经形态计算与序列建模研究者；84 个神经元变体实验可指导替代梯度设计。"
+  },
+  "860332bc57ea939f": {
+    "guid": "860332bc57ea939f",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "SAFARI: Target-Adaptive Search over Functional Regions for Zero-Shot Object Navigation (↑1)",
+    "link": "https://huggingface.co/papers/2612.18237",
+    "original_text": "arXiv:2612.18237 · upvotes=1\nObject-goal navigation (ObjectNav) requires an agent to find a target object in an unknown environment. Existing zero-shot methods primarily guide exploration toward unexplored areas, while viewpoint optimization is typically applied only after a target candidate has been detected. Consequently, a target requiring fine-grained observation can be missed even though its surrounding area has been traversed, and existing methods do not bring the search back to recover it. To address this limitation, we propose SAFARI, a zero-shot ObjectNav framework for target-adaptive search over functional regions. SAFARI incrementally groups nearby objects that support a shared function into functional regions, yielding a compact representation of local functional context. We further introduce a VLM-guided ",
+    "published": 1797447600.0,
+    "ai_summary": "- **意义**：解决零样本目标导航中“路过目标区域却错过目标、无法回溯”的痛点，让探索不再只朝未探索区域推进。\n- **做了什么**：提出SAFARI，将支持共享功能的邻近物体增量聚合为功能区域，形成紧凑局部功能上下文，并引入VLM引导的目标自适应搜索。\n- **用途**：面向在未知环境中寻找目标物体的机器人导航，值得具身智能与零样本导航研究者关注。"
   },
   "66dc4473881010b4": {
     "guid": "66dc4473881010b4",
@@ -2649,6 +2705,39 @@
     "published": 1753599600.0,
     "ai_summary": "- **意义**：强化学习是提升大模型推理能力与规模化的关键路径，但 GRPO 等现有算法长训练易崩溃，稳定性成为 RL 扩展的核心瓶颈。\n- **做了什么**：Qwen 团队提出组序列策略优化算法 GSPO，解决 GRPO 等算法在长训练中的不稳定及不可逆模型坍塌问题。\n- **用途**：适用于对 LLM 进行大规模 RL 训练的场景，可支撑算力增加下的持续性能提升，值得 RL 训练实践者关注。"
   },
+  "12222dea0524c964": {
+    "guid": "12222dea0524c964",
+    "source_id": "google-research",
+    "source_name": "Google Research",
+    "channel": "ai-engineering",
+    "title": "Transforming raw NMR spectra into precise molecular structures",
+    "link": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
+    "original_text": "General Science",
+    "published": 1798039270.0,
+    "ai_summary": "- **意义**：将原始核磁共振谱自动解析为精确分子结构，有望加速化学与药物研发中的结构鉴定流程。\n- **做了什么**：Google Research 提出一种方法，可直接把原始 NMR 光谱转换为精确的分子结构。\n- **用途**：适合化学、制药及材料领域研究者，用于从光谱数据快速确定分子结构。"
+  },
+  "b93bb53bd0eda888": {
+    "guid": "b93bb53bd0eda888",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+    "link": "https://github.com/erfanzar/inferrex",
+    "original_text": "Comments",
+    "published": 1798033404.0,
+    "ai_summary": "- **意义**：在 Apple 芯片上以 23 GiB 内存运行 95B 参数 MoE 模型，体现本地大模型推理的内存效率突破。\n- **做了什么**：用 Rust 与 Metal 4.1 构建 LLM 推理引擎 Inferrax，运行 95B MoE 模型仅需 23 GiB 内存。\n- **用途**：适合想在 Mac 上本地部署超大 MoE 模型的开发者，代码已开源于 GitHub 可直接试用。"
+  },
+  "fd6c755784f870d9": {
+    "guid": "fd6c755784f870d9",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Cubicles",
+    "link": "https://karimmaassen.com/cubicles/",
+    "original_text": "Comments",
+    "published": 1798027113.0,
+    "ai_summary": "- **意义**：这是一则 Show HN 新项目发布帖，项目名为 Cubicles，可关注社区早期反馈。\n- **做了什么**：作者公开发布 Cubicles 项目页面并征集 HN 评论；帖子正文未附项目细节描述。\n- **用途**：适合对新品孵化感兴趣的读者点击链接查看源码或演示，并参与评论讨论。"
+  },
   "f4c2e1ceda035ab7": {
     "guid": "f4c2e1ceda035ab7",
     "source_id": "simon-willison",
@@ -2725,6 +2814,17 @@
     "original_text": "Comments",
     "published": 1797984014.0,
     "ai_summary": "- **意义**：针对藏书者缺乏统一线上归属地的需求，提供个人藏书管理的新选择。\n- **做了什么**：上线 Libraries.ink 网站，定位为“你拥有书籍的家”，用于集中收录自有图书。\n- **用途**：适合想在线整理、记录个人书架的藏书爱好者；直接访问 libraries.ink 使用。"
+  },
+  "d5196fb8727236d8": {
+    "guid": "d5196fb8727236d8",
+    "source_id": "tldr-ai",
+    "source_name": "TLDR AI",
+    "channel": "ai-engineering",
+    "title": "METR’s Anthropic report 📝, Mistral Discovery 🔬, Devin on iPhone 📱, agent oversight gaps 🔐",
+    "link": "https://tldr.tech/ai/2026-12-23",
+    "original_text": "METR’s Anthropic report 📝, Mistral Discovery 🔬, Devin on iPhone 📱, agent oversight gaps 🔐",
+    "published": 1797984000.0,
+    "ai_summary": "- **意义**：METR 发布 Anthropic 评估报告、Mistral 推出 Discovery、Devin 登陆 iPhone，同时聚焦智能体监督缺口。\n- **做了什么**：TLDR AI 本期汇总四则动态：Anthropic 评估报告、Mistral Discovery 发布、Devin 移动端上线、智能体监督问题剖析。\n- **用途**：适合关注模型能力评估、新模型动态、智能体移动端使用与 AI 安全治理的从业者快速浏览。"
   },
   "2f20fe02c4f8eb06": {
     "guid": "2f20fe02c4f8eb06",
@@ -2835,6 +2935,17 @@
     "original_text": "Comments",
     "published": 1797954787.0,
     "ai_summary": "- **意义**：将随机性引入地理探索，用趣味互动方式激发人们对地球上陌生地点的好奇心。\n- **做了什么**：开发者发布了网页应用 Random Earth：旋转地球仪即可随机定位并缩放到某处。\n- **用途**：适合猎奇探索、寻找旅行灵感、地理课堂演示，或作为休闲放松的小工具。"
+  },
+  "0de96ac1207ae6ad": {
+    "guid": "0de96ac1207ae6ad",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: A benchmark for Libc string/memory functions",
+    "link": "https://github.com/ClickHouse/libcBench",
+    "original_text": "Comments",
+    "published": 1797949501.0,
+    "ai_summary": "- **意义**：libc 字符串/内存函数是性能敏感软件的基础，缺乏公开基准难以客观比较各实现优劣。\n- **做了什么**：ClickHouse 开源了 libcBench，针对 libc 字符串/内存函数的基准测试项目。\n- **用途**：适合数据库、高性能计算开发者及 libc 维护者评估和优化底层函数性能。"
   },
   "bb51f37db9f3e3f1": {
     "guid": "bb51f37db9f3e3f1",

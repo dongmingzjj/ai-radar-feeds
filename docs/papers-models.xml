@@ -5,7 +5,7 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml</link>
     <description>Hugging Face Daily Papers + HF Blog + OpenAI / Anthropic / Qwen / DeepSeek / Google AI / xAI 官方动态</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 23 Dec 2026 12:24:41 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 15:25:34 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>[xAI] SpaceXSI is a Leader in The Forrester Wave™ for Agentic Development Platforms, Q4 2026. We receive...</title>
@@ -171,6 +171,26 @@ Contact-rich interaction is central to physical assistance and close cooperation
 <p style='margin:4px 0'><strong>做了什么</strong>：发现冻结模型注意力已能区分未观测内容并定位已生成视图中的对应区域，据此路由注意力实现多视图一致。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适用于单目动态场景沿多条相机轨迹的一致性重渲染，值得视频生成与免训练编辑方向研究者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.37715'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.37715 · upvotes=4
 Camera-controlled video diffusion models re-render a monocular video of a dynamic scene along a novel camera trajectory. Along multiple trajectories, however, they generate each view independently, and the views are inconsistent in the unobserved regions, those not visible in the input video. Existing approaches either train on scarce multi-view video data or warp the views with error-prone depth. We present Camsistency, a training-free framework that adds no geometry estimation to the backbone, and instead uses the geometric correspondences implicit in its attention. Our key insight is that the attention of a frozen camera-controlled model already separates unobserved from observed content, and locates the corresponding content in a previously generated view. Building on this, a grounding</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] VoxWM: A Self-Evolving Voxel World Model (↑3)</title>
+      <link>https://huggingface.co/papers/2612.37697</link>
+      <guid isPermaLink="false">0330757207465d44</guid>
+      <pubDate>Mon, 21 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：解耦记忆、物理与外观，突破现有世界模型有界滚动导致的空间持久性差、观测漂移等瓶颈。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出VoxWM，以无界显式全局体素图为唯一跨模块状态接口，确定性存储精确寻址，独立神经算子（VoxGen空间扩展、VoxEvolve离屏演化、无状态单帧渲染）经离散体素读写通信。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于交互式世界模拟、可编辑虚拟场景生成；关注世界模型与具身智能的研究者值得留意。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.37697'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.37697 · upvotes=3
+Interactive world models struggle to combine unbounded spatial persistence, faithful editing, autonomous dynamics, and drift-free observation because existing video and coupled 3D-state pipelines entangle memory, physics, and appearance inside bounded rollouts. We introduce VoxWM (Self-Evolving Voxel World Model), a decoupled paradigm centered on an unbounded, explicit Global Voxel Map as the sole cross-module and cross-frame state interface. Deterministic external storage handles spatial addressing and user interaction exactly, while independent neural operators--communicating strictly via discrete voxel reads and writes--perform neighbor-conditioned spatial expansion (VoxGen), autonomous off-screen physical evolution with static-preservation gating (VoxEvolve), and stateless single-frame</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Count the Books, Not the Words: Scaling Laws for Neural PDE Surrogates in Physics (↑0)</title>
+      <link>https://huggingface.co/papers/2612.25545</link>
+      <guid isPermaLink="false">a61c6e2c112bdbea</guid>
+      <pubDate>Mon, 21 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：首次系统检验语言模型的 Chinchilla 缩放律不适用于神经 PDE 代理模型，宽度扩展会早早失效。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：将网格点计为 token，训练 1.3M–1.05B 参数的 ISLA，发现误差在约 38M 参数即平台化，且跨种子、架构与数据集均成立。</p>
+<p style='margin:4px 0'><strong>用途</strong>：为 CFD/PDE 代理模型的参数配置与算力分配提供依据，适合科学机器学习与仿真代理研究者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.25545'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.25545 · upvotes=0
+Language models have well-known scaling laws, popularized as &quot;Chinchilla-optimal scaling&quot;: grow the model with the data, at about 20 tokens per parameter. We test the rule on ISLA, a transformer for boundary-driven PDEs, trained at 1.3M to 1.05B parameters on 7 to 2,011 simulation cases, AeroZoo&#x27;s 3D flow problems. Counting each case&#x27;s millions of volume mesh points (interior points) as tokens, the rule predicts a 640M-parameter model that grows with the data. Instead, we find that parameters added by width stop helping early: at 12 layers and fixed steps, the error stops improving beyond noise near 38M parameters at every training-set size. This plateau holds with three seeds, retuned learning rates, stronger weight decay, a second architecture, 48 layers, and a second dataset, DrivAerML </p></div>]]></description>
     </item>
     <item>
       <title>[Hugging Face Blog] Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters</title>
@@ -536,7 +556,9 @@ Memory-based search agents compress interaction histories into compact memories,
       <link>https://huggingface.co/papers/2612.34680</link>
       <guid isPermaLink="false">fddd2ada4f7d2d7b</guid>
       <pubDate>Sun, 20 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.34680'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.34680 · upvotes=1
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将概念模型中“潜变量”与“解码器”的失败归因分开评估，并证明离散编码附着到推理步骤上可大幅提升效果。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出 DiSC——每答案一个离散主旨码、每步一个小轨迹码，经并行解码器重构学习，用熵编码比特数衡量潜变量效率。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合研究可编辑文本潜变量、推理可解释性的人员；面向年级数学推导等分步解题任务。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.34680'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.34680 · upvotes=1
 Concept models first write a compact latent that fixes what an answer will say, then decode it into text. They are judged by that text, which hides whether a failure lies in the latent or in the generator that predicts it. We measure the two apart. Decoding the encoded reference answer, we ask how many entropy-coded bits a latent needs to reach a given task score, and whether changing one symbol changes only the text it describes. We also propose Discrete Step Codes (DiSC): one discrete gist code per answer and a small trace code per step, learned by reconstruction through a decoder that writes all steps in parallel. What a code is attached to matters. On grade-school derivations, the same model at the same size recovers 47.9% of the answers when its codes follow the steps and 17.2% when t</p></div>]]></description>
     </item>
     <item>
@@ -568,26 +590,6 @@ Video diffusion models generate in the latent space from a separately trained au
 <p style='margin:4px 0'><strong>做了什么</strong>：直接优化变形路径的噪声潜变量以最小化帧间平滑度目标，采用零阶优化把扩散采样当黑盒，免求导，路径由端点噪声球面插值初始化。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合需要图像渐变/变形效果的创意工作流，也值得关注黑盒优化扩散模型的研究者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.33102'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.33102 · upvotes=2
 Text-to-image diffusion models possess vast knowledge of our visual world, however unlocking this prior for the task of image morphing remains a significant challenge. Here, we introduce DNPMorph, a diffusion-based morphing method that utilizes a pretrained diffusion model and, unlike existing methods, directly optimizes the noise latents of a morph path so as to minimize smoothness objectives on the corresponding diffusion-generated frames. To make path-level optimization practical, we use a type of zero-order optimization strategy which does not require differentiating through the diffusion sampling process, essentially treating it as a black box. The path is initialized by spherical linear interpolation between the initial noises corresponding to the user-provided endpoint images, and i</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality (↑30)</title>
-      <link>https://huggingface.co/papers/2612.33656</link>
-      <guid isPermaLink="false">de1637d41eb5bcd7</guid>
-      <pubDate>Sat, 19 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：揭示代码检索基准将有效替代实现误标为负例，导致模型能力被系统性低估、跨模型比较失真。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：审计 6 个基准共 11,861 组查询-代码对，发现 58.9%–92.6% 正例缺失；改用单一 LLM 裁判按固定提示统一重标各模型 top-10 候选。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用于修复代码检索评测与训练的标注标准，最值得嵌入模型开发者与基准构建者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.33656'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.33656 · upvotes=30
-Text-code embeddings underpin modern code intelligence systems, but progress in this area is held back by a systemic problem: code retrieval benchmarks routinely treat valid alternative implementations as negatives, making cross-model comparison unstable and depressing measured performance. In a six-benchmark audit of 11{,}861 sampled query-code pairs, between 58.9% and 92.6% of candidates marked as relevant by GPT-5.4 are absent from the original positive labels. To address this evaluation inconsistency, we adopt a unified protocol in which a single LLM judge re-annotates the top-10 retrieved candidates for every model under a fixed prompt, replacing heterogeneous annotation protocols with a consistent semantic standard. Applying a related idea at training time, we use a smaller LLM-super</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Generalization Beyond Coding: An Empirical Comparison of Coding Agents and Purpose-Built Agents (↑0)</title>
-      <link>https://huggingface.co/papers/2612.33016</link>
-      <guid isPermaLink="false">4a180398af7921f7</guid>
-      <pubDate>Sat, 19 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：首次以受控方式实证回答“通用编程智能体是否已让定制专用智能体过时”这一关键问题。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出AI辅助流程系统化识别、验证并标准化SOTA专用智能体，将Codex在20个非编程基准上与其对照评测。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用于金融、临床推理、数据分析等领域做智能体选型评估，最值得构建AI智能体的工程团队关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.33016'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.33016 · upvotes=0
-Recent advances in large language models (LLMs) have enabled both general-purpose coding agents and highly specialized, purpose-built agents to tackle complex real-world tasks. This raises a key question: Are coding agents now advanced enough to render bespoke engineering obsolete, or do specialized agents still offer essential advantages? To address this, we introduce an AI-assisted procedure that systematically identifies, verifies, and standardizes state-of-the-art purpose-built agents, enabling rigorous, apples-to-apples comparison. Using this methodology, we present the first controlled evaluation of Codex -- a frontier general-purpose coding agent -- against specialized agents across 20 non-coding benchmarks in areas such as finance, clinical reasoning, data analysis, information ret</p></div>]]></description>
     </item>
   </channel>
 </rss>

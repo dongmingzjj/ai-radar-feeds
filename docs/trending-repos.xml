@@ -5,8 +5,17 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml</link>
     <description>Trendshift 实时趋势/Signal + GitHub Trending + 近 30 天新热 AI 仓库 + HelloGitHub</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 23 Dec 2026 12:24:41 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 15:25:33 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Trendshift Daily] PycKamil/skyfall</title>
+      <link>https://github.com/PycKamil/skyfall</link>
+      <guid isPermaLink="false">58fb996733089399</guid>
+      <pubDate>Wed, 23 Dec 2026 15:23:48 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：源内容仅含网页样式片段，无有效描述，项目核心价值暂无法判断。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文抓取不完整（仅 CSS 类名），未提及项目功能或技术方案。</p>
+<p style='margin:4px 0'><strong>用途</strong>：建议直接访问 GitHub 链接查看 README，确认内容后再决定是否关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/PycKamil/skyfall'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
     <item>
       <title>[Trendshift Daily] hacksider/Deep-Live-Cam</title>
       <link>https://github.com/hacksider/Deep-Live-Cam</link>
@@ -537,15 +546,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：隐私优先的本地 AI 会议记事本，为 Granola 提供开源替代，解决会议数据上云的隐私顾虑。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：用 Rust/GPUI 构建开源记事本，免会议机器人监听，数据存本地 SQLite，支持 BYOK 自带密钥。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合需要私密会议记录的用户，及关注本地优先 AI 应用与 GPUI 框架的开发者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/fastrepl/anarlog'>查看原文 ↗</a></p><p style='margin:0'>Rust · 595 stars today — Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Daily] commaai/openpilot (Python · 382 stars today)</title>
-      <link>https://github.com/commaai/openpilot</link>
-      <guid isPermaLink="false">fea4e6fc7ac23b14</guid>
-      <pubDate>Sun, 20 Dec 2026 09:02:51 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将“机器人操作系统”理念落地于汽车，开源方案让 300+ 款车获得升级版驾驶辅助，今日 382 星。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：以 Python 为主的机器人操作系统项目，核心功能是为 300+ 支持车型升级驾驶辅助系统。</p>
-<p style='margin:4px 0'><strong>用途</strong>：关注自动驾驶与机器人系统开发的工程师，可将其部署至支持车型体验增强辅助驾驶。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/commaai/openpilot'>查看原文 ↗</a></p><p style='margin:0'>Python · 382 stars today — openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.</p></div>]]></description>
     </item>
   </channel>
 </rss>
