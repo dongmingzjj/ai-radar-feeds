@@ -5,8 +5,26 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml</link>
     <description>精选 AI 一手信源与趋势仓库订阅源（Trendshift / GitHub Trending / HF Daily Papers / 模型与工程博客），每条保留原文并附 GLM-5.3-Flash 结构化中文导读。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 23 Dec 2026 03:25:40 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 06:24:17 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Trendshift Daily] cloudspannerecosystem/spannercg</title>
+      <link>https://github.com/cloudspannerecosystem/spannercg</link>
+      <guid isPermaLink="false">8849d737e31ba7cc</guid>
+      <pubDate>Wed, 23 Dec 2026 06:22:18 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Cloud Spanner 官方生态（cloudspannerecosystem 组织）开源新项目，反映 Spanner 工具链持续扩展，值得关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：在 GitHub 开源 spannercg 仓库；原文仅含页面框架片段，未展示具体功能与技术细节。</p>
+<p style='margin:4px 0'><strong>用途</strong>：使用 Google Cloud Spanner 的开发者可访问仓库查看源码、文档与更新。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/cloudspannerecosystem/spannercg'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] RxinnotRstar/Rxinns-video-museum</title>
+      <link>https://github.com/RxinnotRstar/Rxinns-video-museum</link>
+      <guid isPermaLink="false">3eeb2810d32e369a</guid>
+      <pubDate>Wed, 23 Dec 2026 06:22:18 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：原文仅提供仓库链接与名称，无实质描述；可确认这是 RxinnotRstar 的个人 GitHub 仓库 Rxinns-video-museum。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：正文只有网页样式代码片段，无有效信息；据仓库名推断为视频收藏/展示类项目。</p>
+<p style='margin:4px 0'><strong>用途</strong>：详情需访问仓库链接核实，适合对该项目感兴趣的读者自行查看 README 与源码。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/RxinnotRstar/Rxinns-video-museum'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
     <item>
       <title>[Trendshift Daily] Taichu-AI/ZDTaichu5.1-4B</title>
       <link>https://github.com/Taichu-AI/ZDTaichu5.1-4B</link>
@@ -521,6 +539,36 @@
 <p style='margin:4px 0'><strong>用途</strong>：跟踪AI安全标准、前沿模型治理与行业协作的研究者及从业者，可关注FMF后续公告。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：xAI）· <a href='https://x.com/SpaceXSI/status/2135090250452173173'>查看原文 ↗</a></p><p style='margin:0'>Safe superintelligence takes rigorous engineering and standards that hold up across models and the systems that run them. We’ve joined the Frontier Model Forum to help identify risks early and strengthen safeguards across the industry. Frontier Model Forum @fmf_org We&#x27;re pleased to welcome @nvidia and @SpaceXSI to the FMF. Their experience developing highly capable models with a full-stack view of how AI systems are built will strengthen our work on frontier safety. Read more here: frontiermodelforum.org/updates/announ… 🔗 View Quoted Tweet 💬 33 🔄 108 ❤️ 1026 👀 49446 📊 102 ⚡ Powered by xgo.ing</p></div>]]></description>
     </item>
     <item>
+      <title>[HF Daily Papers] Mira-Action: Canonical Visual Action Maps for Robotic World Models (↑9)</title>
+      <link>https://huggingface.co/papers/2612.36781</link>
+      <guid isPermaLink="false">7d26e5019fb883f9</guid>
+      <pubDate>Mon, 21 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：弥合视频扩散模型视觉先验与低维机器人指令间的鸿沟，让动作以视觉形式对齐世界模型。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出 Mira-Action，将机器人动作表示为像素对齐的规范坐标图（CCM）序列，在固定参考姿态下编码表面点坐标。</p>
+<p style='margin:4px 0'><strong>用途</strong>：可作动作条件世界模型的条件信号与动作预测目标，支持从 RGB 视频恢复动作及视频-动作联合预测。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.36781'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.36781 · upvotes=9
+Pretrained video diffusion models provide rich priors over motion and interaction, but low-dimensional, embodiment-specific robot commands lack direct alignment with their visual representations. We introduce Mira-Action, a visual action representation that expresses robot motion as sequences of pixel-aligned canonical coordinate maps (CCMs). Each valid robot pixel stores the normalized coordinates of its corresponding surface point in a fixed reference pose, providing consistent surface encoding across time and views independently of texture and illumination. Mira-Action serves as both a conditioning signal for action-conditioned world modeling and a prediction target for robot action prediction. This formulation supports action recovery from RGB videos and joint prediction of future vide</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Knowing That, Knowing How, Not Knowing When: Conditional Knowledge Failures in LLM Reasoning (↑3)</title>
+      <link>https://huggingface.co/papers/2612.28209</link>
+      <guid isPermaLink="false">e845060659a198a7</guid>
+      <pubDate>Mon, 21 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：系统揭示LLM“知规则、会用法、却不知何时用”的条件知识缺陷，补充传统事实与解题能力评测的盲区。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：构造规则有效/致错的配对题测7类推理任务，6组模型-任务反复误用规则，判断适用时机的中位平衡准确率仅56%。</p>
+<p style='margin:4px 0'><strong>用途</strong>：为元认知与规则适用性评测提供新范式；激活引导可减少不必要规则误用，但在部分场景收益有限。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.28209'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.28209 · upvotes=3
+Language models can know a rule and how to use it, yet struggle to tell when it applies. We test this aspect of conditional knowledge across seven families of reasoning tasks. We pair problems where a familiar rule helps with similar ones where it leads to an error. Models judge whether to use the rule in one prompt and solve the problem in another. In six model-task pairs, models repeatedly misapplied a rule despite strong factual recall and high accuracy on control problems. Their median balanced accuracy in judging when to use the rule was just 56%. Steering one model reduced unnecessary unit conversions while preserving accuracy when conversion was needed. On short errands, however, steering reduced correct and incorrect recommendations to walk almost equally. Without testing both case</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation (↑11)</title>
+      <link>https://huggingface.co/papers/2612.37602</link>
+      <guid isPermaLink="false">4fc4b19b701dd099</guid>
+      <pubDate>Mon, 21 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：首个要求 AI 通过自主实验发现未知“反事实”科学定律的基准，将评测从预测能力推进到真正的科学发现。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：构建 116 个（共 348 实例）光线追踪 3D 实验室，覆盖物理、化学、生物与地学，用智能体未知的外星定律替换现实定律。</p>
+<p style='margin:4px 0'><strong>用途</strong>：智能体需自主操作仪器、观察图像发现规律，假设须能预测 held-out 测试方算掌握；适合 AI 科学发现评测研究者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.37602'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.37602 · upvotes=11
+We introduce AlienLab, a benchmark for evaluating whether AI agents can discover new scientific laws through their own experiments. AlienLab consists of 116 ray-traced 3D laboratories built from university-level experiments in physics, chemistry, biology and earth science, with three instances each and 348 in total. Compared to prior benchmarks, AlienLab features three key advancements. First, each instance replaces one to three real-world laws with alien laws that are new to the agent yet known to the evaluator. Second, agents discover laws as in a real laboratory, operating its instruments and observing in images every outcome that an alien law affects. Finally, AlienLab evaluates discovery beyond prediction: a law counts as grounded only when the agent&#x27;s hypothesis predicts held-out tes</p></div>]]></description>
+    </item>
+    <item>
       <title>[GH Trending Daily] scenario-labs/skills (Python · 102 stars today)</title>
       <link>https://github.com/scenario-labs/skills</link>
       <guid isPermaLink="false">38892c6b8f6d4833</guid>
@@ -861,53 +909,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Anthropic 首次为前沿模型自我改进设“限速”，探索从机制上控制 AI 能力跃升节奏的安全治理路径。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：将一个新前沿模型隔离 14 天、暂不用于能力研究，并公开复盘这段“限速”试点的经验。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合 AI 实验室借鉴模型发布与自我改进约束策略，安全治理与政策研究者尤应关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Anthropic News）· <a href='https://www.anthropic.com/news/piloting-a-speed-limit'>查看原文 ↗</a></p><p style='margin:0'>What we learned from holding a new frontier model back from capabilities research for 14 days.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[TLDR AI] Gemini Helium ⚡, Muse Glimmer 1.5 💻, GPT-Live-1.2 🎥</title>
-      <link>https://tldr.tech/ai/2026-12-21</link>
-      <guid isPermaLink="false">a953ad287f09f633</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Gemini Helium、Muse Glimmer 1.5、GPT-Live-1.2 三款AI产品同日更新，反映多条产品线并行推进。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：TLDR AI 2026-12-21 期刊汇总了这三项发布，正文仅列名称，未提供具体参数与功能细节。</p>
-<p style='margin:4px 0'><strong>用途</strong>：关注 Gemini、Muse、GPT 系列动态的用户可点原文链接查看各版本的详细更新内容。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：TLDR AI）· <a href='https://tldr.tech/ai/2026-12-21'>查看原文 ↗</a></p><p style='margin:0'>Gemini Helium ⚡, Muse Glimmer 1.5 💻, GPT-Live-1.2 🎥</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: 108-Lecture ML Book with 53k MathML and 165 Figures in 1 Offline HTML</title>
-      <link>https://kestreldevtools.site/ml108.html</link>
-      <guid isPermaLink="false">257febe4e180204c</guid>
-      <pubDate>Sun, 20 Dec 2026 23:54:31 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：把完整的机器学习教材打包成单个离线 HTML，兼顾数学排版与便携分发，值得关注。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：构建 108 讲的机器学习书，内嵌 5.3 万条 MathML 公式与 165 幅插图。</p>
-<p style='margin:4px 0'><strong>用途</strong>：想离线系统学 ML 的读者，浏览器打开单文件即可阅读，无需联网或额外安装。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://kestreldevtools.site/ml108.html'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Simon Willison] The Web Component (Datasette Advent Day 20)</title>
-      <link>https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/</link>
-      <guid isPermaLink="false">dea9c4561c9abcbf</guid>
-      <pubDate>Sun, 20 Dec 2026 22:50:17 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将纯浏览器端运行的 Datasette Lite 封装为标准 Web Component，大幅降低自托管门槛。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：发布 datasette-lite npm 包，支持 npm 安装或从 CDN/UNPKG 直接加载，并推出配套配置工具生成可复制的嵌入 HTML。</p>
-<p style='margin:4px 0'><strong>用途</strong>：开发者可将组件嵌入任意网页展示自己的数据（基于 Pyodide/WebAssembly），适合前端数据可视化场景。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/'>查看原文 ↗</a></p><p style='margin:0'>The &lt;datasette-lite&gt; Web Component (Datasette Advent Day 20) Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works. Until recently, self-hosting Datasette Lite on your own site has been an undocumented and convoluted process. I&#x27;ve just released a datasette-lite npm package which turns Datasette Lite into a reusable Web Component - something you can install with npm or load directly from a CDN. The new Datasette Lite Web Component configuration tool provides a UI for configuring Datasette Lite plus copy-paste HTML you can drop into any application to load it from UNPKG and display your own data. Tags: youtube , datasette , web-components , datasette-lite</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications? (↑3)</title>
-      <link>https://huggingface.co/papers/2612.33947</link>
-      <guid isPermaLink="false">9a5f918e9781e63a</guid>
-      <pubDate>Sun, 20 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：编程代理在修 bug、加功能上已进步显著，但从零独立复现完整真实软件的能力此前缺乏系统评测。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：构建含 37 个成熟应用、覆盖全栈 Web/前端/桌面文档/桌面媒体/终端 TUI 五类的基准；代理仅凭黑盒交互，在 8 小时内无源码、无功能清单、无隐藏测试地独立复现实现。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合评测和对比编程代理端到端构建真实 GUI 应用的能力，关注 AI 编程代理研发与评测的研究者、工具开发者最值得参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.33947'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.33947 · upvotes=3
-Coding agents have made substantial progress in bug fixing and feature development, yet their ability to independently build complete, real-world software remains insufficiently evaluated. Existing benchmarks either rely on predefined codebases and specifications, restrict black-box reconstruction to CLI tools, or evaluate isolated UI rendering rather than complete end-to-end workflows. To close this gap, we introduce ProgramBench Pro, a benchmark of 37 mature applications spanning 5 categories: full-stack web, browser front-end, desktop document, desktop media, and terminal TUI. Agents explore reference software through a black-box interface and build an independent implementation within eight hours, without access to source code, feature lists, or hidden tests. Evaluation is organized in</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Clicking the Past: When Screen History Misdirects Computer-Use Agents (↑1)</title>
-      <link>https://huggingface.co/papers/2612.33907</link>
-      <guid isPermaLink="false">59c6310458221686</guid>
-      <pubDate>Sun, 20 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：揭示视频流驱动的计算机操作代理存在“点击过去”的系统性缺陷，为业界从静态截图转向视频流的趋势提供关键警示。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：在3B-397B开源模型上证实历史帧污染点击（Qwen3-VL-8B识别100目标仅命中2/100），溯源至prefill注意力污染，提出解耦定位：读历史识目标、仅据当前帧定点击。</p>
-<p style='margin:4px 0'><strong>用途</strong>：面向GUI/桌面自动化智能体开发者：可作评测基准诊断模型，其冻结模型解耦推理策略可免训练修复点击漂移。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.33907'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.33907 · upvotes=1
-Computer-use agents (CUAs) are shifting from static screenshots to desktop video streams (e.g., OpenAI&#x27;s Skydive). We uncover clicking the past: prepending screen history to the current frame pulls clicks toward where a moved target used to be. Discarding history hides targets with vanished cues, yet across 3B-397B open-weight models, clicking the past persists on settled screens and misdirects clicks in live web apps. On vanished cues, Qwen3-VL-8B names all 100 targets but hits only 2/100 current boxes. Attention masking traces this interference primarily to prefill, where earlier visual keys contaminate current-screen states before decoding. We propose Decoupled Grounding: the same frozen model reads history to identify the target, then grounds the click on the current frame alone. Acros</p></div>]]></description>
     </item>
   </channel>
 </rss>

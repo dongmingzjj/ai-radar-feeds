@@ -5,7 +5,7 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml</link>
     <description>Hugging Face Daily Papers + HF Blog + OpenAI / Anthropic / Qwen / DeepSeek / Google AI / xAI 官方动态</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 23 Dec 2026 03:25:40 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 06:24:17 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>[xAI] SpaceXSI is a Leader in The Forrester Wave™ for Agentic Development Platforms, Q4 2026. We receive...</title>
@@ -51,6 +51,36 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：前沿AI安全治理联盟扩容，纳入具备全栈系统建设能力的头部厂商，推动跨模型、跨系统的安全标准。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：宣布加入Frontier Model Forum（与NVIDIA同期入会），以尽早识别风险、强化全行业安全防护。</p>
 <p style='margin:4px 0'><strong>用途</strong>：跟踪AI安全标准、前沿模型治理与行业协作的研究者及从业者，可关注FMF后续公告。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：xAI）· <a href='https://x.com/SpaceXSI/status/2135090250452173173'>查看原文 ↗</a></p><p style='margin:0'>Safe superintelligence takes rigorous engineering and standards that hold up across models and the systems that run them. We’ve joined the Frontier Model Forum to help identify risks early and strengthen safeguards across the industry. Frontier Model Forum @fmf_org We&#x27;re pleased to welcome @nvidia and @SpaceXSI to the FMF. Their experience developing highly capable models with a full-stack view of how AI systems are built will strengthen our work on frontier safety. Read more here: frontiermodelforum.org/updates/announ… 🔗 View Quoted Tweet 💬 33 🔄 108 ❤️ 1026 👀 49446 📊 102 ⚡ Powered by xgo.ing</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Mira-Action: Canonical Visual Action Maps for Robotic World Models (↑9)</title>
+      <link>https://huggingface.co/papers/2612.36781</link>
+      <guid isPermaLink="false">7d26e5019fb883f9</guid>
+      <pubDate>Mon, 21 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：弥合视频扩散模型视觉先验与低维机器人指令间的鸿沟，让动作以视觉形式对齐世界模型。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出 Mira-Action，将机器人动作表示为像素对齐的规范坐标图（CCM）序列，在固定参考姿态下编码表面点坐标。</p>
+<p style='margin:4px 0'><strong>用途</strong>：可作动作条件世界模型的条件信号与动作预测目标，支持从 RGB 视频恢复动作及视频-动作联合预测。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.36781'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.36781 · upvotes=9
+Pretrained video diffusion models provide rich priors over motion and interaction, but low-dimensional, embodiment-specific robot commands lack direct alignment with their visual representations. We introduce Mira-Action, a visual action representation that expresses robot motion as sequences of pixel-aligned canonical coordinate maps (CCMs). Each valid robot pixel stores the normalized coordinates of its corresponding surface point in a fixed reference pose, providing consistent surface encoding across time and views independently of texture and illumination. Mira-Action serves as both a conditioning signal for action-conditioned world modeling and a prediction target for robot action prediction. This formulation supports action recovery from RGB videos and joint prediction of future vide</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Knowing That, Knowing How, Not Knowing When: Conditional Knowledge Failures in LLM Reasoning (↑3)</title>
+      <link>https://huggingface.co/papers/2612.28209</link>
+      <guid isPermaLink="false">e845060659a198a7</guid>
+      <pubDate>Mon, 21 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：系统揭示LLM“知规则、会用法、却不知何时用”的条件知识缺陷，补充传统事实与解题能力评测的盲区。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：构造规则有效/致错的配对题测7类推理任务，6组模型-任务反复误用规则，判断适用时机的中位平衡准确率仅56%。</p>
+<p style='margin:4px 0'><strong>用途</strong>：为元认知与规则适用性评测提供新范式；激活引导可减少不必要规则误用，但在部分场景收益有限。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.28209'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.28209 · upvotes=3
+Language models can know a rule and how to use it, yet struggle to tell when it applies. We test this aspect of conditional knowledge across seven families of reasoning tasks. We pair problems where a familiar rule helps with similar ones where it leads to an error. Models judge whether to use the rule in one prompt and solve the problem in another. In six model-task pairs, models repeatedly misapplied a rule despite strong factual recall and high accuracy on control problems. Their median balanced accuracy in judging when to use the rule was just 56%. Steering one model reduced unnecessary unit conversions while preserving accuracy when conversion was needed. On short errands, however, steering reduced correct and incorrect recommendations to walk almost equally. Without testing both case</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation (↑11)</title>
+      <link>https://huggingface.co/papers/2612.37602</link>
+      <guid isPermaLink="false">4fc4b19b701dd099</guid>
+      <pubDate>Mon, 21 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：首个要求 AI 通过自主实验发现未知“反事实”科学定律的基准，将评测从预测能力推进到真正的科学发现。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：构建 116 个（共 348 实例）光线追踪 3D 实验室，覆盖物理、化学、生物与地学，用智能体未知的外星定律替换现实定律。</p>
+<p style='margin:4px 0'><strong>用途</strong>：智能体需自主操作仪器、观察图像发现规律，假设须能预测 held-out 测试方算掌握；适合 AI 科学发现评测研究者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.37602'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.37602 · upvotes=11
+We introduce AlienLab, a benchmark for evaluating whether AI agents can discover new scientific laws through their own experiments. AlienLab consists of 116 ray-traced 3D laboratories built from university-level experiments in physics, chemistry, biology and earth science, with three instances each and 348 in total. Compared to prior benchmarks, AlienLab features three key advancements. First, each instance replaces one to three real-world laws with alien laws that are new to the agent yet known to the evaluator. Second, agents discover laws as in a real laboratory, operating its instruments and observing in images every outcome that an alien law affects. Finally, AlienLab evaluates discovery beyond prediction: a law counts as grounded only when the agent&#x27;s hypothesis predicts held-out tes</p></div>]]></description>
     </item>
     <item>
       <title>[Hugging Face Blog] Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters</title>
@@ -356,7 +386,9 @@ We study agentic humanoid robot learning through self-improving motion synthesis
       <link>https://huggingface.co/papers/2612.35527</link>
       <guid isPermaLink="false">de4f0c7a5aea4459</guid>
       <pubDate>Sun, 20 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.35527'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.35527 · upvotes=10
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：查询感知KV缓存检索耗时最高占解码关键路径77.1%，该工作直面长上下文批量推理中的检索开销瓶颈。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出StrideKV，周期性复用已检索的KV缓存工作集、仅在查询显著偏移时触发修正，缓解大批量下修正率随批规模激增的问题。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于全量KV缓存驻留CPU、GPU仅维护小工作集的长上下文批量解码场景，推理优化与LLM服务部署者值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.35527'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.35527 · upvotes=10
 Query-aware KV cache retrieval enables long-context inference by keeping the full KV cache in CPU memory and maintaining a small GPU-resident working set per query, yet repeated selection and loading can dominate decoding time--up to 77.1% of the critical path at 60K context. We study how often retrieval is needed in synchronous batched decoding. Adaptive reuse reuses a working set and triggers a correction only when the query shifts substantially, but faces two bottlenecks in large batches of distinct requests: (1) unaligned per-request corrections amplify batch-level correction rates sharply with batch size (13.98% to 83.50% from B=1 to B=32 at 15K in a ShadowKV-based adaptive port, and 15.87% to 88.97% at 60K in FreeKV); and (2) in FreeKV, speculative recall overlap with computation col</p></div>]]></description>
     </item>
     <item>
@@ -368,6 +400,36 @@ Query-aware KV cache retrieval enables long-context inference by keeping the ful
 <p style='margin:4px 0'><strong>做了什么</strong>：提出计算-磁盘解耦的tinyVM池化架构——无状态、硬件隔离的执行槽，运行定制加固内核，无持久盘，静置时仅存PID 1 Warden。</p>
 <p style='margin:4px 0'><strong>用途</strong>：面向AI代理毫秒级工具执行的沙箱场景，适合构建低延迟代理运行时与基础设施的工程师关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.29884'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.29884 · upvotes=0
 AI agents do millisecond-scale work between second-scale LLM waits. A bare-metal Claude Code trace makes the mismatch concrete: 54.31 s of LLM calls, 0.30 s of exclusive tool execution, and 1.1-1.3 ms for a Python source-file read or write. Stateful sandbox systems resume a full microVM before such work; published reference figures are approximately 570 ms on E2B and less than 500 ms on Agent Substrate, so over 99% of compute time can be spent swapping state rather than doing agent work. This report presents Sandswap, a compute-disk decoupled tinyVM pooling architecture. A tinyVM is not a smaller microVM: it is a stateless, hardware-isolated execution slot that runs a custom-hardened Linux kernel but has no persistent disk and only a PID 1 Warden at rest. Sandswap keeps a resident clean ti</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Exploiting Complementary Item Information for Generative Recommendation (↑8)</title>
+      <link>https://huggingface.co/papers/2612.35385</link>
+      <guid isPermaLink="false">8aac5079093d3127</guid>
+      <pubDate>Sun, 20 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：突破单一语义ID(SID)在生成式推荐中的信息局限，兼顾多样物品关系与细粒度信息，提升预测质量。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出CVGR²框架，构建多个独立SID视图捕捉不同物品关系，并以稠密表示补充量化损失的信息。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合生成式推荐、语义ID量化与重排序方向的研究者与推荐系统工程师参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.35385'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.35385 · upvotes=8
+Semantic IDs (SIDs) compress continuous item representations into discrete codes for generative recommendation. However, relying solely on a single SID limits the information available for prediction in two respects: a single SID space struggles to capture diverse item relationships, and quantization obscures fine-grained item information. To address these limitations, we introduce multiple independently constructed SID views to capture different types of item relationships and dense representations to supplement information lost during quantization. Yet richer input information does not necessarily translate into better recommendation performance. We propose CVGR^2, a Complementary-View Generative Recommendation and Re-Ranking framework that jointly models multiple SID views through inter</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Contrastive Self-Distillation from User Feedback (↑4)</title>
+      <link>https://huggingface.co/papers/2612.35151</link>
+      <guid isPermaLink="false">f7d56b85c4288b96</guid>
+      <pubDate>Sun, 20 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将用户后续消息变为无需显式打分的免费反馈信号，为生产环境 LLM 持续改进提供低成本路径。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：揭示 SDPO 类方法蒸馏的分数变化含系统性混淆（空模板或无关消息也会引发显著漂移），提出对比式自蒸馏予以修正。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合拥有大量真实用户对话、需低成本后训练对齐的团队，以及自蒸馏与偏好优化方向研究者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.35151'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.35151 · upvotes=4
+Large language models deployed in production generate a large volume of real user interactions. Users rarely provide explicit scores, but often correct errors, clarify requirements, or express dissatisfaction in follow-up messages, making subsequent user messages a cheap yet rich learning signal. Self-distillation methods, such as SDPO, use the next user message as hindsight evidence. After reading it, the model re-scores the preceding response, and the resulting token-level score change is distilled back into the model. Although distilling this score change yields strong empirical gains, we show that the change itself contains a systematic confound: even empty templates or unrelated messages induce sizable, response-dependent score shifts. Directly distilling the full score change therefo</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] ProxyEditor: Learning Task-Agnostic Video Editing via Edit-Local Executable 3D Proxies (↑2)</title>
+      <link>https://huggingface.co/papers/2612.10888</link>
+      <guid isPermaLink="false">f080227b66f7cc6a</guid>
+      <pubDate>Sun, 20 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：以可执行3D代理解耦规划与渲染，突破现有编辑器在时序编排、因果推理、结构迁移等复杂任务上的瓶颈。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：多模态编码代理在显式3D代码中规划时序、运动轨迹、物理接触与目标几何，渲染代理视频驱动预训练生成器实现照片级一致合成。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于涉及多步运动、物理交互或3D结构改变的视频编辑，值得视频生成与编辑方向研究者和开发者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.10888'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.10888 · upvotes=2
+While modern video editors reliably handle conventional spatial and appearance edits, even frontier closed-source systems struggle on harder tasks requiring temporal choreography, causal reasoning, or reference-guided structural transfer. End-to-end editors entangle spatio-temporal planning with pixel synthesis, making it difficult to coordinate multi-step motion, physical interactions, and 3D structural changes directly in pixel space. We present ProxyEditor, which decouples planning from rendering via executable 3D visual proxies: a multimodal coding agent plans timing, motion trajectories, physical contacts, and target geometry in explicit 3D code, rendering a proxy video that conditions a pretrained video generator for photorealistic, source-consistent synthesis. Because video editing </p></div>]]></description>
     </item>
     <item>
       <title>[HF Daily Papers] From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses (↑1)</title>
@@ -408,6 +470,16 @@ Text-to-image diffusion models possess vast knowledge of our visual world, howev
 <p style='margin:4px 0'><strong>做了什么</strong>：审计 6 个基准共 11,861 组查询-代码对，发现 58.9%–92.6% 正例缺失；改用单一 LLM 裁判按固定提示统一重标各模型 top-10 候选。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适用于修复代码检索评测与训练的标注标准，最值得嵌入模型开发者与基准构建者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.33656'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.33656 · upvotes=30
 Text-code embeddings underpin modern code intelligence systems, but progress in this area is held back by a systemic problem: code retrieval benchmarks routinely treat valid alternative implementations as negatives, making cross-model comparison unstable and depressing measured performance. In a six-benchmark audit of 11{,}861 sampled query-code pairs, between 58.9% and 92.6% of candidates marked as relevant by GPT-5.4 are absent from the original positive labels. To address this evaluation inconsistency, we adopt a unified protocol in which a single LLM judge re-annotates the top-10 retrieved candidates for every model under a fixed prompt, replacing heterogeneous annotation protocols with a consistent semantic standard. Applying a related idea at training time, we use a smaller LLM-super</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Generalization Beyond Coding: An Empirical Comparison of Coding Agents and Purpose-Built Agents (↑0)</title>
+      <link>https://huggingface.co/papers/2612.33016</link>
+      <guid isPermaLink="false">4a180398af7921f7</guid>
+      <pubDate>Sat, 19 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：首次以受控方式实证回答“通用编程智能体是否已让定制专用智能体过时”这一关键问题。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出AI辅助流程系统化识别、验证并标准化SOTA专用智能体，将Codex在20个非编程基准上与其对照评测。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于金融、临床推理、数据分析等领域做智能体选型评估，最值得构建AI智能体的工程团队关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.33016'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.33016 · upvotes=0
+Recent advances in large language models (LLMs) have enabled both general-purpose coding agents and highly specialized, purpose-built agents to tackle complex real-world tasks. This raises a key question: Are coding agents now advanced enough to render bespoke engineering obsolete, or do specialized agents still offer essential advantages? To address this, we introduce an AI-assisted procedure that systematically identifies, verifies, and standardizes state-of-the-art purpose-built agents, enabling rigorous, apples-to-apples comparison. Using this methodology, we present the first controlled evaluation of Codex -- a frontier general-purpose coding agent -- against specialized agents across 20 non-coding benchmarks in areas such as finance, clinical reasoning, data analysis, information ret</p></div>]]></description>
     </item>
     <item>
       <title>[HF Daily Papers] MiaodaBench: Benchmarking End-to-End Application Construction (↑1)</title>
@@ -514,71 +586,6 @@ Model-as-a-service platforms serve a growing catalog of image generation and edi
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：AI 对话从语音实时交互升级到“边看、边听、边说”，视觉成为实时交互的一部分。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：OpenAI 发布 GPT-Live-1.2，为 ChatGPT 和 API 引入全双工视频，可边看你分享的内容边实时应答。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合边演示边提问、实时视觉问答等场景；需要实时视频交互的用户和开发者值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：OpenAI News）· <a href='https://openai.com/index/introducing-gpt-live-1-2'>查看原文 ↗</a></p><p style='margin:0'>GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Hugging Face Blog] Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters</title>
-      <link>https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts</link>
-      <guid isPermaLink="false">fb2f923794bca9d1</guid>
-      <pubDate>Fri, 18 Dec 2026 05:00:13 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：提示词语言是影响 NVIDIA Nemotron 3.5 Transcribe 阿拉伯语语音识别效果的关键且易被忽视的因素。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：围绕该模型的阿拉伯语 ASR，分析提示词使用语言不同对识别表现的影响并给出实践指引。</p>
-<p style='margin:4px 0'><strong>用途</strong>：供用该模型做阿拉伯语或多语言语音转写的开发者参考，据此调整提示词语言以提升效果。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Hugging Face Blog）· <a href='https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts'>查看原文 ↗</a></p><p style='margin:0'>Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Hugging Face Blog] The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level</title>
-      <link>https://huggingface.co/blog/qwen4-harness-adapters</link>
-      <guid isPermaLink="false">a3dc655bc6e5d0be</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：单一 LoRA 适配器即可覆盖各级推理水平的智能体编程，降低微调与部署成本。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：Hugging Face 发布 Qwen4 harness 适配器，一个 LoRA 即可在不同推理档位下实现高效智能体编码。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合需要在智能体编码任务中按推理强度灵活使用 Qwen4 的开发者关注与部署。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Hugging Face Blog）· <a href='https://huggingface.co/blog/qwen4-harness-adapters'>查看原文 ↗</a></p><p style='margin:0'>The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level</p></div>]]></description>
-    </item>
-    <item>
-      <title>[OpenAI News] How a small wealth firm puts ChatGPT, Codex, and dots to work</title>
-      <link>https://openai.com/business/customer-stories/abundance-wealth-counselors</link>
-      <guid isPermaLink="false">16c08392abd5e9d5</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：小型财富管理公司借助 AI 实现日常运营自动化，展示 AI 在传统金融服务业的落地路径。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：用 ChatGPT 自动化文书处理，用 Codex 构建定制工具，并提前发现潜在问题。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合关注 AI 落地的中小型财富管理、咨询机构及金融服务从业者参考借鉴。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：OpenAI News）· <a href='https://openai.com/business/customer-stories/abundance-wealth-counselors'>查看原文 ↗</a></p><p style='margin:0'>Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Anthropic News] Expanding our safeguards on AI research</title>
-      <link>https://www.anthropic.com/news/expanding-safeguards-ai-research</link>
-      <guid isPermaLink="false">fc89d3f259756fd9</guid>
-      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Anthropic 主动限制前沿模型研发，是“负责任扩展政策”（RSP）实际落地的标志性安全治理案例。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：责任扩展官 Sam McCandlish 宣布：暂停下一代 Opus 模型的预训练研究，并放缓 Claude 在 LLM 研发能力上的提升速度。</p>
-<p style='margin:4px 0'><strong>用途</strong>：关注 AI 安全治理、前沿模型能力管控的研究者与政策制定者，可将其作为 RSP 执行范例参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Anthropic News）· <a href='https://www.anthropic.com/news/expanding-safeguards-ai-research'>查看原文 ↗</a></p><p style='margin:0'>Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Hugging Face Blog] Adding segmentation and text-free pointing to vLLM for Molmo 3</title>
-      <link>https://huggingface.co/blog/allenai/molmo3-vllm</link>
-      <guid isPermaLink="false">c61c8ecdfd0e534a</guid>
-      <pubDate>Thu, 17 Dec 2026 19:24:18 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：让 Molmo 3 的视觉定位与分割能力接入 vLLM 高性能推理引擎，降低部署门槛。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：为 vLLM 适配 Molmo 3，新增图像分割与免文本指向两项视觉能力支持。</p>
-<p style='margin:4px 0'><strong>用途</strong>：需要目标指点、区域分割等视觉定位任务的开发者，可在 vLLM 中直接部署调用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Hugging Face Blog）· <a href='https://huggingface.co/blog/allenai/molmo3-vllm'>查看原文 ↗</a></p><p style='margin:0'>Adding segmentation and text-free pointing to vLLM for Molmo 3</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents (↑2)</title>
-      <link>https://huggingface.co/papers/2612.30215</link>
-      <guid isPermaLink="false">93714f69973dc194</guid>
-      <pubDate>Thu, 17 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将具身导航定位为通用智能体的子任务，突破专用VLN系统固定交互循环、难泛化的局限。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出WorldWalker，扩展通用编码智能体构建WWH导航框架，针对长时程探索迷路、误认相似目标等问题。</p>
-<p style='margin:4px 0'><strong>用途</strong>：面向需要导航能力的通用智能体开发，关注具身AI与通用智能体结合的研究者值得参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.30215'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.30215 · upvotes=2
-Recent advances in embodied AI demonstrate the navigation capabilities of vision-language models (VLMs). However, many specialized vision-and-language navigation (VLN) systems use fixed, task-specific interaction loops, limiting their ability to adapt to complex, long-horizon navigation and to general-purpose tasks beyond navigation. Even with a harness designed to help them complete navigation tasks, frontier VLMs still exhibit failures such as losing their bearings during extended exploration or stopping prematurely after mistaking a visually similar candidate for the intended target. We introduce WorldWalker, an approach for equipping general-purpose agents with embodied navigation capabilities. We build WorldWalker-Harness (WWH) by extending a general coding agent with navigation capab</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Drift-WAM: Tailoring Video and Action Objectives for One-Step World-Action Models (↑1)</title>
-      <link>https://huggingface.co/papers/2612.29867</link>
-      <guid isPermaLink="false">4eb5382c700c7fde</guid>
-      <pubDate>Thu, 17 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：解决单步动作采样使 RoboTwin 2.0 成功率从 93.1% 降至 68.9% 的问题，且无需预训练多步教师。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：视频分支提出未来视频对齐（FVA），将单遍特征对齐真实未来；动作分支对各动作分量分别施加漂移损失。</p>
-<p style='margin:4px 0'><strong>用途</strong>：面向需低延迟的机器人操控与世界-动作模型训练，关注具身智能推理加速的研究者值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.29867'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.29867 · upvotes=1
-We introduce Drift-WAM, a method for training one-step world-action models (WAMs) without a pretrained multi-step teacher. Recent efficient WAMs compute video features in a single pass, but iterative action sampling still dominates latency, and sampling actions in one step lowers the success rate on RoboTwin 2.0 from 93.1% to 68.9%. We address this drop by tailoring each branch&#x27;s objective to its role in one-step control. For the video branch, we find that action prediction depends on how much of the future its single-pass features capture rather than on the quality of the generated video, and propose Future Video Alignment (FVA), which aligns these features with those computed from the ground-truth future. For the action branch, a drifting loss applied separately to each action component </p></div>]]></description>
     </item>
   </channel>
 </rss>

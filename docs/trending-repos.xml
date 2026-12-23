@@ -5,8 +5,26 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml</link>
     <description>Trendshift 实时趋势/Signal + GitHub Trending + 近 30 天新热 AI 仓库 + HelloGitHub</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 23 Dec 2026 03:25:40 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 06:24:17 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Trendshift Daily] cloudspannerecosystem/spannercg</title>
+      <link>https://github.com/cloudspannerecosystem/spannercg</link>
+      <guid isPermaLink="false">8849d737e31ba7cc</guid>
+      <pubDate>Wed, 23 Dec 2026 06:22:18 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Cloud Spanner 官方生态（cloudspannerecosystem 组织）开源新项目，反映 Spanner 工具链持续扩展，值得关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：在 GitHub 开源 spannercg 仓库；原文仅含页面框架片段，未展示具体功能与技术细节。</p>
+<p style='margin:4px 0'><strong>用途</strong>：使用 Google Cloud Spanner 的开发者可访问仓库查看源码、文档与更新。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/cloudspannerecosystem/spannercg'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] RxinnotRstar/Rxinns-video-museum</title>
+      <link>https://github.com/RxinnotRstar/Rxinns-video-museum</link>
+      <guid isPermaLink="false">3eeb2810d32e369a</guid>
+      <pubDate>Wed, 23 Dec 2026 06:22:18 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：原文仅提供仓库链接与名称，无实质描述；可确认这是 RxinnotRstar 的个人 GitHub 仓库 Rxinns-video-museum。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：正文只有网页样式代码片段，无有效信息；据仓库名推断为视频收藏/展示类项目。</p>
+<p style='margin:4px 0'><strong>用途</strong>：详情需访问仓库链接核实，适合对该项目感兴趣的读者自行查看 README 与源码。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/RxinnotRstar/Rxinns-video-museum'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
     <item>
       <title>[Trendshift Daily] Taichu-AI/ZDTaichu5.1-4B</title>
       <link>https://github.com/Taichu-AI/ZDTaichu5.1-4B</link>
@@ -542,23 +560,6 @@
 <p style='margin:4px 0'>Line 1: &quot;知名开发者开源的 Agent 技能集单日冲上 1,170 星，显示工程化 AI 技能配置受关注。&quot; — &quot;知名开发者&quot; is an inference. Fine-ish, but keep minimal.</p>
 <p style='margin:4px 0'>Maybe:</p>
 <p style='margin:4px 0'><strong>意义</strong>：开源个人 .agents</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/mattpocock/skills'>查看原文 ↗</a></p><p style='margin:0'>Shell · 1,170 stars today — Skills for Real Engineers. Straight from my .agents directory.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Daily] HiveForensics-AI/knolo-core (JavaScript · 21 stars today)</title>
-      <link>https://github.com/HiveForensics-AI/knolo-core</link>
-      <guid isPermaLink="false">28f04d201846ca42</guid>
-      <pubDate>Sun, 20 Dec 2026 09:02:51 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为 AI Agent 间知识共享提供可验证机制，让知识来源与实际使用可追溯、可证明。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：将知识打包为便携可验证的 Knowledge Image，按 digest 锁定，经 MCP 本地挂载并证明所用内容；本地优先、确定性、无需向量库。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用于多 Agent 协作与知识审计场景，构建此类系统的开发者值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/HiveForensics-AI/knolo-core'>查看原文 ↗</a></p><p style='margin:0'>JavaScript · 21 stars today — The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Daily] sickn33/agentic-awesome-skills (Python · 91 stars today)</title>
-      <link>https://github.com/sickn33/agentic-awesome-skills</link>
-      <guid isPermaLink="false">d9919420aa921323</guid>
-      <pubDate>Sun, 20 Dec 2026 09:02:51 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：聚合 3,823+ 个可复用 AI 智能体技能，跨 Claude Code、Cursor 等多种工具共享，降低重复造轮子成本。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提供大型技能目录；AAS Core 支持本地目录发现、智能体自主选择与计划预览，配套 CLI</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/sickn33/agentic-awesome-skills'>查看原文 ↗</a></p><p style='margin:0'>Python · 91 stars today — 3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.</p></div>]]></description>
     </item>
   </channel>
 </rss>

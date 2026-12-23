@@ -1,4 +1,26 @@
 {
+  "8849d737e31ba7cc": {
+    "guid": "8849d737e31ba7cc",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "cloudspannerecosystem/spannercg",
+    "link": "https://github.com/cloudspannerecosystem/spannercg",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798006938.256233,
+    "ai_summary": "- **意义**：Cloud Spanner 官方生态（cloudspannerecosystem 组织）开源新项目，反映 Spanner 工具链持续扩展，值得关注。\n- **做了什么**：在 GitHub 开源 spannercg 仓库；原文仅含页面框架片段，未展示具体功能与技术细节。\n- **用途**：使用 Google Cloud Spanner 的开发者可访问仓库查看源码、文档与更新。"
+  },
+  "3eeb2810d32e369a": {
+    "guid": "3eeb2810d32e369a",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "RxinnotRstar/Rxinns-video-museum",
+    "link": "https://github.com/RxinnotRstar/Rxinns-video-museum",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798006938.255942,
+    "ai_summary": "- **意义**：原文仅提供仓库链接与名称，无实质描述；可确认这是 RxinnotRstar 的个人 GitHub 仓库 Rxinns-video-museum。\n- **做了什么**：正文只有网页样式代码片段，无有效信息；据仓库名推断为视频收藏/展示类项目。\n- **用途**：详情需访问仓库链接核实，适合对该项目感兴趣的读者自行查看 README 与源码。"
+  },
   "6e5569a191bc70b0": {
     "guid": "6e5569a191bc70b0",
     "source_id": "trendshift-home",
@@ -934,6 +956,39 @@
     "published": 1797880158.0,
     "ai_summary": "- **意义**：前沿AI安全治理联盟扩容，纳入具备全栈系统建设能力的头部厂商，推动跨模型、跨系统的安全标准。\n- **做了什么**：宣布加入Frontier Model Forum（与NVIDIA同期入会），以尽早识别风险、强化全行业安全防护。\n- **用途**：跟踪AI安全标准、前沿模型治理与行业协作的研究者及从业者，可关注FMF后续公告。"
   },
+  "7d26e5019fb883f9": {
+    "guid": "7d26e5019fb883f9",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Mira-Action: Canonical Visual Action Maps for Robotic World Models (↑9)",
+    "link": "https://huggingface.co/papers/2612.36781",
+    "original_text": "arXiv:2612.36781 · upvotes=9\nPretrained video diffusion models provide rich priors over motion and interaction, but low-dimensional, embodiment-specific robot commands lack direct alignment with their visual representations. We introduce Mira-Action, a visual action representation that expresses robot motion as sequences of pixel-aligned canonical coordinate maps (CCMs). Each valid robot pixel stores the normalized coordinates of its corresponding surface point in a fixed reference pose, providing consistent surface encoding across time and views independently of texture and illumination. Mira-Action serves as both a conditioning signal for action-conditioned world modeling and a prediction target for robot action prediction. This formulation supports action recovery from RGB videos and joint prediction of future vide",
+    "published": 1797879600.0,
+    "ai_summary": "- **意义**：弥合视频扩散模型视觉先验与低维机器人指令间的鸿沟，让动作以视觉形式对齐世界模型。\n- **做了什么**：提出 Mira-Action，将机器人动作表示为像素对齐的规范坐标图（CCM）序列，在固定参考姿态下编码表面点坐标。\n- **用途**：可作动作条件世界模型的条件信号与动作预测目标，支持从 RGB 视频恢复动作及视频-动作联合预测。"
+  },
+  "e845060659a198a7": {
+    "guid": "e845060659a198a7",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Knowing That, Knowing How, Not Knowing When: Conditional Knowledge Failures in LLM Reasoning (↑3)",
+    "link": "https://huggingface.co/papers/2612.28209",
+    "original_text": "arXiv:2612.28209 · upvotes=3\nLanguage models can know a rule and how to use it, yet struggle to tell when it applies. We test this aspect of conditional knowledge across seven families of reasoning tasks. We pair problems where a familiar rule helps with similar ones where it leads to an error. Models judge whether to use the rule in one prompt and solve the problem in another. In six model-task pairs, models repeatedly misapplied a rule despite strong factual recall and high accuracy on control problems. Their median balanced accuracy in judging when to use the rule was just 56%. Steering one model reduced unnecessary unit conversions while preserving accuracy when conversion was needed. On short errands, however, steering reduced correct and incorrect recommendations to walk almost equally. Without testing both case",
+    "published": 1797879600.0,
+    "ai_summary": "- **意义**：系统揭示LLM“知规则、会用法、却不知何时用”的条件知识缺陷，补充传统事实与解题能力评测的盲区。\n- **做了什么**：构造规则有效/致错的配对题测7类推理任务，6组模型-任务反复误用规则，判断适用时机的中位平衡准确率仅56%。\n- **用途**：为元认知与规则适用性评测提供新范式；激活引导可减少不必要规则误用，但在部分场景收益有限。"
+  },
+  "4fc4b19b701dd099": {
+    "guid": "4fc4b19b701dd099",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation (↑11)",
+    "link": "https://huggingface.co/papers/2612.37602",
+    "original_text": "arXiv:2612.37602 · upvotes=11\nWe introduce AlienLab, a benchmark for evaluating whether AI agents can discover new scientific laws through their own experiments. AlienLab consists of 116 ray-traced 3D laboratories built from university-level experiments in physics, chemistry, biology and earth science, with three instances each and 348 in total. Compared to prior benchmarks, AlienLab features three key advancements. First, each instance replaces one to three real-world laws with alien laws that are new to the agent yet known to the evaluator. Second, agents discover laws as in a real laboratory, operating its instruments and observing in images every outcome that an alien law affects. Finally, AlienLab evaluates discovery beyond prediction: a law counts as grounded only when the agent's hypothesis predicts held-out tes",
+    "published": 1797879600.0,
+    "ai_summary": "- **意义**：首个要求 AI 通过自主实验发现未知“反事实”科学定律的基准，将评测从预测能力推进到真正的科学发现。\n- **做了什么**：构建 116 个（共 348 实例）光线追踪 3D 实验室，覆盖物理、化学、生物与地学，用智能体未知的外星定律替换现实定律。\n- **用途**：智能体需自主操作仪器、观察图像发现规律，假设须能预测 held-out 测试方算掌握；适合 AI 科学发现评测研究者关注。"
+  },
   "998b7d74e04c2835": {
     "guid": "998b7d74e04c2835",
     "source_id": "hf-blog",
@@ -1283,7 +1338,8 @@
     "title": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache (↑10)",
     "link": "https://huggingface.co/papers/2612.35527",
     "original_text": "arXiv:2612.35527 · upvotes=10\nQuery-aware KV cache retrieval enables long-context inference by keeping the full KV cache in CPU memory and maintaining a small GPU-resident working set per query, yet repeated selection and loading can dominate decoding time--up to 77.1% of the critical path at 60K context. We study how often retrieval is needed in synchronous batched decoding. Adaptive reuse reuses a working set and triggers a correction only when the query shifts substantially, but faces two bottlenecks in large batches of distinct requests: (1) unaligned per-request corrections amplify batch-level correction rates sharply with batch size (13.98% to 83.50% from B=1 to B=32 at 15K in a ShadowKV-based adaptive port, and 15.87% to 88.97% at 60K in FreeKV); and (2) in FreeKV, speculative recall overlap with computation col",
-    "published": 1797793200.0
+    "published": 1797793200.0,
+    "ai_summary": "- **意义**：查询感知KV缓存检索耗时最高占解码关键路径77.1%，该工作直面长上下文批量推理中的检索开销瓶颈。\n- **做了什么**：提出StrideKV，周期性复用已检索的KV缓存工作集、仅在查询显著偏移时触发修正，缓解大批量下修正率随批规模激增的问题。\n- **用途**：适用于全量KV缓存驻留CPU、GPU仅维护小工作集的长上下文批量解码场景，推理优化与LLM服务部署者值得关注。"
   },
   "9d28b0e0d1f30f6d": {
     "guid": "9d28b0e0d1f30f6d",
@@ -1295,6 +1351,39 @@
     "original_text": "arXiv:2612.29884 · upvotes=0\nAI agents do millisecond-scale work between second-scale LLM waits. A bare-metal Claude Code trace makes the mismatch concrete: 54.31 s of LLM calls, 0.30 s of exclusive tool execution, and 1.1-1.3 ms for a Python source-file read or write. Stateful sandbox systems resume a full microVM before such work; published reference figures are approximately 570 ms on E2B and less than 500 ms on Agent Substrate, so over 99% of compute time can be spent swapping state rather than doing agent work. This report presents Sandswap, a compute-disk decoupled tinyVM pooling architecture. A tinyVM is not a smaller microVM: it is a stateless, hardware-isolated execution slot that runs a custom-hardened Linux kernel but has no persistent disk and only a PID 1 Warden at rest. Sandswap keeps a resident clean ti",
     "published": 1797793200.0,
     "ai_summary": "- **意义**：AI代理的工作仅毫秒级，但恢复微VM沙箱需约500-570ms，超99%算力耗在换状态而非干活，痛点真实关键。\n- **做了什么**：提出计算-磁盘解耦的tinyVM池化架构——无状态、硬件隔离的执行槽，运行定制加固内核，无持久盘，静置时仅存PID 1 Warden。\n- **用途**：面向AI代理毫秒级工具执行的沙箱场景，适合构建低延迟代理运行时与基础设施的工程师关注。"
+  },
+  "8aac5079093d3127": {
+    "guid": "8aac5079093d3127",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Exploiting Complementary Item Information for Generative Recommendation (↑8)",
+    "link": "https://huggingface.co/papers/2612.35385",
+    "original_text": "arXiv:2612.35385 · upvotes=8\nSemantic IDs (SIDs) compress continuous item representations into discrete codes for generative recommendation. However, relying solely on a single SID limits the information available for prediction in two respects: a single SID space struggles to capture diverse item relationships, and quantization obscures fine-grained item information. To address these limitations, we introduce multiple independently constructed SID views to capture different types of item relationships and dense representations to supplement information lost during quantization. Yet richer input information does not necessarily translate into better recommendation performance. We propose CVGR^2, a Complementary-View Generative Recommendation and Re-Ranking framework that jointly models multiple SID views through inter",
+    "published": 1797793200.0,
+    "ai_summary": "- **意义**：突破单一语义ID(SID)在生成式推荐中的信息局限，兼顾多样物品关系与细粒度信息，提升预测质量。\n- **做了什么**：提出CVGR²框架，构建多个独立SID视图捕捉不同物品关系，并以稠密表示补充量化损失的信息。\n- **用途**：适合生成式推荐、语义ID量化与重排序方向的研究者与推荐系统工程师参考。"
+  },
+  "f7d56b85c4288b96": {
+    "guid": "f7d56b85c4288b96",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Contrastive Self-Distillation from User Feedback (↑4)",
+    "link": "https://huggingface.co/papers/2612.35151",
+    "original_text": "arXiv:2612.35151 · upvotes=4\nLarge language models deployed in production generate a large volume of real user interactions. Users rarely provide explicit scores, but often correct errors, clarify requirements, or express dissatisfaction in follow-up messages, making subsequent user messages a cheap yet rich learning signal. Self-distillation methods, such as SDPO, use the next user message as hindsight evidence. After reading it, the model re-scores the preceding response, and the resulting token-level score change is distilled back into the model. Although distilling this score change yields strong empirical gains, we show that the change itself contains a systematic confound: even empty templates or unrelated messages induce sizable, response-dependent score shifts. Directly distilling the full score change therefo",
+    "published": 1797793200.0,
+    "ai_summary": "- **意义**：将用户后续消息变为无需显式打分的免费反馈信号，为生产环境 LLM 持续改进提供低成本路径。\n- **做了什么**：揭示 SDPO 类方法蒸馏的分数变化含系统性混淆（空模板或无关消息也会引发显著漂移），提出对比式自蒸馏予以修正。\n- **用途**：适合拥有大量真实用户对话、需低成本后训练对齐的团队，以及自蒸馏与偏好优化方向研究者关注。"
+  },
+  "f080227b66f7cc6a": {
+    "guid": "f080227b66f7cc6a",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "ProxyEditor: Learning Task-Agnostic Video Editing via Edit-Local Executable 3D Proxies (↑2)",
+    "link": "https://huggingface.co/papers/2612.10888",
+    "original_text": "arXiv:2612.10888 · upvotes=2\nWhile modern video editors reliably handle conventional spatial and appearance edits, even frontier closed-source systems struggle on harder tasks requiring temporal choreography, causal reasoning, or reference-guided structural transfer. End-to-end editors entangle spatio-temporal planning with pixel synthesis, making it difficult to coordinate multi-step motion, physical interactions, and 3D structural changes directly in pixel space. We present ProxyEditor, which decouples planning from rendering via executable 3D visual proxies: a multimodal coding agent plans timing, motion trajectories, physical contacts, and target geometry in explicit 3D code, rendering a proxy video that conditions a pretrained video generator for photorealistic, source-consistent synthesis. Because video editing ",
+    "published": 1797793200.0,
+    "ai_summary": "- **意义**：以可执行3D代理解耦规划与渲染，突破现有编辑器在时序编排、因果推理、结构迁移等复杂任务上的瓶颈。\n- **做了什么**：多模态编码代理在显式3D代码中规划时序、运动轨迹、物理接触与目标几何，渲染代理视频驱动预训练生成器实现照片级一致合成。\n- **用途**：适用于涉及多步运动、物理交互或3D结构改变的视频编辑，值得视频生成与编辑方向研究者和开发者关注。"
   },
   "f7f1ed4a0f455fac": {
     "guid": "f7f1ed4a0f455fac",
@@ -1339,6 +1428,17 @@
     "original_text": "arXiv:2612.33656 · upvotes=30\nText-code embeddings underpin modern code intelligence systems, but progress in this area is held back by a systemic problem: code retrieval benchmarks routinely treat valid alternative implementations as negatives, making cross-model comparison unstable and depressing measured performance. In a six-benchmark audit of 11{,}861 sampled query-code pairs, between 58.9% and 92.6% of candidates marked as relevant by GPT-5.4 are absent from the original positive labels. To address this evaluation inconsistency, we adopt a unified protocol in which a single LLM judge re-annotates the top-10 retrieved candidates for every model under a fixed prompt, replacing heterogeneous annotation protocols with a consistent semantic standard. Applying a related idea at training time, we use a smaller LLM-super",
     "published": 1797706800.0,
     "ai_summary": "- **意义**：揭示代码检索基准将有效替代实现误标为负例，导致模型能力被系统性低估、跨模型比较失真。\n- **做了什么**：审计 6 个基准共 11,861 组查询-代码对，发现 58.9%–92.6% 正例缺失；改用单一 LLM 裁判按固定提示统一重标各模型 top-10 候选。\n- **用途**：适用于修复代码检索评测与训练的标注标准，最值得嵌入模型开发者与基准构建者关注。"
+  },
+  "4a180398af7921f7": {
+    "guid": "4a180398af7921f7",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Generalization Beyond Coding: An Empirical Comparison of Coding Agents and Purpose-Built Agents (↑0)",
+    "link": "https://huggingface.co/papers/2612.33016",
+    "original_text": "arXiv:2612.33016 · upvotes=0\nRecent advances in large language models (LLMs) have enabled both general-purpose coding agents and highly specialized, purpose-built agents to tackle complex real-world tasks. This raises a key question: Are coding agents now advanced enough to render bespoke engineering obsolete, or do specialized agents still offer essential advantages? To address this, we introduce an AI-assisted procedure that systematically identifies, verifies, and standardizes state-of-the-art purpose-built agents, enabling rigorous, apples-to-apples comparison. Using this methodology, we present the first controlled evaluation of Codex -- a frontier general-purpose coding agent -- against specialized agents across 20 non-coding benchmarks in areas such as finance, clinical reasoning, data analysis, information ret",
+    "published": 1797706800.0,
+    "ai_summary": "- **意义**：首次以受控方式实证回答“通用编程智能体是否已让定制专用智能体过时”这一关键问题。\n- **做了什么**：提出AI辅助流程系统化识别、验证并标准化SOTA专用智能体，将Codex在20个非编程基准上与其对照评测。\n- **用途**：适用于金融、临床推理、数据分析等领域做智能体选型评估，最值得构建AI智能体的工程团队关注。"
   },
   "87167d4c0e41c472": {
     "guid": "87167d4c0e41c472",
@@ -2230,6 +2330,17 @@
     "original_text": "Our commitments to every community where we build: 1. We pay for the power we use and don’t raise residential electric bills 2. We create jobs, add to the local tax base and invest in the economic development of communities 3. We work to protect the local environment and preserve wildlife 4. We strive to be as transparent as possible and publicly communicate our plans 💬 17 🔄 75 ❤️ 633 👀 38880 📊 78 ⚡ Powered by xgo.ing",
     "published": 1796917015.0,
     "ai_summary": "- **意义**：AI 数据中心耗电引发社区争议，xAI 公开四项建厂承诺，回应电力与环境关切。\n- **做了什么**：公布经营地四原则：自付电费不涨居民电价、创就业增税收、保护环境与野生动物、公开透明沟通规划。\n- **用途**：地方政府、社区居民及电力监管方评估 AI 数据中心项目时，可作为企业社区责任参考基准。"
+  },
+  "0765b0e5a84ad4a3": {
+    "guid": "0765b0e5a84ad4a3",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Video-CER: Annotation-Free Grounded Video Understanding via Counterfactual Evidence Rewards (↑9)",
+    "link": "https://huggingface.co/papers/2612.16076",
+    "original_text": "arXiv:2612.16076 · upvotes=9\nVideo question answering models often answer correctly without revealing where in the video the answer is supported, making predictions hard to verify. Temporal grounding tries to address this, but training it typically relies on temporal annotations that are expensive, noisy, and hard to scale. We propose Video-CER (Video understanding with Counterfactual Evidence Rewards), a reinforcement learning framework that learns grounding from question-answer labels alone. During Group Relative Policy Optimization (GRPO) training, the policy cites temporal segments alongside its answer, and a frozen evidence scorer evaluates them with two counterfactual rewards. The sufficiency reward favors segments that alone support the answer, and the necessity reward favors segments whose removal weakens supp",
+    "published": 1796842800.0,
+    "ai_summary": "- **意义**：无需昂贵的时序标注即可让视频问答模型给出可验证的证据片段，解决答案难以溯源核查的问题。\n- **做了什么**：提出 RL 框架 Video-CER，在 GRPO 中让策略随答案引用时间片段，由冻结评分器以充分性与必要性两种反事实奖励评估。\n- **用途**：适合仅有问答对标签的数据场景；关注视频可解释理解与时序定位的研究者、开发者最值得参考。"
   },
   "f4f326978f0d3ee2": {
     "guid": "f4f326978f0d3ee2",
