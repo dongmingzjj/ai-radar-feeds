@@ -2969,6 +2969,17 @@
     "published": 1797965927.0,
     "ai_summary": "- **意义**：Lone Lisp 是面向 Linux 的“独立式”Lisp 实现，为不依赖常规运行时的 Lisp 方案提供了新选择。\n- **做了什么**：作者开源了该项目，实现了可在 Linux 上以独立方式运行的 Lisp 语言环境。\n- **用途**：适合关注 Lisp、系统编程与最小化运行时的开发者；代码见 GitHub 的 lone-lang/lone 仓库。"
   },
+  "7ba25053c5493744": {
+    "guid": "7ba25053c5493744",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Dardo, a super fast open source Rust reimplementation of Skydive",
+    "link": "https://github.com/manurueda/dardo",
+    "original_text": "Comments",
+    "published": 1797965072.0,
+    "ai_summary": "- **意义**：用 Rust 重新实现 Skydive 并开源，主打超高速度，为该领域用户提供更快的替代方案。\n- **做了什么**：发布开源项目 Dardo，以 Rust 语言对 Skydive 进行重写实现。\n- **用途**：适合 Skydive 用户或追求性能的团队，源码已在 GitHub 开放，可直接获取使用。"
+  },
   "c5e3af46782e94a7": {
     "guid": "c5e3af46782e94a7",
     "source_id": "hn-show",
@@ -2990,6 +3001,17 @@
     "original_text": "Comments",
     "published": 1797960803.0,
     "ai_summary": "- **意义**：为 Markdown 协作编辑提供开源自托管方案，摆脱对 Google Docs 等云服务的依赖。\n- **做了什么**：作者 mr-karan 开发了 Paraph，实现类似 Google Docs 的 Markdown 在线协作体验。\n- **用途**：适合需要协作编辑 Markdown 且重视数据自托管的团队和个人，可从 GitHub 获取部署。"
+  },
+  "86f119fa87a9362f": {
+    "guid": "86f119fa87a9362f",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Counting tree rotations without rotating the tree",
+    "link": "https://enesunal.github.io/19states/",
+    "original_text": "Comments",
+    "published": 1797958658.0,
+    "ai_summary": "- **意义**：树旋转是 AVL 等自平衡二叉搜索树的核心操作，不实际旋转即可计数旋转，为分析平衡开销提供新视角。\n- **做了什么**：作者提出一种无需真正执行旋转、不改变树结构就能统计/计算树旋转次数的方法（详见项目页面）。\n- **用途**：适合关注二叉搜索树平衡策略、旋转距离或相关算法教学的开发者与研究者参考。"
   },
   "ae981f1eb6fe9db6": {
     "guid": "ae981f1eb6fe9db6",

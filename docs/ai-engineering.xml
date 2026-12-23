@@ -5,7 +5,7 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml</link>
     <description>Simon Willison / Lil'Log / Anthropic Eng / DeepMind / Google Research / BAIR / TLDR AI / Ollama / HN / r/LocalLLaMA</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 23 Dec 2026 18:25:16 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 21:24:53 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>[HN Show] Show HN: Tracking HN sentiment on AI labs and their models</title>
@@ -161,6 +161,15 @@
 <p style='margin:4px 0'><strong>用途</strong>：适合关注 Lisp、系统编程与最小化运行时的开发者；代码见 GitHub 的 lone-lang/lone 仓库。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/lone-lang/lone'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
     <item>
+      <title>[HN Show] Show HN: Dardo, a super fast open source Rust reimplementation of Skydive</title>
+      <link>https://github.com/manurueda/dardo</link>
+      <guid isPermaLink="false">7ba25053c5493744</guid>
+      <pubDate>Tue, 22 Dec 2026 18:44:32 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：用 Rust 重新实现 Skydive 并开源，主打超高速度，为该领域用户提供更快的替代方案。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：发布开源项目 Dardo，以 Rust 语言对 Skydive 进行重写实现。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合 Skydive 用户或追求性能的团队，源码已在 GitHub 开放，可直接获取使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/manurueda/dardo'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
       <title>[HN Show] Show HN: Walk through Apple's first office</title>
       <link>https://www.designshippers.com/apple/#walk</link>
       <guid isPermaLink="false">c5e3af46782e94a7</guid>
@@ -177,6 +186,15 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为 Markdown 协作编辑提供开源自托管方案，摆脱对 Google Docs 等云服务的依赖。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：作者 mr-karan 开发了 Paraph，实现类似 Google Docs 的 Markdown 在线协作体验。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合需要协作编辑 Markdown 且重视数据自托管的团队和个人，可从 GitHub 获取部署。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/mr-karan/paraph'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Counting tree rotations without rotating the tree</title>
+      <link>https://enesunal.github.io/19states/</link>
+      <guid isPermaLink="false">86f119fa87a9362f</guid>
+      <pubDate>Tue, 22 Dec 2026 16:57:38 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：树旋转是 AVL 等自平衡二叉搜索树的核心操作，不实际旋转即可计数旋转，为分析平衡开销提供新视角。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：作者提出一种无需真正执行旋转、不改变树结构就能统计/计算树旋转次数的方法（详见项目页面）。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合关注二叉搜索树平衡策略、旋转距离或相关算法教学的开发者与研究者参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://enesunal.github.io/19states/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
     <item>
       <title>[Google Research] Embedding-free topic discovery in Google Shopping</title>
@@ -528,24 +546,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：官方站点 datasette.io 本身就构建在 Datasette 之上，是 Baked Data 架构模式的开源实战范例。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：作者揭秘 datasette.io 与降临节日历的实现，视频转录页则用 MacWhisper 加 Claude Code 生成。</p>
 <p style='margin:4px 0'><strong>用途</strong>：想借鉴 Datasette 部署或内容站架构的开发者，可参考文中 GitHub 仓库与 Baked Data 模式说明。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/19/datasette-io/'>查看原文 ↗</a></p><p style='margin:0'>How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data architectural pattern and the simonw/datasette.io repository on GitHub. Tags: youtube , datasette , baked-data</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Infinite Christmas Tree Zoom</title>
-      <link>https://antoinemopa.github.io/tree-2026/?m=eyJ0IjoiTWVycnkgQ2hyaXN0bWFzIEhOISIsImIiOiIifQ</link>
-      <guid isPermaLink="false">66b74ad71e0e41c4</guid>
-      <pubDate>Sat, 19 Dec 2026 22:02:02 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：一个可无限缩放的圣诞树网页互动玩具，属于 HN 上的节日创意展示项目。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：开发者制作了支持无限向内缩放的圣诞树动画页面，并可通过链接参数定制祝福文字。</p>
-<p style='margin:4px 0'><strong>用途</strong>：打开链接即可体验缩放效果，适合节日祝福分享或作为创意前端玩法参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://antoinemopa.github.io/tree-2026/?m=eyJ0IjoiTWVycnkgQ2hyaXN0bWFzIEhOISIsImIiOiIifQ'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Simon Willison] Quoting Maciej Cegłowski</title>
-      <link>https://simonwillison.net/2026/Dec/19/maciej-ceglowski/</link>
-      <guid isPermaLink="false">1a11d5d82412a955</guid>
-      <pubDate>Sat, 19 Dec 2026 21:53:24 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：揭示AI认知的“代码/文本鸿沟”——亲身用AI写代码者与仅文本互动者对AI价值判断截然对立。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：Cegłowski在AI峰会观察到：编程与数据场景用户深信AI具变革性，人文社科学者则斥之为炒作与版权侵权产物。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合关注AI争议、跨学科AI沟通的研究者与管理阅读，理解为何AI辩论难以达成共识。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/19/maciej-ceglowski/'>查看原文 ↗</a></p><p style='margin:0'>There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyright violations into bad student writing. It was hard to argue across this code/text divide without sounding condescending or like a cult member. — Maciej Cegłowski , Notes From Atop the AI Summit Tags: maciej-ceglowski , coding-agents , generative-ai , ai , llms</p></div>]]></description>
     </item>
   </channel>
 </rss>
