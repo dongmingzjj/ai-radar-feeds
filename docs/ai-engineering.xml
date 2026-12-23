@@ -5,8 +5,17 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml</link>
     <description>Simon Willison / Lil'Log / Anthropic Eng / DeepMind / Google Research / BAIR / TLDR AI / Ollama / HN / r/LocalLLaMA</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 23 Dec 2026 15:25:34 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 18:25:16 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[HN Show] Show HN: Tracking HN sentiment on AI labs and their models</title>
+      <link>https://www.adriankrebs.ch/hn-lab-sentiment/</link>
+      <guid isPermaLink="false">1765cb99123afd60</guid>
+      <pubDate>Wed, 23 Dec 2026 17:46:50 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将 HN 社区对 AI 实验室及模型的评价沉淀为可追踪的情绪指标，提供社区口碑的量化视角。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：作者构建并上线了一个追踪 Hacker News 上关于 AI 实验室及其模型评论情绪的工具页面。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合关注 AI 行业舆论的研究者、从业者参考社区对各实验室与模型的真实态度变化。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://www.adriankrebs.ch/hn-lab-sentiment/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[Google Research] Transforming raw NMR spectra into precise molecular structures</title>
       <link>https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/</link>
@@ -537,15 +546,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：揭示AI认知的“代码/文本鸿沟”——亲身用AI写代码者与仅文本互动者对AI价值判断截然对立。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：Cegłowski在AI峰会观察到：编程与数据场景用户深信AI具变革性，人文社科学者则斥之为炒作与版权侵权产物。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合关注AI争议、跨学科AI沟通的研究者与管理阅读，理解为何AI辩论难以达成共识。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/19/maciej-ceglowski/'>查看原文 ↗</a></p><p style='margin:0'>There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyright violations into bad student writing. It was hard to argue across this code/text divide without sounding condescending or like a cult member. — Maciej Cegłowski , Notes From Atop the AI Summit Tags: maciej-ceglowski , coding-agents , generative-ai , ai , llms</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Google Research] Why Europe’s search data sharing mandate puts users’ privacy at risk</title>
-      <link>https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/</link>
-      <guid isPermaLink="false">5908e83ed9cf0818</guid>
-      <pubDate>Fri, 18 Dec 2026 22:05:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：谷歌研究团队警示欧盟搜索数据共享强制要求可能危及用户隐私，是监管与隐私权衡的重要议题。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：发布分析文章，阐述欧洲搜索数据共享强制规定对用户隐私带来的潜在风险。</p>
-<p style='margin:4px 0'><strong>用途</strong>：关注欧盟数字监管、搜索数据政策与隐私保护的研究者及政策制定者值得参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Google Research）· <a href='https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/'>查看原文 ↗</a></p><p style='margin:0'>Machine Intelligence</p></div>]]></description>
     </item>
   </channel>
 </rss>

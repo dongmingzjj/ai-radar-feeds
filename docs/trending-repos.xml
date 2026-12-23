@@ -5,8 +5,35 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml</link>
     <description>Trendshift 实时趋势/Signal + GitHub Trending + 近 30 天新热 AI 仓库 + HelloGitHub</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 23 Dec 2026 15:25:33 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 18:25:16 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[GH Trending Daily] alibaba/open-code-review (Go · 419 stars today)</title>
+      <link>https://github.com/alibaba/open-code-review</link>
+      <guid isPermaLink="false">220b818783a68fc6</guid>
+      <pubDate>Wed, 23 Dec 2026 18:24:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：阿里开源、经其大规模实战验证的代码审查工具，用混合架构兼顾准确与效率，值得关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：采用确定性流水线+LLM Agent 架构，支持行级精准评论，内置 NPE、线程安全、XSS、SQL 注入等多语言规则集。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合需自动化代码审查的团队；兼容 OpenAI/Anthropic 接口，可接入现有研发流程。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/alibaba/open-code-review'>查看原文 ↗</a></p><p style='margin:0'>Go · 419 stars today — Secure, fast, efficient, battle-tested at Alibaba&#x27;s scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] localtonet/elio</title>
+      <link>https://github.com/localtonet/elio</link>
+      <guid isPermaLink="false">7cd34547d5ed6912</guid>
+      <pubDate>Wed, 23 Dec 2026 18:23:59 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Localtonet 组织旗下仓库 elio 登上 Trendshift 趋势榜，值得关注，但原文正文缺失。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：抓取内容仅含 HTML 样式片段（如 class 名），未提取到项目描述或功能信息。</p>
+<p style='margin:4px 0'><strong>用途</strong>：建议直接访问 GitHub 链接查看 README 与源码，适合对该组织动态敏感的开发者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/localtonet/elio'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] nextlevelbuilder/ui-ux-pro-max-skill</title>
+      <link>https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</link>
+      <guid isPermaLink="false">27713bc1bb951754</guid>
+      <pubDate>Wed, 23 Dec 2026 18:23:59 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该项目登上 Trendshift 趋势榜，反映出 AI 辅助 UI/UX 设计类技能工具正受到社区关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：从仓库命名看，这是一个聚焦 UI/UX 专业设计的“技能”项目；原文正文仅为页面片段，具体功能未展开。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合使用 AI 编程助手、关注设计工作流的前端开发者与设计师跟进该项目详情。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/nextlevelbuilder/ui-ux-pro-max-skill'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
     <item>
       <title>[Trendshift Daily] PycKamil/skyfall</title>
       <link>https://github.com/PycKamil/skyfall</link>
@@ -519,33 +546,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将分散的成人内容源整合进单一客户端，本周获 1.1 万+ stars，反映聚合类工具的高需求。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：以 TypeScript 构建跨平台客户端，聚合图集、视频、音声、小说与游戏资源，支持搜索、排行榜、订阅追更与离线下载。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合成年用户统一访问多源内容并注重隐私保护；开发者可参考其多类型资源聚合与跨端架构。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Weekly）· <a href='https://github.com/twobirdsfly/Hentai-Park'>查看原文 ↗</a></p><p style='margin:0'>TypeScript · 11,441 stars this week — 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Weekly] BitterSecurity/Decepticon (Python · 9,188 stars this week)</title>
-      <link>https://github.com/BitterSecurity/Decepticon</link>
-      <guid isPermaLink="false">65731ccc7ce88a08</guid>
-      <pubDate>Sun, 20 Dec 2026 09:02:52 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：面向红队的自主黑客智能体冲上周趋势榜，反映安全攻防自动化成为热点方向。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：用 Python 构建面向红队的自主攻击智能体，本周获 9,188 stars。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用于授权红队演练等安全测试场景，安全从业者值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Weekly）· <a href='https://github.com/BitterSecurity/Decepticon'>查看原文 ↗</a></p><p style='margin:0'>Python · 9,188 stars this week — Autonomous Hacking Agent for Red Team</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Daily] NVIDIA/physicsnemo (Python · 304 stars today)</title>
-      <link>https://github.com/NVIDIA/physicsnemo</link>
-      <guid isPermaLink="false">f42f8761f143ae6b</guid>
-      <pubDate>Sun, 20 Dec 2026 09:02:51 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：NVIDIA 开源 PhysicsNeMo 框架，为物理 AI 模型开发提供统一方案，单日获 304 星，热度高。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提供端到端开源框架，覆盖物理 AI 模型的研究、实现、训练到部署全流程。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合科学计算与物理仿真 AI 研究者，基于 Python 快速构建、训练并部署前沿物理 AI 模型。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/NVIDIA/physicsnemo'>查看原文 ↗</a></p><p style='margin:0'>Python · 304 stars today — PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Daily] fastrepl/anarlog (Rust · 595 stars today)</title>
-      <link>https://github.com/fastrepl/anarlog</link>
-      <guid isPermaLink="false">39bd2c13c4100360</guid>
-      <pubDate>Sun, 20 Dec 2026 09:02:51 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：隐私优先的本地 AI 会议记事本，为 Granola 提供开源替代，解决会议数据上云的隐私顾虑。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：用 Rust/GPUI 构建开源记事本，免会议机器人监听，数据存本地 SQLite，支持 BYOK 自带密钥。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合需要私密会议记录的用户，及关注本地优先 AI 应用与 GPUI 框架的开发者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/fastrepl/anarlog'>查看原文 ↗</a></p><p style='margin:0'>Rust · 595 stars today — Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.</p></div>]]></description>
     </item>
   </channel>
 </rss>

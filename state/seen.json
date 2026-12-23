@@ -1,4 +1,37 @@
 {
+  "220b818783a68fc6": {
+    "guid": "220b818783a68fc6",
+    "source_id": "gh-trending-daily",
+    "source_name": "GH Trending Daily",
+    "channel": "trending-repos",
+    "title": "alibaba/open-code-review (Go · 419 stars today)",
+    "link": "https://github.com/alibaba/open-code-review",
+    "original_text": "Go · 419 stars today — Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+    "published": 1798050240.015039,
+    "ai_summary": "- **意义**：阿里开源、经其大规模实战验证的代码审查工具，用混合架构兼顾准确与效率，值得关注。\n- **做了什么**：采用确定性流水线+LLM Agent 架构，支持行级精准评论，内置 NPE、线程安全、XSS、SQL 注入等多语言规则集。\n- **用途**：适合需自动化代码审查的团队；兼容 OpenAI/Anthropic 接口，可接入现有研发流程。"
+  },
+  "7cd34547d5ed6912": {
+    "guid": "7cd34547d5ed6912",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "localtonet/elio",
+    "link": "https://github.com/localtonet/elio",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798050239.367618,
+    "ai_summary": "- **意义**：Localtonet 组织旗下仓库 elio 登上 Trendshift 趋势榜，值得关注，但原文正文缺失。\n- **做了什么**：抓取内容仅含 HTML 样式片段（如 class 名），未提取到项目描述或功能信息。\n- **用途**：建议直接访问 GitHub 链接查看 README 与源码，适合对该组织动态敏感的开发者。"
+  },
+  "27713bc1bb951754": {
+    "guid": "27713bc1bb951754",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "nextlevelbuilder/ui-ux-pro-max-skill",
+    "link": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798050239.367496,
+    "ai_summary": "- **意义**：该项目登上 Trendshift 趋势榜，反映出 AI 辅助 UI/UX 设计类技能工具正受到社区关注。\n- **做了什么**：从仓库命名看，这是一个聚焦 UI/UX 专业设计的“技能”项目；原文正文仅为页面片段，具体功能未展开。\n- **用途**：适合使用 AI 编程助手、关注设计工作流的前端开发者与设计师跟进该项目详情。"
+  },
   "58fb996733089399": {
     "guid": "58fb996733089399",
     "source_id": "trendshift-home",
@@ -923,6 +956,17 @@
     "published": 1795591731.0,
     "ai_summary": "- **意义**：证明大模型推理可彻底脱离 Linux/CUDA/OS，在 UEFI Ring-0 裸机上运行，探索极致性能边界。\n- **做了什么**：纯 x86-64 NASM + SM86 SASS 编写自进化 AI OS，单卡 RTX 3090 跑 Qwen4-35B-A3B：150 tok/s、64K 上下文占 22 GB 显存。\n- **用途**：面向系统底层与推理性能研究者；UEFI 直接启动，含 Tiny C + 热重载便于实验扩展。"
   },
+  "9a83fbafc3e75b79": {
+    "guid": "9a83fbafc3e75b79",
+    "source_id": "openai-news",
+    "source_name": "OpenAI News",
+    "channel": "papers-models",
+    "title": "Animating worlds",
+    "link": "https://openai.com/index/animating-worlds",
+    "original_text": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+    "published": 1797984000.0,
+    "ai_summary": "- **意义**：OpenAI 展示 AI 动画创作路径，强调生成结果“完全可编辑”，预示 AI 内容正从“出片”走向可控、可精修的专业创作流程。\n- **做了什么**：发布深度预览，展示艺术家如何使用 AI 创建动画，并在创作过程中持续迭代精修、保持全程可编辑。\n- **用途**：动画师、艺术家与内容创作者可据此探索 AI 辅助动画工作流；关注生成式创作工具演进者值得留意。"
+  },
   "4dea39018cbc69a2": {
     "guid": "4dea39018cbc69a2",
     "source_id": "xai-x",
@@ -1550,6 +1594,17 @@
     "published": 1797793200.0,
     "ai_summary": "- **意义**：将概念模型中“潜变量”与“解码器”的失败归因分开评估，并证明离散编码附着到推理步骤上可大幅提升效果。\n- **做了什么**：提出 DiSC——每答案一个离散主旨码、每步一个小轨迹码，经并行解码器重构学习，用熵编码比特数衡量潜变量效率。\n- **用途**：适合研究可编辑文本潜变量、推理可解释性的人员；面向年级数学推导等分步解题任务。"
   },
+  "40da38ad9dd4d129": {
+    "guid": "40da38ad9dd4d129",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation (↑1)",
+    "link": "https://huggingface.co/papers/2612.35528",
+    "original_text": "arXiv:2612.35528 · upvotes=1\nRecent developments in video world modeling allow for interactive exploration of generated environments. However, those models struggle to maintain a consistent memory of the world: when returning to a previously explored area, they generate a different world from the one observed before. Retrieving past frames only partially solves this issue as its cost grows with generation length rather than world size, and stored frames become stale as the world changes. We propose Atlas to learn an implicit, map-grounded world memory. Atlas jointly generates the first-person view and an abstract top-down map of the world, conditioned on an expandable memory that spans the explored world. Because the model generates its own map, memory cells can be tied to map locations, so the memory is read and upda",
+    "published": 1797793200.0,
+    "ai_summary": "- **意义**：破解视频世界模型重访已探索区域时生成不一致世界的持久记忆难题。\n- **做了什么**：Atlas 联合生成第一人称视角与抽象俯视地图，将记忆单元绑定地图位置，实现可扩展、可读写的隐式空间记忆。\n- **用途**：适用于交互式生成环境的持续探索，最值得视频世界建模研究者关注。"
+  },
   "f7f1ed4a0f455fac": {
     "guid": "f7f1ed4a0f455fac",
     "source_id": "hf-daily-papers",
@@ -1604,6 +1659,28 @@
     "original_text": "arXiv:2612.33016 · upvotes=0\nRecent advances in large language models (LLMs) have enabled both general-purpose coding agents and highly specialized, purpose-built agents to tackle complex real-world tasks. This raises a key question: Are coding agents now advanced enough to render bespoke engineering obsolete, or do specialized agents still offer essential advantages? To address this, we introduce an AI-assisted procedure that systematically identifies, verifies, and standardizes state-of-the-art purpose-built agents, enabling rigorous, apples-to-apples comparison. Using this methodology, we present the first controlled evaluation of Codex -- a frontier general-purpose coding agent -- against specialized agents across 20 non-coding benchmarks in areas such as finance, clinical reasoning, data analysis, information ret",
     "published": 1797706800.0,
     "ai_summary": "- **意义**：首次以受控方式实证回答“通用编程智能体是否已让定制专用智能体过时”这一关键问题。\n- **做了什么**：提出AI辅助流程系统化识别、验证并标准化SOTA专用智能体，将Codex在20个非编程基准上与其对照评测。\n- **用途**：适用于金融、临床推理、数据分析等领域做智能体选型评估，最值得构建AI智能体的工程团队关注。"
+  },
+  "9c05787da86b430c": {
+    "guid": "9c05787da86b430c",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "A Gated MLP Is a Mixture of Rank-1 Experts (↑3)",
+    "link": "https://huggingface.co/papers/2612.23584",
+    "original_text": "arXiv:2612.23584 · upvotes=3\nWe show that gated MLPs and mixture-of-experts (MoE) layers, two standard components of modern AI models, are more closely related than commonly recognized. In fact, a gated MLP is a special case of an MoE layer. To be precise, a gated MLP of hidden width m is functionally equivalent to an MoE with m rank-1 experts whose router uses the same gating function as the gated MLP. This equivalence holds for any activation function and with top-k routing. Conversely, an MoE whose experts are gated MLPs can be computed with a single wide gated MLP and a router. In practice, the difference between gated MLPs and MoE layers is therefore a matter of design: how expressive to make each expert and how sparse to make the gating function.",
+    "published": 1797706800.0,
+    "ai_summary": "- **意义**：揭示门控 MLP 与 MoE 层本质等价，前者是后者的特例，二者差异仅为设计选择而非架构本质。\n- **做了什么**：证明宽度 m 的门控 MLP 等价于含 m 个秩 1 专家的 MoE；含门控 MLP 专家的 MoE 也可合并为单个宽门控 MLP 加路由器。\n- **用途**：适合关注模型架构设计的研究者，为专家表达力与路由稀疏度之间的权衡提供理论依据。"
+  },
+  "9429fd2d033713bf": {
+    "guid": "9429fd2d033713bf",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "ZipSRAdamW: Masterless 4-Bit AdamW via Emb32/LN32 Protection, Zero-Division Preconditioner-Space Stochastic Rounding, and Single-Pass Fused Triton Kernels (↑0)",
+    "link": "https://huggingface.co/papers/2612.32866",
+    "original_text": "arXiv:2612.32866 · upvotes=0\nMost 4-bit AdamW optimizers shrink optimizer states from 8.0 to 1.00 or 0.51 B/p yet keep a 4.0 B/p FP32 master copy, stalling persistent memory near 4.51-5.52 B/p. We present ZipSRAdamW (v0.1.0, Triton v3.1, Schema v2), a pure Python and Triton optimizer that deletes the FP32 master copy on dense 2D blocks while keeping full elementwise second moments, running on CUDA (SM75/SM80/SM120) and ROCm 6.4 with zero C++ build extensions. Emb32/LN32 retains sparse embeddings and 1D norms in FP32 and applies unbiased BF16 stochastic rounding (SR) to 2D weights, yielding 3.10-3.70 B/p persistent storage (1.06 B/p block-128 NF4/Dyn4 state; 3.10 B/p at 6.74B). Algebraic zero-division preconditioner-space Dyn4 SR with L1-cached codebooks and Philox-7 RNG achieves 0 mismatches over 100,000 elements and ",
+    "published": 1797706800.0,
+    "ai_summary": "- **意义**：去除4-bit AdamW优化器中常驻的FP32主副本，将持久显存从约4.51–5.52 B/p降至3.10–3.70 B/p，显著压缩训练开销。\n- **做了什么**：纯Python+Triton实现；Emb32/LN32保嵌入与1D范数为FP32，2D权重用无偏BF16随机舍入与除零预条件Dyn4 SR。\n- **用途**：支持CUDA SM75/80/120与ROCm 6.4、零C++编译扩展，适合需降低大模型训练显存占用的工程师关注。"
   },
   "87167d4c0e41c472": {
     "guid": "87167d4c0e41c472",
@@ -2704,6 +2781,17 @@
     "original_text": "PAPER DISCORD Introduction Reinforcement Learning (RL) has emerged as a pivotal paradigm for scaling language models and enhancing their deep reasoning and problem-solving capabilities. To scale RL, the foremost prerequisite is maintaining stable and robust training dynamics. However, we observe that existing RL algorithms (such as GRPO) exhibit severe instability issues during long training and lead to irreversible model collapse, hindering further performance improvements with increased compute. To enable successful RL scaling, we propose the Group Sequence Policy Optimization (GSPO) algorithm.",
     "published": 1753599600.0,
     "ai_summary": "- **意义**：强化学习是提升大模型推理能力与规模化的关键路径，但 GRPO 等现有算法长训练易崩溃，稳定性成为 RL 扩展的核心瓶颈。\n- **做了什么**：Qwen 团队提出组序列策略优化算法 GSPO，解决 GRPO 等算法在长训练中的不稳定及不可逆模型坍塌问题。\n- **用途**：适用于对 LLM 进行大规模 RL 训练的场景，可支撑算力增加下的持续性能提升，值得 RL 训练实践者关注。"
+  },
+  "1765cb99123afd60": {
+    "guid": "1765cb99123afd60",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+    "link": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+    "original_text": "Comments",
+    "published": 1798048010.0,
+    "ai_summary": "- **意义**：将 HN 社区对 AI 实验室及模型的评价沉淀为可追踪的情绪指标，提供社区口碑的量化视角。\n- **做了什么**：作者构建并上线了一个追踪 Hacker News 上关于 AI 实验室及其模型评论情绪的工具页面。\n- **用途**：适合关注 AI 行业舆论的研究者、从业者参考社区对各实验室与模型的真实态度变化。"
   },
   "12222dea0524c964": {
     "guid": "12222dea0524c964",

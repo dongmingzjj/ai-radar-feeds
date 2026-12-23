@@ -5,8 +5,44 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml</link>
     <description>精选 AI 一手信源与趋势仓库订阅源（Trendshift / GitHub Trending / HF Daily Papers / 模型与工程博客），每条保留原文并附 GLM-5.3-Flash 结构化中文导读。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 23 Dec 2026 15:25:34 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 18:25:16 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[GH Trending Daily] alibaba/open-code-review (Go · 419 stars today)</title>
+      <link>https://github.com/alibaba/open-code-review</link>
+      <guid isPermaLink="false">220b818783a68fc6</guid>
+      <pubDate>Wed, 23 Dec 2026 18:24:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：阿里开源、经其大规模实战验证的代码审查工具，用混合架构兼顾准确与效率，值得关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：采用确定性流水线+LLM Agent 架构，支持行级精准评论，内置 NPE、线程安全、XSS、SQL 注入等多语言规则集。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合需自动化代码审查的团队；兼容 OpenAI/Anthropic 接口，可接入现有研发流程。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/alibaba/open-code-review'>查看原文 ↗</a></p><p style='margin:0'>Go · 419 stars today — Secure, fast, efficient, battle-tested at Alibaba&#x27;s scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] localtonet/elio</title>
+      <link>https://github.com/localtonet/elio</link>
+      <guid isPermaLink="false">7cd34547d5ed6912</guid>
+      <pubDate>Wed, 23 Dec 2026 18:23:59 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Localtonet 组织旗下仓库 elio 登上 Trendshift 趋势榜，值得关注，但原文正文缺失。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：抓取内容仅含 HTML 样式片段（如 class 名），未提取到项目描述或功能信息。</p>
+<p style='margin:4px 0'><strong>用途</strong>：建议直接访问 GitHub 链接查看 README 与源码，适合对该组织动态敏感的开发者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/localtonet/elio'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] nextlevelbuilder/ui-ux-pro-max-skill</title>
+      <link>https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</link>
+      <guid isPermaLink="false">27713bc1bb951754</guid>
+      <pubDate>Wed, 23 Dec 2026 18:23:59 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该项目登上 Trendshift 趋势榜，反映出 AI 辅助 UI/UX 设计类技能工具正受到社区关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：从仓库命名看，这是一个聚焦 UI/UX 专业设计的“技能”项目；原文正文仅为页面片段，具体功能未展开。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合使用 AI 编程助手、关注设计工作流的前端开发者与设计师跟进该项目详情。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/nextlevelbuilder/ui-ux-pro-max-skill'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Tracking HN sentiment on AI labs and their models</title>
+      <link>https://www.adriankrebs.ch/hn-lab-sentiment/</link>
+      <guid isPermaLink="false">1765cb99123afd60</guid>
+      <pubDate>Wed, 23 Dec 2026 17:46:50 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将 HN 社区对 AI 实验室及模型的评价沉淀为可追踪的情绪指标，提供社区口碑的量化视角。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：作者构建并上线了一个追踪 Hacker News 上关于 AI 实验室及其模型评论情绪的工具页面。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合关注 AI 行业舆论的研究者、从业者参考社区对各实验室与模型的真实态度变化。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://www.adriankrebs.ch/hn-lab-sentiment/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[Trendshift Daily] PycKamil/skyfall</title>
       <link>https://github.com/PycKamil/skyfall</link>
@@ -186,6 +222,15 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：针对藏书者缺乏统一线上归属地的需求，提供个人藏书管理的新选择。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：上线 Libraries.ink 网站，定位为“你拥有书籍的家”，用于集中收录自有图书。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合想在线整理、记录个人书架的藏书爱好者；直接访问 libraries.ink 使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://libraries.ink'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[OpenAI News] Animating worlds</title>
+      <link>https://openai.com/index/animating-worlds</link>
+      <guid isPermaLink="false">9a83fbafc3e75b79</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：OpenAI 展示 AI 动画创作路径，强调生成结果“完全可编辑”，预示 AI 内容正从“出片”走向可控、可精修的专业创作流程。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：发布深度预览，展示艺术家如何使用 AI 创建动画，并在创作过程中持续迭代精修、保持全程可编辑。</p>
+<p style='margin:4px 0'><strong>用途</strong>：动画师、艺术家与内容创作者可据此探索 AI 辅助动画工作流；关注生成式创作工具演进者值得留意。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：OpenAI News）· <a href='https://openai.com/index/animating-worlds'>查看原文 ↗</a></p><p style='margin:0'>A deeper preview of how artists can use AI to create and refine fully editable animations.</p></div>]]></description>
     </item>
     <item>
       <title>[TLDR AI] METR’s Anthropic report 📝, Mistral Discovery 🔬, Devin on iPhone 📱, agent oversight gaps 🔐</title>
@@ -875,51 +920,6 @@ Language models have well-known scaling laws, popularized as &quot;Chinchilla-op
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：AI 智能体正延伸至个人交易领域，该项目单日获 302 stars 登上 GitHub 趋势榜，关注度突出。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：HKUDS 开源的 Python 项目 Vibe-Trading，定位“个人交易智能体”（Personal Trading Agent）。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合对 AI 交易代理感兴趣的开发者与量化爱好者，可从 GitHub 仓库获取体验或二次开发。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/HKUDS/Vibe-Trading'>查看原文 ↗</a></p><p style='margin:0'>Python · 302 stars today — &quot;Vibe-Trading: Your Personal Trading Agent&quot;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Daily] debpalash/VoiceStudio (Python · 659 stars today)</title>
-      <link>https://github.com/debpalash/VoiceStudio</link>
-      <guid isPermaLink="false">a7353df760c7e6ac</guid>
-      <pubDate>Mon, 21 Dec 2026 12:16:13 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：开源且完全本地化的 ElevenLabs 替代方案，语音AI能力摆脱云端依赖，隐私可控，获659 stars关注。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：实现语音克隆、声音设计、视频配音、听写、转录与有声书制作，覆盖646种语言。</p>
-<p style='margin:4px 0'><strong>用途</strong>：需离线处理语音内容的创作者与开发者，可在本地部署用于配音、转录或制作有声书。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/debpalash/VoiceStudio'>查看原文 ↗</a></p><p style='margin:0'>Python · 659 stars today — VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription &amp; audiobook creation in 646 languages.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Daily] openhackai/OpenHack (TypeScript · 511 stars today)</title>
-      <link>https://github.com/openhackai/OpenHack</link>
-      <guid isPermaLink="false">ce1b4babc1261fd0</guid>
-      <pubDate>Mon, 21 Dec 2026 12:16:13 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：一款自称排名第一的开源渗透测试工具集，单日获 511 stars，进入 GitHub 趋势榜。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：用 TypeScript 构建，提供开源渗透测试工具集，用于组织和执行渗透测试流程。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合安全研究人员与红队参考或集成；代码与详情见 GitHub 仓库。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/openhackai/OpenHack'>查看原文 ↗</a></p><p style='margin:0'>TypeScript · 511 stars today — The #1 Open Source Pentest Harness</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] julianpatrick73/Anime-AI-Image-Video-Generator</title>
-      <link>https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator</link>
-      <guid isPermaLink="false">b1c32036eda5d7b6</guid>
-      <pubDate>Mon, 21 Dec 2026 12:16:11 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该项目登上 Trendshift 热榜，显示动漫风格的 AI 图像与视频生成仍是开源社区关注热点。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：在 GitHub 上开源了一个动漫 AI 图像/视频生成器仓库（julianpatrick73 发布）。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合想探索或复用动漫风格生成方案的开发者与内容创作者查阅试用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] arkanapatrick/AI-Waifu-Generator</title>
-      <link>https://github.com/arkanapatrick/AI-Waifu-Generator</link>
-      <guid isPermaLink="false">b6ce8534c81ea68f</guid>
-      <pubDate>Mon, 21 Dec 2026 12:16:11 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：仓库名显示这是一个 AI 二次元角色（Waifu）生成方向的开源项目，但原文正文加载失败，详情未知。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：原文仅含仓库名与链接，无描述、技术方案或功能说明，具体实现方式无法确认。</p>
-<p style='margin:4px 0'><strong>用途</strong>：对 AI 角色生成感兴趣的开发者，建议直接访问 GitHub 仓库查看 README 与代码了解细节。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/arkanapatrick/AI-Waifu-Generator'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] erlansandi76/AI-Futa-Manhwa-Generator</title>
-      <link>https://github.com/erlansandi76/AI-Futa-Manhwa-Generator</link>
-      <guid isPermaLink="false">3d2ed8b91ef2dc3a</guid>
-      <pubDate>Mon, 21 Dec 2026 09:15:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：来源正文被截断，无实质内容，该项目价值与细节无法评估，仅能从名称推断。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：从仓库名看是面向成人题材（Futanari）韩漫的 AI 生成工具，其余技术信息未知。</p>
-<p style='margin:4px 0'><strong>用途</strong>：信息不足，建议直接查阅 GitHub 原页核实功能、许可与平台合规性后再评估。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/erlansandi76/AI-Futa-Manhwa-Generator'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
     </item>
   </channel>
 </rss>

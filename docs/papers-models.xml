@@ -5,8 +5,17 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml</link>
     <description>Hugging Face Daily Papers + HF Blog + OpenAI / Anthropic / Qwen / DeepSeek / Google AI / xAI 官方动态</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 23 Dec 2026 15:25:34 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 18:25:16 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[OpenAI News] Animating worlds</title>
+      <link>https://openai.com/index/animating-worlds</link>
+      <guid isPermaLink="false">9a83fbafc3e75b79</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：OpenAI 展示 AI 动画创作路径，强调生成结果“完全可编辑”，预示 AI 内容正从“出片”走向可控、可精修的专业创作流程。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：发布深度预览，展示艺术家如何使用 AI 创建动画，并在创作过程中持续迭代精修、保持全程可编辑。</p>
+<p style='margin:4px 0'><strong>用途</strong>：动画师、艺术家与内容创作者可据此探索 AI 辅助动画工作流；关注生成式创作工具演进者值得留意。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：OpenAI News）· <a href='https://openai.com/index/animating-worlds'>查看原文 ↗</a></p><p style='margin:0'>A deeper preview of how artists can use AI to create and refine fully editable animations.</p></div>]]></description>
+    </item>
     <item>
       <title>[xAI] SpaceXSI is a Leader in The Forrester Wave™ for Agentic Development Platforms, Q4 2026. We receive...</title>
       <link>https://x.com/SpaceXSI/status/2135486869874081979</link>
@@ -562,6 +571,16 @@ Memory-based search agents compress interaction histories into compact memories,
 Concept models first write a compact latent that fixes what an answer will say, then decode it into text. They are judged by that text, which hides whether a failure lies in the latent or in the generator that predicts it. We measure the two apart. Decoding the encoded reference answer, we ask how many entropy-coded bits a latent needs to reach a given task score, and whether changing one symbol changes only the text it describes. We also propose Discrete Step Codes (DiSC): one discrete gist code per answer and a small trace code per step, learned by reconstruction through a decoder that writes all steps in parallel. What a code is attached to matters. On grade-school derivations, the same model at the same size recovers 47.9% of the answers when its codes follow the steps and 17.2% when t</p></div>]]></description>
     </item>
     <item>
+      <title>[HF Daily Papers] Atlas: Persistent Spatial Memory for Map-Grounded World Generation (↑1)</title>
+      <link>https://huggingface.co/papers/2612.35528</link>
+      <guid isPermaLink="false">40da38ad9dd4d129</guid>
+      <pubDate>Sun, 20 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：破解视频世界模型重访已探索区域时生成不一致世界的持久记忆难题。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：Atlas 联合生成第一人称视角与抽象俯视地图，将记忆单元绑定地图位置，实现可扩展、可读写的隐式空间记忆。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于交互式生成环境的持续探索，最值得视频世界建模研究者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.35528'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.35528 · upvotes=1
+Recent developments in video world modeling allow for interactive exploration of generated environments. However, those models struggle to maintain a consistent memory of the world: when returning to a previously explored area, they generate a different world from the one observed before. Retrieving past frames only partially solves this issue as its cost grows with generation length rather than world size, and stored frames become stale as the world changes. We propose Atlas to learn an implicit, map-grounded world memory. Atlas jointly generates the first-person view and an abstract top-down map of the world, conditioned on an expandable memory that spans the explored world. Because the model generates its own map, memory cells can be tied to map locations, so the memory is read and upda</p></div>]]></description>
+    </item>
+    <item>
       <title>[HF Daily Papers] From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses (↑1)</title>
       <link>https://huggingface.co/papers/2612.33053</link>
       <guid isPermaLink="false">f7f1ed4a0f455fac</guid>
@@ -570,26 +589,6 @@ Concept models first write a compact latent that fixes what an answer will say, 
 <p style='margin:4px 0'><strong>做了什么</strong>：提出行为量规作为中间规范，分离“该做什么”与harness“如何实现”，涵盖期望行为、适用场景及边界约束。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合构建自进化智能体系统的研发者，用于自动化演进智能体harness框架。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.33053'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.33053 · upvotes=1
 Large language model (LLM) agents increasingly rely on external agent harnesses that manage context, tools, and execution strategies beyond the underlying model. Automated harness evolution offers a practical path toward recursive self-improvement (RSI) for self-evolving agents, continually enhancing agent capabilities without updating model parameters. Although existing approaches leverage execution evidence and structured feedback to iteratively modify agent systems, they typically lack an intermediate behavioral specification that separates what the agent should do from how the harness realizes it. Such a specification should capture desired behaviors, applicable contexts, and boundary constraints while remaining independent of specific harness implementations. We propose rubric-guided </p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Pixel Perceiver: Turning Latent Video Diffusion Transformers into Pixel-Space Generators (↑1)</title>
-      <link>https://huggingface.co/papers/2612.32684</link>
-      <guid isPermaLink="false">793dd179aa577bae</guid>
-      <pubDate>Sat, 19 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：突破潜在视频生成清晰度受自编码器重建上限的瓶颈，无需从零训练昂贵的像素空间模型。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：将预训练潜在视频扩散 Transformer 的自编码器与 patch 嵌入替换为 Pixel Perceiver，输出内容与运动 token，保留语义及时序知识。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合追求更清晰视频输出的团队，低成本复用现有潜在模型权重升级为像素空间生成器。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.32684'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.32684 · upvotes=1
-Video diffusion models generate in the latent space from a separately trained autoencoder. Therefore, their outputs can never be sharper than what autoencoder reconstructs. Although generating raw pixels removes this ceiling, pixel-space models learn semantics slowly and training pixel video from scratch is extremely expensive. We instead turn a pretrained latent video model into a pixel-space model, keeping its semantic and temporal knowledge while dropping the autoencoder. Our Pixel Perceiver replaces the autoencoder and patch embedding of any latent video diffusion transformer, compressing video patches across time into one order-invariant content token for persistent appearance and a few time-anchored motion tokens for temporal changes at each spatial position. It preserves the backbon</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] DNPMorph: Direct Noise-Path Optimization for Smooth and Consistent Diffusion Morphing (↑2)</title>
-      <link>https://huggingface.co/papers/2612.33102</link>
-      <guid isPermaLink="false">c1b6b235248ad5b5</guid>
-      <pubDate>Sat, 19 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将预训练扩散模型的视觉先验解锁用于图像变形任务，仅调噪声不改模型即可获得平滑一致的过渡。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：直接优化变形路径的噪声潜变量以最小化帧间平滑度目标，采用零阶优化把扩散采样当黑盒，免求导，路径由端点噪声球面插值初始化。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合需要图像渐变/变形效果的创意工作流，也值得关注黑盒优化扩散模型的研究者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.33102'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.33102 · upvotes=2
-Text-to-image diffusion models possess vast knowledge of our visual world, however unlocking this prior for the task of image morphing remains a significant challenge. Here, we introduce DNPMorph, a diffusion-based morphing method that utilizes a pretrained diffusion model and, unlike existing methods, directly optimizes the noise latents of a morph path so as to minimize smoothness objectives on the corresponding diffusion-generated frames. To make path-level optimization practical, we use a type of zero-order optimization strategy which does not require differentiating through the diffusion sampling process, essentially treating it as a black box. The path is initialized by spherical linear interpolation between the initial noises corresponding to the user-provided endpoint images, and i</p></div>]]></description>
     </item>
   </channel>
 </rss>
