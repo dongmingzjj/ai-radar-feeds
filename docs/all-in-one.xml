@@ -5,7 +5,7 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml</link>
     <description>精选 AI 一手信源与趋势仓库订阅源（Trendshift / GitHub Trending / HF Daily Papers / 模型与工程博客），每条保留原文并附 GLM-5.3-Flash 结构化中文导读。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 24 Dec 2026 18:28:14 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 21:28:08 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>[Trendshift Daily] future-agi/omega</title>
@@ -751,6 +751,16 @@ Can AI agents rebuild a website simply by interacting with it? We introduce Webs
 Post-training shapes LLM behavior, e.g., by aligning models with user preferences and scaling test-time compute through long reasoning trajectories. While post-training rarely teaches models new facts about the world, it might induce forgetting of factual knowledge acquired during pretraining. Previous studies of this phenomenon either rely on aggregate measures that mask individual facts or compare only two checkpoints. We propose a different way to approach this problem, investigating how the probability of recalling individual facts is altered across the entire post-training trajectory. Using repeated rollouts across intermediate checkpoints, we show that individual facts&#x27; recall probabilities fluctuate substantially during post-training, repeatedly increasing and decreasing even when a</p></div>]]></description>
     </item>
     <item>
+      <title>[HF Daily Papers] Polyphase Looped Language Models (↑5)</title>
+      <link>https://huggingface.co/papers/2612.39608</link>
+      <guid isPermaLink="false">94ca3cafa208d2b8</guid>
+      <pubDate>Tue, 22 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将循环语言模型从潜状态的点估计升级为分布估计，更贴近人类对观测持多解释的推理方式。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出多相循环语言模型，估计潜状态的分布而非单一收敛点，避免逐样本完整循环的高成本。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合研究推理增强与循环架构的语言模型研究者，关注潜变量建模方法。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.39608'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.39608 · upvotes=5
+A language model can be viewed as a latent-variable model that infers a latent state from the context and decodes the next token from it. Looped language models use looping as an inductive bias for this inference. They apply one block of layers to the latent state repeatedly, so that the state converges before the next token is decoded, in the hope of better reasoning. No matter how many rounds the loop runs, the state it converges to is a point estimate of the latent state. People, in contrast, are thought to hold a distribution over explanations of what they observe rather than a single explanation, and to judge from a few samples of it. Inspired by this, we estimate the distribution of the latent state. Sampling the latent state directly is costly, since each sample needs a run of the l</p></div>]]></description>
+    </item>
+    <item>
       <title>[HN Show] Show HN: Lone Lisp, a Freestanding Lisp for Linux</title>
       <link>https://github.com/lone-lang/lone</link>
       <guid isPermaLink="false">a6f00c3648c05cd4</guid>
@@ -902,15 +912,6 @@ Post-training shapes LLM behavior, e.g., by aligning models with user preference
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：NVIDIA开源计算机操作代理NOCA，单日获3282星，切中隔离环境自动化操作需求。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：提供计算机使用代理与CLI工具，可在隔离目标机上执行桌面、浏览器和终端工作流。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合需自动化桌面/浏览器/终端任务的开发者及agent研究者，关注安全隔离运行场景。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/NVIDIA/NOCA'>查看原文 ↗</a></p><p style='margin:0'>Python · 3,282 stars today — NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] sickn33/agentic-awesome-skills</title>
-      <link>https://github.com/sickn33/agentic-awesome-skills</link>
-      <guid isPermaLink="false">1c5b58f1859bd88e</guid>
-      <pubDate>Tue, 22 Dec 2026 12:20:39 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：仓库名含&quot;awesome&quot;，推测为 AI Agent 技能资源的精选清单，值得关注其聚合价值。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：从命名看，该项目收集整理面向智能体的技能模块；原文未提供更多细节。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合开发 AI Agent 的开发者作为查找可复用技能与资源的入口。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/sickn33/agentic-awesome-skills'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
     </item>
   </channel>
 </rss>

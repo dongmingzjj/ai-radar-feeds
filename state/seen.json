@@ -1418,6 +1418,17 @@
     "published": 1797966000.0,
     "ai_summary": "- **意义**：揭示后训练是否真导致遗忘预训练事实，突破以往聚合指标掩盖个体事实、仅对比两个检查点的局限。\n- **做了什么**：在完整后训练轨迹的各中间检查点上，通过重复 rollout 追踪单个事实召回概率的动态变化。\n- **用途**：适用于评估 SFT/RLHF 后训练的知识遗忘情况，做模型对齐与后训练质量监控的团队值得关注。"
   },
+  "94ca3cafa208d2b8": {
+    "guid": "94ca3cafa208d2b8",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Polyphase Looped Language Models (↑5)",
+    "link": "https://huggingface.co/papers/2612.39608",
+    "original_text": "arXiv:2612.39608 · upvotes=5\nA language model can be viewed as a latent-variable model that infers a latent state from the context and decodes the next token from it. Looped language models use looping as an inductive bias for this inference. They apply one block of layers to the latent state repeatedly, so that the state converges before the next token is decoded, in the hope of better reasoning. No matter how many rounds the loop runs, the state it converges to is a point estimate of the latent state. People, in contrast, are thought to hold a distribution over explanations of what they observe rather than a single explanation, and to judge from a few samples of it. Inspired by this, we estimate the distribution of the latent state. Sampling the latent state directly is costly, since each sample needs a run of the l",
+    "published": 1797966000.0,
+    "ai_summary": "- **意义**：将循环语言模型从潜状态的点估计升级为分布估计，更贴近人类对观测持多解释的推理方式。\n- **做了什么**：提出多相循环语言模型，估计潜状态的分布而非单一收敛点，避免逐样本完整循环的高成本。\n- **用途**：适合研究推理增强与循环架构的语言模型研究者，关注潜变量建模方法。"
+  },
   "2d807b063b54739e": {
     "guid": "2d807b063b54739e",
     "source_id": "openai-news",

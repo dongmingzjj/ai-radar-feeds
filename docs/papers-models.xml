@@ -5,7 +5,7 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml</link>
     <description>Hugging Face Daily Papers + HF Blog + OpenAI / Anthropic / Qwen / DeepSeek / Google AI / xAI 官方动态</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 24 Dec 2026 18:28:14 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 21:28:08 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>[OpenAI News] Animating worlds</title>
@@ -92,6 +92,16 @@ Can AI agents rebuild a website simply by interacting with it? We introduce Webs
 <p style='margin:4px 0'><strong>做了什么</strong>：在完整后训练轨迹的各中间检查点上，通过重复 rollout 追踪单个事实召回概率的动态变化。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适用于评估 SFT/RLHF 后训练的知识遗忘情况，做模型对齐与后训练质量监控的团队值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.38888'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.38888 · upvotes=10
 Post-training shapes LLM behavior, e.g., by aligning models with user preferences and scaling test-time compute through long reasoning trajectories. While post-training rarely teaches models new facts about the world, it might induce forgetting of factual knowledge acquired during pretraining. Previous studies of this phenomenon either rely on aggregate measures that mask individual facts or compare only two checkpoints. We propose a different way to approach this problem, investigating how the probability of recalling individual facts is altered across the entire post-training trajectory. Using repeated rollouts across intermediate checkpoints, we show that individual facts&#x27; recall probabilities fluctuate substantially during post-training, repeatedly increasing and decreasing even when a</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Polyphase Looped Language Models (↑5)</title>
+      <link>https://huggingface.co/papers/2612.39608</link>
+      <guid isPermaLink="false">94ca3cafa208d2b8</guid>
+      <pubDate>Tue, 22 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将循环语言模型从潜状态的点估计升级为分布估计，更贴近人类对观测持多解释的推理方式。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出多相循环语言模型，估计潜状态的分布而非单一收敛点，避免逐样本完整循环的高成本。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合研究推理增强与循环架构的语言模型研究者，关注潜变量建模方法。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.39608'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.39608 · upvotes=5
+A language model can be viewed as a latent-variable model that infers a latent state from the context and decodes the next token from it. Looped language models use looping as an inductive bias for this inference. They apply one block of layers to the latent state repeatedly, so that the state converges before the next token is decoded, in the hope of better reasoning. No matter how many rounds the loop runs, the state it converges to is a point estimate of the latent state. People, in contrast, are thought to hold a distribution over explanations of what they observe rather than a single explanation, and to judge from a few samples of it. Inspired by this, we estimate the distribution of the latent state. Sampling the latent state directly is costly, since each sample needs a run of the l</p></div>]]></description>
     </item>
     <item>
       <title>[OpenAI News] An update on OpenAI’s approach to safety cases</title>
@@ -578,16 +588,6 @@ Video representations learned by vision foundation models encode scene semantics
 <p style='margin:4px 0'><strong>做了什么</strong>：融合逐对象视觉参考、引擎深度、ID掩码与场景提示合成RGB帧，用对象路由注意力及参考一致性训练实现角色、道具、建筑联合渲染。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合游戏引擎与神经渲染研究者；配套UE基准RenderWeave Worlds，可用于场景级参考驱动渲染实验。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.35623'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.35623 · upvotes=0
 Game objects conventionally get their appearance from textures and materials that must be authored separately for every object. We investigate a step toward texture-free games with RenderWeave, a neural renderer that combines per-object visual references with engine depth, object-ID masks, and a scene prompt to synthesize RGB frames. Our object-routed attention and canvas guidance associate each object with its reference, while reference consistency training encourages correct-reference use and discourages changes outside conditioned objects. RenderWeave jointly renders referenced characters, props, and architectural surfaces, supporting dense scene-wide conditioning. We also introduce RenderWeave Worlds, an Unreal Engine benchmark pairing references with directly exported depth and object</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction (↑35)</title>
-      <link>https://huggingface.co/papers/2612.35593</link>
-      <guid isPermaLink="false">22ffcefe9264fffd</guid>
-      <pubDate>Sun, 20 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：填补开源计算机使用代理实时性空白——现有CUA多为回合制且依赖重型推理，语音全双工模型又难以胜任桌面任务。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出免训练全双工代理MiniSkydive，解耦连续音视频感知与动作执行（支持边说边做、即时响应打断），并统一快执行（系统1）与慢推理（系统2）共享上下文。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用于实时人机桌面协作场景，值得关注实时计算机使用代理与全双工多模态方向的研究者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.35593'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.35593 · upvotes=35
-Computer-use agents (CUAs) are moving toward real-time human-AI desktop collaboration. However, existing open-source CUAs remain turn-based and rely on heavyweight reasoning, failing to meet real-time requirements, whereas emerging full-duplex multimodal models (e.g., MiniCPM-o 4.5) are designed primarily for spoken dialogue and fall short on desktop tasks. This paper presents MiniSkydive, a training-free full-duplex agent for real-time computer use and interaction. MiniSkydive is based on three core designs. First, we decouple continuous audio-visual perception from action execution, allowing the agent to act proactively as the user speaks and respond immediately to interruptions. Second, we unify fast execution (System 1) and slow reasoning (System 2) over a shared context, combining low</p></div>]]></description>
     </item>
   </channel>
 </rss>
