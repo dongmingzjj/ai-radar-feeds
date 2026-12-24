@@ -1,4 +1,15 @@
 {
+  "446ef23c35b5347c": {
+    "guid": "446ef23c35b5347c",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "future-agi/omega",
+    "link": "https://github.com/future-agi/omega",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798126018.548589,
+    "ai_summary": "- **意义**：future-agi/omega 登上 Trendshift Daily 趋势榜，表明该 AI 组织的新仓库近期热度上升，但原文未给出具体介绍。\n- **做了什么**：原文仅含网页样式片段，无项目描述、技术方案或改动点信息，无法确认其具体功能。\n- **用途**：可访问 GitHub 链接查看 README 获取详情，适合关注 AI 开源趋势的开发者与研究者。"
+  },
   "8c3737de94c50cc7": {
     "guid": "8c3737de94c50cc7",
     "source_id": "gh-trending-weekly",
@@ -1395,6 +1406,17 @@
     "original_text": "arXiv:2612.39766 · upvotes=30\nCan AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior. The agent can revisit the reference website throughout development but has no access to its source code. We evaluate reconstructions using 46,916 hidden tests covering page responses, visual fidelity, multi-step interactions, and state persistence across restarts. Across eight frontier models, overall test pass rates range from 7.3% to 26.1%. The best-performing model, Claude Opus 5.5, passes 71.2% of tests for individual page responses but only 21.8% of tests for interactive work",
     "published": 1797966000.0,
     "ai_summary": "- **意义**：首个要求智能体无源码、纯靠浏览器探索复刻网站的全栈评测基准，直接暴露 AI 交互实现能力短板。\n- **做了什么**：构建 70 个专家级全栈网站，智能体限 16 小时探索参考站并离线复刻，以 46,916 项隐藏测试评估表现。\n- **用途**：适合追踪编程智能体建站水平；8 个前沿模型通过率仅 7.3%–26.1%，最佳 Claude Opus 5.5 交互测试仅过 21.8%。"
+  },
+  "97432dbcbc7e9b1c": {
+    "guid": "97432dbcbc7e9b1c",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training (↑10)",
+    "link": "https://huggingface.co/papers/2612.38888",
+    "original_text": "arXiv:2612.38888 · upvotes=10\nPost-training shapes LLM behavior, e.g., by aligning models with user preferences and scaling test-time compute through long reasoning trajectories. While post-training rarely teaches models new facts about the world, it might induce forgetting of factual knowledge acquired during pretraining. Previous studies of this phenomenon either rely on aggregate measures that mask individual facts or compare only two checkpoints. We propose a different way to approach this problem, investigating how the probability of recalling individual facts is altered across the entire post-training trajectory. Using repeated rollouts across intermediate checkpoints, we show that individual facts' recall probabilities fluctuate substantially during post-training, repeatedly increasing and decreasing even when a",
+    "published": 1797966000.0,
+    "ai_summary": "- **意义**：揭示后训练是否真导致遗忘预训练事实，突破以往聚合指标掩盖个体事实、仅对比两个检查点的局限。\n- **做了什么**：在完整后训练轨迹的各中间检查点上，通过重复 rollout 追踪单个事实召回概率的动态变化。\n- **用途**：适用于评估 SFT/RLHF 后训练的知识遗忘情况，做模型对齐与后训练质量监控的团队值得关注。"
   },
   "2d807b063b54739e": {
     "guid": "2d807b063b54739e",
@@ -2892,6 +2914,17 @@
     "published": 1797447600.0,
     "ai_summary": "- **意义**：解决零样本目标导航中“路过目标区域却错过目标、无法回溯”的痛点，让探索不再只朝未探索区域推进。\n- **做了什么**：提出SAFARI，将支持共享功能的邻近物体增量聚合为功能区域，形成紧凑局部功能上下文，并引入VLM引导的目标自适应搜索。\n- **用途**：面向在未知环境中寻找目标物体的机器人导航，值得具身智能与零样本导航研究者关注。"
   },
+  "1618d253682d5bc9": {
+    "guid": "1618d253682d5bc9",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "What does utm_source=chatgpt.com on a visit prove? Measurements on one site, December 2026 (↑1)",
+    "link": "https://huggingface.co/papers/2612.28568",
+    "original_text": "arXiv:2612.28568 · upvotes=1\nPublic sources read the address tag utm_source=chatgpt.com on a visit as a sign that ChatGPT used the page as a source, or as proof that the link came from a ChatGPT answer. We tested whether ChatGPT added the tag to the links it displayed in conditions fixed in advance, using clicks we made ourselves on one small, new website in December 2026, with each plan written to a timestamped repository before its first ask. On ChatGPT's web app (signed in, free plan), every click on the link in an answer that had opened our page arrived with the tag and no referrer (20 of 20; exact 95% interval 83% to 100%). The tag is part of the link's address: a link copied out of the answer kept it (10 of 10), as did the link on a shared-chat page in the owner's browser (3 of 3). When we pasted a full address ",
+    "published": 1797447600.0,
+    "ai_summary": "- **意义**：挑战“utm_source=chatgpt.com 即证明访问来自 ChatGPT”的通行解读，揭示该证据并不可靠。\n- **做了什么**：预注册方案下在自建网站实测：20/20 点击带标签且无 referrer，复制或分享链接仍保留该标签（10/10、3/3）。\n- **用途**：提醒流量分析与媒体核查者——标签内嵌于 URL、随复制传播，不能单独证明来源为 ChatGPT。"
+  },
   "66dc4473881010b4": {
     "guid": "66dc4473881010b4",
     "source_id": "hf-daily-papers",
@@ -3332,6 +3365,28 @@
     "published": 1753599600.0,
     "ai_summary": "- **意义**：强化学习是提升大模型推理能力与规模化的关键路径，但 GRPO 等现有算法长训练易崩溃，稳定性成为 RL 扩展的核心瓶颈。\n- **做了什么**：Qwen 团队提出组序列策略优化算法 GSPO，解决 GRPO 等算法在长训练中的不稳定及不可逆模型坍塌问题。\n- **用途**：适用于对 LLM 进行大规模 RL 训练的场景，可支撑算力增加下的持续性能提升，值得 RL 训练实践者关注。"
   },
+  "69bd5fc614da8f55": {
+    "guid": "69bd5fc614da8f55",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: I made a vintage camera simulator because holding them was the point",
+    "link": "https://news.ycombinator.com/item?id=51038470",
+    "original_text": "Comments",
+    "published": 1798124470.0,
+    "ai_summary": "- **意义**：将复古相机的“把玩”体验数字化，强调实体触感与仪式感而非拍摄结果，切入点少见。\n- **做了什么**：开发者制作了一个复古相机模拟器，动机源于“握持老相机本身就是乐趣”，复现把持体验。\n- **用途**：适合复古摄影爱好者或接触不到实体老相机的人，在网页上体验怀旧相机的操作感受。"
+  },
+  "6c2961b7a992ba83": {
+    "guid": "6c2961b7a992ba83",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: BUSE – Block Devices in Userspace",
+    "link": "https://github.com/guilt/buse",
+    "original_text": "Comments",
+    "published": 1798117965.0,
+    "ai_summary": "- **意义**：将块设备实现从内核态移到用户态，降低开发与调试门槛。\n- **做了什么**：提供 BUSE 库，让开发者以用户态程序方式实现块设备。\n- **用途**：适合开发自定存储后端、实验性文件系统或调试存储逻辑的人。"
+  },
   "402e62b769d90e0d": {
     "guid": "402e62b769d90e0d",
     "source_id": "hn-show",
@@ -3375,6 +3430,17 @@
     "original_text": "Comments",
     "published": 1798078242.0,
     "ai_summary": "- **意义**：将个人出生时刻与真实天文状态关联，把星空记录变成可查询的个人化天文数据。\n- **做了什么**：开发者上线 First Sky 网站，根据用户出生地点和时间，展示当时当地头顶的真实天空。\n- **用途**：输入出生时间与地点即可查看出生那一刻的星空，适合对天文或个人纪念感兴趣的用户。"
+  },
+  "5aeda7e45dcaaf7b": {
+    "guid": "5aeda7e45dcaaf7b",
+    "source_id": "tldr-ai",
+    "source_name": "TLDR AI",
+    "channel": "ai-engineering",
+    "title": "OpenAI sound gen 📢, Animating Worlds 🎬, taming reward seeking 🔐",
+    "link": "https://tldr.tech/ai/2026-12-24",
+    "original_text": "OpenAI sound gen 📢, Animating Worlds 🎬, taming reward seeking 🔐",
+    "published": 1798070400.0,
+    "ai_summary": "- **意义**：本期聚焦 OpenAI 声音生成、世界动画与奖励寻求行为治理，横跨生成模型与 AI 安全两条前沿线。\n- **做了什么**：OpenAI 推出声音生成相关能力；展示世界动画生成方向；探讨如何驯服模型的奖励寻求行为。\n- **用途**：适合关注多模态生成落地与模型对齐安全的研究者、开发者及产品团队快速浏览。"
   },
   "3feabf4620471088": {
     "guid": "3feabf4620471088",

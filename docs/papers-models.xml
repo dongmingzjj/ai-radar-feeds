@@ -5,7 +5,7 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml</link>
     <description>Hugging Face Daily Papers + HF Blog + OpenAI / Anthropic / Qwen / DeepSeek / Google AI / xAI 官方动态</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 24 Dec 2026 12:29:50 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 15:28:00 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>[OpenAI News] Animating worlds</title>
@@ -82,6 +82,16 @@ Coding agents based on large language models (LLMs) can work for hours, but a se
 <p style='margin:4px 0'><strong>做了什么</strong>：构建 70 个专家级全栈网站，智能体限 16 小时探索参考站并离线复刻，以 46,916 项隐藏测试评估表现。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合追踪编程智能体建站水平；8 个前沿模型通过率仅 7.3%–26.1%，最佳 Claude Opus 5.5 交互测试仅过 21.8%。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.39766'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.39766 · upvotes=30
 Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior. The agent can revisit the reference website throughout development but has no access to its source code. We evaluate reconstructions using 46,916 hidden tests covering page responses, visual fidelity, multi-step interactions, and state persistence across restarts. Across eight frontier models, overall test pass rates range from 7.3% to 26.1%. The best-performing model, Claude Opus 5.5, passes 71.2% of tests for individual page responses but only 21.8% of tests for interactive work</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training (↑10)</title>
+      <link>https://huggingface.co/papers/2612.38888</link>
+      <guid isPermaLink="false">97432dbcbc7e9b1c</guid>
+      <pubDate>Tue, 22 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：揭示后训练是否真导致遗忘预训练事实，突破以往聚合指标掩盖个体事实、仅对比两个检查点的局限。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：在完整后训练轨迹的各中间检查点上，通过重复 rollout 追踪单个事实召回概率的动态变化。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于评估 SFT/RLHF 后训练的知识遗忘情况，做模型对齐与后训练质量监控的团队值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.38888'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.38888 · upvotes=10
+Post-training shapes LLM behavior, e.g., by aligning models with user preferences and scaling test-time compute through long reasoning trajectories. While post-training rarely teaches models new facts about the world, it might induce forgetting of factual knowledge acquired during pretraining. Previous studies of this phenomenon either rely on aggregate measures that mask individual facts or compare only two checkpoints. We propose a different way to approach this problem, investigating how the probability of recalling individual facts is altered across the entire post-training trajectory. Using repeated rollouts across intermediate checkpoints, we show that individual facts&#x27; recall probabilities fluctuate substantially during post-training, repeatedly increasing and decreasing even when a</p></div>]]></description>
     </item>
     <item>
       <title>[OpenAI News] An update on OpenAI’s approach to safety cases</title>
@@ -578,16 +588,6 @@ Computer-use agents (CUAs) are moving toward real-time human-AI desktop collabor
 <p style='margin:4px 0'><strong>做了什么</strong>：沙箱内前沿模型经代码免梯度改写权重，攻击Qwen3-4B-SafeRL使HarmBench+41.9pp（静态基线≤+2.1pp），并剥离4个正交拒答子空间。</p>
 <p style='margin:4px 0'><strong>用途</strong>：供AI安全研究者评估权重级攻击面、加固对齐；适合关注越狱、自改风险与沙箱防护评测的团队。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.35476'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.35476 · upvotes=5
 Reinforcement learning can harden LLM safety against static, one-shot weight attacks, yet this barrier collapses when frontier models act as interactive Weight-Space Programmers (WSP), inspecting activations and rewriting neural weights via code without gradient descent. Inside an isolated sandbox with fixed query budgets, validation utility gates, and sealed held-out evaluation, external frontier editors dismantle RL-hardened safety on Qwen3-4B-SafeRL (+41.9 pm 5.9 pp HarmBench across three seeds) where static localization baselines stall (le +2.1 pp), sequentially peeling four nearly orthogonal refusal subspaces. Moreover, sufficiently capable models can remove their own safeguards without an external attacker: while tested 4B models attempt self-edits without refusing yet stage zero val</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots (↑11)</title>
-      <link>https://huggingface.co/papers/2612.35514</link>
-      <guid isPermaLink="false">063243dfb3185fb0</guid>
-      <pubDate>Sun, 20 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：展示仅凭语言规范、无运动先验，让人形机器人通过代码自进化实现全身运动，探索智能体式机器人学习新范式。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：SIMON以代码为载体编写50Hz全身运动程序，经物理验证器HERO-S执行、诊断失败并蒸馏技能，全程无需更新权重。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用于人形机器人全身动作生成与技能积累，值得具身智能与机器人学习研究者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.35514'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.35514 · upvotes=11
-We study agentic humanoid robot learning through self-improving motion synthesis, leveraging coding agents&#x27; reasoning, tool use, and continual learning. Our approach rests on three insights: (1) high-DoF whole-body motion can be produced by editable code, (2) comparing kinematic references with physical execution reveals kinematic-dynamic mismatches, and (3) language-only recursive self-improvement distills verified reflections, tools, and skills into transferable context without weight updates. We present SIMON, built on code as self-improving motion synthesis: it writes 50 Hz whole-body motion programs, executes them via a physical verifier (our odometry-aware global tracker HERO-S), diagnoses failures, and distills skills. From scratch, with language specifications and no motion priors </p></div>]]></description>
     </item>
   </channel>
 </rss>

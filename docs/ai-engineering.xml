@@ -5,8 +5,26 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml</link>
     <description>Simon Willison / Lil'Log / Anthropic Eng / DeepMind / Google Research / BAIR / TLDR AI / Ollama / HN / r/LocalLLaMA</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 24 Dec 2026 12:29:50 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 15:28:00 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[HN Show] Show HN: I made a vintage camera simulator because holding them was the point</title>
+      <link>https://news.ycombinator.com/item?id=51038470</link>
+      <guid isPermaLink="false">69bd5fc614da8f55</guid>
+      <pubDate>Thu, 24 Dec 2026 15:01:10 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将复古相机的“把玩”体验数字化，强调实体触感与仪式感而非拍摄结果，切入点少见。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：开发者制作了一个复古相机模拟器，动机源于“握持老相机本身就是乐趣”，复现把持体验。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合复古摄影爱好者或接触不到实体老相机的人，在网页上体验怀旧相机的操作感受。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://news.ycombinator.com/item?id=51038470'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: BUSE – Block Devices in Userspace</title>
+      <link>https://github.com/guilt/buse</link>
+      <guid isPermaLink="false">6c2961b7a992ba83</guid>
+      <pubDate>Thu, 24 Dec 2026 13:12:45 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将块设备实现从内核态移到用户态，降低开发与调试门槛。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提供 BUSE 库，让开发者以用户态程序方式实现块设备。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合开发自定存储后端、实验性文件系统或调试存储逻辑的人。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/guilt/buse'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[HN Show] Show HN: Shredproof – how many words a no-AI solver recovers per shredder level</title>
       <link>https://thewingthewong.github.io/shredproof/web/</link>
@@ -42,6 +60,15 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将个人出生时刻与真实天文状态关联，把星空记录变成可查询的个人化天文数据。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：开发者上线 First Sky 网站，根据用户出生地点和时间，展示当时当地头顶的真实天空。</p>
 <p style='margin:4px 0'><strong>用途</strong>：输入出生时间与地点即可查看出生那一刻的星空，适合对天文或个人纪念感兴趣的用户。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://firstsky.siddheshnaik.dev/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[TLDR AI] OpenAI sound gen 📢, Animating Worlds 🎬, taming reward seeking 🔐</title>
+      <link>https://tldr.tech/ai/2026-12-24</link>
+      <guid isPermaLink="false">5aeda7e45dcaaf7b</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：本期聚焦 OpenAI 声音生成、世界动画与奖励寻求行为治理，横跨生成模型与 AI 安全两条前沿线。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：OpenAI 推出声音生成相关能力；展示世界动画生成方向；探讨如何驯服模型的奖励寻求行为。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合关注多模态生成落地与模型对齐安全的研究者、开发者及产品团队快速浏览。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：TLDR AI）· <a href='https://tldr.tech/ai/2026-12-24'>查看原文 ↗</a></p><p style='margin:0'>OpenAI sound gen 📢, Animating Worlds 🎬, taming reward seeking 🔐</p></div>]]></description>
     </item>
     <item>
       <title>[Simon Willison] Datasette Edit (Datasette Advent Day 23)</title>
@@ -519,33 +546,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为解析 HN 评论历史提供轻量方案，无需复杂环境即可查看站内讨论存档。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：作者基于纯 HTML 构建工具 Hindsight，可解码 Hacker News 的评论历史。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合想回顾、检索 HN 评论记录的用户，打开网页即可使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://abixb.github.io/hindsight/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[TLDR AI] Gemini Helium ⚡, Muse Glimmer 1.5 💻, GPT-Live-1.2 🎥</title>
-      <link>https://tldr.tech/ai/2026-12-21</link>
-      <guid isPermaLink="false">a953ad287f09f633</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Gemini Helium、Muse Glimmer 1.5、GPT-Live-1.2 三款AI产品同日更新，反映多条产品线并行推进。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：TLDR AI 2026-12-21 期刊汇总了这三项发布，正文仅列名称，未提供具体参数与功能细节。</p>
-<p style='margin:4px 0'><strong>用途</strong>：关注 Gemini、Muse、GPT 系列动态的用户可点原文链接查看各版本的详细更新内容。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：TLDR AI）· <a href='https://tldr.tech/ai/2026-12-21'>查看原文 ↗</a></p><p style='margin:0'>Gemini Helium ⚡, Muse Glimmer 1.5 💻, GPT-Live-1.2 🎥</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: 108-Lecture ML Book with 53k MathML and 165 Figures in 1 Offline HTML</title>
-      <link>https://kestreldevtools.site/ml108.html</link>
-      <guid isPermaLink="false">257febe4e180204c</guid>
-      <pubDate>Sun, 20 Dec 2026 23:54:31 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：把完整的机器学习教材打包成单个离线 HTML，兼顾数学排版与便携分发，值得关注。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：构建 108 讲的机器学习书，内嵌 5.3 万条 MathML 公式与 165 幅插图。</p>
-<p style='margin:4px 0'><strong>用途</strong>：想离线系统学 ML 的读者，浏览器打开单文件即可阅读，无需联网或额外安装。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://kestreldevtools.site/ml108.html'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Simon Willison] The Web Component (Datasette Advent Day 20)</title>
-      <link>https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/</link>
-      <guid isPermaLink="false">dea9c4561c9abcbf</guid>
-      <pubDate>Sun, 20 Dec 2026 22:50:17 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将纯浏览器端运行的 Datasette Lite 封装为标准 Web Component，大幅降低自托管门槛。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：发布 datasette-lite npm 包，支持 npm 安装或从 CDN/UNPKG 直接加载，并推出配套配置工具生成可复制的嵌入 HTML。</p>
-<p style='margin:4px 0'><strong>用途</strong>：开发者可将组件嵌入任意网页展示自己的数据（基于 Pyodide/WebAssembly），适合前端数据可视化场景。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/'>查看原文 ↗</a></p><p style='margin:0'>The &lt;datasette-lite&gt; Web Component (Datasette Advent Day 20) Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works. Until recently, self-hosting Datasette Lite on your own site has been an undocumented and convoluted process. I&#x27;ve just released a datasette-lite npm package which turns Datasette Lite into a reusable Web Component - something you can install with npm or load directly from a CDN. The new Datasette Lite Web Component configuration tool provides a UI for configuring Datasette Lite plus copy-paste HTML you can drop into any application to load it from UNPKG and display your own data. Tags: youtube , datasette , web-components , datasette-lite</p></div>]]></description>
     </item>
   </channel>
 </rss>

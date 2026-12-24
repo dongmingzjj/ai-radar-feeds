@@ -5,8 +5,17 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml</link>
     <description>Trendshift 实时趋势/Signal + GitHub Trending + 近 30 天新热 AI 仓库 + HelloGitHub</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 24 Dec 2026 12:29:50 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 15:28:00 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Trendshift Daily] future-agi/omega</title>
+      <link>https://github.com/future-agi/omega</link>
+      <guid isPermaLink="false">446ef23c35b5347c</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：future-agi/omega 登上 Trendshift Daily 趋势榜，表明该 AI 组织的新仓库近期热度上升，但原文未给出具体介绍。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文仅含网页样式片段，无项目描述、技术方案或改动点信息，无法确认其具体功能。</p>
+<p style='margin:4px 0'><strong>用途</strong>：可访问 GitHub 链接查看 README 获取详情，适合关注 AI 开源趋势的开发者与研究者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/future-agi/omega'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
     <item>
       <title>[GH Trending Weekly] kalil0321/reverse-api-engineer (Python · 2,748 stars this week)</title>
       <link>https://github.com/kalil0321/reverse-api-engineer</link>
@@ -537,15 +546,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：ruvnet 的开源项目 RuView 登上 Trendshift Daily 趋势榜，值得开发者关注跟进。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：原文仅含页面样式代码，内容缺失，未能提取项目的具体功能与技术方案。</p>
 <p style='margin:4px 0'><strong>用途</strong>：建议直接访问 GitHub 仓库链接查看 README 了解详情，适合开源爱好者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/ruvnet/RuView'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] debpalash/VoiceStudio</title>
-      <link>https://github.com/debpalash/VoiceStudio</link>
-      <guid isPermaLink="false">214a50a1122a87ff</guid>
-      <pubDate>Mon, 21 Dec 2026 21:17:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该项目登上 Trendshift 趋势榜，显示近期 GitHub 社区关注度上升；从名称看与语音/音频方向相关。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：原文仅捕获到 HTML 片段，未能获取该项目的具体功能描述与技术方案细节。</p>
-<p style='margin:4px 0'><strong>用途</strong>：对语音开发或趋势开源项目感兴趣者可访问仓库链接，以 README 和源码为准了解详情。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/debpalash/VoiceStudio'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
     </item>
   </channel>
 </rss>

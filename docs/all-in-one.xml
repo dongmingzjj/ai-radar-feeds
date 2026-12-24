@@ -5,8 +5,35 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml</link>
     <description>精选 AI 一手信源与趋势仓库订阅源（Trendshift / GitHub Trending / HF Daily Papers / 模型与工程博客），每条保留原文并附 GLM-5.3-Flash 结构化中文导读。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 24 Dec 2026 12:29:50 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 15:28:00 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Trendshift Daily] future-agi/omega</title>
+      <link>https://github.com/future-agi/omega</link>
+      <guid isPermaLink="false">446ef23c35b5347c</guid>
+      <pubDate>Thu, 24 Dec 2026 15:26:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：future-agi/omega 登上 Trendshift Daily 趋势榜，表明该 AI 组织的新仓库近期热度上升，但原文未给出具体介绍。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文仅含网页样式片段，无项目描述、技术方案或改动点信息，无法确认其具体功能。</p>
+<p style='margin:4px 0'><strong>用途</strong>：可访问 GitHub 链接查看 README 获取详情，适合关注 AI 开源趋势的开发者与研究者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/future-agi/omega'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: I made a vintage camera simulator because holding them was the point</title>
+      <link>https://news.ycombinator.com/item?id=51038470</link>
+      <guid isPermaLink="false">69bd5fc614da8f55</guid>
+      <pubDate>Thu, 24 Dec 2026 15:01:10 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将复古相机的“把玩”体验数字化，强调实体触感与仪式感而非拍摄结果，切入点少见。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：开发者制作了一个复古相机模拟器，动机源于“握持老相机本身就是乐趣”，复现把持体验。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合复古摄影爱好者或接触不到实体老相机的人，在网页上体验怀旧相机的操作感受。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://news.ycombinator.com/item?id=51038470'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: BUSE – Block Devices in Userspace</title>
+      <link>https://github.com/guilt/buse</link>
+      <guid isPermaLink="false">6c2961b7a992ba83</guid>
+      <pubDate>Thu, 24 Dec 2026 13:12:45 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将块设备实现从内核态移到用户态，降低开发与调试门槛。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提供 BUSE 库，让开发者以用户态程序方式实现块设备。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合开发自定存储后端、实验性文件系统或调试存储逻辑的人。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/guilt/buse'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[GH Trending Weekly] kalil0321/reverse-api-engineer (Python · 2,748 stars this week)</title>
       <link>https://github.com/kalil0321/reverse-api-engineer</link>
@@ -321,6 +348,15 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Beancount 生态新仓库登上 GitHub 趋势榜，反映纯文本复式记账工具持续受关注。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：bex-co 发布 beancount-io 开源仓库；源内容未披露具体功能与技术细节。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合关注 Beancount 或纯文本记账的开发者前往仓库查看详情。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/bex-co/beancount-io'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[TLDR AI] OpenAI sound gen 📢, Animating Worlds 🎬, taming reward seeking 🔐</title>
+      <link>https://tldr.tech/ai/2026-12-24</link>
+      <guid isPermaLink="false">5aeda7e45dcaaf7b</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：本期聚焦 OpenAI 声音生成、世界动画与奖励寻求行为治理，横跨生成模型与 AI 安全两条前沿线。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：OpenAI 推出声音生成相关能力；展示世界动画生成方向；探讨如何驯服模型的奖励寻求行为。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合关注多模态生成落地与模型对齐安全的研究者、开发者及产品团队快速浏览。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：TLDR AI）· <a href='https://tldr.tech/ai/2026-12-24'>查看原文 ↗</a></p><p style='margin:0'>OpenAI sound gen 📢, Animating Worlds 🎬, taming reward seeking 🔐</p></div>]]></description>
     </item>
     <item>
       <title>[Simon Willison] Datasette Edit (Datasette Advent Day 23)</title>
@@ -678,6 +714,16 @@ Coding agents based on large language models (LLMs) can work for hours, but a se
 Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior. The agent can revisit the reference website throughout development but has no access to its source code. We evaluate reconstructions using 46,916 hidden tests covering page responses, visual fidelity, multi-step interactions, and state persistence across restarts. Across eight frontier models, overall test pass rates range from 7.3% to 26.1%. The best-performing model, Claude Opus 5.5, passes 71.2% of tests for individual page responses but only 21.8% of tests for interactive work</p></div>]]></description>
     </item>
     <item>
+      <title>[HF Daily Papers] Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training (↑10)</title>
+      <link>https://huggingface.co/papers/2612.38888</link>
+      <guid isPermaLink="false">97432dbcbc7e9b1c</guid>
+      <pubDate>Tue, 22 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：揭示后训练是否真导致遗忘预训练事实，突破以往聚合指标掩盖个体事实、仅对比两个检查点的局限。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：在完整后训练轨迹的各中间检查点上，通过重复 rollout 追踪单个事实召回概率的动态变化。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于评估 SFT/RLHF 后训练的知识遗忘情况，做模型对齐与后训练质量监控的团队值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.38888'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.38888 · upvotes=10
+Post-training shapes LLM behavior, e.g., by aligning models with user preferences and scaling test-time compute through long reasoning trajectories. While post-training rarely teaches models new facts about the world, it might induce forgetting of factual knowledge acquired during pretraining. Previous studies of this phenomenon either rely on aggregate measures that mask individual facts or compare only two checkpoints. We propose a different way to approach this problem, investigating how the probability of recalling individual facts is altered across the entire post-training trajectory. Using repeated rollouts across intermediate checkpoints, we show that individual facts&#x27; recall probabilities fluctuate substantially during post-training, repeatedly increasing and decreasing even when a</p></div>]]></description>
+    </item>
+    <item>
       <title>[HN Show] Show HN: Lone Lisp, a Freestanding Lisp for Linux</title>
       <link>https://github.com/lone-lang/lone</link>
       <guid isPermaLink="false">a6f00c3648c05cd4</guid>
@@ -865,51 +911,6 @@ Can AI agents rebuild a website simply by interacting with it? We introduce Webs
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：GitHub 上每日股票分析开源项目登上 Trendshift，反映开发者与投资者对股票研究工具的持续需求。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：项目围绕每日股票分析展开；原文未给出具体技术方案与功能细节，需查看仓库了解。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合关注每日行情研究的投资者与开发者，可访问 GitHub 仓库查看代码与使用方式。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/ZhuLinsen/daily_stock_analysis'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] Moh4696/300-free-resource-websites</title>
-      <link>https://github.com/Moh4696/300-free-resource-websites</link>
-      <guid isPermaLink="false">88883dc999d13718</guid>
-      <pubDate>Tue, 22 Dec 2026 09:19:59 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：一份汇总 300 个免费资源网站的清单仓库，为寻找免费工具与素材提供一站式入口。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：在 GitHub 上整理并收录 300 个免费资源网站的链接列表，便于集中浏览查阅。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合开发者、设计师等需要免费资源的用户，直接浏览清单跳转使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/Moh4696/300-free-resource-websites'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] 21ar/open-ui</title>
-      <link>https://github.com/21ar/open-ui</link>
-      <guid isPermaLink="false">bfbbbe313a4af10f</guid>
-      <pubDate>Tue, 22 Dec 2026 09:19:59 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：21ar 的 open-ui 项目登上 Trendshift Daily 趋势源，值得关注其热度来源。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：抓取正文缺失，仅剩样式片段；从仓库名推断为开源 UI 相关项目，具体方案待确认。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合对开源 UI 感兴趣的开发者直接访问仓库链接查看 README 获取详情。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/21ar/open-ui'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Hyvector – a modern SVG editor, released at the worst possible time</title>
-      <link>https://news.ycombinator.com/item?id=51003559</link>
-      <guid isPermaLink="false">89a6a9d331e52e67</guid>
-      <pubDate>Tue, 22 Dec 2026 08:44:37 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：一款定位现代化的 SVG 编辑器公开发布，作者自称赶上最糟上线时机，仍值得设计工具领域关注。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：作者发布 Hyvector，一个全新的现代 SVG 矢量图形编辑器。</p>
-<p style='margin:4px 0'><strong>用途</strong>：需要绘制或编辑 SVG 图形的设计师、前端开发者可试用并反馈。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://news.ycombinator.com/item?id=51003559'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Spindle – A turntable wallpaper for macOS, written in Rust</title>
-      <link>https://github.com/svviitzerland/spindle</link>
-      <guid isPermaLink="false">97aedc2cb86026d2</guid>
-      <pubDate>Tue, 22 Dec 2026 05:47:37 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：展示 Rust 在 macOS 桌面个性化领域的趣味应用，是社区原创的创意小项目。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：用 Rust 开发了一款黑胶唱机风格的 macOS 壁纸 Spindle，代码开源在 GitHub。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合想自定义 Mac 桌面的用户，也为 Rust 桌面开发爱好者提供参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/svviitzerland/spindle'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Pi, Claude Code and OpenCode plugin that switches when you hit refusals</title>
-      <link>https://github.com/day50-dev/unrefuse</link>
-      <guid isPermaLink="false">7f2dda6d1e3efdb8</guid>
-      <pubDate>Tue, 22 Dec 2026 03:39:25 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：缓解 AI 编码代理因模型拒答而中断工作流的问题，让任务得以继续执行。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：为 Pi、Claude Code 和 OpenCode 提供插件，在命中拒答时自动切换。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合 Claude Code 等编码代理的日常用户，装插件即可减少拒答打断。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/day50-dev/unrefuse'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
   </channel>
 </rss>
