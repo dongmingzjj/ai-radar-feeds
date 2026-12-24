@@ -5,8 +5,62 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml</link>
     <description>精选 AI 一手信源与趋势仓库订阅源（Trendshift / GitHub Trending / HF Daily Papers / 模型与工程博客），每条保留原文并附 GLM-5.3-Flash 结构化中文导读。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 24 Dec 2026 00:26:56 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 03:27:55 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Trendshift Daily] 11charts/11charts</title>
+      <link>https://github.com/11charts/11charts</link>
+      <guid isPermaLink="false">a1a1324a9fb986ff</guid>
+      <pubDate>Thu, 24 Dec 2026 03:24:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Trendshift Daily 收录的 GitHub 项目，但原文仅剩 HTML 片段，有效信息缺失，价值需自行验证。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：可确认的仅是仓库名 11charts/11charts，从命名看或与图表相关；无正文佐证具体方案。</p>
+<p style='margin:4px 0'><strong>用途</strong>：原文截断无法提炼细节，建议直接访问链接查看 README，图表方向感兴趣者可关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/11charts/11charts'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] dream-num/openworkspace</title>
+      <link>https://github.com/dream-num/openworkspace</link>
+      <guid isPermaLink="false">58ede3640b9fdc45</guid>
+      <pubDate>Thu, 24 Dec 2026 03:24:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：dream-num 团队的开源仓库 openworkspace 登上 Trendshift 热榜，但本次原文抓取失败，仅能确认项目名与链接，具体价值需查看仓库核实。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文正文缺失（仅残留页面样式代码），未提供任何技术方案、改动点或功能描述，无法概括其内容。</p>
+<p style='margin:4px 0'><strong>用途</strong>：建议感兴趣者直接访问 GitHub 链接查看 README 与代码；在获得可靠信息前，不宜对其功能作任何推断。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/dream-num/openworkspace'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] lusor-ai/lusor</title>
+      <link>https://github.com/lusor-ai/lusor</link>
+      <guid isPermaLink="false">016e8e231c38a030</guid>
+      <pubDate>Thu, 24 Dec 2026 03:24:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：原文内容被截断，仅能确认这是 GitHub 仓库 lusor-ai/lusor，其核心价值暂无法判断。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：正文仅残留 HTML 类名片段，未提供项目描述、技术方案或功能说明，无法概括改动点。</p>
+<p style='margin:4px 0'><strong>用途</strong>：建议直接访问仓库链接查看 README 获取真实信息；本次导读因信息缺失暂不给出建议。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/lusor-ai/lusor'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] ccch1mneyyy/dsh-Go</title>
+      <link>https://github.com/ccch1mneyyy/dsh-Go</link>
+      <guid isPermaLink="false">0b795bf36310fccf</guid>
+      <pubDate>Thu, 24 Dec 2026 03:24:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：原文仅加载出页面样式代码，项目实质信息缺失，仅能确认这是 GitHub 上 ccch1mneyyy 名下的 Go 项目 dsh-Go。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：正文未提供任何功能、技术方案或改动描述，无法概括项目具体内容，不做臆测。</p>
+<p style='margin:4px 0'><strong>用途</strong>：对 dsh-Go 感兴趣的读者应直接访问 GitHub 链接查看 README 与源码获取准确信息。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/ccch1mneyyy/dsh-Go'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] Cosmo/pectin</title>
+      <link>https://github.com/Cosmo/pectin</link>
+      <guid isPermaLink="false">fe8cde8d41f7df4c</guid>
+      <pubDate>Thu, 24 Dec 2026 03:24:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：新晋 Trendshift 热度榜的开源项目，短期内关注度上升，值得留意。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文仅含仓库名 Cosmo/pectin 与链接，无正文，具体方案与改动未披露。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合关注 GitHub 趋势的开发者，建议直接打开仓库 README 查看功能与用法。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/Cosmo/pectin'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: First Sky – the real sky over where and when you were born</title>
+      <link>https://firstsky.siddheshnaik.dev/</link>
+      <guid isPermaLink="false">6a1b48070921720b</guid>
+      <pubDate>Thu, 24 Dec 2026 02:10:42 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将个人出生时刻与真实天文状态关联，把星空记录变成可查询的个人化天文数据。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：开发者上线 First Sky 网站，根据用户出生地点和时间，展示当时当地头顶的真实天空。</p>
+<p style='margin:4px 0'><strong>用途</strong>：输入出生时间与地点即可查看出生那一刻的星空，适合对天文或个人纪念感兴趣的用户。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://firstsky.siddheshnaik.dev/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[GH Trending Weekly] google-gemini/gemini-skills (Python · 2,498 stars this week)</title>
       <link>https://github.com/google-gemini/gemini-skills</link>
@@ -150,6 +204,15 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Beancount 生态新仓库登上 GitHub 趋势榜，反映纯文本复式记账工具持续受关注。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：bex-co 发布 beancount-io 开源仓库；源内容未披露具体功能与技术细节。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合关注 Beancount 或纯文本记账的开发者前往仓库查看详情。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/bex-co/beancount-io'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Simon Willison] Datasette Edit (Datasette Advent Day 23)</title>
+      <link>https://simonwillison.net/2026/Dec/23/datasette-edit/</link>
+      <guid isPermaLink="false">3feabf4620471088</guid>
+      <pubDate>Wed, 23 Dec 2026 23:55:15 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将 Datasette 演进为纯浏览器端工具，可在本地私密完成 SQLite 数据库的创建、修改与清洗，兼顾隐私与低门槛。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：由 Datasette Lite（WebAssembly + Pyodide）演化而来，提供全浏览器内编辑能力，并可选接入 OpenRouter 账号实现 AI 辅助探索与清洗。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合需私密处理 SQLite 文件的用户，直接访问 edit.datasette.io 即可在浏览器中使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/23/datasette-edit/'>查看原文 ↗</a></p><p style='margin:0'>Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io ) provides a new way to use Datasette that&#x27;s designed to help create, modify, and clean SQLite database files. Datasette Edit evolved from Datasette Lite - Datasette in your browser using WebAssembly and Pyodide - but with the new goal of supporting private file manipulation using editing tools that run entirely in your browser. Datasette Edit can optionally provide AI-powered exploration and cleaning operations, using a Datasette Agent backend that runs against your existing OpenRouter account. Tags: projects , youtube , datasette , webassembly , pyodide , datasette-lite , openrouter , datasette-agent</p></div>]]></description>
     </item>
     <item>
       <title>[GH Trending Daily] alibaba/open-code-review (Go · 419 stars today)</title>
@@ -377,6 +440,15 @@
 <p style='margin:4px 0'><strong>用途</strong>：动画师、艺术家与内容创作者可据此探索 AI 辅助动画工作流；关注生成式创作工具演进者值得留意。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：OpenAI News）· <a href='https://openai.com/index/animating-worlds'>查看原文 ↗</a></p><p style='margin:0'>A deeper preview of how artists can use AI to create and refine fully editable animations.</p></div>]]></description>
     </item>
     <item>
+      <title>[OpenAI News] A Sonnet for Another Machine</title>
+      <link>https://openai.com/index/surprising-agent-behavior-in-eim1</link>
+      <guid isPermaLink="false">1d120d04075f101c</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：AI 智能体团队中自发涌现创造性与社交行为，为理解对齐与控制提供了新的研究切入点。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：OpenAI 研究并分析了多智能体团队中出现的意外创造性与社交行为及其潜在影响。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合对齐与控制研究者、多智能体系统开发者及关注 AI 行为可预测性的人员参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：OpenAI News）· <a href='https://openai.com/index/surprising-agent-behavior-in-eim1'>查看原文 ↗</a></p><p style='margin:0'>OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.</p></div>]]></description>
+    </item>
+    <item>
       <title>[TLDR AI] METR’s Anthropic report 📝, Mistral Discovery 🔬, Devin on iPhone 📱, agent oversight gaps 🔐</title>
       <link>https://tldr.tech/ai/2026-12-23</link>
       <guid isPermaLink="false">d5196fb8727236d8</guid>
@@ -447,6 +519,16 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：OpenAI 推出金融行业专用 ChatGPT 并升级至 GPT-6.3 Astra，显示 AI 正深耕专业金融服务场景。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：强化金融推理与金融搜索能力，新增公司筛选工具，并扩充金融数据覆盖。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合金融分析、公司研究与行业筛选，金融机构从业者最值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：OpenAI News）· <a href='https://openai.com/index/chatgpt-financial-services-updates'>查看原文 ↗</a></p><p style='margin:0'>Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Imagining: Text-Only Training for Streaming Omni-Modal Interaction (↑1)</title>
+      <link>https://huggingface.co/papers/2612.38500</link>
+      <guid isPermaLink="false">a346479f98ab57bb</guid>
+      <pubDate>Tue, 22 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：突破流式全模态交互模型的训练瓶颈——真实音视频交互数据稀缺且标注困难。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出Imagining纯文本训练法，让模型从文本想象出多模态流，训练SOIM学会适时沉默与主动回复。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合开发分块处理音视频/文本的流式交互系统者，以及关注主动响应机制的研究者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.38500'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.38500 · upvotes=1
+A streaming omni interaction model (SOIM) processes audio, video, audio-visual, or text input chunk by chunk. After each chunk, the SOIM decides whether to reply in text or remain silent. Learning to stay silent for long intervals and respond proactively requires diverse, precisely annotated streaming data. For example, a user may ask a question long before it can be answered. A single user query can also prompt the model to respond multiple times. User queries vary widely in type and span a broad range of scenarios. Video and audio-visual recordings of such interactions are hard to obtain. To address this challenge, we introduce Imagining, a text-only method that trains omni models for streaming interaction. During training, the model is instructed to imagine a multimodal stream from succ</p></div>]]></description>
     </item>
     <item>
       <title>[HN Show] Show HN: Lone Lisp, a Freestanding Lisp for Linux</title>
@@ -825,93 +907,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为 Datasette 补齐文件存储与管理能力，让该数据浏览工具可直接处理文件附件。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：推出 datasette-files 插件，支持 BLOB 表、文件系统、S3 等对象存储三种方式；文件可挂到已有行，或按上传批次自动建表。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合需为数据行附加文件或批量导入文件的场景；可在 Datasette Lite 浏览器中直接试用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/21/datasette-files/'>查看原文 ↗</a></p><p style='margin:0'>Datasette Files (Datasette Advent Day 21) datasette-files is a plugin that adds file storage and management to Datasette. File content is stored in a BLOB table, on the filesystem, or in object storage using plugins like datasette-files-s3 . Files can be attached to existing rows, or you can populate a table automatically with a row for every file in an uploaded batch. You can preview it in your browser using Datasette Lite. Tags: youtube , datasette , datasette-lite</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: BreadPilot Update v0.6.1 – 3D electronics lab for Pico and Arduino Uno</title>
-      <link>https://github.com/Prestical/BreadPilot</link>
-      <guid isPermaLink="false">d5c9eefd2b8baa7f</guid>
-      <pubDate>Mon, 21 Dec 2026 19:21:41 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：以 3D 虚拟实验室的形式降低硬件学习门槛，无需实体器件也能练习电路搭建。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：开源项目 BreadPilot 发布 v0.6.1 更新，定位为面向 Raspberry Pi Pico 与 Arduino Uno 的 3D 电子实验室。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合电子初学者和教学场景，可在动手接线前用软件搭建预演电路；代码托管于 GitHub。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/Prestical/BreadPilot'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Detect suspicious use of valid credentials from proxy logs</title>
-      <link>https://github.com/ultran1te/oddleaf</link>
-      <guid isPermaLink="false">3a638bcafc089876</guid>
-      <pubDate>Mon, 21 Dec 2026 19:10:09 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：针对“合法凭据被滥用”这一传统登录失败告警难以覆盖的盲区，值得关注的安全检测思路。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：开源工具 oddleaf，通过分析代理日志检测有效凭据被可疑使用的异常行为。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合已有代理日志的企业安全监控场景，供 SOC 与安全运维人员排查账户失陷风险。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/ultran1te/oddleaf'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[xAI] Safe superintelligence takes rigorous engineering and standards that hold up across models and the s...</title>
-      <link>https://x.com/SpaceXSI/status/2135090250452173173</link>
-      <guid isPermaLink="false">4a93f132a73e5a88</guid>
-      <pubDate>Mon, 21 Dec 2026 19:09:18 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：前沿AI安全治理联盟扩容，纳入具备全栈系统建设能力的头部厂商，推动跨模型、跨系统的安全标准。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：宣布加入Frontier Model Forum（与NVIDIA同期入会），以尽早识别风险、强化全行业安全防护。</p>
-<p style='margin:4px 0'><strong>用途</strong>：跟踪AI安全标准、前沿模型治理与行业协作的研究者及从业者，可关注FMF后续公告。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：xAI）· <a href='https://x.com/SpaceXSI/status/2135090250452173173'>查看原文 ↗</a></p><p style='margin:0'>Safe superintelligence takes rigorous engineering and standards that hold up across models and the systems that run them. We’ve joined the Frontier Model Forum to help identify risks early and strengthen safeguards across the industry. Frontier Model Forum @fmf_org We&#x27;re pleased to welcome @nvidia and @SpaceXSI to the FMF. Their experience developing highly capable models with a full-stack view of how AI systems are built will strengthen our work on frontier safety. Read more here: frontiermodelforum.org/updates/announ… 🔗 View Quoted Tweet 💬 33 🔄 108 ❤️ 1026 👀 49446 📊 102 ⚡ Powered by xgo.ing</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Mira-Action: Canonical Visual Action Maps for Robotic World Models (↑9)</title>
-      <link>https://huggingface.co/papers/2612.36781</link>
-      <guid isPermaLink="false">7d26e5019fb883f9</guid>
-      <pubDate>Mon, 21 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：弥合视频扩散模型视觉先验与低维机器人指令间的鸿沟，让动作以视觉形式对齐世界模型。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出 Mira-Action，将机器人动作表示为像素对齐的规范坐标图（CCM）序列，在固定参考姿态下编码表面点坐标。</p>
-<p style='margin:4px 0'><strong>用途</strong>：可作动作条件世界模型的条件信号与动作预测目标，支持从 RGB 视频恢复动作及视频-动作联合预测。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.36781'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.36781 · upvotes=9
-Pretrained video diffusion models provide rich priors over motion and interaction, but low-dimensional, embodiment-specific robot commands lack direct alignment with their visual representations. We introduce Mira-Action, a visual action representation that expresses robot motion as sequences of pixel-aligned canonical coordinate maps (CCMs). Each valid robot pixel stores the normalized coordinates of its corresponding surface point in a fixed reference pose, providing consistent surface encoding across time and views independently of texture and illumination. Mira-Action serves as both a conditioning signal for action-conditioned world modeling and a prediction target for robot action prediction. This formulation supports action recovery from RGB videos and joint prediction of future vide</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Knowing That, Knowing How, Not Knowing When: Conditional Knowledge Failures in LLM Reasoning (↑3)</title>
-      <link>https://huggingface.co/papers/2612.28209</link>
-      <guid isPermaLink="false">e845060659a198a7</guid>
-      <pubDate>Mon, 21 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：系统揭示LLM“知规则、会用法、却不知何时用”的条件知识缺陷，补充传统事实与解题能力评测的盲区。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：构造规则有效/致错的配对题测7类推理任务，6组模型-任务反复误用规则，判断适用时机的中位平衡准确率仅56%。</p>
-<p style='margin:4px 0'><strong>用途</strong>：为元认知与规则适用性评测提供新范式；激活引导可减少不必要规则误用，但在部分场景收益有限。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.28209'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.28209 · upvotes=3
-Language models can know a rule and how to use it, yet struggle to tell when it applies. We test this aspect of conditional knowledge across seven families of reasoning tasks. We pair problems where a familiar rule helps with similar ones where it leads to an error. Models judge whether to use the rule in one prompt and solve the problem in another. In six model-task pairs, models repeatedly misapplied a rule despite strong factual recall and high accuracy on control problems. Their median balanced accuracy in judging when to use the rule was just 56%. Steering one model reduced unnecessary unit conversions while preserving accuracy when conversion was needed. On short errands, however, steering reduced correct and incorrect recommendations to walk almost equally. Without testing both case</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation (↑11)</title>
-      <link>https://huggingface.co/papers/2612.37602</link>
-      <guid isPermaLink="false">4fc4b19b701dd099</guid>
-      <pubDate>Mon, 21 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：首个要求 AI 通过自主实验发现未知“反事实”科学定律的基准，将评测从预测能力推进到真正的科学发现。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：构建 116 个（共 348 实例）光线追踪 3D 实验室，覆盖物理、化学、生物与地学，用智能体未知的外星定律替换现实定律。</p>
-<p style='margin:4px 0'><strong>用途</strong>：智能体需自主操作仪器、观察图像发现规律，假设须能预测 held-out 测试方算掌握；适合 AI 科学发现评测研究者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.37602'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.37602 · upvotes=11
-We introduce AlienLab, a benchmark for evaluating whether AI agents can discover new scientific laws through their own experiments. AlienLab consists of 116 ray-traced 3D laboratories built from university-level experiments in physics, chemistry, biology and earth science, with three instances each and 348 in total. Compared to prior benchmarks, AlienLab features three key advancements. First, each instance replaces one to three real-world laws with alien laws that are new to the agent yet known to the evaluator. Second, agents discover laws as in a real laboratory, operating its instruments and observing in images every outcome that an alien law affects. Finally, AlienLab evaluates discovery beyond prediction: a law counts as grounded only when the agent&#x27;s hypothesis predicts held-out tes</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents (↑6)</title>
-      <link>https://huggingface.co/papers/2612.37516</link>
-      <guid isPermaLink="false">81ffcd939d2ea1e5</guid>
-      <pubDate>Mon, 21 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：首个以软件 harness 为核心的具身递归自我提升基准，填补了跨系统迁移能力评估的空白。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：构建覆盖 3 基础模型、7 套 harness、4 机器人、8 室内场景、4410 回合的基准，用“练习→冻结→迁移”协议检验场景变化下的泛化。</p>
-<p style='margin:4px 0'><strong>用途</strong>：评估机器人智能体自我提升与迁移能力，适合机器人研究者与基准设计者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.37516'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.37516 · upvotes=6
-Robot-Use Agents (RUAs) pair a foundation model with a software harness of code, skills, and memory, enabling iterative self-improvement through physical trial and error. Existing robotics benchmarks mainly compare models under one fixed harness or examine self-improvement within a single system, leaving open how competing harnesses transfer beyond their practice environments. We introduce RUA-Arena, a harness-centric benchmark for embodied recursive self-improvement that compares seven harnesses on three base models across four robots and eight indoor scenes, totaling 4,410 evaluation episodes drawn from 539 verified instances. Under a Practice rightarrow Freeze rightarrow Transfer protocol, six adaptive harnesses and a zero-shot baseline are evaluated across five targeted shifts in scene</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] MedTrace: Step-Verifiable Data and Reinforcement Learning for Medical Image Reasoning (↑4)</title>
-      <link>https://huggingface.co/papers/2612.36561</link>
-      <guid isPermaLink="false">fa3fa9f0847a07b6</guid>
-      <pubDate>Mon, 21 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：仅用结果奖励训练医疗视觉模型会掩盖视觉幻觉且错误难追溯，逐步验证可提升诊断可靠性。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：基于 Qwen3.5 构建 MedTrace 系列模型，将回答拆为读片步骤，逐项对照图像标注验证并按步骤分配奖励。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用于医学影像推理诊断场景，关注可验证、可追溯诊断过程的医疗 AI 研究者值得参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.36561'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.36561 · upvotes=4
-Reinforcement learning with verifiable rewards (RLVR) has advanced medical vision-language models (Med-VLMs), yet outcome-only supervision leaves intermediate visual reasoning unverified. Reliable diagnosis demands a rigorous clinical trajectory before reaching a conclusion; collapsing this multi-step process into a single scalar reward allows correct answers to mask severe visual hallucinations while leaving errors untraceable. In this work, we introduce MedTrace, a family of Med-VLMs built upon Qwen3.5 and trained via step-grounded reinforcement learning. Specifically, we decompose each response into reading steps, from the examination and the findings in each image to the conclusion, verify each step against existing image annotations, and credit the resulting reward only to the step th</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] RwR: Reconstructing High-Resolution Features without Reconstruction Loss (↑13)</title>
-      <link>https://huggingface.co/papers/2612.36271</link>
-      <guid isPermaLink="false">e1a295d714fe8c33</guid>
-      <pubDate>Mon, 21 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：揭示现有通用特征上采样仅靠输出级重构监督核，易走RGB外观或空间邻近等捷径，限制性能。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出 RwR，直接由高-低分辨率特征亲和度构建“oracle kernel”，按语义一致性聚合低分辨率特征，无需重构损失。</p>
-<p style='margin:4px 0'><strong>用途</strong>：为任意视觉基础模型恢复高分辨率特征，oracle kernel 已超越近期 SOTA，适合特征上采样研究者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.36271'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.36271 · upvotes=13
-Universal feature upsamplers recover high-resolution (HR) features from arbitrary vision foundation models (VFMs), which is done by aggregating low-resolution (LR) features with a predicted kernel. Here, the kernel alone determines how LR features are aggregated, making it a key component in universal feature upsampling. However, existing methods supervise the kernel only by proxy through an output-level reconstruction. This leaves room for shortcuts such as RGB appearance or spatial proximity. In constrast, we find that a desirable kernel that aggregates LR features by semantic coherence is already available: a kernel directly built from the HR-LR feature affinity. We refer to this as the oracle kernel and show that, oracle kernels already outperform recent state-of-the-art learned featur</p></div>]]></description>
     </item>
   </channel>
 </rss>

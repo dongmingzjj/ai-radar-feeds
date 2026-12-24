@@ -5,8 +5,26 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml</link>
     <description>Simon Willison / Lil'Log / Anthropic Eng / DeepMind / Google Research / BAIR / TLDR AI / Ollama / HN / r/LocalLLaMA</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 24 Dec 2026 00:26:56 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 03:27:55 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[HN Show] Show HN: First Sky – the real sky over where and when you were born</title>
+      <link>https://firstsky.siddheshnaik.dev/</link>
+      <guid isPermaLink="false">6a1b48070921720b</guid>
+      <pubDate>Thu, 24 Dec 2026 02:10:42 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将个人出生时刻与真实天文状态关联，把星空记录变成可查询的个人化天文数据。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：开发者上线 First Sky 网站，根据用户出生地点和时间，展示当时当地头顶的真实天空。</p>
+<p style='margin:4px 0'><strong>用途</strong>：输入出生时间与地点即可查看出生那一刻的星空，适合对天文或个人纪念感兴趣的用户。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://firstsky.siddheshnaik.dev/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Simon Willison] Datasette Edit (Datasette Advent Day 23)</title>
+      <link>https://simonwillison.net/2026/Dec/23/datasette-edit/</link>
+      <guid isPermaLink="false">3feabf4620471088</guid>
+      <pubDate>Wed, 23 Dec 2026 23:55:15 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将 Datasette 演进为纯浏览器端工具，可在本地私密完成 SQLite 数据库的创建、修改与清洗，兼顾隐私与低门槛。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：由 Datasette Lite（WebAssembly + Pyodide）演化而来，提供全浏览器内编辑能力，并可选接入 OpenRouter 账号实现 AI 辅助探索与清洗。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合需私密处理 SQLite 文件的用户，直接访问 edit.datasette.io 即可在浏览器中使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/23/datasette-edit/'>查看原文 ↗</a></p><p style='margin:0'>Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io ) provides a new way to use Datasette that&#x27;s designed to help create, modify, and clean SQLite database files. Datasette Edit evolved from Datasette Lite - Datasette in your browser using WebAssembly and Pyodide - but with the new goal of supporting private file manipulation using editing tools that run entirely in your browser. Datasette Edit can optionally provide AI-powered exploration and cleaning operations, using a Datasette Agent backend that runs against your existing OpenRouter account. Tags: projects , youtube , datasette , webassembly , pyodide , datasette-lite , openrouter , datasette-agent</p></div>]]></description>
+    </item>
     <item>
       <title>[HN Show] Show HN: Tracking HN sentiment on AI labs and their models</title>
       <link>https://www.adriankrebs.ch/hn-lab-sentiment/</link>
@@ -528,24 +546,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：仅用 $5 的 ESP32-S3 搭建 DECT 无绳电话基站，无需专用 DECT 芯片，大幅降低硬件门槛。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：开源项目 ESP-DECT，在 ESP32-S3 上实现 DECT 基站功能，代码托管于 GitHub。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合嵌入式与无线通信开发者、低成本语音/无绳电话系统爱好者研究或二次开发。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/gianklug/esp-dect'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Color Matching Game – How accurately can you mix colors by eye?</title>
-      <link>https://colormatchinggame.app/</link>
-      <guid isPermaLink="false">8fec5654f3d39b05</guid>
-      <pubDate>Sun, 20 Dec 2026 02:41:07 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将“色彩眼力”这种主观感知能力转化为可量化的游戏化测试，形式新颖且低门槛。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：一款网页版配色小游戏，让玩家凭肉眼混合调配颜色，检验色彩匹配的准确程度。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合设计师、美术从业者日常训练色彩敏感度，普通用户也可趣味自测眼力。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://colormatchinggame.app/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Simon Willison] How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)</title>
-      <link>https://simonwillison.net/2026/Dec/19/datasette-io/</link>
-      <guid isPermaLink="false">4569633de72282e8</guid>
-      <pubDate>Sat, 19 Dec 2026 23:56:01 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：官方站点 datasette.io 本身就构建在 Datasette 之上，是 Baked Data 架构模式的开源实战范例。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：作者揭秘 datasette.io 与降临节日历的实现，视频转录页则用 MacWhisper 加 Claude Code 生成。</p>
-<p style='margin:4px 0'><strong>用途</strong>：想借鉴 Datasette 部署或内容站架构的开发者，可参考文中 GitHub 仓库与 Baked Data 模式说明。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/19/datasette-io/'>查看原文 ↗</a></p><p style='margin:0'>How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data architectural pattern and the simonw/datasette.io repository on GitHub. Tags: youtube , datasette , baked-data</p></div>]]></description>
     </item>
   </channel>
 </rss>

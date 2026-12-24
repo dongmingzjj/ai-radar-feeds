@@ -5,7 +5,7 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml</link>
     <description>Hugging Face Daily Papers + HF Blog + OpenAI / Anthropic / Qwen / DeepSeek / Google AI / xAI 官方动态</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 24 Dec 2026 00:26:56 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 03:27:55 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>[OpenAI News] Animating worlds</title>
@@ -15,6 +15,15 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：OpenAI 展示 AI 动画创作路径，强调生成结果“完全可编辑”，预示 AI 内容正从“出片”走向可控、可精修的专业创作流程。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：发布深度预览，展示艺术家如何使用 AI 创建动画，并在创作过程中持续迭代精修、保持全程可编辑。</p>
 <p style='margin:4px 0'><strong>用途</strong>：动画师、艺术家与内容创作者可据此探索 AI 辅助动画工作流；关注生成式创作工具演进者值得留意。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：OpenAI News）· <a href='https://openai.com/index/animating-worlds'>查看原文 ↗</a></p><p style='margin:0'>A deeper preview of how artists can use AI to create and refine fully editable animations.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[OpenAI News] A Sonnet for Another Machine</title>
+      <link>https://openai.com/index/surprising-agent-behavior-in-eim1</link>
+      <guid isPermaLink="false">1d120d04075f101c</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：AI 智能体团队中自发涌现创造性与社交行为，为理解对齐与控制提供了新的研究切入点。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：OpenAI 研究并分析了多智能体团队中出现的意外创造性与社交行为及其潜在影响。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合对齐与控制研究者、多智能体系统开发者及关注 AI 行为可预测性的人员参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：OpenAI News）· <a href='https://openai.com/index/surprising-agent-behavior-in-eim1'>查看原文 ↗</a></p><p style='margin:0'>OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.</p></div>]]></description>
     </item>
     <item>
       <title>[xAI] SpaceXSI is a Leader in The Forrester Wave™ for Agentic Development Platforms, Q4 2026. We receive...</title>
@@ -33,6 +42,16 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：OpenAI 推出金融行业专用 ChatGPT 并升级至 GPT-6.3 Astra，显示 AI 正深耕专业金融服务场景。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：强化金融推理与金融搜索能力，新增公司筛选工具，并扩充金融数据覆盖。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合金融分析、公司研究与行业筛选，金融机构从业者最值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：OpenAI News）· <a href='https://openai.com/index/chatgpt-financial-services-updates'>查看原文 ↗</a></p><p style='margin:0'>Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Imagining: Text-Only Training for Streaming Omni-Modal Interaction (↑1)</title>
+      <link>https://huggingface.co/papers/2612.38500</link>
+      <guid isPermaLink="false">a346479f98ab57bb</guid>
+      <pubDate>Tue, 22 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：突破流式全模态交互模型的训练瓶颈——真实音视频交互数据稀缺且标注困难。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出Imagining纯文本训练法，让模型从文本想象出多模态流，训练SOIM学会适时沉默与主动回复。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合开发分块处理音视频/文本的流式交互系统者，以及关注主动响应机制的研究者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.38500'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.38500 · upvotes=1
+A streaming omni interaction model (SOIM) processes audio, video, audio-visual, or text input chunk by chunk. After each chunk, the SOIM decides whether to reply in text or remain silent. Learning to stay silent for long intervals and respond proactively requires diverse, precisely annotated streaming data. For example, a user may ask a question long before it can be answered. A single user query can also prompt the model to respond multiple times. User queries vary widely in type and span a broad range of scenarios. Video and audio-visual recordings of such interactions are hard to obtain. To address this challenge, we introduce Imagining, a text-only method that trains omni models for streaming interaction. During training, the model is instructed to imagine a multimodal stream from succ</p></div>]]></description>
     </item>
     <item>
       <title>[OpenAI News] An update on OpenAI’s approach to safety cases</title>
@@ -210,6 +229,16 @@ Language models have well-known scaling laws, popularized as &quot;Chinchilla-op
 <p style='margin:4px 0'><strong>做了什么</strong>：单模型统一三阶段：12 层重排器结合问题与查询，MuSiQue 召回 54.0% 超 32 层的 50.0%；浅层预筛仅重排 20/100 条省时 26%。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合构建多跳问答与检索系统的开发者，以及关注重排效率与部署成本的团队。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.37124'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.37124 · upvotes=1
 Agentic retrieval-augmented generation (RAG) often assigns retrieval, reranking, and search planning to separate models. We ask how far these stages can specialize through their inputs and computational depth while sharing one set of weights. In multi-hop search, the agent&#x27;s current query often names the entity that connects a passage to the original question. On identical candidate sets from later hops in MuSiQue, a 12-layer reranker given both the question and the query outperforms a 32-layer reranker given the question alone (54.0% vs. 50.0% recall@10 on previously uncited evidence). Masking that entity drops the 12-layer score to 43.5%. A shallow filter lets us rescore just 20 of 100 passages at full depth, cutting reranking time by 26% at similar final recall. We test parameter sharin</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents (↑16)</title>
+      <link>https://huggingface.co/papers/2612.37536</link>
+      <guid isPermaLink="false">530e38c377997e7d</guid>
+      <pubDate>Mon, 21 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：长期记忆系统的写入环节此前靠通用LLM加提示词，难以兼顾信息完整性、结构一致性与输出成本，专用模型是破局方向。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：基于Qwen3.5-9B打造MemoraX W1系列，五字段协议输出结构化可追溯记忆，SFT+两阶段RL训练，配套评测框架与MemBench基准。</p>
+<p style='margin:4px 0'><strong>用途</strong>：面向需长期记忆的AI智能体，从交互历史中提取、组织记忆；研发智能体记忆系统的团队最值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.37536'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.37536 · upvotes=16
+Long-term memory systems depend on memory writers to extract and organize important information from interaction history, yet a general-purpose LLM guided by prompts alone struggles to simultaneously control information completeness, structural consistency, and output cost. We present MemoraX-Text-Writer-1.0 (MemoraX W1), a family of dedicated memory-writing models built on Qwen3.5-9B, together with the EvalFramework end-to-end evaluation framework and the MemoraX-MemBench private benchmark. Our models use a unified five-field protocol to produce structured, traceable memories. A content-driven multi-route data pipeline provides supervision for two-stage training. Supervised fine-tuning first produces an SFT model, followed by two sequential reinforcement learning phases that use the same </p></div>]]></description>
     </item>
     <item>
       <title>[Hugging Face Blog] Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters</title>
@@ -559,36 +588,6 @@ Large language models deployed in production generate a large volume of real use
 <p style='margin:4px 0'><strong>做了什么</strong>：多模态编码代理在显式3D代码中规划时序、运动轨迹、物理接触与目标几何，渲染代理视频驱动预训练生成器实现照片级一致合成。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适用于涉及多步运动、物理交互或3D结构改变的视频编辑，值得视频生成与编辑方向研究者和开发者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.10888'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.10888 · upvotes=2
 While modern video editors reliably handle conventional spatial and appearance edits, even frontier closed-source systems struggle on harder tasks requiring temporal choreography, causal reasoning, or reference-guided structural transfer. End-to-end editors entangle spatio-temporal planning with pixel synthesis, making it difficult to coordinate multi-step motion, physical interactions, and 3D structural changes directly in pixel space. We present ProxyEditor, which decouples planning from rendering via executable 3D visual proxies: a multimodal coding agent plans timing, motion trajectories, physical contacts, and target geometry in explicit 3D code, rendering a proxy video that conditions a pretrained video generator for photorealistic, source-consistent synthesis. Because video editing </p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Reinforcing Memory-Based Search Agents via Retained-State Credit Assignment (↑1)</title>
-      <link>https://huggingface.co/papers/2612.34425</link>
-      <guid isPermaLink="false">293e00044606b344</guid>
-      <pubDate>Sun, 20 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：解决记忆型搜索智能体压缩历史时证据丢失或失真、结果级监督无法区分各轮对话贡献的问题。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出Messi强化学习框架，以相邻记忆间可答性变化（冻结阅读器下的金标答案似然）为记忆状态奖励，并做对话级信用分配。</p>
-<p style='margin:4px 0'><strong>用途</strong>：面向多轮搜索智能体的RL训练场景，关注记忆压缩与信用分配的研究者值得参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.34425'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.34425 · upvotes=1
-Memory-based search agents compress interaction histories into compact memories, limiting context growth during multi-turn search. However, useful evidence can be omitted or distorted during memory updates, so successful retrieval alone does not ensure that later turns can use it. Outcome-level supervision does not explicitly distinguish the contributions of individual search-memory conversations to the retained state. To address this gap, we introduce Messi, a reinforcement learning framework that couples retained-state reward design with conversation-level credit assignment. Specifically, Messi defines a memory-state reward based on changes in answerability across consecutive memories, using gold-answer likelihood under a frozen reader to evaluate what remains useful after compression ra</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Plans, Not Positions: Discrete Step Codes as Compact, Editable Text Latents (↑1)</title>
-      <link>https://huggingface.co/papers/2612.34680</link>
-      <guid isPermaLink="false">fddd2ada4f7d2d7b</guid>
-      <pubDate>Sun, 20 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将概念模型中“潜变量”与“解码器”的失败归因分开评估，并证明离散编码附着到推理步骤上可大幅提升效果。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出 DiSC——每答案一个离散主旨码、每步一个小轨迹码，经并行解码器重构学习，用熵编码比特数衡量潜变量效率。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合研究可编辑文本潜变量、推理可解释性的人员；面向年级数学推导等分步解题任务。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.34680'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.34680 · upvotes=1
-Concept models first write a compact latent that fixes what an answer will say, then decode it into text. They are judged by that text, which hides whether a failure lies in the latent or in the generator that predicts it. We measure the two apart. Decoding the encoded reference answer, we ask how many entropy-coded bits a latent needs to reach a given task score, and whether changing one symbol changes only the text it describes. We also propose Discrete Step Codes (DiSC): one discrete gist code per answer and a small trace code per step, learned by reconstruction through a decoder that writes all steps in parallel. What a code is attached to matters. On grade-school derivations, the same model at the same size recovers 47.9% of the answers when its codes follow the steps and 17.2% when t</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Atlas: Persistent Spatial Memory for Map-Grounded World Generation (↑1)</title>
-      <link>https://huggingface.co/papers/2612.35528</link>
-      <guid isPermaLink="false">40da38ad9dd4d129</guid>
-      <pubDate>Sun, 20 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：破解视频世界模型重访已探索区域时生成不一致世界的持久记忆难题。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：Atlas 联合生成第一人称视角与抽象俯视地图，将记忆单元绑定地图位置，实现可扩展、可读写的隐式空间记忆。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用于交互式生成环境的持续探索，最值得视频世界建模研究者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.35528'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.35528 · upvotes=1
-Recent developments in video world modeling allow for interactive exploration of generated environments. However, those models struggle to maintain a consistent memory of the world: when returning to a previously explored area, they generate a different world from the one observed before. Retrieving past frames only partially solves this issue as its cost grows with generation length rather than world size, and stored frames become stale as the world changes. We propose Atlas to learn an implicit, map-grounded world memory. Atlas jointly generates the first-person view and an abstract top-down map of the world, conditioned on an expandable memory that spans the explored world. Because the model generates its own map, memory cells can be tied to map locations, so the memory is read and upda</p></div>]]></description>
     </item>
   </channel>
 </rss>

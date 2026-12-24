@@ -1,4 +1,59 @@
 {
+  "a1a1324a9fb986ff": {
+    "guid": "a1a1324a9fb986ff",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "11charts/11charts",
+    "link": "https://github.com/11charts/11charts",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798082698.865327,
+    "ai_summary": "- **意义**：Trendshift Daily 收录的 GitHub 项目，但原文仅剩 HTML 片段，有效信息缺失，价值需自行验证。\n- **做了什么**：可确认的仅是仓库名 11charts/11charts，从命名看或与图表相关；无正文佐证具体方案。\n- **用途**：原文截断无法提炼细节，建议直接访问链接查看 README，图表方向感兴趣者可关注。"
+  },
+  "58ede3640b9fdc45": {
+    "guid": "58ede3640b9fdc45",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "dream-num/openworkspace",
+    "link": "https://github.com/dream-num/openworkspace",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798082698.865203,
+    "ai_summary": "- **意义**：dream-num 团队的开源仓库 openworkspace 登上 Trendshift 热榜，但本次原文抓取失败，仅能确认项目名与链接，具体价值需查看仓库核实。\n- **做了什么**：原文正文缺失（仅残留页面样式代码），未提供任何技术方案、改动点或功能描述，无法概括其内容。\n- **用途**：建议感兴趣者直接访问 GitHub 链接查看 README 与代码；在获得可靠信息前，不宜对其功能作任何推断。"
+  },
+  "016e8e231c38a030": {
+    "guid": "016e8e231c38a030",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "lusor-ai/lusor",
+    "link": "https://github.com/lusor-ai/lusor",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798082698.865086,
+    "ai_summary": "- **意义**：原文内容被截断，仅能确认这是 GitHub 仓库 lusor-ai/lusor，其核心价值暂无法判断。\n- **做了什么**：正文仅残留 HTML 类名片段，未提供项目描述、技术方案或功能说明，无法概括改动点。\n- **用途**：建议直接访问仓库链接查看 README 获取真实信息；本次导读因信息缺失暂不给出建议。"
+  },
+  "0b795bf36310fccf": {
+    "guid": "0b795bf36310fccf",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "ccch1mneyyy/dsh-Go",
+    "link": "https://github.com/ccch1mneyyy/dsh-Go",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798082698.864964,
+    "ai_summary": "- **意义**：原文仅加载出页面样式代码，项目实质信息缺失，仅能确认这是 GitHub 上 ccch1mneyyy 名下的 Go 项目 dsh-Go。\n- **做了什么**：正文未提供任何功能、技术方案或改动描述，无法概括项目具体内容，不做臆测。\n- **用途**：对 dsh-Go 感兴趣的读者应直接访问 GitHub 链接查看 README 与源码获取准确信息。"
+  },
+  "fe8cde8d41f7df4c": {
+    "guid": "fe8cde8d41f7df4c",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "Cosmo/pectin",
+    "link": "https://github.com/Cosmo/pectin",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798082698.864744,
+    "ai_summary": "- **意义**：新晋 Trendshift 热度榜的开源项目，短期内关注度上升，值得留意。\n- **做了什么**：原文仅含仓库名 Cosmo/pectin 与链接，无正文，具体方案与改动未披露。\n- **用途**：适合关注 GitHub 趋势的开发者，建议直接打开仓库 README 查看功能与用法。"
+  },
   "a5162c6970727957": {
     "guid": "a5162c6970727957",
     "source_id": "gh-trending-weekly",
@@ -1143,6 +1198,17 @@
     "published": 1797984000.0,
     "ai_summary": "- **意义**：OpenAI 展示 AI 动画创作路径，强调生成结果“完全可编辑”，预示 AI 内容正从“出片”走向可控、可精修的专业创作流程。\n- **做了什么**：发布深度预览，展示艺术家如何使用 AI 创建动画，并在创作过程中持续迭代精修、保持全程可编辑。\n- **用途**：动画师、艺术家与内容创作者可据此探索 AI 辅助动画工作流；关注生成式创作工具演进者值得留意。"
   },
+  "1d120d04075f101c": {
+    "guid": "1d120d04075f101c",
+    "source_id": "openai-news",
+    "source_name": "OpenAI News",
+    "channel": "papers-models",
+    "title": "A Sonnet for Another Machine",
+    "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "original_text": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+    "published": 1797984000.0,
+    "ai_summary": "- **意义**：AI 智能体团队中自发涌现创造性与社交行为，为理解对齐与控制提供了新的研究切入点。\n- **做了什么**：OpenAI 研究并分析了多智能体团队中出现的意外创造性与社交行为及其潜在影响。\n- **用途**：适合对齐与控制研究者、多智能体系统开发者及关注 AI 行为可预测性的人员参考。"
+  },
   "4dea39018cbc69a2": {
     "guid": "4dea39018cbc69a2",
     "source_id": "xai-x",
@@ -1164,6 +1230,17 @@
     "original_text": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
     "published": 1797966000.0,
     "ai_summary": "- **意义**：OpenAI 推出金融行业专用 ChatGPT 并升级至 GPT-6.3 Astra，显示 AI 正深耕专业金融服务场景。\n- **做了什么**：强化金融推理与金融搜索能力，新增公司筛选工具，并扩充金融数据覆盖。\n- **用途**：适合金融分析、公司研究与行业筛选，金融机构从业者最值得关注。"
+  },
+  "a346479f98ab57bb": {
+    "guid": "a346479f98ab57bb",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Imagining: Text-Only Training for Streaming Omni-Modal Interaction (↑1)",
+    "link": "https://huggingface.co/papers/2612.38500",
+    "original_text": "arXiv:2612.38500 · upvotes=1\nA streaming omni interaction model (SOIM) processes audio, video, audio-visual, or text input chunk by chunk. After each chunk, the SOIM decides whether to reply in text or remain silent. Learning to stay silent for long intervals and respond proactively requires diverse, precisely annotated streaming data. For example, a user may ask a question long before it can be answered. A single user query can also prompt the model to respond multiple times. User queries vary widely in type and span a broad range of scenarios. Video and audio-visual recordings of such interactions are hard to obtain. To address this challenge, we introduce Imagining, a text-only method that trains omni models for streaming interaction. During training, the model is instructed to imagine a multimodal stream from succ",
+    "published": 1797966000.0,
+    "ai_summary": "- **意义**：突破流式全模态交互模型的训练瓶颈——真实音视频交互数据稀缺且标注困难。\n- **做了什么**：提出Imagining纯文本训练法，让模型从文本想象出多模态流，训练SOIM学会适时沉默与主动回复。\n- **用途**：适合开发分块处理音视频/文本的流式交互系统者，以及关注主动响应机制的研究者。"
   },
   "2d807b063b54739e": {
     "guid": "2d807b063b54739e",
@@ -1362,6 +1439,17 @@
     "original_text": "arXiv:2612.37124 · upvotes=1\nAgentic retrieval-augmented generation (RAG) often assigns retrieval, reranking, and search planning to separate models. We ask how far these stages can specialize through their inputs and computational depth while sharing one set of weights. In multi-hop search, the agent's current query often names the entity that connects a passage to the original question. On identical candidate sets from later hops in MuSiQue, a 12-layer reranker given both the question and the query outperforms a 32-layer reranker given the question alone (54.0% vs. 50.0% recall@10 on previously uncited evidence). Masking that entity drops the 12-layer score to 43.5%. A shallow filter lets us rescore just 20 of 100 passages at full depth, cutting reranking time by 26% at similar final recall. We test parameter sharin",
     "published": 1797879600.0,
     "ai_summary": "- **意义**：证明 RAG 检索、重排与规划可共享同一套权重，挑战 Agentic RAG 多模型分工范式。\n- **做了什么**：单模型统一三阶段：12 层重排器结合问题与查询，MuSiQue 召回 54.0% 超 32 层的 50.0%；浅层预筛仅重排 20/100 条省时 26%。\n- **用途**：适合构建多跳问答与检索系统的开发者，以及关注重排效率与部署成本的团队。"
+  },
+  "530e38c377997e7d": {
+    "guid": "530e38c377997e7d",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents (↑16)",
+    "link": "https://huggingface.co/papers/2612.37536",
+    "original_text": "arXiv:2612.37536 · upvotes=16\nLong-term memory systems depend on memory writers to extract and organize important information from interaction history, yet a general-purpose LLM guided by prompts alone struggles to simultaneously control information completeness, structural consistency, and output cost. We present MemoraX-Text-Writer-1.0 (MemoraX W1), a family of dedicated memory-writing models built on Qwen3.5-9B, together with the EvalFramework end-to-end evaluation framework and the MemoraX-MemBench private benchmark. Our models use a unified five-field protocol to produce structured, traceable memories. A content-driven multi-route data pipeline provides supervision for two-stage training. Supervised fine-tuning first produces an SFT model, followed by two sequential reinforcement learning phases that use the same ",
+    "published": 1797879600.0,
+    "ai_summary": "- **意义**：长期记忆系统的写入环节此前靠通用LLM加提示词，难以兼顾信息完整性、结构一致性与输出成本，专用模型是破局方向。\n- **做了什么**：基于Qwen3.5-9B打造MemoraX W1系列，五字段协议输出结构化可追溯记忆，SFT+两阶段RL训练，配套评测框架与MemBench基准。\n- **用途**：面向需长期记忆的AI智能体，从交互历史中提取、组织记忆；研发智能体记忆系统的团队最值得关注。"
   },
   "998b7d74e04c2835": {
     "guid": "998b7d74e04c2835",
@@ -1792,6 +1880,39 @@
     "published": 1797793200.0,
     "ai_summary": "- **意义**：破解视频世界模型重访已探索区域时生成不一致世界的持久记忆难题。\n- **做了什么**：Atlas 联合生成第一人称视角与抽象俯视地图，将记忆单元绑定地图位置，实现可扩展、可读写的隐式空间记忆。\n- **用途**：适用于交互式生成环境的持续探索，最值得视频世界建模研究者关注。"
   },
+  "ce907d576cff4609": {
+    "guid": "ce907d576cff4609",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation (↑18)",
+    "link": "https://huggingface.co/papers/2612.34691",
+    "original_text": "arXiv:2612.34691 · upvotes=18\nTranslating human genetic associations into causal disease genes, functional variants, and mechanistic explanations lies at the heart of genomic medicine and drug target discovery. While LLM-powered autonomous AI agents are rapidly transforming coding and research workflows, we still lack a rigorous test of whether they can conduct end-to-end scientific discovery in human genetics. We introduce LiveGeneBench, a continuously extensible benchmark and standardized research environment that converts newly published wet-lab and clinical discoveries (2022-2026) into prospective agent tasks solved inside a time-locked pre-2022 multi-omics sandbox paired with blinded GWAS summary statistics, bioinformatics toolchains, and controlled date-gated web search. Designed to test tool-grounded reasoning r",
+    "published": 1797793200.0,
+    "ai_summary": "- **意义**：首个严格检验 LLM 自主智能体能否端到端完成人类遗传学科学发现与机制转化的前瞻性基准。\n- **做了什么**：将2022-2026年新发表的湿实验与临床发现转为任务，在2022年前多组学沙箱中结合盲态GWAS、生信工具链与日期门控搜索求解。\n- **用途**：用于评估基因组医学与药物靶点发现中的工具化推理，适合AI科研智能体开发者与基因组学研究者关注。"
+  },
+  "b679e34fd6846d8b": {
+    "guid": "b679e34fd6846d8b",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Efficient Ensemble Attack for Semantic Segmentation (↑1)",
+    "link": "https://huggingface.co/papers/2607.27465",
+    "original_text": "arXiv:2607.27465 · upvotes=1\nSemantic segmentation models are vulnerable to transferable adversarial perturbations, yet evaluating transfer attacks on dense prediction models can be computationally expensive. Existing ensemble attacks often rely on multiple surrogate models, increasing the computation cost, even harder for segmentation. This paper studies an efficient single-source alternative for transferable attacks on semantic segmentation. We formulate transferable attack composition as a chained computation over differentiable attack components, allowing the expensive source-model gradient computation to be shared. To reduce the update instability introduced by chained composition, we further use an integrated-gradient-style path-averaged direction as an empirical stabilization heuristic. Experiments on Pascal VO",
+    "published": 1797793200.0,
+    "ai_summary": "- **意义**：为语义分割的可迁移对抗攻击提供高效单源替代方案，摆脱多代理模型集成的高计算成本。\n- **做了什么**：将攻击组合建模为可微组件的链式计算以共享源模型梯度，并用积分梯度式路径平均方向稳定更新。\n- **用途**：适合安全研究者低成本评估分割模型的迁移攻击鲁棒性，实验基于 Pascal VOC 数据集。"
+  },
+  "ebcb202a96df384d": {
+    "guid": "ebcb202a96df384d",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement (↑12)",
+    "link": "https://huggingface.co/papers/2612.35112",
+    "original_text": "arXiv:2612.35112 · upvotes=12\nTackling a clinical task often requires a medical agent to consult reference sources and to judge whether their recommendations apply to the patient at hand. The sources, the tools that reach them and the clinical skills that guide their use form the agent's action infrastructure. However, building and maintaining such infrastructure by hand becomes impractical as an agent covers more specialties and tasks. To address this, we present med-e1, a plugin library that pairs stepwise clinical skills with 15 tools for consulting 75 reference sources, and the evolution engine that built it through plugin-level recursive self-improvement. Specifically, a step proposer reads a task agent's sessions and edits the plugins, using sources that human supply on request, and validation tasks periodically ",
+    "published": 1797793200.0,
+    "ai_summary": "- **意义**：让医疗 Agent 的工具、参考源与临床技能这套“行动基础设施”可自动进化，摆脱跨专科扩展时人工维护的瓶颈。\n- **做了什么**：推出 med-e1 插件库，将分步临床技能与 15 个工具（对接 75 个参考源）配对，由进化引擎通过插件级递归自我改进构建。\n- **用途**：step proposer 读取任务会话编辑插件（所需来源按请求人工供给）并定期验证，适合构建需查证文献的临床 Agent 开发者。"
+  },
   "f7f1ed4a0f455fac": {
     "guid": "f7f1ed4a0f455fac",
     "source_id": "hf-daily-papers",
@@ -1945,6 +2066,17 @@
     "original_text": "arXiv:2612.32299 · upvotes=1\nModel-as-a-service platforms serve a growing catalog of image generation and editing models, many of which are now distilled from 50-100 denoising steps down to 4-8. Serving such catalogs on shared GPUs requires adapting GPU allocation to bursty demand across models and uneven costs across each model's VLM encode, DiT denoise, and VAE decode stages. But a model can run only on GPUs that hold its weights, and GPU memory cannot hold enough replicas of every model to cover its bursts. Existing systems therefore either bind models to fixed GPUs, limiting where a burst can be served, or load weights from host memory on demand, which fits the service-level objective (SLO) slack of 50-step models but exceeds the sub-second slack of few-step ones. We present Rosace, a system for serving many few-s",
     "published": 1797620400.0,
     "ai_summary": "- **意义**：少步蒸馏模型（4-8步）的SLO松弛仅亚秒级，固定绑定GPU或按需加载权重两类现有方案均失效，该系统填补空白。\n- **做了什么**：提出Rosace系统服务大量少步扩散模型，应对跨模型突发需求与VLM编码、DiT去噪、VAE解码各阶段成本不均的调度难题。\n- **用途**：适合托管海量图像生成/编辑模型的model-as-a-service平台，供多模型共享GPU的服务架构设计者参考。"
+  },
+  "d4b1181c622249aa": {
+    "guid": "d4b1181c622249aa",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Aligning Agent Policies with Preferences: Human-Centered Interpretable Reinforcement Learning (↑1)",
+    "link": "https://huggingface.co/papers/2612.32469",
+    "original_text": "arXiv:2612.32469 · upvotes=1\nAn unaddressed challenge in interpretable reinforcement learning (RL) is to enable AI agents to integrate preference feedback into the policy generation process. Existing methods collect feedback only after training is complete, neglecting opportunities to inform the learning process. To address this gap, we propose a novel framework to align interpretable policies with human feedback during training. Our framework interleaves preference learning with an evolutionary algorithm, using updated preference estimates to guide the generation of better-aligned policies, and using newly-generated policies to query users to refine the preference model. Evolutionary algorithms enable the exploration of the full space of policies; however, it is intractable to maintain separate preference estimates -",
+    "published": 1797620400.0,
+    "ai_summary": "- **意义**：突破可解释强化学习仅在训练后收集反馈的局限，让人类偏好直接参与策略生成过程。\n- **做了什么**：提出训练中交替偏好学习与进化算法的框架：偏好估计引导策略生成，新策略再用于查询用户以细化偏好模型。\n- **用途**：适用于需人机对齐且策略可解释的智能体开发，对研究可解释RL与人类反馈者最有参考价值。"
   },
   "a899645a1a4176d6": {
     "guid": "a899645a1a4176d6",
@@ -2771,6 +2903,17 @@
     "published": 1797015600.0,
     "ai_summary": "- **意义**：直指远程大模型驱动机器人的实时执行断层——约845ms的响应延迟难以满足接触密集型灵巧操作需求。\n- **做了什么**：提出Sys0.5（319k参数），解耦动作生成（System 1）与底层控制（System 0），独立学习物理执行，减少对上游推理的依赖。\n- **用途**：适用于机载算力有限的机器人调用远程基础模型API的场景，灵巧操作与机器人控制研究者值得关注。"
   },
+  "a979cc504e164548": {
+    "guid": "a979cc504e164548",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Understanding Active Perception in MLLM-Based Robot Policies (↑2)",
+    "link": "https://huggingface.co/papers/2612.20083",
+    "original_text": "arXiv:2612.20083 · upvotes=2\nGeneral-purpose multimodal large language models (MLLMs) have emerged as promising robot policies, yet their ability to perform reliable robotic manipulation remains limited. Despite evolving visual information needs during manipulation, existing MLLM-based robot policies predominantly rely on predefined viewpoints. In this work, we explore active perception as part of the MLLM's decision-making process, allowing the model itself to determine whether and from which viewpoints to acquire additional observations, without additional policy training. Assuming access to the complete environment state for view generation, active perception improves task success rates from 22.4\\% to 56.5\\% on 17 RoboLab tasks and from 26.7\\% to 51.7\\% on 6 Ditto-Bench Hard tasks. Without access to the complete en",
+    "published": 1797015600.0,
+    "ai_summary": "- **意义**：突破固定视角瓶颈，MLLM 机器人策略无需额外训练即可显著提升操作任务成功率。\n- **做了什么**：将主动感知融入 MLLM 决策过程，模型自主决定是否及从哪些视角补充观测；RoboLab 成功率由 22.4% 升至 56.5%。\n- **用途**：适用于机器人操作与具身智能研究，关注 MLLM 策略与视觉感知的研究者最值得参考。"
+  },
   "443cd2595811eeb1": {
     "guid": "443cd2595811eeb1",
     "source_id": "xai-x",
@@ -2979,6 +3122,28 @@
     "original_text": "PAPER DISCORD Introduction Reinforcement Learning (RL) has emerged as a pivotal paradigm for scaling language models and enhancing their deep reasoning and problem-solving capabilities. To scale RL, the foremost prerequisite is maintaining stable and robust training dynamics. However, we observe that existing RL algorithms (such as GRPO) exhibit severe instability issues during long training and lead to irreversible model collapse, hindering further performance improvements with increased compute. To enable successful RL scaling, we propose the Group Sequence Policy Optimization (GSPO) algorithm.",
     "published": 1753599600.0,
     "ai_summary": "- **意义**：强化学习是提升大模型推理能力与规模化的关键路径，但 GRPO 等现有算法长训练易崩溃，稳定性成为 RL 扩展的核心瓶颈。\n- **做了什么**：Qwen 团队提出组序列策略优化算法 GSPO，解决 GRPO 等算法在长训练中的不稳定及不可逆模型坍塌问题。\n- **用途**：适用于对 LLM 进行大规模 RL 训练的场景，可支撑算力增加下的持续性能提升，值得 RL 训练实践者关注。"
+  },
+  "6a1b48070921720b": {
+    "guid": "6a1b48070921720b",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: First Sky – the real sky over where and when you were born",
+    "link": "https://firstsky.siddheshnaik.dev/",
+    "original_text": "Comments",
+    "published": 1798078242.0,
+    "ai_summary": "- **意义**：将个人出生时刻与真实天文状态关联，把星空记录变成可查询的个人化天文数据。\n- **做了什么**：开发者上线 First Sky 网站，根据用户出生地点和时间，展示当时当地头顶的真实天空。\n- **用途**：输入出生时间与地点即可查看出生那一刻的星空，适合对天文或个人纪念感兴趣的用户。"
+  },
+  "3feabf4620471088": {
+    "guid": "3feabf4620471088",
+    "source_id": "simon-willison",
+    "source_name": "Simon Willison",
+    "channel": "ai-engineering",
+    "title": "Datasette Edit (Datasette Advent Day 23)",
+    "link": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+    "original_text": "Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io ) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files. Datasette Edit evolved from Datasette Lite - Datasette in your browser using WebAssembly and Pyodide - but with the new goal of supporting private file manipulation using editing tools that run entirely in your browser. Datasette Edit can optionally provide AI-powered exploration and cleaning operations, using a Datasette Agent backend that runs against your existing OpenRouter account. Tags: projects , youtube , datasette , webassembly , pyodide , datasette-lite , openrouter , datasette-agent",
+    "published": 1798070115.0,
+    "ai_summary": "- **意义**：将 Datasette 演进为纯浏览器端工具，可在本地私密完成 SQLite 数据库的创建、修改与清洗，兼顾隐私与低门槛。\n- **做了什么**：由 Datasette Lite（WebAssembly + Pyodide）演化而来，提供全浏览器内编辑能力，并可选接入 OpenRouter 账号实现 AI 辅助探索与清洗。\n- **用途**：适合需私密处理 SQLite 文件的用户，直接访问 edit.datasette.io 即可在浏览器中使用。"
   },
   "1765cb99123afd60": {
     "guid": "1765cb99123afd60",

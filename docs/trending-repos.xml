@@ -5,8 +5,53 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml</link>
     <description>Trendshift 实时趋势/Signal + GitHub Trending + 近 30 天新热 AI 仓库 + HelloGitHub</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 24 Dec 2026 00:26:56 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 03:27:55 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Trendshift Daily] 11charts/11charts</title>
+      <link>https://github.com/11charts/11charts</link>
+      <guid isPermaLink="false">a1a1324a9fb986ff</guid>
+      <pubDate>Thu, 24 Dec 2026 03:24:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Trendshift Daily 收录的 GitHub 项目，但原文仅剩 HTML 片段，有效信息缺失，价值需自行验证。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：可确认的仅是仓库名 11charts/11charts，从命名看或与图表相关；无正文佐证具体方案。</p>
+<p style='margin:4px 0'><strong>用途</strong>：原文截断无法提炼细节，建议直接访问链接查看 README，图表方向感兴趣者可关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/11charts/11charts'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] dream-num/openworkspace</title>
+      <link>https://github.com/dream-num/openworkspace</link>
+      <guid isPermaLink="false">58ede3640b9fdc45</guid>
+      <pubDate>Thu, 24 Dec 2026 03:24:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：dream-num 团队的开源仓库 openworkspace 登上 Trendshift 热榜，但本次原文抓取失败，仅能确认项目名与链接，具体价值需查看仓库核实。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文正文缺失（仅残留页面样式代码），未提供任何技术方案、改动点或功能描述，无法概括其内容。</p>
+<p style='margin:4px 0'><strong>用途</strong>：建议感兴趣者直接访问 GitHub 链接查看 README 与代码；在获得可靠信息前，不宜对其功能作任何推断。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/dream-num/openworkspace'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] lusor-ai/lusor</title>
+      <link>https://github.com/lusor-ai/lusor</link>
+      <guid isPermaLink="false">016e8e231c38a030</guid>
+      <pubDate>Thu, 24 Dec 2026 03:24:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：原文内容被截断，仅能确认这是 GitHub 仓库 lusor-ai/lusor，其核心价值暂无法判断。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：正文仅残留 HTML 类名片段，未提供项目描述、技术方案或功能说明，无法概括改动点。</p>
+<p style='margin:4px 0'><strong>用途</strong>：建议直接访问仓库链接查看 README 获取真实信息；本次导读因信息缺失暂不给出建议。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/lusor-ai/lusor'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] ccch1mneyyy/dsh-Go</title>
+      <link>https://github.com/ccch1mneyyy/dsh-Go</link>
+      <guid isPermaLink="false">0b795bf36310fccf</guid>
+      <pubDate>Thu, 24 Dec 2026 03:24:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：原文仅加载出页面样式代码，项目实质信息缺失，仅能确认这是 GitHub 上 ccch1mneyyy 名下的 Go 项目 dsh-Go。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：正文未提供任何功能、技术方案或改动描述，无法概括项目具体内容，不做臆测。</p>
+<p style='margin:4px 0'><strong>用途</strong>：对 dsh-Go 感兴趣的读者应直接访问 GitHub 链接查看 README 与源码获取准确信息。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/ccch1mneyyy/dsh-Go'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] Cosmo/pectin</title>
+      <link>https://github.com/Cosmo/pectin</link>
+      <guid isPermaLink="false">fe8cde8d41f7df4c</guid>
+      <pubDate>Thu, 24 Dec 2026 03:24:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：新晋 Trendshift 热度榜的开源项目，短期内关注度上升，值得留意。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文仅含仓库名 Cosmo/pectin 与链接，无正文，具体方案与改动未披露。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合关注 GitHub 趋势的开发者，建议直接打开仓库 README 查看功能与用法。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/Cosmo/pectin'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
     <item>
       <title>[GH Trending Weekly] google-gemini/gemini-skills (Python · 2,498 stars this week)</title>
       <link>https://github.com/google-gemini/gemini-skills</link>
@@ -501,51 +546,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该仓库登上 Trendshift 每日趋势榜，属近期受关注项目；从仓库名看涉及成人向内容，定位需谨慎评估。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：原文正文仅含无效 HTML 片段，未提供任何功能、技术方案或数据描述，仅能确认仓库名与链接。</p>
 <p style='margin:4px 0'><strong>用途</strong>：信息不足，建议直接访问 GitHub 链接查看 README 再判断；适合需要追踪趋势信号的用户参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/twobirdsfly/Hentai-Park'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] Sudhendra/pretrain-index</title>
-      <link>https://github.com/Sudhendra/pretrain-index</link>
-      <guid isPermaLink="false">860312c558eb3871</guid>
-      <pubDate>Mon, 21 Dec 2026 06:15:47 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：来源正文缺失，仅能确认仓库名 pretrain-index，核心价值暂无法评估。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：抓取内容仅剩网页样式代码，未含 README 或任何功能描述。</p>
-<p style='margin:4px 0'><strong>用途</strong>：需直接访问 GitHub 链接核实；对预训练索引方向感兴趣者可自行关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/Sudhendra/pretrain-index'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] useagenthq/useagent</title>
-      <link>https://github.com/useagenthq/useagent</link>
-      <guid isPermaLink="false">956e721185aef1c7</guid>
-      <pubDate>Mon, 21 Dec 2026 03:15:37 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该项目登上 Trendshift Daily 趋势榜，但原文仅含网页样式片段，核心信息缺失，价值待核实。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：可确认的仅有 GitHub 仓库 useagenthq/useagent 及其被 Trendshift 收录，未提供技术方案或改动详情。</p>
-<p style='margin:4px 0'><strong>用途</strong>：建议直接访问仓库链接查看 README 了解实际功能；适合追踪热门开源项目的开发者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/useagenthq/useagent'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] SelmiAbderrahim/pulsy.org</title>
-      <link>https://github.com/SelmiAbderrahim/pulsy.org</link>
-      <guid isPermaLink="false">c99e847c8085fac0</guid>
-      <pubDate>Mon, 21 Dec 2026 03:15:37 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该项目登上 Trendshift Daily（GitHub 趋势榜单），说明近期社区关注度上升，值得留意。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：原页面正文抓取失败，仅剩 HTML 片段；可确认的只有仓库名 pulsy.org 及作者 SelmiAbderrahim。</p>
-<p style='margin:4px 0'><strong>用途</strong>：建议直接访问 GitHub 链接查看 README 获取详情，适合追踪开源趋势的读者自行核实。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/SelmiAbderrahim/pulsy.org'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] getcheap-dev/get-cheap-ai</title>
-      <link>https://github.com/getcheap-dev/get-cheap-ai</link>
-      <guid isPermaLink="false">fefa80dd817be654</guid>
-      <pubDate>Mon, 21 Dec 2026 03:15:37 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Trendshift 收录的开源仓库，仓库名暗示与低成本获取 AI 服务相关，但原文未提供实质介绍。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：原文仅含链接与页面 HTML 片段，无技术方案、功能或改动点的具体描述。</p>
-<p style='margin:4px 0'><strong>用途</strong>：如需了解详情，建议直接访问仓库链接查看 README，本条导读因信息不足无法给出可靠结论。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/getcheap-dev/get-cheap-ai'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] getcheap-dev/get-cheap-gpt</title>
-      <link>https://github.com/getcheap-dev/get-cheap-gpt</link>
-      <guid isPermaLink="false">4c9030c059509972</guid>
-      <pubDate>Mon, 21 Dec 2026 03:15:37 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：仓库名 get-cheap-gpt 直指低成本调用 GPT 类模型，主打省钱方向，值得关注。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：原文仅返回仓库名 getcheap-dev/get-cheap-gpt 及链接，正文未加载出有效描述。</p>
-<p style='margin:4px 0'><strong>用途</strong>：想降低 GPT 使用成本的开发者可访问 GitHub 仓库查看详情，勿基于名称臆断功能。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/getcheap-dev/get-cheap-gpt'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
     </item>
   </channel>
 </rss>
