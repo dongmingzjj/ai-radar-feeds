@@ -5,7 +5,7 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml</link>
     <description>Hugging Face Daily Papers + HF Blog + OpenAI / Anthropic / Qwen / DeepSeek / Google AI / xAI 官方动态</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 23 Dec 2026 21:24:53 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 00:26:56 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>[OpenAI News] Animating worlds</title>
@@ -200,6 +200,16 @@ Interactive world models struggle to combine unbounded spatial persistence, fait
 <p style='margin:4px 0'><strong>做了什么</strong>：将网格点计为 token，训练 1.3M–1.05B 参数的 ISLA，发现误差在约 38M 参数即平台化，且跨种子、架构与数据集均成立。</p>
 <p style='margin:4px 0'><strong>用途</strong>：为 CFD/PDE 代理模型的参数配置与算力分配提供依据，适合科学机器学习与仿真代理研究者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.25545'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.25545 · upvotes=0
 Language models have well-known scaling laws, popularized as &quot;Chinchilla-optimal scaling&quot;: grow the model with the data, at about 20 tokens per parameter. We test the rule on ISLA, a transformer for boundary-driven PDEs, trained at 1.3M to 1.05B parameters on 7 to 2,011 simulation cases, AeroZoo&#x27;s 3D flow problems. Counting each case&#x27;s millions of volume mesh points (interior points) as tokens, the rule predicts a 640M-parameter model that grows with the data. Instead, we find that parameters added by width stop helping early: at 12 layers and fixed steps, the error stops improving beyond noise near 38M parameters at every training-set size. This plateau holds with three seeds, retuned learning rates, stronger weight decay, a second architecture, 48 layers, and a second dataset, DrivAerML </p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] MAG: Unifying Retrieval, Reranking, and Search Planning through Shared Parameters (↑1)</title>
+      <link>https://huggingface.co/papers/2612.37124</link>
+      <guid isPermaLink="false">5ffdea2f99eec0ea</guid>
+      <pubDate>Mon, 21 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：证明 RAG 检索、重排与规划可共享同一套权重，挑战 Agentic RAG 多模型分工范式。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：单模型统一三阶段：12 层重排器结合问题与查询，MuSiQue 召回 54.0% 超 32 层的 50.0%；浅层预筛仅重排 20/100 条省时 26%。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合构建多跳问答与检索系统的开发者，以及关注重排效率与部署成本的团队。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.37124'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.37124 · upvotes=1
+Agentic retrieval-augmented generation (RAG) often assigns retrieval, reranking, and search planning to separate models. We ask how far these stages can specialize through their inputs and computational depth while sharing one set of weights. In multi-hop search, the agent&#x27;s current query often names the entity that connects a passage to the original question. On identical candidate sets from later hops in MuSiQue, a 12-layer reranker given both the question and the query outperforms a 32-layer reranker given the question alone (54.0% vs. 50.0% recall@10 on previously uncited evidence). Masking that entity drops the 12-layer score to 43.5%. A shallow filter lets us rescore just 20 of 100 passages at full depth, cutting reranking time by 26% at similar final recall. We test parameter sharin</p></div>]]></description>
     </item>
     <item>
       <title>[Hugging Face Blog] Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters</title>
@@ -579,16 +589,6 @@ Concept models first write a compact latent that fixes what an answer will say, 
 <p style='margin:4px 0'><strong>做了什么</strong>：Atlas 联合生成第一人称视角与抽象俯视地图，将记忆单元绑定地图位置，实现可扩展、可读写的隐式空间记忆。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适用于交互式生成环境的持续探索，最值得视频世界建模研究者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.35528'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.35528 · upvotes=1
 Recent developments in video world modeling allow for interactive exploration of generated environments. However, those models struggle to maintain a consistent memory of the world: when returning to a previously explored area, they generate a different world from the one observed before. Retrieving past frames only partially solves this issue as its cost grows with generation length rather than world size, and stored frames become stale as the world changes. We propose Atlas to learn an implicit, map-grounded world memory. Atlas jointly generates the first-person view and an abstract top-down map of the world, conditioned on an expandable memory that spans the explored world. Because the model generates its own map, memory cells can be tied to map locations, so the memory is read and upda</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses (↑1)</title>
-      <link>https://huggingface.co/papers/2612.33053</link>
-      <guid isPermaLink="false">f7f1ed4a0f455fac</guid>
-      <pubDate>Sat, 19 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为智能体递归自我改进（RSI）提供可行路径，无需更新模型参数即可持续增强能力。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出行为量规作为中间规范，分离“该做什么”与harness“如何实现”，涵盖期望行为、适用场景及边界约束。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合构建自进化智能体系统的研发者，用于自动化演进智能体harness框架。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.33053'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.33053 · upvotes=1
-Large language model (LLM) agents increasingly rely on external agent harnesses that manage context, tools, and execution strategies beyond the underlying model. Automated harness evolution offers a practical path toward recursive self-improvement (RSI) for self-evolving agents, continually enhancing agent capabilities without updating model parameters. Although existing approaches leverage execution evidence and structured feedback to iteratively modify agent systems, they typically lack an intermediate behavioral specification that separates what the agent should do from how the harness realizes it. Such a specification should capture desired behaviors, applicable contexts, and boundary constraints while remaining independent of specific harness implementations. We propose rubric-guided </p></div>]]></description>
     </item>
   </channel>
 </rss>

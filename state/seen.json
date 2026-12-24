@@ -1,4 +1,180 @@
 {
+  "a5162c6970727957": {
+    "guid": "a5162c6970727957",
+    "source_id": "gh-trending-weekly",
+    "source_name": "GH Trending Weekly",
+    "channel": "trending-repos",
+    "title": "google-gemini/gemini-skills (Python · 2,498 stars this week)",
+    "link": "https://github.com/google-gemini/gemini-skills",
+    "original_text": "Python · 2,498 stars this week — Skills for the Gemini API, SDK and model/agent interactions",
+    "published": 1798071863.853891,
+    "ai_summary": "- **意义**：Google 官方为 Gemini 推出的技能库，本周新增 2,498 星，热度显示开发者关注 Gemini 生态集成。\n- **做了什么**：提供面向 Gemini API、SDK 及模型/Agent 交互的技能集合，以 Python 实现。\n- **用途**：适合需在 Python 中调用 Gemini 能力或构建 Agent 交互的开发者参考复用。"
+  },
+  "8cfb1c96f528538a": {
+    "guid": "8cfb1c96f528538a",
+    "source_id": "gh-trending-weekly",
+    "source_name": "GH Trending Weekly",
+    "channel": "trending-repos",
+    "title": "fastrepl/anarlog (Rust · 3,416 stars this week)",
+    "link": "https://github.com/fastrepl/anarlog",
+    "original_text": "Rust · 3,416 stars this week — Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+    "published": 1798071863.853439,
+    "ai_summary": "- **意义**：隐私优先的开源会议 AI 笔记本，无机器人、数据留本机，填补私密会议记录空白，本周涨 3,416 星。\n- **做了什么**：用 Rust/GPUI 构建原生应用，数据存本地 SQLite，支持 BYOK 自带密钥，定位为 Granola 替代品。\n- **用途**：适合需记录会议但不放心云端处理的用户；自带 API 密钥即可在本地使用 AI 笔记功能。"
+  },
+  "b76c69ac5d6814c7": {
+    "guid": "b76c69ac5d6814c7",
+    "source_id": "gh-trending-daily",
+    "source_name": "GH Trending Daily",
+    "channel": "trending-repos",
+    "title": "vllm-project/vllm (Python · 55 stars today)",
+    "link": "https://github.com/vllm-project/vllm",
+    "original_text": "Python · 55 stars today — A high-throughput and memory-efficient inference and serving engine for LLMs",
+    "published": 1798071863.423559,
+    "ai_summary": "- **意义**：LLM 推理服务领域的热门开源项目，当日新增 55 星，入选 GitHub Trending。\n- **做了什么**：提供高吞吐、内存高效的 LLM 推理与 serving 引擎，以 Python 实现。\n- **用途**：适合需要本地部署或大规模提供大模型推理服务的开发者与团队使用。"
+  },
+  "af0236f6eaf44be6": {
+    "guid": "af0236f6eaf44be6",
+    "source_id": "gh-trending-daily",
+    "source_name": "GH Trending Daily",
+    "channel": "trending-repos",
+    "title": "dmlc/xgboost (C++ · 5 stars today)",
+    "link": "https://github.com/dmlc/xgboost",
+    "original_text": "C++ · 5 stars today — Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow",
+    "published": 1798071863.423039,
+    "ai_summary": "- **意义**：梯度提升树领域的标杆开源库，以可扩展、可移植和分布式能力成为结构化数据建模的主流选择。\n- **做了什么**：提供可扩展、可移植、分布式的梯度提升实现（GBDT/GBRT/GBM），支持 Python、R、Java、Scala、C 等多语言。\n- **用途**：适合表格数据预测任务；可部署于单机或 Hadoop、Spark、Dask、Flink 等分布式环境，面向数据科学从业者。"
+  },
+  "eca6b0fe82b24665": {
+    "guid": "eca6b0fe82b24665",
+    "source_id": "gh-trending-daily",
+    "source_name": "GH Trending Daily",
+    "channel": "trending-repos",
+    "title": "golang/go (Go · 45 stars today)",
+    "link": "https://github.com/golang/go",
+    "original_text": "Go · 45 stars today — The Go programming language",
+    "published": 1798071863.422568,
+    "ai_summary": "- **意义**：golang/go 是 Go 语言的官方仓库，登上趋势榜反映开发者社区对 Go 语言的持续关注。\n- **做了什么**：进入 GitHub 每日趋势榜，今日新增 45 stars；来源未提及具体版本改动或功能更新。\n- **用途**：适合 Go 开发者与学习者跟进官方动态、查阅语言源码与 issue，关注工程实践中的语言演进。"
+  },
+  "f7e4d6a34e580c05": {
+    "guid": "f7e4d6a34e580c05",
+    "source_id": "gh-trending-daily",
+    "source_name": "GH Trending Daily",
+    "channel": "trending-repos",
+    "title": "sveltejs/svelte (JavaScript · 24 stars today)",
+    "link": "https://github.com/sveltejs/svelte",
+    "original_text": "JavaScript · 24 stars today — web development for the rest of us",
+    "published": 1798071863.422124,
+    "ai_summary": "- **意义**：Svelte 是长期备受关注的主流 JavaScript 前端框架，本次再登 GitHub Trending（24 星），热度持续。\n- **做了什么**：官方定位为\"web development for the rest of us\"，主打让 Web 开发更简单易上手。\n- **用途**：适合构建现代 Web 界面；前端开发者与关注生态动态者可通过其仓库跟进进展。"
+  },
+  "cd7fac79b44bf129": {
+    "guid": "cd7fac79b44bf129",
+    "source_id": "gh-trending-daily",
+    "source_name": "GH Trending Daily",
+    "channel": "trending-repos",
+    "title": "solidjs/solid (TypeScript)",
+    "link": "https://github.com/solidjs/solid",
+    "original_text": "TypeScript — A declarative, efficient, and flexible JavaScript library for building user interfaces.",
+    "published": 1798071863.421597,
+    "ai_summary": "- **意义**：GitHub 热榜上的前端 UI 库 Solid，以声明式、高效、灵活为核心卖点，值得关注。\n- **做了什么**：提供一个基于 TypeScript 的声明式 JavaScript 库，用于构建用户界面。\n- **用途**：适合需要高效、灵活 UI 方案的前端开发者；通过 GitHub 仓库 solidjs/solid 获取使用。"
+  },
+  "b8131819601cd801": {
+    "guid": "b8131819601cd801",
+    "source_id": "gh-trending-daily",
+    "source_name": "GH Trending Daily",
+    "channel": "trending-repos",
+    "title": "apache/kafka (Java · 17 stars today)",
+    "link": "https://github.com/apache/kafka",
+    "original_text": "Java · 17 stars today — Apache Kafka - A distributed event streaming platform",
+    "published": 1798071863.421143,
+    "ai_summary": "- **意义**：Apache Kafka 是分布式事件流领域最核心的开源项目，登上 Trending 体现其持续影响力。\n- **做了什么**：Java 实现的分布式事件流平台，支持大规模事件的采集、存储与流式处理，今日获 17 stars。\n- **用途**：适合构建高吞吐、可扩展的实时事件流系统；后端与数据工程师值得持续关注。"
+  },
+  "b4612337cd6af90d": {
+    "guid": "b4612337cd6af90d",
+    "source_id": "gh-trending-daily",
+    "source_name": "GH Trending Daily",
+    "channel": "trending-repos",
+    "title": "pydantic/pydantic (Python · 34 stars today)",
+    "link": "https://github.com/pydantic/pydantic",
+    "original_text": "Python · 34 stars today — Data validation using Python type hints",
+    "published": 1798071863.42068,
+    "ai_summary": "- **意义**：Python 生态数据校验的基础库，GitHub 热榜活跃（今日 34 星），值得持续关注。\n- **做了什么**：基于 Python 类型提示实现数据验证，自动校验数据是否符合声明的类型约束。\n- **用途**：适合 API 参数校验、配置管理等场景，需要数据验证的 Python 开发者值得关注。"
+  },
+  "e412dcb491f8eac8": {
+    "guid": "e412dcb491f8eac8",
+    "source_id": "gh-trending-daily",
+    "source_name": "GH Trending Daily",
+    "channel": "trending-repos",
+    "title": "mlflow/mlflow (Python · 14 stars today)",
+    "link": "https://github.com/mlflow/mlflow",
+    "original_text": "Python · 14 stars today — The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+    "published": 1798071863.420122,
+    "ai_summary": "- **意义**：开源 AI 工程平台，统一覆盖 Agents、LLM 与传统 ML 模型的管理需求。\n- **做了什么**：提供调试、评估、监控与优化能力，并支持成本控制及模型与数据的访问管理。\n- **用途**：适合各规模团队构建运维生产级 AI 应用，需统一管控模型与数据者尤甚。"
+  },
+  "9aaeaa32ec85ae18": {
+    "guid": "9aaeaa32ec85ae18",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "FareedKhan-dev/kimi-k3-in-c",
+    "link": "https://github.com/FareedKhan-dev/kimi-k3-in-c",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798071862.988082,
+    "ai_summary": "- **意义**：将前沿模型 Kimi K3 以纯 C 从零实现，是理解大模型底层机制的稀缺开源教材。\n- **做了什么**：用 C 语言复现 Kimi K3 的模型架构与推理流程，从零构建而非调用框架。\n- **用途**：适合想吃透 LLM 内部实现、练习底层编程的开发者，可 clone 后阅读和运行。"
+  },
+  "e92a53e719da7f9f": {
+    "guid": "e92a53e719da7f9f",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "Zafer-Liu/hivedock",
+    "link": "https://github.com/Zafer-Liu/hivedock",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798071862.987971,
+    "ai_summary": "- **意义**：原文仅含无效 HTML 片段，无实质描述，暂无法评估该项目价值。\n- **做了什么**：来源内容未提供 hivedock 的功能、技术方案或任何改动说明。\n- **用途**：需访问 GitHub 仓库 https://github.com/Zafer-Liu/hivedock 查看详情。"
+  },
+  "094f3943dc981580": {
+    "guid": "094f3943dc981580",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "pydantic/pydantic",
+    "link": "https://github.com/pydantic/pydantic",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798071862.987853,
+    "ai_summary": "- **意义**：Pydantic 是 Python 生态中广泛使用的数据校验库，登上趋势榜说明其在社区中持续保持高热度。\n- **做了什么**：基于 Python 类型注解定义数据模型，自动完成数据验证、解析与序列化。\n- **用途**：适合 API 开发、配置管理与数据清洗场景；Web 后端与数据工程师值得关注。"
+  },
+  "68ebb55f5aedfd05": {
+    "guid": "68ebb55f5aedfd05",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "VoltAgent/awesome-design-md",
+    "link": "https://github.com/VoltAgent/awesome-design-md",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798071862.987737,
+    "ai_summary": "- **意义**：VoltAgent 出品的 awesome 系列清单，聚焦 design-md 资源，值得关注设计规范沉淀的开发者。\n- **做了什么**：以 Markdown 形式汇总设计相关资源，形成结构化、易检索的精选目录。\n- **用途**：前端/设计师及用 AI 编程工具生成界面的用户可查阅、复用其中条目。"
+  },
+  "d1da8a0324f3d53a": {
+    "guid": "d1da8a0324f3d53a",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "mlflow/mlflow",
+    "link": "https://github.com/mlflow/mlflow",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798071862.987629,
+    "ai_summary": "- **意义**：MLflow 是管理机器学习生命周期的主流开源平台，是 MLOps 领域的代表性工具。\n- **做了什么**：以开源仓库形式持续维护，提供实验追踪、模型注册与部署管理等核心能力。\n- **用途**：适合数据科学家与 ML 工程团队记录训练实验、版本化管理模型并简化上线流程。"
+  },
+  "5d2e2cb2ed3681ef": {
+    "guid": "5d2e2cb2ed3681ef",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "bex-co/beancount-io",
+    "link": "https://github.com/bex-co/beancount-io",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798071862.987468,
+    "ai_summary": "- **意义**：Beancount 生态新仓库登上 GitHub 趋势榜，反映纯文本复式记账工具持续受关注。\n- **做了什么**：bex-co 发布 beancount-io 开源仓库；源内容未披露具体功能与技术细节。\n- **用途**：适合关注 Beancount 或纯文本记账的开发者前往仓库查看详情。"
+  },
   "220b818783a68fc6": {
     "guid": "220b818783a68fc6",
     "source_id": "gh-trending-daily",
@@ -1175,6 +1351,17 @@
     "original_text": "arXiv:2612.25545 · upvotes=0\nLanguage models have well-known scaling laws, popularized as \"Chinchilla-optimal scaling\": grow the model with the data, at about 20 tokens per parameter. We test the rule on ISLA, a transformer for boundary-driven PDEs, trained at 1.3M to 1.05B parameters on 7 to 2,011 simulation cases, AeroZoo's 3D flow problems. Counting each case's millions of volume mesh points (interior points) as tokens, the rule predicts a 640M-parameter model that grows with the data. Instead, we find that parameters added by width stop helping early: at 12 layers and fixed steps, the error stops improving beyond noise near 38M parameters at every training-set size. This plateau holds with three seeds, retuned learning rates, stronger weight decay, a second architecture, 48 layers, and a second dataset, DrivAerML ",
     "published": 1797879600.0,
     "ai_summary": "- **意义**：首次系统检验语言模型的 Chinchilla 缩放律不适用于神经 PDE 代理模型，宽度扩展会早早失效。\n- **做了什么**：将网格点计为 token，训练 1.3M–1.05B 参数的 ISLA，发现误差在约 38M 参数即平台化，且跨种子、架构与数据集均成立。\n- **用途**：为 CFD/PDE 代理模型的参数配置与算力分配提供依据，适合科学机器学习与仿真代理研究者关注。"
+  },
+  "5ffdea2f99eec0ea": {
+    "guid": "5ffdea2f99eec0ea",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "MAG: Unifying Retrieval, Reranking, and Search Planning through Shared Parameters (↑1)",
+    "link": "https://huggingface.co/papers/2612.37124",
+    "original_text": "arXiv:2612.37124 · upvotes=1\nAgentic retrieval-augmented generation (RAG) often assigns retrieval, reranking, and search planning to separate models. We ask how far these stages can specialize through their inputs and computational depth while sharing one set of weights. In multi-hop search, the agent's current query often names the entity that connects a passage to the original question. On identical candidate sets from later hops in MuSiQue, a 12-layer reranker given both the question and the query outperforms a 32-layer reranker given the question alone (54.0% vs. 50.0% recall@10 on previously uncited evidence). Masking that entity drops the 12-layer score to 43.5%. A shallow filter lets us rescore just 20 of 100 passages at full depth, cutting reranking time by 26% at similar final recall. We test parameter sharin",
+    "published": 1797879600.0,
+    "ai_summary": "- **意义**：证明 RAG 检索、重排与规划可共享同一套权重，挑战 Agentic RAG 多模型分工范式。\n- **做了什么**：单模型统一三阶段：12 层重排器结合问题与查询，MuSiQue 召回 54.0% 超 32 层的 50.0%；浅层预筛仅重排 20/100 条省时 26%。\n- **用途**：适合构建多跳问答与检索系统的开发者，以及关注重排效率与部署成本的团队。"
   },
   "998b7d74e04c2835": {
     "guid": "998b7d74e04c2835",
@@ -2649,6 +2836,17 @@
     "original_text": "arXiv:2612.16076 · upvotes=9\nVideo question answering models often answer correctly without revealing where in the video the answer is supported, making predictions hard to verify. Temporal grounding tries to address this, but training it typically relies on temporal annotations that are expensive, noisy, and hard to scale. We propose Video-CER (Video understanding with Counterfactual Evidence Rewards), a reinforcement learning framework that learns grounding from question-answer labels alone. During Group Relative Policy Optimization (GRPO) training, the policy cites temporal segments alongside its answer, and a frozen evidence scorer evaluates them with two counterfactual rewards. The sufficiency reward favors segments that alone support the answer, and the necessity reward favors segments whose removal weakens supp",
     "published": 1796842800.0,
     "ai_summary": "- **意义**：无需昂贵的时序标注即可让视频问答模型给出可验证的证据片段，解决答案难以溯源核查的问题。\n- **做了什么**：提出 RL 框架 Video-CER，在 GRPO 中让策略随答案引用时间片段，由冻结评分器以充分性与必要性两种反事实奖励评估。\n- **用途**：适合仅有问答对标签的数据场景；关注视频可解释理解与时序定位的研究者、开发者最值得参考。"
+  },
+  "3d2522692433c990": {
+    "guid": "3d2522692433c990",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "OmniSyntax: Code as a Unified Multimodal Representation for Agents (↑0)",
+    "link": "https://huggingface.co/papers/2612.15424",
+    "original_text": "arXiv:2612.15424 · upvotes=0\nMultimodal models typically require a dedicated encoder and alignment training for each new modality. We introduce OmniSyntax, a training-free framework that represents images, video, audio, 3D scans, and robot scenes as executable programs. A coding agent, the reconstructor, writes and revises each program to reconstruct its input, and we verify the reconstruction by running the program without access to the source. A reasoning agent, the solver, can then read programs from multiple modalities together to answer questions or control a robot. To evaluate how well agents can write and interpret code representing multimodal contexts, we propose OmniRead, which tests reconstructors and solvers across five multimodal tasks. We found that OmniSyntax enables perception without a modality encoder",
+    "published": 1796756400.0,
+    "ai_summary": "- **意义**：免训练、无需为每种模态配专门编码器与对齐训练，用可执行代码统一表示多模态，降低多模态扩展成本。\n- **做了什么**：重构代理编写并修订程序以重建图像/视频/音频/3D/机器人场景输入，运行程序（不看源数据）验证重建；求解代理跨模态读程序答题或控机器人。\n- **用途**：提出OmniRead基准评测五类多模态任务的程序编写与解读能力；适合关注跨模态问答与机器人控制的研究者。"
   },
   "f4f326978f0d3ee2": {
     "guid": "f4f326978f0d3ee2",

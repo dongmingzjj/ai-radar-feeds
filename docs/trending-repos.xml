@@ -5,8 +5,152 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml</link>
     <description>Trendshift 实时趋势/Signal + GitHub Trending + 近 30 天新热 AI 仓库 + HelloGitHub</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 23 Dec 2026 21:24:53 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 00:26:56 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[GH Trending Weekly] google-gemini/gemini-skills (Python · 2,498 stars this week)</title>
+      <link>https://github.com/google-gemini/gemini-skills</link>
+      <guid isPermaLink="false">a5162c6970727957</guid>
+      <pubDate>Thu, 24 Dec 2026 00:24:23 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Google 官方为 Gemini 推出的技能库，本周新增 2,498 星，热度显示开发者关注 Gemini 生态集成。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提供面向 Gemini API、SDK 及模型/Agent 交互的技能集合，以 Python 实现。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合需在 Python 中调用 Gemini 能力或构建 Agent 交互的开发者参考复用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Weekly）· <a href='https://github.com/google-gemini/gemini-skills'>查看原文 ↗</a></p><p style='margin:0'>Python · 2,498 stars this week — Skills for the Gemini API, SDK and model/agent interactions</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Weekly] fastrepl/anarlog (Rust · 3,416 stars this week)</title>
+      <link>https://github.com/fastrepl/anarlog</link>
+      <guid isPermaLink="false">8cfb1c96f528538a</guid>
+      <pubDate>Thu, 24 Dec 2026 00:24:23 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：隐私优先的开源会议 AI 笔记本，无机器人、数据留本机，填补私密会议记录空白，本周涨 3,416 星。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：用 Rust/GPUI 构建原生应用，数据存本地 SQLite，支持 BYOK 自带密钥，定位为 Granola 替代品。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合需记录会议但不放心云端处理的用户；自带 API 密钥即可在本地使用 AI 笔记功能。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Weekly）· <a href='https://github.com/fastrepl/anarlog'>查看原文 ↗</a></p><p style='margin:0'>Rust · 3,416 stars this week — Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] vllm-project/vllm (Python · 55 stars today)</title>
+      <link>https://github.com/vllm-project/vllm</link>
+      <guid isPermaLink="false">b76c69ac5d6814c7</guid>
+      <pubDate>Thu, 24 Dec 2026 00:24:23 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：LLM 推理服务领域的热门开源项目，当日新增 55 星，入选 GitHub Trending。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提供高吞吐、内存高效的 LLM 推理与 serving 引擎，以 Python 实现。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合需要本地部署或大规模提供大模型推理服务的开发者与团队使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/vllm-project/vllm'>查看原文 ↗</a></p><p style='margin:0'>Python · 55 stars today — A high-throughput and memory-efficient inference and serving engine for LLMs</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] dmlc/xgboost (C++ · 5 stars today)</title>
+      <link>https://github.com/dmlc/xgboost</link>
+      <guid isPermaLink="false">af0236f6eaf44be6</guid>
+      <pubDate>Thu, 24 Dec 2026 00:24:23 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：梯度提升树领域的标杆开源库，以可扩展、可移植和分布式能力成为结构化数据建模的主流选择。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提供可扩展、可移植、分布式的梯度提升实现（GBDT/GBRT/GBM），支持 Python、R、Java、Scala、C 等多语言。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合表格数据预测任务；可部署于单机或 Hadoop、Spark、Dask、Flink 等分布式环境，面向数据科学从业者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/dmlc/xgboost'>查看原文 ↗</a></p><p style='margin:0'>C++ · 5 stars today — Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] golang/go (Go · 45 stars today)</title>
+      <link>https://github.com/golang/go</link>
+      <guid isPermaLink="false">eca6b0fe82b24665</guid>
+      <pubDate>Thu, 24 Dec 2026 00:24:23 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：golang/go 是 Go 语言的官方仓库，登上趋势榜反映开发者社区对 Go 语言的持续关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：进入 GitHub 每日趋势榜，今日新增 45 stars；来源未提及具体版本改动或功能更新。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合 Go 开发者与学习者跟进官方动态、查阅语言源码与 issue，关注工程实践中的语言演进。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/golang/go'>查看原文 ↗</a></p><p style='margin:0'>Go · 45 stars today — The Go programming language</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] sveltejs/svelte (JavaScript · 24 stars today)</title>
+      <link>https://github.com/sveltejs/svelte</link>
+      <guid isPermaLink="false">f7e4d6a34e580c05</guid>
+      <pubDate>Thu, 24 Dec 2026 00:24:23 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Svelte 是长期备受关注的主流 JavaScript 前端框架，本次再登 GitHub Trending（24 星），热度持续。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：官方定位为&quot;web development for the rest of us&quot;，主打让 Web 开发更简单易上手。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合构建现代 Web 界面；前端开发者与关注生态动态者可通过其仓库跟进进展。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/sveltejs/svelte'>查看原文 ↗</a></p><p style='margin:0'>JavaScript · 24 stars today — web development for the rest of us</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] solidjs/solid (TypeScript)</title>
+      <link>https://github.com/solidjs/solid</link>
+      <guid isPermaLink="false">cd7fac79b44bf129</guid>
+      <pubDate>Thu, 24 Dec 2026 00:24:23 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：GitHub 热榜上的前端 UI 库 Solid，以声明式、高效、灵活为核心卖点，值得关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提供一个基于 TypeScript 的声明式 JavaScript 库，用于构建用户界面。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合需要高效、灵活 UI 方案的前端开发者；通过 GitHub 仓库 solidjs/solid 获取使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/solidjs/solid'>查看原文 ↗</a></p><p style='margin:0'>TypeScript — A declarative, efficient, and flexible JavaScript library for building user interfaces.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] apache/kafka (Java · 17 stars today)</title>
+      <link>https://github.com/apache/kafka</link>
+      <guid isPermaLink="false">b8131819601cd801</guid>
+      <pubDate>Thu, 24 Dec 2026 00:24:23 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Apache Kafka 是分布式事件流领域最核心的开源项目，登上 Trending 体现其持续影响力。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：Java 实现的分布式事件流平台，支持大规模事件的采集、存储与流式处理，今日获 17 stars。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合构建高吞吐、可扩展的实时事件流系统；后端与数据工程师值得持续关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/apache/kafka'>查看原文 ↗</a></p><p style='margin:0'>Java · 17 stars today — Apache Kafka - A distributed event streaming platform</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] pydantic/pydantic (Python · 34 stars today)</title>
+      <link>https://github.com/pydantic/pydantic</link>
+      <guid isPermaLink="false">b4612337cd6af90d</guid>
+      <pubDate>Thu, 24 Dec 2026 00:24:23 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Python 生态数据校验的基础库，GitHub 热榜活跃（今日 34 星），值得持续关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：基于 Python 类型提示实现数据验证，自动校验数据是否符合声明的类型约束。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合 API 参数校验、配置管理等场景，需要数据验证的 Python 开发者值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/pydantic/pydantic'>查看原文 ↗</a></p><p style='margin:0'>Python · 34 stars today — Data validation using Python type hints</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] mlflow/mlflow (Python · 14 stars today)</title>
+      <link>https://github.com/mlflow/mlflow</link>
+      <guid isPermaLink="false">e412dcb491f8eac8</guid>
+      <pubDate>Thu, 24 Dec 2026 00:24:23 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：开源 AI 工程平台，统一覆盖 Agents、LLM 与传统 ML 模型的管理需求。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提供调试、评估、监控与优化能力，并支持成本控制及模型与数据的访问管理。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合各规模团队构建运维生产级 AI 应用，需统一管控模型与数据者尤甚。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/mlflow/mlflow'>查看原文 ↗</a></p><p style='margin:0'>Python · 14 stars today — The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] FareedKhan-dev/kimi-k3-in-c</title>
+      <link>https://github.com/FareedKhan-dev/kimi-k3-in-c</link>
+      <guid isPermaLink="false">9aaeaa32ec85ae18</guid>
+      <pubDate>Thu, 24 Dec 2026 00:24:22 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将前沿模型 Kimi K3 以纯 C 从零实现，是理解大模型底层机制的稀缺开源教材。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：用 C 语言复现 Kimi K3 的模型架构与推理流程，从零构建而非调用框架。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合想吃透 LLM 内部实现、练习底层编程的开发者，可 clone 后阅读和运行。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/FareedKhan-dev/kimi-k3-in-c'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] Zafer-Liu/hivedock</title>
+      <link>https://github.com/Zafer-Liu/hivedock</link>
+      <guid isPermaLink="false">e92a53e719da7f9f</guid>
+      <pubDate>Thu, 24 Dec 2026 00:24:22 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：原文仅含无效 HTML 片段，无实质描述，暂无法评估该项目价值。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：来源内容未提供 hivedock 的功能、技术方案或任何改动说明。</p>
+<p style='margin:4px 0'><strong>用途</strong>：需访问 GitHub 仓库 https://github.com/Zafer-Liu/hivedock 查看详情。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/Zafer-Liu/hivedock'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] pydantic/pydantic</title>
+      <link>https://github.com/pydantic/pydantic</link>
+      <guid isPermaLink="false">094f3943dc981580</guid>
+      <pubDate>Thu, 24 Dec 2026 00:24:22 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Pydantic 是 Python 生态中广泛使用的数据校验库，登上趋势榜说明其在社区中持续保持高热度。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：基于 Python 类型注解定义数据模型，自动完成数据验证、解析与序列化。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合 API 开发、配置管理与数据清洗场景；Web 后端与数据工程师值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/pydantic/pydantic'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] VoltAgent/awesome-design-md</title>
+      <link>https://github.com/VoltAgent/awesome-design-md</link>
+      <guid isPermaLink="false">68ebb55f5aedfd05</guid>
+      <pubDate>Thu, 24 Dec 2026 00:24:22 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：VoltAgent 出品的 awesome 系列清单，聚焦 design-md 资源，值得关注设计规范沉淀的开发者。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：以 Markdown 形式汇总设计相关资源，形成结构化、易检索的精选目录。</p>
+<p style='margin:4px 0'><strong>用途</strong>：前端/设计师及用 AI 编程工具生成界面的用户可查阅、复用其中条目。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/VoltAgent/awesome-design-md'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] mlflow/mlflow</title>
+      <link>https://github.com/mlflow/mlflow</link>
+      <guid isPermaLink="false">d1da8a0324f3d53a</guid>
+      <pubDate>Thu, 24 Dec 2026 00:24:22 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：MLflow 是管理机器学习生命周期的主流开源平台，是 MLOps 领域的代表性工具。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：以开源仓库形式持续维护，提供实验追踪、模型注册与部署管理等核心能力。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合数据科学家与 ML 工程团队记录训练实验、版本化管理模型并简化上线流程。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/mlflow/mlflow'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] bex-co/beancount-io</title>
+      <link>https://github.com/bex-co/beancount-io</link>
+      <guid isPermaLink="false">5d2e2cb2ed3681ef</guid>
+      <pubDate>Thu, 24 Dec 2026 00:24:22 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Beancount 生态新仓库登上 GitHub 趋势榜，反映纯文本复式记账工具持续受关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：bex-co 发布 beancount-io 开源仓库；源内容未披露具体功能与技术细节。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合关注 Beancount 或纯文本记账的开发者前往仓库查看详情。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/bex-co/beancount-io'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
     <item>
       <title>[GH Trending Daily] alibaba/open-code-review (Go · 419 stars today)</title>
       <link>https://github.com/alibaba/open-code-review</link>
@@ -402,150 +546,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：仓库名 get-cheap-gpt 直指低成本调用 GPT 类模型，主打省钱方向，值得关注。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：原文仅返回仓库名 getcheap-dev/get-cheap-gpt 及链接，正文未加载出有效描述。</p>
 <p style='margin:4px 0'><strong>用途</strong>：想降低 GPT 使用成本的开发者可访问 GitHub 仓库查看详情，勿基于名称臆断功能。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/getcheap-dev/get-cheap-gpt'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] getcheap-dev/get-cheap-claude</title>
-      <link>https://github.com/getcheap-dev/get-cheap-claude</link>
-      <guid isPermaLink="false">2998bd0206798964</guid>
-      <pubDate>Mon, 21 Dec 2026 03:15:37 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该项目主打降低 Claude 的使用成本，对预算有限的 AI 开发者有参考价值。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：原文仅含仓库名与链接，未见具体技术方案或改动细节，无法进一步概括。</p>
-<p style='margin:4px 0'><strong>用途</strong>：需要低成本接入 Claude 的开发者可访问仓库查阅实际实现与用法。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/getcheap-dev/get-cheap-claude'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] GuangYiDing/OPPO-Pad-Mini-macOS-Release</title>
-      <link>https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release</link>
-      <guid isPermaLink="false">5355fb21c2bc6bb7</guid>
-      <pubDate>Mon, 21 Dec 2026 03:15:37 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为 OPPO Pad Mini 用户提供 macOS 平台的发布版资源入口，补齐该平板在 Mac 侧的配套获取渠道。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：以 GitHub Release 形式分发 OPPO Pad Mini 相关软件在 macOS 平台的发布版本。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合在 Mac 上搭配使用 OPPO Pad Mini 的用户，可从仓库直接下载所需发布版。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] waychefprize/lossless-scaling</title>
-      <link>https://github.com/waychefprize/lossless-scaling</link>
-      <guid isPermaLink="false">8f3ca8ff3ee7d27c</guid>
-      <pubDate>Mon, 21 Dec 2026 00:15:28 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：登上 Trendshift 热榜的开源仓库，主题指向“无损缩放”，热度信号值得关注。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：原文抓取内容为空（仅残留页面样式代码），具体技术方案无法确认。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合关注无损缩放/画质增强方向者，自行访问仓库获取实际功能详情。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/waychefprize/lossless-scaling'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] Leonxlnx/cinetic</title>
-      <link>https://github.com/Leonxlnx/cinetic</link>
-      <guid isPermaLink="false">c9e96afb8c8d86f2</guid>
-      <pubDate>Sun, 20 Dec 2026 18:14:19 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Leonxlnx/cinetic 仓库登上 Trendshift Daily 趋势榜，说明近期在 GitHub 获得关注。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：原文仅捕获到页面 HTML 片段，项目具体功能与技术细节无法解析，仅能确认仓库名称。</p>
-<p style='margin:4px 0'><strong>用途</strong>：想了解详情者可点链接查看仓库 README；适合追踪 GitHub 趋势的读者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/Leonxlnx/cinetic'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Weekly] Leonxlnx/cinetic (TypeScript · 3,162 stars this week)</title>
-      <link>https://github.com/Leonxlnx/cinetic</link>
-      <guid isPermaLink="false">de324d4f1101b97c</guid>
-      <pubDate>Sun, 20 Dec 2026 15:14:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将宣传影片与动效设计变为代码驱动的产物，由编程 Agent 执导，本周获 3,162 stars，受关注度高。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提供基于 TypeScript 的方案，用代码生成电影级发布影片与动态设计，交互由编码 Agent 指挥。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合需程序化产出产品发布视频、动效的开发者与团队，可通过自己的编码 Agent 集成使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Weekly）· <a href='https://github.com/Leonxlnx/cinetic'>查看原文 ↗</a></p><p style='margin:0'>TypeScript · 3,162 stars this week — Cinematic launch films and motion design from code, directed by your coding agent.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Daily] google-research/harness2 (Python · 357 stars today)</title>
-      <link>https://github.com/google-research/harness2</link>
-      <guid isPermaLink="false">65debc5afd5ca44c</guid>
-      <pubDate>Sun, 20 Dec 2026 15:13:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Google Research 官方新仓库上线即登 GitHub 日榜（今日 357 星），热度信号明确，值得关注。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：来源信息有限，仅确认其为 Python 项目；具体方案与功能需查阅仓库 README 确认。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合追踪 Google 前沿研究、希望第一时间评估新开源工具的研究者与工程师。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/google-research/harness2'>查看原文 ↗</a></p><p style='margin:0'>Python · 357 stars today — </p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Daily] antirez/ds4 (C · 202 stars today)</title>
-      <link>https://github.com/antirez/ds4</link>
-      <guid isPermaLink="false">2d53d8039a4844b9</guid>
-      <pubDate>Sun, 20 Dec 2026 15:13:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Redis 作者 antirez 推出 DeepSeek 4 Flash/PRO 本地推理引擎，让大模型可在自有设备上离线运行。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：用 C 语言实现覆盖 Metal、CUDA、ROCm 三大 GPU 后端的推理引擎，同时支持苹果、NVIDIA 与 AMD 硬件。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合想在 Mac/N 卡/A 卡上本地部署 DeepSeek 4 的开发者与研究者；单日获 202 stars，热度高。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/antirez/ds4'>查看原文 ↗</a></p><p style='margin:0'>C · 202 stars today — DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Daily] 1jehuang/jcode (Rust · 180 stars today)</title>
-      <link>https://github.com/1jehuang/jcode</link>
-      <guid isPermaLink="false">34de31f665a2b23d</guid>
-      <pubDate>Sun, 20 Dec 2026 15:13:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Rust 实现的高性能编码 Agent 运行框架，今日获 180 星，聚焦重型多 Agent 开发场景。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：用 Rust 构建编码 Agent harness，专为繁重的多 Agent 协作开发工作流设计以提升性能。</p>
-<p style='margin:4px 0'><strong>用途</strong>：需要大规模运行多 Agent 编码任务的团队和 AI 开发工具链构建者值得关注与部署。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/1jehuang/jcode'>查看原文 ↗</a></p><p style='margin:0'>Rust · 180 stars today — High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Daily] ag-ui-protocol/ag-ui (TypeScript · 94 stars today)</title>
-      <link>https://github.com/ag-ui-protocol/ag-ui</link>
-      <guid isPermaLink="false">7df71792c1129cac</guid>
-      <pubDate>Sun, 20 Dec 2026 15:13:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为 Agent 与用户界面交互建立标准协议，推动智能体能力直接进入前端应用层。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：推出 AG-UI 协议（TypeScript 实现），定义 Agent 接入前端应用的交互规范。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合需要在 Web 前端集成 AI Agent 的开发者与相关框架作者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/ag-ui-protocol/ag-ui'>查看原文 ↗</a></p><p style='margin:0'>TypeScript · 94 stars today — AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] khanhduytran0/3uFPSync</title>
-      <link>https://github.com/khanhduytran0/3uFPSync</link>
-      <guid isPermaLink="false">1ac5fae4b6e1069d</guid>
-      <pubDate>Sun, 20 Dec 2026 15:13:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：khanhduytran0（LiveContainer 作者）新开源项目，名称指向 3uTools 场景的 FPS 同步，值得留意。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：原文仅含仓库名与链接，正文为空页面片段，未披露具体功能或技术方案。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合关注 iOS 工具与帧率解锁的用户，自行访问 GitHub 仓库核实详情。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/khanhduytran0/3uFPSync'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] google/GNM</title>
-      <link>https://github.com/google/GNM</link>
-      <guid isPermaLink="false">5351afe426e8d63b</guid>
-      <pubDate>Sun, 20 Dec 2026 12:13:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Google 旗下开源项目 GNM 登上 Trendshift Daily 趋势榜，近期受社区关注。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：抓取到的原文仅含页面样式代码片段，未提供项目简介或技术细节。</p>
-<p style='margin:4px 0'><strong>用途</strong>：具体功能暂无法确认，建议直接访问 GitHub 仓库核实后再决定是否跟进。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/google/GNM'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Weekly] Ray-lea/Argus (Rust · 11,610 stars this week)</title>
-      <link>https://github.com/Ray-lea/Argus</link>
-      <guid isPermaLink="false">eb89b8f0219e66a6</guid>
-      <pubDate>Sun, 20 Dec 2026 09:02:52 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Rust + GPUI 打造的现代 Windows 任务管理器，单周 11,610 星，显示对更现代系统工具的需求。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：基于 Rust 与 GPUI Kit 框架重新实现 Windows 任务管理器，提供现代化界面体验。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合想替代系统自带任务管理器的 Windows 用户，以及关注 Rust GUI 开发的开发者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Weekly）· <a href='https://github.com/Ray-lea/Argus'>查看原文 ↗</a></p><p style='margin:0'>Rust · 11,610 stars this week — 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Weekly] shanraisshan/claude-code-best-practice (HTML · 4,166 stars this week)</title>
-      <link>https://github.com/shanraisshan/claude-code-best-practice</link>
-      <guid isPermaLink="false">20ccf2b872167f87</guid>
-      <pubDate>Sun, 20 Dec 2026 09:02:52 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Claude Code 最佳实践合集本周获 4,166 星登热榜，反映开发者对 AI 编程方法论的迫切需求。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：以 HTML 文档形式汇总实践经验，主张从 vibe coding 转向 agentic engineering。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合 Claude Code 使用者参考，改进提示与工作流，让 AI 编程更可控、更工程化。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Weekly）· <a href='https://github.com/shanraisshan/claude-code-best-practice'>查看原文 ↗</a></p><p style='margin:0'>HTML · 4,166 stars this week — from vibe coding to agentic engineering - practice makes claude perfect</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Weekly] mksglu/context-mode (JavaScript · 5,515 stars this week)</title>
-      <link>https://github.com/mksglu/context-mode</link>
-      <guid isPermaLink="false">f46a3160c7e243d8</guid>
-      <pubDate>Sun, 20 Dec 2026 09:02:52 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：本地免费开源插件，将工具输出挡在代理上下文之外且零遥测，直击上下文浪费痛点。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：用沙箱隔离工具输出，配合 SQLite FTS5 按需检索，上下文字节减少 99%。</p>
-<p style='margin:4px 0'><strong>用途</strong>：兼容 Claude Code、Codex、Gemini CLI 等 11 个编码代理，适合重度代理开发者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Weekly）· <a href='https://github.com/mksglu/context-mode'>查看原文 ↗</a></p><p style='margin:0'>JavaScript · 5,515 stars this week — Free, local plugin that keeps tool output out of your coding agent&#x27;s context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Weekly] openai/plugins (JavaScript · 3,634 stars this week)</title>
-      <link>https://github.com/openai/plugins</link>
-      <guid isPermaLink="false">8a50204f9e18c56a</guid>
-      <pubDate>Sun, 20 Dec 2026 09:02:52 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：OpenAI 官方插件仓库单周获 3,634 星、登上 GitHub 周趋势，凸显 AI 插件生态的高热度。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：OpenAI 以 JavaScript 在 GitHub 公开其插件（Plugins）项目，代码与相关资料集中于该仓库。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合开发者浏览代码、跟进更新并参与贡献，构建 AI 插件生态者尤其值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Weekly）· <a href='https://github.com/openai/plugins'>查看原文 ↗</a></p><p style='margin:0'>JavaScript · 3,634 stars this week — OpenAI Plugins</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Weekly] twobirdsfly/Hentai-Park (TypeScript · 11,441 stars this week)</title>
-      <link>https://github.com/twobirdsfly/Hentai-Park</link>
-      <guid isPermaLink="false">1fdc9d30ab13054f</guid>
-      <pubDate>Sun, 20 Dec 2026 09:02:52 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将分散的成人内容源整合进单一客户端，本周获 1.1 万+ stars，反映聚合类工具的高需求。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：以 TypeScript 构建跨平台客户端，聚合图集、视频、音声、小说与游戏资源，支持搜索、排行榜、订阅追更与离线下载。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合成年用户统一访问多源内容并注重隐私保护；开发者可参考其多类型资源聚合与跨端架构。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Weekly）· <a href='https://github.com/twobirdsfly/Hentai-Park'>查看原文 ↗</a></p><p style='margin:0'>TypeScript · 11,441 stars this week — 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls</p></div>]]></description>
     </item>
   </channel>
 </rss>
