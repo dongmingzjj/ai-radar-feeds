@@ -1649,6 +1649,17 @@
     "published": 1797879600.0,
     "ai_summary": "- **意义**：突破“球员可互换”假设，用技能画像替代球员ID嵌入，缓解数据稀缺、过拟合及陌生球员无法预测的问题。\n- **做了什么**：将球员建模为独立智能体，以赛前俱乐部赛季统计与评分刻画其习惯和能力，在每个持球动作预测动作类型与传球意图。\n- **用途**：在2022世界杯转播追踪数据上验证，适合足球战术分析、赛事预测模型研究者及球探、解说等从业者关注。"
   },
+  "56f78bbaf4d48495": {
+    "guid": "56f78bbaf4d48495",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Neural Cellular Automata for Combinatorial Optimization (↑1)",
+    "link": "https://huggingface.co/papers/2612.37874",
+    "original_text": "arXiv:2612.37874 · upvotes=1\nPopular heuristics for solving combinatorial optimization problems on graphs, such as greedy descent, simulated annealing, and Langevin-based samplers, often rely on local search and sampling methods. These methods use hand-designed rules to explore the space of feasible solutions. In contrast, neural solvers learn a distribution over the space of feasible solutions, with the goal of assigning more mass to low-energy samples. However, they do not consistently outperform strong sampling methods and can show a significant decrease in performance on unfamiliar graph families. In this work, we investigate whether a learned neural local rule can compete with both traditional heuristics and neural solvers while also transferring to unseen graph families. We introduce Neural Cellular Automata for",
+    "published": 1797879600.0,
+    "ai_summary": "- **意义**：针对神经求解器在新图族上性能骤降的痛点，探索可学习的局部规则能否替代手工设计启发式。\n- **做了什么**：提出神经元胞自动机（NCA），学习神经局部规则求解图上组合优化，兼顾传统启发式与神经求解器。\n- **用途**：适用于图上组合优化求解，尤其面向需要跨图族泛化能力的研究者与工程师。"
+  },
   "998b7d74e04c2835": {
     "guid": "998b7d74e04c2835",
     "source_id": "hf-blog",
@@ -2121,6 +2132,17 @@
     "original_text": "arXiv:2612.33904 · upvotes=1\n3D Gaussian Splatting delivers real-time, high-fidelity view synthesis but lacks explicit object-level decomposition, limiting its use in interactive applications requiring object manipulation. Existing methods address this by attaching learnable identity features to Gaussians and optimizing them through rendered 2D masks. However, this rendering-based formulation ties object identity to image-space supervision rather than complete 3D object structure, leaving occluded, partially visible and interior Gaussians poorly constrained. We introduce GAIN-GS (Geometry-Anchored INstance segmentation for Gaussian Splatting), a framework that reformulates 3D instance segmentation as a direct, in-scene Gaussian classification problem. First, a median-depth pixel-to-Gaussian correspondence anchors 2D m",
     "published": 1797793200.0,
     "ai_summary": "- **意义**：为3D高斯场景补上物体级分解，解决现有方法对遮挡与内部高斯身份约束不足的问题，打通交互式应用的关键短板。\n- **做了什么**：提出GAIN-GS，将3D实例分割重构为场景内高斯的直接分类问题，并用中值深度的像素-高斯对应锚定2D掩码监督。\n- **用途**：适用于需实时视角合成且要求物体操控的3D交互场景，3DGS实例分割方向的研究者值得关注。"
+  },
+  "eab2284ed62069e7": {
+    "guid": "eab2284ed62069e7",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "OmniSpeak: Holistic Speaker Grounding of Who, Where, and When in the Wild (↑1)",
+    "link": "https://huggingface.co/papers/2612.35372",
+    "original_text": "arXiv:2612.35372 · upvotes=1\nActive speaker detection (ASD) determines speaking activity from pre-extracted face tracks, while active speaker localization (ASL) additionally locates speakers through a cascaded detection, tracking, and classification pipeline. We present OmniSpeak, a unified framework that jointly localizes visible speakers and predicts their speaking activity directly from full-frame video. Building on the observation that audio-visual synchronization provides spatial cues for speaker localization, we pretrain dense synchronization across image regions. A query-based decoder then enables end-to-end speaker localization and speaking activity prediction. We further introduce MovieTalk, a 21.9-hour feature-film benchmark with frame-level annotations of on-screen speakers and off-screen speech. OmniSpeak ",
+    "published": 1797793200.0,
+    "ai_summary": "- **意义**：将说话人定位与说话活动预测统一为端到端框架，摆脱级联流水线与预提取人脸轨迹的限制。\n- **做了什么**：利用音画同步的空间线索，预训练区域级密集同步，再用查询式解码器从全帧视频联合预测；并发布21.9小时电影基准MovieTalk。\n- **用途**：面向电影、野外视频等多说话人复杂场景的视听分析，值得多模态感知研究者与开发者关注。"
   },
   "f7f1ed4a0f455fac": {
     "guid": "f7f1ed4a0f455fac",
@@ -3420,6 +3442,17 @@
     "published": 1798110424.0,
     "ai_summary": "- **意义**：以数字方式保存柏林墙被拆除前的原始面貌，兼具历史档案与数字人文价值。\n- **做了什么**：将 5.3 公里柏林墙重建为 3D 模型，并还原其 1984 年时期的涂鸦原貌。\n- **用途**：可在线浏览，适合历史教育、文化保存爱好者及 3D 建模/数字人文从业者参考。"
   },
+  "a83dad763d5a7541": {
+    "guid": "a83dad763d5a7541",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Wikimile: Pokémon Go for Wikipedia",
+    "link": "https://wikimile.com/",
+    "original_text": "Comments",
+    "published": 1798098677.0,
+    "ai_summary": "- **意义**：把 Wikipedia 阅读游戏化，借鉴 Pokémon Go 思路为知识类产品探索新的参与和留存方式。\n- **做了什么**：作者在 HN 发布 Wikimile，自称\"Pokémon Go for Wikipedia\"；帖子未披露具体玩法细节。\n- **用途**：适合想以游戏化方式发现百科词条的用户；关注内容游戏化的开发者值得参考。"
+  },
   "6a1b48070921720b": {
     "guid": "6a1b48070921720b",
     "source_id": "hn-show",
@@ -3452,6 +3485,28 @@
     "original_text": "Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io ) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files. Datasette Edit evolved from Datasette Lite - Datasette in your browser using WebAssembly and Pyodide - but with the new goal of supporting private file manipulation using editing tools that run entirely in your browser. Datasette Edit can optionally provide AI-powered exploration and cleaning operations, using a Datasette Agent backend that runs against your existing OpenRouter account. Tags: projects , youtube , datasette , webassembly , pyodide , datasette-lite , openrouter , datasette-agent",
     "published": 1798070115.0,
     "ai_summary": "- **意义**：将 Datasette 演进为纯浏览器端工具，可在本地私密完成 SQLite 数据库的创建、修改与清洗，兼顾隐私与低门槛。\n- **做了什么**：由 Datasette Lite（WebAssembly + Pyodide）演化而来，提供全浏览器内编辑能力，并可选接入 OpenRouter 账号实现 AI 辅助探索与清洗。\n- **用途**：适合需私密处理 SQLite 文件的用户，直接访问 edit.datasette.io 即可在浏览器中使用。"
+  },
+  "247c88dc66816bfa": {
+    "guid": "247c88dc66816bfa",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Elaris – A UX focused browser powered by Ladybird",
+    "link": "https://www.elarisbrowser.com/",
+    "original_text": "Comments",
+    "published": 1798060595.0,
+    "ai_summary": "- **意义**：在 Chromium 主导的市场中，基于独立引擎 Ladybird 打造浏览器，提供了差异化选择。\n- **做了什么**：发布 Elaris 浏览器，底层采用 Ladybird 引擎，定位为以用户体验为核心的浏览器。\n- **用途**：适合关注非主流浏览器引擎、Web 多样性与 UX 的开发者和早期采用者试用体验。"
+  },
+  "cc74e17558f51429": {
+    "guid": "cc74e17558f51429",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Say Sans – see how English sounds",
+    "link": "https://adam.am/saysans/",
+    "original_text": "Comments",
+    "published": 1798058069.0,
+    "ai_summary": "- **意义**：提出“看见英语发音”的新思路，为声音可视化与语言学习交叉领域提供了新尝试。\n- **做了什么**：开发者在 HN 展示 Say Sans 项目，核心是让英语的读音以可视化方式呈现。\n- **用途**：适合英语学习者、语音教学者及关注发音可视化的开发者访问链接试用体验。"
   },
   "1765cb99123afd60": {
     "guid": "1765cb99123afd60",

@@ -5,7 +5,7 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml</link>
     <description>精选 AI 一手信源与趋势仓库订阅源（Trendshift / GitHub Trending / HF Daily Papers / 模型与工程博客），每条保留原文并附 GLM-5.3-Flash 结构化中文导读。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 24 Dec 2026 15:28:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 18:28:14 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>[Trendshift Daily] future-agi/omega</title>
@@ -150,6 +150,15 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：以数字方式保存柏林墙被拆除前的原始面貌，兼具历史档案与数字人文价值。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：将 5.3 公里柏林墙重建为 3D 模型，并还原其 1984 年时期的涂鸦原貌。</p>
 <p style='margin:4px 0'><strong>用途</strong>：可在线浏览，适合历史教育、文化保存爱好者及 3D 建模/数字人文从业者参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://mackgrenfell.com/berlin-wall'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Wikimile: Pokémon Go for Wikipedia</title>
+      <link>https://wikimile.com/</link>
+      <guid isPermaLink="false">a83dad763d5a7541</guid>
+      <pubDate>Thu, 24 Dec 2026 07:51:17 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：把 Wikipedia 阅读游戏化，借鉴 Pokémon Go 思路为知识类产品探索新的参与和留存方式。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：作者在 HN 发布 Wikimile，自称&quot;Pokémon Go for Wikipedia&quot;；帖子未披露具体玩法细节。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合想以游戏化方式发现百科词条的用户；关注内容游戏化的开发者值得参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://wikimile.com/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
     <item>
       <title>[Trendshift Daily] 11charts/11charts</title>
@@ -366,6 +375,24 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将 Datasette 演进为纯浏览器端工具，可在本地私密完成 SQLite 数据库的创建、修改与清洗，兼顾隐私与低门槛。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：由 Datasette Lite（WebAssembly + Pyodide）演化而来，提供全浏览器内编辑能力，并可选接入 OpenRouter 账号实现 AI 辅助探索与清洗。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合需私密处理 SQLite 文件的用户，直接访问 edit.datasette.io 即可在浏览器中使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/23/datasette-edit/'>查看原文 ↗</a></p><p style='margin:0'>Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io ) provides a new way to use Datasette that&#x27;s designed to help create, modify, and clean SQLite database files. Datasette Edit evolved from Datasette Lite - Datasette in your browser using WebAssembly and Pyodide - but with the new goal of supporting private file manipulation using editing tools that run entirely in your browser. Datasette Edit can optionally provide AI-powered exploration and cleaning operations, using a Datasette Agent backend that runs against your existing OpenRouter account. Tags: projects , youtube , datasette , webassembly , pyodide , datasette-lite , openrouter , datasette-agent</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Elaris – A UX focused browser powered by Ladybird</title>
+      <link>https://www.elarisbrowser.com/</link>
+      <guid isPermaLink="false">247c88dc66816bfa</guid>
+      <pubDate>Wed, 23 Dec 2026 21:16:35 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：在 Chromium 主导的市场中，基于独立引擎 Ladybird 打造浏览器，提供了差异化选择。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：发布 Elaris 浏览器，底层采用 Ladybird 引擎，定位为以用户体验为核心的浏览器。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合关注非主流浏览器引擎、Web 多样性与 UX 的开发者和早期采用者试用体验。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://www.elarisbrowser.com/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Say Sans – see how English sounds</title>
+      <link>https://adam.am/saysans/</link>
+      <guid isPermaLink="false">cc74e17558f51429</guid>
+      <pubDate>Wed, 23 Dec 2026 20:34:29 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：提出“看见英语发音”的新思路，为声音可视化与语言学习交叉领域提供了新尝试。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：开发者在 HN 展示 Say Sans 项目，核心是让英语的读音以可视化方式呈现。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合英语学习者、语音教学者及关注发音可视化的开发者访问链接试用体验。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://adam.am/saysans/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
     <item>
       <title>[GH Trending Daily] alibaba/open-code-review (Go · 419 stars today)</title>
@@ -884,33 +911,6 @@ Post-training shapes LLM behavior, e.g., by aligning models with user preference
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：仓库名含&quot;awesome&quot;，推测为 AI Agent 技能资源的精选清单，值得关注其聚合价值。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：从命名看，该项目收集整理面向智能体的技能模块；原文未提供更多细节。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合开发 AI Agent 的开发者作为查找可复用技能与资源的入口。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/sickn33/agentic-awesome-skills'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[OpenAI News] An update on OpenAI’s approach to safety cases</title>
-      <link>https://openai.com/index/openai-safety-cases-update</link>
-      <guid isPermaLink="false">2d807b063b54739e</guid>
-      <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：OpenAI 公开其决定前沿模型训练“启停”的安全决策机制，是前沿实验室安全治理的重要参照。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：OpenAI 阐述以安全案例评估对齐、遏制与监控三方面，作为启动或暂停训练的判断依据。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合 AI 安全研究者、监管者与模型开发团队了解大模型训练前的风险评估实践。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：OpenAI News）· <a href='https://openai.com/index/openai-safety-cases-update'>查看原文 ↗</a></p><p style='margin:0'>OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Security monitoring your customers can rely on</title>
-      <link>https://vibe-eval.com/</link>
-      <guid isPermaLink="false">0e27cc0d640f9b9d</guid>
-      <pubDate>Tue, 22 Dec 2026 10:52:38 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：主打“客户可信赖”的安全监控新品，切中安全产品透明度与可信度这一痛点。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：作者在 Show HN 发布该项目，原文仅附链接，未披露具体技术方案与功能细节。</p>
-<p style='margin:4px 0'><strong>用途</strong>：有安全监控需求的团队可访问官网了解详情；关注安全 SaaS 的人值得留意。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://vibe-eval.com/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] ZhuLinsen/daily_stock_analysis</title>
-      <link>https://github.com/ZhuLinsen/daily_stock_analysis</link>
-      <guid isPermaLink="false">57efa9b29f4f214f</guid>
-      <pubDate>Tue, 22 Dec 2026 09:19:59 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：GitHub 上每日股票分析开源项目登上 Trendshift，反映开发者与投资者对股票研究工具的持续需求。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：项目围绕每日股票分析展开；原文未给出具体技术方案与功能细节，需查看仓库了解。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合关注每日行情研究的投资者与开发者，可访问 GitHub 仓库查看代码与使用方式。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/ZhuLinsen/daily_stock_analysis'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
     </item>
   </channel>
 </rss>

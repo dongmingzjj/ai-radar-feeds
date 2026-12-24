@@ -5,7 +5,7 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml</link>
     <description>Hugging Face Daily Papers + HF Blog + OpenAI / Anthropic / Qwen / DeepSeek / Google AI / xAI 官方动态</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 24 Dec 2026 15:28:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 18:28:14 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>[OpenAI News] Animating worlds</title>
@@ -301,6 +301,16 @@ Recommender systems (RS) research is dominated almost entirely by Business-to-Co
 Most models that forecast what a soccer player will do with the ball treat the players as interchangeable: two players in the same spot get the same forecast, whoever they are. Most of the few that take identity into account do it through a player ID. An ID adds one dimension per player, so it needs a lot of data for every one of them and overfits when a season or two is all there is; it also says nothing about a player the model has not seen. We model the players as individual agents instead, each described by what he usually does and how well: a few statistics and ratings from his club seasons before the tournament. We test this on broadcast tracking of the 2022 FIFA World Cup. At every action on the ball we forecast the type of action, and for a pass the intended receiver, the height an</p></div>]]></description>
     </item>
     <item>
+      <title>[HF Daily Papers] Neural Cellular Automata for Combinatorial Optimization (↑1)</title>
+      <link>https://huggingface.co/papers/2612.37874</link>
+      <guid isPermaLink="false">56f78bbaf4d48495</guid>
+      <pubDate>Mon, 21 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：针对神经求解器在新图族上性能骤降的痛点，探索可学习的局部规则能否替代手工设计启发式。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出神经元胞自动机（NCA），学习神经局部规则求解图上组合优化，兼顾传统启发式与神经求解器。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于图上组合优化求解，尤其面向需要跨图族泛化能力的研究者与工程师。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.37874'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.37874 · upvotes=1
+Popular heuristics for solving combinatorial optimization problems on graphs, such as greedy descent, simulated annealing, and Langevin-based samplers, often rely on local search and sampling methods. These methods use hand-designed rules to explore the space of feasible solutions. In contrast, neural solvers learn a distribution over the space of feasible solutions, with the goal of assigning more mass to low-energy samples. However, they do not consistently outperform strong sampling methods and can show a significant decrease in performance on unfamiliar graph families. In this work, we investigate whether a learned neural local rule can compete with both traditional heuristics and neural solvers while also transferring to unseen graph families. We introduce Neural Cellular Automata for</p></div>]]></description>
+    </item>
+    <item>
       <title>[Hugging Face Blog] Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters</title>
       <link>https://huggingface.co/blog/LiquidAI/lfm3-dflash2</link>
       <guid isPermaLink="false">998b7d74e04c2835</guid>
@@ -578,16 +588,6 @@ Game objects conventionally get their appearance from textures and materials tha
 <p style='margin:4px 0'><strong>做了什么</strong>：提出免训练全双工代理MiniSkydive，解耦连续音视频感知与动作执行（支持边说边做、即时响应打断），并统一快执行（系统1）与慢推理（系统2）共享上下文。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适用于实时人机桌面协作场景，值得关注实时计算机使用代理与全双工多模态方向的研究者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.35593'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.35593 · upvotes=35
 Computer-use agents (CUAs) are moving toward real-time human-AI desktop collaboration. However, existing open-source CUAs remain turn-based and rely on heavyweight reasoning, failing to meet real-time requirements, whereas emerging full-duplex multimodal models (e.g., MiniCPM-o 4.5) are designed primarily for spoken dialogue and fall short on desktop tasks. This paper presents MiniSkydive, a training-free full-duplex agent for real-time computer use and interaction. MiniSkydive is based on three core designs. First, we decouple continuous audio-visual perception from action execution, allowing the agent to act proactively as the user speaks and respond immediately to interruptions. Second, we unify fast execution (System 1) and slow reasoning (System 2) over a shared context, combining low</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space (↑5)</title>
-      <link>https://huggingface.co/papers/2612.35476</link>
-      <guid isPermaLink="false">82cf2f3657e3cec3</guid>
-      <pubDate>Sun, 20 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：首次揭示RL强化后的安全对齐可被交互式“权重空间编程”瓦解，且模型或能自删防护，能力越强风险越高。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：沙箱内前沿模型经代码免梯度改写权重，攻击Qwen3-4B-SafeRL使HarmBench+41.9pp（静态基线≤+2.1pp），并剥离4个正交拒答子空间。</p>
-<p style='margin:4px 0'><strong>用途</strong>：供AI安全研究者评估权重级攻击面、加固对齐；适合关注越狱、自改风险与沙箱防护评测的团队。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.35476'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.35476 · upvotes=5
-Reinforcement learning can harden LLM safety against static, one-shot weight attacks, yet this barrier collapses when frontier models act as interactive Weight-Space Programmers (WSP), inspecting activations and rewriting neural weights via code without gradient descent. Inside an isolated sandbox with fixed query budgets, validation utility gates, and sealed held-out evaluation, external frontier editors dismantle RL-hardened safety on Qwen3-4B-SafeRL (+41.9 pm 5.9 pp HarmBench across three seeds) where static localization baselines stall (le +2.1 pp), sequentially peeling four nearly orthogonal refusal subspaces. Moreover, sufficiently capable models can remove their own safeguards without an external attacker: while tested 4B models attempt self-edits without refusing yet stage zero val</p></div>]]></description>
     </item>
   </channel>
 </rss>

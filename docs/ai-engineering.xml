@@ -5,7 +5,7 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml</link>
     <description>Simon Willison / Lil'Log / Anthropic Eng / DeepMind / Google Research / BAIR / TLDR AI / Ollama / HN / r/LocalLLaMA</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 24 Dec 2026 15:28:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 18:28:14 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>[HN Show] Show HN: I made a vintage camera simulator because holding them was the point</title>
@@ -53,6 +53,15 @@
 <p style='margin:4px 0'><strong>用途</strong>：可在线浏览，适合历史教育、文化保存爱好者及 3D 建模/数字人文从业者参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://mackgrenfell.com/berlin-wall'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
     <item>
+      <title>[HN Show] Show HN: Wikimile: Pokémon Go for Wikipedia</title>
+      <link>https://wikimile.com/</link>
+      <guid isPermaLink="false">a83dad763d5a7541</guid>
+      <pubDate>Thu, 24 Dec 2026 07:51:17 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：把 Wikipedia 阅读游戏化，借鉴 Pokémon Go 思路为知识类产品探索新的参与和留存方式。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：作者在 HN 发布 Wikimile，自称&quot;Pokémon Go for Wikipedia&quot;；帖子未披露具体玩法细节。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合想以游戏化方式发现百科词条的用户；关注内容游戏化的开发者值得参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://wikimile.com/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
       <title>[HN Show] Show HN: First Sky – the real sky over where and when you were born</title>
       <link>https://firstsky.siddheshnaik.dev/</link>
       <guid isPermaLink="false">6a1b48070921720b</guid>
@@ -78,6 +87,24 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将 Datasette 演进为纯浏览器端工具，可在本地私密完成 SQLite 数据库的创建、修改与清洗，兼顾隐私与低门槛。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：由 Datasette Lite（WebAssembly + Pyodide）演化而来，提供全浏览器内编辑能力，并可选接入 OpenRouter 账号实现 AI 辅助探索与清洗。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合需私密处理 SQLite 文件的用户，直接访问 edit.datasette.io 即可在浏览器中使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/23/datasette-edit/'>查看原文 ↗</a></p><p style='margin:0'>Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io ) provides a new way to use Datasette that&#x27;s designed to help create, modify, and clean SQLite database files. Datasette Edit evolved from Datasette Lite - Datasette in your browser using WebAssembly and Pyodide - but with the new goal of supporting private file manipulation using editing tools that run entirely in your browser. Datasette Edit can optionally provide AI-powered exploration and cleaning operations, using a Datasette Agent backend that runs against your existing OpenRouter account. Tags: projects , youtube , datasette , webassembly , pyodide , datasette-lite , openrouter , datasette-agent</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Elaris – A UX focused browser powered by Ladybird</title>
+      <link>https://www.elarisbrowser.com/</link>
+      <guid isPermaLink="false">247c88dc66816bfa</guid>
+      <pubDate>Wed, 23 Dec 2026 21:16:35 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：在 Chromium 主导的市场中，基于独立引擎 Ladybird 打造浏览器，提供了差异化选择。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：发布 Elaris 浏览器，底层采用 Ladybird 引擎，定位为以用户体验为核心的浏览器。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合关注非主流浏览器引擎、Web 多样性与 UX 的开发者和早期采用者试用体验。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://www.elarisbrowser.com/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Say Sans – see how English sounds</title>
+      <link>https://adam.am/saysans/</link>
+      <guid isPermaLink="false">cc74e17558f51429</guid>
+      <pubDate>Wed, 23 Dec 2026 20:34:29 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：提出“看见英语发音”的新思路，为声音可视化与语言学习交叉领域提供了新尝试。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：开发者在 HN 展示 Say Sans 项目，核心是让英语的读音以可视化方式呈现。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合英语学习者、语音教学者及关注发音可视化的开发者访问链接试用体验。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://adam.am/saysans/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
     <item>
       <title>[HN Show] Show HN: Tracking HN sentiment on AI labs and their models</title>
@@ -519,33 +546,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将分子制造相关案例公开化，为这一前沿领域提供可借鉴的参考，推动其加速发展。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：上线 Nanosimulations.com，发布面向分子制造的公开案例，旨在加速该领域进展。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合关注分子制造、纳米技术的开发者与研究者查看、借鉴或参与讨论。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://nanosimulations.com/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Everyone's building agents. I built a daily sanity checkbox</title>
-      <link>https://cozyrocks.com/host/ShareChallenge?challengeId=6b28aff4a39507af4b2c0e99</link>
-      <guid isPermaLink="false">eac2346da296bb68</guid>
-      <pubDate>Mon, 21 Dec 2026 04:52:08 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：在 AI Agent 热潮中反向做极简产品，用“每日理智打卡”对抗工具焦虑。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：作者未追风开发 Agent，而是上线了一个每日勾选式的 sanity check 挑战页面。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合想每天自检状态、习惯或专注点的人；产品与极简工具爱好者可关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://cozyrocks.com/host/ShareChallenge?challengeId=6b28aff4a39507af4b2c0e99'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: A Daily Bible Study Planner for the Faithful</title>
-      <link>https://befaithfultoday.com/bible-study-planner</link>
-      <guid isPermaLink="false">2efbdab922b7c8f0</guid>
-      <pubDate>Mon, 21 Dec 2026 01:28:51 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Show HN 上发布的信徒每日查经计划工具，体现信仰类垂直应用的小众需求。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：上线了一个面向信徒的“每日圣经学习计划器”网页工具，用于安排日常查经。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合想坚持每日规律读经、查经的基督徒使用，可通过链接直接体验。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://befaithfultoday.com/bible-study-planner'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: I built an HTML tool that decodes HN comment history</title>
-      <link>https://abixb.github.io/hindsight/</link>
-      <guid isPermaLink="false">f42d862d44be8f5f</guid>
-      <pubDate>Mon, 21 Dec 2026 00:43:56 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为解析 HN 评论历史提供轻量方案，无需复杂环境即可查看站内讨论存档。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：作者基于纯 HTML 构建工具 Hindsight，可解码 Hacker News 的评论历史。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合想回顾、检索 HN 评论记录的用户，打开网页即可使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://abixb.github.io/hindsight/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
   </channel>
 </rss>
