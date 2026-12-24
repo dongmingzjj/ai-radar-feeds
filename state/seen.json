@@ -1165,6 +1165,17 @@
     "published": 1795767097.0,
     "ai_summary": "- **意义**：将 Arc 浏览器式侧边栏与多空间交互引入本地 Markdown 编辑，为 Go 生态提供轻量笔记工具。\n- **做了什么**：纯 Go 开发的 Markdown 编辑器，支持所见即所得、12 种手绘标注、双向链接，直接读写本地文件。\n- **用途**：适合追求简洁界面的本地写作与知识管理用户，克隆后即可编辑本机 Markdown 文件。"
   },
+  "320ddfb77aa34044": {
+    "guid": "320ddfb77aa34044",
+    "source_id": "hellogithub",
+    "source_name": "HelloGitHub",
+    "channel": "trending-repos",
+    "title": "DozenTwelve/Papermorph (JavaScript)",
+    "link": "https://github.com/DozenTwelve/Papermorph",
+    "original_text": "把课本变成会讲解的互动网页\n这是一款适用于 Claude Code 和 OpenCode 的 AI 技能，可将 PDF 教材、故事转化为带旁白、动画和交互内容的网页。支持随堂测验、学习进度",
+    "published": 1795767097.0,
+    "ai_summary": "- **意义**：将静态 PDF 教材和故事转为可交互讲解的网页，把单向阅读升级为主动式学习体验。\n- **做了什么**：基于 Claude Code 和 OpenCode 的 AI 技能，将 PDF 教材、故事转化为带旁白、动画、随堂测验和学习进度追踪的网页。\n- **用途**：教师、家长与学生可借此快速把教材或故事做成互动课件，在 AI 编码工具中调用即可使用。"
+  },
   "cc41fbfc4a1527a1": {
     "guid": "cc41fbfc4a1527a1",
     "source_id": "gh-new-hot-ai",

@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-24 06:26 UTC",
-  "new_items": 0,
-  "summarized": 0,
+  "updated_at": "2026-12-24 09:27 UTC",
+  "new_items": 1,
+  "summarized": 1,
   "pending_unsummarized": 0,
-  "sources_ok": 4,
+  "sources_ok": 3,
   "sources_total": 22,
   "errors": [
     "trendshift-home: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>",
@@ -20,6 +20,7 @@
     "simon-willison: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>",
     "lillog: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>",
     "anthropic-eng: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>",
+    "deepmind-blog: not well-formed (invalid token): line 1, column 0",
     "bair-blog: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>",
     "tldr-ai: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>",
     "ollama-blog: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>",
