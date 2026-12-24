@@ -1,4 +1,114 @@
 {
+  "8c3737de94c50cc7": {
+    "guid": "8c3737de94c50cc7",
+    "source_id": "gh-trending-weekly",
+    "source_name": "GH Trending Weekly",
+    "channel": "trending-repos",
+    "title": "kalil0321/reverse-api-engineer (Python · 2,748 stars this week)",
+    "link": "https://github.com/kalil0321/reverse-api-engineer",
+    "original_text": "Python · 2,748 stars this week — Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+    "published": 1798115200.616965,
+    "ai_summary": "- **意义**：将任意网站逆向为类型化 API 客户端，大幅降低接口对接门槛，一周获 2,748 星。\n- **做了什么**：Python 工具，自动分析目标网站接口，生成带类型定义的 API 客户端代码。\n- **用途**：兼容 Claude Code、Codex、Cursor、OpenCode，适合需快速集成第三方网站的 AI 辅助开发者。"
+  },
+  "1fd20bd8f365f447": {
+    "guid": "1fd20bd8f365f447",
+    "source_id": "gh-trending-daily",
+    "source_name": "GH Trending Daily",
+    "channel": "trending-repos",
+    "title": "f/prompts.chat (MDX · 146 stars today)",
+    "link": "https://github.com/f/prompts.chat",
+    "original_text": "MDX · 146 stars today — f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+    "published": 1798115200.1264,
+    "ai_summary": "- **意义**：由知名项目 Awesome ChatGPT Prompts 更名而来，是社区提示词共享与发现的老牌开源项目。\n- **做了什么**：基于 MDX 构建，支持社区共享、发现与收藏提示词，今日获 146 星。\n- **用途**：免费开源；组织可私有化部署确保数据隐私，适合需要提示词管理的团队与个人。"
+  },
+  "00a93e8769685e3b": {
+    "guid": "00a93e8769685e3b",
+    "source_id": "gh-trending-daily",
+    "source_name": "GH Trending Daily",
+    "channel": "trending-repos",
+    "title": "stablyai/orca (TypeScript · 3,007 stars today)",
+    "link": "https://github.com/stablyai/orca",
+    "original_text": "TypeScript · 3,007 stars today — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+    "published": 1798115200.125391,
+    "ai_summary": "- **意义**：将个人 AI 订阅转化为可集群调度的 bot 算力，提升订阅价值；单日 3 千星反映需求旺盛。\n- **做了什么**：开源 Orca，基于自有订阅（如 Claude Code、Grok、Agy、Codex）运行一队 bot。\n- **用途**：需并行运行多个 AI bot 的开发者；支持桌面、移动端及远程 runtime 部署。"
+  },
+  "a084dba79a24ef0c": {
+    "guid": "a084dba79a24ef0c",
+    "source_id": "gh-trending-daily",
+    "source_name": "GH Trending Daily",
+    "channel": "trending-repos",
+    "title": "earendil-works/pi (TypeScript · 424 stars today)",
+    "link": "https://github.com/earendil-works/pi",
+    "original_text": "TypeScript · 424 stars today — AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+    "published": 1798115200.124938,
+    "ai_summary": "- **意义**：将构建 AI Agent 的核心要素整合为一站式 TypeScript 工具包，显著降低智能体开发门槛。\n- **做了什么**：提供统一 LLM API、Agent 循环机制、TUI 终端界面及编码 Agent CLI 四大组件。\n- **用途**：适合 TypeScript 开发者快速搭建自定义 AI Agent 或命令行编码助手。"
+  },
+  "dd5e7e4f249393f6": {
+    "guid": "dd5e7e4f249393f6",
+    "source_id": "gh-trending-daily",
+    "source_name": "GH Trending Daily",
+    "channel": "trending-repos",
+    "title": "google-gemini/demolab (JavaScript · 550 stars today)",
+    "link": "https://github.com/google-gemini/demolab",
+    "original_text": "JavaScript · 550 stars today — Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+    "published": 1798115200.123557,
+    "ai_summary": "- **意义**：Google Gemini 官方公开构建 Demo 的 Skills、提示词与脚本，是复现官方演示效果的一手参考资料。\n- **做了什么**：以 JavaScript 开源仓库收录用于搭建和复现 Gemini 模型演示的 Skills、prompts 及 scripts，今日获 550 stars。\n- **用途**：适合想复刻官方 Gemini 演示、学习官方提示词与脚本写法的开发者直接取用。"
+  },
+  "a203a476896bce69": {
+    "guid": "a203a476896bce69",
+    "source_id": "gh-trending-daily",
+    "source_name": "GH Trending Daily",
+    "channel": "trending-repos",
+    "title": "nextlevelbuilder/ui-ux-pro-max-skill (Python · 1,267 stars today)",
+    "link": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+    "original_text": "Python · 1,267 stars today — An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+    "published": 1798115200.123109,
+    "ai_summary": "- **意义**：把专业设计能力封装为 AI 技能，弥补 AI 生成界面的设计短板，单日 1,267 星热度显著。\n- **做了什么**：基于 Python 实现的 AI 技能，为跨多平台构建专业级 UI/UX 提供设计智能支持。\n- **用途**：适合用 AI 辅助开发前端或应用的开发者，接入该技能即可提升界面设计专业度。"
+  },
+  "2ccfdcd696cc23eb": {
+    "guid": "2ccfdcd696cc23eb",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "ACE-Music/ACE-Music-V1-Flash",
+    "link": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798115198.505628,
+    "ai_summary": "- **意义**：ACE-Music 团队的音乐模型 Flash 版登上 Trendshift 热榜，显示开源音乐 AI 关注度升温。\n- **做了什么**：原文无有效技术描述，仅能从命名推断为 V1 主线的轻量快速（Flash）变体，细节未知。\n- **用途**：适合追踪开源音乐模型动向者；具体功能与用法需访问 GitHub 仓库 README 确认。"
+  },
+  "dc1b03ab6d8ecefe": {
+    "guid": "dc1b03ab6d8ecefe",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "D-Robotics/moss",
+    "link": "https://github.com/D-Robotics/moss",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798115198.505522,
+    "ai_summary": "- **意义**：D-Robotics 旗下 moss 项目登上 Trendshift 每日热门榜，但原文正文缺失，具体价值待核实。\n- **做了什么**：原文仅抓取到网页样式代码片段，未包含项目描述、技术方案等任何有效内容。\n- **用途**：建议关注者直接访问 GitHub 仓库链接，查看项目文档与源码获取真实信息。"
+  },
+  "8e1833b3a1054668": {
+    "guid": "8e1833b3a1054668",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "khang99kl/ai-pentest",
+    "link": "https://github.com/khang99kl/ai-pentest",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798115198.505415,
+    "ai_summary": "- **意义**：仓库名表明其将 AI 应用于渗透测试，且登上 Trendshift 榜单，近期获得开发者关注。\n- **做了什么**：原文仅提供仓库名 ai-pentest 及 GitHub 链接，未披露具体实现方案或功能细节。\n- **用途**：安全研究、红队方向人员可跟进关注，具体能力需自行查看仓库源码验证。"
+  },
+  "d453f93844c95518": {
+    "guid": "d453f93844c95518",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "vunokfertoas/codex-jailbreak",
+    "link": "https://github.com/vunokfertoas/codex-jailbreak",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798115198.505017,
+    "ai_summary": "- **意义**：针对 OpenAI Codex 的“越狱”项目登上 Trendshift 热榜，反映 AI 编码工具安全限制的绕过正受关注。\n- **做了什么**：原文无正文细节，仅据仓库名可确认其围绕 Codex 越狱/限制绕过主题，具体技术方案未知。\n- **用途**：适合 AI 安全研究、提示注入防护与红队测试参考；使用前需自行核实内容与合规风险。"
+  },
   "a1a1324a9fb986ff": {
     "guid": "a1a1324a9fb986ff",
     "source_id": "trendshift-home",
@@ -1253,6 +1363,39 @@
     "published": 1797966000.0,
     "ai_summary": "- **意义**：突破流式全模态交互模型的训练瓶颈——真实音视频交互数据稀缺且标注困难。\n- **做了什么**：提出Imagining纯文本训练法，让模型从文本想象出多模态流，训练SOIM学会适时沉默与主动回复。\n- **用途**：适合开发分块处理音视频/文本的流式交互系统者，以及关注主动响应机制的研究者。"
   },
+  "5067dd71ee380b44": {
+    "guid": "5067dd71ee380b44",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "The Economic and Financial Foundational Ontology: From Economic Claims to Warranted Conclusions (↑0)",
+    "link": "https://huggingface.co/papers/2612.39004",
+    "original_text": "arXiv:2612.39004 · upvotes=0\nStudies in economics and finance can use the same term for different quantities or agree on an estimate while sharing the assumption that governs its interpretation. The Economic and Financial Foundational Ontology (EFFO) connects economic propositions to their models, measurements and evidential warrants. It spans four foundations, eight core modules and 39 subject areas (1,905 classes, 493 object properties). An executable epistemic gate evaluates each proposed use of a finding, and an answer X-ray traces the decision to the exact wording it affects. We evaluated EFFO using OWL 2 DL reasoning, SHACL validation and controlled contrasts. The gate licensed independent corroboration in only one of eight configurations. In a separate synthetic payroll case, it withheld corroboration when two ",
+    "published": 1797966000.0,
+    "ai_summary": "- **意义**：为经济学与金融研究建立基础本体，解决同术语异义、隐含假设导致结论误引的问题。\n- **做了什么**：构建EFFO（4基础、8模块、39领域、1,905类），配备可执行认知门控与答案X光溯源，经OWL 2 DL与SHACL验证。\n- **用途**：用于审查研究发现引用是否成立、追溯结论措辞依据，适合经济学研究者、审计与AI推理系统开发者。"
+  },
+  "a8fde024b36e2951": {
+    "guid": "a8fde024b36e2951",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Session Master Kit: Running a Long-Lived Autonomous Loop (↑1)",
+    "link": "https://huggingface.co/papers/2612.39690",
+    "original_text": "arXiv:2612.39690 · upvotes=1\nCoding agents based on large language models (LLMs) can work for hours, but a session ends or is summarized when its context window is full, and every later request processes the text in the window again. This paper presents Session Master Kit, an open-source coordination kit that keeps an autonomous loop of such agents running across many sessions. One long-lived master session plans and reviews, worker agents from several providers implement the changes, and one human decides. First, decisions persist: tasks, questions, and answers live in an append-only ledger, and a hook can hold compaction back while the master's handover note is out of date. Second, token use is managed through context limits, a short start load, a search index, and model tiers. One developer used the kit in four pro",
+    "published": 1797966000.0,
+    "ai_summary": "- **意义**：解决 LLM 编码代理因上下文满而会话中断、重复计算的问题，实现跨会话长期自主运行。\n- **做了什么**：开源协调套件：主会话规划审查，多供应商工作代理实施；用追加式账本持久化决策，并通过上下文限制、搜索索引、模型分层管理 token。\n- **用途**：适合需数小时自主编码、多人机协作且由一人最终决策的开发团队与智能体框架开发者。"
+  },
+  "67fcd11112d1eb0f": {
+    "guid": "67fcd11112d1eb0f",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration? (↑30)",
+    "link": "https://huggingface.co/papers/2612.39766",
+    "original_text": "arXiv:2612.39766 · upvotes=30\nCan AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior. The agent can revisit the reference website throughout development but has no access to its source code. We evaluate reconstructions using 46,916 hidden tests covering page responses, visual fidelity, multi-step interactions, and state persistence across restarts. Across eight frontier models, overall test pass rates range from 7.3% to 26.1%. The best-performing model, Claude Opus 5.5, passes 71.2% of tests for individual page responses but only 21.8% of tests for interactive work",
+    "published": 1797966000.0,
+    "ai_summary": "- **意义**：首个要求智能体无源码、纯靠浏览器探索复刻网站的全栈评测基准，直接暴露 AI 交互实现能力短板。\n- **做了什么**：构建 70 个专家级全栈网站，智能体限 16 小时探索参考站并离线复刻，以 46,916 项隐藏测试评估表现。\n- **用途**：适合追踪编程智能体建站水平；8 个前沿模型通过率仅 7.3%–26.1%，最佳 Claude Opus 5.5 交互测试仅过 21.8%。"
+  },
   "2d807b063b54739e": {
     "guid": "2d807b063b54739e",
     "source_id": "openai-news",
@@ -1461,6 +1604,28 @@
     "original_text": "arXiv:2612.37536 · upvotes=16\nLong-term memory systems depend on memory writers to extract and organize important information from interaction history, yet a general-purpose LLM guided by prompts alone struggles to simultaneously control information completeness, structural consistency, and output cost. We present MemoraX-Text-Writer-1.0 (MemoraX W1), a family of dedicated memory-writing models built on Qwen3.5-9B, together with the EvalFramework end-to-end evaluation framework and the MemoraX-MemBench private benchmark. Our models use a unified five-field protocol to produce structured, traceable memories. A content-driven multi-route data pipeline provides supervision for two-stage training. Supervised fine-tuning first produces an SFT model, followed by two sequential reinforcement learning phases that use the same ",
     "published": 1797879600.0,
     "ai_summary": "- **意义**：长期记忆系统的写入环节此前靠通用LLM加提示词，难以兼顾信息完整性、结构一致性与输出成本，专用模型是破局方向。\n- **做了什么**：基于Qwen3.5-9B打造MemoraX W1系列，五字段协议输出结构化可追溯记忆，SFT+两阶段RL训练，配套评测框架与MemBench基准。\n- **用途**：面向需长期记忆的AI智能体，从交互历史中提取、组织记忆；研发智能体记忆系统的团队最值得关注。"
+  },
+  "b4edb5e2b853af7a": {
+    "guid": "b4edb5e2b853af7a",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "B2B-Parts-Rec: A Novel Dataset to Study Business-to-Business Recommendation Problems (↑0)",
+    "link": "https://huggingface.co/papers/2612.36801",
+    "original_text": "arXiv:2612.36801 · upvotes=0\nRecommender systems (RS) research is dominated almost entirely by Business-to-Consumer (B2C) benchmarks, such as e-commerce and media streaming, partly because of the wide availability of public datasets in these domains. The Business-to-Business (B2B) domain remains comparatively unexplored, largely because inter-and intra-company transactional data are highly proprietary and no comparable public datasets exist. To support the development of RS tailored to the B2B setting, we introduce B2B-Parts-Rec, the first publicly available large-scale dataset of real-world B2B industrial procurement transactions, comprising 24,512 orders with 285,919 order lines collected over six years from a global network of industrial companies operating in the food and beverage manufacturing sector. After a rig",
+    "published": 1797879600.0,
+    "ai_summary": "- **意义**：B2B推荐系统研究因交易数据高度专有而长期空白，该数据集首次填补公开基准的缺失。\n- **做了什么**：发布首个真实B2B工业采购交易公开数据集，覆盖6年、24,512笔订单、285,919条订单行。\n- **用途**：面向B2B场景推荐系统的开发与评测，推荐系统研究者及工业供应链方向团队值得关注。"
+  },
+  "cf36c9fe04547045": {
+    "guid": "cf36c9fe04547045",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Who Is on the Pitch Matters: Skill-Aware Intention Forecasting from Broadcast Tracking in Soccer (↑0)",
+    "link": "https://huggingface.co/papers/2612.37769",
+    "original_text": "arXiv:2612.37769 · upvotes=0\nMost models that forecast what a soccer player will do with the ball treat the players as interchangeable: two players in the same spot get the same forecast, whoever they are. Most of the few that take identity into account do it through a player ID. An ID adds one dimension per player, so it needs a lot of data for every one of them and overfits when a season or two is all there is; it also says nothing about a player the model has not seen. We model the players as individual agents instead, each described by what he usually does and how well: a few statistics and ratings from his club seasons before the tournament. We test this on broadcast tracking of the 2022 FIFA World Cup. At every action on the ball we forecast the type of action, and for a pass the intended receiver, the height an",
+    "published": 1797879600.0,
+    "ai_summary": "- **意义**：突破“球员可互换”假设，用技能画像替代球员ID嵌入，缓解数据稀缺、过拟合及陌生球员无法预测的问题。\n- **做了什么**：将球员建模为独立智能体，以赛前俱乐部赛季统计与评分刻画其习惯和能力，在每个持球动作预测动作类型与传球意图。\n- **用途**：在2022世界杯转播追踪数据上验证，适合足球战术分析、赛事预测模型研究者及球探、解说等从业者关注。"
   },
   "998b7d74e04c2835": {
     "guid": "998b7d74e04c2835",
@@ -1924,6 +2089,17 @@
     "published": 1797793200.0,
     "ai_summary": "- **意义**：让医疗 Agent 的工具、参考源与临床技能这套“行动基础设施”可自动进化，摆脱跨专科扩展时人工维护的瓶颈。\n- **做了什么**：推出 med-e1 插件库，将分步临床技能与 15 个工具（对接 75 个参考源）配对，由进化引擎通过插件级递归自我改进构建。\n- **用途**：step proposer 读取任务会话编辑插件（所需来源按请求人工供给）并定期验证，适合构建需查证文献的临床 Agent 开发者。"
   },
+  "b905fde376144868": {
+    "guid": "b905fde376144868",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "The Geometry of Identity: Geometry-Anchored Instance Segmentation for Every Gaussian (↑1)",
+    "link": "https://huggingface.co/papers/2612.33904",
+    "original_text": "arXiv:2612.33904 · upvotes=1\n3D Gaussian Splatting delivers real-time, high-fidelity view synthesis but lacks explicit object-level decomposition, limiting its use in interactive applications requiring object manipulation. Existing methods address this by attaching learnable identity features to Gaussians and optimizing them through rendered 2D masks. However, this rendering-based formulation ties object identity to image-space supervision rather than complete 3D object structure, leaving occluded, partially visible and interior Gaussians poorly constrained. We introduce GAIN-GS (Geometry-Anchored INstance segmentation for Gaussian Splatting), a framework that reformulates 3D instance segmentation as a direct, in-scene Gaussian classification problem. First, a median-depth pixel-to-Gaussian correspondence anchors 2D m",
+    "published": 1797793200.0,
+    "ai_summary": "- **意义**：为3D高斯场景补上物体级分解，解决现有方法对遮挡与内部高斯身份约束不足的问题，打通交互式应用的关键短板。\n- **做了什么**：提出GAIN-GS，将3D实例分割重构为场景内高斯的直接分类问题，并用中值深度的像素-高斯对应锚定2D掩码监督。\n- **用途**：适用于需实时视角合成且要求物体操控的3D交互场景，3DGS实例分割方向的研究者值得关注。"
+  },
   "f7f1ed4a0f455fac": {
     "guid": "f7f1ed4a0f455fac",
     "source_id": "hf-daily-papers",
@@ -2088,6 +2264,17 @@
     "original_text": "arXiv:2612.32469 · upvotes=1\nAn unaddressed challenge in interpretable reinforcement learning (RL) is to enable AI agents to integrate preference feedback into the policy generation process. Existing methods collect feedback only after training is complete, neglecting opportunities to inform the learning process. To address this gap, we propose a novel framework to align interpretable policies with human feedback during training. Our framework interleaves preference learning with an evolutionary algorithm, using updated preference estimates to guide the generation of better-aligned policies, and using newly-generated policies to query users to refine the preference model. Evolutionary algorithms enable the exploration of the full space of policies; however, it is intractable to maintain separate preference estimates -",
     "published": 1797620400.0,
     "ai_summary": "- **意义**：突破可解释强化学习仅在训练后收集反馈的局限，让人类偏好直接参与策略生成过程。\n- **做了什么**：提出训练中交替偏好学习与进化算法的框架：偏好估计引导策略生成，新策略再用于查询用户以细化偏好模型。\n- **用途**：适用于需人机对齐且策略可解释的智能体开发，对研究可解释RL与人类反馈者最有参考价值。"
+  },
+  "ace38f5c2e3cd491": {
+    "guid": "ace38f5c2e3cd491",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning (↑60)",
+    "link": "https://huggingface.co/papers/2612.32044",
+    "original_text": "arXiv:2612.32044 · upvotes=60\nMultimodal Large Language Models (MLLMs) trained on sequential tasks suffer from catastrophic forgetting. We study this problem in LoRA-based multimodal continual instruction tuning. By analyzing the diagonal Fisher information of LoRA parameters, we find that forgetting is amplified not merely by shared high-sensitivity parameters across tasks, but by the concentration of updates on those shared parameters, i.e., some tasks distribute their change uniformly across parameters, while others pack most of it into a narrow subset, causing disproportionate interference on the parameters that prior tasks depend on. We further observe that this concentration manifests in the dominant directions of recent gradients. Based on this insight, we propose Dominant-direction Gradient Projection (DiGPro),",
+    "published": 1797620400.0,
+    "ai_summary": "- **意义**：为多模态大模型灾难性遗忘提供新解释——遗忘不仅源于跨任务共享高敏感参数，更因梯度更新向其集中而放大，具理论价值。\n- **做了什么**：通过分析LoRA参数的对角Fisher信息，发现更新集中体现于近期梯度主导方向，据此提出主导方向梯度投影方法DiGPro。\n- **用途**：适用于MLLM的LoRA持续指令微调场景，关注多模态持续学习与抗遗忘的研究者、工程师值得一读（HF 60赞）。"
   },
   "a899645a1a4176d6": {
     "guid": "a899645a1a4176d6",
@@ -2848,6 +3035,17 @@
     "published": 1797188400.0,
     "ai_summary": "- **意义**：证明视频扩散模型比DINO类图像编码器更适合作为前馈3D重建基础，且容量越大几何精度增益越显著。\n- **做了什么**：提出GenMap，结合预训练视频扩散Transformer与直接几何解码，单次前向从稀疏无位姿图像联合预测几何、相机位姿、内参与真实尺度。\n- **用途**：适用于多视角3D重建与相机标定场景，关注可扩展自监督与几何预测的研究者值得留意。"
   },
+  "0505ae817e66f48c": {
+    "guid": "0505ae817e66f48c",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Meta-Learning Adaptations for Pretrained Language Models (↑1)",
+    "link": "https://huggingface.co/papers/2612.23287",
+    "original_text": "arXiv:2612.23287 · upvotes=1\nCan a language model learn a classification task from examples once and then classify new cases without reading those examples again? We train the Experience Updater, a 7.9-million-parameter network that predicts how each example should change one layer of a frozen language model. Ridge regression combines these predictions into a single update. With 32 examples per task, the updated model reaches 74.9% accuracy across 53 public tasks, a gain of 4.7 percentage points over prompting (95% interval 0.8 to 8.7). A linear classifier on features from the same layer reaches 77.8%, although it loses more accuracy when we corrupt the labels. On a private expense classification task, the default update reduces accuracy in two time periods, showing the risk of using one strength for every task.",
+    "published": 1797188400.0,
+    "ai_summary": "- **意义**：验证模型可从少量示例一次性学到任务适配并固化，推理时无需重读示例，为替代提示学习提供新路径。\n- **做了什么**：用790万参数网络预测各示例对冻结模型单层的更新，经岭回归融合；32示例下53个任务达74.9%，超提示4.7个百分点。\n- **用途**：适合少样本分类落地；但私有费用任务中默认更新曾降准确率，需按任务评估，宜研究者与工程团队关注。"
+  },
   "26e8e293f733b863": {
     "guid": "26e8e293f733b863",
     "source_id": "hf-daily-papers",
@@ -3133,6 +3331,39 @@
     "original_text": "PAPER DISCORD Introduction Reinforcement Learning (RL) has emerged as a pivotal paradigm for scaling language models and enhancing their deep reasoning and problem-solving capabilities. To scale RL, the foremost prerequisite is maintaining stable and robust training dynamics. However, we observe that existing RL algorithms (such as GRPO) exhibit severe instability issues during long training and lead to irreversible model collapse, hindering further performance improvements with increased compute. To enable successful RL scaling, we propose the Group Sequence Policy Optimization (GSPO) algorithm.",
     "published": 1753599600.0,
     "ai_summary": "- **意义**：强化学习是提升大模型推理能力与规模化的关键路径，但 GRPO 等现有算法长训练易崩溃，稳定性成为 RL 扩展的核心瓶颈。\n- **做了什么**：Qwen 团队提出组序列策略优化算法 GSPO，解决 GRPO 等算法在长训练中的不稳定及不可逆模型坍塌问题。\n- **用途**：适用于对 LLM 进行大规模 RL 训练的场景，可支撑算力增加下的持续性能提升，值得 RL 训练实践者关注。"
+  },
+  "402e62b769d90e0d": {
+    "guid": "402e62b769d90e0d",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Shredproof – how many words a no-AI solver recovers per shredder level",
+    "link": "https://thewingthewong.github.io/shredproof/web/",
+    "original_text": "Comments",
+    "published": 1798113509.0,
+    "ai_summary": "- **意义**：量化“碎纸≠销毁”的风险，用非 AI 方法检验不同碎纸等级下文件可复原程度，具安全科普价值。\n- **做了什么**：作者发布 Shredproof 网页工具，测量不用 AI 的人工求解者在各碎纸等级下能还原的单词数量。\n- **用途**：适合关注纸质文件销毁安全的个人与企业，可在浏览器访问该页面，直观了解碎纸保护的实际强度。"
+  },
+  "57180d2dd1930e9d": {
+    "guid": "57180d2dd1930e9d",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Building an over-ambitious handheld virtual pet for my toddler",
+    "link": "https://joshhummel.com/blog/mfvp/",
+    "original_text": "Comments",
+    "published": 1798113248.0,
+    "ai_summary": "- **意义**：个人为幼儿从零自制硬件电子宠物的完整记录，是软硬件结合的趣味 DIY 项目。\n- **做了什么**：作者打造了一台面向幼儿的手持虚拟宠物机，并在博客中分享其设计与开发过程。\n- **用途**：适合对自制掌机、电子宠物机或亲子向 DIY 硬件感兴趣的开发者与爱好者参考。"
+  },
+  "ce1af17ef00c62d5": {
+    "guid": "ce1af17ef00c62d5",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti",
+    "link": "https://mackgrenfell.com/berlin-wall",
+    "original_text": "Comments",
+    "published": 1798110424.0,
+    "ai_summary": "- **意义**：以数字方式保存柏林墙被拆除前的原始面貌，兼具历史档案与数字人文价值。\n- **做了什么**：将 5.3 公里柏林墙重建为 3D 模型，并还原其 1984 年时期的涂鸦原貌。\n- **用途**：可在线浏览，适合历史教育、文化保存爱好者及 3D 建模/数字人文从业者参考。"
   },
   "6a1b48070921720b": {
     "guid": "6a1b48070921720b",

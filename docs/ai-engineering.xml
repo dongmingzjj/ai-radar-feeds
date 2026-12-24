@@ -5,8 +5,35 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml</link>
     <description>Simon Willison / Lil'Log / Anthropic Eng / DeepMind / Google Research / BAIR / TLDR AI / Ollama / HN / r/LocalLLaMA</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 24 Dec 2026 09:27:40 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 12:29:50 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[HN Show] Show HN: Shredproof – how many words a no-AI solver recovers per shredder level</title>
+      <link>https://thewingthewong.github.io/shredproof/web/</link>
+      <guid isPermaLink="false">402e62b769d90e0d</guid>
+      <pubDate>Thu, 24 Dec 2026 11:58:29 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：量化“碎纸≠销毁”的风险，用非 AI 方法检验不同碎纸等级下文件可复原程度，具安全科普价值。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：作者发布 Shredproof 网页工具，测量不用 AI 的人工求解者在各碎纸等级下能还原的单词数量。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合关注纸质文件销毁安全的个人与企业，可在浏览器访问该页面，直观了解碎纸保护的实际强度。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://thewingthewong.github.io/shredproof/web/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Building an over-ambitious handheld virtual pet for my toddler</title>
+      <link>https://joshhummel.com/blog/mfvp/</link>
+      <guid isPermaLink="false">57180d2dd1930e9d</guid>
+      <pubDate>Thu, 24 Dec 2026 11:54:08 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：个人为幼儿从零自制硬件电子宠物的完整记录，是软硬件结合的趣味 DIY 项目。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：作者打造了一台面向幼儿的手持虚拟宠物机，并在博客中分享其设计与开发过程。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合对自制掌机、电子宠物机或亲子向 DIY 硬件感兴趣的开发者与爱好者参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://joshhummel.com/blog/mfvp/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti</title>
+      <link>https://mackgrenfell.com/berlin-wall</link>
+      <guid isPermaLink="false">ce1af17ef00c62d5</guid>
+      <pubDate>Thu, 24 Dec 2026 11:07:04 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：以数字方式保存柏林墙被拆除前的原始面貌，兼具历史档案与数字人文价值。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：将 5.3 公里柏林墙重建为 3D 模型，并还原其 1984 年时期的涂鸦原貌。</p>
+<p style='margin:4px 0'><strong>用途</strong>：可在线浏览，适合历史教育、文化保存爱好者及 3D 建模/数字人文从业者参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://mackgrenfell.com/berlin-wall'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[HN Show] Show HN: First Sky – the real sky over where and when you were born</title>
       <link>https://firstsky.siddheshnaik.dev/</link>
@@ -519,33 +546,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将纯浏览器端运行的 Datasette Lite 封装为标准 Web Component，大幅降低自托管门槛。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：发布 datasette-lite npm 包，支持 npm 安装或从 CDN/UNPKG 直接加载，并推出配套配置工具生成可复制的嵌入 HTML。</p>
 <p style='margin:4px 0'><strong>用途</strong>：开发者可将组件嵌入任意网页展示自己的数据（基于 Pyodide/WebAssembly），适合前端数据可视化场景。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/'>查看原文 ↗</a></p><p style='margin:0'>The &lt;datasette-lite&gt; Web Component (Datasette Advent Day 20) Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works. Until recently, self-hosting Datasette Lite on your own site has been an undocumented and convoluted process. I&#x27;ve just released a datasette-lite npm package which turns Datasette Lite into a reusable Web Component - something you can install with npm or load directly from a CDN. The new Datasette Lite Web Component configuration tool provides a UI for configuring Datasette Lite plus copy-paste HTML you can drop into any application to load it from UNPKG and display your own data. Tags: youtube , datasette , web-components , datasette-lite</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Open list of 51 direct cancellation links and refund dispute scripts</title>
-      <link>https://github.com/hitxueliang/cancel-without-pain</link>
-      <guid isPermaLink="false">ca2a4de0df6b8336</guid>
-      <pubDate>Sun, 20 Dec 2026 14:40:15 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将分散在多家服务商的退订入口与退款维权话术集中开源，降低用户取消订阅、追回扣费的时间成本。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：整理出 51 个服务的直达取消链接，并附上退款争议申诉脚本供直接套用。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合被订阅自动扣费困扰的用户快速退订追款，也可作为消费维权话术参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/hitxueliang/cancel-without-pain'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: A web browser for going down rabbit holes</title>
-      <link>https://news.ycombinator.com/item?id=50975131</link>
-      <guid isPermaLink="false">1876fe8c7e6837ed</guid>
-      <pubDate>Sun, 20 Dec 2026 09:50:06 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将“顺藤摸瓜”式的好奇心探索作为浏览器核心设计目标，区别于任务导向的主流产品。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：作者在 Show HN 发布一款专为追踪关联话题、深度探索链式内容而设计的网页浏览器。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合研究、学习及满足好奇心场景；关注探索型浏览工具的用户值得试用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://news.ycombinator.com/item?id=50975131'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip</title>
-      <link>https://github.com/gianklug/esp-dect</link>
-      <guid isPermaLink="false">4d6e237f4f7c881e</guid>
-      <pubDate>Sun, 20 Dec 2026 02:43:03 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：仅用 $5 的 ESP32-S3 搭建 DECT 无绳电话基站，无需专用 DECT 芯片，大幅降低硬件门槛。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：开源项目 ESP-DECT，在 ESP32-S3 上实现 DECT 基站功能，代码托管于 GitHub。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合嵌入式与无线通信开发者、低成本语音/无绳电话系统爱好者研究或二次开发。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/gianklug/esp-dect'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
   </channel>
 </rss>

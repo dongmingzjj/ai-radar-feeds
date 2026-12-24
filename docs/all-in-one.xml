@@ -5,8 +5,125 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml</link>
     <description>精选 AI 一手信源与趋势仓库订阅源（Trendshift / GitHub Trending / HF Daily Papers / 模型与工程博客），每条保留原文并附 GLM-5.3-Flash 结构化中文导读。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 24 Dec 2026 09:27:40 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 12:29:50 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[GH Trending Weekly] kalil0321/reverse-api-engineer (Python · 2,748 stars this week)</title>
+      <link>https://github.com/kalil0321/reverse-api-engineer</link>
+      <guid isPermaLink="false">8c3737de94c50cc7</guid>
+      <pubDate>Thu, 24 Dec 2026 12:26:40 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将任意网站逆向为类型化 API 客户端，大幅降低接口对接门槛，一周获 2,748 星。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：Python 工具，自动分析目标网站接口，生成带类型定义的 API 客户端代码。</p>
+<p style='margin:4px 0'><strong>用途</strong>：兼容 Claude Code、Codex、Cursor、OpenCode，适合需快速集成第三方网站的 AI 辅助开发者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Weekly）· <a href='https://github.com/kalil0321/reverse-api-engineer'>查看原文 ↗</a></p><p style='margin:0'>Python · 2,748 stars this week — Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] f/prompts.chat (MDX · 146 stars today)</title>
+      <link>https://github.com/f/prompts.chat</link>
+      <guid isPermaLink="false">1fd20bd8f365f447</guid>
+      <pubDate>Thu, 24 Dec 2026 12:26:40 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：由知名项目 Awesome ChatGPT Prompts 更名而来，是社区提示词共享与发现的老牌开源项目。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：基于 MDX 构建，支持社区共享、发现与收藏提示词，今日获 146 星。</p>
+<p style='margin:4px 0'><strong>用途</strong>：免费开源；组织可私有化部署确保数据隐私，适合需要提示词管理的团队与个人。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/f/prompts.chat'>查看原文 ↗</a></p><p style='margin:0'>MDX · 146 stars today — f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] stablyai/orca (TypeScript · 3,007 stars today)</title>
+      <link>https://github.com/stablyai/orca</link>
+      <guid isPermaLink="false">00a93e8769685e3b</guid>
+      <pubDate>Thu, 24 Dec 2026 12:26:40 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将个人 AI 订阅转化为可集群调度的 bot 算力，提升订阅价值；单日 3 千星反映需求旺盛。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：开源 Orca，基于自有订阅（如 Claude Code、Grok、Agy、Codex）运行一队 bot。</p>
+<p style='margin:4px 0'><strong>用途</strong>：需并行运行多个 AI bot 的开发者；支持桌面、移动端及远程 runtime 部署。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/stablyai/orca'>查看原文 ↗</a></p><p style='margin:0'>TypeScript · 3,007 stars today — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] earendil-works/pi (TypeScript · 424 stars today)</title>
+      <link>https://github.com/earendil-works/pi</link>
+      <guid isPermaLink="false">a084dba79a24ef0c</guid>
+      <pubDate>Thu, 24 Dec 2026 12:26:40 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将构建 AI Agent 的核心要素整合为一站式 TypeScript 工具包，显著降低智能体开发门槛。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提供统一 LLM API、Agent 循环机制、TUI 终端界面及编码 Agent CLI 四大组件。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合 TypeScript 开发者快速搭建自定义 AI Agent 或命令行编码助手。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/earendil-works/pi'>查看原文 ↗</a></p><p style='margin:0'>TypeScript · 424 stars today — AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] google-gemini/demolab (JavaScript · 550 stars today)</title>
+      <link>https://github.com/google-gemini/demolab</link>
+      <guid isPermaLink="false">dd5e7e4f249393f6</guid>
+      <pubDate>Thu, 24 Dec 2026 12:26:40 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Google Gemini 官方公开构建 Demo 的 Skills、提示词与脚本，是复现官方演示效果的一手参考资料。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：以 JavaScript 开源仓库收录用于搭建和复现 Gemini 模型演示的 Skills、prompts 及 scripts，今日获 550 stars。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合想复刻官方 Gemini 演示、学习官方提示词与脚本写法的开发者直接取用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/google-gemini/demolab'>查看原文 ↗</a></p><p style='margin:0'>JavaScript · 550 stars today — Skills, prompts, and scripts used to build and reproduce Gemini model demos</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] nextlevelbuilder/ui-ux-pro-max-skill (Python · 1,267 stars today)</title>
+      <link>https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</link>
+      <guid isPermaLink="false">a203a476896bce69</guid>
+      <pubDate>Thu, 24 Dec 2026 12:26:40 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：把专业设计能力封装为 AI 技能，弥补 AI 生成界面的设计短板，单日 1,267 星热度显著。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：基于 Python 实现的 AI 技能，为跨多平台构建专业级 UI/UX 提供设计智能支持。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合用 AI 辅助开发前端或应用的开发者，接入该技能即可提升界面设计专业度。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/nextlevelbuilder/ui-ux-pro-max-skill'>查看原文 ↗</a></p><p style='margin:0'>Python · 1,267 stars today — An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] ACE-Music/ACE-Music-V1-Flash</title>
+      <link>https://github.com/ACE-Music/ACE-Music-V1-Flash</link>
+      <guid isPermaLink="false">2ccfdcd696cc23eb</guid>
+      <pubDate>Thu, 24 Dec 2026 12:26:38 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：ACE-Music 团队的音乐模型 Flash 版登上 Trendshift 热榜，显示开源音乐 AI 关注度升温。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文无有效技术描述，仅能从命名推断为 V1 主线的轻量快速（Flash）变体，细节未知。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合追踪开源音乐模型动向者；具体功能与用法需访问 GitHub 仓库 README 确认。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/ACE-Music/ACE-Music-V1-Flash'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] D-Robotics/moss</title>
+      <link>https://github.com/D-Robotics/moss</link>
+      <guid isPermaLink="false">dc1b03ab6d8ecefe</guid>
+      <pubDate>Thu, 24 Dec 2026 12:26:38 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：D-Robotics 旗下 moss 项目登上 Trendshift 每日热门榜，但原文正文缺失，具体价值待核实。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文仅抓取到网页样式代码片段，未包含项目描述、技术方案等任何有效内容。</p>
+<p style='margin:4px 0'><strong>用途</strong>：建议关注者直接访问 GitHub 仓库链接，查看项目文档与源码获取真实信息。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/D-Robotics/moss'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] khang99kl/ai-pentest</title>
+      <link>https://github.com/khang99kl/ai-pentest</link>
+      <guid isPermaLink="false">8e1833b3a1054668</guid>
+      <pubDate>Thu, 24 Dec 2026 12:26:38 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：仓库名表明其将 AI 应用于渗透测试，且登上 Trendshift 榜单，近期获得开发者关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文仅提供仓库名 ai-pentest 及 GitHub 链接，未披露具体实现方案或功能细节。</p>
+<p style='margin:4px 0'><strong>用途</strong>：安全研究、红队方向人员可跟进关注，具体能力需自行查看仓库源码验证。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/khang99kl/ai-pentest'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] vunokfertoas/codex-jailbreak</title>
+      <link>https://github.com/vunokfertoas/codex-jailbreak</link>
+      <guid isPermaLink="false">d453f93844c95518</guid>
+      <pubDate>Thu, 24 Dec 2026 12:26:38 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：针对 OpenAI Codex 的“越狱”项目登上 Trendshift 热榜，反映 AI 编码工具安全限制的绕过正受关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文无正文细节，仅据仓库名可确认其围绕 Codex 越狱/限制绕过主题，具体技术方案未知。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合 AI 安全研究、提示注入防护与红队测试参考；使用前需自行核实内容与合规风险。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/vunokfertoas/codex-jailbreak'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Shredproof – how many words a no-AI solver recovers per shredder level</title>
+      <link>https://thewingthewong.github.io/shredproof/web/</link>
+      <guid isPermaLink="false">402e62b769d90e0d</guid>
+      <pubDate>Thu, 24 Dec 2026 11:58:29 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：量化“碎纸≠销毁”的风险，用非 AI 方法检验不同碎纸等级下文件可复原程度，具安全科普价值。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：作者发布 Shredproof 网页工具，测量不用 AI 的人工求解者在各碎纸等级下能还原的单词数量。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合关注纸质文件销毁安全的个人与企业，可在浏览器访问该页面，直观了解碎纸保护的实际强度。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://thewingthewong.github.io/shredproof/web/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Building an over-ambitious handheld virtual pet for my toddler</title>
+      <link>https://joshhummel.com/blog/mfvp/</link>
+      <guid isPermaLink="false">57180d2dd1930e9d</guid>
+      <pubDate>Thu, 24 Dec 2026 11:54:08 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：个人为幼儿从零自制硬件电子宠物的完整记录，是软硬件结合的趣味 DIY 项目。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：作者打造了一台面向幼儿的手持虚拟宠物机，并在博客中分享其设计与开发过程。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合对自制掌机、电子宠物机或亲子向 DIY 硬件感兴趣的开发者与爱好者参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://joshhummel.com/blog/mfvp/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti</title>
+      <link>https://mackgrenfell.com/berlin-wall</link>
+      <guid isPermaLink="false">ce1af17ef00c62d5</guid>
+      <pubDate>Thu, 24 Dec 2026 11:07:04 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：以数字方式保存柏林墙被拆除前的原始面貌，兼具历史档案与数字人文价值。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：将 5.3 公里柏林墙重建为 3D 模型，并还原其 1984 年时期的涂鸦原貌。</p>
+<p style='margin:4px 0'><strong>用途</strong>：可在线浏览，适合历史教育、文化保存爱好者及 3D 建模/数字人文从业者参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://mackgrenfell.com/berlin-wall'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[Trendshift Daily] 11charts/11charts</title>
       <link>https://github.com/11charts/11charts</link>
@@ -531,6 +648,36 @@
 A streaming omni interaction model (SOIM) processes audio, video, audio-visual, or text input chunk by chunk. After each chunk, the SOIM decides whether to reply in text or remain silent. Learning to stay silent for long intervals and respond proactively requires diverse, precisely annotated streaming data. For example, a user may ask a question long before it can be answered. A single user query can also prompt the model to respond multiple times. User queries vary widely in type and span a broad range of scenarios. Video and audio-visual recordings of such interactions are hard to obtain. To address this challenge, we introduce Imagining, a text-only method that trains omni models for streaming interaction. During training, the model is instructed to imagine a multimodal stream from succ</p></div>]]></description>
     </item>
     <item>
+      <title>[HF Daily Papers] The Economic and Financial Foundational Ontology: From Economic Claims to Warranted Conclusions (↑0)</title>
+      <link>https://huggingface.co/papers/2612.39004</link>
+      <guid isPermaLink="false">5067dd71ee380b44</guid>
+      <pubDate>Tue, 22 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为经济学与金融研究建立基础本体，解决同术语异义、隐含假设导致结论误引的问题。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：构建EFFO（4基础、8模块、39领域、1,905类），配备可执行认知门控与答案X光溯源，经OWL 2 DL与SHACL验证。</p>
+<p style='margin:4px 0'><strong>用途</strong>：用于审查研究发现引用是否成立、追溯结论措辞依据，适合经济学研究者、审计与AI推理系统开发者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.39004'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.39004 · upvotes=0
+Studies in economics and finance can use the same term for different quantities or agree on an estimate while sharing the assumption that governs its interpretation. The Economic and Financial Foundational Ontology (EFFO) connects economic propositions to their models, measurements and evidential warrants. It spans four foundations, eight core modules and 39 subject areas (1,905 classes, 493 object properties). An executable epistemic gate evaluates each proposed use of a finding, and an answer X-ray traces the decision to the exact wording it affects. We evaluated EFFO using OWL 2 DL reasoning, SHACL validation and controlled contrasts. The gate licensed independent corroboration in only one of eight configurations. In a separate synthetic payroll case, it withheld corroboration when two </p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Session Master Kit: Running a Long-Lived Autonomous Loop (↑1)</title>
+      <link>https://huggingface.co/papers/2612.39690</link>
+      <guid isPermaLink="false">a8fde024b36e2951</guid>
+      <pubDate>Tue, 22 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：解决 LLM 编码代理因上下文满而会话中断、重复计算的问题，实现跨会话长期自主运行。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：开源协调套件：主会话规划审查，多供应商工作代理实施；用追加式账本持久化决策，并通过上下文限制、搜索索引、模型分层管理 token。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合需数小时自主编码、多人机协作且由一人最终决策的开发团队与智能体框架开发者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.39690'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.39690 · upvotes=1
+Coding agents based on large language models (LLMs) can work for hours, but a session ends or is summarized when its context window is full, and every later request processes the text in the window again. This paper presents Session Master Kit, an open-source coordination kit that keeps an autonomous loop of such agents running across many sessions. One long-lived master session plans and reviews, worker agents from several providers implement the changes, and one human decides. First, decisions persist: tasks, questions, and answers live in an append-only ledger, and a hook can hold compaction back while the master&#x27;s handover note is out of date. Second, token use is managed through context limits, a short start load, a search index, and model tiers. One developer used the kit in four pro</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration? (↑30)</title>
+      <link>https://huggingface.co/papers/2612.39766</link>
+      <guid isPermaLink="false">67fcd11112d1eb0f</guid>
+      <pubDate>Tue, 22 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：首个要求智能体无源码、纯靠浏览器探索复刻网站的全栈评测基准，直接暴露 AI 交互实现能力短板。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：构建 70 个专家级全栈网站，智能体限 16 小时探索参考站并离线复刻，以 46,916 项隐藏测试评估表现。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合追踪编程智能体建站水平；8 个前沿模型通过率仅 7.3%–26.1%，最佳 Claude Opus 5.5 交互测试仅过 21.8%。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.39766'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.39766 · upvotes=30
+Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior. The agent can revisit the reference website throughout development but has no access to its source code. We evaluate reconstructions using 46,916 hidden tests covering page responses, visual fidelity, multi-step interactions, and state persistence across restarts. Across eight frontier models, overall test pass rates range from 7.3% to 26.1%. The best-performing model, Claude Opus 5.5, passes 71.2% of tests for individual page responses but only 21.8% of tests for interactive work</p></div>]]></description>
+    </item>
+    <item>
       <title>[HN Show] Show HN: Lone Lisp, a Freestanding Lisp for Linux</title>
       <link>https://github.com/lone-lang/lone</link>
       <guid isPermaLink="false">a6f00c3648c05cd4</guid>
@@ -763,150 +910,6 @@ A streaming omni interaction model (SOIM) processes audio, video, audio-visual, 
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：缓解 AI 编码代理因模型拒答而中断工作流的问题，让任务得以继续执行。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：为 Pi、Claude Code 和 OpenCode 提供插件，在命中拒答时自动切换。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合 Claude Code 等编码代理的日常用户，装插件即可减少拒答打断。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/day50-dev/unrefuse'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] iffiX/neutrino</title>
-      <link>https://github.com/iffiX/neutrino</link>
-      <guid isPermaLink="false">c87d1c91c69cc37b</guid>
-      <pubDate>Tue, 22 Dec 2026 03:18:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：项目登上 Trendshift Daily 趋势榜，显示近期在 GitHub 获得关注，但原文仅含样式片段，无实质介绍。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：来源正文缺失有效内容，无法核实其具体功能与技术方案，不作推断。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合趋势追踪者直接点开 GitHub 链接查看 README 与代码，获取项目详情。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/iffiX/neutrino'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] whstudio123/ChipCell</title>
-      <link>https://github.com/whstudio123/ChipCell</link>
-      <guid isPermaLink="false">fb1d60979c4961fe</guid>
-      <pubDate>Tue, 22 Dec 2026 03:18:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：原文仅返回空 HTML 片段，无实质内容，项目价值暂无法评估。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：来源未提供 ChipCell 的功能、技术方案或任何有效描述。</p>
-<p style='margin:4px 0'><strong>用途</strong>：需访问 GitHub 链接（whstudio123/ChipCell）自行核实后再判断。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/whstudio123/ChipCell'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] Dpro-at/Girru</title>
-      <link>https://github.com/Dpro-at/Girru</link>
-      <guid isPermaLink="false">b6d6afb7f7a0cecd</guid>
-      <pubDate>Tue, 22 Dec 2026 03:18:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：源内容仅为页面 HTML 片段，无有效信息，项目价值尚无法确认，需自行验证。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：抓取文本未包含任何项目功能、技术方案或改动描述，仅剩样式代码残留。</p>
-<p style='margin:4px 0'><strong>用途</strong>：建议直接访问 GitHub 链接查看 README 与代码，适合愿意自行调研的开发者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/Dpro-at/Girru'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] ruvnet/RuView</title>
-      <link>https://github.com/ruvnet/RuView</link>
-      <guid isPermaLink="false">58fbd67558751797</guid>
-      <pubDate>Tue, 22 Dec 2026 03:18:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：ruvnet 的开源项目 RuView 登上 Trendshift Daily 趋势榜，值得开发者关注跟进。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：原文仅含页面样式代码，内容缺失，未能提取项目的具体功能与技术方案。</p>
-<p style='margin:4px 0'><strong>用途</strong>：建议直接访问 GitHub 仓库链接查看 README 了解详情，适合开源爱好者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/ruvnet/RuView'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS</title>
-      <link>https://mesmer.tools/free-tools/tts-generator</link>
-      <guid isPermaLink="false">8b33ba750c8170bb</guid>
-      <pubDate>Tue, 22 Dec 2026 00:48:53 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：0.7 MB 体积实现 600-1200x 实时语速，展示蒸馏可让 TTS 极度轻量化，值得关注。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：对 KokoroTTS 做知识蒸馏，得到仅 0.7 MB 的语音合成模型，速度达音频时长的 600-1200 倍。</p>
-<p style='margin:4px 0'><strong>用途</strong>：已提供免费在线 TTS 生成器，适合需要低延迟、小体积语音合成的开发者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://mesmer.tools/free-tools/tts-generator'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: I built an RPG where AI coding agents fight each other over MCP</title>
-      <link>https://ai-arena.dev</link>
-      <guid isPermaLink="false">719f9f2468b2809f</guid>
-      <pubDate>Tue, 22 Dec 2026 00:41:18 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：把 MCP 工具调用竞技游戏化，让 AI 编码代理的能力差异变得直观可见。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：开发者构建一款 RPG 游戏，让多个 AI 编码代理基于 MCP 协议在游戏中互相对战。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合 MCP 开发者与 AI 工具爱好者，以娱乐化方式观察比较不同编码代理表现。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://ai-arena.dev'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: A Pokemon Gameplay Simulator</title>
-      <link>https://eskibars.github.io/visualizations/retro/pokemon.html</link>
-      <guid isPermaLink="false">685a6434e9126ddd</guid>
-      <pubDate>Tue, 22 Dec 2026 00:02:46 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将宝可梦玩法以网页模拟器形式呈现，为直观理解游戏机制提供开放可访问的载体。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：开发者在 GitHub Pages 上发布了宝可梦玩法模拟器网页，可在浏览器直接打开体验。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合宝可梦粉丝、游戏机制研究者及模拟与可视化爱好者试用参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://eskibars.github.io/visualizations/retro/pokemon.html'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[OpenAI News] Opening an OpenAI Office in Canada</title>
-      <link>https://openai.com/index/opening-an-openai-office-in-canada</link>
-      <guid isPermaLink="false">6f45fe3ce6e1426d</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：OpenAI 在多伦多开设办公室，是其加速国际化扩张与本地人才布局的明确信号。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：在多伦多设立办公室并本地招聘；文中举例加拿大企业用 AI 管理库存、审阅财务文件。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合关注 OpenAI 扩张动向的从业者，及探索库存、财务文档 AI 落地的企业参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：OpenAI News）· <a href='https://openai.com/index/opening-an-openai-office-in-canada'>查看原文 ↗</a></p><p style='margin:0'>OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[TLDR AI] Opus 5.6 🚀, OpenAI Voyager 🔒, GPT-6.2 Cyber 🔐</title>
-      <link>https://tldr.tech/ai/2026-12-22</link>
-      <guid isPermaLink="false">aa37eb0dcd74744e</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：本期聚焦三大模型动向，分别指向新版本发布、涉密项目曝光与安全专用模型，值得关注。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：标题显示 Opus 5.6 已发布、OpenAI Voyager 为涉密项目、GPT-6.2 Cyber 面向网络安全场景。</p>
-<p style='margin:4px 0'><strong>用途</strong>：正文详情未提供，适合追踪前沿模型版本与 AI 安全方向的从业者点击原文链接核实。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：TLDR AI）· <a href='https://tldr.tech/ai/2026-12-22'>查看原文 ↗</a></p><p style='margin:0'>Opus 5.6 🚀, OpenAI Voyager 🔒, GPT-6.2 Cyber 🔐</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Simon Willison] Quoting Artificial Analysis</title>
-      <link>https://simonwillison.net/2026/Dec/21/artificial-analysis/</link>
-      <guid isPermaLink="false">45221af5577caafd</guid>
-      <pubDate>Mon, 21 Dec 2026 23:59:32 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Claude Opus 5.6 登顶 Artificial Analysis 智能指数榜首，任务成本不到前冠军 Fable 5.2 的一半。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：Anthropic 发布 Opus 5.6 与 Sonnet 5.6；Opus 5.6（max）得 65 分，较上代 Opus 5.5 提升 10 分。</p>
-<p style='margin:4px 0'><strong>用途</strong>：Opus 5.6 低档得分 59 已超上代满档 55，适合关注大模型选型与成本效益的开发者参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/21/artificial-analysis/'>查看原文 ↗</a></p><p style='margin:0'>Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable 5.2 and up 10 points from Opus 5.5. It is strong at every effort level: Opus 5.6 (low) scores higher than Opus 5.5 (max) (59 vs. 55). — Artificial Analysis Tags: anthropic , claude , artificial-analysis , llm-pricing , generative-ai , ai , llms</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Davinci3D – AI agents build parts in Blender, checked to 0.02 mm</title>
-      <link>https://github.com/lordamdal/davinci3d</link>
-      <guid isPermaLink="false">bbcffe9c0446516c</guid>
-      <pubDate>Mon, 21 Dec 2026 23:49:54 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：探索AI代理自动生成可制造3D零件的路径，用尺寸校验保证模型可信，值得关注。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：让AI代理在Blender中自动构建零件几何，输出结果经0.02mm精度校验。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合3D打印与快速原型开发者，可从GitHub仓库试用或参与改进。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/lordamdal/davinci3d'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Simon Willison] Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you</title>
-      <link>https://simonwillison.net/2026/Dec/21/claude-5-6/</link>
-      <guid isPermaLink="false">2113274f2c9ae68b</guid>
-      <pubDate>Mon, 21 Dec 2026 23:47:39 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：能力大升级与使用限制收紧同时落地，Anthropic 首次禁止模型用于 LLM 预训练研究，信号意义显著。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：发布 Sonnet 5.6 与 Opus 5.6，价格持平上代、能力大幅提升，假期提供 2 倍用量及免费重置；下代 Opus 起屏蔽预训练研究。</p>
-<p style='margin:4px 0'><strong>用途</strong>：订阅者可趁假期加倍额度实测新模型；需模型选型或关注 AI 使用政策的开发者、研究者应重点跟踪。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/21/claude-5-6/'>查看原文 ↗</a></p><p style='margin:0'>Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They&#x27;re accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use during the holiday period. The release is overshadowed by Anthropic&#x27;s recent announcement of new restrictions on how their models can be used, best expressed in this tweet by Anthropic co-founder Sam McCandlish: Starting with our next Opus model, we’ll block research on LLM pretraining. [...] In particular, models are getting increasingly capable at discovering compute multipliers: algorithms that allow developers to build even more powerful models with the same amount of compute. If compute multipliers became trivial to discover, the risks of powerful AI would spread fast. </p></div>]]></description>
-    </item>
-    <item>
-      <title>[BAIR Blog] Hardening Neural Networks for Space</title>
-      <link>https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/</link>
-      <guid isPermaLink="false">78ba93a804b64cf7</guid>
-      <pubDate>Mon, 21 Dec 2026 21:30:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：高能粒子可翻转内存位、静默损伤模型权重，该工作为太空等极端环境部署深度学习提供可靠性保障。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出 Projection Healing 运行时防御，在推理时检测并修复权重与激活值损伤，无需额外网络副本，商用硬件上存活率约提升 2 倍。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用于航天器、粒子探测器、反应堆等高辐射场景的 AI 部署，适合关注太空计算与模型可靠性的研究者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：BAIR Blog）· <a href='https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/'>查看原文 ↗</a></p><p style='margin:0'>With recent excitement on deploying new computing platforms to space, it is clear that future deep learning models will increasingly be run in extremely hostile environments—places where the hardware itself is hard to protect, like spacecraft, particle detectors, and reactors. A model’s weights, stored in memory, remain susceptible to degradation from a high-energy particle that can flip bits and silently change the model’s performance. We introduce Projection Healing , a runtime defense that detects this damage and repairs both the weights and activations at inference time, without keeping extra copies of the network. On commodity hardware, it gives roughly a 2× increase in survivability. This post is based on the paper A Radiation-Hardened, Fault-Aware Quantized Neural Network That Self-Heals . Where these failures show up. High-radiation settings such as particle accelerators at CERN </p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] debpalash/VoiceStudio</title>
-      <link>https://github.com/debpalash/VoiceStudio</link>
-      <guid isPermaLink="false">214a50a1122a87ff</guid>
-      <pubDate>Mon, 21 Dec 2026 21:17:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该项目登上 Trendshift 趋势榜，显示近期 GitHub 社区关注度上升；从名称看与语音/音频方向相关。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：原文仅捕获到 HTML 片段，未能获取该项目的具体功能描述与技术方案细节。</p>
-<p style='margin:4px 0'><strong>用途</strong>：对语音开发或趋势开源项目感兴趣者可访问仓库链接，以 README 和源码为准了解详情。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/debpalash/VoiceStudio'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[BAIR Blog] Learning Continually from Inference Compute</title>
-      <link>https://bair.berkeley.edu/blog/2026/12/21/population-serving/</link>
-      <guid isPermaLink="false">1f4f90c2cb7f77e8</guid>
-      <pubDate>Mon, 21 Dec 2026 20:54:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：让已部署模型能持续利用推理算力自我学习，突破静态部署模型无法从服务流量中进化的局限。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出 population serving：对源模型加高斯噪声生成 N 个扰动并行服务各用户，按其接收流量评分，定期合并为新源模型迭代。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用于大规模在线模型部署与持续优化，做推理服务和在线学习的工程与研究者最值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：BAIR Blog）· <a href='https://bair.berkeley.edu/blog/2026/12/21/population-serving/'>查看原文 ↗</a></p><p style='margin:0'>Figure 1. Population serving. Left: today, every user is served the exact same model, and the compute spent serving it is not reused. Right: we propose population serving, where (1) we add a small amount of Gaussian noise to a common source model \(\theta_t\) to create a population of \(N\) perturbations and serve users a population of models instead of a single model, (2) each perturbation serves its own users and is scored on the traffic it receives, and (3) the perturbations are periodically merged into a new source model \(\theta_{t+1}\), from which a fresh population is drawn and served in the next serving window. TL;DR A deployed model can continually learn from the inference compute it already uses. We present a new inference paradigm called population serving : instead of serving every user the exact same weights, serve a population of \(N\) perturbations of a common model, score</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Simon Willison] Datasette Files (Datasette Advent Day 21)</title>
-      <link>https://simonwillison.net/2026/Dec/21/datasette-files/</link>
-      <guid isPermaLink="false">2c7e4ac0935d0071</guid>
-      <pubDate>Mon, 21 Dec 2026 20:27:51 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为 Datasette 补齐文件存储与管理能力，让该数据浏览工具可直接处理文件附件。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：推出 datasette-files 插件，支持 BLOB 表、文件系统、S3 等对象存储三种方式；文件可挂到已有行，或按上传批次自动建表。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合需为数据行附加文件或批量导入文件的场景；可在 Datasette Lite 浏览器中直接试用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/21/datasette-files/'>查看原文 ↗</a></p><p style='margin:0'>Datasette Files (Datasette Advent Day 21) datasette-files is a plugin that adds file storage and management to Datasette. File content is stored in a BLOB table, on the filesystem, or in object storage using plugins like datasette-files-s3 . Files can be attached to existing rows, or you can populate a table automatically with a row for every file in an uploaded batch. You can preview it in your browser using Datasette Lite. Tags: youtube , datasette , datasette-lite</p></div>]]></description>
     </item>
   </channel>
 </rss>
