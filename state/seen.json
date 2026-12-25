@@ -1,4 +1,15 @@
 {
+  "fdc1441cf5c82a0a": {
+    "guid": "fdc1441cf5c82a0a",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "cheng8214/LenoMusic",
+    "link": "https://github.com/cheng8214/LenoMusic",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798180158.376933,
+    "ai_summary": "- **意义**：页面正文抓取失败，仅能确认这是 GitHub 用户 cheng8214 旗下名为 LenoMusic 的音乐相关开源项目。\n- **做了什么**：原文仅含网页样式代码片段，无任何功能或技术方案描述，具体实现内容未知。\n- **用途**：详情需直接访问仓库链接查看；对音乐类开源项目感兴趣者可自行关注核实。"
+  },
   "c82cc9c0c140aa56": {
     "guid": "c82cc9c0c140aa56",
     "source_id": "trendshift-home",
@@ -1484,6 +1495,83 @@
     "published": 1798052400.0,
     "ai_summary": "- **意义**：借鉴人类靠持久组织而非个人实现重大突破的规律，将AGI目标从单体模型转向自进化组织。\n- **做了什么**：形式化“组织型AGI”框架，针对静态管线长程失效（跨会话上下文丢失、级联错误、协作经验随成员流失）提出组织化多智能体设计。\n- **用途**：适合做多智能体长周期协作系统的设计者，以及Agent框架开发者与AGI路线研究者参考。"
   },
+  "d127cf5ee4ddc427": {
+    "guid": "d127cf5ee4ddc427",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models (↑3)",
+    "link": "https://huggingface.co/papers/2612.39173",
+    "original_text": "arXiv:2612.39173 · upvotes=3\nAction-conditioned world models (ACWMs) predict future observations from past frames and robot actions, and are increasingly used in place of real-world interaction for policy learning, planning, and evaluation. In these settings, a prediction is useful only if it faithfully reflects the consequences of the given actions. We observe that pretrained ACWMs frequently violate this requirement: under identical observations and actions, changing only the sampling seed can alter the predicted interaction outcome. By branching the denoising trajectory, we find that this variation originates mainly in the early denoising steps, which determine the interaction, whereas later steps primarily affect visual detail. We further find that post-training with an image-similarity reward alone can be exploit",
+    "published": 1798052400.0,
+    "ai_summary": "- **意义**：揭示预训练动作条件世界模型的忠实性缺陷——同观测同动作下仅换采样种子就会改变预测结局，影响可信度。\n- **做了什么**：通过分支去噪轨迹定位变异性：早期去噪步骤决定交互结果，后期仅影响视觉细节；并发现仅用图像相似度奖励做后训练易被钻空子。\n- **用途**：适用于以世界模型替代真实交互的机器人策略学习、规划与评估，关注模型可靠性的研究者值得参考。"
+  },
+  "e1b97ef941d47e7a": {
+    "guid": "e1b97ef941d47e7a",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows (↑4)",
+    "link": "https://huggingface.co/papers/2612.41332",
+    "original_text": "arXiv:2612.41332 · upvotes=4\nMultimodal large language models are increasingly deployed as agents for professional work, making it essential to evaluate whether advances in their capabilities translate into reliable completion of workflows traditionally carried out by human experts. We study this question through computer-aided design (CAD), a representative productivity domain that demands visual-spatial reasoning and long-horizon tool use while providing explicit constraints for reliable evaluation. However, existing CAD benchmarks largely focus on simple parts and isolated operations, leaving complete professional workflows underexplored. We therefore introduce CADFlow, a benchmark of 130 professional CAD assignments spanning five domains, from mechanical design and architecture to circuit and PCB design. Each assi",
+    "published": 1798052400.0,
+    "ai_summary": "- **意义**：填补现有 CAD 基准只测简单零件与孤立操作的空白，检验多模态智能体能否可靠完成专业级完整工作流。\n- **做了什么**：推出 CADFlow 基准，含 130 个覆盖机械设计、建筑、电路与 PCB 设计等五个领域的专业 CAD 任务。\n- **用途**：面向需要评估多模态大模型视觉空间推理与长程工具使用能力的团队，为生产力场景提供可量化测试。"
+  },
+  "629237f7374d5c70": {
+    "guid": "629237f7374d5c70",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs (↑2)",
+    "link": "https://huggingface.co/papers/2612.40097",
+    "original_text": "arXiv:2612.40097 · upvotes=2\nLLM agents build on prior work, whether resuming their own tasks or collaborating with others. Natural language offers a flexible way to carry working state across stages. Yet even an agent with a perfect understanding of the past must decide what to carry forward before it knows what will matter next. Each handoff selects, compresses, and reorganizes information for the work ahead. Once the original records fall out of view, one stage's interpretation can become the evidence on which the next acts. Across 360 tasks from six public corpora, handoffs filter out noise but can also discard critical context. We detect unwarranted shifts in claim status in 16.8% of single-step handoffs. A requirement may become a suggestion, or an open question a conclusion. Even when all queried topics remain ",
+    "published": 1798052400.0,
+    "ai_summary": "- **意义**：揭示 LLM 智能体任务交接中自然语言会改变论断状态，可能将需求变建议、未决问题变结论，影响后续工作。\n- **做了什么**：在六个公开语料库的 360 个任务上评估交接过程，发现 16.8% 的单步交接出现无依据的论断状态偏移。\n- **用途**：适用于智能体工作流与多智能体协作系统设计，帮助开发者关注交接时的信息保真与关键上下文保留。"
+  },
+  "4f456978a59b3b2b": {
+    "guid": "4f456978a59b3b2b",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Can Video Models Retake Dynamic Scenes from Extreme Viewpoints? (↑9)",
+    "link": "https://huggingface.co/papers/2612.41441",
+    "original_text": "arXiv:2612.41441 · upvotes=9\nCamera redirection aims to replay a monocular source video along a target trajectory. Recent video models generate plausible redirected videos, but evaluations miss clear failures. A generated video may ignore the trajectory, distort the moving subject, or misplace it in the target view. Reliable evaluation needs references along the trajectory, yet existing sources are limited. Synthetic data has a domain gap, multi-camera capture covers only recorded views, and most internet videos come from a single camera. As a result, evaluations on real videos rely on realism or semantic metrics, which do not measure camera following or subject preservation. To tackle this, we introduce RetakeBench, an object-centric benchmark for evaluating camera redirection of real dynamic videos under extreme vie",
+    "published": 1798052400.0,
+    "ai_summary": "- **意义**：首次为“极端视角重拍真实动态视频”提供可靠评测基准，填补现有评估无法发现失败的空白。\n- **做了什么**：提出 RetakeBench，以物体为中心评估单目视频重定向时的轨迹遵循、主体保真与目标视角位置正确性。\n- **用途**：视频生成与相机重定向研究者可用其检测模型失败案例并客观对比。"
+  },
+  "a9a3b6347c877c5c": {
+    "guid": "a9a3b6347c877c5c",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison (↑8)",
+    "link": "https://huggingface.co/papers/2612.41454",
+    "original_text": "arXiv:2612.41454 · upvotes=8\nComparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on two pretrained backbones of comparable scale: Qwen3-VL-8B, and Wan2.2-TI2V-5B with its frozen 5.7B UMT5-XXL text encoder. We pair each backbone with an independently trained 638M-parameter flow-matching action expert of identical design, and train the resulting policies, Q-VLA and W-WAM, on the same robot demonstrations and training schedules. Following Fast-WAM, W-WAM predicts future frames only during training, so both policies generate actions directly from the current observation at inference. W-WAM beats Q-VLA on most tasks: it wins 62 of 114 tasks across LIBERO, Robo",
+    "published": 1798052400.0,
+    "ai_summary": "- **意义**：首个受控对比表明，在排除骨干、数据等混杂因素后，WAM 在多数机器人任务上胜过 VLA，为架构选型提供依据。\n- **做了什么**：用同规模骨干（Qwen3-VL-8B 与 Wan2.2-TI2V-5B）配相同 638M 流匹配动作专家，同数据同调度训练 Q-VLA 与 W-WAM；W-WAM 在 114 项任务中赢 62 项。\n- **用途**：适用于机器人策略架构与训练范式研究，关注 VLA 与世界模型路线取舍的研究者值得细读。"
+  },
+  "064c9a870af0c9ee": {
+    "guid": "064c9a870af0c9ee",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering (↑19)",
+    "link": "https://huggingface.co/papers/2612.41443",
+    "original_text": "arXiv:2612.41443 · upvotes=19\nGenerative reference renderers turn the rough output of a game engine or simulator into photorealistic video. Interactive use asks for efficiency, since each chunk must appear with little delay, and for controllability, since a reference can be anything from a precise depth map to a few coarse boxes. The 3D VAE in current renderers works against both: it slows down the input, tints the output with the colours of the reference, and takes longer to decode a chunk than few-step denoising takes to generate it. We present PixRenderer, a 5B VAE-free streaming generative renderer that runs entirely without one at inference. For the input, VAE-Free In-Context Structure Conditioning learns geometry from references with randomly changed colours and reuses the encoded structure across denoising steps",
+    "published": 1798052400.0,
+    "ai_summary": "- **意义**：移除生成式渲染中的 3D VAE 瓶颈，解决输入慢、输出被参考色调污染、解码延迟高于去噪等交互痛点。\n- **做了什么**：推出 PixRenderer，5B 参数流式渲染器，推理全程不用 VAE，经随机变色参考学习几何并在去噪步骤间复用结构编码。\n- **用途**：将游戏引擎/模拟器粗输出实时转为照片级视频，参考可为深度图至粗略框，适合实时生成开发者关注。"
+  },
+  "dc4e49ef8699807f": {
+    "guid": "dc4e49ef8699807f",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Nesterov Policy Optimization (↑3)",
+    "link": "https://huggingface.co/papers/2612.41057",
+    "original_text": "arXiv:2612.41057 · upvotes=3\nReinforcement learning (RL) with verifiable rewards substantially improves the reasoning ability of large language models (LLMs), yet realistic off-policy training, characterized by asynchronous rollouts, policy staleness, and training-inference mismatch, exposes a sharp trade-off between advancing task-specific capability and preserving general capability (measured by perplexity on general pre-training text). In this regime, widely used algorithms such as GRPO and Score Centering variants suffer severe instability: task accuracy collapses while general-text perplexity drifts substantially. To maximize task-specific gains while keeping general capability intact, we propose Nesterov Policy Optimization (NPO), an off-policy RL algorithm derived from Policy Mirror Descent with a Nesterov-upda",
+    "published": 1798052400.0,
+    "ai_summary": "- **意义**：针对可验证奖励RL中离策略训练导致任务能力与通用能力（困惑度）失衡的痛点，提供稳定方案。\n- **做了什么**：基于策略镜像下降结合Nesterov更新，提出离策略RL算法NPO，修复GRPO等方法任务精度崩塌与困惑度漂移。\n- **用途**：适用于异步rollout、策略过时等真实离策略训练场景，适合做大模型RL推理训练的研究者关注。"
+  },
   "9a83fbafc3e75b79": {
     "guid": "9a83fbafc3e75b79",
     "source_id": "openai-news",
@@ -1646,7 +1734,8 @@
     "title": "WorldVerse: Any Views To Compose, One World To Traverse (↑19)",
     "link": "https://huggingface.co/papers/2612.39578",
     "original_text": "arXiv:2612.39578 · upvotes=19\nGenerative world modeling transforms limited observations into a coherent 3D world for traversal across sparse views, continuous trajectories, and multiple routes. View-based models synthesize separated views without guaranteeing trajectory smoothness, whereas trajectory-based video models waste computation on transition frames and weaken consistency across routes and revisits. We introduce WorldVerse, a versatile video-diffusion world model unifying precise camera control, flexible view organization, and consistent cross-view synthesis through three designs. First, frame-wise VAE latents and bidirectional joint attention decouple views from sequential clips to compose discrete, continuous, and hybrid layouts in one pass. Second, Rank-Based Rotary Positional Encoding (RankRoPE) replaces fr",
-    "published": 1797966000.0
+    "published": 1797966000.0,
+    "ai_summary": "- **意义**：统一视角合成与轨迹生成两种范式，实现稀疏视角下连贯的3D世界遍历与跨视角一致性。\n- **做了什么**：提出视频扩散模型WorldVerse，以帧级VAE潜变量和双向联合注意力一次生成离散/连续/混合视角布局，并设计RankRoPE位置编码。\n- **用途**：适合需要精确相机控制、多路线遍历与回访一致性的生成式世界建模研究与开发。"
   },
   "863c22c2e7ce956f": {
     "guid": "863c22c2e7ce956f",
@@ -2472,6 +2561,17 @@
     "original_text": "arXiv:2612.32866 · upvotes=0\nMost 4-bit AdamW optimizers shrink optimizer states from 8.0 to 1.00 or 0.51 B/p yet keep a 4.0 B/p FP32 master copy, stalling persistent memory near 4.51-5.52 B/p. We present ZipSRAdamW (v0.1.0, Triton v3.1, Schema v2), a pure Python and Triton optimizer that deletes the FP32 master copy on dense 2D blocks while keeping full elementwise second moments, running on CUDA (SM75/SM80/SM120) and ROCm 6.4 with zero C++ build extensions. Emb32/LN32 retains sparse embeddings and 1D norms in FP32 and applies unbiased BF16 stochastic rounding (SR) to 2D weights, yielding 3.10-3.70 B/p persistent storage (1.06 B/p block-128 NF4/Dyn4 state; 3.10 B/p at 6.74B). Algebraic zero-division preconditioner-space Dyn4 SR with L1-cached codebooks and Philox-7 RNG achieves 0 mismatches over 100,000 elements and ",
     "published": 1797706800.0,
     "ai_summary": "- **意义**：去除4-bit AdamW优化器中常驻的FP32主副本，将持久显存从约4.51–5.52 B/p降至3.10–3.70 B/p，显著压缩训练开销。\n- **做了什么**：纯Python+Triton实现；Emb32/LN32保嵌入与1D范数为FP32，2D权重用无偏BF16随机舍入与除零预条件Dyn4 SR。\n- **用途**：支持CUDA SM75/80/120与ROCm 6.4、零C++编译扩展，适合需降低大模型训练显存占用的工程师关注。"
+  },
+  "1596ebde1a2a7fee": {
+    "guid": "1596ebde1a2a7fee",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "SingVL: Strengthening and Unifying Specialist Capabilities in Vision-Language Models (↑2)",
+    "link": "https://huggingface.co/papers/2612.33738",
+    "original_text": "arXiv:2612.33738 · upvotes=2\nGeneral multimodal competence can coexist with weak local perception, temporal reasoning, perturbed-text recognition, and domain-knowledge application. Improving these abilities separately does not ensure that a single model can use them together. We present SingVL, a unified multimodal model that preserves general capabilities while strengthening and integrating specialist abilities in perception, reasoning, and cognition, and supports rule-guided fast-slow cooperative assessment. Its four-stage construction loop begins with specialist strengthening: targeted problem solving across eight expert tracks develops expertise and supervision sources. Expert-augmented supervised fine-tuning (SFT) uses demonstrations to establish shared task behavior, narrow the expert--student gap, and prepare a",
+    "published": 1797706800.0,
+    "ai_summary": "- **意义**：揭示通用多模态模型常并存局部感知、时序推理等专项短板，分项提升难以协同运用，统一整合是关键难题。\n- **做了什么**：提出SingVL统一模型，经四阶段构建（八条专家赛道强化+专家增强SFT）整合感知/推理/认知专项能力，支持规则引导的快慢协同评估。\n- **用途**：适用于需兼顾通用能力与专项技能的多模态任务；关注VLM专项能力整合与训练范式的研究者值得关注。"
   },
   "87167d4c0e41c472": {
     "guid": "87167d4c0e41c472",
@@ -3584,71 +3684,16 @@
     "published": 1795374000.0,
     "ai_summary": "- **意义**：推动AI游戏创作从孤立素材转向可玩整体世界，解决“看着对却玩不了”的可玩性难题。\n- **做了什么**：以共享规范和依赖图协调Agent与Tripo/Blender/UE，把提示词转为可编辑UE世界，探索与Boss战同运行时、支持三种视角。\n- **用途**：为游戏快速原型生成可玩世界，适合游戏开发者、AIGC与多智能体工作流研究者。"
   },
-  "3f664f85ef63f80e": {
-    "guid": "3f664f85ef63f80e",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "TurboReflect: Infrastructure Optimization for Efficient Agentic Reflection (↑0)",
-    "link": "https://huggingface.co/papers/2612.27680",
-    "original_text": "arXiv:2612.27680 · upvotes=0\nAgentic reflection improves the reliability of large language models (LLMs) by chaining generation, feedback, and refinement stages over a shared context, while multiplying their inference cost. However, efficient agentic reflection faces two coupled challenges: inference engines run each stage as an independent request, causing redundant prefill of the shared context, and accelerating redundant decoding under KV cache quantization incurs deployment-dependent verification time over this context that can cancel its gains. We propose TurboReflect, a training-free, model-agnostic system that accelerates each reflection program as one unit. For the first challenge, program-level context reuse resumes each later stage from its predecessor's KV cache in place, KV cache quantization fits more res",
-    "published": 1794682800.0,
-    "ai_summary": "- **意义**：代理式反思通过链式生成、反馈、精化提升LLM可靠性，但推理成本成倍增长，系统级优化是降本关键。\n- **做了什么**：提出TurboReflect——免训练、模型无关，将反思程序作为整体加速：程序级复用前序KV缓存避免冗余prefill，并配合KV缓存量化。\n- **用途**：适用于部署多阶段反思式LLM推理的场景，关注推理基础设施与成本的工程团队最值得参考。"
-  },
-  "d7511d7dd419ff1c": {
-    "guid": "d7511d7dd419ff1c",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "The Cost of Sounding Different: Accent Bias in Audio Language Models (↑2)",
-    "link": "https://huggingface.co/papers/2612.35377",
-    "original_text": "arXiv:2612.35377 · upvotes=2\nAudio language models (LMs) are now integrated into high-stakes, decision-oriented settings: hiring pipelines, oral assessments, and language proficiency tests. Prior work in natural language processing has primarily focused on how LMs respond to socially-driven textual variation. With the growing use of LMs that natively process audio, similar robustness and fairness issues arise for speech variation. In our work, we examine how accent variation in English inputs affects audio LMs' assessments of speakers. We evaluate six audio LMs on speech across five accent groups: American, British, Chinese, Indian, and Nigerian English. We find that several LMs assign lower speech delivery scores to Chinese- and Nigerian-accented speakers, regardless of content quality. At the individual level, deliv",
-    "published": 1793991600.0,
-    "ai_summary": "- **意义**：音频语言模型已用于招聘、口语考试等高风险决策，口音偏见可能造成对非母语者的系统性不公。\n- **做了什么**：评估6个音频模型对美、英、中、印、尼日利亚五种英语口音的评分，发现部分模型给中式和尼日利亚口音更低表达分，与内容质量无关。\n- **用途**：适合语音AI公平性审计，教育测评、招聘等依赖音频模型的机构与开发者应关注。"
-  },
-  "68bd679db613b3f9": {
-    "guid": "68bd679db613b3f9",
-    "source_id": "qwen-blog",
-    "source_name": "Qwen Blog",
-    "channel": "papers-models",
-    "title": "Qwen3Guard: Real-time Safety for Your Token Stream",
-    "link": "https://qwenlm.github.io/blog/qwen3guard/",
-    "original_text": "Tech Report GitHub Hugging Face ModelScope DISCORD Introduction We are excited to introduce Qwen3Guard, the first safety guardrail model in the Qwen family. Built upon the powerful Qwen3 foundation models and fine-tuned specifically for safety classificatoin, Qwen3Guard ensures responsible AI interactions by delivering precise safety detection for both prompts and responses, complete with risk levels and categorized classifications for accurate moderation. Qwen3Guard achieves state-of-the-art performance on major safety benchmarks, demonstrating strong capabilities in both prompt and response classification tasks across English, Chinese, and multilingual environments.",
-    "published": 1758571200.0,
-    "ai_summary": "- **意义**：Qwen 家族首个安全护栏模型，在主流安全基准上达到 SOTA，为大模型交互安全提供系统化方案。\n- **做了什么**：基于 Qwen3 基座针对安全分类微调，可对提示词与响应进行实时检测，输出风险等级和风险类别。\n- **用途**：适用于 AI 对话内容审核，支持中英及多语言场景，值得构建 LLM 应用安全防护的团队关注。"
-  },
-  "92c54ba82456f620": {
-    "guid": "92c54ba82456f620",
-    "source_id": "qwen-blog",
-    "source_name": "Qwen Blog",
-    "channel": "papers-models",
-    "title": "Qwen-Image-Edit: Image Editing with Higher Quality and Efficiency",
-    "link": "https://qwenlm.github.io/blog/qwen-image-edit/",
-    "original_text": "QWEN CHAT GITHUB HUGGING FACE MODELSCOPE DISCORD We are excited to introduce Qwen-Image-Edit, the image editing version of Qwen-Image. Built upon our 20B Qwen-Image model, Qwen-Image-Edit successfully extends Qwen-Image’s unique text rendering capabilities to image editing tasks, enabling precise text editing. Furthermore, Qwen-Image-Edit simultaneously feeds the input image into Qwen2.5-VL (for visual semantic control) and the VAE Encoder (for visual appearance control), achieving capabilities in both semantic and appearance editing.",
-    "published": 1755538200.0,
-    "ai_summary": "- **意义**：Qwen-Image 的图像编辑版本，将模型特有的精准文字渲染能力延伸至编辑任务，为高质量图像编辑提供新选择。\n- **做了什么**：基于 20B Qwen-Image 构建，输入图像同时送入 Qwen2.5-VL 做视觉语义控制、VAE 编码器做外观控制，兼顾语义与外观编辑。\n- **用途**：适合需要精准编辑图内文字、同时控制语义与外观的设计与开发场景，可通过 Qwen Chat、GitHub、Hugging Face 等渠道使用。"
-  },
-  "cd9564bfe39f49ac": {
-    "guid": "cd9564bfe39f49ac",
-    "source_id": "qwen-blog",
-    "source_name": "Qwen Blog",
-    "channel": "papers-models",
-    "title": "Qwen-Image: Crafting with Native Text Rendering",
-    "link": "https://qwenlm.github.io/blog/qwen-image/",
-    "original_text": "GITHUB HUGGING FACE MODELSCOPE DEMO DISCORD We are thrilled to release Qwen-Image, a 20B MMDiT image foundation model that achieves significant advances in complex text rendering and precise image editing. To try the latest model, feel free to visit Qwen Chat and choose “Image Generation”. The key features include: Superior Text Rendering: Qwen-Image excels at complex text rendering, including multi-line layouts, paragraph-level semantics, and fine-grained details. It supports both alphabetic languages (e.",
-    "published": 1754316510.0,
-    "ai_summary": "- **意义**：Qwen 发布 20B 级 MMDiT 图像基础模型，重点突破文生图中最难的复杂文字精准渲染。\n- **做了什么**：基于 MMDiT 架构，支持多行排版、段落级语义与细粒度文字渲染，并实现精确图像编辑。\n- **用途**：可在 Qwen Chat 选择“图像生成”体验，适合需要长段落文字嵌入图像的场景。"
-  },
-  "0f78e7013f6a7f67": {
-    "guid": "0f78e7013f6a7f67",
-    "source_id": "qwen-blog",
-    "source_name": "Qwen Blog",
-    "channel": "papers-models",
-    "title": "GSPO: Towards Scalable Reinforcement Learning for Language Models",
-    "link": "https://qwenlm.github.io/blog/gspo/",
-    "original_text": "PAPER DISCORD Introduction Reinforcement Learning (RL) has emerged as a pivotal paradigm for scaling language models and enhancing their deep reasoning and problem-solving capabilities. To scale RL, the foremost prerequisite is maintaining stable and robust training dynamics. However, we observe that existing RL algorithms (such as GRPO) exhibit severe instability issues during long training and lead to irreversible model collapse, hindering further performance improvements with increased compute. To enable successful RL scaling, we propose the Group Sequence Policy Optimization (GSPO) algorithm.",
-    "published": 1753599600.0,
-    "ai_summary": "- **意义**：强化学习是提升大模型推理能力与规模化的关键路径，但 GRPO 等现有算法长训练易崩溃，稳定性成为 RL 扩展的核心瓶颈。\n- **做了什么**：Qwen 团队提出组序列策略优化算法 GSPO，解决 GRPO 等算法在长训练中的不稳定及不可逆模型坍塌问题。\n- **用途**：适用于对 LLM 进行大规模 RL 训练的场景，可支撑算力增加下的持续性能提升，值得 RL 训练实践者关注。"
+  "f33dcfc357e7c09c": {
+    "guid": "f33dcfc357e7c09c",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: I turned my personal site into a 5-floor concrete listening club",
+    "link": "https://me.rawshn.com/",
+    "original_text": "Comments",
+    "published": 1798172840.0,
+    "ai_summary": "- **意义**：把个人网站从信息展示重塑为沉浸式体验空间，是个人站点创意实验的有趣案例。\n- **做了什么**：作者将个人站点改造成一个 5 层混凝土风格的“听歌俱乐部”，以楼层形式呈现内容。\n- **用途**：适合对网页创意设计、个人站点改造感兴趣的开发者与设计师访问体验。"
   },
   "c08d031364e18bbd": {
     "guid": "c08d031364e18bbd",

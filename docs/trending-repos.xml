@@ -5,8 +5,17 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml</link>
     <description>Trendshift 实时趋势/Signal + GitHub Trending + 近 30 天新热 AI 仓库 + HelloGitHub</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 25 Dec 2026 03:32:15 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 06:31:03 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Trendshift Daily] cheng8214/LenoMusic</title>
+      <link>https://github.com/cheng8214/LenoMusic</link>
+      <guid isPermaLink="false">fdc1441cf5c82a0a</guid>
+      <pubDate>Fri, 25 Dec 2026 06:29:18 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：页面正文抓取失败，仅能确认这是 GitHub 用户 cheng8214 旗下名为 LenoMusic 的音乐相关开源项目。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文仅含网页样式代码片段，无任何功能或技术方案描述，具体实现内容未知。</p>
+<p style='margin:4px 0'><strong>用途</strong>：详情需直接访问仓库链接查看；对音乐类开源项目感兴趣者可自行关注核实。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/cheng8214/LenoMusic'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
     <item>
       <title>[Trendshift Daily] Thysrael/Horizon</title>
       <link>https://github.com/Thysrael/Horizon</link>
@@ -537,15 +546,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：项目定位为 API 逆向工程工具，价值在于帮助分析与还原未知接口的调用逻辑。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：原文仅抓取到仓库标题，正文为 HTML 碎片，具体技术方案与功能细节无法确认。</p>
 <p style='margin:4px 0'><strong>用途</strong>：可能适合需对接无文档接口、抓包调试或接口复现的开发者；详情需查阅仓库。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/kalil0321/reverse-api-engineer'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Weekly] danieldaeschle/rusty-teams (Rust · 2,750 stars this week)</title>
-      <link>https://github.com/danieldaeschle/rusty-teams</link>
-      <guid isPermaLink="false">c6581d06d8fa6a14</guid>
-      <pubDate>Tue, 22 Dec 2026 12:20:39 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：官方 Teams 客户端臃肿缓慢，Rust 原生替代切中痛点，周增 2,750 星显示需求旺盛。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：用 Rust 构建快速、原生的 Microsoft Teams 聊天客户端。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合日常依赖 Teams 聊天、追求轻量流畅体验的用户尝试。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Weekly）· <a href='https://github.com/danieldaeschle/rusty-teams'>查看原文 ↗</a></p><p style='margin:0'>Rust · 2,750 stars this week — A fast, native Microsoft Teams chat client.</p></div>]]></description>
     </item>
   </channel>
 </rss>

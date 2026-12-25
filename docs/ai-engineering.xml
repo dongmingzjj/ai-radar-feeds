@@ -5,8 +5,17 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml</link>
     <description>Simon Willison / Lil'Log / Anthropic Eng / DeepMind / Google Research / BAIR / TLDR AI / Ollama / HN / r/LocalLLaMA</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 25 Dec 2026 03:32:15 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 06:31:03 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[HN Show] Show HN: I turned my personal site into a 5-floor concrete listening club</title>
+      <link>https://me.rawshn.com/</link>
+      <guid isPermaLink="false">f33dcfc357e7c09c</guid>
+      <pubDate>Fri, 25 Dec 2026 04:27:20 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：把个人网站从信息展示重塑为沉浸式体验空间，是个人站点创意实验的有趣案例。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：作者将个人站点改造成一个 5 层混凝土风格的“听歌俱乐部”，以楼层形式呈现内容。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合对网页创意设计、个人站点改造感兴趣的开发者与设计师访问体验。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://me.rawshn.com/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[HN Show] Show HN: Subway-CLI A command line tool for the New York City Subway system</title>
       <link>https://github.com/ghaliomar/subway-cli</link>
@@ -537,15 +546,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为同时使用 Mac 与 Windows 双电脑的用户提供软件级键鼠共享方案，免购置硬件 KVM 切换器。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：作者在 GitHub 开源 DuoInput，实现一套键盘和鼠标在 Mac 与 Windows 两台电脑间共用。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合双机办公、跨平台开发者等用户，可从 GitHub 获取并替代物理切换硬件。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/Eginn-33/DuoInput'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Free EU stock prices API thanks to EU reg. MiFID II</title>
-      <link>https://sparcero.com/apis/eu-uk-exchanges/</link>
-      <guid isPermaLink="false">d81bb6abc0872dc9</guid>
-      <pubDate>Mon, 21 Dec 2026 08:55:01 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：借欧盟 MiFID II 强制交易所免费公开行情的规定，让欧洲股票价格数据可零成本获取。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：发布一个覆盖欧盟及英国交易所的免费股票价格 API，数据源自监管要求公开的行情。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合个人开发者、量化爱好者及低成本项目调用欧洲股价数据，替代付费行情订阅。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://sparcero.com/apis/eu-uk-exchanges/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
   </channel>
 </rss>

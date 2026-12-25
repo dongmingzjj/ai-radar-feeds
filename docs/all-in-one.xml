@@ -5,8 +5,26 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml</link>
     <description>精选 AI 一手信源与趋势仓库订阅源（Trendshift / GitHub Trending / HF Daily Papers / 模型与工程博客），每条保留原文并附 GLM-5.3-Flash 结构化中文导读。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 25 Dec 2026 03:32:15 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 06:31:03 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Trendshift Daily] cheng8214/LenoMusic</title>
+      <link>https://github.com/cheng8214/LenoMusic</link>
+      <guid isPermaLink="false">fdc1441cf5c82a0a</guid>
+      <pubDate>Fri, 25 Dec 2026 06:29:18 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：页面正文抓取失败，仅能确认这是 GitHub 用户 cheng8214 旗下名为 LenoMusic 的音乐相关开源项目。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文仅含网页样式代码片段，无任何功能或技术方案描述，具体实现内容未知。</p>
+<p style='margin:4px 0'><strong>用途</strong>：详情需直接访问仓库链接查看；对音乐类开源项目感兴趣者可自行关注核实。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/cheng8214/LenoMusic'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: I turned my personal site into a 5-floor concrete listening club</title>
+      <link>https://me.rawshn.com/</link>
+      <guid isPermaLink="false">f33dcfc357e7c09c</guid>
+      <pubDate>Fri, 25 Dec 2026 04:27:20 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：把个人网站从信息展示重塑为沉浸式体验空间，是个人站点创意实验的有趣案例。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：作者将个人站点改造成一个 5 层混凝土风格的“听歌俱乐部”，以楼层形式呈现内容。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合对网页创意设计、个人站点改造感兴趣的开发者与设计师访问体验。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://me.rawshn.com/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[Trendshift Daily] Thysrael/Horizon</title>
       <link>https://github.com/Thysrael/Horizon</link>
@@ -540,6 +558,76 @@
 Human civilization achieves major breakthroughs in science, engineering, and global commerce not through isolated individuals, but through lasting organizations whose clear roles, shared memory, and operating rules outlive any single member. By contrast, modern AI research still concentrates capability inside standalone foundation models or wires prompted agents into temporary chat pipelines with fixed roles. While effective on short tasks, static pipelines break down over long horizons: context disappears across sessions, unchecked edits to shared files or databases trigger cascading errors, and replacing one agent erases unwritten teamwork habits. Bridging organization-centered multi-agent design with foundation models, this paper formulates Organizational AGI, shifting the target of gen</p></div>]]></description>
     </item>
     <item>
+      <title>[HF Daily Papers] DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models (↑3)</title>
+      <link>https://huggingface.co/papers/2612.39173</link>
+      <guid isPermaLink="false">d127cf5ee4ddc427</guid>
+      <pubDate>Wed, 23 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：揭示预训练动作条件世界模型的忠实性缺陷——同观测同动作下仅换采样种子就会改变预测结局，影响可信度。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：通过分支去噪轨迹定位变异性：早期去噪步骤决定交互结果，后期仅影响视觉细节；并发现仅用图像相似度奖励做后训练易被钻空子。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于以世界模型替代真实交互的机器人策略学习、规划与评估，关注模型可靠性的研究者值得参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.39173'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.39173 · upvotes=3
+Action-conditioned world models (ACWMs) predict future observations from past frames and robot actions, and are increasingly used in place of real-world interaction for policy learning, planning, and evaluation. In these settings, a prediction is useful only if it faithfully reflects the consequences of the given actions. We observe that pretrained ACWMs frequently violate this requirement: under identical observations and actions, changing only the sampling seed can alter the predicted interaction outcome. By branching the denoising trajectory, we find that this variation originates mainly in the early denoising steps, which determine the interaction, whereas later steps primarily affect visual detail. We further find that post-training with an image-similarity reward alone can be exploit</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows (↑4)</title>
+      <link>https://huggingface.co/papers/2612.41332</link>
+      <guid isPermaLink="false">e1b97ef941d47e7a</guid>
+      <pubDate>Wed, 23 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：填补现有 CAD 基准只测简单零件与孤立操作的空白，检验多模态智能体能否可靠完成专业级完整工作流。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：推出 CADFlow 基准，含 130 个覆盖机械设计、建筑、电路与 PCB 设计等五个领域的专业 CAD 任务。</p>
+<p style='margin:4px 0'><strong>用途</strong>：面向需要评估多模态大模型视觉空间推理与长程工具使用能力的团队，为生产力场景提供可量化测试。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.41332'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.41332 · upvotes=4
+Multimodal large language models are increasingly deployed as agents for professional work, making it essential to evaluate whether advances in their capabilities translate into reliable completion of workflows traditionally carried out by human experts. We study this question through computer-aided design (CAD), a representative productivity domain that demands visual-spatial reasoning and long-horizon tool use while providing explicit constraints for reliable evaluation. However, existing CAD benchmarks largely focus on simple parts and isolated operations, leaving complete professional workflows underexplored. We therefore introduce CADFlow, a benchmark of 130 professional CAD assignments spanning five domains, from mechanical design and architecture to circuit and PCB design. Each assi</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs (↑2)</title>
+      <link>https://huggingface.co/papers/2612.40097</link>
+      <guid isPermaLink="false">629237f7374d5c70</guid>
+      <pubDate>Wed, 23 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：揭示 LLM 智能体任务交接中自然语言会改变论断状态，可能将需求变建议、未决问题变结论，影响后续工作。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：在六个公开语料库的 360 个任务上评估交接过程，发现 16.8% 的单步交接出现无依据的论断状态偏移。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于智能体工作流与多智能体协作系统设计，帮助开发者关注交接时的信息保真与关键上下文保留。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.40097'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.40097 · upvotes=2
+LLM agents build on prior work, whether resuming their own tasks or collaborating with others. Natural language offers a flexible way to carry working state across stages. Yet even an agent with a perfect understanding of the past must decide what to carry forward before it knows what will matter next. Each handoff selects, compresses, and reorganizes information for the work ahead. Once the original records fall out of view, one stage&#x27;s interpretation can become the evidence on which the next acts. Across 360 tasks from six public corpora, handoffs filter out noise but can also discard critical context. We detect unwarranted shifts in claim status in 16.8% of single-step handoffs. A requirement may become a suggestion, or an open question a conclusion. Even when all queried topics remain </p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Can Video Models Retake Dynamic Scenes from Extreme Viewpoints? (↑9)</title>
+      <link>https://huggingface.co/papers/2612.41441</link>
+      <guid isPermaLink="false">4f456978a59b3b2b</guid>
+      <pubDate>Wed, 23 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：首次为“极端视角重拍真实动态视频”提供可靠评测基准，填补现有评估无法发现失败的空白。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出 RetakeBench，以物体为中心评估单目视频重定向时的轨迹遵循、主体保真与目标视角位置正确性。</p>
+<p style='margin:4px 0'><strong>用途</strong>：视频生成与相机重定向研究者可用其检测模型失败案例并客观对比。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.41441'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.41441 · upvotes=9
+Camera redirection aims to replay a monocular source video along a target trajectory. Recent video models generate plausible redirected videos, but evaluations miss clear failures. A generated video may ignore the trajectory, distort the moving subject, or misplace it in the target view. Reliable evaluation needs references along the trajectory, yet existing sources are limited. Synthetic data has a domain gap, multi-camera capture covers only recorded views, and most internet videos come from a single camera. As a result, evaluations on real videos rely on realism or semantic metrics, which do not measure camera following or subject preservation. To tackle this, we introduce RetakeBench, an object-centric benchmark for evaluating camera redirection of real dynamic videos under extreme vie</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] WAM Beats VLA on Most Tasks in a Controlled Comparison (↑8)</title>
+      <link>https://huggingface.co/papers/2612.41454</link>
+      <guid isPermaLink="false">a9a3b6347c877c5c</guid>
+      <pubDate>Wed, 23 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：首个受控对比表明，在排除骨干、数据等混杂因素后，WAM 在多数机器人任务上胜过 VLA，为架构选型提供依据。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：用同规模骨干（Qwen3-VL-8B 与 Wan2.2-TI2V-5B）配相同 638M 流匹配动作专家，同数据同调度训练 Q-VLA 与 W-WAM；W-WAM 在 114 项任务中赢 62 项。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于机器人策略架构与训练范式研究，关注 VLA 与世界模型路线取舍的研究者值得细读。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.41454'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.41454 · upvotes=8
+Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on two pretrained backbones of comparable scale: Qwen3-VL-8B, and Wan2.2-TI2V-5B with its frozen 5.7B UMT5-XXL text encoder. We pair each backbone with an independently trained 638M-parameter flow-matching action expert of identical design, and train the resulting policies, Q-VLA and W-WAM, on the same robot demonstrations and training schedules. Following Fast-WAM, W-WAM predicts future frames only during training, so both policies generate actions directly from the current observation at inference. W-WAM beats Q-VLA on most tasks: it wins 62 of 114 tasks across LIBERO, Robo</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] PixRenderer: VAE-Free Streaming Generative Reference Rendering (↑19)</title>
+      <link>https://huggingface.co/papers/2612.41443</link>
+      <guid isPermaLink="false">064c9a870af0c9ee</guid>
+      <pubDate>Wed, 23 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：移除生成式渲染中的 3D VAE 瓶颈，解决输入慢、输出被参考色调污染、解码延迟高于去噪等交互痛点。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：推出 PixRenderer，5B 参数流式渲染器，推理全程不用 VAE，经随机变色参考学习几何并在去噪步骤间复用结构编码。</p>
+<p style='margin:4px 0'><strong>用途</strong>：将游戏引擎/模拟器粗输出实时转为照片级视频，参考可为深度图至粗略框，适合实时生成开发者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.41443'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.41443 · upvotes=19
+Generative reference renderers turn the rough output of a game engine or simulator into photorealistic video. Interactive use asks for efficiency, since each chunk must appear with little delay, and for controllability, since a reference can be anything from a precise depth map to a few coarse boxes. The 3D VAE in current renderers works against both: it slows down the input, tints the output with the colours of the reference, and takes longer to decode a chunk than few-step denoising takes to generate it. We present PixRenderer, a 5B VAE-free streaming generative renderer that runs entirely without one at inference. For the input, VAE-Free In-Context Structure Conditioning learns geometry from references with randomly changed colours and reuses the encoded structure across denoising steps</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Nesterov Policy Optimization (↑3)</title>
+      <link>https://huggingface.co/papers/2612.41057</link>
+      <guid isPermaLink="false">dc4e49ef8699807f</guid>
+      <pubDate>Wed, 23 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：针对可验证奖励RL中离策略训练导致任务能力与通用能力（困惑度）失衡的痛点，提供稳定方案。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：基于策略镜像下降结合Nesterov更新，提出离策略RL算法NPO，修复GRPO等方法任务精度崩塌与困惑度漂移。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于异步rollout、策略过时等真实离策略训练场景，适合做大模型RL推理训练的研究者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.41057'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.41057 · upvotes=3
+Reinforcement learning (RL) with verifiable rewards substantially improves the reasoning ability of large language models (LLMs), yet realistic off-policy training, characterized by asynchronous rollouts, policy staleness, and training-inference mismatch, exposes a sharp trade-off between advancing task-specific capability and preserving general capability (measured by perplexity on general pre-training text). In this regime, widely used algorithms such as GRPO and Score Centering variants suffer severe instability: task accuracy collapses while general-text perplexity drifts substantially. To maximize task-specific gains while keeping general capability intact, we propose Nesterov Policy Optimization (NPO), an off-policy RL algorithm derived from Policy Mirror Descent with a Nesterov-upda</p></div>]]></description>
+    </item>
+    <item>
       <title>[GH Trending Daily] alibaba/open-code-review (Go · 419 stars today)</title>
       <link>https://github.com/alibaba/open-code-review</link>
       <guid isPermaLink="false">220b818783a68fc6</guid>
@@ -826,94 +914,6 @@ Human civilization achieves major breakthroughs in science, engineering, and glo
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：获评 Forrester Wave™ 智能体开发平台（2026 Q4）领导者，其企业级 Agent 开发平台竞争力获权威评估背书。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：在现有产品与战略两大类获最高总分，安全合规、跨 Agent 与 SDLC 的多智能体编排、模型选择/可移植/路由评分居首。</p>
 <p style='margin:4px 0'><strong>用途</strong>：正在选型企业级智能体开发平台、重视安全合规与多 Agent 编排能力的团队，可参考其发布报告。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：xAI）· <a href='https://x.com/SpaceXSI/status/2135486869874081979'>查看原文 ↗</a></p><p style='margin:0'>SpaceXSI is a Leader in The Forrester Wave™ for Agentic Development Platforms, Q4 2026. We received the highest overall scores for both the Current Offering and Strategy categories. This included top scores for criteria such as Security, Privacy, and Compliance Controls; Multiagent Orchestration Across Agents and SDLC; and Model Choice, Portability, and Routing. Read the report: grok.com/resources/forr… 💬 41 🔄 89 ❤️ 746 👀 172717 📊 111 ⚡ Powered by xgo.ing</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] kalil0321/reverse-api-engineer</title>
-      <link>https://github.com/kalil0321/reverse-api-engineer</link>
-      <guid isPermaLink="false">cfddcd9dd1d9cbfd</guid>
-      <pubDate>Tue, 22 Dec 2026 21:21:48 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：项目定位为 API 逆向工程工具，价值在于帮助分析与还原未知接口的调用逻辑。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：原文仅抓取到仓库标题，正文为 HTML 碎片，具体技术方案与功能细节无法确认。</p>
-<p style='margin:4px 0'><strong>用途</strong>：可能适合需对接无文档接口、抓包调试或接口复现的开发者；详情需查阅仓库。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/kalil0321/reverse-api-engineer'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[OpenAI News] The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra</title>
-      <link>https://openai.com/index/chatgpt-financial-services-updates</link>
-      <guid isPermaLink="false">6921d9f4b8df263f</guid>
-      <pubDate>Tue, 22 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：OpenAI 推出金融行业专用 ChatGPT 并升级至 GPT-6.3 Astra，显示 AI 正深耕专业金融服务场景。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：强化金融推理与金融搜索能力，新增公司筛选工具，并扩充金融数据覆盖。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合金融分析、公司研究与行业筛选，金融机构从业者最值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：OpenAI News）· <a href='https://openai.com/index/chatgpt-financial-services-updates'>查看原文 ↗</a></p><p style='margin:0'>Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Imagining: Text-Only Training for Streaming Omni-Modal Interaction (↑1)</title>
-      <link>https://huggingface.co/papers/2612.38500</link>
-      <guid isPermaLink="false">a346479f98ab57bb</guid>
-      <pubDate>Tue, 22 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：突破流式全模态交互模型的训练瓶颈——真实音视频交互数据稀缺且标注困难。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出Imagining纯文本训练法，让模型从文本想象出多模态流，训练SOIM学会适时沉默与主动回复。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合开发分块处理音视频/文本的流式交互系统者，以及关注主动响应机制的研究者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.38500'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.38500 · upvotes=1
-A streaming omni interaction model (SOIM) processes audio, video, audio-visual, or text input chunk by chunk. After each chunk, the SOIM decides whether to reply in text or remain silent. Learning to stay silent for long intervals and respond proactively requires diverse, precisely annotated streaming data. For example, a user may ask a question long before it can be answered. A single user query can also prompt the model to respond multiple times. User queries vary widely in type and span a broad range of scenarios. Video and audio-visual recordings of such interactions are hard to obtain. To address this challenge, we introduce Imagining, a text-only method that trains omni models for streaming interaction. During training, the model is instructed to imagine a multimodal stream from succ</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] The Economic and Financial Foundational Ontology: From Economic Claims to Warranted Conclusions (↑0)</title>
-      <link>https://huggingface.co/papers/2612.39004</link>
-      <guid isPermaLink="false">5067dd71ee380b44</guid>
-      <pubDate>Tue, 22 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为经济学与金融研究建立基础本体，解决同术语异义、隐含假设导致结论误引的问题。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：构建EFFO（4基础、8模块、39领域、1,905类），配备可执行认知门控与答案X光溯源，经OWL 2 DL与SHACL验证。</p>
-<p style='margin:4px 0'><strong>用途</strong>：用于审查研究发现引用是否成立、追溯结论措辞依据，适合经济学研究者、审计与AI推理系统开发者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.39004'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.39004 · upvotes=0
-Studies in economics and finance can use the same term for different quantities or agree on an estimate while sharing the assumption that governs its interpretation. The Economic and Financial Foundational Ontology (EFFO) connects economic propositions to their models, measurements and evidential warrants. It spans four foundations, eight core modules and 39 subject areas (1,905 classes, 493 object properties). An executable epistemic gate evaluates each proposed use of a finding, and an answer X-ray traces the decision to the exact wording it affects. We evaluated EFFO using OWL 2 DL reasoning, SHACL validation and controlled contrasts. The gate licensed independent corroboration in only one of eight configurations. In a separate synthetic payroll case, it withheld corroboration when two </p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Session Master Kit: Running a Long-Lived Autonomous Loop (↑1)</title>
-      <link>https://huggingface.co/papers/2612.39690</link>
-      <guid isPermaLink="false">a8fde024b36e2951</guid>
-      <pubDate>Tue, 22 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：解决 LLM 编码代理因上下文满而会话中断、重复计算的问题，实现跨会话长期自主运行。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：开源协调套件：主会话规划审查，多供应商工作代理实施；用追加式账本持久化决策，并通过上下文限制、搜索索引、模型分层管理 token。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合需数小时自主编码、多人机协作且由一人最终决策的开发团队与智能体框架开发者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.39690'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.39690 · upvotes=1
-Coding agents based on large language models (LLMs) can work for hours, but a session ends or is summarized when its context window is full, and every later request processes the text in the window again. This paper presents Session Master Kit, an open-source coordination kit that keeps an autonomous loop of such agents running across many sessions. One long-lived master session plans and reviews, worker agents from several providers implement the changes, and one human decides. First, decisions persist: tasks, questions, and answers live in an append-only ledger, and a hook can hold compaction back while the master&#x27;s handover note is out of date. Second, token use is managed through context limits, a short start load, a search index, and model tiers. One developer used the kit in four pro</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration? (↑30)</title>
-      <link>https://huggingface.co/papers/2612.39766</link>
-      <guid isPermaLink="false">67fcd11112d1eb0f</guid>
-      <pubDate>Tue, 22 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：首个要求智能体无源码、纯靠浏览器探索复刻网站的全栈评测基准，直接暴露 AI 交互实现能力短板。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：构建 70 个专家级全栈网站，智能体限 16 小时探索参考站并离线复刻，以 46,916 项隐藏测试评估表现。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合追踪编程智能体建站水平；8 个前沿模型通过率仅 7.3%–26.1%，最佳 Claude Opus 5.5 交互测试仅过 21.8%。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.39766'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.39766 · upvotes=30
-Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior. The agent can revisit the reference website throughout development but has no access to its source code. We evaluate reconstructions using 46,916 hidden tests covering page responses, visual fidelity, multi-step interactions, and state persistence across restarts. Across eight frontier models, overall test pass rates range from 7.3% to 26.1%. The best-performing model, Claude Opus 5.5, passes 71.2% of tests for individual page responses but only 21.8% of tests for interactive work</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training (↑10)</title>
-      <link>https://huggingface.co/papers/2612.38888</link>
-      <guid isPermaLink="false">97432dbcbc7e9b1c</guid>
-      <pubDate>Tue, 22 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：揭示后训练是否真导致遗忘预训练事实，突破以往聚合指标掩盖个体事实、仅对比两个检查点的局限。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：在完整后训练轨迹的各中间检查点上，通过重复 rollout 追踪单个事实召回概率的动态变化。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用于评估 SFT/RLHF 后训练的知识遗忘情况，做模型对齐与后训练质量监控的团队值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.38888'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.38888 · upvotes=10
-Post-training shapes LLM behavior, e.g., by aligning models with user preferences and scaling test-time compute through long reasoning trajectories. While post-training rarely teaches models new facts about the world, it might induce forgetting of factual knowledge acquired during pretraining. Previous studies of this phenomenon either rely on aggregate measures that mask individual facts or compare only two checkpoints. We propose a different way to approach this problem, investigating how the probability of recalling individual facts is altered across the entire post-training trajectory. Using repeated rollouts across intermediate checkpoints, we show that individual facts&#x27; recall probabilities fluctuate substantially during post-training, repeatedly increasing and decreasing even when a</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Polyphase Looped Language Models (↑5)</title>
-      <link>https://huggingface.co/papers/2612.39608</link>
-      <guid isPermaLink="false">94ca3cafa208d2b8</guid>
-      <pubDate>Tue, 22 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将循环语言模型从潜状态的点估计升级为分布估计，更贴近人类对观测持多解释的推理方式。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出多相循环语言模型，估计潜状态的分布而非单一收敛点，避免逐样本完整循环的高成本。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合研究推理增强与循环架构的语言模型研究者，关注潜变量建模方法。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.39608'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.39608 · upvotes=5
-A language model can be viewed as a latent-variable model that infers a latent state from the context and decodes the next token from it. Looped language models use looping as an inductive bias for this inference. They apply one block of layers to the latent state repeatedly, so that the state converges before the next token is decoded, in the hope of better reasoning. No matter how many rounds the loop runs, the state it converges to is a point estimate of the latent state. People, in contrast, are thought to hold a distribution over explanations of what they observe rather than a single explanation, and to judge from a few samples of it. Inspired by this, we estimate the distribution of the latent state. Sampling the latent state directly is costly, since each sample needs a run of the l</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Asynchronous RL Done Right: Balance the Nodes Before Bounding Staleness (↑1)</title>
-      <link>https://huggingface.co/papers/2612.39594</link>
-      <guid isPermaLink="false">ca5376b21dd88b29</guid>
-      <pubDate>Tue, 22 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：揭示异步RL应先平衡训练/推理节点配比再谈陈旧度上限；供给充足时放宽上限无吞吐收益，反增陈旧度。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：以稳态排队关系形式化节点比如何决定train/rollout受限状态、步时与陈旧度，经59次RL运行验证。</p>
-<p style='margin:4px 0'><strong>用途</strong>：面向LLM后训练异步RL系统设计者，指导GPU节点分配与陈旧度参数权衡，尤其RL基础设施团队。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.39594'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.39594 · upvotes=1
-Disaggregated asynchronous RL (Async RL) assigns training and rollout to dedicated GPU nodes to reduce GPU idle time in LLM post-training. How stale data affects stability remains unclear. Prior work focuses on upper bounds such as maximum weight staleness (W_{max}), but staleness depends on how the train:rollout node ratio balances trainer consumption and rollout generation. We formalize how the node ratio shifts execution between train-bound and rollout-bound regimes and determines step time and staleness via a steady-state queueing relation, validating this analysis across 59 reasoning RL runs (Qwen3-4B, Qwen3-30B-A3B) and multi-turn agentic RL. Once rollout regeneration no longer limits batch supply, relaxing W_{max} yields no throughput gain in either regime and increases staleness in</p></div>]]></description>
     </item>
   </channel>
 </rss>
