@@ -5,8 +5,44 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml</link>
     <description>Trendshift 实时趋势/Signal + GitHub Trending + 近 30 天新热 AI 仓库 + HelloGitHub</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 25 Dec 2026 09:32:38 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 12:32:50 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[GH Trending Weekly] NVIDIA/garak (Python · 2,487 stars this week)</title>
+      <link>https://github.com/NVIDIA/garak</link>
+      <guid isPermaLink="false">82036c6ec4cd6212</guid>
+      <pubDate>Fri, 25 Dec 2026 12:30:23 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：NVIDIA 出品的 LLM 漏洞扫描工具，本周获 2,487 星，显示大模型安全审计需求升温。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：以 Python 构建面向大模型的漏洞扫描器，用于检测 LLM 潜在安全漏洞。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合 AI 安全团队在模型上线前排查风险；安全研究者与 LLM 开发者值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Weekly）· <a href='https://github.com/NVIDIA/garak'>查看原文 ↗</a></p><p style='margin:0'>Python · 2,487 stars this week — the LLM vulnerability scanner</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] ccch1mneyyy/dsh-TUI (TypeScript · 55 stars today)</title>
+      <link>https://github.com/ccch1mneyyy/dsh-TUI</link>
+      <guid isPermaLink="false">a5fe583be69539ce</guid>
+      <pubDate>Fri, 25 Dec 2026 12:30:23 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：DSH 官方首推的 TUI 插件，今日斩获 55 星，成为终端界面工具中的热门新选择。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：基于 TypeScript 开发，主打高性能低占用，配像素鲸鱼形象，支持流畅鼠标交互。</p>
+<p style='margin:4px 0'><strong>用途</strong>：npm 一键安装即可使用，适合追求美观高效终端体验的开发者关注与尝试。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/ccch1mneyyy/dsh-TUI'>查看原文 ↗</a></p><p style='margin:0'>TypeScript · 55 stars today — DSH&#x27;s officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] Gamer92000/echo-dot-assist (C · 308 stars today)</title>
+      <link>https://github.com/Gamer92000/echo-dot-assist</link>
+      <guid isPermaLink="false">3c5aea3da94e35d5</guid>
+      <pubDate>Fri, 25 Dec 2026 12:30:23 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：让闲置旧款 Echo 脱离亚马逊云，变身本地私有语音卫星，无需购新硬件即得离线语音助手。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：保留亚马逊麦克风处理与唤醒词引擎，以小型 C 守护进程替换 Alexa，经 ESPHome/Wyoming 接入 Home Assistant。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合 HA 用户改造 Echo Dot 2/3、Echo 2；支持 Music Assistant 多房间音乐与蓝牙音箱/代理，全程无云。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/Gamer92000/echo-dot-assist'>查看原文 ↗</a></p><p style='margin:0'>C · 308 stars today — Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon&#x27;s mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] ccch1mneyyy/dsh-Go (Dart · 2,386 stars today)</title>
+      <link>https://github.com/ccch1mneyyy/dsh-Go</link>
+      <guid isPermaLink="false">c53823a6f269eb31</guid>
+      <pubDate>Fri, 25 Dec 2026 12:30:23 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将 DeepSeek、Claude Code、Codex、Antigravity 等主流 Agent 装进手机，让 AI 编程助手可随身携带，今日 2,386 stars 显示需求热度高。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：基于 Dart 开发的移动端 Agent 工具，支持手机本机运行这些 Agent，并可远程遥控电脑执行任务。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合想随时随地使用或管理 AI Agent 的开发者，手机本地运行或遥控 PC，覆盖移动办公场景。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/ccch1mneyyy/dsh-Go'>查看原文 ↗</a></p><p style='margin:0'>Dart · 2,386 stars today — dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。</p></div>]]></description>
+    </item>
     <item>
       <title>[Trendshift Daily] cheng8214/LenoMusic</title>
       <link>https://github.com/cheng8214/LenoMusic</link>
@@ -510,42 +546,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：原文内容缺失（仅残留网页样式代码），无法判断该项目价值，建议直接查看仓库链接确认。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：仅能确认 GitHub 仓库 &quot;uumit-ai/dsh-uumit-remote&quot; 被收录，名称疑似 AI 相关远程工具，无其他信息。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合对该仓库感兴趣者自行访问链接核实；在内容补全前不宜引用或转发本条。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/uumit-ai/dsh-uumit-remote'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] anomalyco/blood</title>
-      <link>https://github.com/anomalyco/blood</link>
-      <guid isPermaLink="false">7895ba08dc952872</guid>
-      <pubDate>Wed, 23 Dec 2026 03:22:18 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：正文仅为 HTML 片段，无实质信息，无法判断该项目价值，暂不建议下结论。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：来源仅提供仓库地址 anomalyco/blood 与标题，未包含任何技术方案或改动说明。</p>
-<p style='margin:4px 0'><strong>用途</strong>：感兴趣者可直接访问 GitHub 链接查看 README；建议补充正文内容后重新生成导读。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/anomalyco/blood'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] anthropics/crypto-notes</title>
-      <link>https://github.com/anthropics/crypto-notes</link>
-      <guid isPermaLink="false">a464929794321a67</guid>
-      <pubDate>Wed, 23 Dec 2026 03:22:18 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Anthropic 在 GitHub 开源 crypto-notes 仓库并登上 Trendshift Daily 趋势榜，显示社区关注度高。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：原文仅残留页面样式代码，实质内容缺失，仅能确认仓库归属 anthropics 组织及项目名称。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合关注 Anthropic 动态的开发者直接访问链接查看详情，暂无法判断具体应用场景。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/anthropics/crypto-notes'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] HuhDept/WinRust</title>
-      <link>https://github.com/HuhDept/WinRust</link>
-      <guid isPermaLink="false">e67c9d7a37972b98</guid>
-      <pubDate>Wed, 23 Dec 2026 00:21:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该项目登上 Trendshift Daily 趋势榜，名称暗示 Windows 相关 Rust 项目，但原文未提供实质内容，价值待核实。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：抓取的原文仅为残留的 CSS 类名片段，无任何功能、技术或改动描述，具体内容不明。</p>
-<p style='margin:4px 0'><strong>用途</strong>：感兴趣者请直接访问 GitHub 链接查看 README，本条导读仅供参考，勿作为评估依据。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/HuhDept/WinRust'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] kalil0321/reverse-api-engineer</title>
-      <link>https://github.com/kalil0321/reverse-api-engineer</link>
-      <guid isPermaLink="false">cfddcd9dd1d9cbfd</guid>
-      <pubDate>Tue, 22 Dec 2026 21:21:48 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：项目定位为 API 逆向工程工具，价值在于帮助分析与还原未知接口的调用逻辑。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：原文仅抓取到仓库标题，正文为 HTML 碎片，具体技术方案与功能细节无法确认。</p>
-<p style='margin:4px 0'><strong>用途</strong>：可能适合需对接无文档接口、抓包调试或接口复现的开发者；详情需查阅仓库。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/kalil0321/reverse-api-engineer'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
     </item>
   </channel>
 </rss>

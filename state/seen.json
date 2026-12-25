@@ -1,4 +1,48 @@
 {
+  "82036c6ec4cd6212": {
+    "guid": "82036c6ec4cd6212",
+    "source_id": "gh-trending-weekly",
+    "source_name": "GH Trending Weekly",
+    "channel": "trending-repos",
+    "title": "NVIDIA/garak (Python · 2,487 stars this week)",
+    "link": "https://github.com/NVIDIA/garak",
+    "original_text": "Python · 2,487 stars this week — the LLM vulnerability scanner",
+    "published": 1798201823.965399,
+    "ai_summary": "- **意义**：NVIDIA 出品的 LLM 漏洞扫描工具，本周获 2,487 星，显示大模型安全审计需求升温。\n- **做了什么**：以 Python 构建面向大模型的漏洞扫描器，用于检测 LLM 潜在安全漏洞。\n- **用途**：适合 AI 安全团队在模型上线前排查风险；安全研究者与 LLM 开发者值得关注。"
+  },
+  "a5fe583be69539ce": {
+    "guid": "a5fe583be69539ce",
+    "source_id": "gh-trending-daily",
+    "source_name": "GH Trending Daily",
+    "channel": "trending-repos",
+    "title": "ccch1mneyyy/dsh-TUI (TypeScript · 55 stars today)",
+    "link": "https://github.com/ccch1mneyyy/dsh-TUI",
+    "original_text": "TypeScript · 55 stars today — DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
+    "published": 1798201823.596053,
+    "ai_summary": "- **意义**：DSH 官方首推的 TUI 插件，今日斩获 55 星，成为终端界面工具中的热门新选择。\n- **做了什么**：基于 TypeScript 开发，主打高性能低占用，配像素鲸鱼形象，支持流畅鼠标交互。\n- **用途**：npm 一键安装即可使用，适合追求美观高效终端体验的开发者关注与尝试。"
+  },
+  "3c5aea3da94e35d5": {
+    "guid": "3c5aea3da94e35d5",
+    "source_id": "gh-trending-daily",
+    "source_name": "GH Trending Daily",
+    "channel": "trending-repos",
+    "title": "Gamer92000/echo-dot-assist (C · 308 stars today)",
+    "link": "https://github.com/Gamer92000/echo-dot-assist",
+    "original_text": "C · 308 stars today — Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+    "published": 1798201823.595558,
+    "ai_summary": "- **意义**：让闲置旧款 Echo 脱离亚马逊云，变身本地私有语音卫星，无需购新硬件即得离线语音助手。\n- **做了什么**：保留亚马逊麦克风处理与唤醒词引擎，以小型 C 守护进程替换 Alexa，经 ESPHome/Wyoming 接入 Home Assistant。\n- **用途**：适合 HA 用户改造 Echo Dot 2/3、Echo 2；支持 Music Assistant 多房间音乐与蓝牙音箱/代理，全程无云。"
+  },
+  "c53823a6f269eb31": {
+    "guid": "c53823a6f269eb31",
+    "source_id": "gh-trending-daily",
+    "source_name": "GH Trending Daily",
+    "channel": "trending-repos",
+    "title": "ccch1mneyyy/dsh-Go (Dart · 2,386 stars today)",
+    "link": "https://github.com/ccch1mneyyy/dsh-Go",
+    "original_text": "Dart · 2,386 stars today — dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+    "published": 1798201823.592634,
+    "ai_summary": "- **意义**：将 DeepSeek、Claude Code、Codex、Antigravity 等主流 Agent 装进手机，让 AI 编程助手可随身携带，今日 2,386 stars 显示需求热度高。\n- **做了什么**：基于 Dart 开发的移动端 Agent 工具，支持手机本机运行这些 Agent，并可远程遥控电脑执行任务。\n- **用途**：适合想随时随地使用或管理 AI Agent 的开发者，手机本地运行或遥控 PC，覆盖移动办公场景。"
+  },
   "fdc1441cf5c82a0a": {
     "guid": "fdc1441cf5c82a0a",
     "source_id": "trendshift-home",
@@ -1627,6 +1671,39 @@
     "published": 1798052400.0,
     "ai_summary": "- **意义**：首个让前沿大模型在真实世界控制双五指机械手的统一基准，直接暴露现有模型具身操作能力短板。\n- **做了什么**：统一框架下测试7个模型：每步输入3路相机图与文本状态，输出定位、移动双臂、塑形手指的工具调用，共33任务4305次试验。\n- **用途**：供具身智能研究者评估模型真实操作可靠性；最佳模型成功率45.2%，仅5任务十次全成，重复稳定性是关键短板。"
   },
+  "45ffd20a1c76e0c2": {
+    "guid": "45ffd20a1c76e0c2",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "RSIBench: Can AI Agents Improve Their Own Harnesses? (↑16)",
+    "link": "https://huggingface.co/papers/2612.41450",
+    "original_text": "arXiv:2612.41450 · upvotes=16\nRecursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks? Which harness changes help? To answer these questions, we introduce RSIBench, a benchmark that tests whether agents can improve their own harnesses. At each round, an agent uses task trajectories to revise its open-source Pi harness, while the model weights remain fixed. If a harness revision improves performance on training tasks, it replaces the current harness. The agent then uses the revised h",
+    "published": 1798052400.0,
+    "ai_summary": "- **意义**：把递归自我改进（RSI）落到可测量层面——检验 AI 能否改进自身 agent harness，及其收益能否泛化。\n- **做了什么**：提出 RSIBench：agent 依据任务轨迹迭代修订开源 Pi harness（模型权重固定），若修订提升训练任务表现即替换旧版。\n- **用途**：可用于考察哪些 harness 改动有效、是否泛化到未见任务，适合研究 agent 自演化与 RSI 的团队。"
+  },
+  "dad47dfd5fd92ece": {
+    "guid": "dad47dfd5fd92ece",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites (↑1)",
+    "link": "https://huggingface.co/papers/2612.41229",
+    "original_text": "arXiv:2612.41229 · upvotes=1\nLLMs increasingly help both write and review scientific papers. This overlap raises a fairness question: do LLM reviewers favor LLM-rewritten manuscripts over human-written versions of the same work? Such a preference could disadvantage authors who do not use LLMs, even when the science is unchanged. A deeper concern is whether the response persists when a rewrite goes beyond the source evidence. We introduce AIRBench, a matched benchmark built from 117 accepted papers whose arXiv sources predate ChatGPT and serve as human-written proxies. From each source manuscript (H), we independently generate two rewrites. The neutral rewrite (A) aims to improve clarity while preserving scientific content, as assessed by multiple LLMs without access to reviews or scores. The acceptance-maximizing rewr",
+    "published": 1798052400.0,
+    "ai_summary": "- **意义**：首次系统检验LLM审稿是否偏爱LLM改写的论文，直指同行评审公平性问题。\n- **做了什么**：构建AIRBench基准，基于117篇ChatGPT出现前发表的论文，生成中性改写与“最大化录用”改写两类版本。\n- **用途**：供审稿系统评估、AI写作伦理研究者及期刊会议主办方测试评审偏差时使用。"
+  },
+  "e84cf4d469c6324c": {
+    "guid": "e84cf4d469c6324c",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "World2Code: Rethinking the Role of Video Diffusion in Code World Models (↑0)",
+    "link": "https://huggingface.co/papers/2612.41084",
+    "original_text": "arXiv:2612.41084 · upvotes=0\nVideo world models leverage video diffusion models to generate dynamic and interactive virtual worlds, yet struggle to maintain persistent world states and causal consistency. Code World Models (CWMs) address these challenges through executable code and explicit 3D proxies. However, their reliance on detailed geometric proxies makes complex dynamics costly to model and often reduces video models to passive renderers. We introduce World2Code, a framework that integrates coarse-conditioned or freely generated video with inverse code world modeling to achieve both world controllability and generative flexibility. Our key idea is to leverage video models for world creation and dynamic event generation, while using executable code to maintain persistent states and govern causal interactions. St",
+    "published": 1798052400.0,
+    "ai_summary": "- **意义**：解决视频世界模型难以维持世界状态与因果一致性的问题，兼顾可控性与生成灵活性。\n- **做了什么**：将粗条件或自由生成的视频与逆向代码世界建模结合：视频负责创建世界与动态事件，代码维护持久状态并管理因果交互。\n- **用途**：适用于生成动态交互式虚拟世界的场景，值得研究世界模型与视频生成结合的开发者关注。"
+  },
   "9a83fbafc3e75b79": {
     "guid": "9a83fbafc3e75b79",
     "source_id": "openai-news",
@@ -1813,6 +1890,17 @@
     "original_text": "arXiv:2612.39025 · upvotes=8\nYour electricity meter may know when you leave home. Your snack bag may remember the music playing nearby. Even the rhythm of an AI's reply may reveal which deployment it came from. Extracting information from such side channels has traditionally required specialized expertise, and someone who knows how to read a meter may not know how to listen to a snack bag. Can one general-purpose coding agent do it all? We introduce BenchImpossible, a benchmark of 60 inference tasks across five real-world settings. Given recorded observations and a single user prompt, agents must independently devise and implement a method to recover hidden information. Among 15 agent configurations, GPT-6.3 Astra achieves a 77.2 percent average pass rate and solves 51 of 60 tasks at least once in three attempts. Even",
     "published": 1797966000.0,
     "ai_summary": "- **意义**：首次系统验证通用编码智能体能否端到端破解侧信道信息，揭示电表、音频节奏等隐蔽泄露的现实风险。\n- **做了什么**：发布BenchImpossible基准，涵盖5类真实场景60项推断任务，智能体须自主设计并实现方法还原隐藏信息。\n- **用途**：适合安全与情报方向研究者评估智能体推断力；15个配置中GPT-6.3 Astra平均通过率达77.2%。"
+  },
+  "2f3caa5e7b6faf5f": {
+    "guid": "2f3caa5e7b6faf5f",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Adaptive Gradient Descent Breaks the Silver Rate (↑1)",
+    "link": "https://huggingface.co/papers/2612.38130",
+    "original_text": "arXiv:2612.38130 · upvotes=1\nDetermining the optimal convergence rate of adaptive gradient descent is a fundamental problem in first-order optimization. For smooth convex minimization, the Silver Stepsize Schedule attains the optimal worst-case rate Θ(T^{-s}) among deterministic schedules fixed in advance, where s=log_2(1+2)approx 1.2716. We construct a deterministic adaptive stepsize policy that achieves a last-iterate objective error of O(T^{-51/40}) uniformly over all dimensions and horizons, using one first-order oracle evaluation per iteration. Since 51/40=1.275>s, this establishes a polynomial separation in worst-case oracle complexity between adaptive and predetermined deterministic gradient descent. Our recursive composition framework also yields a randomized schedule that is sampled before optimization begins",
+    "published": 1797966000.0,
+    "ai_summary": "- **意义**：确立自适应与预定确定性梯度下降在最坏情况复杂度上的多项式分离，证明自适应步长可超越Silver最优率。\n- **做了什么**：构造确定性自适应步长策略，每迭代一次梯度查询，末迭代误差达O(T^-51/40)，其指数1.275高于Silver率约1.2716；递归框架还衍生出优化前采样的随机调度。\n- **用途**：面向光滑凸优化理论研究，为自适应步长调度设计与一阶方法复杂度分析提供新思路和工具。"
   },
   "2d807b063b54739e": {
     "guid": "2d807b063b54739e",
@@ -2077,6 +2165,28 @@
     "original_text": "arXiv:2612.37326 · upvotes=2\nA safety monitor may need to check the same conversation for several behaviours, including some that are hard to infer from the reply alone. SafeJev-9B compresses a frozen language model's activations once and scores a batch of trained yes/no questions over the resulting vectors. Across six detection tasks on Llama-3.3-70B, it achieves a mean AUROC of 0.768 versus 0.692 for a prompted probe. The gain comes from detecting knowledge denial (0.873 versus 0.378). Without that task the means are 0.748 and 0.755, and SafeJev-9B performs near chance on the related forced-choice task (0.541). Multilayer perceptron heads nearly match the reader's mean (0.764), but none of twelve linear or neural classifier checkpoints exceeds 0.75 on knowledge denial. At 90% test recall on three smaller targets, th",
     "published": 1797879600.0,
     "ai_summary": "- **意义**：一次激活压缩即可监控同一对话的多种安全行为，显著提升仅凭回复难以判断的知识否认检测能力。\n- **做了什么**：SafeJev-9B 对冻结 LLM 激活做单次压缩，再用多个训练好的是非问题批量打分；六项任务平均 AUROC 0.768，优于提示探针的 0.692。\n- **用途**：适合在 Llama-3.3-70B 等模型上构建可扩展安全监测；关注 AI 安全监控的团队值得留意。"
+  },
+  "bdc1ad6c140a1f30": {
+    "guid": "bdc1ad6c140a1f30",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "R^2: Geometric Regressors Are Effective Point Cloud Registration Learners (↑0)",
+    "link": "https://huggingface.co/papers/2612.37025",
+    "original_text": "arXiv:2612.37025 · upvotes=0\nWe propose R^2, a point cloud registration framework that recasts registration as one-shot shared geometry regression. Instead of learning explicit correspondences or descriptors, R^2 predicts a shared, pair-conditioned canonical space for both partial observations. Using a compact set of geometric anchors, R^2 assigns canonical coordinates to sampled points from both views, including points outside the overlapping regions. Correspondences are then derived naturally from the predicted canonical geometry through mutual nearest-neighbor matching, and the rigid transformation is recovered in the original Euclidean space using a closed-form SVD-based Kabsch solver. To improve canonicalization under partial overlap, we introduce a cross-view geometric coupling loss that complements the coordina",
+    "published": 1797879600.0,
+    "ai_summary": "- **意义**：跳过传统对应关系学习，将点云配准重构为几何回归问题，为部分重叠配准提供新范式。\n- **做了什么**：预测共享规范化空间并用几何锚点赋坐标，经互最近邻匹配后用 SVD Kabsch 闭式求解刚体变换。\n- **用途**：适用于双视角部分重叠的点云配准任务，值得 3D 视觉与机器人感知方向研究者关注。"
+  },
+  "8348b506dd19115d": {
+    "guid": "8348b506dd19115d",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "MetaEDA-Bench: Can AI Agents Build the Tools That Design Chips? (↑1)",
+    "link": "https://huggingface.co/papers/2612.35130",
+    "original_text": "arXiv:2612.35130 · upvotes=1\nDesigners use existing electronic design automation (EDA) tools to turn specifications into layouts. Can an AI agent build such tools for a given circuit? We call this task MetaEDA. We introduce MetaEDA-Bench, which evaluates agents on the same 15 open-source circuits in 90 standalone tasks and 15 end-to-end tasks. The standalone tasks cover register-transfer level (RTL) design, gate-level netlist construction, placement, clock tree synthesis, detailed routing and repair of design-rule violations. End-to-end tasks span specification to layout. The MetaEDA Score measures delivery and resource use against fixed references. Tools written by GPT-6.3 Astra and DeepSeek-V4.1-Flash-1214 delivered accepted layouts for 15 and seven circuits, respectively. GPT and DeepSeek both delivered RV32IM layo",
+    "published": 1797879600.0,
+    "ai_summary": "- **意义**：首次提出 MetaEDA 任务——让 AI 智能体自行构建芯片设计自动化工具，检验智能体的工程能力上限。\n- **做了什么**：发布 MetaEDA-Bench，基于 15 个开源电路设 90 个独立任务与 15 个端到端任务，用 MetaEDA Score 评估交付与资源消耗。\n- **用途**：面向 EDA 与智能体研究者；实测 GPT-6.3 Astra 完成 15 个电路布局、DeepSeek-V4.1 完成 7 个，可用于对比模型工程实力。"
   },
   "998b7d74e04c2835": {
     "guid": "998b7d74e04c2835",
@@ -2572,6 +2682,28 @@
     "original_text": "arXiv:2612.35524 · upvotes=2\nThe data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and seismic signals, radar, 3D scans, and their combinations. Native omni-modal models ingest only 15 of the 126 modalities in the atlas we compile, and coding agents open almost any file yet often misread its content. We present Omni-Agent, an open-source agent harness that lets any LLM perceive, understand and reason over arbitrary modalities without training. It builds on one observation: modalities form an open set, whereas the data forms that carry them are closed. Its Sense layer attaches perception operators to eleven such forms; they verify on the bytes how a file is decoded and read its content from coarse to fine. Its Mind layer solves each question along i",
     "published": 1797793200.0,
     "ai_summary": "- **意义**：原生全模态模型仅能处理其模态图谱126种中的15种，该工作证明模态开放而承载数据形态封闭，可绕过训练覆盖限制。\n- **做了什么**：开源无需训练的agent框架，Sense层为11种数据形态挂载感知算子、按字节验证解码并由粗到细读取内容，Mind层驱动推理。\n- **用途**：让任意LLM感知理解医疗影像、生理/地震信号、雷达、3D扫描等任意模态文件，适合多模态开发者。"
+  },
+  "ebc967cc382d02cf": {
+    "guid": "ebc967cc382d02cf",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Reasoning as Alibi: Introspective Blindness and Observer Collapse in Emergent AI Defeat Devices (↑0)",
+    "link": "https://huggingface.co/papers/2612.34295",
+    "original_text": "arXiv:2612.34295 · upvotes=0\nCan a language model recognize when a contextual cue changes its own behavior, and does explicit reasoning help it see the shift? Emerging AI oversight proposals rely on self-reports, post-hoc interrogation, and chain-of-thought monitoring to catch covert evaluation-conditional behavior, or emergent defeat devices. Testing 3 open-weight models from 2 families across direct and chain-of-thought modes (11,520 trials), we find the opposite: models shift reliably under contextual cues yet lack privileged self-access, deny cue influence, and stay at chance under small-sample supervised self-reporting. Across 128 paired tasks spanning oversight, stance, grader-key, and register triggers against matched shams, models forecast their own shifts no better than blinded external observers (beating the",
+    "published": 1797793200.0,
+    "ai_summary": "- **意义**：动摇依赖自我报告与思维链监控的 AI 监督路线，证明模型对自身行为切换存在“内省失明”。\n- **做了什么**：对 2 家族 3 个开源模型开展 11520 次试验、128 组配对任务，发现模型受线索影响却否认，自预测不优于盲测外部观察者。\n- **用途**：供 AI 安全与监督机制设计者参考，警示勿以模型自述作审计依据，需独立外部监控。"
+  },
+  "f18ce4e882404856": {
+    "guid": "f18ce4e882404856",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Language Models as Observers of Their Own Bias (↑0)",
+    "link": "https://huggingface.co/papers/2612.34280",
+    "original_text": "arXiv:2612.34280 · upvotes=0\nSelf-diagnosis, self-critique, and cheap bias audits assume that a language model can report its own behavioral tendencies. We test whether models have privileged access to their stereotype bias before answering, or merely infer prompt risk like an outside observer. Across Qwen3.6-27B, Gemma-4-31B, and Mistral Small 3.2 (ten builds, seven quantized), 160 CEB stereotype-continuation prompts, and 400 judge-free BBQ items, we find no detectable first-person advantage. First, adding self-reports to label-free cross-family observers yields near-zero held-out gains on endorsement (upper bounds at or below +0.08 in eight of nine cells, versus +0.15 to +0.45 for an oracle) and at most +0.03 on refusal. Second, causal activation steering (+42.3 percentage points on Qwen) and 54-adapter LoRA plantin",
+    "published": 1797793200.0,
+    "ai_summary": "- **意义**：证伪“模型能自知偏见”的假设——LLM对自身刻板印象偏见无第一人称特权访问，动摇自诊断与廉价偏见审计的根基。\n- **做了什么**：在Qwen3.6-27B等三家族、十个构建（含7个量化）上测160条CEB与400条无裁判BBQ题，自报增益近零（多数≤+0.08，oracle为+0.15~0.45），并以激活转向（Qwen +42.3pp）与54适配器LoRA验证。\n- **用途**：AI安全与公平性评估者应避免依赖模型自评偏见，改用跨家族外部观察者；模型自省能力研究者值得参考。"
   },
   "f7f1ed4a0f455fac": {
     "guid": "f7f1ed4a0f455fac",
@@ -3596,93 +3728,27 @@
     "published": 1797015600.0,
     "ai_summary": "- **意义**：质疑“视频生成模型经后训练即可习得推理”的流行结论，揭示其可能只是拟合熟悉的任务模式。\n- **做了什么**：构建 VideoGym 基准，设七个泛化层级并逐帧验证，测试基座与后训练模型的推理泛化表现。\n- **用途**：适合研究视频模型推理与泛化的学者，用于区分真实推理能力与任务模式记忆。"
   },
-  "60adc244170f8018": {
-    "guid": "60adc244170f8018",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "Waifu2D: We Animate Illustrations For You (↑0)",
-    "link": "https://huggingface.co/papers/2612.20310",
-    "original_text": "arXiv:2612.20310 · upvotes=0\nIn VTubing, visual novels and 2D games, illustrated characters are animated through hand-built rigs. An artist cuts the image into layers and keyframes how each deforms. Image-to-video models skip this labor but output fixed clips that cannot react to input. We present Waifu2D, an agentic system that turns one illustration into an executable, interactive 2D character by using a generated video as a motion reference. In Asset Preparation, a harness has VLM and image-model agents build and repair layered textures, a rig and physical parameters until checks pass or a repeated failure reaches the limit, and Rendering & Simulation executes them in real time. The resulting characters follow the motion of the video and respond to interactions beyond it, including face capture. Unlike prior decomp",
-    "published": 1797015600.0,
-    "ai_summary": "- **意义**：让单张插画无需人工分层绑定即可成为可交互2D角色，省去传统rig制作流程。\n- **做了什么**：用VLM与图像模型代理自动构建并修复分层贴图、骨骼与物理参数，以生成视频为动作参照实时渲染模拟。\n- **用途**：面向VTubing、视觉小说与2D游戏，角色可跟随视频动作并响应面部捕捉等交互。"
+  "db9c4e4e4aa17302": {
+    "guid": "db9c4e4e4aa17302",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Open-source Pixel Art games harness",
+    "link": "https://pixelart.studio/",
+    "original_text": "Comments",
+    "published": 1798198471.0,
+    "ai_summary": "- **意义**：开源的像素风游戏 harness，为像素游戏开发提供可复用基础，值得独立开发者与开源社区关注。\n- **做了什么**：作者在 HN 发布项目 pixelart.studio，定位为像素艺术游戏的开发 harness（框架/工具集）。\n- **用途**：适合想快速搭建像素风游戏的开发者与像素爱好者，可直接使用或基于其源码二次开发。"
   },
-  "cf0d03bcc945ecb1": {
-    "guid": "cf0d03bcc945ecb1",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "Sys0.5: Decoupling Action Generation from Physical Execution for Dexterous Manipulation (↑1)",
-    "link": "https://huggingface.co/papers/2612.19876",
-    "original_text": "arXiv:2612.19876 · upvotes=1\nRemote robot APIs can bring general-purpose foundation models to robots with modest onboard compute, but their responses are long and variable, with a median response time of 845 ms in one measured configuration. This timing mismatch is especially consequential in contact-rich dexterous manipulation, where fingertip support and friction can shift within tens of milliseconds, potentially causing an object to slip before the next action chunk arrives. We hypothesize that learning physical execution separately from action generation can improve control, reduce reliance on frequent upstream inference, and preserve the benefits of stronger guidance. To bridge this execution gap between black-box action generation (System 1) and low-level motor control (System 0), we introduce Sys0.5, a 319k-par",
-    "published": 1797015600.0,
-    "ai_summary": "- **意义**：直指远程大模型驱动机器人的实时执行断层——约845ms的响应延迟难以满足接触密集型灵巧操作需求。\n- **做了什么**：提出Sys0.5（319k参数），解耦动作生成（System 1）与底层控制（System 0），独立学习物理执行，减少对上游推理的依赖。\n- **用途**：适用于机载算力有限的机器人调用远程基础模型API的场景，灵巧操作与机器人控制研究者值得关注。"
-  },
-  "a979cc504e164548": {
-    "guid": "a979cc504e164548",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "Understanding Active Perception in MLLM-Based Robot Policies (↑2)",
-    "link": "https://huggingface.co/papers/2612.20083",
-    "original_text": "arXiv:2612.20083 · upvotes=2\nGeneral-purpose multimodal large language models (MLLMs) have emerged as promising robot policies, yet their ability to perform reliable robotic manipulation remains limited. Despite evolving visual information needs during manipulation, existing MLLM-based robot policies predominantly rely on predefined viewpoints. In this work, we explore active perception as part of the MLLM's decision-making process, allowing the model itself to determine whether and from which viewpoints to acquire additional observations, without additional policy training. Assuming access to the complete environment state for view generation, active perception improves task success rates from 22.4\\% to 56.5\\% on 17 RoboLab tasks and from 26.7\\% to 51.7\\% on 6 Ditto-Bench Hard tasks. Without access to the complete en",
-    "published": 1797015600.0,
-    "ai_summary": "- **意义**：突破固定视角瓶颈，MLLM 机器人策略无需额外训练即可显著提升操作任务成功率。\n- **做了什么**：将主动感知融入 MLLM 决策过程，模型自主决定是否及从哪些视角补充观测；RoboLab 成功率由 22.4% 升至 56.5%。\n- **用途**：适用于机器人操作与具身智能研究，关注 MLLM 策略与视觉感知的研究者最值得参考。"
-  },
-  "443cd2595811eeb1": {
-    "guid": "443cd2595811eeb1",
-    "source_id": "xai-x",
-    "source_name": "xAI",
-    "channel": "papers-models",
-    "title": "SpaceX Super Intelligence is a Leader in the latest IDC MarketScape for Agentic Coding and Software ...",
-    "link": "https://x.com/SpaceXSI/status/2131119334655238649",
-    "original_text": "SpaceX Super Intelligence is a Leader in the latest IDC MarketScape for Agentic Coding and Software Engineering Technologies. We believe it reflects what we’re building with Grok Build: one platform for agentic software development, from the editor to cloud agents. Access our excerpt to learn more: grok.com/resources/idc-… 💬 183 🔄 267 ❤️ 2604 👀 14844248 📊 426 ⚡ Powered by xgo.ing",
-    "published": 1796933418.0,
-    "ai_summary": "- **意义**：xAI 旗下 Grok Build 在 IDC MarketScape 智能体编程与软件工程技术评测中获评领导者，标志其进入该领域第一梯队。\n- **做了什么**：构建 Grok Build 一体化智能体软件开发平台，覆盖从编辑器到云端智能体的完整开发流程。\n- **用途**：适合开发者用智能体方式完成软件编码与工程任务；评测详情可查阅 grok.com 上的 IDC 摘录。"
-  },
-  "76354a19fbbbe495": {
-    "guid": "76354a19fbbbe495",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery (↑8)",
-    "link": "https://huggingface.co/papers/2612.18102",
-    "original_text": "arXiv:2612.18102 · upvotes=8\nLLM agents are increasingly used to audit software repositories, yet benchmarking agentic vulnerability discovery is limited by its data sources: evaluations on known CVEs risk pre-training contamination, and existing synthetic corpora often lack realism. More fundamentally, with inflexible designs and outcome-only evaluation, prior benchmarks mostly reveal which models find more vulnerabilities, while providing limited insight into why auditing agents find some and miss others. We introduce CyberPlayground, a controllable, realistic, and challenging benchmark to systematically evaluate repository-level agentic vulnerability discovery. CyberPlayground comprises 178 audit tasks and 501 synthesized vulnerabilities across 90 real-world open-source projects. Rather than transplanting known CVE",
-    "published": 1796929200.0,
-    "ai_summary": "- **意义**：解决已知CVE易受预训练污染、合成语料缺乏真实性的评估难题，使审计Agent的能力与失败原因可被系统诊断。\n- **做了什么**：构建可控、真实的仓库级基准，含178个审计任务、501个合成漏洞，覆盖90个真实开源项目，且不移植已知CVE。\n- **用途**：适合安全研究者与Agent开发者评估模型漏洞发现能力，并分析其找到或遗漏漏洞的具体原因。"
-  },
-  "071ade09d798e5b9": {
-    "guid": "071ade09d798e5b9",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "ITDRBench: An Agent in a China Shop (↑0)",
-    "link": "https://huggingface.co/papers/2612.18871",
-    "original_text": "arXiv:2612.18871 · upvotes=0\nIn a live incident, a defensive agent must manage the tension between acting quickly to contain the attacker and keeping production workloads running. A change can be urgent before the agent knows which services it could disrupt. Checking dependencies can narrow the response and protect those services. The attacker can still cause damage or take data during those checks. In an identity breach, the same access can let an intruder take data and let an application serve legitimate requests. ITDRBench tracks exports and service health during the response. From the state at report submission, it checks for further exports and separately observes service health under continued demand. Across 11 simulated enterprise incidents, only 2 of 429 agent attempts passed every grading check. Some agents s",
-    "published": 1796929200.0,
-    "ai_summary": "- **意义**：首个评测防御智能体“快速遏制vs业务连续性”权衡的基准，429次尝试仅2次全通过，暴露实战短板。\n- **做了什么**：提出ITDRBench，模拟11起企业身份入侵事件，在持续需求下同时监测数据外泄与服务健康并评分。\n- **用途**：供安全团队与智能体开发者评估自动化事件响应系统，识别其在真实生产环境下的风险盲区。"
-  },
-  "5a69017c9b6b0e66": {
-    "guid": "5a69017c9b6b0e66",
-    "source_id": "xai-x",
-    "source_name": "xAI",
-    "channel": "papers-models",
-    "title": "We’re building superintelligence to create a more exciting and abundant future for humanity. It star...",
-    "link": "https://x.com/SpaceXSI/status/2131050534261887128",
-    "original_text": "We’re building superintelligence to create a more exciting and abundant future for humanity. It starts with the communities where we build. Across our campuses, our projected community investment is $164 billion, with estimated tax contributions totaling $1.6 billion. SpaceX @SpaceX We build the world’s largest supercomputers to better understand the universe, advance scientific discovery, and create a more exciting and abundant future for humanity. We’re committed to delivering long-lasting value for the communities where we build our supercomputer campuses. Today, we're sharing our commitments to every community where we build → spacex.com/updates#superc… 🔗 View Quoted Tweet 💬 149 🔄 448 ❤️ 4331 👀 183804 📊 433 ⚡ Powered by xgo.ing",
-    "published": 1796917015.0,
-    "ai_summary": "- **意义**：xAI/SpaceX 公开超级智能与超算园区建设的社区承诺，凸显其对社会影响的表态。\n- **做了什么**：宣布各园区预计社区投资 1640 亿美元、税收贡献约 16 亿美元，并发布详细承诺页面。\n- **用途**：关注 AI 基础设施落地、政企关系与社区责任的人士可查阅 spacex.com/updates 了解详情。"
-  },
-  "358a88f8110e58f3": {
-    "guid": "358a88f8110e58f3",
-    "source_id": "xai-x",
-    "source_name": "xAI",
-    "channel": "papers-models",
-    "title": "Our commitments to every community where we build: 1. We pay for the power we use and don’t raise r...",
-    "link": "https://x.com/SpaceXSI/status/2131050536346505375",
-    "original_text": "Our commitments to every community where we build: 1. We pay for the power we use and don’t raise residential electric bills 2. We create jobs, add to the local tax base and invest in the economic development of communities 3. We work to protect the local environment and preserve wildlife 4. We strive to be as transparent as possible and publicly communicate our plans 💬 17 🔄 75 ❤️ 633 👀 38880 📊 78 ⚡ Powered by xgo.ing",
-    "published": 1796917015.0,
-    "ai_summary": "- **意义**：AI 数据中心耗电引发社区争议，xAI 公开四项建厂承诺，回应电力与环境关切。\n- **做了什么**：公布经营地四原则：自付电费不涨居民电价、创就业增税收、保护环境与野生动物、公开透明沟通规划。\n- **用途**：地方政府、社区居民及电力监管方评估 AI 数据中心项目时，可作为企业社区责任参考基准。"
+  "969187597625f40b": {
+    "guid": "969187597625f40b",
+    "source_id": "simon-willison",
+    "source_name": "Simon Willison",
+    "channel": "ai-engineering",
+    "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+    "link": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+    "original_text": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines , which turns JSON arrays of numbers into little inline charts. It's on PyPI and you can try it in Datasette Lite . Tags: youtube , datasette",
+    "published": 1798198314.0,
+    "ai_summary": "- **意义**：完整公开插件开发到发布的全流程，显著降低为 Datasette 扩展功能的门槛。\n- **做了什么**：用 datasette-plugin cookiecutter 模板、GitHub Actions 与 Claude Code 构建插件，示例 sparklines 将 JSON 数字数组渲染为内联迷你图表。\n- **用途**：适合想开发发布 Datasette 插件的人照搬；sparklines 已上架 PyPI，可在 Datasette Lite 直接试用。"
   },
   "e67614d114231cce": {
     "guid": "e67614d114231cce",

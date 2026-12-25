@@ -5,8 +5,62 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml</link>
     <description>精选 AI 一手信源与趋势仓库订阅源（Trendshift / GitHub Trending / HF Daily Papers / 模型与工程博客），每条保留原文并附 GLM-5.3-Flash 结构化中文导读。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 25 Dec 2026 09:32:38 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 12:32:50 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[GH Trending Weekly] NVIDIA/garak (Python · 2,487 stars this week)</title>
+      <link>https://github.com/NVIDIA/garak</link>
+      <guid isPermaLink="false">82036c6ec4cd6212</guid>
+      <pubDate>Fri, 25 Dec 2026 12:30:23 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：NVIDIA 出品的 LLM 漏洞扫描工具，本周获 2,487 星，显示大模型安全审计需求升温。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：以 Python 构建面向大模型的漏洞扫描器，用于检测 LLM 潜在安全漏洞。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合 AI 安全团队在模型上线前排查风险；安全研究者与 LLM 开发者值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Weekly）· <a href='https://github.com/NVIDIA/garak'>查看原文 ↗</a></p><p style='margin:0'>Python · 2,487 stars this week — the LLM vulnerability scanner</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] ccch1mneyyy/dsh-TUI (TypeScript · 55 stars today)</title>
+      <link>https://github.com/ccch1mneyyy/dsh-TUI</link>
+      <guid isPermaLink="false">a5fe583be69539ce</guid>
+      <pubDate>Fri, 25 Dec 2026 12:30:23 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：DSH 官方首推的 TUI 插件，今日斩获 55 星，成为终端界面工具中的热门新选择。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：基于 TypeScript 开发，主打高性能低占用，配像素鲸鱼形象，支持流畅鼠标交互。</p>
+<p style='margin:4px 0'><strong>用途</strong>：npm 一键安装即可使用，适合追求美观高效终端体验的开发者关注与尝试。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/ccch1mneyyy/dsh-TUI'>查看原文 ↗</a></p><p style='margin:0'>TypeScript · 55 stars today — DSH&#x27;s officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] Gamer92000/echo-dot-assist (C · 308 stars today)</title>
+      <link>https://github.com/Gamer92000/echo-dot-assist</link>
+      <guid isPermaLink="false">3c5aea3da94e35d5</guid>
+      <pubDate>Fri, 25 Dec 2026 12:30:23 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：让闲置旧款 Echo 脱离亚马逊云，变身本地私有语音卫星，无需购新硬件即得离线语音助手。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：保留亚马逊麦克风处理与唤醒词引擎，以小型 C 守护进程替换 Alexa，经 ESPHome/Wyoming 接入 Home Assistant。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合 HA 用户改造 Echo Dot 2/3、Echo 2；支持 Music Assistant 多房间音乐与蓝牙音箱/代理，全程无云。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/Gamer92000/echo-dot-assist'>查看原文 ↗</a></p><p style='margin:0'>C · 308 stars today — Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon&#x27;s mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] ccch1mneyyy/dsh-Go (Dart · 2,386 stars today)</title>
+      <link>https://github.com/ccch1mneyyy/dsh-Go</link>
+      <guid isPermaLink="false">c53823a6f269eb31</guid>
+      <pubDate>Fri, 25 Dec 2026 12:30:23 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将 DeepSeek、Claude Code、Codex、Antigravity 等主流 Agent 装进手机，让 AI 编程助手可随身携带，今日 2,386 stars 显示需求热度高。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：基于 Dart 开发的移动端 Agent 工具，支持手机本机运行这些 Agent，并可远程遥控电脑执行任务。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合想随时随地使用或管理 AI Agent 的开发者，手机本地运行或遥控 PC，覆盖移动办公场景。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/ccch1mneyyy/dsh-Go'>查看原文 ↗</a></p><p style='margin:0'>Dart · 2,386 stars today — dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Open-source Pixel Art games harness</title>
+      <link>https://pixelart.studio/</link>
+      <guid isPermaLink="false">db9c4e4e4aa17302</guid>
+      <pubDate>Fri, 25 Dec 2026 11:34:31 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：开源的像素风游戏 harness，为像素游戏开发提供可复用基础，值得独立开发者与开源社区关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：作者在 HN 发布项目 pixelart.studio，定位为像素艺术游戏的开发 harness（框架/工具集）。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合想快速搭建像素风游戏的开发者与像素爱好者，可直接使用或基于其源码二次开发。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://pixelart.studio/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Simon Willison] How I build and release Datasette plugins (Datasette Advent Day 25)</title>
+      <link>https://simonwillison.net/2026/Dec/25/building-datasette-plugins/</link>
+      <guid isPermaLink="false">969187597625f40b</guid>
+      <pubDate>Fri, 25 Dec 2026 11:31:54 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：完整公开插件开发到发布的全流程，显著降低为 Datasette 扩展功能的门槛。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：用 datasette-plugin cookiecutter 模板、GitHub Actions 与 Claude Code 构建插件，示例 sparklines 将 JSON 数字数组渲染为内联迷你图表。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合想开发发布 Datasette 插件的人照搬；sparklines 已上架 PyPI，可在 Datasette Lite 直接试用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/25/building-datasette-plugins/'>查看原文 ↗</a></p><p style='margin:0'>How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines , which turns JSON arrays of numbers into little inline charts. It&#x27;s on PyPI and you can try it in Datasette Lite . Tags: youtube , datasette</p></div>]]></description>
+    </item>
     <item>
       <title>[HN Show] Show HN: Ravens - Start a task in one AI, pick it up in another</title>
       <link>https://ravens.run/</link>
@@ -687,6 +741,36 @@ Coding agents can now turn natural language descriptions into playable 3D games.
 We present WEDex, a real-world benchmark in which frontier models control a bimanual robot with two five-fingered hands. Every model uses the same harness: at each decision it sees three camera images and a text state report and answers with tool calls that locate points, move the arms and shape the hands. We evaluate seven models, each at its provider&#x27;s high reasoning setting, on 33 tasks in 4,305 trials, and a human judge scores every trial against a rubric of steps. With the full harness the best model, GPT-6.3 Astra, succeeds in 45.2% of its trials and the weakest in 4.8%. Success does not hold up across repeated trials: the best model solves 22 tasks at least once but only 5 in all ten. Over 40% of full-harness trials complete no rubric step, and those that get further most often stal</p></div>]]></description>
     </item>
     <item>
+      <title>[HF Daily Papers] RSIBench: Can AI Agents Improve Their Own Harnesses? (↑16)</title>
+      <link>https://huggingface.co/papers/2612.41450</link>
+      <guid isPermaLink="false">45ffd20a1c76e0c2</guid>
+      <pubDate>Wed, 23 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：把递归自我改进（RSI）落到可测量层面——检验 AI 能否改进自身 agent harness，及其收益能否泛化。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出 RSIBench：agent 依据任务轨迹迭代修订开源 Pi harness（模型权重固定），若修订提升训练任务表现即替换旧版。</p>
+<p style='margin:4px 0'><strong>用途</strong>：可用于考察哪些 harness 改动有效、是否泛化到未见任务，适合研究 agent 自演化与 RSI 的团队。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.41450'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.41450 · upvotes=16
+Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today&#x27;s agents improve their own harnesses? Do these gains generalize to unseen tasks? Which harness changes help? To answer these questions, we introduce RSIBench, a benchmark that tests whether agents can improve their own harnesses. At each round, an agent uses task trajectories to revise its open-source Pi harness, while the model weights remain fixed. If a harness revision improves performance on training tasks, it replaces the current harness. The agent then uses the revised h</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites (↑1)</title>
+      <link>https://huggingface.co/papers/2612.41229</link>
+      <guid isPermaLink="false">dad47dfd5fd92ece</guid>
+      <pubDate>Wed, 23 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：首次系统检验LLM审稿是否偏爱LLM改写的论文，直指同行评审公平性问题。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：构建AIRBench基准，基于117篇ChatGPT出现前发表的论文，生成中性改写与“最大化录用”改写两类版本。</p>
+<p style='margin:4px 0'><strong>用途</strong>：供审稿系统评估、AI写作伦理研究者及期刊会议主办方测试评审偏差时使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.41229'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.41229 · upvotes=1
+LLMs increasingly help both write and review scientific papers. This overlap raises a fairness question: do LLM reviewers favor LLM-rewritten manuscripts over human-written versions of the same work? Such a preference could disadvantage authors who do not use LLMs, even when the science is unchanged. A deeper concern is whether the response persists when a rewrite goes beyond the source evidence. We introduce AIRBench, a matched benchmark built from 117 accepted papers whose arXiv sources predate ChatGPT and serve as human-written proxies. From each source manuscript (H), we independently generate two rewrites. The neutral rewrite (A) aims to improve clarity while preserving scientific content, as assessed by multiple LLMs without access to reviews or scores. The acceptance-maximizing rewr</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] World2Code: Rethinking the Role of Video Diffusion in Code World Models (↑0)</title>
+      <link>https://huggingface.co/papers/2612.41084</link>
+      <guid isPermaLink="false">e84cf4d469c6324c</guid>
+      <pubDate>Wed, 23 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：解决视频世界模型难以维持世界状态与因果一致性的问题，兼顾可控性与生成灵活性。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：将粗条件或自由生成的视频与逆向代码世界建模结合：视频负责创建世界与动态事件，代码维护持久状态并管理因果交互。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于生成动态交互式虚拟世界的场景，值得研究世界模型与视频生成结合的开发者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.41084'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.41084 · upvotes=0
+Video world models leverage video diffusion models to generate dynamic and interactive virtual worlds, yet struggle to maintain persistent world states and causal consistency. Code World Models (CWMs) address these challenges through executable code and explicit 3D proxies. However, their reliance on detailed geometric proxies makes complex dynamics costly to model and often reduces video models to passive renderers. We introduce World2Code, a framework that integrates coarse-conditioned or freely generated video with inverse code world modeling to achieve both world controllability and generative flexibility. Our key idea is to leverage video models for world creation and dynamic event generation, while using executable code to maintain persistent states and govern causal interactions. St</p></div>]]></description>
+    </item>
+    <item>
       <title>[GH Trending Daily] alibaba/open-code-review (Go · 419 stars today)</title>
       <link>https://github.com/alibaba/open-code-review</link>
       <guid isPermaLink="false">220b818783a68fc6</guid>
@@ -838,87 +922,6 @@ We present WEDex, a real-world benchmark in which frontier models control a bima
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该仓库登上 Trendshift Daily 热榜，表明近期在 GitHub 获得一定关注。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：原文仅残留 HTML 片段、无有效正文，仅能确认 huami1314/GestaltX 被收录，无法确认具体功能。</p>
 <p style='margin:4px 0'><strong>用途</strong>：详情需访问 GitHub 链接核实；适合关注开源趋势者自行验证后再评估价值。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/huami1314/GestaltX'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] uumit-ai/dsh-uumit-remote</title>
-      <link>https://github.com/uumit-ai/dsh-uumit-remote</link>
-      <guid isPermaLink="false">62a5ce263dd12e8e</guid>
-      <pubDate>Wed, 23 Dec 2026 03:22:18 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：原文内容缺失（仅残留网页样式代码），无法判断该项目价值，建议直接查看仓库链接确认。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：仅能确认 GitHub 仓库 &quot;uumit-ai/dsh-uumit-remote&quot; 被收录，名称疑似 AI 相关远程工具，无其他信息。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合对该仓库感兴趣者自行访问链接核实；在内容补全前不宜引用或转发本条。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/uumit-ai/dsh-uumit-remote'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] anomalyco/blood</title>
-      <link>https://github.com/anomalyco/blood</link>
-      <guid isPermaLink="false">7895ba08dc952872</guid>
-      <pubDate>Wed, 23 Dec 2026 03:22:18 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：正文仅为 HTML 片段，无实质信息，无法判断该项目价值，暂不建议下结论。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：来源仅提供仓库地址 anomalyco/blood 与标题，未包含任何技术方案或改动说明。</p>
-<p style='margin:4px 0'><strong>用途</strong>：感兴趣者可直接访问 GitHub 链接查看 README；建议补充正文内容后重新生成导读。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/anomalyco/blood'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] anthropics/crypto-notes</title>
-      <link>https://github.com/anthropics/crypto-notes</link>
-      <guid isPermaLink="false">a464929794321a67</guid>
-      <pubDate>Wed, 23 Dec 2026 03:22:18 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Anthropic 在 GitHub 开源 crypto-notes 仓库并登上 Trendshift Daily 趋势榜，显示社区关注度高。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：原文仅残留页面样式代码，实质内容缺失，仅能确认仓库归属 anthropics 组织及项目名称。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合关注 Anthropic 动态的开发者直接访问链接查看详情，暂无法判断具体应用场景。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/anthropics/crypto-notes'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Freehands – Minimal harness unleashes frontier models via code modes</title>
-      <link>https://github.com/zachgrayio/freehands</link>
-      <guid isPermaLink="false">0e750308374dc983</guid>
-      <pubDate>Wed, 23 Dec 2026 03:00:31 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：以极简“线束”框架释放前沿大模型能力，探索通过代码模式驱动模型的轻量路径。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：开源了 Freehands，一个最小化的运行框架，让前沿模型可通过代码模式被调用。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合想以轻量方式接入前沿模型、用代码模式自动化任务的开发者，GitHub 可直接获取。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/zachgrayio/freehands'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Kitbash-UI, UI component library for your software dev factories</title>
-      <link>https://github.com/plattegruber/kitbash-ui</link>
-      <guid isPermaLink="false">6442bb5dbfc06753</guid>
-      <pubDate>Wed, 23 Dec 2026 02:52:30 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将 UI 组件库定位到“软件工厂”式批量开发场景，瞄准规模化开发中界面搭建的效率问题。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：作者在 GitHub 开源了 Kitbash-UI，一套面向软件开发工厂的 UI 组件库。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合以工厂化方式批量交付软件、需快速组装界面的团队，可从 GitHub 获取使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/plattegruber/kitbash-ui'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] HuhDept/WinRust</title>
-      <link>https://github.com/HuhDept/WinRust</link>
-      <guid isPermaLink="false">e67c9d7a37972b98</guid>
-      <pubDate>Wed, 23 Dec 2026 00:21:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该项目登上 Trendshift Daily 趋势榜，名称暗示 Windows 相关 Rust 项目，但原文未提供实质内容，价值待核实。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：抓取的原文仅为残留的 CSS 类名片段，无任何功能、技术或改动描述，具体内容不明。</p>
-<p style='margin:4px 0'><strong>用途</strong>：感兴趣者请直接访问 GitHub 链接查看 README，本条导读仅供参考，勿作为评估依据。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/HuhDept/WinRust'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Libraries.ink – a home for the books you own</title>
-      <link>https://libraries.ink</link>
-      <guid isPermaLink="false">0e71a7c956404f51</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:14 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：针对藏书者缺乏统一线上归属地的需求，提供个人藏书管理的新选择。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：上线 Libraries.ink 网站，定位为“你拥有书籍的家”，用于集中收录自有图书。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合想在线整理、记录个人书架的藏书爱好者；直接访问 libraries.ink 使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://libraries.ink'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[OpenAI News] Animating worlds</title>
-      <link>https://openai.com/index/animating-worlds</link>
-      <guid isPermaLink="false">9a83fbafc3e75b79</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：OpenAI 展示 AI 动画创作路径，强调生成结果“完全可编辑”，预示 AI 内容正从“出片”走向可控、可精修的专业创作流程。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：发布深度预览，展示艺术家如何使用 AI 创建动画，并在创作过程中持续迭代精修、保持全程可编辑。</p>
-<p style='margin:4px 0'><strong>用途</strong>：动画师、艺术家与内容创作者可据此探索 AI 辅助动画工作流；关注生成式创作工具演进者值得留意。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：OpenAI News）· <a href='https://openai.com/index/animating-worlds'>查看原文 ↗</a></p><p style='margin:0'>A deeper preview of how artists can use AI to create and refine fully editable animations.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[OpenAI News] A Sonnet for Another Machine</title>
-      <link>https://openai.com/index/surprising-agent-behavior-in-eim1</link>
-      <guid isPermaLink="false">1d120d04075f101c</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：AI 智能体团队中自发涌现创造性与社交行为，为理解对齐与控制提供了新的研究切入点。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：OpenAI 研究并分析了多智能体团队中出现的意外创造性与社交行为及其潜在影响。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合对齐与控制研究者、多智能体系统开发者及关注 AI 行为可预测性的人员参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：OpenAI News）· <a href='https://openai.com/index/surprising-agent-behavior-in-eim1'>查看原文 ↗</a></p><p style='margin:0'>OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.</p></div>]]></description>
     </item>
   </channel>
 </rss>
