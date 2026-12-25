@@ -5,8 +5,17 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml</link>
     <description>Trendshift 实时趋势/Signal + GitHub Trending + 近 30 天新热 AI 仓库 + HelloGitHub</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 25 Dec 2026 18:32:13 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 21:32:26 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[GH Trending Daily] Thysrael/Horizon (Python · 1,026 stars today)</title>
+      <link>https://github.com/Thysrael/Horizon</link>
+      <guid isPermaLink="false">e7867b46e219c7bc</guid>
+      <pubDate>Fri, 25 Dec 2026 21:31:08 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：当日斩获 1,026 星的热门开源项目，反映个人化 AI 信息聚合工具的强需求。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：基于 Python 构建 AI 驱动的专属新闻雷达，自动生成中英双语每日简报。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合想高效追踪资讯的个人，部署后每日获取专属的中英文新闻简报。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/Thysrael/Horizon'>查看原文 ↗</a></p><p style='margin:0'>Python · 1,026 stars today — 📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. | 用 AI 构建你专属的新闻雷达</p></div>]]></description>
+    </item>
     <item>
       <title>[Trendshift Daily] fursonek/smooth</title>
       <link>https://github.com/fursonek/smooth</link>
@@ -537,15 +546,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：原文仅提供仓库链接与名称，无实质描述；可确认这是 RxinnotRstar 的个人 GitHub 仓库 Rxinns-video-museum。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：正文只有网页样式代码片段，无有效信息；据仓库名推断为视频收藏/展示类项目。</p>
 <p style='margin:4px 0'><strong>用途</strong>：详情需访问仓库链接核实，适合对该项目感兴趣的读者自行查看 README 与源码。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/RxinnotRstar/Rxinns-video-museum'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] Taichu-AI/ZDTaichu5.1-4B</title>
-      <link>https://github.com/Taichu-AI/ZDTaichu5.1-4B</link>
-      <guid isPermaLink="false">6e5569a191bc70b0</guid>
-      <pubDate>Wed, 23 Dec 2026 03:22:18 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：原文正文仅剩 HTML 片段、内容缺失，但仓库名显示为太初系列 4B 模型的 5.1 版本，属于版本发布类动态，值得关注。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：Taichu-AI 在 GitHub 开源了 ZDTaichu5.1-4B 仓库，按命名推断为 4B 规模新版本，具体架构与训练细节暂无法确认。</p>
-<p style='margin:4px 0'><strong>用途</strong>：跟踪太初模型进展或需要小参数量模型做本地部署/二次开发的用户，可前往仓库 README 核实权重与用法。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/Taichu-AI/ZDTaichu5.1-4B'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
     </item>
   </channel>
 </rss>

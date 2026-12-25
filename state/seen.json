@@ -1,4 +1,15 @@
 {
+  "e7867b46e219c7bc": {
+    "guid": "e7867b46e219c7bc",
+    "source_id": "gh-trending-daily",
+    "source_name": "GH Trending Daily",
+    "channel": "trending-repos",
+    "title": "Thysrael/Horizon (Python · 1,026 stars today)",
+    "link": "https://github.com/Thysrael/Horizon",
+    "original_text": "Python · 1,026 stars today — 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+    "published": 1798234268.765927,
+    "ai_summary": "- **意义**：当日斩获 1,026 星的热门开源项目，反映个人化 AI 信息聚合工具的强需求。\n- **做了什么**：基于 Python 构建 AI 驱动的专属新闻雷达，自动生成中英双语每日简报。\n- **用途**：适合想高效追踪资讯的个人，部署后每日获取专属的中英文新闻简报。"
+  },
   "b6631bb066b1af2f": {
     "guid": "b6631bb066b1af2f",
     "source_id": "trendshift-home",
@@ -3749,6 +3760,28 @@
     "original_text": "arXiv:2612.19738 · upvotes=0\nExecutable digital scene replicas for a target scene provide scalable environments for data generation, model training, and interactive experimentation. Coding agents offer a promising route to building these scene replicas by combining visual observation, code generation, and tool use. A useful scene replica requires not only 3D/4D visual fidelity, but also faithful responses to new inputs and reliable support for planning and control. This motivates our question: How far are Coding Agents from building faithful, Executable Scene Replicas (CAESR) of target scenes? We introduce \\benchmark{} (pronounced as ``Caesar Bench''), which independently assesses four complementary capabilities: Reconstruction, Simulation, Control, and Diagnosis, through twelve task families and sixty tasks across fi",
     "published": 1797015600.0,
     "ai_summary": "- **意义**：首次系统量化编码智能体构建“可执行场景复刻”的能力，兼顾视觉保真与交互可靠性评估空白。\n- **做了什么**：提出CAESR-Bench基准，独立评估重建、仿真、控制、诊断四大能力，设12个任务族共60个任务。\n- **用途**：用于评测编码智能体的场景复刻短板，智能体及具身仿真方向研究者与开发者最值得关注。"
+  },
+  "0e0b63f14c4f8667": {
+    "guid": "0e0b63f14c4f8667",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Zr – Ruby compiler written in Ruby",
+    "link": "https://github.com/ryanseys/zr",
+    "original_text": "Comments",
+    "published": 1798233457.0,
+    "ai_summary": "- **意义**：用 Ruby 编写 Ruby 编译器，实现自举，对研究语言实现与编译原理有参考价值。\n- **做了什么**：开源了 Zr——一个以 Ruby 自身实现的 Ruby 编译器，代码托管在 GitHub。\n- **用途**：适合想了解编译器设计、Ruby 底层机制或自举项目的开发者阅读与实验。"
+  },
+  "8589327438d1cd92": {
+    "guid": "8589327438d1cd92",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
+    "link": "https://github.com/italianconcerto/roguelm",
+    "original_text": "Comments",
+    "published": 1798220898.0,
+    "ai_summary": "- **意义**：提供绕开“拒绝向量”方式直接编辑开放权重语言模型的路径，对模型行为定制与对齐机制研究有价值。\n- **做了什么**：开源了 Rogue 工具，可在不使用拒绝向量的前提下对开放权重语言模型进行编辑修改。\n- **用途**：适合研究模型内部机制、微调或定制本地开源模型行为的开发者与对齐研究人员，可从 GitHub 获取。"
   },
   "d79ee04563f91859": {
     "guid": "d79ee04563f91859",

@@ -5,8 +5,26 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml</link>
     <description>精选 AI 一手信源与趋势仓库订阅源（Trendshift / GitHub Trending / HF Daily Papers / 模型与工程博客），每条保留原文并附 GLM-5.3-Flash 结构化中文导读。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 25 Dec 2026 18:32:13 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 21:32:26 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[GH Trending Daily] Thysrael/Horizon (Python · 1,026 stars today)</title>
+      <link>https://github.com/Thysrael/Horizon</link>
+      <guid isPermaLink="false">e7867b46e219c7bc</guid>
+      <pubDate>Fri, 25 Dec 2026 21:31:08 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：当日斩获 1,026 星的热门开源项目，反映个人化 AI 信息聚合工具的强需求。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：基于 Python 构建 AI 驱动的专属新闻雷达，自动生成中英双语每日简报。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合想高效追踪资讯的个人，部署后每日获取专属的中英文新闻简报。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/Thysrael/Horizon'>查看原文 ↗</a></p><p style='margin:0'>Python · 1,026 stars today — 📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. | 用 AI 构建你专属的新闻雷达</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Zr – Ruby compiler written in Ruby</title>
+      <link>https://github.com/ryanseys/zr</link>
+      <guid isPermaLink="false">0e0b63f14c4f8667</guid>
+      <pubDate>Fri, 25 Dec 2026 21:17:37 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：用 Ruby 编写 Ruby 编译器，实现自举，对研究语言实现与编译原理有参考价值。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：开源了 Zr——一个以 Ruby 自身实现的 Ruby 编译器，代码托管在 GitHub。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合想了解编译器设计、Ruby 底层机制或自举项目的开发者阅读与实验。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/ryanseys/zr'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[Trendshift Daily] fursonek/smooth</title>
       <link>https://github.com/fursonek/smooth</link>
@@ -15,6 +33,15 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该项目登上 Trendshift Daily 趋势榜，说明近期在 GitHub 获得关注度，但原文信息有限。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：原文仅提供仓库名 fursonek/smooth 与链接，正文为页面样式代码，无功能描述。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合追踪 GitHub 热门仓库的用户；具体功能需访问仓库链接核实，不宜凭榜单推断。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/fursonek/smooth'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Rogue – Edit open-weight language models without using a refusal vector</title>
+      <link>https://github.com/italianconcerto/roguelm</link>
+      <guid isPermaLink="false">8589327438d1cd92</guid>
+      <pubDate>Fri, 25 Dec 2026 17:48:18 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：提供绕开“拒绝向量”方式直接编辑开放权重语言模型的路径，对模型行为定制与对齐机制研究有价值。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：开源了 Rogue 工具，可在不使用拒绝向量的前提下对开放权重语言模型进行编辑修改。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合研究模型内部机制、微调或定制本地开源模型行为的开发者与对齐研究人员，可从 GitHub 获取。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/italianconcerto/roguelm'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
     <item>
       <title>[HN Show] Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview</title>
@@ -896,33 +923,6 @@ Knowledge distillation (KD) typically transfers knowledge by matching paired tea
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该项目登上 Trendshift 趋势榜，反映出 AI 辅助 UI/UX 设计类技能工具正受到社区关注。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：从仓库命名看，这是一个聚焦 UI/UX 专业设计的“技能”项目；原文正文仅为页面片段，具体功能未展开。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合使用 AI 编程助手、关注设计工作流的前端开发者与设计师跟进该项目详情。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/nextlevelbuilder/ui-ux-pro-max-skill'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Tracking HN sentiment on AI labs and their models</title>
-      <link>https://www.adriankrebs.ch/hn-lab-sentiment/</link>
-      <guid isPermaLink="false">1765cb99123afd60</guid>
-      <pubDate>Wed, 23 Dec 2026 17:46:50 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将 HN 社区对 AI 实验室及模型的评价沉淀为可追踪的情绪指标，提供社区口碑的量化视角。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：作者构建并上线了一个追踪 Hacker News 上关于 AI 实验室及其模型评论情绪的工具页面。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合关注 AI 行业舆论的研究者、从业者参考社区对各实验室与模型的真实态度变化。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://www.adriankrebs.ch/hn-lab-sentiment/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] PycKamil/skyfall</title>
-      <link>https://github.com/PycKamil/skyfall</link>
-      <guid isPermaLink="false">58fb996733089399</guid>
-      <pubDate>Wed, 23 Dec 2026 15:23:48 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：源内容仅含网页样式片段，无有效描述，项目核心价值暂无法判断。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：原文抓取不完整（仅 CSS 类名），未提及项目功能或技术方案。</p>
-<p style='margin:4px 0'><strong>用途</strong>：建议直接访问 GitHub 链接查看 README，确认内容后再决定是否关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/PycKamil/skyfall'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Google Research] Transforming raw NMR spectra into precise molecular structures</title>
-      <link>https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/</link>
-      <guid isPermaLink="false">12222dea0524c964</guid>
-      <pubDate>Wed, 23 Dec 2026 15:21:10 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将原始核磁共振谱自动解析为精确分子结构，有望加速化学与药物研发中的结构鉴定流程。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：Google Research 提出一种方法，可直接把原始 NMR 光谱转换为精确的分子结构。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合化学、制药及材料领域研究者，用于从光谱数据快速确定分子结构。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Google Research）· <a href='https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/'>查看原文 ↗</a></p><p style='margin:0'>General Science</p></div>]]></description>
     </item>
   </channel>
 </rss>
