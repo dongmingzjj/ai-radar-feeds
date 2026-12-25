@@ -1,4 +1,81 @@
 {
+  "c82cc9c0c140aa56": {
+    "guid": "c82cc9c0c140aa56",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "Thysrael/Horizon",
+    "link": "https://github.com/Thysrael/Horizon",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798169338.614979,
+    "ai_summary": "- **意义**：该项目登上 Trendshift Daily 趋势榜，近期关注度上升；但原文正文加载失败，内容无法确认。\n- **做了什么**：原文仅残留页面样式代码片段，未含项目描述；可确认的只有 GitHub 仓库 Thysrael/Horizon。\n- **用途**：建议直接访问仓库链接查看 README 了解详情；适合追踪 GitHub 趋势项目的开发者关注。"
+  },
+  "ab1fff0838ccc27e": {
+    "guid": "ab1fff0838ccc27e",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "cscsearching/ai-api-price-calculator",
+    "link": "https://github.com/cscsearching/ai-api-price-calculator",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798169338.614843,
+    "ai_summary": "- **意义**：一款聚焦 AI API 成本估算的开源工具登上 Trendshift 热榜，切中开发者控制模型调用费用的刚需。\n- **做了什么**：原文仅有标题与链接，内容缺失；据仓库名可推知其为 AI API 价格计算器，具体实现未提及。\n- **用途**：适合需要在选用或调用 AI API 前估算成本、对比定价的开发者与团队关注。"
+  },
+  "5e909728574f5063": {
+    "guid": "5e909728574f5063",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "xingrui7878-crypto/LokoSpace-AI-Desktop",
+    "link": "https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798169338.614737,
+    "ai_summary": "- **意义**：GitHub 新仓库 \"LokoSpace-AI-Desktop\"，从命名看定位为 AI 桌面端应用，真实价值待验证。\n- **做了什么**：原文正文仅残留页面样式类名片段，无有效描述，无法确认具体功能与技术方案。\n- **用途**：适合关注 AI 桌面工具的用户点开原链接自行核实；现有信息不足以支撑进一步判断。"
+  },
+  "6e0d321432e53188": {
+    "guid": "6e0d321432e53188",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "tigerless-labs/cost-xray",
+    "link": "https://github.com/tigerless-labs/cost-xray",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798169338.614506,
+    "ai_summary": "- **意义**：原文仅含仓库名 \"cost-xray\"，无实质描述；名称暗示“成本透视”类工具，值得关注但信息不足。\n- **做了什么**：所提供内容仅为残缺 HTML 片段，技术方案与功能改动无法确认，本导读不作编造，详见 GitHub 链接。\n- **用途**：研究成本观测/透明化工具者可打开仓库链接自行核实 README，暂勿依赖本条导读下结论。"
+  },
+  "364b0b0ed09e22ff": {
+    "guid": "364b0b0ed09e22ff",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "tigerless-labs/agent-memory",
+    "link": "https://github.com/tigerless-labs/agent-memory",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798169338.614395,
+    "ai_summary": "- **意义**：该项目聚焦 AI 智能体的记忆管理，是智能体基础设施方向的值得关注的开源实践。\n- **做了什么**：为 AI 智能体提供记忆能力相关实现（原文正文缺失，仅可从项目名推断其定位）。\n- **用途**：适合开发智能体或 LLM 应用的工程师参考；建议访问仓库查看具体功能与用法。"
+  },
+  "b820611b3dcd1809": {
+    "guid": "b820611b3dcd1809",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "farmerjiang/Cyber-Museum-Zihan-Meng",
+    "link": "https://github.com/farmerjiang/Cyber-Museum-Zihan-Meng",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798169338.614281,
+    "ai_summary": "- **意义**：Trendshift Daily 收录的 GitHub 仓库，但抓取内容仅为 HTML 片段，实际价值有待验证，值得关注但需自行核实。\n- **做了什么**：仓库名为 Cyber-Museum-Zihan-Meng（疑为“赛博博物馆”相关项目），正文缺失，具体技术方案与功能未知。\n- **用途**：对赛博博物馆题材或该作者作品感兴趣者，可访问仓库链接查看 README 获取完整信息。"
+  },
+  "4a5af98cadc92b5d": {
+    "guid": "4a5af98cadc92b5d",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "yetone/alma",
+    "link": "https://github.com/yetone/alma",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798169338.614137,
+    "ai_summary": "- **意义**：源正文仅含页面样式代码、无实质信息，仓库价值暂无法评估，建议直接访问原链接确认。\n- **做了什么**：Trendshift Daily 收录了 GitHub 仓库 yetone/alma，但原文未提供任何功能或技术描述。\n- **用途**：对开源新项目感兴趣者可点开原链接查看 README、Star 数与作者信息获取详情。"
+  },
   "11ac56df19476a0c": {
     "guid": "11ac56df19476a0c",
     "source_id": "trendshift-home",
@@ -1396,6 +1473,17 @@
     "published": 1795591731.0,
     "ai_summary": "- **意义**：证明大模型推理可彻底脱离 Linux/CUDA/OS，在 UEFI Ring-0 裸机上运行，探索极致性能边界。\n- **做了什么**：纯 x86-64 NASM + SM86 SASS 编写自进化 AI OS，单卡 RTX 3090 跑 Qwen4-35B-A3B：150 tok/s、64K 上下文占 22 GB 显存。\n- **用途**：面向系统底层与推理性能研究者；UEFI 直接启动，含 Tiny C + 热重载便于实验扩展。"
   },
+  "27f6e7e0910cc14d": {
+    "guid": "27f6e7e0910cc14d",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations (↑4)",
+    "link": "https://huggingface.co/papers/2612.31967",
+    "original_text": "arXiv:2612.31967 · upvotes=4\nHuman civilization achieves major breakthroughs in science, engineering, and global commerce not through isolated individuals, but through lasting organizations whose clear roles, shared memory, and operating rules outlive any single member. By contrast, modern AI research still concentrates capability inside standalone foundation models or wires prompted agents into temporary chat pipelines with fixed roles. While effective on short tasks, static pipelines break down over long horizons: context disappears across sessions, unchecked edits to shared files or databases trigger cascading errors, and replacing one agent erases unwritten teamwork habits. Bridging organization-centered multi-agent design with foundation models, this paper formulates Organizational AGI, shifting the target of gen",
+    "published": 1798052400.0,
+    "ai_summary": "- **意义**：借鉴人类靠持久组织而非个人实现重大突破的规律，将AGI目标从单体模型转向自进化组织。\n- **做了什么**：形式化“组织型AGI”框架，针对静态管线长程失效（跨会话上下文丢失、级联错误、协作经验随成员流失）提出组织化多智能体设计。\n- **用途**：适合做多智能体长周期协作系统的设计者，以及Agent框架开发者与AGI路线研究者参考。"
+  },
   "9a83fbafc3e75b79": {
     "guid": "9a83fbafc3e75b79",
     "source_id": "openai-news",
@@ -1516,6 +1604,60 @@
     "original_text": "arXiv:2612.39594 · upvotes=1\nDisaggregated asynchronous RL (Async RL) assigns training and rollout to dedicated GPU nodes to reduce GPU idle time in LLM post-training. How stale data affects stability remains unclear. Prior work focuses on upper bounds such as maximum weight staleness (W_{max}), but staleness depends on how the train:rollout node ratio balances trainer consumption and rollout generation. We formalize how the node ratio shifts execution between train-bound and rollout-bound regimes and determines step time and staleness via a steady-state queueing relation, validating this analysis across 59 reasoning RL runs (Qwen3-4B, Qwen3-30B-A3B) and multi-turn agentic RL. Once rollout regeneration no longer limits batch supply, relaxing W_{max} yields no throughput gain in either regime and increases staleness in",
     "published": 1797966000.0,
     "ai_summary": "- **意义**：揭示异步RL应先平衡训练/推理节点配比再谈陈旧度上限；供给充足时放宽上限无吞吐收益，反增陈旧度。\n- **做了什么**：以稳态排队关系形式化节点比如何决定train/rollout受限状态、步时与陈旧度，经59次RL运行验证。\n- **用途**：面向LLM后训练异步RL系统设计者，指导GPU节点分配与陈旧度参数权衡，尤其RL基础设施团队。"
+  },
+  "8822bda085de8f98": {
+    "guid": "8822bda085de8f98",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Spatial Coding First Exam: Evaluating Native Spatial Coding of VLMs in Metric Space (↑2)",
+    "link": "https://huggingface.co/papers/2612.39846",
+    "original_text": "arXiv:2612.39846 · upvotes=2\nWe introduce Spatial Coding First Exam, a benchmark for evaluating the native spatial coding capabilities of vision-language models (VLMs) in metric space. The benchmark assesses the ability of VLMs to reconstruct real-world scenes as executable 3D programs across driving, indoor, and tabletop environments, jointly evaluating geometric, semantic, and visual fidelity. Our results show that GPT-6.3 Astra, given a single uncalibrated RGB image, outperforms all five evaluated dedicated depth models in both macro-average AbsRel and δ_1 across six datasets. To establish the practical relevance of spatial coding, we further conduct Sim2Sim2Sim and Real2Sim2Real experiments. Across all three simulated domains, depth-assisted reconstruction reduces mean geometric errors and improves aggregate downs",
+    "published": 1797966000.0,
+    "ai_summary": "- **意义**：首个度量空间VLM原生空间编码基准；GPT-6.3 Astra仅凭单张未标定RGB图即超越全部五个专用深度模型。\n- **做了什么**：构建覆盖驾驶、室内、桌面场景的基准，评估VLM将真实场景重建为可执行3D程序，联合考察几何、语义与视觉保真度。\n- **用途**：经Sim2Sim2Sim与Real2Sim2Real实验验证实用性，适合评测VLM空间理解与3D重建能力的研究者。"
+  },
+  "0b1d252bcbcb10d9": {
+    "guid": "0b1d252bcbcb10d9",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets (↑6)",
+    "link": "https://huggingface.co/papers/2612.39800",
+    "original_text": "arXiv:2612.39800 · upvotes=6\nRecent advances in 3D generation have enabled high-quality object synthesis, yet most generated assets remain static, limiting their use in physical simulation and embodied learning. A simulation-ready articulated asset must specify not only its geometry and appearance, but also how its components are organized, how they move, and which physical properties govern their interactions. Existing approaches often recover articulation after geometry generation or represent geometric parts and kinematic links at the same granularity, making it difficult to preserve fine details while maintaining a compact physical structure. We present a bottom-up autoregressive framework that models fine-grained geometric components and rigid kinematic links as distinct but connected levels, enabling the unified",
+    "published": 1797966000.0,
+    "ai_summary": "- **意义**：现有3D生成多为静态资产，难以用于物理仿真与具身学习，该工作打通了生成式3D到仿真可用可动资产的空白。\n- **做了什么**：提出自底向上自回归框架，将细粒度几何部件与刚体运动学链接建模为分层相连的两级，统一生成仿真就绪的可动3D资产。\n- **用途**：适用于物理仿真与具身学习场景，需要可参与模拟的可动3D资产的机器人与具身智能研究者值得关注。"
+  },
+  "11cf60ffb0e4c96b": {
+    "guid": "11cf60ffb0e4c96b",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence (↑4)",
+    "link": "https://huggingface.co/papers/2612.38897",
+    "original_text": "arXiv:2612.38897 · upvotes=4\nHigh-frame-rate visual perception is important for computer-use agents and embodied AI. For example, GPT-6.3 Astra can perceive motion directly from video and revisit key moments at a higher frame rate. This requires efficient encoding of dense visual inputs and continuous perception during response generation. To this end, we present LLaVA-OneVision-2.5 (OV2.5), a family of 4B and 9B multimodal models that unify offline and streaming video understanding with shared weights and support full-frame-rate streaming at up to 30 fps through codec-based tokenization. Specifically, Adaptive Peak-Canvas (APC) uses coding costs from the video bitstream to select the most active block at each spatial location across frames, ensuring full spatial coverage within a fixed visual token budget. During str",
+    "published": 1797966000.0,
+    "ai_summary": "- **意义**：以视频码流编码代价驱动高效视觉分词，推动多模态模型迈向全帧率流式智能。\n- **做了什么**：发布4B/9B模型OV2.5，共享权重统一离线与流式视频理解，经编解码分词支持最高30fps流式，APC按编码代价选活跃块。\n- **用途**：面向计算机操作智能体、具身AI等高帧率连续感知场景，适合流式多模态研究者与实践者关注。"
+  },
+  "55ef06a34bf50be9": {
+    "guid": "55ef06a34bf50be9",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "WorldVerse: Any Views To Compose, One World To Traverse (↑19)",
+    "link": "https://huggingface.co/papers/2612.39578",
+    "original_text": "arXiv:2612.39578 · upvotes=19\nGenerative world modeling transforms limited observations into a coherent 3D world for traversal across sparse views, continuous trajectories, and multiple routes. View-based models synthesize separated views without guaranteeing trajectory smoothness, whereas trajectory-based video models waste computation on transition frames and weaken consistency across routes and revisits. We introduce WorldVerse, a versatile video-diffusion world model unifying precise camera control, flexible view organization, and consistent cross-view synthesis through three designs. First, frame-wise VAE latents and bidirectional joint attention decouple views from sequential clips to compose discrete, continuous, and hybrid layouts in one pass. Second, Rank-Based Rotary Positional Encoding (RankRoPE) replaces fr",
+    "published": 1797966000.0
+  },
+  "863c22c2e7ce956f": {
+    "guid": "863c22c2e7ce956f",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts (↑3)",
+    "link": "https://huggingface.co/papers/2612.39741",
+    "original_text": "arXiv:2612.39741 · upvotes=3\nModel merging provides a practical way to combine multiple experts into a single model without retraining or increasing inference cost. However, existing merging methods are largely developed for supervised fine-tuning and do not account for the distinctive structure of reinforcement learning with verifiable rewards (RLVR) updates. We show that RLVR task vectors exhibit two properties that are especially important for merging: (i) apparent sparsity under low-precision representation, and (ii) substantial heterogeneity in update energy across experts. These properties make sparsification-based heuristics unreliable and cause existing spectral methods to impose an uneven, supply-determined allocation of delivered energy, which strongly affects axis-wise recovery after merging. Motivated by t",
+    "published": 1797966000.0,
+    "ai_summary": "- **意义**：填补模型合并方法空白，首次针对RLVR强化专家的更新结构，揭示低精度下表观稀疏与专家间能量异质两大关键特性。\n- **做了什么**：提出DESA，基于送达能量进行谱分配，纠正现有谱方法因稀疏失效导致的能量供给不均及合并后按轴恢复受损问题。\n- **用途**：将多个RLVR专家免再训练、零推理开销合并为单一模型，值得模型合并与可验证奖励强化学习研究者关注。"
   },
   "2d807b063b54739e": {
     "guid": "2d807b063b54739e",
@@ -2243,6 +2385,17 @@
     "published": 1797793200.0,
     "ai_summary": "- **意义**：将说话人定位与说话活动预测统一为端到端框架，摆脱级联流水线与预提取人脸轨迹的限制。\n- **做了什么**：利用音画同步的空间线索，预训练区域级密集同步，再用查询式解码器从全帧视频联合预测；并发布21.9小时电影基准MovieTalk。\n- **用途**：面向电影、野外视频等多说话人复杂场景的视听分析，值得多模态感知研究者与开发者关注。"
   },
+  "d7178d7adfe4b405": {
+    "guid": "d7178d7adfe4b405",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Omni-Agent: Harnessing Agents for Any Modality (↑2)",
+    "link": "https://huggingface.co/papers/2612.35524",
+    "original_text": "arXiv:2612.35524 · upvotes=2\nThe data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and seismic signals, radar, 3D scans, and their combinations. Native omni-modal models ingest only 15 of the 126 modalities in the atlas we compile, and coding agents open almost any file yet often misread its content. We present Omni-Agent, an open-source agent harness that lets any LLM perceive, understand and reason over arbitrary modalities without training. It builds on one observation: modalities form an open set, whereas the data forms that carry them are closed. Its Sense layer attaches perception operators to eleven such forms; they verify on the bytes how a file is decoded and read its content from coarse to fine. Its Mind layer solves each question along i",
+    "published": 1797793200.0,
+    "ai_summary": "- **意义**：原生全模态模型仅能处理其模态图谱126种中的15种，该工作证明模态开放而承载数据形态封闭，可绕过训练覆盖限制。\n- **做了什么**：开源无需训练的agent框架，Sense层为11种数据形态挂载感知算子、按字节验证解码并由粗到细读取内容，Mind层驱动推理。\n- **用途**：让任意LLM感知理解医疗影像、生理/地震信号、雷达、3D扫描等任意模态文件，适合多模态开发者。"
+  },
   "f7f1ed4a0f455fac": {
     "guid": "f7f1ed4a0f455fac",
     "source_id": "hf-daily-papers",
@@ -2418,6 +2571,17 @@
     "original_text": "arXiv:2612.32044 · upvotes=60\nMultimodal Large Language Models (MLLMs) trained on sequential tasks suffer from catastrophic forgetting. We study this problem in LoRA-based multimodal continual instruction tuning. By analyzing the diagonal Fisher information of LoRA parameters, we find that forgetting is amplified not merely by shared high-sensitivity parameters across tasks, but by the concentration of updates on those shared parameters, i.e., some tasks distribute their change uniformly across parameters, while others pack most of it into a narrow subset, causing disproportionate interference on the parameters that prior tasks depend on. We further observe that this concentration manifests in the dominant directions of recent gradients. Based on this insight, we propose Dominant-direction Gradient Projection (DiGPro),",
     "published": 1797620400.0,
     "ai_summary": "- **意义**：为多模态大模型灾难性遗忘提供新解释——遗忘不仅源于跨任务共享高敏感参数，更因梯度更新向其集中而放大，具理论价值。\n- **做了什么**：通过分析LoRA参数的对角Fisher信息，发现更新集中体现于近期梯度主导方向，据此提出主导方向梯度投影方法DiGPro。\n- **用途**：适用于MLLM的LoRA持续指令微调场景，关注多模态持续学习与抗遗忘的研究者、工程师值得一读（HF 60赞）。"
+  },
+  "f5b443dbefa9f6a1": {
+    "guid": "f5b443dbefa9f6a1",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM (↑14)",
+    "link": "https://huggingface.co/papers/2612.32186",
+    "original_text": "arXiv:2612.32186 · upvotes=14\nHybrid language models interleave fixed-size linear recurrence with softmax attention to bound long-context KV-cache memory during serving. Yet evicting historical KV entries while retaining valid recurrent states drives hybrid models into severe repetition loops, whereas pure-attention controls remain stable. Across nine hybrid families, we find that a zero initial linear state maps any boundary word to a shared sink key and a non-zero sink value. Carrying either short-convolution or recurrent state across an eviction seam erases this trigger and strips the boundary sink across layers. Because downstream recurrent layers also depend on that non-zero sink value, zero-value virtual sinks that work on pure Transformers still induce state drift in hybrid models. This diagnosis leads directly ",
+    "published": 1797620400.0,
+    "ai_summary": "- **意义**：首次揭示混合架构LLM在淘汰KV缓存时保留循环状态会破坏注意力汇聚点，导致严重重复死循环，而纯注意力模型不受影响。\n- **做了什么**：跨9个混合模型家族分析，发现零初始线性状态触发边界sink；跨越淘汰缝携带状态会抹除该触发，零值虚拟sink亦引发状态漂移。\n- **用途**：为混合架构长上下文推理的KV缓存淘汰与sink机制修复提供诊断依据，长文本serving与推理优化研究者最值得关注。"
   },
   "a899645a1a4176d6": {
     "guid": "a899645a1a4176d6",

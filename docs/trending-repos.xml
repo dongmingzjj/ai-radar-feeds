@@ -5,8 +5,71 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml</link>
     <description>Trendshift 实时趋势/Signal + GitHub Trending + 近 30 天新热 AI 仓库 + HelloGitHub</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 25 Dec 2026 00:30:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 03:32:15 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Trendshift Daily] Thysrael/Horizon</title>
+      <link>https://github.com/Thysrael/Horizon</link>
+      <guid isPermaLink="false">c82cc9c0c140aa56</guid>
+      <pubDate>Fri, 25 Dec 2026 03:28:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该项目登上 Trendshift Daily 趋势榜，近期关注度上升；但原文正文加载失败，内容无法确认。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文仅残留页面样式代码片段，未含项目描述；可确认的只有 GitHub 仓库 Thysrael/Horizon。</p>
+<p style='margin:4px 0'><strong>用途</strong>：建议直接访问仓库链接查看 README 了解详情；适合追踪 GitHub 趋势项目的开发者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/Thysrael/Horizon'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] cscsearching/ai-api-price-calculator</title>
+      <link>https://github.com/cscsearching/ai-api-price-calculator</link>
+      <guid isPermaLink="false">ab1fff0838ccc27e</guid>
+      <pubDate>Fri, 25 Dec 2026 03:28:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：一款聚焦 AI API 成本估算的开源工具登上 Trendshift 热榜，切中开发者控制模型调用费用的刚需。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文仅有标题与链接，内容缺失；据仓库名可推知其为 AI API 价格计算器，具体实现未提及。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合需要在选用或调用 AI API 前估算成本、对比定价的开发者与团队关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/cscsearching/ai-api-price-calculator'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] xingrui7878-crypto/LokoSpace-AI-Desktop</title>
+      <link>https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop</link>
+      <guid isPermaLink="false">5e909728574f5063</guid>
+      <pubDate>Fri, 25 Dec 2026 03:28:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：GitHub 新仓库 &quot;LokoSpace-AI-Desktop&quot;，从命名看定位为 AI 桌面端应用，真实价值待验证。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文正文仅残留页面样式类名片段，无有效描述，无法确认具体功能与技术方案。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合关注 AI 桌面工具的用户点开原链接自行核实；现有信息不足以支撑进一步判断。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] tigerless-labs/cost-xray</title>
+      <link>https://github.com/tigerless-labs/cost-xray</link>
+      <guid isPermaLink="false">6e0d321432e53188</guid>
+      <pubDate>Fri, 25 Dec 2026 03:28:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：原文仅含仓库名 &quot;cost-xray&quot;，无实质描述；名称暗示“成本透视”类工具，值得关注但信息不足。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：所提供内容仅为残缺 HTML 片段，技术方案与功能改动无法确认，本导读不作编造，详见 GitHub 链接。</p>
+<p style='margin:4px 0'><strong>用途</strong>：研究成本观测/透明化工具者可打开仓库链接自行核实 README，暂勿依赖本条导读下结论。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/tigerless-labs/cost-xray'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] tigerless-labs/agent-memory</title>
+      <link>https://github.com/tigerless-labs/agent-memory</link>
+      <guid isPermaLink="false">364b0b0ed09e22ff</guid>
+      <pubDate>Fri, 25 Dec 2026 03:28:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该项目聚焦 AI 智能体的记忆管理，是智能体基础设施方向的值得关注的开源实践。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：为 AI 智能体提供记忆能力相关实现（原文正文缺失，仅可从项目名推断其定位）。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合开发智能体或 LLM 应用的工程师参考；建议访问仓库查看具体功能与用法。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/tigerless-labs/agent-memory'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] farmerjiang/Cyber-Museum-Zihan-Meng</title>
+      <link>https://github.com/farmerjiang/Cyber-Museum-Zihan-Meng</link>
+      <guid isPermaLink="false">b820611b3dcd1809</guid>
+      <pubDate>Fri, 25 Dec 2026 03:28:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Trendshift Daily 收录的 GitHub 仓库，但抓取内容仅为 HTML 片段，实际价值有待验证，值得关注但需自行核实。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：仓库名为 Cyber-Museum-Zihan-Meng（疑为“赛博博物馆”相关项目），正文缺失，具体技术方案与功能未知。</p>
+<p style='margin:4px 0'><strong>用途</strong>：对赛博博物馆题材或该作者作品感兴趣者，可访问仓库链接查看 README 获取完整信息。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/farmerjiang/Cyber-Museum-Zihan-Meng'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] yetone/alma</title>
+      <link>https://github.com/yetone/alma</link>
+      <guid isPermaLink="false">4a5af98cadc92b5d</guid>
+      <pubDate>Fri, 25 Dec 2026 03:28:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：源正文仅含页面样式代码、无实质信息，仓库价值暂无法评估，建议直接访问原链接确认。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：Trendshift Daily 收录了 GitHub 仓库 yetone/alma，但原文未提供任何功能或技术描述。</p>
+<p style='margin:4px 0'><strong>用途</strong>：对开源新项目感兴趣者可点开原链接查看 README、Star 数与作者信息获取详情。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/yetone/alma'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
     <item>
       <title>[Trendshift Daily] google/skills</title>
       <link>https://github.com/google/skills</link>
@@ -483,69 +546,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：官方 Teams 客户端臃肿缓慢，Rust 原生替代切中痛点，周增 2,750 星显示需求旺盛。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：用 Rust 构建快速、原生的 Microsoft Teams 聊天客户端。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合日常依赖 Teams 聊天、追求轻量流畅体验的用户尝试。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Weekly）· <a href='https://github.com/danieldaeschle/rusty-teams'>查看原文 ↗</a></p><p style='margin:0'>Rust · 2,750 stars this week — A fast, native Microsoft Teams chat client.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Weekly] deepseek-ai/3FS (C++ · 830 stars this week)</title>
-      <link>https://github.com/deepseek-ai/3FS</link>
-      <guid isPermaLink="false">995298906ba69aa3</guid>
-      <pubDate>Tue, 22 Dec 2026 12:20:39 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：DeepSeek 开源的高性能分布式文件系统，针对 AI 训练与推理工作负载的核心挑战，值得关注。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：以 C++ 构建分布式文件系统，专为解决 AI 训练和推理场景下的数据存取难题而设计。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用于 AI 训练/推理的大规模数据存储需求；从事大模型基础设施建设的团队最值得重点关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Weekly）· <a href='https://github.com/deepseek-ai/3FS'>查看原文 ↗</a></p><p style='margin:0'>C++ · 830 stars this week — A high-performance distributed file system designed to address the challenges of AI training and inference workloads.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Daily] google/skills (Python · 109 stars today)</title>
-      <link>https://github.com/google/skills</link>
-      <guid isPermaLink="false">10ce9851da5c0f99</guid>
-      <pubDate>Tue, 22 Dec 2026 12:20:39 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：谷歌官方为 AI Agent 发布技能库，标志其加入 Agent 技能生态建设，值得关注。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：开源一套 Python 编写的 Agent Skills，供智能体调用谷歌产品与技术相关能力。</p>
-<p style='margin:4px 0'><strong>用途</strong>：构建 AI Agent 的开发者可借此为智能体接入谷歌生态；适合跟踪 Agent 工具链的人。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/google/skills'>查看原文 ↗</a></p><p style='margin:0'>Python · 109 stars today — Agent Skills for Google products and technologies</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Daily] kalil0321/reverse-api-engineer (Python · 341 stars today)</title>
-      <link>https://github.com/kalil0321/reverse-api-engineer</link>
-      <guid isPermaLink="false">7907d231e97bdad0</guid>
-      <pubDate>Tue, 22 Dec 2026 12:20:39 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：把任意网站逆向为类型化 API 客户端，大幅降低抓包与接口分析的门槛。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：开源 Python 工具，自动逆向网站并生成带类型定义的 API 客户端，今日获 341 stars。</p>
-<p style='margin:4px 0'><strong>用途</strong>：兼容 Claude Code、Codex、Cursor、OpenCode，适合爬虫与第三方接口集成开发者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/kalil0321/reverse-api-engineer'>查看原文 ↗</a></p><p style='margin:0'>Python · 341 stars today — Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Daily] deepseek-ai/3FS (C++ · 568 stars today)</title>
-      <link>https://github.com/deepseek-ai/3FS</link>
-      <guid isPermaLink="false">0dc9e6dfa1babda3</guid>
-      <pubDate>Tue, 22 Dec 2026 12:20:39 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：DeepSeek 开源 3FS 高性能分布式文件系统，直击 AI 训练与推理的存储瓶颈，单日获 568 星。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：基于 C++ 构建分布式文件系统，专门针对 AI 训练与推理工作负载的存储挑战设计。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合搭建 AI 基础设施的数据存储层，分布式存储工程师与 AI 平台团队值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/deepseek-ai/3FS'>查看原文 ↗</a></p><p style='margin:0'>C++ · 568 stars today — A high-performance distributed file system designed to address the challenges of AI training and inference workloads.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Daily] NVIDIA/NOCA (Python · 3,282 stars today)</title>
-      <link>https://github.com/NVIDIA/NOCA</link>
-      <guid isPermaLink="false">e80ed6d8204263ec</guid>
-      <pubDate>Tue, 22 Dec 2026 12:20:39 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：NVIDIA开源计算机操作代理NOCA，单日获3282星，切中隔离环境自动化操作需求。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提供计算机使用代理与CLI工具，可在隔离目标机上执行桌面、浏览器和终端工作流。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合需自动化桌面/浏览器/终端任务的开发者及agent研究者，关注安全隔离运行场景。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/NVIDIA/NOCA'>查看原文 ↗</a></p><p style='margin:0'>Python · 3,282 stars today — NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] sickn33/agentic-awesome-skills</title>
-      <link>https://github.com/sickn33/agentic-awesome-skills</link>
-      <guid isPermaLink="false">1c5b58f1859bd88e</guid>
-      <pubDate>Tue, 22 Dec 2026 12:20:39 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：仓库名含&quot;awesome&quot;，推测为 AI Agent 技能资源的精选清单，值得关注其聚合价值。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：从命名看，该项目收集整理面向智能体的技能模块；原文未提供更多细节。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合开发 AI Agent 的开发者作为查找可复用技能与资源的入口。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/sickn33/agentic-awesome-skills'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] ZhuLinsen/daily_stock_analysis</title>
-      <link>https://github.com/ZhuLinsen/daily_stock_analysis</link>
-      <guid isPermaLink="false">57efa9b29f4f214f</guid>
-      <pubDate>Tue, 22 Dec 2026 09:19:59 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：GitHub 上每日股票分析开源项目登上 Trendshift，反映开发者与投资者对股票研究工具的持续需求。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：项目围绕每日股票分析展开；原文未给出具体技术方案与功能细节，需查看仓库了解。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合关注每日行情研究的投资者与开发者，可访问 GitHub 仓库查看代码与使用方式。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/ZhuLinsen/daily_stock_analysis'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
     </item>
   </channel>
 </rss>
