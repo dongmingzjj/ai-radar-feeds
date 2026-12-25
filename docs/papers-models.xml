@@ -5,7 +5,7 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml</link>
     <description>Hugging Face Daily Papers + HF Blog + OpenAI / Anthropic / Qwen / DeepSeek / Google AI / xAI 官方动态</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 25 Dec 2026 12:32:50 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 15:32:33 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>[HF Daily Papers] Organizational AGI: From Autonomous Agents to Self-Evolving Organizations (↑4)</title>
@@ -166,6 +166,16 @@ LLMs increasingly help both write and review scientific papers. This overlap rai
 <p style='margin:4px 0'><strong>做了什么</strong>：将粗条件或自由生成的视频与逆向代码世界建模结合：视频负责创建世界与动态事件，代码维护持久状态并管理因果交互。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适用于生成动态交互式虚拟世界的场景，值得研究世界模型与视频生成结合的开发者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.41084'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.41084 · upvotes=0
 Video world models leverage video diffusion models to generate dynamic and interactive virtual worlds, yet struggle to maintain persistent world states and causal consistency. Code World Models (CWMs) address these challenges through executable code and explicit 3D proxies. However, their reliance on detailed geometric proxies makes complex dynamics costly to model and often reduces video models to passive renderers. We introduce World2Code, a framework that integrates coarse-conditioned or freely generated video with inverse code world modeling to achieve both world controllability and generative flexibility. Our key idea is to leverage video models for world creation and dynamic event generation, while using executable code to maintain persistent states and govern causal interactions. St</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Knowledge Distillation as Conditional Generation (↑0)</title>
+      <link>https://huggingface.co/papers/2507.14503</link>
+      <guid isPermaLink="false">a88780ed98756b66</guid>
+      <pubDate>Wed, 23 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将知识蒸馏重构为条件生成问题，突破传统逐对匹配的教师知识传递范式。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出CondKD，建模学生表示条件下教师表示的分布，并以Split Tokenization应对高维优化与缺乏标签监督两大难题。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合需要更灵活知识迁移的模型压缩与小模型训练，蒸馏方向研究者值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2507.14503'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2507.14503 · upvotes=0
+Knowledge distillation (KD) typically transfers knowledge by matching paired teacher and student representations or predictions, overlooking potential variations in the predictability of teacher knowledge from student representations. In this paper, we reformulate KD as a conditional generative problem and propose Conditional Generation for Knowledge Distillation (CondKD), which models the conditional distribution of teacher representations given student representations, providing a flexible framework for capturing conditional uncertainty in knowledge transfer. However, directly applying conditional generation to KD faces two challenges: the curse of high-dimensional optimization and the lack of semantic supervision from labels. To address these issues, we introduce a Split Tokenization (S</p></div>]]></description>
     </item>
     <item>
       <title>[OpenAI News] Animating worlds</title>
@@ -589,16 +599,6 @@ A safety monitor may need to check the same conversation for several behaviours,
 <p style='margin:4px 0'><strong>做了什么</strong>：预测共享规范化空间并用几何锚点赋坐标，经互最近邻匹配后用 SVD Kabsch 闭式求解刚体变换。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适用于双视角部分重叠的点云配准任务，值得 3D 视觉与机器人感知方向研究者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.37025'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.37025 · upvotes=0
 We propose R^2, a point cloud registration framework that recasts registration as one-shot shared geometry regression. Instead of learning explicit correspondences or descriptors, R^2 predicts a shared, pair-conditioned canonical space for both partial observations. Using a compact set of geometric anchors, R^2 assigns canonical coordinates to sampled points from both views, including points outside the overlapping regions. Correspondences are then derived naturally from the predicted canonical geometry through mutual nearest-neighbor matching, and the rigid transformation is recovered in the original Euclidean space using a closed-form SVD-based Kabsch solver. To improve canonicalization under partial overlap, we introduce a cross-view geometric coupling loss that complements the coordina</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] MetaEDA-Bench: Can AI Agents Build the Tools That Design Chips? (↑1)</title>
-      <link>https://huggingface.co/papers/2612.35130</link>
-      <guid isPermaLink="false">8348b506dd19115d</guid>
-      <pubDate>Mon, 21 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：首次提出 MetaEDA 任务——让 AI 智能体自行构建芯片设计自动化工具，检验智能体的工程能力上限。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：发布 MetaEDA-Bench，基于 15 个开源电路设 90 个独立任务与 15 个端到端任务，用 MetaEDA Score 评估交付与资源消耗。</p>
-<p style='margin:4px 0'><strong>用途</strong>：面向 EDA 与智能体研究者；实测 GPT-6.3 Astra 完成 15 个电路布局、DeepSeek-V4.1 完成 7 个，可用于对比模型工程实力。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.35130'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.35130 · upvotes=1
-Designers use existing electronic design automation (EDA) tools to turn specifications into layouts. Can an AI agent build such tools for a given circuit? We call this task MetaEDA. We introduce MetaEDA-Bench, which evaluates agents on the same 15 open-source circuits in 90 standalone tasks and 15 end-to-end tasks. The standalone tasks cover register-transfer level (RTL) design, gate-level netlist construction, placement, clock tree synthesis, detailed routing and repair of design-rule violations. End-to-end tasks span specification to layout. The MetaEDA Score measures delivery and resource use against fixed references. Tools written by GPT-6.3 Astra and DeepSeek-V4.1-Flash-1214 delivered accepted layouts for 15 and seven circuits, respectively. GPT and DeepSeek both delivered RV32IM layo</p></div>]]></description>
     </item>
   </channel>
 </rss>

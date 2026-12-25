@@ -1,4 +1,15 @@
 {
+  "cc48387f647ec5cb": {
+    "guid": "cc48387f647ec5cb",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "future-agi/future-agi",
+    "link": "https://github.com/future-agi/future-agi",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798212648.272173,
+    "ai_summary": "- **意义**：该仓库登上 Trendshift Daily 趋势榜，反映近期社区关注度上升。\n- **做了什么**：原文仅含页面样式代码片段，未提供项目功能、技术方案等实质信息。\n- **用途**：趋势追踪者可作线索参考；具体用途需访问 GitHub 链接核实。"
+  },
   "82036c6ec4cd6212": {
     "guid": "82036c6ec4cd6212",
     "source_id": "gh-trending-weekly",
@@ -1703,6 +1714,17 @@
     "original_text": "arXiv:2612.41084 · upvotes=0\nVideo world models leverage video diffusion models to generate dynamic and interactive virtual worlds, yet struggle to maintain persistent world states and causal consistency. Code World Models (CWMs) address these challenges through executable code and explicit 3D proxies. However, their reliance on detailed geometric proxies makes complex dynamics costly to model and often reduces video models to passive renderers. We introduce World2Code, a framework that integrates coarse-conditioned or freely generated video with inverse code world modeling to achieve both world controllability and generative flexibility. Our key idea is to leverage video models for world creation and dynamic event generation, while using executable code to maintain persistent states and govern causal interactions. St",
     "published": 1798052400.0,
     "ai_summary": "- **意义**：解决视频世界模型难以维持世界状态与因果一致性的问题，兼顾可控性与生成灵活性。\n- **做了什么**：将粗条件或自由生成的视频与逆向代码世界建模结合：视频负责创建世界与动态事件，代码维护持久状态并管理因果交互。\n- **用途**：适用于生成动态交互式虚拟世界的场景，值得研究世界模型与视频生成结合的开发者关注。"
+  },
+  "a88780ed98756b66": {
+    "guid": "a88780ed98756b66",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Knowledge Distillation as Conditional Generation (↑0)",
+    "link": "https://huggingface.co/papers/2507.14503",
+    "original_text": "arXiv:2507.14503 · upvotes=0\nKnowledge distillation (KD) typically transfers knowledge by matching paired teacher and student representations or predictions, overlooking potential variations in the predictability of teacher knowledge from student representations. In this paper, we reformulate KD as a conditional generative problem and propose Conditional Generation for Knowledge Distillation (CondKD), which models the conditional distribution of teacher representations given student representations, providing a flexible framework for capturing conditional uncertainty in knowledge transfer. However, directly applying conditional generation to KD faces two challenges: the curse of high-dimensional optimization and the lack of semantic supervision from labels. To address these issues, we introduce a Split Tokenization (S",
+    "published": 1798052400.0,
+    "ai_summary": "- **意义**：将知识蒸馏重构为条件生成问题，突破传统逐对匹配的教师知识传递范式。\n- **做了什么**：提出CondKD，建模学生表示条件下教师表示的分布，并以Split Tokenization应对高维优化与缺乏标签监督两大难题。\n- **用途**：适合需要更灵活知识迁移的模型压缩与小模型训练，蒸馏方向研究者值得关注。"
   },
   "9a83fbafc3e75b79": {
     "guid": "9a83fbafc3e75b79",
@@ -3717,16 +3739,38 @@
     "published": 1797015600.0,
     "ai_summary": "- **意义**：首次系统量化编码智能体构建“可执行场景复刻”的能力，兼顾视觉保真与交互可靠性评估空白。\n- **做了什么**：提出CAESR-Bench基准，独立评估重建、仿真、控制、诊断四大能力，设12个任务族共60个任务。\n- **用途**：用于评测编码智能体的场景复刻短板，智能体及具身仿真方向研究者与开发者最值得关注。"
   },
-  "e49897f7dfaa3f00": {
-    "guid": "e49897f7dfaa3f00",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "Can Video Generation Models Really Learn to Reason? (↑4)",
-    "link": "https://huggingface.co/papers/2612.19990",
-    "original_text": "arXiv:2612.19990 · upvotes=4\nRecent studies suggest that pretrained video generation models already have visual reasoning potential, and apply post-training to develop generalizable reasoning. Yet a core question remains: can video generation models really learn to reason through post-training, or do they merely fit familiar task patterns? To answer this, we build VideoGym to train and evaluate models across seven generalization levels. It verifies the full video frame by frame, measuring generalization from trained tasks to combined rules, new tasks in the same categories, and another benchmark. Across these levels, tested base models can hardly complete our reasoning tasks, scoring near zero; post-trained models improve only within familiar task patterns and drop near zero on unseen tasks and on combined rules, even",
-    "published": 1797015600.0,
-    "ai_summary": "- **意义**：质疑“视频生成模型经后训练即可习得推理”的流行结论，揭示其可能只是拟合熟悉的任务模式。\n- **做了什么**：构建 VideoGym 基准，设七个泛化层级并逐帧验证，测试基座与后训练模型的推理泛化表现。\n- **用途**：适合研究视频模型推理与泛化的学者，用于区分真实推理能力与任务模式记忆。"
+  "1fdd762cacae39df": {
+    "guid": "1fdd762cacae39df",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Canorelle",
+    "link": "https://canorelle.life",
+    "original_text": "Comments",
+    "published": 1798208969.0,
+    "ai_summary": "- **意义**：这是 Show HN 上的一个名为 Canorelle 的新产品发布，值得点开了解其实际定位。\n- **做了什么**：原帖未附任何介绍（正文仅显示“Comments”），产品功能与技术方案暂不可知。\n- **用途**：感兴趣者可访问 canorelle.life 或 HN 评论区了解详情，适合关注新品发布的读者。"
+  },
+  "187029c1ae6264a5": {
+    "guid": "187029c1ae6264a5",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Fireplace",
+    "link": "https://fireplace.by.dai.studio/",
+    "original_text": "Comments",
+    "published": 1798207836.0,
+    "ai_summary": "- **意义**：DAI Studio 在 HN 以 Show HN 形式首发项目 Fireplace，属社区新发布作品，值得早期关注。\n- **做了什么**：作者上线了项目页面并公开链接，帖文未附说明文字，具体功能需访问站点了解。\n- **用途**：适合对新品感兴趣的用户点开链接试用体验，并在 HN 评论区与作者交流反馈。"
+  },
+  "bb3308b59c303d0e": {
+    "guid": "bb3308b59c303d0e",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Swift Native – iOS and Android apps in Swift with hot reload",
+    "link": "https://github.com/cl3m/swift-native",
+    "original_text": "Comments",
+    "published": 1798207349.0,
+    "ai_summary": "- **意义**：打破 Swift 仅限 iOS 的局限，用一门语言覆盖 iOS 与 Android 开发，并借助热重载提升跨平台迭代效率。\n- **做了什么**：开源 Swift Native 项目，支持以 Swift 编写 iOS 和 Android 应用，并具备热重载能力加快调试。\n- **用途**：适合熟悉 Swift、想复用技能开发 Android 或快速调试界面的开发者；代码与用法见 GitHub 仓库 cl3m/swift-native。"
   },
   "db9c4e4e4aa17302": {
     "guid": "db9c4e4e4aa17302",
@@ -3771,6 +3815,17 @@
     "original_text": "Comments",
     "published": 1798172840.0,
     "ai_summary": "- **意义**：把个人网站从信息展示重塑为沉浸式体验空间，是个人站点创意实验的有趣案例。\n- **做了什么**：作者将个人站点改造成一个 5 层混凝土风格的“听歌俱乐部”，以楼层形式呈现内容。\n- **用途**：适合对网页创意设计、个人站点改造感兴趣的开发者与设计师访问体验。"
+  },
+  "71a4cb1dfd1a157a": {
+    "guid": "71a4cb1dfd1a157a",
+    "source_id": "tldr-ai",
+    "source_name": "TLDR AI",
+    "channel": "ai-engineering",
+    "title": "Grok 1.8 details 🤖, Anthropic bio collabs 🧬, Pangram 4.2 ✍️",
+    "link": "https://tldr.tech/ai/2026-12-25",
+    "original_text": "Grok 1.8 details 🤖, Anthropic bio collabs 🧬, Pangram 4.2 ✍️",
+    "published": 1798156800.0,
+    "ai_summary": "- **意义**：本期聚焦三大 AI 动态：Grok 新版本、Anthropic 切入生物领域合作、Pangram 迭代更新，覆盖模型与应用双线进展。\n- **做了什么**：Grok 1.8 相关细节披露；Anthropic 宣布生物领域合作计划；Pangram 发布 4.2 版本。\n- **用途**：适合追踪前沿模型迭代、AI 与生命科学交叉动态的技术从业者和关注者快速浏览。"
   },
   "c08d031364e18bbd": {
     "guid": "c08d031364e18bbd",

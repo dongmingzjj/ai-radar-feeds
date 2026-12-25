@@ -5,8 +5,35 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml</link>
     <description>Simon Willison / Lil'Log / Anthropic Eng / DeepMind / Google Research / BAIR / TLDR AI / Ollama / HN / r/LocalLLaMA</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 25 Dec 2026 12:32:50 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 15:32:33 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[HN Show] Show HN: Canorelle</title>
+      <link>https://canorelle.life</link>
+      <guid isPermaLink="false">1fdd762cacae39df</guid>
+      <pubDate>Fri, 25 Dec 2026 14:29:29 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：这是 Show HN 上的一个名为 Canorelle 的新产品发布，值得点开了解其实际定位。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原帖未附任何介绍（正文仅显示“Comments”），产品功能与技术方案暂不可知。</p>
+<p style='margin:4px 0'><strong>用途</strong>：感兴趣者可访问 canorelle.life 或 HN 评论区了解详情，适合关注新品发布的读者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://canorelle.life'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Fireplace</title>
+      <link>https://fireplace.by.dai.studio/</link>
+      <guid isPermaLink="false">187029c1ae6264a5</guid>
+      <pubDate>Fri, 25 Dec 2026 14:10:36 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：DAI Studio 在 HN 以 Show HN 形式首发项目 Fireplace，属社区新发布作品，值得早期关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：作者上线了项目页面并公开链接，帖文未附说明文字，具体功能需访问站点了解。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合对新品感兴趣的用户点开链接试用体验，并在 HN 评论区与作者交流反馈。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://fireplace.by.dai.studio/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Swift Native – iOS and Android apps in Swift with hot reload</title>
+      <link>https://github.com/cl3m/swift-native</link>
+      <guid isPermaLink="false">bb3308b59c303d0e</guid>
+      <pubDate>Fri, 25 Dec 2026 14:02:29 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：打破 Swift 仅限 iOS 的局限，用一门语言覆盖 iOS 与 Android 开发，并借助热重载提升跨平台迭代效率。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：开源 Swift Native 项目，支持以 Swift 编写 iOS 和 Android 应用，并具备热重载能力加快调试。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合熟悉 Swift、想复用技能开发 Android 或快速调试界面的开发者；代码与用法见 GitHub 仓库 cl3m/swift-native。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/cl3m/swift-native'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[HN Show] Show HN: Open-source Pixel Art games harness</title>
       <link>https://pixelart.studio/</link>
@@ -42,6 +69,15 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：把个人网站从信息展示重塑为沉浸式体验空间，是个人站点创意实验的有趣案例。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：作者将个人站点改造成一个 5 层混凝土风格的“听歌俱乐部”，以楼层形式呈现内容。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合对网页创意设计、个人站点改造感兴趣的开发者与设计师访问体验。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://me.rawshn.com/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[TLDR AI] Grok 1.8 details 🤖, Anthropic bio collabs 🧬, Pangram 4.2 ✍️</title>
+      <link>https://tldr.tech/ai/2026-12-25</link>
+      <guid isPermaLink="false">71a4cb1dfd1a157a</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：本期聚焦三大 AI 动态：Grok 新版本、Anthropic 切入生物领域合作、Pangram 迭代更新，覆盖模型与应用双线进展。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：Grok 1.8 相关细节披露；Anthropic 宣布生物领域合作计划；Pangram 发布 4.2 版本。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合追踪前沿模型迭代、AI 与生命科学交叉动态的技术从业者和关注者快速浏览。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：TLDR AI）· <a href='https://tldr.tech/ai/2026-12-25'>查看原文 ↗</a></p><p style='margin:0'>Grok 1.8 details 🤖, Anthropic bio collabs 🧬, Pangram 4.2 ✍️</p></div>]]></description>
     </item>
     <item>
       <title>[HN Show] Show HN: Subway-CLI A command line tool for the New York City Subway system</title>
@@ -510,42 +546,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：高能粒子可翻转内存位、静默损伤模型权重，该工作为太空等极端环境部署深度学习提供可靠性保障。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：提出 Projection Healing 运行时防御，在推理时检测并修复权重与激活值损伤，无需额外网络副本，商用硬件上存活率约提升 2 倍。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适用于航天器、粒子探测器、反应堆等高辐射场景的 AI 部署，适合关注太空计算与模型可靠性的研究者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：BAIR Blog）· <a href='https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/'>查看原文 ↗</a></p><p style='margin:0'>With recent excitement on deploying new computing platforms to space, it is clear that future deep learning models will increasingly be run in extremely hostile environments—places where the hardware itself is hard to protect, like spacecraft, particle detectors, and reactors. A model’s weights, stored in memory, remain susceptible to degradation from a high-energy particle that can flip bits and silently change the model’s performance. We introduce Projection Healing , a runtime defense that detects this damage and repairs both the weights and activations at inference time, without keeping extra copies of the network. On commodity hardware, it gives roughly a 2× increase in survivability. This post is based on the paper A Radiation-Hardened, Fault-Aware Quantized Neural Network That Self-Heals . Where these failures show up. High-radiation settings such as particle accelerators at CERN </p></div>]]></description>
-    </item>
-    <item>
-      <title>[BAIR Blog] Learning Continually from Inference Compute</title>
-      <link>https://bair.berkeley.edu/blog/2026/12/21/population-serving/</link>
-      <guid isPermaLink="false">1f4f90c2cb7f77e8</guid>
-      <pubDate>Mon, 21 Dec 2026 20:54:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：让已部署模型能持续利用推理算力自我学习，突破静态部署模型无法从服务流量中进化的局限。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出 population serving：对源模型加高斯噪声生成 N 个扰动并行服务各用户，按其接收流量评分，定期合并为新源模型迭代。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用于大规模在线模型部署与持续优化，做推理服务和在线学习的工程与研究者最值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：BAIR Blog）· <a href='https://bair.berkeley.edu/blog/2026/12/21/population-serving/'>查看原文 ↗</a></p><p style='margin:0'>Figure 1. Population serving. Left: today, every user is served the exact same model, and the compute spent serving it is not reused. Right: we propose population serving, where (1) we add a small amount of Gaussian noise to a common source model \(\theta_t\) to create a population of \(N\) perturbations and serve users a population of models instead of a single model, (2) each perturbation serves its own users and is scored on the traffic it receives, and (3) the perturbations are periodically merged into a new source model \(\theta_{t+1}\), from which a fresh population is drawn and served in the next serving window. TL;DR A deployed model can continually learn from the inference compute it already uses. We present a new inference paradigm called population serving : instead of serving every user the exact same weights, serve a population of \(N\) perturbations of a common model, score</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Simon Willison] Datasette Files (Datasette Advent Day 21)</title>
-      <link>https://simonwillison.net/2026/Dec/21/datasette-files/</link>
-      <guid isPermaLink="false">2c7e4ac0935d0071</guid>
-      <pubDate>Mon, 21 Dec 2026 20:27:51 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为 Datasette 补齐文件存储与管理能力，让该数据浏览工具可直接处理文件附件。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：推出 datasette-files 插件，支持 BLOB 表、文件系统、S3 等对象存储三种方式；文件可挂到已有行，或按上传批次自动建表。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合需为数据行附加文件或批量导入文件的场景；可在 Datasette Lite 浏览器中直接试用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/21/datasette-files/'>查看原文 ↗</a></p><p style='margin:0'>Datasette Files (Datasette Advent Day 21) datasette-files is a plugin that adds file storage and management to Datasette. File content is stored in a BLOB table, on the filesystem, or in object storage using plugins like datasette-files-s3 . Files can be attached to existing rows, or you can populate a table automatically with a row for every file in an uploaded batch. You can preview it in your browser using Datasette Lite. Tags: youtube , datasette , datasette-lite</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: BreadPilot Update v0.6.1 – 3D electronics lab for Pico and Arduino Uno</title>
-      <link>https://github.com/Prestical/BreadPilot</link>
-      <guid isPermaLink="false">d5c9eefd2b8baa7f</guid>
-      <pubDate>Mon, 21 Dec 2026 19:21:41 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：以 3D 虚拟实验室的形式降低硬件学习门槛，无需实体器件也能练习电路搭建。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：开源项目 BreadPilot 发布 v0.6.1 更新，定位为面向 Raspberry Pi Pico 与 Arduino Uno 的 3D 电子实验室。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合电子初学者和教学场景，可在动手接线前用软件搭建预演电路；代码托管于 GitHub。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/Prestical/BreadPilot'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Detect suspicious use of valid credentials from proxy logs</title>
-      <link>https://github.com/ultran1te/oddleaf</link>
-      <guid isPermaLink="false">3a638bcafc089876</guid>
-      <pubDate>Mon, 21 Dec 2026 19:10:09 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：针对“合法凭据被滥用”这一传统登录失败告警难以覆盖的盲区，值得关注的安全检测思路。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：开源工具 oddleaf，通过分析代理日志检测有效凭据被可疑使用的异常行为。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合已有代理日志的企业安全监控场景，供 SOC 与安全运维人员排查账户失陷风险。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/ultran1te/oddleaf'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
   </channel>
 </rss>

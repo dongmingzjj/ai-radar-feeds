@@ -5,8 +5,17 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml</link>
     <description>Trendshift 实时趋势/Signal + GitHub Trending + 近 30 天新热 AI 仓库 + HelloGitHub</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 25 Dec 2026 12:32:50 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 15:32:33 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Trendshift Daily] future-agi/future-agi</title>
+      <link>https://github.com/future-agi/future-agi</link>
+      <guid isPermaLink="false">cc48387f647ec5cb</guid>
+      <pubDate>Fri, 25 Dec 2026 15:30:48 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该仓库登上 Trendshift Daily 趋势榜，反映近期社区关注度上升。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文仅含页面样式代码片段，未提供项目功能、技术方案等实质信息。</p>
+<p style='margin:4px 0'><strong>用途</strong>：趋势追踪者可作线索参考；具体用途需访问 GitHub 链接核实。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/future-agi/future-agi'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
     <item>
       <title>[GH Trending Weekly] NVIDIA/garak (Python · 2,487 stars this week)</title>
       <link>https://github.com/NVIDIA/garak</link>
@@ -537,15 +546,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该仓库登上 Trendshift Daily 热榜，表明近期在 GitHub 获得一定关注。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：原文仅残留 HTML 片段、无有效正文，仅能确认 huami1314/GestaltX 被收录，无法确认具体功能。</p>
 <p style='margin:4px 0'><strong>用途</strong>：详情需访问 GitHub 链接核实；适合关注开源趋势者自行验证后再评估价值。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/huami1314/GestaltX'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] uumit-ai/dsh-uumit-remote</title>
-      <link>https://github.com/uumit-ai/dsh-uumit-remote</link>
-      <guid isPermaLink="false">62a5ce263dd12e8e</guid>
-      <pubDate>Wed, 23 Dec 2026 03:22:18 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：原文内容缺失（仅残留网页样式代码），无法判断该项目价值，建议直接查看仓库链接确认。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：仅能确认 GitHub 仓库 &quot;uumit-ai/dsh-uumit-remote&quot; 被收录，名称疑似 AI 相关远程工具，无其他信息。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合对该仓库感兴趣者自行访问链接核实；在内容补全前不宜引用或转发本条。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/uumit-ai/dsh-uumit-remote'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
     </item>
   </channel>
 </rss>
