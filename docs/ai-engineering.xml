@@ -5,8 +5,26 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml</link>
     <description>Simon Willison / Lil'Log / Anthropic Eng / DeepMind / Google Research / BAIR / TLDR AI / Ollama / HN / r/LocalLLaMA</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 24 Dec 2026 21:28:08 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 00:30:00 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[HN Show] Show HN: Subway-CLI A command line tool for the New York City Subway system</title>
+      <link>https://github.com/ghaliomar/subway-cli</link>
+      <guid isPermaLink="false">c08d031364e18bbd</guid>
+      <pubDate>Thu, 24 Dec 2026 23:08:09 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将纽约地铁查询搬进终端，为通勤者和终端重度用户提供轻量开源工具。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：发布开源项目 subway-cli，一款面向纽约地铁系统的命令行工具。</p>
+<p style='margin:4px 0'><strong>用途</strong>：纽约通勤者、终端爱好者及地铁数据开发者可通过 GitHub 获取使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/ghaliomar/subway-cli'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Simon Willison] Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)</title>
+      <link>https://simonwillison.net/2026/Dec/24/dbshare-town/</link>
+      <guid isPermaLink="false">2a10f73cbc21a9b7</guid>
+      <pubDate>Thu, 24 Dec 2026 22:58:15 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：展示 AT Protocol 的去中心化托管价值——运营者无需自存任何共享文件即可运营服务。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：Alex Garcia 基于 Bluesky 的 AT Protocol 构建 dbshare.town，用于发布共享 SQLite 数据库，并集成 Datasette Lite。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合需公开分发 SQLite 数据库的用户；可通过其发布的视频了解运作方式与集成用法。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/24/dbshare-town/'>查看原文 ↗</a></p><p style='margin:0'>Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24) dbshare.town is Alex Garcia&#x27;s project that supports publishing SQLite databases using the AT Protocol that backs Bluesky. In today&#x27;s Datasette Advent video Alex shows how it works, its integration with Datasette Lite, and how using AT Protocol means Alex doesn&#x27;t have to host any of the shared files himself despite operating the dbshare.town service. Tags: sqlite , youtube , datasette , datasette-lite , alex-garcia , bluesky</p></div>]]></description>
+    </item>
     <item>
       <title>[HN Show] Show HN: I made a vintage camera simulator because holding them was the point</title>
       <link>https://news.ycombinator.com/item?id=51038470</link>
@@ -528,24 +546,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：借欧盟 MiFID II 强制交易所免费公开行情的规定，让欧洲股票价格数据可零成本获取。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：发布一个覆盖欧盟及英国交易所的免费股票价格 API，数据源自监管要求公开的行情。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合个人开发者、量化爱好者及低成本项目调用欧洲股价数据，替代付费行情订阅。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://sparcero.com/apis/eu-uk-exchanges/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Hermes Studio (3D DES, crowd, and experimental fire/smoke simulator)</title>
-      <link>https://github.com/SouKot/HERMES-Studio</link>
-      <guid isPermaLink="false">7523c03c08f0f76d</guid>
-      <pubDate>Mon, 21 Dec 2026 06:36:15 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：开源的 3D 离散事件仿真工具，将人群与火灾/烟雾模拟集成于一体，较为少见。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：构建了支持 3D 可视化的 DES 环境，包含人群模拟及实验性的火焰烟雾效果。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合疏散演练、场地规划及仿真教学演示；开发者和安全研究人员可在 GitHub 试用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/SouKot/HERMES-Studio'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Nanosimulations.com - Public case to accelerate molecular manufacturing</title>
-      <link>https://nanosimulations.com/</link>
-      <guid isPermaLink="false">cf4a7fe5f806ff24</guid>
-      <pubDate>Mon, 21 Dec 2026 05:50:34 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将分子制造相关案例公开化，为这一前沿领域提供可借鉴的参考，推动其加速发展。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：上线 Nanosimulations.com，发布面向分子制造的公开案例，旨在加速该领域进展。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合关注分子制造、纳米技术的开发者与研究者查看、借鉴或参与讨论。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://nanosimulations.com/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
   </channel>
 </rss>

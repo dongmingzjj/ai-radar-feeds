@@ -5,8 +5,80 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml</link>
     <description>精选 AI 一手信源与趋势仓库订阅源（Trendshift / GitHub Trending / HF Daily Papers / 模型与工程博客），每条保留原文并附 GLM-5.3-Flash 结构化中文导读。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 24 Dec 2026 21:28:08 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 00:30:00 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Trendshift Daily] google/skills</title>
+      <link>https://github.com/google/skills</link>
+      <guid isPermaLink="false">11ac56df19476a0c</guid>
+      <pubDate>Fri, 25 Dec 2026 00:27:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Google 官方仓库 google/skills 登上 Trendshift 每日趋势榜，反映其近期社区关注度较高。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文抓取内容残缺（仅剩 HTML 片段），仓库具体功能与改动无法核实，不作臆测。</p>
+<p style='margin:4px 0'><strong>用途</strong>：建议直接访问 github.com/google/skills 查看详情；适合关注 Google 开源动向的开发者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/google/skills'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] bex-co/bex</title>
+      <link>https://github.com/bex-co/bex</link>
+      <guid isPermaLink="false">ce3448ae94c50b66</guid>
+      <pubDate>Fri, 25 Dec 2026 00:27:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：bex-co/bex 登上 Trendshift Daily 趋势榜，表明该 GitHub 仓库近期关注度上升，值得留意。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文仅抓取到页面样式片段，仓库的具体功能与技术方案信息缺失，无法核实。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合追踪热门开源项目的人；详情需访问仓库 README 或链接确认后再判断。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/bex-co/bex'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] sindresorhus/awesome</title>
+      <link>https://github.com/sindresorhus/awesome</link>
+      <guid isPermaLink="false">2a2374198b15d9a4</guid>
+      <pubDate>Fri, 25 Dec 2026 00:27:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：GitHub 上最具影响力的“清单的清单”，是发现各领域优质开源资源的权威入口。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：由 sindresorhus 维护，系统收录各类 Awesome 主题清单，涵盖编程语言、工具与学习资源。</p>
+<p style='margin:4px 0'><strong>用途</strong>：开发者可按主题浏览检索，快速定位某领域的精选项目与入门资料，适合持续收藏参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/sindresorhus/awesome'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] affaan-m/ECC</title>
+      <link>https://github.com/affaan-m/ECC</link>
+      <guid isPermaLink="false">c8d9939eab04dcdb</guid>
+      <pubDate>Fri, 25 Dec 2026 00:27:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该 ECC 仓库登上 Trendshift 趋势榜，是近期获得关注的开源项目。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：affaan-m 发布的 ECC（椭圆曲线密码）相关代码仓库，原文未提供更多细节。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合密码学方向开发者查看源码、参考实现或跟进项目进展。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/affaan-m/ECC'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] pingdotgg/t3code</title>
+      <link>https://github.com/pingdotgg/t3code</link>
+      <guid isPermaLink="false">6249e7f54deb2519</guid>
+      <pubDate>Fri, 25 Dec 2026 00:27:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：T3 团队（pingdotgg，Theo 创办）发布开源新项目 t3code，登上 GitHub 趋势榜，值得关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文仅含仓库链接与页面残片，未披露具体功能与技术细节，需查阅仓库源码。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合关注 T3 生态与开源新项目的开发者；可访问仓库获取 README 及最新进展。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/pingdotgg/t3code'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] h4ckf0r0day/obscura</title>
+      <link>https://github.com/h4ckf0r0day/obscura</link>
+      <guid isPermaLink="false">74645cd169f27884</guid>
+      <pubDate>Fri, 25 Dec 2026 00:27:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Trendshift 日榜收录的开源项目 obscura，作者组织名 h4ckf0r0day 暗示安全/0day 研究方向。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：本次抓取的正文解析失败，仅残留 CSS 类名片段，无法确认具体功能与技术方案。</p>
+<p style='margin:4px 0'><strong>用途</strong>：详情需访问 GitHub 仓库核实；对安全方向开源项目感兴趣者可自行查看。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/h4ckf0r0day/obscura'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Subway-CLI A command line tool for the New York City Subway system</title>
+      <link>https://github.com/ghaliomar/subway-cli</link>
+      <guid isPermaLink="false">c08d031364e18bbd</guid>
+      <pubDate>Thu, 24 Dec 2026 23:08:09 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将纽约地铁查询搬进终端，为通勤者和终端重度用户提供轻量开源工具。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：发布开源项目 subway-cli，一款面向纽约地铁系统的命令行工具。</p>
+<p style='margin:4px 0'><strong>用途</strong>：纽约通勤者、终端爱好者及地铁数据开发者可通过 GitHub 获取使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/ghaliomar/subway-cli'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Simon Willison] Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)</title>
+      <link>https://simonwillison.net/2026/Dec/24/dbshare-town/</link>
+      <guid isPermaLink="false">2a10f73cbc21a9b7</guid>
+      <pubDate>Thu, 24 Dec 2026 22:58:15 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：展示 AT Protocol 的去中心化托管价值——运营者无需自存任何共享文件即可运营服务。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：Alex Garcia 基于 Bluesky 的 AT Protocol 构建 dbshare.town，用于发布共享 SQLite 数据库，并集成 Datasette Lite。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合需公开分发 SQLite 数据库的用户；可通过其发布的视频了解运作方式与集成用法。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/24/dbshare-town/'>查看原文 ↗</a></p><p style='margin:0'>Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24) dbshare.town is Alex Garcia&#x27;s project that supports publishing SQLite databases using the AT Protocol that backs Bluesky. In today&#x27;s Datasette Advent video Alex shows how it works, its integration with Datasette Lite, and how using AT Protocol means Alex doesn&#x27;t have to host any of the shared files himself despite operating the dbshare.town service. Tags: sqlite , youtube , datasette , datasette-lite , alex-garcia , bluesky</p></div>]]></description>
+    </item>
     <item>
       <title>[Trendshift Daily] future-agi/omega</title>
       <link>https://github.com/future-agi/omega</link>
@@ -761,6 +833,16 @@ Post-training shapes LLM behavior, e.g., by aligning models with user preference
 A language model can be viewed as a latent-variable model that infers a latent state from the context and decodes the next token from it. Looped language models use looping as an inductive bias for this inference. They apply one block of layers to the latent state repeatedly, so that the state converges before the next token is decoded, in the hope of better reasoning. No matter how many rounds the loop runs, the state it converges to is a point estimate of the latent state. People, in contrast, are thought to hold a distribution over explanations of what they observe rather than a single explanation, and to judge from a few samples of it. Inspired by this, we estimate the distribution of the latent state. Sampling the latent state directly is costly, since each sample needs a run of the l</p></div>]]></description>
     </item>
     <item>
+      <title>[HF Daily Papers] Asynchronous RL Done Right: Balance the Nodes Before Bounding Staleness (↑1)</title>
+      <link>https://huggingface.co/papers/2612.39594</link>
+      <guid isPermaLink="false">ca5376b21dd88b29</guid>
+      <pubDate>Tue, 22 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：揭示异步RL应先平衡训练/推理节点配比再谈陈旧度上限；供给充足时放宽上限无吞吐收益，反增陈旧度。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：以稳态排队关系形式化节点比如何决定train/rollout受限状态、步时与陈旧度，经59次RL运行验证。</p>
+<p style='margin:4px 0'><strong>用途</strong>：面向LLM后训练异步RL系统设计者，指导GPU节点分配与陈旧度参数权衡，尤其RL基础设施团队。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.39594'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.39594 · upvotes=1
+Disaggregated asynchronous RL (Async RL) assigns training and rollout to dedicated GPU nodes to reduce GPU idle time in LLM post-training. How stale data affects stability remains unclear. Prior work focuses on upper bounds such as maximum weight staleness (W_{max}), but staleness depends on how the train:rollout node ratio balances trainer consumption and rollout generation. We formalize how the node ratio shifts execution between train-bound and rollout-bound regimes and determines step time and staleness via a steady-state queueing relation, validating this analysis across 59 reasoning RL runs (Qwen3-4B, Qwen3-30B-A3B) and multi-turn agentic RL. Once rollout regeneration no longer limits batch supply, relaxing W_{max} yields no throughput gain in either regime and increases staleness in</p></div>]]></description>
+    </item>
+    <item>
       <title>[HN Show] Show HN: Lone Lisp, a Freestanding Lisp for Linux</title>
       <link>https://github.com/lone-lang/lone</link>
       <guid isPermaLink="false">a6f00c3648c05cd4</guid>
@@ -831,87 +913,6 @@ A language model can be viewed as a latent-variable model that infers a latent s
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将随机性引入地理探索，用趣味互动方式激发人们对地球上陌生地点的好奇心。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：开发者发布了网页应用 Random Earth：旋转地球仪即可随机定位并缩放到某处。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合猎奇探索、寻找旅行灵感、地理课堂演示，或作为休闲放松的小工具。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://random.earth/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: A benchmark for Libc string/memory functions</title>
-      <link>https://github.com/ClickHouse/libcBench</link>
-      <guid isPermaLink="false">0de96ac1207ae6ad</guid>
-      <pubDate>Tue, 22 Dec 2026 14:25:01 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：libc 字符串/内存函数是性能敏感软件的基础，缺乏公开基准难以客观比较各实现优劣。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：ClickHouse 开源了 libcBench，针对 libc 字符串/内存函数的基准测试项目。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合数据库、高性能计算开发者及 libc 维护者评估和优化底层函数性能。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/ClickHouse/libcBench'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Endless focus music mixed with voices from Apollo 11 Mission Control</title>
-      <link>https://apollo.rokas.dev/</link>
-      <guid isPermaLink="false">bb51f37db9f3e3f1</guid>
-      <pubDate>Tue, 22 Dec 2026 14:07:34 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将航天历史氛围融入专注音乐，是兼具怀旧与生产力的创意音频产品。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：开发了可无限播放的专注音乐，混入阿波罗11号任务控制中心的语音。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合需要背景音助专注的工作者与航天迷，访问网站即可在线收听。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://apollo.rokas.dev/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Google DeepMind] Bringing real-time security oversight to AI agents</title>
-      <link>https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/</link>
-      <guid isPermaLink="false">6a64955016ea3c1c</guid>
-      <pubDate>Tue, 22 Dec 2026 14:02:46 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：随着AI智能体自主性增强，实时安全监督成为部署风险管控的关键方向，DeepMind率先给出内置方案。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：发布内置安全监督智能体的早期评估，介绍其对AI智能体行为进行实时安全监督的思路与表现。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合需要安全部署智能体的开发者与安全团队参考，用于了解智能体实时监督的早期实践。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Google DeepMind）· <a href='https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/'>查看原文 ↗</a></p><p style='margin:0'>An early assessment of Google DeepMind’s built-in security oversight agent.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Weekly] danieldaeschle/rusty-teams (Rust · 2,750 stars this week)</title>
-      <link>https://github.com/danieldaeschle/rusty-teams</link>
-      <guid isPermaLink="false">c6581d06d8fa6a14</guid>
-      <pubDate>Tue, 22 Dec 2026 12:20:39 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：官方 Teams 客户端臃肿缓慢，Rust 原生替代切中痛点，周增 2,750 星显示需求旺盛。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：用 Rust 构建快速、原生的 Microsoft Teams 聊天客户端。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合日常依赖 Teams 聊天、追求轻量流畅体验的用户尝试。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Weekly）· <a href='https://github.com/danieldaeschle/rusty-teams'>查看原文 ↗</a></p><p style='margin:0'>Rust · 2,750 stars this week — A fast, native Microsoft Teams chat client.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Weekly] deepseek-ai/3FS (C++ · 830 stars this week)</title>
-      <link>https://github.com/deepseek-ai/3FS</link>
-      <guid isPermaLink="false">995298906ba69aa3</guid>
-      <pubDate>Tue, 22 Dec 2026 12:20:39 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：DeepSeek 开源的高性能分布式文件系统，针对 AI 训练与推理工作负载的核心挑战，值得关注。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：以 C++ 构建分布式文件系统，专为解决 AI 训练和推理场景下的数据存取难题而设计。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用于 AI 训练/推理的大规模数据存储需求；从事大模型基础设施建设的团队最值得重点关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Weekly）· <a href='https://github.com/deepseek-ai/3FS'>查看原文 ↗</a></p><p style='margin:0'>C++ · 830 stars this week — A high-performance distributed file system designed to address the challenges of AI training and inference workloads.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Daily] google/skills (Python · 109 stars today)</title>
-      <link>https://github.com/google/skills</link>
-      <guid isPermaLink="false">10ce9851da5c0f99</guid>
-      <pubDate>Tue, 22 Dec 2026 12:20:39 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：谷歌官方为 AI Agent 发布技能库，标志其加入 Agent 技能生态建设，值得关注。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：开源一套 Python 编写的 Agent Skills，供智能体调用谷歌产品与技术相关能力。</p>
-<p style='margin:4px 0'><strong>用途</strong>：构建 AI Agent 的开发者可借此为智能体接入谷歌生态；适合跟踪 Agent 工具链的人。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/google/skills'>查看原文 ↗</a></p><p style='margin:0'>Python · 109 stars today — Agent Skills for Google products and technologies</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Daily] kalil0321/reverse-api-engineer (Python · 341 stars today)</title>
-      <link>https://github.com/kalil0321/reverse-api-engineer</link>
-      <guid isPermaLink="false">7907d231e97bdad0</guid>
-      <pubDate>Tue, 22 Dec 2026 12:20:39 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：把任意网站逆向为类型化 API 客户端，大幅降低抓包与接口分析的门槛。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：开源 Python 工具，自动逆向网站并生成带类型定义的 API 客户端，今日获 341 stars。</p>
-<p style='margin:4px 0'><strong>用途</strong>：兼容 Claude Code、Codex、Cursor、OpenCode，适合爬虫与第三方接口集成开发者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/kalil0321/reverse-api-engineer'>查看原文 ↗</a></p><p style='margin:0'>Python · 341 stars today — Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Daily] deepseek-ai/3FS (C++ · 568 stars today)</title>
-      <link>https://github.com/deepseek-ai/3FS</link>
-      <guid isPermaLink="false">0dc9e6dfa1babda3</guid>
-      <pubDate>Tue, 22 Dec 2026 12:20:39 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：DeepSeek 开源 3FS 高性能分布式文件系统，直击 AI 训练与推理的存储瓶颈，单日获 568 星。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：基于 C++ 构建分布式文件系统，专门针对 AI 训练与推理工作负载的存储挑战设计。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合搭建 AI 基础设施的数据存储层，分布式存储工程师与 AI 平台团队值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/deepseek-ai/3FS'>查看原文 ↗</a></p><p style='margin:0'>C++ · 568 stars today — A high-performance distributed file system designed to address the challenges of AI training and inference workloads.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Daily] NVIDIA/NOCA (Python · 3,282 stars today)</title>
-      <link>https://github.com/NVIDIA/NOCA</link>
-      <guid isPermaLink="false">e80ed6d8204263ec</guid>
-      <pubDate>Tue, 22 Dec 2026 12:20:39 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：NVIDIA开源计算机操作代理NOCA，单日获3282星，切中隔离环境自动化操作需求。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提供计算机使用代理与CLI工具，可在隔离目标机上执行桌面、浏览器和终端工作流。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合需自动化桌面/浏览器/终端任务的开发者及agent研究者，关注安全隔离运行场景。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/NVIDIA/NOCA'>查看原文 ↗</a></p><p style='margin:0'>Python · 3,282 stars today — NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.</p></div>]]></description>
     </item>
   </channel>
 </rss>

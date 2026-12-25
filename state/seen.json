@@ -1,4 +1,70 @@
 {
+  "11ac56df19476a0c": {
+    "guid": "11ac56df19476a0c",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "google/skills",
+    "link": "https://github.com/google/skills",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798158478.670544,
+    "ai_summary": "- **意义**：Google 官方仓库 google/skills 登上 Trendshift 每日趋势榜，反映其近期社区关注度较高。\n- **做了什么**：原文抓取内容残缺（仅剩 HTML 片段），仓库具体功能与改动无法核实，不作臆测。\n- **用途**：建议直接访问 github.com/google/skills 查看详情；适合关注 Google 开源动向的开发者。"
+  },
+  "ce3448ae94c50b66": {
+    "guid": "ce3448ae94c50b66",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "bex-co/bex",
+    "link": "https://github.com/bex-co/bex",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798158478.670408,
+    "ai_summary": "- **意义**：bex-co/bex 登上 Trendshift Daily 趋势榜，表明该 GitHub 仓库近期关注度上升，值得留意。\n- **做了什么**：原文仅抓取到页面样式片段，仓库的具体功能与技术方案信息缺失，无法核实。\n- **用途**：适合追踪热门开源项目的人；详情需访问仓库 README 或链接确认后再判断。"
+  },
+  "2a2374198b15d9a4": {
+    "guid": "2a2374198b15d9a4",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "sindresorhus/awesome",
+    "link": "https://github.com/sindresorhus/awesome",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798158478.670293,
+    "ai_summary": "- **意义**：GitHub 上最具影响力的“清单的清单”，是发现各领域优质开源资源的权威入口。\n- **做了什么**：由 sindresorhus 维护，系统收录各类 Awesome 主题清单，涵盖编程语言、工具与学习资源。\n- **用途**：开发者可按主题浏览检索，快速定位某领域的精选项目与入门资料，适合持续收藏参考。"
+  },
+  "c8d9939eab04dcdb": {
+    "guid": "c8d9939eab04dcdb",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "affaan-m/ECC",
+    "link": "https://github.com/affaan-m/ECC",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798158478.670161,
+    "ai_summary": "- **意义**：该 ECC 仓库登上 Trendshift 趋势榜，是近期获得关注的开源项目。\n- **做了什么**：affaan-m 发布的 ECC（椭圆曲线密码）相关代码仓库，原文未提供更多细节。\n- **用途**：适合密码学方向开发者查看源码、参考实现或跟进项目进展。"
+  },
+  "6249e7f54deb2519": {
+    "guid": "6249e7f54deb2519",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "pingdotgg/t3code",
+    "link": "https://github.com/pingdotgg/t3code",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798158478.670034,
+    "ai_summary": "- **意义**：T3 团队（pingdotgg，Theo 创办）发布开源新项目 t3code，登上 GitHub 趋势榜，值得关注。\n- **做了什么**：原文仅含仓库链接与页面残片，未披露具体功能与技术细节，需查阅仓库源码。\n- **用途**：适合关注 T3 生态与开源新项目的开发者；可访问仓库获取 README 及最新进展。"
+  },
+  "74645cd169f27884": {
+    "guid": "74645cd169f27884",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "h4ckf0r0day/obscura",
+    "link": "https://github.com/h4ckf0r0day/obscura",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798158478.669915,
+    "ai_summary": "- **意义**：Trendshift 日榜收录的开源项目 obscura，作者组织名 h4ckf0r0day 暗示安全/0day 研究方向。\n- **做了什么**：本次抓取的正文解析失败，仅残留 CSS 类名片段，无法确认具体功能与技术方案。\n- **用途**：详情需访问 GitHub 仓库核实；对安全方向开源项目感兴趣者可自行查看。"
+  },
   "446ef23c35b5347c": {
     "guid": "446ef23c35b5347c",
     "source_id": "trendshift-home",
@@ -1220,6 +1286,17 @@
     "published": 1796919928.0,
     "ai_summary": "- **意义**：大幅降低本地运行无审查模型的门槛，一条命令即完成检测、选型与配置，主打免费、离线、隐私。\n- **做了什么**：一条命令检测设备性能，自动挑选排名最优模型，在 Ollama 中安装并调参，支持电脑与手机。\n- **用途**：适合想在本地或离线环境私有部署大模型的个人用户及对隐私敏感的使用场景。"
   },
+  "977471bd0065e5a0": {
+    "guid": "977471bd0065e5a0",
+    "source_id": "gh-new-hot-ai",
+    "source_name": "GH New AI Repos (30d)",
+    "channel": "trending-repos",
+    "title": "sai2fast/zword (★6386)",
+    "link": "https://github.com/sai2fast/zword",
+    "original_text": "★6386 · Rust · created 2026-12-07 — The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+    "published": 1796626683.0,
+    "ai_summary": "- **意义**：专为 AI 代理设计的逆向工程引擎，结论可溯源至原始字节，契合可信 AI 分析需求。\n- **做了什么**：以 Rust 实现，可在数秒内反编译整个二进制，每条答案均由原始字节佐证。\n- **用途**：适合让 AI 代理执行自动化二进制逆向分析；逆向工程与二进制分析从业者值得关注。"
+  },
   "bbe71ec01e598ed9": {
     "guid": "bbe71ec01e598ed9",
     "source_id": "gh-new-hot-ai",
@@ -1428,6 +1505,17 @@
     "original_text": "arXiv:2612.39608 · upvotes=5\nA language model can be viewed as a latent-variable model that infers a latent state from the context and decodes the next token from it. Looped language models use looping as an inductive bias for this inference. They apply one block of layers to the latent state repeatedly, so that the state converges before the next token is decoded, in the hope of better reasoning. No matter how many rounds the loop runs, the state it converges to is a point estimate of the latent state. People, in contrast, are thought to hold a distribution over explanations of what they observe rather than a single explanation, and to judge from a few samples of it. Inspired by this, we estimate the distribution of the latent state. Sampling the latent state directly is costly, since each sample needs a run of the l",
     "published": 1797966000.0,
     "ai_summary": "- **意义**：将循环语言模型从潜状态的点估计升级为分布估计，更贴近人类对观测持多解释的推理方式。\n- **做了什么**：提出多相循环语言模型，估计潜状态的分布而非单一收敛点，避免逐样本完整循环的高成本。\n- **用途**：适合研究推理增强与循环架构的语言模型研究者，关注潜变量建模方法。"
+  },
+  "ca5376b21dd88b29": {
+    "guid": "ca5376b21dd88b29",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Asynchronous RL Done Right: Balance the Nodes Before Bounding Staleness (↑1)",
+    "link": "https://huggingface.co/papers/2612.39594",
+    "original_text": "arXiv:2612.39594 · upvotes=1\nDisaggregated asynchronous RL (Async RL) assigns training and rollout to dedicated GPU nodes to reduce GPU idle time in LLM post-training. How stale data affects stability remains unclear. Prior work focuses on upper bounds such as maximum weight staleness (W_{max}), but staleness depends on how the train:rollout node ratio balances trainer consumption and rollout generation. We formalize how the node ratio shifts execution between train-bound and rollout-bound regimes and determines step time and staleness via a steady-state queueing relation, validating this analysis across 59 reasoning RL runs (Qwen3-4B, Qwen3-30B-A3B) and multi-turn agentic RL. Once rollout regeneration no longer limits batch supply, relaxing W_{max} yields no throughput gain in either regime and increases staleness in",
+    "published": 1797966000.0,
+    "ai_summary": "- **意义**：揭示异步RL应先平衡训练/推理节点配比再谈陈旧度上限；供给充足时放宽上限无吞吐收益，反增陈旧度。\n- **做了什么**：以稳态排队关系形式化节点比如何决定train/rollout受限状态、步时与陈旧度，经59次RL运行验证。\n- **用途**：面向LLM后训练异步RL系统设计者，指导GPU节点分配与陈旧度参数权衡，尤其RL基础设施团队。"
   },
   "2d807b063b54739e": {
     "guid": "2d807b063b54739e",
@@ -3397,6 +3485,28 @@
     "original_text": "PAPER DISCORD Introduction Reinforcement Learning (RL) has emerged as a pivotal paradigm for scaling language models and enhancing their deep reasoning and problem-solving capabilities. To scale RL, the foremost prerequisite is maintaining stable and robust training dynamics. However, we observe that existing RL algorithms (such as GRPO) exhibit severe instability issues during long training and lead to irreversible model collapse, hindering further performance improvements with increased compute. To enable successful RL scaling, we propose the Group Sequence Policy Optimization (GSPO) algorithm.",
     "published": 1753599600.0,
     "ai_summary": "- **意义**：强化学习是提升大模型推理能力与规模化的关键路径，但 GRPO 等现有算法长训练易崩溃，稳定性成为 RL 扩展的核心瓶颈。\n- **做了什么**：Qwen 团队提出组序列策略优化算法 GSPO，解决 GRPO 等算法在长训练中的不稳定及不可逆模型坍塌问题。\n- **用途**：适用于对 LLM 进行大规模 RL 训练的场景，可支撑算力增加下的持续性能提升，值得 RL 训练实践者关注。"
+  },
+  "c08d031364e18bbd": {
+    "guid": "c08d031364e18bbd",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Subway-CLI A command line tool for the New York City Subway system",
+    "link": "https://github.com/ghaliomar/subway-cli",
+    "original_text": "Comments",
+    "published": 1798153689.0,
+    "ai_summary": "- **意义**：将纽约地铁查询搬进终端，为通勤者和终端重度用户提供轻量开源工具。\n- **做了什么**：发布开源项目 subway-cli，一款面向纽约地铁系统的命令行工具。\n- **用途**：纽约通勤者、终端爱好者及地铁数据开发者可通过 GitHub 获取使用。"
+  },
+  "2a10f73cbc21a9b7": {
+    "guid": "2a10f73cbc21a9b7",
+    "source_id": "simon-willison",
+    "source_name": "Simon Willison",
+    "channel": "ai-engineering",
+    "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+    "link": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+    "original_text": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24) dbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that backs Bluesky. In today's Datasette Advent video Alex shows how it works, its integration with Datasette Lite, and how using AT Protocol means Alex doesn't have to host any of the shared files himself despite operating the dbshare.town service. Tags: sqlite , youtube , datasette , datasette-lite , alex-garcia , bluesky",
+    "published": 1798153095.0,
+    "ai_summary": "- **意义**：展示 AT Protocol 的去中心化托管价值——运营者无需自存任何共享文件即可运营服务。\n- **做了什么**：Alex Garcia 基于 Bluesky 的 AT Protocol 构建 dbshare.town，用于发布共享 SQLite 数据库，并集成 Datasette Lite。\n- **用途**：适合需公开分发 SQLite 数据库的用户；可通过其发布的视频了解运作方式与集成用法。"
   },
   "69bd5fc614da8f55": {
     "guid": "69bd5fc614da8f55",

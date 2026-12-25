@@ -5,8 +5,62 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml</link>
     <description>Trendshift 实时趋势/Signal + GitHub Trending + 近 30 天新热 AI 仓库 + HelloGitHub</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 24 Dec 2026 21:28:08 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 00:30:00 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Trendshift Daily] google/skills</title>
+      <link>https://github.com/google/skills</link>
+      <guid isPermaLink="false">11ac56df19476a0c</guid>
+      <pubDate>Fri, 25 Dec 2026 00:27:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Google 官方仓库 google/skills 登上 Trendshift 每日趋势榜，反映其近期社区关注度较高。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文抓取内容残缺（仅剩 HTML 片段），仓库具体功能与改动无法核实，不作臆测。</p>
+<p style='margin:4px 0'><strong>用途</strong>：建议直接访问 github.com/google/skills 查看详情；适合关注 Google 开源动向的开发者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/google/skills'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] bex-co/bex</title>
+      <link>https://github.com/bex-co/bex</link>
+      <guid isPermaLink="false">ce3448ae94c50b66</guid>
+      <pubDate>Fri, 25 Dec 2026 00:27:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：bex-co/bex 登上 Trendshift Daily 趋势榜，表明该 GitHub 仓库近期关注度上升，值得留意。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文仅抓取到页面样式片段，仓库的具体功能与技术方案信息缺失，无法核实。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合追踪热门开源项目的人；详情需访问仓库 README 或链接确认后再判断。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/bex-co/bex'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] sindresorhus/awesome</title>
+      <link>https://github.com/sindresorhus/awesome</link>
+      <guid isPermaLink="false">2a2374198b15d9a4</guid>
+      <pubDate>Fri, 25 Dec 2026 00:27:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：GitHub 上最具影响力的“清单的清单”，是发现各领域优质开源资源的权威入口。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：由 sindresorhus 维护，系统收录各类 Awesome 主题清单，涵盖编程语言、工具与学习资源。</p>
+<p style='margin:4px 0'><strong>用途</strong>：开发者可按主题浏览检索，快速定位某领域的精选项目与入门资料，适合持续收藏参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/sindresorhus/awesome'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] affaan-m/ECC</title>
+      <link>https://github.com/affaan-m/ECC</link>
+      <guid isPermaLink="false">c8d9939eab04dcdb</guid>
+      <pubDate>Fri, 25 Dec 2026 00:27:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该 ECC 仓库登上 Trendshift 趋势榜，是近期获得关注的开源项目。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：affaan-m 发布的 ECC（椭圆曲线密码）相关代码仓库，原文未提供更多细节。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合密码学方向开发者查看源码、参考实现或跟进项目进展。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/affaan-m/ECC'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] pingdotgg/t3code</title>
+      <link>https://github.com/pingdotgg/t3code</link>
+      <guid isPermaLink="false">6249e7f54deb2519</guid>
+      <pubDate>Fri, 25 Dec 2026 00:27:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：T3 团队（pingdotgg，Theo 创办）发布开源新项目 t3code，登上 GitHub 趋势榜，值得关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文仅含仓库链接与页面残片，未披露具体功能与技术细节，需查阅仓库源码。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合关注 T3 生态与开源新项目的开发者；可访问仓库获取 README 及最新进展。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/pingdotgg/t3code'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] h4ckf0r0day/obscura</title>
+      <link>https://github.com/h4ckf0r0day/obscura</link>
+      <guid isPermaLink="false">74645cd169f27884</guid>
+      <pubDate>Fri, 25 Dec 2026 00:27:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Trendshift 日榜收录的开源项目 obscura，作者组织名 h4ckf0r0day 暗示安全/0day 研究方向。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：本次抓取的正文解析失败，仅残留 CSS 类名片段，无法确认具体功能与技术方案。</p>
+<p style='margin:4px 0'><strong>用途</strong>：详情需访问 GitHub 仓库核实；对安全方向开源项目感兴趣者可自行查看。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/h4ckf0r0day/obscura'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
     <item>
       <title>[Trendshift Daily] future-agi/omega</title>
       <link>https://github.com/future-agi/omega</link>
@@ -492,60 +546,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：GitHub 上每日股票分析开源项目登上 Trendshift，反映开发者与投资者对股票研究工具的持续需求。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：项目围绕每日股票分析展开；原文未给出具体技术方案与功能细节，需查看仓库了解。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合关注每日行情研究的投资者与开发者，可访问 GitHub 仓库查看代码与使用方式。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/ZhuLinsen/daily_stock_analysis'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] Moh4696/300-free-resource-websites</title>
-      <link>https://github.com/Moh4696/300-free-resource-websites</link>
-      <guid isPermaLink="false">88883dc999d13718</guid>
-      <pubDate>Tue, 22 Dec 2026 09:19:59 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：一份汇总 300 个免费资源网站的清单仓库，为寻找免费工具与素材提供一站式入口。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：在 GitHub 上整理并收录 300 个免费资源网站的链接列表，便于集中浏览查阅。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合开发者、设计师等需要免费资源的用户，直接浏览清单跳转使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/Moh4696/300-free-resource-websites'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] 21ar/open-ui</title>
-      <link>https://github.com/21ar/open-ui</link>
-      <guid isPermaLink="false">bfbbbe313a4af10f</guid>
-      <pubDate>Tue, 22 Dec 2026 09:19:59 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：21ar 的 open-ui 项目登上 Trendshift Daily 趋势源，值得关注其热度来源。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：抓取正文缺失，仅剩样式片段；从仓库名推断为开源 UI 相关项目，具体方案待确认。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合对开源 UI 感兴趣的开发者直接访问仓库链接查看 README 获取详情。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/21ar/open-ui'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] iffiX/neutrino</title>
-      <link>https://github.com/iffiX/neutrino</link>
-      <guid isPermaLink="false">c87d1c91c69cc37b</guid>
-      <pubDate>Tue, 22 Dec 2026 03:18:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：项目登上 Trendshift Daily 趋势榜，显示近期在 GitHub 获得关注，但原文仅含样式片段，无实质介绍。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：来源正文缺失有效内容，无法核实其具体功能与技术方案，不作推断。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合趋势追踪者直接点开 GitHub 链接查看 README 与代码，获取项目详情。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/iffiX/neutrino'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] whstudio123/ChipCell</title>
-      <link>https://github.com/whstudio123/ChipCell</link>
-      <guid isPermaLink="false">fb1d60979c4961fe</guid>
-      <pubDate>Tue, 22 Dec 2026 03:18:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：原文仅返回空 HTML 片段，无实质内容，项目价值暂无法评估。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：来源未提供 ChipCell 的功能、技术方案或任何有效描述。</p>
-<p style='margin:4px 0'><strong>用途</strong>：需访问 GitHub 链接（whstudio123/ChipCell）自行核实后再判断。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/whstudio123/ChipCell'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] Dpro-at/Girru</title>
-      <link>https://github.com/Dpro-at/Girru</link>
-      <guid isPermaLink="false">b6d6afb7f7a0cecd</guid>
-      <pubDate>Tue, 22 Dec 2026 03:18:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：源内容仅为页面 HTML 片段，无有效信息，项目价值尚无法确认，需自行验证。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：抓取文本未包含任何项目功能、技术方案或改动描述，仅剩样式代码残留。</p>
-<p style='margin:4px 0'><strong>用途</strong>：建议直接访问 GitHub 链接查看 README 与代码，适合愿意自行调研的开发者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/Dpro-at/Girru'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] ruvnet/RuView</title>
-      <link>https://github.com/ruvnet/RuView</link>
-      <guid isPermaLink="false">58fbd67558751797</guid>
-      <pubDate>Tue, 22 Dec 2026 03:18:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：ruvnet 的开源项目 RuView 登上 Trendshift Daily 趋势榜，值得开发者关注跟进。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：原文仅含页面样式代码，内容缺失，未能提取项目的具体功能与技术方案。</p>
-<p style='margin:4px 0'><strong>用途</strong>：建议直接访问 GitHub 仓库链接查看 README 了解详情，适合开源爱好者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/ruvnet/RuView'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
     </item>
   </channel>
 </rss>
