@@ -5,8 +5,17 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml</link>
     <description>Trendshift 实时趋势/Signal + GitHub Trending + 近 30 天新热 AI 仓库 + HelloGitHub</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 25 Dec 2026 15:32:33 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 18:32:13 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Trendshift Daily] fursonek/smooth</title>
+      <link>https://github.com/fursonek/smooth</link>
+      <guid isPermaLink="false">b6631bb066b1af2f</guid>
+      <pubDate>Fri, 25 Dec 2026 18:30:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该项目登上 Trendshift Daily 趋势榜，说明近期在 GitHub 获得关注度，但原文信息有限。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文仅提供仓库名 fursonek/smooth 与链接，正文为页面样式代码，无功能描述。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合追踪 GitHub 热门仓库的用户；具体功能需访问仓库链接核实，不宜凭榜单推断。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/fursonek/smooth'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
     <item>
       <title>[Trendshift Daily] future-agi/future-agi</title>
       <link>https://github.com/future-agi/future-agi</link>
@@ -537,15 +546,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：原文正文仅剩 HTML 片段、内容缺失，但仓库名显示为太初系列 4B 模型的 5.1 版本，属于版本发布类动态，值得关注。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：Taichu-AI 在 GitHub 开源了 ZDTaichu5.1-4B 仓库，按命名推断为 4B 规模新版本，具体架构与训练细节暂无法确认。</p>
 <p style='margin:4px 0'><strong>用途</strong>：跟踪太初模型进展或需要小参数量模型做本地部署/二次开发的用户，可前往仓库 README 核实权重与用法。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/Taichu-AI/ZDTaichu5.1-4B'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] huami1314/GestaltX</title>
-      <link>https://github.com/huami1314/GestaltX</link>
-      <guid isPermaLink="false">284e91543fbbd78c</guid>
-      <pubDate>Wed, 23 Dec 2026 03:22:18 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该仓库登上 Trendshift Daily 热榜，表明近期在 GitHub 获得一定关注。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：原文仅残留 HTML 片段、无有效正文，仅能确认 huami1314/GestaltX 被收录，无法确认具体功能。</p>
-<p style='margin:4px 0'><strong>用途</strong>：详情需访问 GitHub 链接核实；适合关注开源趋势者自行验证后再评估价值。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/huami1314/GestaltX'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
     </item>
   </channel>
 </rss>

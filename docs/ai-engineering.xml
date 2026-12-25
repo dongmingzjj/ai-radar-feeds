@@ -5,8 +5,44 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml</link>
     <description>Simon Willison / Lil'Log / Anthropic Eng / DeepMind / Google Research / BAIR / TLDR AI / Ollama / HN / r/LocalLLaMA</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 25 Dec 2026 15:32:33 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 18:32:13 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[HN Show] Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview</title>
+      <link>https://github.com/ErikHellman/kiri/</link>
+      <guid isPermaLink="false">d79ee04563f91859</guid>
+      <pubDate>Fri, 25 Dec 2026 17:15:56 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：macOS 原生编辑器将 SSH 远程编辑、GB 级大文件处理与 Markdown 实时预览集成于一体，填补常见编辑器的短板。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：开发者 ErikHellman 开源了 Kiri，支持直连 SSH 编辑远程文件、流畅打开超大文件并实时预览 Markdown。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合需远程改代码、处理大日志/数据文件或撰写文档的 macOS 开发者，可从 GitHub 获取使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/ErikHellman/kiri/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP</title>
+      <link>https://microsprite.com/</link>
+      <guid isPermaLink="false">00e687c59e142ae6</guid>
+      <pubDate>Fri, 25 Dec 2026 17:03:56 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将像素画创作与游戏引擎、AI 工具链打通，简化像素素材到成品的流程。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：推出像素画编辑器 Microsprite，支持导出至 Godot/Phaser，并集成 MCP。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合使用 Godot/Phaser 的独立游戏开发者及 AI 辅助美术工作流用户。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://microsprite.com/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Rejigged - New Designs from Technic sets you already own</title>
+      <link>https://rejigged.app/</link>
+      <guid isPermaLink="false">67b0dc90f2693a8a</guid>
+      <pubDate>Fri, 25 Dec 2026 16:49:28 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：盘活已购的乐高机械组套装，让现有零件持续产出新玩法，解决拼完即闲置的问题。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：上线 Rejigged 应用，基于用户已拥有的 Technic 套装零件提供可拼搭的新设计方案。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合手头有 Technic 套装、想不添置新零件继续拼搭的乐高爱好者，按已有套装查找即可。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://rejigged.app/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Simon Willison] Pelican brass band Christmas carols</title>
+      <link>https://simonwillison.net/2026/Dec/25/pelican-brass-band/</link>
+      <guid isPermaLink="false">d54d3f7fc0078848</guid>
+      <pubDate>Fri, 25 Dec 2026 15:45:33 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Willison 以节日趣味项目示范 Claude Opus 5.6 单次生成复杂动画场景的创意编码能力。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：让 Claude 制作动画：鹈鹕铜管乐队演奏圣诞颂歌，观众为舔棒棒糖的港海豹，礼盒中藏“天后”鹈鹕彩蛋。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合开发者与 AI 创意爱好者，用以感受当前模型在文生动画、细节指令遵循上的水准。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/25/pelican-brass-band/'>查看原文 ↗</a></p><p style='margin:0'>For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don&#x27;t miss the diva pelican hidden in the gift box at the back of the scene! Tags: claude</p></div>]]></description>
+    </item>
     <item>
       <title>[HN Show] Show HN: Canorelle</title>
       <link>https://canorelle.life</link>
@@ -510,42 +546,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：本期聚焦三大模型动向，分别指向新版本发布、涉密项目曝光与安全专用模型，值得关注。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：标题显示 Opus 5.6 已发布、OpenAI Voyager 为涉密项目、GPT-6.2 Cyber 面向网络安全场景。</p>
 <p style='margin:4px 0'><strong>用途</strong>：正文详情未提供，适合追踪前沿模型版本与 AI 安全方向的从业者点击原文链接核实。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：TLDR AI）· <a href='https://tldr.tech/ai/2026-12-22'>查看原文 ↗</a></p><p style='margin:0'>Opus 5.6 🚀, OpenAI Voyager 🔒, GPT-6.2 Cyber 🔐</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Simon Willison] Quoting Artificial Analysis</title>
-      <link>https://simonwillison.net/2026/Dec/21/artificial-analysis/</link>
-      <guid isPermaLink="false">45221af5577caafd</guid>
-      <pubDate>Mon, 21 Dec 2026 23:59:32 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Claude Opus 5.6 登顶 Artificial Analysis 智能指数榜首，任务成本不到前冠军 Fable 5.2 的一半。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：Anthropic 发布 Opus 5.6 与 Sonnet 5.6；Opus 5.6（max）得 65 分，较上代 Opus 5.5 提升 10 分。</p>
-<p style='margin:4px 0'><strong>用途</strong>：Opus 5.6 低档得分 59 已超上代满档 55，适合关注大模型选型与成本效益的开发者参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/21/artificial-analysis/'>查看原文 ↗</a></p><p style='margin:0'>Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable 5.2 and up 10 points from Opus 5.5. It is strong at every effort level: Opus 5.6 (low) scores higher than Opus 5.5 (max) (59 vs. 55). — Artificial Analysis Tags: anthropic , claude , artificial-analysis , llm-pricing , generative-ai , ai , llms</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Davinci3D – AI agents build parts in Blender, checked to 0.02 mm</title>
-      <link>https://github.com/lordamdal/davinci3d</link>
-      <guid isPermaLink="false">bbcffe9c0446516c</guid>
-      <pubDate>Mon, 21 Dec 2026 23:49:54 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：探索AI代理自动生成可制造3D零件的路径，用尺寸校验保证模型可信，值得关注。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：让AI代理在Blender中自动构建零件几何，输出结果经0.02mm精度校验。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合3D打印与快速原型开发者，可从GitHub仓库试用或参与改进。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/lordamdal/davinci3d'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Simon Willison] Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you</title>
-      <link>https://simonwillison.net/2026/Dec/21/claude-5-6/</link>
-      <guid isPermaLink="false">2113274f2c9ae68b</guid>
-      <pubDate>Mon, 21 Dec 2026 23:47:39 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：能力大升级与使用限制收紧同时落地，Anthropic 首次禁止模型用于 LLM 预训练研究，信号意义显著。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：发布 Sonnet 5.6 与 Opus 5.6，价格持平上代、能力大幅提升，假期提供 2 倍用量及免费重置；下代 Opus 起屏蔽预训练研究。</p>
-<p style='margin:4px 0'><strong>用途</strong>：订阅者可趁假期加倍额度实测新模型；需模型选型或关注 AI 使用政策的开发者、研究者应重点跟踪。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/21/claude-5-6/'>查看原文 ↗</a></p><p style='margin:0'>Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They&#x27;re accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use during the holiday period. The release is overshadowed by Anthropic&#x27;s recent announcement of new restrictions on how their models can be used, best expressed in this tweet by Anthropic co-founder Sam McCandlish: Starting with our next Opus model, we’ll block research on LLM pretraining. [...] In particular, models are getting increasingly capable at discovering compute multipliers: algorithms that allow developers to build even more powerful models with the same amount of compute. If compute multipliers became trivial to discover, the risks of powerful AI would spread fast. </p></div>]]></description>
-    </item>
-    <item>
-      <title>[BAIR Blog] Hardening Neural Networks for Space</title>
-      <link>https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/</link>
-      <guid isPermaLink="false">78ba93a804b64cf7</guid>
-      <pubDate>Mon, 21 Dec 2026 21:30:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：高能粒子可翻转内存位、静默损伤模型权重，该工作为太空等极端环境部署深度学习提供可靠性保障。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出 Projection Healing 运行时防御，在推理时检测并修复权重与激活值损伤，无需额外网络副本，商用硬件上存活率约提升 2 倍。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用于航天器、粒子探测器、反应堆等高辐射场景的 AI 部署，适合关注太空计算与模型可靠性的研究者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：BAIR Blog）· <a href='https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/'>查看原文 ↗</a></p><p style='margin:0'>With recent excitement on deploying new computing platforms to space, it is clear that future deep learning models will increasingly be run in extremely hostile environments—places where the hardware itself is hard to protect, like spacecraft, particle detectors, and reactors. A model’s weights, stored in memory, remain susceptible to degradation from a high-energy particle that can flip bits and silently change the model’s performance. We introduce Projection Healing , a runtime defense that detects this damage and repairs both the weights and activations at inference time, without keeping extra copies of the network. On commodity hardware, it gives roughly a 2× increase in survivability. This post is based on the paper A Radiation-Hardened, Fault-Aware Quantized Neural Network That Self-Heals . Where these failures show up. High-radiation settings such as particle accelerators at CERN </p></div>]]></description>
     </item>
   </channel>
 </rss>

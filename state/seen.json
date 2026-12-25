@@ -1,4 +1,15 @@
 {
+  "b6631bb066b1af2f": {
+    "guid": "b6631bb066b1af2f",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "fursonek/smooth",
+    "link": "https://github.com/fursonek/smooth",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798223458.684503,
+    "ai_summary": "- **意义**：该项目登上 Trendshift Daily 趋势榜，说明近期在 GitHub 获得关注度，但原文信息有限。\n- **做了什么**：原文仅提供仓库名 fursonek/smooth 与链接，正文为页面样式代码，无功能描述。\n- **用途**：适合追踪 GitHub 热门仓库的用户；具体功能需访问仓库链接核实，不宜凭榜单推断。"
+  },
   "cc48387f647ec5cb": {
     "guid": "cc48387f647ec5cb",
     "source_id": "trendshift-home",
@@ -3738,6 +3749,50 @@
     "original_text": "arXiv:2612.19738 · upvotes=0\nExecutable digital scene replicas for a target scene provide scalable environments for data generation, model training, and interactive experimentation. Coding agents offer a promising route to building these scene replicas by combining visual observation, code generation, and tool use. A useful scene replica requires not only 3D/4D visual fidelity, but also faithful responses to new inputs and reliable support for planning and control. This motivates our question: How far are Coding Agents from building faithful, Executable Scene Replicas (CAESR) of target scenes? We introduce \\benchmark{} (pronounced as ``Caesar Bench''), which independently assesses four complementary capabilities: Reconstruction, Simulation, Control, and Diagnosis, through twelve task families and sixty tasks across fi",
     "published": 1797015600.0,
     "ai_summary": "- **意义**：首次系统量化编码智能体构建“可执行场景复刻”的能力，兼顾视觉保真与交互可靠性评估空白。\n- **做了什么**：提出CAESR-Bench基准，独立评估重建、仿真、控制、诊断四大能力，设12个任务族共60个任务。\n- **用途**：用于评测编码智能体的场景复刻短板，智能体及具身仿真方向研究者与开发者最值得关注。"
+  },
+  "d79ee04563f91859": {
+    "guid": "d79ee04563f91859",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview",
+    "link": "https://github.com/ErikHellman/kiri/",
+    "original_text": "Comments",
+    "published": 1798218956.0,
+    "ai_summary": "- **意义**：macOS 原生编辑器将 SSH 远程编辑、GB 级大文件处理与 Markdown 实时预览集成于一体，填补常见编辑器的短板。\n- **做了什么**：开发者 ErikHellman 开源了 Kiri，支持直连 SSH 编辑远程文件、流畅打开超大文件并实时预览 Markdown。\n- **用途**：适合需远程改代码、处理大日志/数据文件或撰写文档的 macOS 开发者，可从 GitHub 获取使用。"
+  },
+  "00e687c59e142ae6": {
+    "guid": "00e687c59e142ae6",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP",
+    "link": "https://microsprite.com/",
+    "original_text": "Comments",
+    "published": 1798218236.0,
+    "ai_summary": "- **意义**：将像素画创作与游戏引擎、AI 工具链打通，简化像素素材到成品的流程。\n- **做了什么**：推出像素画编辑器 Microsprite，支持导出至 Godot/Phaser，并集成 MCP。\n- **用途**：适合使用 Godot/Phaser 的独立游戏开发者及 AI 辅助美术工作流用户。"
+  },
+  "67b0dc90f2693a8a": {
+    "guid": "67b0dc90f2693a8a",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Rejigged - New Designs from Technic sets you already own",
+    "link": "https://rejigged.app/",
+    "original_text": "Comments",
+    "published": 1798217368.0,
+    "ai_summary": "- **意义**：盘活已购的乐高机械组套装，让现有零件持续产出新玩法，解决拼完即闲置的问题。\n- **做了什么**：上线 Rejigged 应用，基于用户已拥有的 Technic 套装零件提供可拼搭的新设计方案。\n- **用途**：适合手头有 Technic 套装、想不添置新零件继续拼搭的乐高爱好者，按已有套装查找即可。"
+  },
+  "d54d3f7fc0078848": {
+    "guid": "d54d3f7fc0078848",
+    "source_id": "simon-willison",
+    "source_name": "Simon Willison",
+    "channel": "ai-engineering",
+    "title": "Pelican brass band Christmas carols",
+    "link": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+    "original_text": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden in the gift box at the back of the scene! Tags: claude",
+    "published": 1798213533.0,
+    "ai_summary": "- **意义**：Willison 以节日趣味项目示范 Claude Opus 5.6 单次生成复杂动画场景的创意编码能力。\n- **做了什么**：让 Claude 制作动画：鹈鹕铜管乐队演奏圣诞颂歌，观众为舔棒棒糖的港海豹，礼盒中藏“天后”鹈鹕彩蛋。\n- **用途**：适合开发者与 AI 创意爱好者，用以感受当前模型在文生动画、细节指令遵循上的水准。"
   },
   "1fdd762cacae39df": {
     "guid": "1fdd762cacae39df",

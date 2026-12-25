@@ -5,8 +5,53 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml</link>
     <description>精选 AI 一手信源与趋势仓库订阅源（Trendshift / GitHub Trending / HF Daily Papers / 模型与工程博客），每条保留原文并附 GLM-5.3-Flash 结构化中文导读。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 25 Dec 2026 15:32:33 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 18:32:13 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Trendshift Daily] fursonek/smooth</title>
+      <link>https://github.com/fursonek/smooth</link>
+      <guid isPermaLink="false">b6631bb066b1af2f</guid>
+      <pubDate>Fri, 25 Dec 2026 18:30:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该项目登上 Trendshift Daily 趋势榜，说明近期在 GitHub 获得关注度，但原文信息有限。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文仅提供仓库名 fursonek/smooth 与链接，正文为页面样式代码，无功能描述。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合追踪 GitHub 热门仓库的用户；具体功能需访问仓库链接核实，不宜凭榜单推断。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/fursonek/smooth'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview</title>
+      <link>https://github.com/ErikHellman/kiri/</link>
+      <guid isPermaLink="false">d79ee04563f91859</guid>
+      <pubDate>Fri, 25 Dec 2026 17:15:56 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：macOS 原生编辑器将 SSH 远程编辑、GB 级大文件处理与 Markdown 实时预览集成于一体，填补常见编辑器的短板。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：开发者 ErikHellman 开源了 Kiri，支持直连 SSH 编辑远程文件、流畅打开超大文件并实时预览 Markdown。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合需远程改代码、处理大日志/数据文件或撰写文档的 macOS 开发者，可从 GitHub 获取使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/ErikHellman/kiri/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Microsprite – Pixel art editor with Godot/Phaser export and MCP</title>
+      <link>https://microsprite.com/</link>
+      <guid isPermaLink="false">00e687c59e142ae6</guid>
+      <pubDate>Fri, 25 Dec 2026 17:03:56 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将像素画创作与游戏引擎、AI 工具链打通，简化像素素材到成品的流程。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：推出像素画编辑器 Microsprite，支持导出至 Godot/Phaser，并集成 MCP。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合使用 Godot/Phaser 的独立游戏开发者及 AI 辅助美术工作流用户。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://microsprite.com/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Rejigged - New Designs from Technic sets you already own</title>
+      <link>https://rejigged.app/</link>
+      <guid isPermaLink="false">67b0dc90f2693a8a</guid>
+      <pubDate>Fri, 25 Dec 2026 16:49:28 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：盘活已购的乐高机械组套装，让现有零件持续产出新玩法，解决拼完即闲置的问题。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：上线 Rejigged 应用，基于用户已拥有的 Technic 套装零件提供可拼搭的新设计方案。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合手头有 Technic 套装、想不添置新零件继续拼搭的乐高爱好者，按已有套装查找即可。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://rejigged.app/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Simon Willison] Pelican brass band Christmas carols</title>
+      <link>https://simonwillison.net/2026/Dec/25/pelican-brass-band/</link>
+      <guid isPermaLink="false">d54d3f7fc0078848</guid>
+      <pubDate>Fri, 25 Dec 2026 15:45:33 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Willison 以节日趣味项目示范 Claude Opus 5.6 单次生成复杂动画场景的创意编码能力。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：让 Claude 制作动画：鹈鹕铜管乐队演奏圣诞颂歌，观众为舔棒棒糖的港海豹，礼盒中藏“天后”鹈鹕彩蛋。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合开发者与 AI 创意爱好者，用以感受当前模型在文生动画、细节指令遵循上的水准。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/25/pelican-brass-band/'>查看原文 ↗</a></p><p style='margin:0'>For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don&#x27;t miss the diva pelican hidden in the gift box at the back of the scene! Tags: claude</p></div>]]></description>
+    </item>
     <item>
       <title>[Trendshift Daily] future-agi/future-agi</title>
       <link>https://github.com/future-agi/future-agi</link>
@@ -878,51 +923,6 @@ Knowledge distillation (KD) typically transfers knowledge by matching paired tea
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将原始核磁共振谱自动解析为精确分子结构，有望加速化学与药物研发中的结构鉴定流程。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：Google Research 提出一种方法，可直接把原始 NMR 光谱转换为精确的分子结构。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合化学、制药及材料领域研究者，用于从光谱数据快速确定分子结构。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Google Research）· <a href='https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/'>查看原文 ↗</a></p><p style='margin:0'>General Science</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB</title>
-      <link>https://github.com/erfanzar/inferrex</link>
-      <guid isPermaLink="false">b93bb53bd0eda888</guid>
-      <pubDate>Wed, 23 Dec 2026 13:43:24 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：在 Apple 芯片上以 23 GiB 内存运行 95B 参数 MoE 模型，体现本地大模型推理的内存效率突破。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：用 Rust 与 Metal 4.1 构建 LLM 推理引擎 Inferrax，运行 95B MoE 模型仅需 23 GiB 内存。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合想在 Mac 上本地部署超大 MoE 模型的开发者，代码已开源于 GitHub 可直接试用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/erfanzar/inferrex'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Cubicles</title>
-      <link>https://karimmaassen.com/cubicles/</link>
-      <guid isPermaLink="false">fd6c755784f870d9</guid>
-      <pubDate>Wed, 23 Dec 2026 11:58:33 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：这是一则 Show HN 新项目发布帖，项目名为 Cubicles，可关注社区早期反馈。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：作者公开发布 Cubicles 项目页面并征集 HN 评论；帖子正文未附项目细节描述。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合对新品孵化感兴趣的读者点击链接查看源码或演示，并参与评论讨论。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://karimmaassen.com/cubicles/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Simon Willison] Quoting Boris Cherny</title>
-      <link>https://simonwillison.net/2026/Dec/23/boris-cherny/</link>
-      <guid isPermaLink="false">f4c2e1ceda035ab7</guid>
-      <pubDate>Wed, 23 Dec 2026 10:29:47 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Claude Code 上线 15 个月内，Anthropic 内部 AI 生成代码占比从个位数升至超 80%、如今近 100%，被视为“软件奇点”的实证。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：Boris Cherny 披露其团队因迭代加速（六个月路线图完成周期从 4-6 个月缩至 1 个月）而放弃长期路线图，转向持续改进迭代流程、动态决定方向。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合工程管理者与 AI 编程工具团队参考，用于评估智能体对研发节奏、人机分工与长期规划方式的颠覆性影响。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/23/boris-cherny/'>查看原文 ↗</a></p><p style='margin:0'>When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year. [...] When I started the Claude Code team, we built six-month roadmaps to plot the course for where the product is going. Our first roadmap took 4-6 months to complete; the one after took 2-3 months; then one month; we have since given up on long-term roadmapping, and instead focus on improving our process for iterating and figuring out what to build next. — Boris Cherny , We are entering the software singularity Tags: coding-agents , anthropic , claude , generative-ai , boris-cherny , ai , llms , ai-assisted-programming</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] hacksider/Deep-Live-Cam</title>
-      <link>https://github.com/hacksider/Deep-Live-Cam</link>
-      <guid isPermaLink="false">98ccc9a830d6b5f1</guid>
-      <pubDate>Wed, 23 Dec 2026 09:22:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：开源实时深度伪造（换脸）摄像头工具登上 Trendshift 趋势榜，实时人脸替换技术热度高、争议大。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：项目 Deep-Live-Cam，主打基于网络摄像头画面的实时换脸，属轻量级深度伪造开源方案。</p>
-<p style='margin:4px 0'><strong>用途</strong>：可用于直播与视频特效创作；关注深度伪造滥用与 AI 伦理风控的人士尤其值得留意。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/hacksider/Deep-Live-Cam'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Rarewords – How rare is your voacbulary?</title>
-      <link>https://pzlgames.com/games/rarewords/</link>
-      <guid isPermaLink="false">f031ff409f88ba0b</guid>
-      <pubDate>Wed, 23 Dec 2026 08:34:17 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将词汇量测试游戏化，为评估个人词汇稀有程度提供一种趣味化、可交互的新方式。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：开发者发布了一款网页词汇测验游戏，根据用户输入的词语评估其词汇的稀有程度。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合词汇爱好者、文字游戏玩家或语言学习者在浏览器中直接体验并自测词汇水平。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://pzlgames.com/games/rarewords/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
   </channel>
 </rss>
