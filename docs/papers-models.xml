@@ -5,7 +5,7 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml</link>
     <description>Hugging Face Daily Papers + HF Blog + OpenAI / Anthropic / Qwen / DeepSeek / Google AI / xAI 官方动态</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 25 Dec 2026 06:31:03 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 09:32:38 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>[HF Daily Papers] Organizational AGI: From Autonomous Agents to Self-Evolving Organizations (↑4)</title>
@@ -86,6 +86,56 @@ Generative reference renderers turn the rough output of a game engine or simulat
 <p style='margin:4px 0'><strong>做了什么</strong>：基于策略镜像下降结合Nesterov更新，提出离策略RL算法NPO，修复GRPO等方法任务精度崩塌与困惑度漂移。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适用于异步rollout、策略过时等真实离策略训练场景，适合做大模型RL推理训练的研究者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.41057'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.41057 · upvotes=3
 Reinforcement learning (RL) with verifiable rewards substantially improves the reasoning ability of large language models (LLMs), yet realistic off-policy training, characterized by asynchronous rollouts, policy staleness, and training-inference mismatch, exposes a sharp trade-off between advancing task-specific capability and preserving general capability (measured by perplexity on general pre-training text). In this regime, widely used algorithms such as GRPO and Score Centering variants suffer severe instability: task accuracy collapses while general-text perplexity drifts substantially. To maximize task-specific gains while keeping general capability intact, we propose Nesterov Policy Optimization (NPO), an off-policy RL algorithm derived from Policy Mirror Descent with a Nesterov-upda</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf (↑1)</title>
+      <link>https://huggingface.co/papers/2612.40954</link>
+      <guid isPermaLink="false">7f84babe9e01b6ab</guid>
+      <pubDate>Wed, 23 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为具身 AI 执行效率提供系统化评测，弥补现有评测不可比、忽略高低层协同干扰、以推理指标替代任务级效率的不足。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出 EmbodiedPerf 基准套件与方法论，实现可比较、感知干扰、以任务为基准的效率评估，覆盖操作、全身控制与协同执行。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合机器人策略与运行时的效率瓶颈分析，助研究者定位控制延迟与任务成本，应对机载算力与能耗受限场景。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.40954'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.40954 · upvotes=1
+Embodied AI policies are increasingly capable, but their growing computational demands strain robots&#x27; limited onboard compute and energy budgets. Improving efficiency requires a systematic understanding of execution costs and bottlenecks. Yet existing evaluations (1) lack comparable measurement, (2) overlook co-execution interference between high-level policies and low-level control, and (3) often use inference metrics as a proxy for task-level efficiency. As a result, published efficiency numbers are hard to compare and hide control delays and task costs. We present EmbodiedPerf, a benchmark suite and methodology for comparable, interference-aware, and task-grounded efficiency evaluation. It covers manipulation, whole-body control, and co-execution across diverse task suites, runtimes, an</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache (↑3)</title>
+      <link>https://huggingface.co/papers/2612.40502</link>
+      <guid isPermaLink="false">0cb1f0699c8cf11d</guid>
+      <pubDate>Wed, 23 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：直击长上下文 LLM 推理的 KV 缓存瓶颈——bf16 单 token 达 147KB，本方法压至 2KB，大幅降低显存与流量开销。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：将 token 全部层 KV 压缩 64–72 倍为共享 2KB int4 码，Triton 融合核直接注意、不解包回 bf16，每层流量较 bf16 降 2.67 倍且零近似。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合长上下文高并发部署与推理优化研究者；权重冻结，单 GPU 数小时自蒸馏 KL 训练线性编解码器即可，Qwen3-4B/Llama-3.1-8B 上保留 98.8–99.3% 性能。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.40502'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.40502 · upvotes=3
+Long-context LLM inference is bottlenecked by the KV cache. On Qwen3-4B, storing one token&#x27;s keys and values in bf16 takes 147 KB, so a 24 GB GPU runs out of memory at just four concurrent 32k-token sequences (and at two on Llama-3.1-8B). We compress all layers&#x27; keys and values of a token 64-72x into a single shared 2 KB int4 code and attend to it directly in a fused Triton kernel, never unpacking keys or values back to bf16. Each layer reads only a depth-local cyclic slice of the code, cutting per-layer memory traffic 2.67x below bf16 with zero approximation. Keeping all model weights frozen, we train the lightweight linear encoder and decoder offline in a few hours on one GPU by self-distilled KL healing. Across Qwen3-4B and Llama-3.1-8B-Instruct, our 2 KB token retains 98.8-99.3% of exa</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning (↑2)</title>
+      <link>https://huggingface.co/papers/2612.41432</link>
+      <guid isPermaLink="false">36ba001a54415e7f</guid>
+      <pubDate>Wed, 23 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：LLM直接写权重远胜梯度训练，还能泛化到10万×10万迷宫，突破训练模型的规模极限。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：让LLM把算法单步写入transformer块权重并循环执行；2万权重在Maze-Hard解出100%，梯度训练为0%。</p>
+<p style='margin:4px 0'><strong>用途</strong>：面向长程算法推理任务；对权重空间编程、循环transformer与泛化机制研究者最有参考价值。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.41432'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.41432 · upvotes=2
+Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped weight-space programming. On Maze-Hard, a written transformer with 20K weights solves 100% of the test mazes, yet gradient descent on the same architecture solves 0%. Even with a 16x wider variant, trained with more computation than the strongest trained baselines, it still solves 0%. Because the loop repeats a single deterministic step, the written weights generalize far beyond the sizes they were checked on, up to a 100,000 x 100,000 maze. The same recipe carries to eight more benchmarks, wher</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] 3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements (↑16)</title>
+      <link>https://huggingface.co/papers/2612.41291</link>
+      <guid isPermaLink="false">fb7fc79a652fe5ca</guid>
+      <pubDate>Wed, 23 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：首个聚焦多轮需求变更的 3D 游戏编程智能体评测基准，弥补只测最新请求易漏检功能损坏的短板。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：基于 65 款浏览器 3D 游戏、529 条请求，按需求历史定制各版本测试并跨版本回放，评测 25 种智能体配置。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合评估智能体在迭代开发中维持历史需求与响应变更的能力，对智能体研发者与评测研究者最有参考价值。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.41291'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.41291 · upvotes=16
+Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAgentBench, a benchmark that follows 65 browser-based 3D games through 529 user requests. For each saved build, the request history determines which behaviors to test and what each test should expect. We rank agents on the delivered games and replay selected tests across builds to determine when failures first appear and whether requested changes persist. Among 25 agent configurations, the top two switched places when we added tests for earlier requirements still in force. We eva</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World? (↑2)</title>
+      <link>https://huggingface.co/papers/2612.40532</link>
+      <guid isPermaLink="false">b00c7b5c29a789ab</guid>
+      <pubDate>Wed, 23 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：首个让前沿大模型在真实世界控制双五指机械手的统一基准，直接暴露现有模型具身操作能力短板。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：统一框架下测试7个模型：每步输入3路相机图与文本状态，输出定位、移动双臂、塑形手指的工具调用，共33任务4305次试验。</p>
+<p style='margin:4px 0'><strong>用途</strong>：供具身智能研究者评估模型真实操作可靠性；最佳模型成功率45.2%，仅5任务十次全成，重复稳定性是关键短板。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.40532'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.40532 · upvotes=2
+We present WEDex, a real-world benchmark in which frontier models control a bimanual robot with two five-fingered hands. Every model uses the same harness: at each decision it sees three camera images and a text state report and answers with tool calls that locate points, move the arms and shape the hands. We evaluate seven models, each at its provider&#x27;s high reasoning setting, on 33 tasks in 4,305 trials, and a human judge scores every trial against a rubric of steps. With the full harness the best model, GPT-6.3 Astra, succeeds in 45.2% of its trials and the weakest in 4.8%. Success does not hold up across repeated trials: the best model solves 22 tasks at least once but only 5 in all ten. Over 40% of full-harness trials complete no rubric step, and those that get further most often stal</p></div>]]></description>
     </item>
     <item>
       <title>[OpenAI News] Animating worlds</title>
@@ -242,6 +292,16 @@ Generative world modeling transforms limited observations into a coherent 3D wor
 <p style='margin:4px 0'><strong>做了什么</strong>：提出DESA，基于送达能量进行谱分配，纠正现有谱方法因稀疏失效导致的能量供给不均及合并后按轴恢复受损问题。</p>
 <p style='margin:4px 0'><strong>用途</strong>：将多个RLVR专家免再训练、零推理开销合并为单一模型，值得模型合并与可验证奖励强化学习研究者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.39741'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.39741 · upvotes=3
 Model merging provides a practical way to combine multiple experts into a single model without retraining or increasing inference cost. However, existing merging methods are largely developed for supervised fine-tuning and do not account for the distinctive structure of reinforcement learning with verifiable rewards (RLVR) updates. We show that RLVR task vectors exhibit two properties that are especially important for merging: (i) apparent sparsity under low-precision representation, and (ii) substantial heterogeneity in update energy across experts. These properties make sparsification-based heuristics unreliable and cause existing spectral methods to impose an uneven, supply-determined allocation of delivered energy, which strongly affects axis-wise recovery after merging. Motivated by t</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Big Agent is Watching You: An Empirical Study of Things That Should Probably Not Work (↑8)</title>
+      <link>https://huggingface.co/papers/2612.39025</link>
+      <guid isPermaLink="false">5f5c5d95293893ba</guid>
+      <pubDate>Tue, 22 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：首次系统验证通用编码智能体能否端到端破解侧信道信息，揭示电表、音频节奏等隐蔽泄露的现实风险。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：发布BenchImpossible基准，涵盖5类真实场景60项推断任务，智能体须自主设计并实现方法还原隐藏信息。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合安全与情报方向研究者评估智能体推断力；15个配置中GPT-6.3 Astra平均通过率达77.2%。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.39025'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.39025 · upvotes=8
+Your electricity meter may know when you leave home. Your snack bag may remember the music playing nearby. Even the rhythm of an AI&#x27;s reply may reveal which deployment it came from. Extracting information from such side channels has traditionally required specialized expertise, and someone who knows how to read a meter may not know how to listen to a snack bag. Can one general-purpose coding agent do it all? We introduce BenchImpossible, a benchmark of 60 inference tasks across five real-world settings. Given recorded observations and a single user prompt, agents must independently devise and implement a method to recover hidden information. Among 15 agent configurations, GPT-6.3 Astra achieves a 77.2 percent average pass rate and solves 51 of 60 tasks at least once in three attempts. Even</p></div>]]></description>
     </item>
     <item>
       <title>[OpenAI News] An update on OpenAI’s approach to safety cases</title>
@@ -461,6 +521,26 @@ Most models that forecast what a soccer player will do with the ball treat the p
 Popular heuristics for solving combinatorial optimization problems on graphs, such as greedy descent, simulated annealing, and Langevin-based samplers, often rely on local search and sampling methods. These methods use hand-designed rules to explore the space of feasible solutions. In contrast, neural solvers learn a distribution over the space of feasible solutions, with the goal of assigning more mass to low-energy samples. However, they do not consistently outperform strong sampling methods and can show a significant decrease in performance on unfamiliar graph families. In this work, we investigate whether a learned neural local rule can compete with both traditional heuristics and neural solvers while also transferring to unseen graph families. We introduce Neural Cellular Automata for</p></div>]]></description>
     </item>
     <item>
+      <title>[HF Daily Papers] Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems (↑0)</title>
+      <link>https://huggingface.co/papers/2612.37946</link>
+      <guid isPermaLink="false">f8431905e90b0236</guid>
+      <pubDate>Mon, 21 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：揭示提示注入可在多智能体系统跨代理传播（“提示感染”），单代理级防御不足，凸显多代理信息流安全的必要性。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：实证 FIDES 等单代理 IFC 在跨代理时失效（不可信标签随数据传递丢失），提出面向多代理的信息流控制对抗提示感染。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于多智能体 LLM 系统的安全架构设计与评审，最值得 AI 安全研究者与智能体框架开发者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.37946'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.37946 · upvotes=0
+In LLM-based multi-agent systems, the well-studied problem of prompt injection escalates since a single injected payload can propagate through routine inter-agent messages. This phenomenon is known as prompt infection. By exploiting inter-agent trust, prompt infection can lead to data exfiltration and unauthorized actions. So far, architecture-level defenses, such as FIDES and CaMeL, are limited to enforcing information-flow control (IFC) within one agent. We show that such single-agent IFC breaks down in multi-agent systems. FIDES blocks an attack within a single agent, but the same attack succeeds across two agents because the data loses its untrusted label as it passes between them. Treating all inter-agent messages as untrusted, in contrast, blocks the attack at the expense of severely</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] SafeJev: Toward Scalable Monitoring through Question-Conditioned Activation Monitoring (↑2)</title>
+      <link>https://huggingface.co/papers/2612.37326</link>
+      <guid isPermaLink="false">d791617bb12e278e</guid>
+      <pubDate>Mon, 21 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：一次激活压缩即可监控同一对话的多种安全行为，显著提升仅凭回复难以判断的知识否认检测能力。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：SafeJev-9B 对冻结 LLM 激活做单次压缩，再用多个训练好的是非问题批量打分；六项任务平均 AUROC 0.768，优于提示探针的 0.692。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合在 Llama-3.3-70B 等模型上构建可扩展安全监测；关注 AI 安全监控的团队值得留意。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.37326'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.37326 · upvotes=2
+A safety monitor may need to check the same conversation for several behaviours, including some that are hard to infer from the reply alone. SafeJev-9B compresses a frozen language model&#x27;s activations once and scores a batch of trained yes/no questions over the resulting vectors. Across six detection tasks on Llama-3.3-70B, it achieves a mean AUROC of 0.768 versus 0.692 for a prompted probe. The gain comes from detecting knowledge denial (0.873 versus 0.378). Without that task the means are 0.748 and 0.755, and SafeJev-9B performs near chance on the related forced-choice task (0.541). Multilayer perceptron heads nearly match the reader&#x27;s mean (0.764), but none of twelve linear or neural classifier checkpoints exceeds 0.75 on knowledge denial. At 90% test recall on three smaller targets, th</p></div>]]></description>
+    </item>
+    <item>
       <title>[Hugging Face Blog] Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters</title>
       <link>https://huggingface.co/blog/LiquidAI/lfm3-dflash2</link>
       <guid isPermaLink="false">998b7d74e04c2835</guid>
@@ -513,81 +593,6 @@ Popular heuristics for solving combinatorial optimization problems on graphs, su
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：OpenAI 用自家模型两周打造两款完整游戏，验证 AI 深度参与游戏开发的可行性。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：采用 GPT-Ada 在两周内开发两款游戏：与电影人协作改编 CRITTERZ，并从零构建 Bite Size Town。</p>
 <p style='margin:4px 0'><strong>用途</strong>：游戏开发者与创意团队可参考此流程，用 AI 加速原型制作与内容迭代。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：OpenAI News）· <a href='https://openai.com/index/next-generation-game-development'>查看原文 ↗</a></p><p style='margin:0'>OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[OpenAI News] Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak</title>
-      <link>https://openai.com/index/introducing-gpt-6-2-cyber</link>
-      <guid isPermaLink="false">f59111d7c1bcc78d</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：OpenAI 推出最新专用网络安全模型，将 AI 能力延伸至漏洞研究等高敏感安全领域。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：发布 GPT-6.2 Cyber，聚焦漏洞研究与二进制逆向工程，并通过 Daybreak Red 提供早期访问。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合安全研究者用于漏洞分析与二进制逆向；有意者可关注 Daybreak Red 申请早期体验。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：OpenAI News）· <a href='https://openai.com/index/introducing-gpt-6-2-cyber'>查看原文 ↗</a></p><p style='margin:0'>Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Anthropic News] Updating Claude’s constitution</title>
-      <link>https://www.anthropic.com/news/updating-claudes-constitution</link>
-      <guid isPermaLink="false">3b9cdc4effb54f25</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：宪法是约束 Claude 训练中性格与行为的准则文件，其更新直接影响模型行为导向，值得关注。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：Anthropic 更新了 Claude 的宪法，该文件描述了训练 Claude 时期望达成的性格与行为目标。</p>
-<p style='margin:4px 0'><strong>用途</strong>：供研究者与用户了解 Claude 的行为原则及 Anthropic 对齐方法的最新演进方向。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Anthropic News）· <a href='https://www.anthropic.com/news/updating-claudes-constitution'>查看原文 ↗</a></p><p style='margin:0'>We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Anthropic News] Introducing Claude Opus 5.6 and Claude Sonnet 5.6</title>
-      <link>https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</link>
-      <guid isPermaLink="false">d3d51ecc256e906e</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Anthropic 发布两大旗舰模型新版，进一步强化其在编程、分析与视觉工作上的模型能力。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：推出 Claude Opus 5.6 与 Sonnet 5.6，双模型均在智能水平上实现升级。</p>
-<p style='margin:4px 0'><strong>用途</strong>：Opus 5.6 适合复杂编程、知识工作与交互式工件；Sonnet 5.6 适合日常报告、审查与修 bug。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Anthropic News）· <a href='https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6'>查看原文 ↗</a></p><p style='margin:0'>More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[OpenAI News] Hebbia gets the right answer in 40% fewer steps with GPT-6.3</title>
-      <link>https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra</link>
-      <guid isPermaLink="false">7bd2bcfe76a657e4</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：展示前沿模型可显著精简金融数据分析流程，提升效率。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：Hebbia 接入 GPT-6.3 Astra，获得正确答案所需步骤减少 40%。</p>
-<p style='margin:4px 0'><strong>用途</strong>：帮助交易团队少花时间拼凑数字、多花时间研判含义，金融从业者值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：OpenAI News）· <a href='https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra'>查看原文 ↗</a></p><p style='margin:0'>With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Anthropic News] Piloting a speed limit on AI self-improvement</title>
-      <link>https://www.anthropic.com/news/piloting-a-speed-limit</link>
-      <guid isPermaLink="false">fe2614320b90dba4</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Anthropic 首次为前沿模型自我改进设“限速”，探索从机制上控制 AI 能力跃升节奏的安全治理路径。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：将一个新前沿模型隔离 14 天、暂不用于能力研究，并公开复盘这段“限速”试点的经验。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合 AI 实验室借鉴模型发布与自我改进约束策略，安全治理与政策研究者尤应关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Anthropic News）· <a href='https://www.anthropic.com/news/piloting-a-speed-limit'>查看原文 ↗</a></p><p style='margin:0'>What we learned from holding a new frontier model back from capabilities research for 14 days.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications? (↑3)</title>
-      <link>https://huggingface.co/papers/2612.33947</link>
-      <guid isPermaLink="false">9a5f918e9781e63a</guid>
-      <pubDate>Sun, 20 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：编程代理在修 bug、加功能上已进步显著，但从零独立复现完整真实软件的能力此前缺乏系统评测。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：构建含 37 个成熟应用、覆盖全栈 Web/前端/桌面文档/桌面媒体/终端 TUI 五类的基准；代理仅凭黑盒交互，在 8 小时内无源码、无功能清单、无隐藏测试地独立复现实现。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合评测和对比编程代理端到端构建真实 GUI 应用的能力，关注 AI 编程代理研发与评测的研究者、工具开发者最值得参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.33947'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.33947 · upvotes=3
-Coding agents have made substantial progress in bug fixing and feature development, yet their ability to independently build complete, real-world software remains insufficiently evaluated. Existing benchmarks either rely on predefined codebases and specifications, restrict black-box reconstruction to CLI tools, or evaluate isolated UI rendering rather than complete end-to-end workflows. To close this gap, we introduce ProgramBench Pro, a benchmark of 37 mature applications spanning 5 categories: full-stack web, browser front-end, desktop document, desktop media, and terminal TUI. Agents explore reference software through a black-box interface and build an independent implementation within eight hours, without access to source code, feature lists, or hidden tests. Evaluation is organized in</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Clicking the Past: When Screen History Misdirects Computer-Use Agents (↑1)</title>
-      <link>https://huggingface.co/papers/2612.33907</link>
-      <guid isPermaLink="false">59c6310458221686</guid>
-      <pubDate>Sun, 20 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：揭示视频流驱动的计算机操作代理存在“点击过去”的系统性缺陷，为业界从静态截图转向视频流的趋势提供关键警示。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：在3B-397B开源模型上证实历史帧污染点击（Qwen3-VL-8B识别100目标仅命中2/100），溯源至prefill注意力污染，提出解耦定位：读历史识目标、仅据当前帧定点击。</p>
-<p style='margin:4px 0'><strong>用途</strong>：面向GUI/桌面自动化智能体开发者：可作评测基准诊断模型，其冻结模型解耦推理策略可免训练修复点击漂移。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.33907'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.33907 · upvotes=1
-Computer-use agents (CUAs) are shifting from static screenshots to desktop video streams (e.g., OpenAI&#x27;s Skydive). We uncover clicking the past: prepending screen history to the current frame pulls clicks toward where a moved target used to be. Discarding history hides targets with vanished cues, yet across 3B-397B open-weight models, clicking the past persists on settled screens and misdirects clicks in live web apps. On vanished cues, Qwen3-VL-8B names all 100 targets but hits only 2/100 current boxes. Attention masking traces this interference primarily to prefill, where earlier visual keys contaminate current-screen states before decoding. We propose Decoupled Grounding: the same frozen model reads history to identify the target, then grounds the click on the current frame alone. Acros</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Datum: A Simple yet Surprisingly Strong Baseline for Native Robot-Use Agents (↑2)</title>
-      <link>https://huggingface.co/papers/2612.35146</link>
-      <guid isPermaLink="false">3bfbec9fc233481a</guid>
-      <pubDate>Sun, 20 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：揭示小模型机器人智能体在线RL冷启动几乎失效（LIBERO上仅4/1952成功），并提供无需人工示范的强基线。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出Datum，利用仿真器状态自动生成脚本化示范做SFT，同时监督推理与动作，无需人工演示或更强教师模型。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合想在仿真环境（如LIBERO）后训练开源视觉语言模型为原生机器人使用智能体的研究者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.35146'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.35146 · upvotes=2
-We study how to post-train open-weight vision-language models as native robot-use agents (RUAs) that generate text commands directly from images, robot state, and instructions. PEAR trained a 27B vision-language model using online reinforcement learning (RL) in simulation and demonstrated zero-shot transfer to real robots. However, when we applied the same approach to Qwen3.5-4B on LIBERO, the model succeeded in only 4 of 1,952 attempts, too few for a single policy update. To address this cold-start problem, we introduce Datum, a simple approach to supervised fine-tuning (SFT) that requires neither human demonstrations nor a stronger teacher model. Datum uses simulator state to generate scripted demonstrations that provide supervision for both reasoning and actions. We augment these demons</p></div>]]></description>
     </item>
   </channel>
 </rss>

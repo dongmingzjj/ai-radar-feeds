@@ -1572,6 +1572,61 @@
     "published": 1798052400.0,
     "ai_summary": "- **意义**：针对可验证奖励RL中离策略训练导致任务能力与通用能力（困惑度）失衡的痛点，提供稳定方案。\n- **做了什么**：基于策略镜像下降结合Nesterov更新，提出离策略RL算法NPO，修复GRPO等方法任务精度崩塌与困惑度漂移。\n- **用途**：适用于异步rollout、策略过时等真实离策略训练场景，适合做大模型RL推理训练的研究者关注。"
   },
+  "7f84babe9e01b6ab": {
+    "guid": "7f84babe9e01b6ab",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf (↑1)",
+    "link": "https://huggingface.co/papers/2612.40954",
+    "original_text": "arXiv:2612.40954 · upvotes=1\nEmbodied AI policies are increasingly capable, but their growing computational demands strain robots' limited onboard compute and energy budgets. Improving efficiency requires a systematic understanding of execution costs and bottlenecks. Yet existing evaluations (1) lack comparable measurement, (2) overlook co-execution interference between high-level policies and low-level control, and (3) often use inference metrics as a proxy for task-level efficiency. As a result, published efficiency numbers are hard to compare and hide control delays and task costs. We present EmbodiedPerf, a benchmark suite and methodology for comparable, interference-aware, and task-grounded efficiency evaluation. It covers manipulation, whole-body control, and co-execution across diverse task suites, runtimes, an",
+    "published": 1798052400.0,
+    "ai_summary": "- **意义**：为具身 AI 执行效率提供系统化评测，弥补现有评测不可比、忽略高低层协同干扰、以推理指标替代任务级效率的不足。\n- **做了什么**：提出 EmbodiedPerf 基准套件与方法论，实现可比较、感知干扰、以任务为基准的效率评估，覆盖操作、全身控制与协同执行。\n- **用途**：适合机器人策略与运行时的效率瓶颈分析，助研究者定位控制延迟与任务成本，应对机载算力与能耗受限场景。"
+  },
+  "0cb1f0699c8cf11d": {
+    "guid": "0cb1f0699c8cf11d",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache (↑3)",
+    "link": "https://huggingface.co/papers/2612.40502",
+    "original_text": "arXiv:2612.40502 · upvotes=3\nLong-context LLM inference is bottlenecked by the KV cache. On Qwen3-4B, storing one token's keys and values in bf16 takes 147 KB, so a 24 GB GPU runs out of memory at just four concurrent 32k-token sequences (and at two on Llama-3.1-8B). We compress all layers' keys and values of a token 64-72x into a single shared 2 KB int4 code and attend to it directly in a fused Triton kernel, never unpacking keys or values back to bf16. Each layer reads only a depth-local cyclic slice of the code, cutting per-layer memory traffic 2.67x below bf16 with zero approximation. Keeping all model weights frozen, we train the lightweight linear encoder and decoder offline in a few hours on one GPU by self-distilled KL healing. Across Qwen3-4B and Llama-3.1-8B-Instruct, our 2 KB token retains 98.8-99.3% of exa",
+    "published": 1798052400.0,
+    "ai_summary": "- **意义**：直击长上下文 LLM 推理的 KV 缓存瓶颈——bf16 单 token 达 147KB，本方法压至 2KB，大幅降低显存与流量开销。\n- **做了什么**：将 token 全部层 KV 压缩 64–72 倍为共享 2KB int4 码，Triton 融合核直接注意、不解包回 bf16，每层流量较 bf16 降 2.67 倍且零近似。\n- **用途**：适合长上下文高并发部署与推理优化研究者；权重冻结，单 GPU 数小时自蒸馏 KL 训练线性编解码器即可，Qwen3-4B/Llama-3.1-8B 上保留 98.8–99.3% 性能。"
+  },
+  "36ba001a54415e7f": {
+    "guid": "36ba001a54415e7f",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning (↑2)",
+    "link": "https://huggingface.co/papers/2612.41432",
+    "original_text": "arXiv:2612.41432 · upvotes=2\nLarge language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped weight-space programming. On Maze-Hard, a written transformer with 20K weights solves 100% of the test mazes, yet gradient descent on the same architecture solves 0%. Even with a 16x wider variant, trained with more computation than the strongest trained baselines, it still solves 0%. Because the loop repeats a single deterministic step, the written weights generalize far beyond the sizes they were checked on, up to a 100,000 x 100,000 maze. The same recipe carries to eight more benchmarks, wher",
+    "published": 1798052400.0,
+    "ai_summary": "- **意义**：LLM直接写权重远胜梯度训练，还能泛化到10万×10万迷宫，突破训练模型的规模极限。\n- **做了什么**：让LLM把算法单步写入transformer块权重并循环执行；2万权重在Maze-Hard解出100%，梯度训练为0%。\n- **用途**：面向长程算法推理任务；对权重空间编程、循环transformer与泛化机制研究者最有参考价值。"
+  },
+  "fb7fc79a652fe5ca": {
+    "guid": "fb7fc79a652fe5ca",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements (↑16)",
+    "link": "https://huggingface.co/papers/2612.41291",
+    "original_text": "arXiv:2612.41291 · upvotes=16\nCoding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAgentBench, a benchmark that follows 65 browser-based 3D games through 529 user requests. For each saved build, the request history determines which behaviors to test and what each test should expect. We rank agents on the delivered games and replay selected tests across builds to determine when failures first appear and whether requested changes persist. Among 25 agent configurations, the top two switched places when we added tests for earlier requirements still in force. We eva",
+    "published": 1798052400.0,
+    "ai_summary": "- **意义**：首个聚焦多轮需求变更的 3D 游戏编程智能体评测基准，弥补只测最新请求易漏检功能损坏的短板。\n- **做了什么**：基于 65 款浏览器 3D 游戏、529 条请求，按需求历史定制各版本测试并跨版本回放，评测 25 种智能体配置。\n- **用途**：适合评估智能体在迭代开发中维持历史需求与响应变更的能力，对智能体研发者与评测研究者最有参考价值。"
+  },
+  "b00c7b5c29a789ab": {
+    "guid": "b00c7b5c29a789ab",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World? (↑2)",
+    "link": "https://huggingface.co/papers/2612.40532",
+    "original_text": "arXiv:2612.40532 · upvotes=2\nWe present WEDex, a real-world benchmark in which frontier models control a bimanual robot with two five-fingered hands. Every model uses the same harness: at each decision it sees three camera images and a text state report and answers with tool calls that locate points, move the arms and shape the hands. We evaluate seven models, each at its provider's high reasoning setting, on 33 tasks in 4,305 trials, and a human judge scores every trial against a rubric of steps. With the full harness the best model, GPT-6.3 Astra, succeeds in 45.2% of its trials and the weakest in 4.8%. Success does not hold up across repeated trials: the best model solves 22 tasks at least once but only 5 in all ten. Over 40% of full-harness trials complete no rubric step, and those that get further most often stal",
+    "published": 1798052400.0,
+    "ai_summary": "- **意义**：首个让前沿大模型在真实世界控制双五指机械手的统一基准，直接暴露现有模型具身操作能力短板。\n- **做了什么**：统一框架下测试7个模型：每步输入3路相机图与文本状态，输出定位、移动双臂、塑形手指的工具调用，共33任务4305次试验。\n- **用途**：供具身智能研究者评估模型真实操作可靠性；最佳模型成功率45.2%，仅5任务十次全成，重复稳定性是关键短板。"
+  },
   "9a83fbafc3e75b79": {
     "guid": "9a83fbafc3e75b79",
     "source_id": "openai-news",
@@ -1747,6 +1802,17 @@
     "original_text": "arXiv:2612.39741 · upvotes=3\nModel merging provides a practical way to combine multiple experts into a single model without retraining or increasing inference cost. However, existing merging methods are largely developed for supervised fine-tuning and do not account for the distinctive structure of reinforcement learning with verifiable rewards (RLVR) updates. We show that RLVR task vectors exhibit two properties that are especially important for merging: (i) apparent sparsity under low-precision representation, and (ii) substantial heterogeneity in update energy across experts. These properties make sparsification-based heuristics unreliable and cause existing spectral methods to impose an uneven, supply-determined allocation of delivered energy, which strongly affects axis-wise recovery after merging. Motivated by t",
     "published": 1797966000.0,
     "ai_summary": "- **意义**：填补模型合并方法空白，首次针对RLVR强化专家的更新结构，揭示低精度下表观稀疏与专家间能量异质两大关键特性。\n- **做了什么**：提出DESA，基于送达能量进行谱分配，纠正现有谱方法因稀疏失效导致的能量供给不均及合并后按轴恢复受损问题。\n- **用途**：将多个RLVR专家免再训练、零推理开销合并为单一模型，值得模型合并与可验证奖励强化学习研究者关注。"
+  },
+  "5f5c5d95293893ba": {
+    "guid": "5f5c5d95293893ba",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Big Agent is Watching You: An Empirical Study of Things That Should Probably Not Work (↑8)",
+    "link": "https://huggingface.co/papers/2612.39025",
+    "original_text": "arXiv:2612.39025 · upvotes=8\nYour electricity meter may know when you leave home. Your snack bag may remember the music playing nearby. Even the rhythm of an AI's reply may reveal which deployment it came from. Extracting information from such side channels has traditionally required specialized expertise, and someone who knows how to read a meter may not know how to listen to a snack bag. Can one general-purpose coding agent do it all? We introduce BenchImpossible, a benchmark of 60 inference tasks across five real-world settings. Given recorded observations and a single user prompt, agents must independently devise and implement a method to recover hidden information. Among 15 agent configurations, GPT-6.3 Astra achieves a 77.2 percent average pass rate and solves 51 of 60 tasks at least once in three attempts. Even",
+    "published": 1797966000.0,
+    "ai_summary": "- **意义**：首次系统验证通用编码智能体能否端到端破解侧信道信息，揭示电表、音频节奏等隐蔽泄露的现实风险。\n- **做了什么**：发布BenchImpossible基准，涵盖5类真实场景60项推断任务，智能体须自主设计并实现方法还原隐藏信息。\n- **用途**：适合安全与情报方向研究者评估智能体推断力；15个配置中GPT-6.3 Astra平均通过率达77.2%。"
   },
   "2d807b063b54739e": {
     "guid": "2d807b063b54739e",
@@ -1989,6 +2055,28 @@
     "original_text": "arXiv:2612.37874 · upvotes=1\nPopular heuristics for solving combinatorial optimization problems on graphs, such as greedy descent, simulated annealing, and Langevin-based samplers, often rely on local search and sampling methods. These methods use hand-designed rules to explore the space of feasible solutions. In contrast, neural solvers learn a distribution over the space of feasible solutions, with the goal of assigning more mass to low-energy samples. However, they do not consistently outperform strong sampling methods and can show a significant decrease in performance on unfamiliar graph families. In this work, we investigate whether a learned neural local rule can compete with both traditional heuristics and neural solvers while also transferring to unseen graph families. We introduce Neural Cellular Automata for",
     "published": 1797879600.0,
     "ai_summary": "- **意义**：针对神经求解器在新图族上性能骤降的痛点，探索可学习的局部规则能否替代手工设计启发式。\n- **做了什么**：提出神经元胞自动机（NCA），学习神经局部规则求解图上组合优化，兼顾传统启发式与神经求解器。\n- **用途**：适用于图上组合优化求解，尤其面向需要跨图族泛化能力的研究者与工程师。"
+  },
+  "f8431905e90b0236": {
+    "guid": "f8431905e90b0236",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems (↑0)",
+    "link": "https://huggingface.co/papers/2612.37946",
+    "original_text": "arXiv:2612.37946 · upvotes=0\nIn LLM-based multi-agent systems, the well-studied problem of prompt injection escalates since a single injected payload can propagate through routine inter-agent messages. This phenomenon is known as prompt infection. By exploiting inter-agent trust, prompt infection can lead to data exfiltration and unauthorized actions. So far, architecture-level defenses, such as FIDES and CaMeL, are limited to enforcing information-flow control (IFC) within one agent. We show that such single-agent IFC breaks down in multi-agent systems. FIDES blocks an attack within a single agent, but the same attack succeeds across two agents because the data loses its untrusted label as it passes between them. Treating all inter-agent messages as untrusted, in contrast, blocks the attack at the expense of severely",
+    "published": 1797879600.0,
+    "ai_summary": "- **意义**：揭示提示注入可在多智能体系统跨代理传播（“提示感染”），单代理级防御不足，凸显多代理信息流安全的必要性。\n- **做了什么**：实证 FIDES 等单代理 IFC 在跨代理时失效（不可信标签随数据传递丢失），提出面向多代理的信息流控制对抗提示感染。\n- **用途**：适用于多智能体 LLM 系统的安全架构设计与评审，最值得 AI 安全研究者与智能体框架开发者关注。"
+  },
+  "d791617bb12e278e": {
+    "guid": "d791617bb12e278e",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "SafeJev: Toward Scalable Monitoring through Question-Conditioned Activation Monitoring (↑2)",
+    "link": "https://huggingface.co/papers/2612.37326",
+    "original_text": "arXiv:2612.37326 · upvotes=2\nA safety monitor may need to check the same conversation for several behaviours, including some that are hard to infer from the reply alone. SafeJev-9B compresses a frozen language model's activations once and scores a batch of trained yes/no questions over the resulting vectors. Across six detection tasks on Llama-3.3-70B, it achieves a mean AUROC of 0.768 versus 0.692 for a prompted probe. The gain comes from detecting knowledge denial (0.873 versus 0.378). Without that task the means are 0.748 and 0.755, and SafeJev-9B performs near chance on the related forced-choice task (0.541). Multilayer perceptron heads nearly match the reader's mean (0.764), but none of twelve linear or neural classifier checkpoints exceeds 0.75 on knowledge denial. At 90% test recall on three smaller targets, th",
+    "published": 1797879600.0,
+    "ai_summary": "- **意义**：一次激活压缩即可监控同一对话的多种安全行为，显著提升仅凭回复难以判断的知识否认检测能力。\n- **做了什么**：SafeJev-9B 对冻结 LLM 激活做单次压缩，再用多个训练好的是非问题批量打分；六项任务平均 AUROC 0.768，优于提示探针的 0.692。\n- **用途**：适合在 Llama-3.3-70B 等模型上构建可扩展安全监测；关注 AI 安全监控的团队值得留意。"
   },
   "998b7d74e04c2835": {
     "guid": "998b7d74e04c2835",
@@ -3596,93 +3684,16 @@
     "published": 1796917015.0,
     "ai_summary": "- **意义**：AI 数据中心耗电引发社区争议，xAI 公开四项建厂承诺，回应电力与环境关切。\n- **做了什么**：公布经营地四原则：自付电费不涨居民电价、创就业增税收、保护环境与野生动物、公开透明沟通规划。\n- **用途**：地方政府、社区居民及电力监管方评估 AI 数据中心项目时，可作为企业社区责任参考基准。"
   },
-  "0765b0e5a84ad4a3": {
-    "guid": "0765b0e5a84ad4a3",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "Video-CER: Annotation-Free Grounded Video Understanding via Counterfactual Evidence Rewards (↑9)",
-    "link": "https://huggingface.co/papers/2612.16076",
-    "original_text": "arXiv:2612.16076 · upvotes=9\nVideo question answering models often answer correctly without revealing where in the video the answer is supported, making predictions hard to verify. Temporal grounding tries to address this, but training it typically relies on temporal annotations that are expensive, noisy, and hard to scale. We propose Video-CER (Video understanding with Counterfactual Evidence Rewards), a reinforcement learning framework that learns grounding from question-answer labels alone. During Group Relative Policy Optimization (GRPO) training, the policy cites temporal segments alongside its answer, and a frozen evidence scorer evaluates them with two counterfactual rewards. The sufficiency reward favors segments that alone support the answer, and the necessity reward favors segments whose removal weakens supp",
-    "published": 1796842800.0,
-    "ai_summary": "- **意义**：无需昂贵的时序标注即可让视频问答模型给出可验证的证据片段，解决答案难以溯源核查的问题。\n- **做了什么**：提出 RL 框架 Video-CER，在 GRPO 中让策略随答案引用时间片段，由冻结评分器以充分性与必要性两种反事实奖励评估。\n- **用途**：适合仅有问答对标签的数据场景；关注视频可解释理解与时序定位的研究者、开发者最值得参考。"
-  },
-  "3d2522692433c990": {
-    "guid": "3d2522692433c990",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "OmniSyntax: Code as a Unified Multimodal Representation for Agents (↑0)",
-    "link": "https://huggingface.co/papers/2612.15424",
-    "original_text": "arXiv:2612.15424 · upvotes=0\nMultimodal models typically require a dedicated encoder and alignment training for each new modality. We introduce OmniSyntax, a training-free framework that represents images, video, audio, 3D scans, and robot scenes as executable programs. A coding agent, the reconstructor, writes and revises each program to reconstruct its input, and we verify the reconstruction by running the program without access to the source. A reasoning agent, the solver, can then read programs from multiple modalities together to answer questions or control a robot. To evaluate how well agents can write and interpret code representing multimodal contexts, we propose OmniRead, which tests reconstructors and solvers across five multimodal tasks. We found that OmniSyntax enables perception without a modality encoder",
-    "published": 1796756400.0,
-    "ai_summary": "- **意义**：免训练、无需为每种模态配专门编码器与对齐训练，用可执行代码统一表示多模态，降低多模态扩展成本。\n- **做了什么**：重构代理编写并修订程序以重建图像/视频/音频/3D/机器人场景输入，运行程序（不看源数据）验证重建；求解代理跨模态读程序答题或控机器人。\n- **用途**：提出OmniRead基准评测五类多模态任务的程序编写与解读能力；适合关注跨模态问答与机器人控制的研究者。"
-  },
-  "f4f326978f0d3ee2": {
-    "guid": "f4f326978f0d3ee2",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "Demystifying Thinking With Images (↑1)",
-    "link": "https://huggingface.co/papers/2612.12272",
-    "original_text": "arXiv:2612.12272 · upvotes=1\nThinking With Images (TWI) -- grounding a region, focusing on it through a cropped view, and referring to that view in subsequent reasoning -- is now a standard component of multimodal intelligence. With supervised fine-tuning (SFT) and reinforcement learning (RL), TWI consistently improves performance across a wide range of benchmarks. Despite its effectiveness, the mechanism behind these improvements is poorly understood. In this work, we demystify TWI by systematically ablating each of its components at test time, during SFT and during RL across three representative frameworks (Thyme SFT, DeepEyes and Chain-of-Focus), on thirteen benchmarks and on a set of images evaluated at controlled resolutions, and further examine the reduced-input RL recipe of HART. Our findings narrow the scope o",
-    "published": 1796670000.0,
-    "ai_summary": "- **意义**：首次系统揭示 Thinking With Images（定位-裁剪-聚焦图像辅助推理）的生效机制，澄清其真实收益边界。\n- **做了什么**：对 Thyme SFT、DeepEyes、Chain-of-Focus 三框架，在13个基准上系统消融测试时、SFT 与 RL 各阶段组件。\n- **用途**：多模态推理研究者可据此判断 TWI 各组件的实际价值，优化 RL 训练配方。"
-  },
-  "80ed6620e3b1c0a8": {
-    "guid": "80ed6620e3b1c0a8",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents (↑23)",
-    "link": "https://huggingface.co/papers/2612.10994",
-    "original_text": "arXiv:2612.10994 · upvotes=23\nEnvironment scaling expands the set of executable tasks available for training terminal agents. We introduce Recursive Task Evolution (RTE), which uses a model's attempts on existing tasks to decide what to build next. A terminal agent's attempts can reveal operations it misses and intermediate states where it could use more practice. Recursive Task Evolution uses these signals to decide what new training tasks should require and where they should begin. Skill grafting adapts an existing task to require a skill the model struggles to apply, while state grafting builds a new task from an intermediate state the model reached. Tasks constructed in one round can seed the next. An Environment Builder implements each change, and a separate Verifier Author writes tests from the public instruction",
-    "published": 1796629923.0,
-    "ai_summary": "- **意义**：让终端智能体的训练任务随模型短板自动演化，突破人工任务设计的扩展瓶颈。\n- **做了什么**：提出RTE：从模型已有任务尝试中定位缺失操作与可练习的中间状态，经技能嫁接、状态嫁接生成新任务并逐轮递归，由Environment Builder实现、Verifier Author据公开指令写测试。\n- **用途**：适用于终端智能体的自动环境扩展与训练；关注Agent自动课程设计、自我改进训练的研究者值得参考。"
-  },
-  "cfa0a095a9591b02": {
-    "guid": "cfa0a095a9591b02",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "LQ-Molecule: Modeling all-atom biomolecular dynamics (↑4)",
-    "link": "https://huggingface.co/papers/2612.11317",
-    "original_text": "arXiv:2612.11317 · upvotes=4\nAdvances in biomolecular structure prediction have transformed structural biology, yet understanding the finite-temperature dynamics underlying molecular recognition, conformational transitions and biological function remains a central challenge. Here we introduce LQ-Molecule, a non-Markovian generative model of all-atom dynamics for proteins, non-covalent protein-ligand complexes and nucleic acids. Inspired by the history dependence arising from integrating out solvent degrees of freedom, LQ-Molecule incorporates a multiscale memory mechanism into a dual-track spatiotemporal diffusion architecture. Trained on explicit-solvent solute trajectories, LQ-Molecule generates multi-hundred-nanosecond trajectories from a single structure (without external equilibration or user-supplied multiple se",
-    "published": 1796583600.0,
-    "ai_summary": "- **意义**：结构预测已成熟，但分子识别、构象转变等有限温动力学理解仍是核心挑战，该工作直击此缺口。\n- **做了什么**：提出非马尔可夫生成模型，将多尺度记忆机制嵌入双轨时空扩散架构，建模蛋白、蛋白-配体复合物及核酸全原子动力学。\n- **用途**：基于显式溶剂溶质轨迹训练，可从单个结构生成数百纳秒轨迹，适合结构生物学与分子动力学研究者关注。"
-  },
-  "d8e4512de24a105d": {
-    "guid": "d8e4512de24a105d",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "Privacy-Preserving Video Understanding with Small Vision-Language Models (↑4)",
-    "link": "https://huggingface.co/papers/2612.08468",
-    "original_text": "arXiv:2612.08468 · upvotes=4\nRecent advances in vision-language models (VLMs) enable smart home systems to understand human activities. Collaborative inference keeps raw video local by sending an embedding from the device to the cloud. However, this embedding can still reveal identity, location, and links across recordings. We propose a privacy-preserving framework in which a small on-device VLM encoder learns to produce privacy-protected video embeddings for a frozen cloud VLM decoder that answers approved action and object questions. We introduce a Linkability Suppression Loss (LSL) that combines action conditioning and an explicit stopping rule to discourage same-recording matching, while action supervision and decoder consistency retain task information. Experiments on Charades and Toyota Smarthome show reduced id",
-    "published": 1796410800.0,
-    "ai_summary": "- **意义**：智能家居协作推理中，视频嵌入仍可能泄露身份、位置及跨录像关联，隐私风险值得关注。\n- **做了什么**：提出端侧小型VLM编码器生成隐私保护嵌入供云端解码器使用，引入Linkability Suppression Loss抑制录像间关联，同时保留动作任务信息。\n- **用途**：适用于需本地脱敏视频理解的智能家居场景，做隐私保护多模态推理的研究者可重点关注。"
-  },
-  "ba6beb79eb3d67db": {
-    "guid": "ba6beb79eb3d67db",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "Mind the Gap: Unraveling Cross-Modal Interference and Evidence Attribution in Omni Models (↑3)",
-    "link": "https://huggingface.co/papers/2612.19105",
-    "original_text": "arXiv:2612.19105 · upvotes=3\nOmni models possess diverse perceptual capabilities, yet whether they can jointly use the evidence required by a question and distinguish it from cross-modal distractions remains insufficiently understood. To assess this ability, we introduce OEABench, a fine-grained evidence attribution benchmark comprising 5,154 questions across ten directed tasks involving visual content, speech semantics, non-speech sounds, and paralinguistic attributes. Guided by Minimal Sufficient Evidence Sets, we use controlled audiovisual composition to construct questions requiring associations between cue and answer evidence from different modalities, enabling targeted assessment of joint understanding across evidence combinations. Option provenance annotations distinguish segment-association errors, intra-modal",
-    "published": 1795978800.0,
-    "ai_summary": "- **意义**：首次系统评估全模态模型能否联合利用跨模态证据并区分干扰，填补该能力评估空白。\n- **做了什么**：构建 OEABench 基准，含 5,154 道题、十个任务，基于最小充分证据集以受控音视频组合生成跨模态关联问答，并标注选项来源以区分错误类型。\n- **用途**：供多模态研究者定向诊断全模态模型在证据组合理解上的短板，指导模型改进。"
-  },
-  "597c0656cfbf706f": {
-    "guid": "597c0656cfbf706f",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "GameCrafter: An Agentic Framework for Multi-Gameplay Game World Generation (↑0)",
-    "link": "https://huggingface.co/papers/2612.31544",
-    "original_text": "arXiv:2612.31544 · upvotes=0\nRecent advances in generative models and agentic workflows make it increasingly feasible to automate game creation. Existing systems, however, mostly produce isolated assets, scenes, or games built around a single gameplay pattern, and a scene that looks right is often not playable. We present GameCrafter, an agentic framework that turns a prompt into an editable Unreal Engine world in which exploration and boss combat run in one shared runtime and can be viewed from first-person, third-person, and 2.5D cameras. GameCrafter coordinates specialist agents and tools (Tripo, Blender, and Unreal Engine) through a shared specification and an artifact dependency graph, builds environments and characters together with the executable structure they need, such as route plans, whitebox proxies, rigs,",
-    "published": 1795374000.0,
-    "ai_summary": "- **意义**：推动AI游戏创作从孤立素材转向可玩整体世界，解决“看着对却玩不了”的可玩性难题。\n- **做了什么**：以共享规范和依赖图协调Agent与Tripo/Blender/UE，把提示词转为可编辑UE世界，探索与Boss战同运行时、支持三种视角。\n- **用途**：为游戏快速原型生成可玩世界，适合游戏开发者、AIGC与多智能体工作流研究者。"
+  "e67614d114231cce": {
+    "guid": "e67614d114231cce",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Ravens - Start a task in one AI, pick it up in another",
+    "link": "https://ravens.run/",
+    "original_text": "Comments",
+    "published": 1798186014.0,
+    "ai_summary": "- **意义**：解决 AI 工具间任务割裂问题，让跨 AI 协作可接续，值得关注。\n- **做了什么**：发布 Ravens（Show HN），支持在一个 AI 中开始任务，再到另一个 AI 中继续处理。\n- **用途**：适合同时使用多个 AI 工具、需要任务跨工具交接的开发者和重度用户。"
   },
   "f33dcfc357e7c09c": {
     "guid": "f33dcfc357e7c09c",

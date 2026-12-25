@@ -5,8 +5,17 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml</link>
     <description>精选 AI 一手信源与趋势仓库订阅源（Trendshift / GitHub Trending / HF Daily Papers / 模型与工程博客），每条保留原文并附 GLM-5.3-Flash 结构化中文导读。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 25 Dec 2026 06:31:03 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 09:32:38 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[HN Show] Show HN: Ravens - Start a task in one AI, pick it up in another</title>
+      <link>https://ravens.run/</link>
+      <guid isPermaLink="false">e67614d114231cce</guid>
+      <pubDate>Fri, 25 Dec 2026 08:06:54 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：解决 AI 工具间任务割裂问题，让跨 AI 协作可接续，值得关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：发布 Ravens（Show HN），支持在一个 AI 中开始任务，再到另一个 AI 中继续处理。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合同时使用多个 AI 工具、需要任务跨工具交接的开发者和重度用户。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://ravens.run/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[Trendshift Daily] cheng8214/LenoMusic</title>
       <link>https://github.com/cheng8214/LenoMusic</link>
@@ -628,6 +637,56 @@ Generative reference renderers turn the rough output of a game engine or simulat
 Reinforcement learning (RL) with verifiable rewards substantially improves the reasoning ability of large language models (LLMs), yet realistic off-policy training, characterized by asynchronous rollouts, policy staleness, and training-inference mismatch, exposes a sharp trade-off between advancing task-specific capability and preserving general capability (measured by perplexity on general pre-training text). In this regime, widely used algorithms such as GRPO and Score Centering variants suffer severe instability: task accuracy collapses while general-text perplexity drifts substantially. To maximize task-specific gains while keeping general capability intact, we propose Nesterov Policy Optimization (NPO), an off-policy RL algorithm derived from Policy Mirror Descent with a Nesterov-upda</p></div>]]></description>
     </item>
     <item>
+      <title>[HF Daily Papers] From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf (↑1)</title>
+      <link>https://huggingface.co/papers/2612.40954</link>
+      <guid isPermaLink="false">7f84babe9e01b6ab</guid>
+      <pubDate>Wed, 23 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为具身 AI 执行效率提供系统化评测，弥补现有评测不可比、忽略高低层协同干扰、以推理指标替代任务级效率的不足。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出 EmbodiedPerf 基准套件与方法论，实现可比较、感知干扰、以任务为基准的效率评估，覆盖操作、全身控制与协同执行。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合机器人策略与运行时的效率瓶颈分析，助研究者定位控制延迟与任务成本，应对机载算力与能耗受限场景。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.40954'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.40954 · upvotes=1
+Embodied AI policies are increasingly capable, but their growing computational demands strain robots&#x27; limited onboard compute and energy budgets. Improving efficiency requires a systematic understanding of execution costs and bottlenecks. Yet existing evaluations (1) lack comparable measurement, (2) overlook co-execution interference between high-level policies and low-level control, and (3) often use inference metrics as a proxy for task-level efficiency. As a result, published efficiency numbers are hard to compare and hide control delays and task costs. We present EmbodiedPerf, a benchmark suite and methodology for comparable, interference-aware, and task-grounded efficiency evaluation. It covers manipulation, whole-body control, and co-execution across diverse task suites, runtimes, an</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache (↑3)</title>
+      <link>https://huggingface.co/papers/2612.40502</link>
+      <guid isPermaLink="false">0cb1f0699c8cf11d</guid>
+      <pubDate>Wed, 23 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：直击长上下文 LLM 推理的 KV 缓存瓶颈——bf16 单 token 达 147KB，本方法压至 2KB，大幅降低显存与流量开销。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：将 token 全部层 KV 压缩 64–72 倍为共享 2KB int4 码，Triton 融合核直接注意、不解包回 bf16，每层流量较 bf16 降 2.67 倍且零近似。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合长上下文高并发部署与推理优化研究者；权重冻结，单 GPU 数小时自蒸馏 KL 训练线性编解码器即可，Qwen3-4B/Llama-3.1-8B 上保留 98.8–99.3% 性能。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.40502'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.40502 · upvotes=3
+Long-context LLM inference is bottlenecked by the KV cache. On Qwen3-4B, storing one token&#x27;s keys and values in bf16 takes 147 KB, so a 24 GB GPU runs out of memory at just four concurrent 32k-token sequences (and at two on Llama-3.1-8B). We compress all layers&#x27; keys and values of a token 64-72x into a single shared 2 KB int4 code and attend to it directly in a fused Triton kernel, never unpacking keys or values back to bf16. Each layer reads only a depth-local cyclic slice of the code, cutting per-layer memory traffic 2.67x below bf16 with zero approximation. Keeping all model weights frozen, we train the lightweight linear encoder and decoder offline in a few hours on one GPU by self-distilled KL healing. Across Qwen3-4B and Llama-3.1-8B-Instruct, our 2 KB token retains 98.8-99.3% of exa</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning (↑2)</title>
+      <link>https://huggingface.co/papers/2612.41432</link>
+      <guid isPermaLink="false">36ba001a54415e7f</guid>
+      <pubDate>Wed, 23 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：LLM直接写权重远胜梯度训练，还能泛化到10万×10万迷宫，突破训练模型的规模极限。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：让LLM把算法单步写入transformer块权重并循环执行；2万权重在Maze-Hard解出100%，梯度训练为0%。</p>
+<p style='margin:4px 0'><strong>用途</strong>：面向长程算法推理任务；对权重空间编程、循环transformer与泛化机制研究者最有参考价值。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.41432'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.41432 · upvotes=2
+Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped weight-space programming. On Maze-Hard, a written transformer with 20K weights solves 100% of the test mazes, yet gradient descent on the same architecture solves 0%. Even with a 16x wider variant, trained with more computation than the strongest trained baselines, it still solves 0%. Because the loop repeats a single deterministic step, the written weights generalize far beyond the sizes they were checked on, up to a 100,000 x 100,000 maze. The same recipe carries to eight more benchmarks, wher</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] 3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements (↑16)</title>
+      <link>https://huggingface.co/papers/2612.41291</link>
+      <guid isPermaLink="false">fb7fc79a652fe5ca</guid>
+      <pubDate>Wed, 23 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：首个聚焦多轮需求变更的 3D 游戏编程智能体评测基准，弥补只测最新请求易漏检功能损坏的短板。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：基于 65 款浏览器 3D 游戏、529 条请求，按需求历史定制各版本测试并跨版本回放，评测 25 种智能体配置。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合评估智能体在迭代开发中维持历史需求与响应变更的能力，对智能体研发者与评测研究者最有参考价值。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.41291'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.41291 · upvotes=16
+Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAgentBench, a benchmark that follows 65 browser-based 3D games through 529 user requests. For each saved build, the request history determines which behaviors to test and what each test should expect. We rank agents on the delivered games and replay selected tests across builds to determine when failures first appear and whether requested changes persist. Among 25 agent configurations, the top two switched places when we added tests for earlier requirements still in force. We eva</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World? (↑2)</title>
+      <link>https://huggingface.co/papers/2612.40532</link>
+      <guid isPermaLink="false">b00c7b5c29a789ab</guid>
+      <pubDate>Wed, 23 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：首个让前沿大模型在真实世界控制双五指机械手的统一基准，直接暴露现有模型具身操作能力短板。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：统一框架下测试7个模型：每步输入3路相机图与文本状态，输出定位、移动双臂、塑形手指的工具调用，共33任务4305次试验。</p>
+<p style='margin:4px 0'><strong>用途</strong>：供具身智能研究者评估模型真实操作可靠性；最佳模型成功率45.2%，仅5任务十次全成，重复稳定性是关键短板。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.40532'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.40532 · upvotes=2
+We present WEDex, a real-world benchmark in which frontier models control a bimanual robot with two five-fingered hands. Every model uses the same harness: at each decision it sees three camera images and a text state report and answers with tool calls that locate points, move the arms and shape the hands. We evaluate seven models, each at its provider&#x27;s high reasoning setting, on 33 tasks in 4,305 trials, and a human judge scores every trial against a rubric of steps. With the full harness the best model, GPT-6.3 Astra, succeeds in 45.2% of its trials and the weakest in 4.8%. Success does not hold up across repeated trials: the best model solves 22 tasks at least once but only 5 in all ten. Over 40% of full-harness trials complete no rubric step, and those that get further most often stal</p></div>]]></description>
+    </item>
+    <item>
       <title>[GH Trending Daily] alibaba/open-code-review (Go · 419 stars today)</title>
       <link>https://github.com/alibaba/open-code-review</link>
       <guid isPermaLink="false">220b818783a68fc6</guid>
@@ -860,60 +919,6 @@ Reinforcement learning (RL) with verifiable rewards substantially improves the r
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：AI 智能体团队中自发涌现创造性与社交行为，为理解对齐与控制提供了新的研究切入点。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：OpenAI 研究并分析了多智能体团队中出现的意外创造性与社交行为及其潜在影响。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合对齐与控制研究者、多智能体系统开发者及关注 AI 行为可预测性的人员参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：OpenAI News）· <a href='https://openai.com/index/surprising-agent-behavior-in-eim1'>查看原文 ↗</a></p><p style='margin:0'>OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[TLDR AI] METR’s Anthropic report 📝, Mistral Discovery 🔬, Devin on iPhone 📱, agent oversight gaps 🔐</title>
-      <link>https://tldr.tech/ai/2026-12-23</link>
-      <guid isPermaLink="false">d5196fb8727236d8</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：METR 发布 Anthropic 评估报告、Mistral 推出 Discovery、Devin 登陆 iPhone，同时聚焦智能体监督缺口。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：TLDR AI 本期汇总四则动态：Anthropic 评估报告、Mistral Discovery 发布、Devin 移动端上线、智能体监督问题剖析。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合关注模型能力评估、新模型动态、智能体移动端使用与 AI 安全治理的从业者快速浏览。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：TLDR AI）· <a href='https://tldr.tech/ai/2026-12-23'>查看原文 ↗</a></p><p style='margin:0'>METR’s Anthropic report 📝, Mistral Discovery 🔬, Devin on iPhone 📱, agent oversight gaps 🔐</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Simon Willison] Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)</title>
-      <link>https://simonwillison.net/2026/Dec/22/opentelemetry-traces/</link>
-      <guid isPermaLink="false">2f20fe02c4f8eb06</guid>
-      <pubDate>Tue, 22 Dec 2026 23:58:27 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：OpenTelemetry 追踪为 Datasette 带来可观测性，使慢 SQL 查询可以被精确定位和修复。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：Alex Garcia 用 OTel 追踪定位基于 700 万航班数据的仪表盘中的慢 SQL，并加索引修复，同时演示三款相关插件。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合 Datasette 用户排查 SQL 性能；插件支持本地调试、导出至 OTLP 端点及 JSON/Parquet 存档。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/22/opentelemetry-traces/'>查看原文 ↗</a></p><p style='margin:0'>Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today&#x27;s Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7 million flights, then fixes it with indexes. The video features these plugins, all created by Alex: datasette-otel-viewer for debugging traces locally datasette-otel-otlp-exporter for sending them to OTLP endpoints datasette-otel-file-exporter for exporting traces to JSON or Parquet, locally or in S3 Tags: youtube , datasette , alex-garcia , opentelemetry</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Simon Willison] datasette-export-database 0.3a3</title>
-      <link>https://simonwillison.net/2026/Dec/22/datasette-export-database/</link>
-      <guid isPermaLink="false">9fd9a2052c4e744f</guid>
-      <pubDate>Tue, 22 Dec 2026 23:57:20 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该 Datasette 插件修复了恶意文件名可触发代码执行的安全漏洞，且由 Claude Opus 5.6 发现，体现 AI 辅助审查价值。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：发布 0.3a3 版，修复导出含恶意文件名的数据库时可能导致代码执行的 bug（issue #8）。</p>
-<p style='margin:4px 0'><strong>用途</strong>：使用 Datasette 数据库导出插件的用户应升级；关注 AI 发现安全漏洞案例者值得参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/22/datasette-export-database/'>查看原文 ↗</a></p><p style='margin:0'>Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Simon Willison] llm-anthropic 0.32</title>
-      <link>https://simonwillison.net/2026/Dec/22/llm-anthropic/</link>
-      <guid isPermaLink="false">03d50b2d680d8885</guid>
-      <pubDate>Tue, 22 Dec 2026 23:53:09 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Simon Willison 的 LLM 命令行工具 Anthropic 插件更新，跟进最新 Claude 模型系列。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：发布 llm-anthropic 0.32 版本，新增支持 claude-opus-5.6 和 claude-sonnet-5.6 两个模型。</p>
-<p style='margin:4px 0'><strong>用途</strong>：通过 LLM 工具调用 Anthropic 模型的开发者可升级此插件，在命令行中使用新模型。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/22/llm-anthropic/'>查看原文 ↗</a></p><p style='margin:0'>Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Simon Willison] asgi-gzip 0.4</title>
-      <link>https://simonwillison.net/2026/Dec/22/asgi-gzip/</link>
-      <guid isPermaLink="false">85e4b8d3a11aea83</guid>
-      <pubDate>Tue, 22 Dec 2026 23:49:26 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：独立移植 Starlette 的 gzip 压缩中间件，并用刮取机制监控上游变化，便于持续保持同步。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：0.4 版跟进 Starlette 最新实现，大响应的压缩任务改为在线程中运行（Pyodide 因不支持多线程除外）。</p>
-<p style='margin:4px 0'><strong>用途</strong>：为不依赖 Starlette 全栈的 ASGI 应用提供 gzip 响应压缩，Pyodide 浏览器环境亦可使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/22/asgi-gzip/'>查看原文 ↗</a></p><p style='margin:0'>Release: asgi-gzip 0.4 My asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me to changes in that library. This release catches up to Starlette&#x27;s most recent implementation , including running compression tasks for large responses in a thread (except for in Pyodide, since that platform doesn&#x27;t support additional threads). Tags: starlette , gzip , asgi , pyodide</p></div>]]></description>
-    </item>
-    <item>
-      <title>[xAI] SpaceXSI is a Leader in The Forrester Wave™ for Agentic Development Platforms, Q4 2026. We receive...</title>
-      <link>https://x.com/SpaceXSI/status/2135486869874081979</link>
-      <guid isPermaLink="false">4dea39018cbc69a2</guid>
-      <pubDate>Tue, 22 Dec 2026 21:25:19 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：获评 Forrester Wave™ 智能体开发平台（2026 Q4）领导者，其企业级 Agent 开发平台竞争力获权威评估背书。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：在现有产品与战略两大类获最高总分，安全合规、跨 Agent 与 SDLC 的多智能体编排、模型选择/可移植/路由评分居首。</p>
-<p style='margin:4px 0'><strong>用途</strong>：正在选型企业级智能体开发平台、重视安全合规与多 Agent 编排能力的团队，可参考其发布报告。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：xAI）· <a href='https://x.com/SpaceXSI/status/2135486869874081979'>查看原文 ↗</a></p><p style='margin:0'>SpaceXSI is a Leader in The Forrester Wave™ for Agentic Development Platforms, Q4 2026. We received the highest overall scores for both the Current Offering and Strategy categories. This included top scores for criteria such as Security, Privacy, and Compliance Controls; Multiagent Orchestration Across Agents and SDLC; and Model Choice, Portability, and Routing. Read the report: grok.com/resources/forr… 💬 41 🔄 89 ❤️ 746 👀 172717 📊 111 ⚡ Powered by xgo.ing</p></div>]]></description>
     </item>
   </channel>
 </rss>

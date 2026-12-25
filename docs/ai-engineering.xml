@@ -5,8 +5,17 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml</link>
     <description>Simon Willison / Lil'Log / Anthropic Eng / DeepMind / Google Research / BAIR / TLDR AI / Ollama / HN / r/LocalLLaMA</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 25 Dec 2026 06:31:03 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 09:32:38 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[HN Show] Show HN: Ravens - Start a task in one AI, pick it up in another</title>
+      <link>https://ravens.run/</link>
+      <guid isPermaLink="false">e67614d114231cce</guid>
+      <pubDate>Fri, 25 Dec 2026 08:06:54 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：解决 AI 工具间任务割裂问题，让跨 AI 协作可接续，值得关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：发布 Ravens（Show HN），支持在一个 AI 中开始任务，再到另一个 AI 中继续处理。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合同时使用多个 AI 工具、需要任务跨工具交接的开发者和重度用户。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://ravens.run/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[HN Show] Show HN: I turned my personal site into a 5-floor concrete listening club</title>
       <link>https://me.rawshn.com/</link>
@@ -537,15 +546,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：自动化平台 n8n 团队推出开源桌面应用 Werk，为运行 AI 编码代理提供专门工具，值得关注。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：发布开源桌面端应用，核心功能是运行编码代理，代码已在 GitHub 开放。</p>
 <p style='margin:4px 0'><strong>用途</strong>：需要在桌面环境中运行、管理 AI 编码代理的开发者，可从 GitHub 获取使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/n8n-io/werk'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: DuoInput – share one keyboard and mouse between Mac and Windows</title>
-      <link>https://github.com/Eginn-33/DuoInput</link>
-      <guid isPermaLink="false">4d4b1dee393c4353</guid>
-      <pubDate>Mon, 21 Dec 2026 15:01:32 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为同时使用 Mac 与 Windows 双电脑的用户提供软件级键鼠共享方案，免购置硬件 KVM 切换器。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：作者在 GitHub 开源 DuoInput，实现一套键盘和鼠标在 Mac 与 Windows 两台电脑间共用。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合双机办公、跨平台开发者等用户，可从 GitHub 获取并替代物理切换硬件。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/Eginn-33/DuoInput'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
   </channel>
 </rss>
