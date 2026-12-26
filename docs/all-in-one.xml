@@ -5,7 +5,7 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml</link>
     <description>精选 AI 一手信源与趋势仓库订阅源（Trendshift / GitHub Trending / HF Daily Papers / 模型与工程博客），每条保留原文并附 GLM-5.3-Flash 结构化中文导读。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 26 Dec 2026 12:34:32 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 15:34:52 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>[HelloGitHub] SimonSchubert/omalauncher (Kotlin)</title>
@@ -16,6 +16,42 @@
 <p style='margin:4px 0'><strong>做了什么</strong>：用 Kotlin 开发的 Android 启动器，可安装 Arch Linux 并以独立窗口运行 Linux 应用，内置 23 款主题。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合想在安卓手机上体验 Linux 应用或 Arch 环境的开发者与极客，安装启动器后即可使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HelloGitHub）· <a href='https://github.com/SimonSchubert/omalauncher'>查看原文 ↗</a></p><p style='margin:0'>在安卓手机上运行 Arch Linux
 这是一款用 Kotlin 开发的 Android 启动器，无需 ROOT 即可安装 Arch Linux，以独立窗口运行 Linux 应用。它内置 23 款主题</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] Panniantong/Agent-Reach</title>
+      <link>https://github.com/Panniantong/Agent-Reach</link>
+      <guid isPermaLink="false">c459ff17da5cb0ce</guid>
+      <pubDate>Sat, 26 Dec 2026 15:33:09 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：开源项目 Agent-Reach 登上 Trendshift Daily 趋势榜，反映近期社区关注度上升，方向指向 Agent 能力触达。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：本次源内容仅含 GitHub 仓库链接与上榜信息，未提供技术细节，具体实现以仓库 README 为准。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合关注 AI Agent 生态的开发者点开仓库链接自行验证；本导读不添加未证实功能描述。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/Panniantong/Agent-Reach'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Moshammer – FOSS Mosh and SSH Client for iOS</title>
+      <link>https://github.com/grlbrwrg/moshammer</link>
+      <guid isPermaLink="false">be5864ec1341418f</guid>
+      <pubDate>Sat, 26 Dec 2026 15:10:03 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将开源的 Mosh 与 SSH 客户端带入 iOS 平台，为移动端远程终端访问提供 FOSS（自由开源）选择。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：开发者发布名为 Moshammer 的开源项目，实现 iOS 上的 Mosh 和 SSH 客户端，代码托管于 GitHub。</p>
+<p style='margin:4px 0'><strong>用途</strong>：iPhone/iPad 用户可通过 Mosh 或 SSH 协议远程连接服务器，适合开发者与运维人员关注使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/grlbrwrg/moshammer'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Lodge – Open-source alternative to Palantir Foundry</title>
+      <link>https://github.com/lodge-data/lodge</link>
+      <guid isPermaLink="false">ce431f9612c1dc86</guid>
+      <pubDate>Sat, 26 Dec 2026 14:48:23 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为商业闭源数据平台 Palantir Foundry 提供开源替代选项，值得关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：发布开源项目 Lodge，定位为 Palantir Foundry 的替代方案，代码托管于 GitHub。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合寻找 Foundry 开源替代、偏好自建数据平台的团队试用与评估。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/lodge-data/lodge'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: ES3D – Making 3D files up to 700 times smaller</title>
+      <link>https://news.ycombinator.com/item?id=51061491</link>
+      <guid isPermaLink="false">d9c040dfce050a0b</guid>
+      <pubDate>Sat, 26 Dec 2026 14:36:22 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：宣称可将3D文件最多缩小700倍，直击3D资源体积大、传输加载慢的行业痛点。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：作者以Show HN发布ES3D项目，主打大幅压缩3D文件体积的方案。</p>
+<p style='margin:4px 0'><strong>用途</strong>：需要轻量化3D模型加载与传输的开发者及Web、游戏等场景值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://news.ycombinator.com/item?id=51061491'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
     <item>
       <title>[GH Trending Weekly] google/GNM (Python · 7,767 stars this week)</title>
@@ -358,6 +394,15 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：完整公开插件开发到发布的全流程，显著降低为 Datasette 扩展功能的门槛。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：用 datasette-plugin cookiecutter 模板、GitHub Actions 与 Claude Code 构建插件，示例 sparklines 将 JSON 数字数组渲染为内联迷你图表。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合想开发发布 Datasette 插件的人照搬；sparklines 已上架 PyPI，可在 Datasette Lite 直接试用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/25/building-datasette-plugins/'>查看原文 ↗</a></p><p style='margin:0'>How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines , which turns JSON arrays of numbers into little inline charts. It&#x27;s on PyPI and you can try it in Datasette Lite . Tags: youtube , datasette</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Simon Willison] datasette-sparklines 0.1</title>
+      <link>https://simonwillison.net/2026/Dec/25/datasette-sparklines/</link>
+      <guid isPermaLink="false">35123ac10e37fc21</guid>
+      <pubDate>Fri, 25 Dec 2026 08:57:27 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Datasette 生态新增 sparklines 插件，0.1 为首个发布版本，值得关注其数据可视化方向。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：作者发布 datasette-sparklines 0.1，该插件是其录制视频过程中同步构建的成果。</p>
+<p style='margin:4px 0'><strong>用途</strong>：面向 Datasette 用户与插件开发者，可通过 Datasette 插件机制安装体验。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/25/datasette-sparklines/'>查看原文 ↗</a></p><p style='margin:0'>Release: datasette-sparklines 0.1 The plugin I built while recording this video . Tags: datasette</p></div>]]></description>
     </item>
     <item>
       <title>[HN Show] Show HN: Ravens - Start a task in one AI, pick it up in another</title>
@@ -862,51 +907,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：VoltAgent 出品的 awesome 系列清单，聚焦 design-md 资源，值得关注设计规范沉淀的开发者。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：以 Markdown 形式汇总设计相关资源，形成结构化、易检索的精选目录。</p>
 <p style='margin:4px 0'><strong>用途</strong>：前端/设计师及用 AI 编程工具生成界面的用户可查阅、复用其中条目。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/VoltAgent/awesome-design-md'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] mlflow/mlflow</title>
-      <link>https://github.com/mlflow/mlflow</link>
-      <guid isPermaLink="false">d1da8a0324f3d53a</guid>
-      <pubDate>Thu, 24 Dec 2026 00:24:22 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：MLflow 是管理机器学习生命周期的主流开源平台，是 MLOps 领域的代表性工具。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：以开源仓库形式持续维护，提供实验追踪、模型注册与部署管理等核心能力。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合数据科学家与 ML 工程团队记录训练实验、版本化管理模型并简化上线流程。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/mlflow/mlflow'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] bex-co/beancount-io</title>
-      <link>https://github.com/bex-co/beancount-io</link>
-      <guid isPermaLink="false">5d2e2cb2ed3681ef</guid>
-      <pubDate>Thu, 24 Dec 2026 00:24:22 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Beancount 生态新仓库登上 GitHub 趋势榜，反映纯文本复式记账工具持续受关注。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：bex-co 发布 beancount-io 开源仓库；源内容未披露具体功能与技术细节。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合关注 Beancount 或纯文本记账的开发者前往仓库查看详情。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/bex-co/beancount-io'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[TLDR AI] OpenAI sound gen 📢, Animating Worlds 🎬, taming reward seeking 🔐</title>
-      <link>https://tldr.tech/ai/2026-12-24</link>
-      <guid isPermaLink="false">5aeda7e45dcaaf7b</guid>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：本期聚焦 OpenAI 声音生成、世界动画与奖励寻求行为治理，横跨生成模型与 AI 安全两条前沿线。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：OpenAI 推出声音生成相关能力；展示世界动画生成方向；探讨如何驯服模型的奖励寻求行为。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合关注多模态生成落地与模型对齐安全的研究者、开发者及产品团队快速浏览。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：TLDR AI）· <a href='https://tldr.tech/ai/2026-12-24'>查看原文 ↗</a></p><p style='margin:0'>OpenAI sound gen 📢, Animating Worlds 🎬, taming reward seeking 🔐</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Simon Willison] Datasette Edit (Datasette Advent Day 23)</title>
-      <link>https://simonwillison.net/2026/Dec/23/datasette-edit/</link>
-      <guid isPermaLink="false">3feabf4620471088</guid>
-      <pubDate>Wed, 23 Dec 2026 23:55:15 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将 Datasette 演进为纯浏览器端工具，可在本地私密完成 SQLite 数据库的创建、修改与清洗，兼顾隐私与低门槛。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：由 Datasette Lite（WebAssembly + Pyodide）演化而来，提供全浏览器内编辑能力，并可选接入 OpenRouter 账号实现 AI 辅助探索与清洗。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合需私密处理 SQLite 文件的用户，直接访问 edit.datasette.io 即可在浏览器中使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/23/datasette-edit/'>查看原文 ↗</a></p><p style='margin:0'>Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io ) provides a new way to use Datasette that&#x27;s designed to help create, modify, and clean SQLite database files. Datasette Edit evolved from Datasette Lite - Datasette in your browser using WebAssembly and Pyodide - but with the new goal of supporting private file manipulation using editing tools that run entirely in your browser. Datasette Edit can optionally provide AI-powered exploration and cleaning operations, using a Datasette Agent backend that runs against your existing OpenRouter account. Tags: projects , youtube , datasette , webassembly , pyodide , datasette-lite , openrouter , datasette-agent</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Elaris – A UX focused browser powered by Ladybird</title>
-      <link>https://www.elarisbrowser.com/</link>
-      <guid isPermaLink="false">247c88dc66816bfa</guid>
-      <pubDate>Wed, 23 Dec 2026 21:16:35 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：在 Chromium 主导的市场中，基于独立引擎 Ladybird 打造浏览器，提供了差异化选择。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：发布 Elaris 浏览器，底层采用 Ladybird 引擎，定位为以用户体验为核心的浏览器。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合关注非主流浏览器引擎、Web 多样性与 UX 的开发者和早期采用者试用体验。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://www.elarisbrowser.com/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
   </channel>
 </rss>

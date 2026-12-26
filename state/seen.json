@@ -10,6 +10,17 @@
     "published": 1798305931.0,
     "ai_summary": "- **意义**：降低在安卓设备上使用 Linux 的门槛，无需 ROOT 即可在手机上运行 Arch Linux，值得关注。\n- **做了什么**：用 Kotlin 开发的 Android 启动器，可安装 Arch Linux 并以独立窗口运行 Linux 应用，内置 23 款主题。\n- **用途**：适合想在安卓手机上体验 Linux 应用或 Arch 环境的开发者与极客，安装启动器后即可使用。"
   },
+  "c459ff17da5cb0ce": {
+    "guid": "c459ff17da5cb0ce",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "Panniantong/Agent-Reach",
+    "link": "https://github.com/Panniantong/Agent-Reach",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798299189.318198,
+    "ai_summary": "- **意义**：开源项目 Agent-Reach 登上 Trendshift Daily 趋势榜，反映近期社区关注度上升，方向指向 Agent 能力触达。\n- **做了什么**：本次源内容仅含 GitHub 仓库链接与上榜信息，未提供技术细节，具体实现以仓库 README 为准。\n- **用途**：适合关注 AI Agent 生态的开发者点开仓库链接自行验证；本导读不添加未证实功能描述。"
+  },
   "6b0616ec5438bd0d": {
     "guid": "6b0616ec5438bd0d",
     "source_id": "gh-trending-weekly",
@@ -3915,6 +3926,39 @@
     "published": 1797102000.0,
     "ai_summary": "- **意义**：现有基准只看任务是否通过，忽视冗余混乱的“意大利面条式”代码；该基准首次直接衡量编码智能体产出的下游可维护性。\n- **做了什么**：两阶段基准，在 30 个任务族中构建者按累积需求建仓库，独立维护者以 20 轮预算解维护任务，用 Future Pass@20 和 token 成本评估。\n- **用途**：用于评估编码智能体生成仓库的长期质量，智能体开发者与基准评测研究者最值得关注。"
   },
+  "be5864ec1341418f": {
+    "guid": "be5864ec1341418f",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Moshammer – FOSS Mosh and SSH Client for iOS",
+    "link": "https://github.com/grlbrwrg/moshammer",
+    "original_text": "Comments",
+    "published": 1798297803.0,
+    "ai_summary": "- **意义**：将开源的 Mosh 与 SSH 客户端带入 iOS 平台，为移动端远程终端访问提供 FOSS（自由开源）选择。\n- **做了什么**：开发者发布名为 Moshammer 的开源项目，实现 iOS 上的 Mosh 和 SSH 客户端，代码托管于 GitHub。\n- **用途**：iPhone/iPad 用户可通过 Mosh 或 SSH 协议远程连接服务器，适合开发者与运维人员关注使用。"
+  },
+  "ce431f9612c1dc86": {
+    "guid": "ce431f9612c1dc86",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Lodge – Open-source alternative to Palantir Foundry",
+    "link": "https://github.com/lodge-data/lodge",
+    "original_text": "Comments",
+    "published": 1798296503.0,
+    "ai_summary": "- **意义**：为商业闭源数据平台 Palantir Foundry 提供开源替代选项，值得关注。\n- **做了什么**：发布开源项目 Lodge，定位为 Palantir Foundry 的替代方案，代码托管于 GitHub。\n- **用途**：适合寻找 Foundry 开源替代、偏好自建数据平台的团队试用与评估。"
+  },
+  "d9c040dfce050a0b": {
+    "guid": "d9c040dfce050a0b",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: ES3D – Making 3D files up to 700 times smaller",
+    "link": "https://news.ycombinator.com/item?id=51061491",
+    "original_text": "Comments",
+    "published": 1798295782.0,
+    "ai_summary": "- **意义**：宣称可将3D文件最多缩小700倍，直击3D资源体积大、传输加载慢的行业痛点。\n- **做了什么**：作者以Show HN发布ES3D项目，主打大幅压缩3D文件体积的方案。\n- **用途**：需要轻量化3D模型加载与传输的开发者及Web、游戏等场景值得关注。"
+  },
   "5c750274cde5e0ae": {
     "guid": "5c750274cde5e0ae",
     "source_id": "hn-show",
@@ -4123,6 +4167,17 @@
     "original_text": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines , which turns JSON arrays of numbers into little inline charts. It's on PyPI and you can try it in Datasette Lite . Tags: youtube , datasette",
     "published": 1798198314.0,
     "ai_summary": "- **意义**：完整公开插件开发到发布的全流程，显著降低为 Datasette 扩展功能的门槛。\n- **做了什么**：用 datasette-plugin cookiecutter 模板、GitHub Actions 与 Claude Code 构建插件，示例 sparklines 将 JSON 数字数组渲染为内联迷你图表。\n- **用途**：适合想开发发布 Datasette 插件的人照搬；sparklines 已上架 PyPI，可在 Datasette Lite 直接试用。"
+  },
+  "35123ac10e37fc21": {
+    "guid": "35123ac10e37fc21",
+    "source_id": "simon-willison",
+    "source_name": "Simon Willison",
+    "channel": "ai-engineering",
+    "title": "datasette-sparklines 0.1",
+    "link": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/",
+    "original_text": "Release: datasette-sparklines 0.1 The plugin I built while recording this video . Tags: datasette",
+    "published": 1798189047.0,
+    "ai_summary": "- **意义**：Datasette 生态新增 sparklines 插件，0.1 为首个发布版本，值得关注其数据可视化方向。\n- **做了什么**：作者发布 datasette-sparklines 0.1，该插件是其录制视频过程中同步构建的成果。\n- **用途**：面向 Datasette 用户与插件开发者，可通过 Datasette 插件机制安装体验。"
   },
   "e67614d114231cce": {
     "guid": "e67614d114231cce",

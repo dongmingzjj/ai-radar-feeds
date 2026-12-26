@@ -5,7 +5,7 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml</link>
     <description>Trendshift 实时趋势/Signal + GitHub Trending + 近 30 天新热 AI 仓库 + HelloGitHub</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 26 Dec 2026 12:34:32 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 15:34:52 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>[HelloGitHub] SimonSchubert/omalauncher (Kotlin)</title>
@@ -16,6 +16,15 @@
 <p style='margin:4px 0'><strong>做了什么</strong>：用 Kotlin 开发的 Android 启动器，可安装 Arch Linux 并以独立窗口运行 Linux 应用，内置 23 款主题。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合想在安卓手机上体验 Linux 应用或 Arch 环境的开发者与极客，安装启动器后即可使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HelloGitHub）· <a href='https://github.com/SimonSchubert/omalauncher'>查看原文 ↗</a></p><p style='margin:0'>在安卓手机上运行 Arch Linux
 这是一款用 Kotlin 开发的 Android 启动器，无需 ROOT 即可安装 Arch Linux，以独立窗口运行 Linux 应用。它内置 23 款主题</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] Panniantong/Agent-Reach</title>
+      <link>https://github.com/Panniantong/Agent-Reach</link>
+      <guid isPermaLink="false">c459ff17da5cb0ce</guid>
+      <pubDate>Sat, 26 Dec 2026 15:33:09 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：开源项目 Agent-Reach 登上 Trendshift Daily 趋势榜，反映近期社区关注度上升，方向指向 Agent 能力触达。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：本次源内容仅含 GitHub 仓库链接与上榜信息，未提供技术细节，具体实现以仓库 README 为准。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合关注 AI Agent 生态的开发者点开仓库链接自行验证；本导读不添加未证实功能描述。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/Panniantong/Agent-Reach'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
     </item>
     <item>
       <title>[GH Trending Weekly] google/GNM (Python · 7,767 stars this week)</title>
@@ -538,15 +547,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Python 生态数据校验的基础库，GitHub 热榜活跃（今日 34 星），值得持续关注。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：基于 Python 类型提示实现数据验证，自动校验数据是否符合声明的类型约束。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合 API 参数校验、配置管理等场景，需要数据验证的 Python 开发者值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/pydantic/pydantic'>查看原文 ↗</a></p><p style='margin:0'>Python · 34 stars today — Data validation using Python type hints</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Daily] mlflow/mlflow (Python · 14 stars today)</title>
-      <link>https://github.com/mlflow/mlflow</link>
-      <guid isPermaLink="false">e412dcb491f8eac8</guid>
-      <pubDate>Thu, 24 Dec 2026 00:24:23 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：开源 AI 工程平台，统一覆盖 Agents、LLM 与传统 ML 模型的管理需求。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提供调试、评估、监控与优化能力，并支持成本控制及模型与数据的访问管理。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合各规模团队构建运维生产级 AI 应用，需统一管控模型与数据者尤甚。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/mlflow/mlflow'>查看原文 ↗</a></p><p style='margin:0'>Python · 14 stars today — The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.</p></div>]]></description>
     </item>
   </channel>
 </rss>
