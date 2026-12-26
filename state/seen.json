@@ -1,4 +1,15 @@
 {
+  "9f9d57ec31749cdf": {
+    "guid": "9f9d57ec31749cdf",
+    "source_id": "hellogithub",
+    "source_name": "HelloGitHub",
+    "channel": "trending-repos",
+    "title": "SimonSchubert/omalauncher (Kotlin)",
+    "link": "https://github.com/SimonSchubert/omalauncher",
+    "original_text": "在安卓手机上运行 Arch Linux\n这是一款用 Kotlin 开发的 Android 启动器，无需 ROOT 即可安装 Arch Linux，以独立窗口运行 Linux 应用。它内置 23 款主题",
+    "published": 1798305931.0,
+    "ai_summary": "- **意义**：降低在安卓设备上使用 Linux 的门槛，无需 ROOT 即可在手机上运行 Arch Linux，值得关注。\n- **做了什么**：用 Kotlin 开发的 Android 启动器，可安装 Arch Linux 并以独立窗口运行 Linux 应用，内置 23 款主题。\n- **用途**：适合想在安卓手机上体验 Linux 应用或 Arch 环境的开发者与极客，安装启动器后即可使用。"
+  },
   "a1fac3d1be32723a": {
     "guid": "a1fac3d1be32723a",
     "source_id": "trendshift-home",
@@ -3848,6 +3859,28 @@
     "original_text": "arXiv:2612.25624 · upvotes=3\nCoding agents increasingly build repositories whose code becomes the starting point for future work, yet benchmarks usually score only passing immediate tests. This overlooks verbose, duplicated, or tangled spaghetti code until a later maintainer must understand or extend it. To measure downstream maintainability directly, we present SpaghettiCodeBench, a two-stage benchmark that decouples from-zero repository construction from independent maintenance. Across 30 task families, builders construct repositories over cumulative requirements, and independent maintainers then solve future maintenance tasks under a fixed 20-turn budget on each repository and a clean reference. We evaluate maintainability primarily through maintenance success (Future Pass@20) and token cost relative to the referen",
     "published": 1797102000.0,
     "ai_summary": "- **意义**：现有基准只看任务是否通过，忽视冗余混乱的“意大利面条式”代码；该基准首次直接衡量编码智能体产出的下游可维护性。\n- **做了什么**：两阶段基准，在 30 个任务族中构建者按累积需求建仓库，独立维护者以 20 轮预算解维护任务，用 Future Pass@20 和 token 成本评估。\n- **用途**：用于评估编码智能体生成仓库的长期质量，智能体开发者与基准评测研究者最值得关注。"
+  },
+  "03e5a17cd5750000": {
+    "guid": "03e5a17cd5750000",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Serious Games Week – poker, chess, Go, bridge, Ultimate, racing, flight",
+    "link": "https://github.com/sim-museum/serious-games-week",
+    "original_text": "Comments",
+    "published": 1798270655.0,
+    "ai_summary": "- **意义**：以“严肃游戏”为主题，集中呈现扑克、国际象棋、围棋、桥牌、极限飞盘、竞速、飞行等经典博弈与模拟题材，值得关注。\n- **做了什么**：在 GitHub（sim-museum）发布 Serious Games Week 专题仓库，汇总上述多类游戏的集中展示或活动内容。\n- **用途**：适合对博弈策略、游戏模拟感兴趣的开发者与爱好者浏览，寻找相关开源游戏项目的参考与灵感。"
+  },
+  "3ce418120a08e5fd": {
+    "guid": "3ce418120a08e5fd",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Minesweeper on a Torus",
+    "link": "https://pj-corridor.net/side-six/torus-minesweeper.html",
+    "original_text": "Comments",
+    "published": 1798266656.0,
+    "ai_summary": "- **意义**：将经典扫雷移植到环面拓扑棋盘上，边界环绕机制为老游戏带来新的策略趣味。\n- **做了什么**：开发者发布了一款网页版“环面扫雷”，棋盘边缘相互连接形成闭合曲面。\n- **用途**：适合喜欢扫雷、数学拓扑或解谜游戏的用户在线体验，HN 创客社区可参考借鉴。"
   },
   "f0ff525672cf87bc": {
     "guid": "f0ff525672cf87bc",

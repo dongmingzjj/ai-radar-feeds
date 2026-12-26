@@ -5,8 +5,18 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml</link>
     <description>Trendshift 实时趋势/Signal + GitHub Trending + 近 30 天新热 AI 仓库 + HelloGitHub</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 26 Dec 2026 06:33:34 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 09:33:56 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[HelloGitHub] SimonSchubert/omalauncher (Kotlin)</title>
+      <link>https://github.com/SimonSchubert/omalauncher</link>
+      <guid isPermaLink="false">9f9d57ec31749cdf</guid>
+      <pubDate>Sat, 26 Dec 2026 17:25:31 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：降低在安卓设备上使用 Linux 的门槛，无需 ROOT 即可在手机上运行 Arch Linux，值得关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：用 Kotlin 开发的 Android 启动器，可安装 Arch Linux 并以独立窗口运行 Linux 应用，内置 23 款主题。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合想在安卓手机上体验 Linux 应用或 Arch 环境的开发者与极客，安装启动器后即可使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HelloGitHub）· <a href='https://github.com/SimonSchubert/omalauncher'>查看原文 ↗</a></p><p style='margin:0'>在安卓手机上运行 Arch Linux
+这是一款用 Kotlin 开发的 Android 启动器，无需 ROOT 即可安装 Arch Linux，以独立窗口运行 Linux 应用。它内置 23 款主题</p></div>]]></description>
+    </item>
     <item>
       <title>[Trendshift Daily] pingdotgg/t3os</title>
       <link>https://github.com/pingdotgg/t3os</link>
@@ -537,15 +547,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：MLflow 是管理机器学习生命周期的主流开源平台，是 MLOps 领域的代表性工具。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：以开源仓库形式持续维护，提供实验追踪、模型注册与部署管理等核心能力。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合数据科学家与 ML 工程团队记录训练实验、版本化管理模型并简化上线流程。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/mlflow/mlflow'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] bex-co/beancount-io</title>
-      <link>https://github.com/bex-co/beancount-io</link>
-      <guid isPermaLink="false">5d2e2cb2ed3681ef</guid>
-      <pubDate>Thu, 24 Dec 2026 00:24:22 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Beancount 生态新仓库登上 GitHub 趋势榜，反映纯文本复式记账工具持续受关注。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：bex-co 发布 beancount-io 开源仓库；源内容未披露具体功能与技术细节。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合关注 Beancount 或纯文本记账的开发者前往仓库查看详情。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/bex-co/beancount-io'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
     </item>
   </channel>
 </rss>

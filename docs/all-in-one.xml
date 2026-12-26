@@ -5,8 +5,36 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml</link>
     <description>精选 AI 一手信源与趋势仓库订阅源（Trendshift / GitHub Trending / HF Daily Papers / 模型与工程博客），每条保留原文并附 GLM-5.3-Flash 结构化中文导读。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 26 Dec 2026 06:33:34 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 09:33:56 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[HelloGitHub] SimonSchubert/omalauncher (Kotlin)</title>
+      <link>https://github.com/SimonSchubert/omalauncher</link>
+      <guid isPermaLink="false">9f9d57ec31749cdf</guid>
+      <pubDate>Sat, 26 Dec 2026 17:25:31 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：降低在安卓设备上使用 Linux 的门槛，无需 ROOT 即可在手机上运行 Arch Linux，值得关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：用 Kotlin 开发的 Android 启动器，可安装 Arch Linux 并以独立窗口运行 Linux 应用，内置 23 款主题。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合想在安卓手机上体验 Linux 应用或 Arch 环境的开发者与极客，安装启动器后即可使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HelloGitHub）· <a href='https://github.com/SimonSchubert/omalauncher'>查看原文 ↗</a></p><p style='margin:0'>在安卓手机上运行 Arch Linux
+这是一款用 Kotlin 开发的 Android 启动器，无需 ROOT 即可安装 Arch Linux，以独立窗口运行 Linux 应用。它内置 23 款主题</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Serious Games Week – poker, chess, Go, bridge, Ultimate, racing, flight</title>
+      <link>https://github.com/sim-museum/serious-games-week</link>
+      <guid isPermaLink="false">03e5a17cd5750000</guid>
+      <pubDate>Sat, 26 Dec 2026 07:37:35 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：以“严肃游戏”为主题，集中呈现扑克、国际象棋、围棋、桥牌、极限飞盘、竞速、飞行等经典博弈与模拟题材，值得关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：在 GitHub（sim-museum）发布 Serious Games Week 专题仓库，汇总上述多类游戏的集中展示或活动内容。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合对博弈策略、游戏模拟感兴趣的开发者与爱好者浏览，寻找相关开源游戏项目的参考与灵感。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/sim-museum/serious-games-week'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Minesweeper on a Torus</title>
+      <link>https://pj-corridor.net/side-six/torus-minesweeper.html</link>
+      <guid isPermaLink="false">3ce418120a08e5fd</guid>
+      <pubDate>Sat, 26 Dec 2026 06:30:56 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将经典扫雷移植到环面拓扑棋盘上，边界环绕机制为老游戏带来新的策略趣味。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：开发者发布了一款网页版“环面扫雷”，棋盘边缘相互连接形成闭合曲面。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合喜欢扫雷、数学拓扑或解谜游戏的用户在线体验，HN 创客社区可参考借鉴。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://pj-corridor.net/side-six/torus-minesweeper.html'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[Simon Willison] Quoting Sholto Douglas, Anthropic</title>
       <link>https://simonwillison.net/2026/Dec/26/sholto-douglas/</link>
@@ -885,36 +913,6 @@ Camera redirection aims to replay a monocular source video along a target trajec
 <p style='margin:4px 0'><strong>做了什么</strong>：用同规模骨干（Qwen3-VL-8B 与 Wan2.2-TI2V-5B）配相同 638M 流匹配动作专家，同数据同调度训练 Q-VLA 与 W-WAM；W-WAM 在 114 项任务中赢 62 项。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适用于机器人策略架构与训练范式研究，关注 VLA 与世界模型路线取舍的研究者值得细读。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.41454'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.41454 · upvotes=8
 Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on two pretrained backbones of comparable scale: Qwen3-VL-8B, and Wan2.2-TI2V-5B with its frozen 5.7B UMT5-XXL text encoder. We pair each backbone with an independently trained 638M-parameter flow-matching action expert of identical design, and train the resulting policies, Q-VLA and W-WAM, on the same robot demonstrations and training schedules. Following Fast-WAM, W-WAM predicts future frames only during training, so both policies generate actions directly from the current observation at inference. W-WAM beats Q-VLA on most tasks: it wins 62 of 114 tasks across LIBERO, Robo</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] PixRenderer: VAE-Free Streaming Generative Reference Rendering (↑19)</title>
-      <link>https://huggingface.co/papers/2612.41443</link>
-      <guid isPermaLink="false">064c9a870af0c9ee</guid>
-      <pubDate>Wed, 23 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：移除生成式渲染中的 3D VAE 瓶颈，解决输入慢、输出被参考色调污染、解码延迟高于去噪等交互痛点。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：推出 PixRenderer，5B 参数流式渲染器，推理全程不用 VAE，经随机变色参考学习几何并在去噪步骤间复用结构编码。</p>
-<p style='margin:4px 0'><strong>用途</strong>：将游戏引擎/模拟器粗输出实时转为照片级视频，参考可为深度图至粗略框，适合实时生成开发者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.41443'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.41443 · upvotes=19
-Generative reference renderers turn the rough output of a game engine or simulator into photorealistic video. Interactive use asks for efficiency, since each chunk must appear with little delay, and for controllability, since a reference can be anything from a precise depth map to a few coarse boxes. The 3D VAE in current renderers works against both: it slows down the input, tints the output with the colours of the reference, and takes longer to decode a chunk than few-step denoising takes to generate it. We present PixRenderer, a 5B VAE-free streaming generative renderer that runs entirely without one at inference. For the input, VAE-Free In-Context Structure Conditioning learns geometry from references with randomly changed colours and reuses the encoded structure across denoising steps</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Nesterov Policy Optimization (↑3)</title>
-      <link>https://huggingface.co/papers/2612.41057</link>
-      <guid isPermaLink="false">dc4e49ef8699807f</guid>
-      <pubDate>Wed, 23 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：针对可验证奖励RL中离策略训练导致任务能力与通用能力（困惑度）失衡的痛点，提供稳定方案。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：基于策略镜像下降结合Nesterov更新，提出离策略RL算法NPO，修复GRPO等方法任务精度崩塌与困惑度漂移。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用于异步rollout、策略过时等真实离策略训练场景，适合做大模型RL推理训练的研究者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.41057'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.41057 · upvotes=3
-Reinforcement learning (RL) with verifiable rewards substantially improves the reasoning ability of large language models (LLMs), yet realistic off-policy training, characterized by asynchronous rollouts, policy staleness, and training-inference mismatch, exposes a sharp trade-off between advancing task-specific capability and preserving general capability (measured by perplexity on general pre-training text). In this regime, widely used algorithms such as GRPO and Score Centering variants suffer severe instability: task accuracy collapses while general-text perplexity drifts substantially. To maximize task-specific gains while keeping general capability intact, we propose Nesterov Policy Optimization (NPO), an off-policy RL algorithm derived from Policy Mirror Descent with a Nesterov-upda</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf (↑1)</title>
-      <link>https://huggingface.co/papers/2612.40954</link>
-      <guid isPermaLink="false">7f84babe9e01b6ab</guid>
-      <pubDate>Wed, 23 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为具身 AI 执行效率提供系统化评测，弥补现有评测不可比、忽略高低层协同干扰、以推理指标替代任务级效率的不足。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出 EmbodiedPerf 基准套件与方法论，实现可比较、感知干扰、以任务为基准的效率评估，覆盖操作、全身控制与协同执行。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合机器人策略与运行时的效率瓶颈分析，助研究者定位控制延迟与任务成本，应对机载算力与能耗受限场景。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.40954'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.40954 · upvotes=1
-Embodied AI policies are increasingly capable, but their growing computational demands strain robots&#x27; limited onboard compute and energy budgets. Improving efficiency requires a systematic understanding of execution costs and bottlenecks. Yet existing evaluations (1) lack comparable measurement, (2) overlook co-execution interference between high-level policies and low-level control, and (3) often use inference metrics as a proxy for task-level efficiency. As a result, published efficiency numbers are hard to compare and hide control delays and task costs. We present EmbodiedPerf, a benchmark suite and methodology for comparable, interference-aware, and task-grounded efficiency evaluation. It covers manipulation, whole-body control, and co-execution across diverse task suites, runtimes, an</p></div>]]></description>
     </item>
   </channel>
 </rss>
