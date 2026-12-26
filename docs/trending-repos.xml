@@ -5,8 +5,62 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml</link>
     <description>Trendshift 实时趋势/Signal + GitHub Trending + 近 30 天新热 AI 仓库 + HelloGitHub</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 26 Dec 2026 00:33:12 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 03:33:36 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Trendshift Daily] pingdotgg/t3os</title>
+      <link>https://github.com/pingdotgg/t3os</link>
+      <guid isPermaLink="false">a1fac3d1be32723a</guid>
+      <pubDate>Sat, 26 Dec 2026 03:31:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：pingdotgg（T3 生态团队 Theo 旗下）新开源项目登上 Trendshift 趋势榜，值得跟进。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：发布开源仓库 t3os；原文仅含标题，技术细节未提供，以仓库 README 为准。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合关注 T3/前端开源动态的开发者点击链接查看代码与项目定位。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/pingdotgg/t3os'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] realMatthewhsu/folkbench-mcp</title>
+      <link>https://github.com/realMatthewhsu/folkbench-mcp</link>
+      <guid isPermaLink="false">74cec8cade274e4b</guid>
+      <pubDate>Sat, 26 Dec 2026 03:31:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：原文仅含仓库名 folkbench-mcp，正文为空，实际价值需进一步核实。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：从命名推测为 MCP（Model Context Protocol）相关评测工具，但原文未提供任何功能描述。</p>
+<p style='margin:4px 0'><strong>用途</strong>：建议直接访问 GitHub 链接查看 README；对关注 MCP 生态的开发者或可参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/realMatthewhsu/folkbench-mcp'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] openai/openai-live-esp32</title>
+      <link>https://github.com/openai/openai-live-esp32</link>
+      <guid isPermaLink="false">92985214f6bef030</guid>
+      <pubDate>Sat, 26 Dec 2026 03:31:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：OpenAI 官方开源仓库，将实时语音能力延伸至 ESP32 硬件端。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：发布 openai-live-esp32 项目，提供在 ESP32 设备上接入 OpenAI 实时服务的代码。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合嵌入式与物联网开发者参考，用于构建硬件端语音交互应用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/openai/openai-live-esp32'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] context-dot-dev/blood-browser</title>
+      <link>https://github.com/context-dot-dev/blood-browser</link>
+      <guid isPermaLink="false">f33defc65e0a11c3</guid>
+      <pubDate>Sat, 26 Dec 2026 03:31:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：原文仅含页面 HTML 片段，无实质信息，暂无法判断该项目意义。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：可确认的仅有仓库名 context-dot-dev/blood-browser，具体内容待查。</p>
+<p style='margin:4px 0'><strong>用途</strong>：信息不足，无法可靠说明；建议直接访问链接核实后评估。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/context-dot-dev/blood-browser'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] anomalyco/bloodshot</title>
+      <link>https://github.com/anomalyco/bloodshot</link>
+      <guid isPermaLink="false">4da2ee36d803d305</guid>
+      <pubDate>Sat, 26 Dec 2026 03:31:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：anomalyco/bloodshot 登上 Trendshift 每日趋势榜，表明该开源项目近期获得社区较高关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文仅提供仓库名与链接，无有效描述内容，项目具体功能与方案暂不可知。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合作为追踪热门开源项目的线索，详情需自行查看 GitHub 仓库页面。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/anomalyco/bloodshot'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] VUILabsAI/Luna-Translator</title>
+      <link>https://github.com/VUILabsAI/Luna-Translator</link>
+      <guid isPermaLink="false">e1f9cd29571cf794</guid>
+      <pubDate>Sat, 26 Dec 2026 03:31:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：VUILabsAI 开源的翻译工具 Luna-Translator 登上 Trendshift 热榜，近期社区关注度较高，值得关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：该项目是一个名为 Luna-Translator 的开源翻译器；原文未提供具体技术细节，需查阅仓库确认。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合有翻译需求、关注开源翻译方案的开发者与用户，可前往 GitHub 仓库了解详情后使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/VUILabsAI/Luna-Translator'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
     <item>
       <title>[Trendshift Daily] thesysdev/openui</title>
       <link>https://github.com/thesysdev/openui</link>
@@ -492,60 +546,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Beancount 生态新仓库登上 GitHub 趋势榜，反映纯文本复式记账工具持续受关注。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：bex-co 发布 beancount-io 开源仓库；源内容未披露具体功能与技术细节。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合关注 Beancount 或纯文本记账的开发者前往仓库查看详情。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/bex-co/beancount-io'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Daily] alibaba/open-code-review (Go · 419 stars today)</title>
-      <link>https://github.com/alibaba/open-code-review</link>
-      <guid isPermaLink="false">220b818783a68fc6</guid>
-      <pubDate>Wed, 23 Dec 2026 18:24:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：阿里开源、经其大规模实战验证的代码审查工具，用混合架构兼顾准确与效率，值得关注。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：采用确定性流水线+LLM Agent 架构，支持行级精准评论，内置 NPE、线程安全、XSS、SQL 注入等多语言规则集。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合需自动化代码审查的团队；兼容 OpenAI/Anthropic 接口，可接入现有研发流程。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/alibaba/open-code-review'>查看原文 ↗</a></p><p style='margin:0'>Go · 419 stars today — Secure, fast, efficient, battle-tested at Alibaba&#x27;s scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] localtonet/elio</title>
-      <link>https://github.com/localtonet/elio</link>
-      <guid isPermaLink="false">7cd34547d5ed6912</guid>
-      <pubDate>Wed, 23 Dec 2026 18:23:59 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Localtonet 组织旗下仓库 elio 登上 Trendshift 趋势榜，值得关注，但原文正文缺失。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：抓取内容仅含 HTML 样式片段（如 class 名），未提取到项目描述或功能信息。</p>
-<p style='margin:4px 0'><strong>用途</strong>：建议直接访问 GitHub 链接查看 README 与源码，适合对该组织动态敏感的开发者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/localtonet/elio'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] nextlevelbuilder/ui-ux-pro-max-skill</title>
-      <link>https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</link>
-      <guid isPermaLink="false">27713bc1bb951754</guid>
-      <pubDate>Wed, 23 Dec 2026 18:23:59 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该项目登上 Trendshift 趋势榜，反映出 AI 辅助 UI/UX 设计类技能工具正受到社区关注。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：从仓库命名看，这是一个聚焦 UI/UX 专业设计的“技能”项目；原文正文仅为页面片段，具体功能未展开。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合使用 AI 编程助手、关注设计工作流的前端开发者与设计师跟进该项目详情。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/nextlevelbuilder/ui-ux-pro-max-skill'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] PycKamil/skyfall</title>
-      <link>https://github.com/PycKamil/skyfall</link>
-      <guid isPermaLink="false">58fb996733089399</guid>
-      <pubDate>Wed, 23 Dec 2026 15:23:48 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：源内容仅含网页样式片段，无有效描述，项目核心价值暂无法判断。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：原文抓取不完整（仅 CSS 类名），未提及项目功能或技术方案。</p>
-<p style='margin:4px 0'><strong>用途</strong>：建议直接访问 GitHub 链接查看 README，确认内容后再决定是否关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/PycKamil/skyfall'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] hacksider/Deep-Live-Cam</title>
-      <link>https://github.com/hacksider/Deep-Live-Cam</link>
-      <guid isPermaLink="false">98ccc9a830d6b5f1</guid>
-      <pubDate>Wed, 23 Dec 2026 09:22:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：开源实时深度伪造（换脸）摄像头工具登上 Trendshift 趋势榜，实时人脸替换技术热度高、争议大。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：项目 Deep-Live-Cam，主打基于网络摄像头画面的实时换脸，属轻量级深度伪造开源方案。</p>
-<p style='margin:4px 0'><strong>用途</strong>：可用于直播与视频特效创作；关注深度伪造滥用与 AI 伦理风控的人士尤其值得留意。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/hacksider/Deep-Live-Cam'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] cloudspannerecosystem/spannercg</title>
-      <link>https://github.com/cloudspannerecosystem/spannercg</link>
-      <guid isPermaLink="false">8849d737e31ba7cc</guid>
-      <pubDate>Wed, 23 Dec 2026 06:22:18 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Cloud Spanner 官方生态（cloudspannerecosystem 组织）开源新项目，反映 Spanner 工具链持续扩展，值得关注。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：在 GitHub 开源 spannercg 仓库；原文仅含页面框架片段，未展示具体功能与技术细节。</p>
-<p style='margin:4px 0'><strong>用途</strong>：使用 Google Cloud Spanner 的开发者可访问仓库查看源码、文档与更新。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/cloudspannerecosystem/spannercg'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
     </item>
   </channel>
 </rss>

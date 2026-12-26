@@ -1,4 +1,70 @@
 {
+  "a1fac3d1be32723a": {
+    "guid": "a1fac3d1be32723a",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "pingdotgg/t3os",
+    "link": "https://github.com/pingdotgg/t3os",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798255918.354139,
+    "ai_summary": "- **意义**：pingdotgg（T3 生态团队 Theo 旗下）新开源项目登上 Trendshift 趋势榜，值得跟进。\n- **做了什么**：发布开源仓库 t3os；原文仅含标题，技术细节未提供，以仓库 README 为准。\n- **用途**：适合关注 T3/前端开源动态的开发者点击链接查看代码与项目定位。"
+  },
+  "74cec8cade274e4b": {
+    "guid": "74cec8cade274e4b",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "realMatthewhsu/folkbench-mcp",
+    "link": "https://github.com/realMatthewhsu/folkbench-mcp",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798255918.353994,
+    "ai_summary": "- **意义**：原文仅含仓库名 folkbench-mcp，正文为空，实际价值需进一步核实。\n- **做了什么**：从命名推测为 MCP（Model Context Protocol）相关评测工具，但原文未提供任何功能描述。\n- **用途**：建议直接访问 GitHub 链接查看 README；对关注 MCP 生态的开发者或可参考。"
+  },
+  "92985214f6bef030": {
+    "guid": "92985214f6bef030",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "openai/openai-live-esp32",
+    "link": "https://github.com/openai/openai-live-esp32",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798255918.353861,
+    "ai_summary": "- **意义**：OpenAI 官方开源仓库，将实时语音能力延伸至 ESP32 硬件端。\n- **做了什么**：发布 openai-live-esp32 项目，提供在 ESP32 设备上接入 OpenAI 实时服务的代码。\n- **用途**：适合嵌入式与物联网开发者参考，用于构建硬件端语音交互应用。"
+  },
+  "f33defc65e0a11c3": {
+    "guid": "f33defc65e0a11c3",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "context-dot-dev/blood-browser",
+    "link": "https://github.com/context-dot-dev/blood-browser",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798255918.353444,
+    "ai_summary": "- **意义**：原文仅含页面 HTML 片段，无实质信息，暂无法判断该项目意义。\n- **做了什么**：可确认的仅有仓库名 context-dot-dev/blood-browser，具体内容待查。\n- **用途**：信息不足，无法可靠说明；建议直接访问链接核实后评估。"
+  },
+  "4da2ee36d803d305": {
+    "guid": "4da2ee36d803d305",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "anomalyco/bloodshot",
+    "link": "https://github.com/anomalyco/bloodshot",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798255918.353291,
+    "ai_summary": "- **意义**：anomalyco/bloodshot 登上 Trendshift 每日趋势榜，表明该开源项目近期获得社区较高关注。\n- **做了什么**：原文仅提供仓库名与链接，无有效描述内容，项目具体功能与方案暂不可知。\n- **用途**：适合作为追踪热门开源项目的线索，详情需自行查看 GitHub 仓库页面。"
+  },
+  "e1f9cd29571cf794": {
+    "guid": "e1f9cd29571cf794",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "VUILabsAI/Luna-Translator",
+    "link": "https://github.com/VUILabsAI/Luna-Translator",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798255918.353069,
+    "ai_summary": "- **意义**：VUILabsAI 开源的翻译工具 Luna-Translator 登上 Trendshift 热榜，近期社区关注度较高，值得关注。\n- **做了什么**：该项目是一个名为 Luna-Translator 的开源翻译器；原文未提供具体技术细节，需查阅仓库确认。\n- **用途**：适合有翻译需求、关注开源翻译方案的开发者与用户，可前往 GitHub 仓库了解详情后使用。"
+  },
   "06ef56f73a577cab": {
     "guid": "06ef56f73a577cab",
     "source_id": "trendshift-home",
