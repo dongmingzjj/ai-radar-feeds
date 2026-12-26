@@ -5,8 +5,35 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml</link>
     <description>Simon Willison / Lil'Log / Anthropic Eng / DeepMind / Google Research / BAIR / TLDR AI / Ollama / HN / r/LocalLLaMA</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 26 Dec 2026 18:34:21 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 21:35:02 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[HN Show] Show HN: WholeChip – Swift Metal 4.1 FP8 training (2.1–2.4× MLX) &amp; M6 probes</title>
+      <link>https://github.com/RavenscarAI/WholeChip</link>
+      <guid isPermaLink="false">c288b989dddd30bc</guid>
+      <pubDate>Sat, 26 Dec 2026 21:03:07 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：在苹果芯片上用 Swift/Metal 实现 FP8 训练并大幅超越 MLX，为 Mac 端训练提供新路径。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：基于 Swift Metal 4.1 构建 FP8 训练框架，性能达 MLX 的 2.1–2.4 倍，并附带 M6 探针工具。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合在 Apple Silicon 上做大模型训练与性能调优的开发者参考或试用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/RavenscarAI/WholeChip'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Monitoring My Happiness</title>
+      <link>https://vanhunteradams.com/Math/Journal/Journal.html</link>
+      <guid isPermaLink="false">9843abc4e8e9dcdd</guid>
+      <pubDate>Sat, 26 Dec 2026 20:09:17 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：展示个人如何用数学方法量化并追踪自身幸福感，是“量化自我”领域的一份实践案例。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：作者以日记形式持续记录生活数据，结合数学分析来监测自己的幸福感变化。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合对量化自我、个人数据追踪与自我分析感兴趣的读者参考借鉴。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://vanhunteradams.com/Math/Journal/Journal.html'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: NYC Overworld – a 1:1 free-roam Manhattan in the browser</title>
+      <link>https://nycoverworld.volkopat.me</link>
+      <guid isPermaLink="false">8d5c68f42511192f</guid>
+      <pubDate>Sat, 26 Dec 2026 18:58:43 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：在浏览器中实现 1:1 比例的曼哈顿自由漫游，展示 Web 端承载超大规模 3D 城市场景的能力。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：构建了一个免安装、直接访问的在线 3D 曼哈顿，用户无需客户端即可在网页中自由穿行全城。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合关注 Web 3D、城市数字化的开发者与普通用户，打开链接即可直接漫游纽约街景。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://nycoverworld.volkopat.me'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[HN Show] Show HN: Moshammer – FOSS Mosh and SSH Client for iOS</title>
       <link>https://github.com/grlbrwrg/moshammer</link>
@@ -519,33 +546,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Lone Lisp 是面向 Linux 的“独立式”Lisp 实现，为不依赖常规运行时的 Lisp 方案提供了新选择。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：作者开源了该项目，实现了可在 Linux 上以独立方式运行的 Lisp 语言环境。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合关注 Lisp、系统编程与最小化运行时的开发者；代码见 GitHub 的 lone-lang/lone 仓库。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/lone-lang/lone'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Dardo, a super fast open source Rust reimplementation of Skydive</title>
-      <link>https://github.com/manurueda/dardo</link>
-      <guid isPermaLink="false">7ba25053c5493744</guid>
-      <pubDate>Tue, 22 Dec 2026 18:44:32 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：用 Rust 重新实现 Skydive 并开源，主打超高速度，为该领域用户提供更快的替代方案。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：发布开源项目 Dardo，以 Rust 语言对 Skydive 进行重写实现。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合 Skydive 用户或追求性能的团队，源码已在 GitHub 开放，可直接获取使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/manurueda/dardo'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Walk through Apple's first office</title>
-      <link>https://www.designshippers.com/apple/#walk</link>
-      <guid isPermaLink="false">c5e3af46782e94a7</guid>
-      <pubDate>Tue, 22 Dec 2026 17:47:17 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：以线上漫游的形式保存并展示苹果第一间办公室这一早期历史场景，兼具史料价值与怀旧趣味。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：在 Designshippers 网站发布了一个网页，提供对苹果首间办公室的可走览（walkthrough）浏览。</p>
-<p style='margin:4px 0'><strong>用途</strong>：对苹果早期历史或科技考古感兴趣的读者，可直接在浏览器打开链接在线体验。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://www.designshippers.com/apple/#walk'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Paraph – Self-hosted Google Docs-style collaboration for Markdown</title>
-      <link>https://github.com/mr-karan/paraph</link>
-      <guid isPermaLink="false">32e3783a2192e04e</guid>
-      <pubDate>Tue, 22 Dec 2026 17:33:23 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为 Markdown 协作编辑提供开源自托管方案，摆脱对 Google Docs 等云服务的依赖。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：作者 mr-karan 开发了 Paraph，实现类似 Google Docs 的 Markdown 在线协作体验。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合需要协作编辑 Markdown 且重视数据自托管的团队和个人，可从 GitHub 获取部署。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/mr-karan/paraph'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
   </channel>
 </rss>

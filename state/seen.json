@@ -3937,6 +3937,39 @@
     "published": 1797102000.0,
     "ai_summary": "- **意义**：现有基准只看任务是否通过，忽视冗余混乱的“意大利面条式”代码；该基准首次直接衡量编码智能体产出的下游可维护性。\n- **做了什么**：两阶段基准，在 30 个任务族中构建者按累积需求建仓库，独立维护者以 20 轮预算解维护任务，用 Future Pass@20 和 token 成本评估。\n- **用途**：用于评估编码智能体生成仓库的长期质量，智能体开发者与基准评测研究者最值得关注。"
   },
+  "c288b989dddd30bc": {
+    "guid": "c288b989dddd30bc",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: WholeChip – Swift Metal 4.1 FP8 training (2.1–2.4× MLX) & M6 probes",
+    "link": "https://github.com/RavenscarAI/WholeChip",
+    "original_text": "Comments",
+    "published": 1798318987.0,
+    "ai_summary": "- **意义**：在苹果芯片上用 Swift/Metal 实现 FP8 训练并大幅超越 MLX，为 Mac 端训练提供新路径。\n- **做了什么**：基于 Swift Metal 4.1 构建 FP8 训练框架，性能达 MLX 的 2.1–2.4 倍，并附带 M6 探针工具。\n- **用途**：适合在 Apple Silicon 上做大模型训练与性能调优的开发者参考或试用。"
+  },
+  "9843abc4e8e9dcdd": {
+    "guid": "9843abc4e8e9dcdd",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Monitoring My Happiness",
+    "link": "https://vanhunteradams.com/Math/Journal/Journal.html",
+    "original_text": "Comments",
+    "published": 1798315757.0,
+    "ai_summary": "- **意义**：展示个人如何用数学方法量化并追踪自身幸福感，是“量化自我”领域的一份实践案例。\n- **做了什么**：作者以日记形式持续记录生活数据，结合数学分析来监测自己的幸福感变化。\n- **用途**：适合对量化自我、个人数据追踪与自我分析感兴趣的读者参考借鉴。"
+  },
+  "8d5c68f42511192f": {
+    "guid": "8d5c68f42511192f",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: NYC Overworld – a 1:1 free-roam Manhattan in the browser",
+    "link": "https://nycoverworld.volkopat.me",
+    "original_text": "Comments",
+    "published": 1798311523.0,
+    "ai_summary": "- **意义**：在浏览器中实现 1:1 比例的曼哈顿自由漫游，展示 Web 端承载超大规模 3D 城市场景的能力。\n- **做了什么**：构建了一个免安装、直接访问的在线 3D 曼哈顿，用户无需客户端即可在网页中自由穿行全城。\n- **用途**：适合关注 Web 3D、城市数字化的开发者与普通用户，打开链接即可直接漫游纽约街景。"
+  },
   "be5864ec1341418f": {
     "guid": "be5864ec1341418f",
     "source_id": "hn-show",

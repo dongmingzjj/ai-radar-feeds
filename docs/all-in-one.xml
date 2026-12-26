@@ -5,8 +5,35 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml</link>
     <description>精选 AI 一手信源与趋势仓库订阅源（Trendshift / GitHub Trending / HF Daily Papers / 模型与工程博客），每条保留原文并附 GLM-5.3-Flash 结构化中文导读。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 26 Dec 2026 18:34:21 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 21:35:02 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[HN Show] Show HN: WholeChip – Swift Metal 4.1 FP8 training (2.1–2.4× MLX) &amp; M6 probes</title>
+      <link>https://github.com/RavenscarAI/WholeChip</link>
+      <guid isPermaLink="false">c288b989dddd30bc</guid>
+      <pubDate>Sat, 26 Dec 2026 21:03:07 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：在苹果芯片上用 Swift/Metal 实现 FP8 训练并大幅超越 MLX，为 Mac 端训练提供新路径。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：基于 Swift Metal 4.1 构建 FP8 训练框架，性能达 MLX 的 2.1–2.4 倍，并附带 M6 探针工具。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合在 Apple Silicon 上做大模型训练与性能调优的开发者参考或试用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/RavenscarAI/WholeChip'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Monitoring My Happiness</title>
+      <link>https://vanhunteradams.com/Math/Journal/Journal.html</link>
+      <guid isPermaLink="false">9843abc4e8e9dcdd</guid>
+      <pubDate>Sat, 26 Dec 2026 20:09:17 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：展示个人如何用数学方法量化并追踪自身幸福感，是“量化自我”领域的一份实践案例。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：作者以日记形式持续记录生活数据，结合数学分析来监测自己的幸福感变化。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合对量化自我、个人数据追踪与自我分析感兴趣的读者参考借鉴。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://vanhunteradams.com/Math/Journal/Journal.html'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: NYC Overworld – a 1:1 free-roam Manhattan in the browser</title>
+      <link>https://nycoverworld.volkopat.me</link>
+      <guid isPermaLink="false">8d5c68f42511192f</guid>
+      <pubDate>Sat, 26 Dec 2026 18:58:43 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：在浏览器中实现 1:1 比例的曼哈顿自由漫游，展示 Web 端承载超大规模 3D 城市场景的能力。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：构建了一个免安装、直接访问的在线 3D 曼哈顿，用户无需客户端即可在网页中自由穿行全城。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合关注 Web 3D、城市数字化的开发者与普通用户，打开链接即可直接漫游纽约街景。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://nycoverworld.volkopat.me'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[Trendshift Daily] arezoumarita2-spec/ai-image-video-generators-no-filter</title>
       <link>https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter</link>
@@ -880,33 +907,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Python 生态数据校验的基础库，GitHub 热榜活跃（今日 34 星），值得持续关注。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：基于 Python 类型提示实现数据验证，自动校验数据是否符合声明的类型约束。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合 API 参数校验、配置管理等场景，需要数据验证的 Python 开发者值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/pydantic/pydantic'>查看原文 ↗</a></p><p style='margin:0'>Python · 34 stars today — Data validation using Python type hints</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Daily] mlflow/mlflow (Python · 14 stars today)</title>
-      <link>https://github.com/mlflow/mlflow</link>
-      <guid isPermaLink="false">e412dcb491f8eac8</guid>
-      <pubDate>Thu, 24 Dec 2026 00:24:23 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：开源 AI 工程平台，统一覆盖 Agents、LLM 与传统 ML 模型的管理需求。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提供调试、评估、监控与优化能力，并支持成本控制及模型与数据的访问管理。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合各规模团队构建运维生产级 AI 应用，需统一管控模型与数据者尤甚。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/mlflow/mlflow'>查看原文 ↗</a></p><p style='margin:0'>Python · 14 stars today — The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] FareedKhan-dev/kimi-k3-in-c</title>
-      <link>https://github.com/FareedKhan-dev/kimi-k3-in-c</link>
-      <guid isPermaLink="false">9aaeaa32ec85ae18</guid>
-      <pubDate>Thu, 24 Dec 2026 00:24:22 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将前沿模型 Kimi K3 以纯 C 从零实现，是理解大模型底层机制的稀缺开源教材。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：用 C 语言复现 Kimi K3 的模型架构与推理流程，从零构建而非调用框架。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合想吃透 LLM 内部实现、练习底层编程的开发者，可 clone 后阅读和运行。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/FareedKhan-dev/kimi-k3-in-c'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] Zafer-Liu/hivedock</title>
-      <link>https://github.com/Zafer-Liu/hivedock</link>
-      <guid isPermaLink="false">e92a53e719da7f9f</guid>
-      <pubDate>Thu, 24 Dec 2026 00:24:22 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：原文仅含无效 HTML 片段，无实质描述，暂无法评估该项目价值。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：来源内容未提供 hivedock 的功能、技术方案或任何改动说明。</p>
-<p style='margin:4px 0'><strong>用途</strong>：需访问 GitHub 仓库 https://github.com/Zafer-Liu/hivedock 查看详情。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/Zafer-Liu/hivedock'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
     </item>
   </channel>
 </rss>
