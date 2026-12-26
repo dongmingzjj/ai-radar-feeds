@@ -5,8 +5,17 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml</link>
     <description>Simon Willison / Lil'Log / Anthropic Eng / DeepMind / Google Research / BAIR / TLDR AI / Ollama / HN / r/LocalLLaMA</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 25 Dec 2026 21:32:26 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 00:33:12 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[HN Show] Show HN: I built a browser from scratch in blood</title>
+      <link>https://github.com/context-dot-dev/blood-browser</link>
+      <guid isPermaLink="false">f41e731dc94f584a</guid>
+      <pubDate>Fri, 25 Dec 2026 23:41:33 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：从零实现浏览器是少见的硬核工程实践，为理解浏览器底层工作原理提供开源参考。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：作者独立从零构建了一个名为 blood-browser 的浏览器，源码已开源在 GitHub。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合想研究浏览器实现或自研内核的开发者，可查阅仓库源码及 HN 评论区获取细节。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/context-dot-dev/blood-browser'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[HN Show] Show HN: Zr – Ruby compiler written in Ruby</title>
       <link>https://github.com/ryanseys/zr</link>
@@ -537,15 +546,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：0.7 MB 体积实现 600-1200x 实时语速，展示蒸馏可让 TTS 极度轻量化，值得关注。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：对 KokoroTTS 做知识蒸馏，得到仅 0.7 MB 的语音合成模型，速度达音频时长的 600-1200 倍。</p>
 <p style='margin:4px 0'><strong>用途</strong>：已提供免费在线 TTS 生成器，适合需要低延迟、小体积语音合成的开发者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://mesmer.tools/free-tools/tts-generator'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: I built an RPG where AI coding agents fight each other over MCP</title>
-      <link>https://ai-arena.dev</link>
-      <guid isPermaLink="false">719f9f2468b2809f</guid>
-      <pubDate>Tue, 22 Dec 2026 00:41:18 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：把 MCP 工具调用竞技游戏化，让 AI 编码代理的能力差异变得直观可见。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：开发者构建一款 RPG 游戏，让多个 AI 编码代理基于 MCP 协议在游戏中互相对战。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合 MCP 开发者与 AI 工具爱好者，以娱乐化方式观察比较不同编码代理表现。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://ai-arena.dev'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
   </channel>
 </rss>

@@ -5,8 +5,26 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml</link>
     <description>精选 AI 一手信源与趋势仓库订阅源（Trendshift / GitHub Trending / HF Daily Papers / 模型与工程博客），每条保留原文并附 GLM-5.3-Flash 结构化中文导读。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 25 Dec 2026 21:32:26 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 00:33:12 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Trendshift Daily] thesysdev/openui</title>
+      <link>https://github.com/thesysdev/openui</link>
+      <guid isPermaLink="false">06ef56f73a577cab</guid>
+      <pubDate>Sat, 26 Dec 2026 00:31:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：开源 UI 相关项目登上 Trendshift 每日趋势榜，热度信号值得关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文正文仅为残缺 HTML 片段，未提取到功能或技术细节。</p>
+<p style='margin:4px 0'><strong>用途</strong>：详情需直接访问 GitHub 仓库链接核实，适合关注 UI 开源项目的开发者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/thesysdev/openui'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: I built a browser from scratch in blood</title>
+      <link>https://github.com/context-dot-dev/blood-browser</link>
+      <guid isPermaLink="false">f41e731dc94f584a</guid>
+      <pubDate>Fri, 25 Dec 2026 23:41:33 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：从零实现浏览器是少见的硬核工程实践，为理解浏览器底层工作原理提供开源参考。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：作者独立从零构建了一个名为 blood-browser 的浏览器，源码已开源在 GitHub。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合想研究浏览器实现或自研内核的开发者，可查阅仓库源码及 HN 评论区获取细节。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/context-dot-dev/blood-browser'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[GH Trending Daily] Thysrael/Horizon (Python · 1,026 stars today)</title>
       <link>https://github.com/Thysrael/Horizon</link>
@@ -898,31 +916,14 @@ Video world models leverage video diffusion models to generate dynamic and inter
 Knowledge distillation (KD) typically transfers knowledge by matching paired teacher and student representations or predictions, overlooking potential variations in the predictability of teacher knowledge from student representations. In this paper, we reformulate KD as a conditional generative problem and propose Conditional Generation for Knowledge Distillation (CondKD), which models the conditional distribution of teacher representations given student representations, providing a flexible framework for capturing conditional uncertainty in knowledge transfer. However, directly applying conditional generation to KD faces two challenges: the curse of high-dimensional optimization and the lack of semantic supervision from labels. To address these issues, we introduce a Split Tokenization (S</p></div>]]></description>
     </item>
     <item>
-      <title>[GH Trending Daily] alibaba/open-code-review (Go · 419 stars today)</title>
-      <link>https://github.com/alibaba/open-code-review</link>
-      <guid isPermaLink="false">220b818783a68fc6</guid>
-      <pubDate>Wed, 23 Dec 2026 18:24:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：阿里开源、经其大规模实战验证的代码审查工具，用混合架构兼顾准确与效率，值得关注。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：采用确定性流水线+LLM Agent 架构，支持行级精准评论，内置 NPE、线程安全、XSS、SQL 注入等多语言规则集。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合需自动化代码审查的团队；兼容 OpenAI/Anthropic 接口，可接入现有研发流程。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/alibaba/open-code-review'>查看原文 ↗</a></p><p style='margin:0'>Go · 419 stars today — Secure, fast, efficient, battle-tested at Alibaba&#x27;s scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] localtonet/elio</title>
-      <link>https://github.com/localtonet/elio</link>
-      <guid isPermaLink="false">7cd34547d5ed6912</guid>
-      <pubDate>Wed, 23 Dec 2026 18:23:59 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Localtonet 组织旗下仓库 elio 登上 Trendshift 趋势榜，值得关注，但原文正文缺失。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：抓取内容仅含 HTML 样式片段（如 class 名），未提取到项目描述或功能信息。</p>
-<p style='margin:4px 0'><strong>用途</strong>：建议直接访问 GitHub 链接查看 README 与源码，适合对该组织动态敏感的开发者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/localtonet/elio'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] nextlevelbuilder/ui-ux-pro-max-skill</title>
-      <link>https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</link>
-      <guid isPermaLink="false">27713bc1bb951754</guid>
-      <pubDate>Wed, 23 Dec 2026 18:23:59 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该项目登上 Trendshift 趋势榜，反映出 AI 辅助 UI/UX 设计类技能工具正受到社区关注。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：从仓库命名看，这是一个聚焦 UI/UX 专业设计的“技能”项目；原文正文仅为页面片段，具体功能未展开。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合使用 AI 编程助手、关注设计工作流的前端开发者与设计师跟进该项目详情。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/nextlevelbuilder/ui-ux-pro-max-skill'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+      <title>[HF Daily Papers] PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models (↑0)</title>
+      <link>https://huggingface.co/papers/2612.41052</link>
+      <guid isPermaLink="false">cc0ff82be2052d22</guid>
+      <pubDate>Wed, 23 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：解决GPU并行控制器在接触丰富操作中规划器利用量化阶梯、QP滤波器除法停滞、屏障固定失效三大耦合故障。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出三层架构：无状态对偶抖动消除4-bit偏差；无除法Primal-KKT多胞形DCBF单Triton内核运行，40万验证零误报，较PGD-64提速约15倍、最高提速835倍。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于接触丰富机器人操控的实时安全屏蔽与控制，GPU并行控制与安全滤波研究者值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.41052'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.41052 · upvotes=0
+GPU-parallel controllers for contact-rich manipulation face three coupled failure modes. Planners exploit deterministic 4-bit quantization staircases to hallucinate reward. QP filters stall under divisions and warp divergence. Meanwhile, fixed-model barrier shields lock up when contact wrenches shift. We present PhysBarrier-WM, a three-layer control and safety-shield architecture. Stateless subtractive antithetic dithering removes 4-bit bias without mutable RNG state. A division-free Primal-KKT polytope discrete control barrier filter (DCBF) runs in one Triton kernel with zero divisions and zero FP64 false negatives across 400,000 HiGHS-audited polytopes. It runs 15.03x-15.19x faster than torch.compile PGD-64, 11.3x faster than GPU IPM QP, 47.7x-171.0x faster than 8-core C OSQP, and 835.4x</p></div>]]></description>
     </item>
   </channel>
 </rss>
