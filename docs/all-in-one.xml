@@ -5,7 +5,7 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml</link>
     <description>精选 AI 一手信源与趋势仓库订阅源（Trendshift / GitHub Trending / HF Daily Papers / 模型与工程博客），每条保留原文并附 GLM-5.3-Flash 结构化中文导读。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 26 Dec 2026 09:33:56 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 12:34:32 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>[HelloGitHub] SimonSchubert/omalauncher (Kotlin)</title>
@@ -16,6 +16,69 @@
 <p style='margin:4px 0'><strong>做了什么</strong>：用 Kotlin 开发的 Android 启动器，可安装 Arch Linux 并以独立窗口运行 Linux 应用，内置 23 款主题。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合想在安卓手机上体验 Linux 应用或 Arch 环境的开发者与极客，安装启动器后即可使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HelloGitHub）· <a href='https://github.com/SimonSchubert/omalauncher'>查看原文 ↗</a></p><p style='margin:0'>在安卓手机上运行 Arch Linux
 这是一款用 Kotlin 开发的 Android 启动器，无需 ROOT 即可安装 Arch Linux，以独立窗口运行 Linux 应用。它内置 23 款主题</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Weekly] google/GNM (Python · 7,767 stars this week)</title>
+      <link>https://github.com/google/GNM</link>
+      <guid isPermaLink="false">6b0616ec5438bd0d</guid>
+      <pubDate>Sat, 26 Dec 2026 12:32:59 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Google 开源的参数化人体模型与感知栈开放生态，上线即获周 7,767 星，显示该领域对开放基础组件需求强烈。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：构建开放生态，提供参数化人体模型及配套感知栈，首个发布组件为 GNM Head（头部模型）。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合从事 3D 人体/头部建模与感知研究的开发者，可直接基于该生态组件开展搭建与开发。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Weekly）· <a href='https://github.com/google/GNM'>查看原文 ↗</a></p><p style='margin:0'>Python · 7,767 stars this week — An open ecosystem of parametric human models and perception stacks, starting with GNM Head.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] thesysdev/openui (TypeScript · 910 stars today)</title>
+      <link>https://github.com/thesysdev/openui</link>
+      <guid isPermaLink="false">8d54f82c5e85644e</guid>
+      <pubDate>Sat, 26 Dec 2026 12:32:59 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：以“开放标准”定位切入生成式 UI 赛道，为 AI 动态生成界面提供规范化方向，单日 910 星反映热度极高。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：基于 TypeScript 的开源项目，自称&quot;The Open Standard for Generative UI&quot;，主打生成式 UI 的标准化。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合前端/全栈开发者及 AI 产品团队关注，用于探索大模型驱动的动态界面生成与交互。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/thesysdev/openui'>查看原文 ↗</a></p><p style='margin:0'>TypeScript · 910 stars today — The Open Standard for Generative UI</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] anthropics/claude-code-action (TypeScript · 251 stars today)</title>
+      <link>https://github.com/anthropics/claude-code-action</link>
+      <guid isPermaLink="false">23abc29caf5266f1</guid>
+      <pubDate>Sat, 26 Dec 2026 12:32:59 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Anthropic 官方开源的 Claude Code GitHub Action，今日新增 251 星，反映将 AI 编程智能体接入代码仓库流程的旺盛需求。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：以 TypeScript 实现的 GitHub Action，把 Claude Code 集成进 GitHub 工作流，支持在仓库中自动化调用。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合希望在自家仓库内集成 Claude Code 自动化能力的开发团队，可参考仓库文档部署使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/anthropics/claude-code-action'>查看原文 ↗</a></p><p style='margin:0'>TypeScript · 251 stars today — </p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] google/or-tools (C++ · 127 stars today)</title>
+      <link>https://github.com/google/or-tools</link>
+      <guid isPermaLink="false">78017e78eac9a510</guid>
+      <pubDate>Sat, 26 Dec 2026 12:32:59 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Google 官方开源的运筹学工具库，优化求解领域的标杆项目，今日 127 stars 登上趋势榜。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：以 C++ 实现运筹学求解工具集，为复杂优化与组合决策问题提供建模求解能力。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合需要规划、调度、资源分配等优化决策的工程师与算法研究者，可直接集成使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/google/or-tools'>查看原文 ↗</a></p><p style='margin:0'>C++ · 127 stars today — Google&#x27;s Operations Research tools:</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] 0x0funky/agent-sprite-forge (Python · 519 stars today)</title>
+      <link>https://github.com/0x0funky/agent-sprite-forge</link>
+      <guid isPermaLink="false">d4b3acc7de70db6f</guid>
+      <pubDate>Sat, 26 Dec 2026 12:32:59 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：用 AI Agent 技能把一句话需求变成 2D 游戏内容乃至可玩游戏，大幅降低游戏创作门槛。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提供 Python 编写的 Agent 技能，将请求转化为角色、动作、地图等素材，现可生成浏览器可玩的完整游戏。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合独立开发者快速验证游戏创意；该项目单日获 519 星，可在线直接体验生成结果。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/0x0funky/agent-sprite-forge'>查看原文 ↗</a></p><p style='margin:0'>Python · 519 stars today — Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Touch screens for Home Assistant – esphome / lvgl</title>
+      <link>https://github.com/MaxGramser/homeassistant_espscreen</link>
+      <guid isPermaLink="false">5c750274cde5e0ae</guid>
+      <pubDate>Sat, 26 Dec 2026 10:26:18 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为 Home Assistant 提供开源 DIY 触摸屏控制面板方案，可替代昂贵的商用智能面板。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：基于 ESPHome 与 LVGL 图形库开发 ESP 触摸屏项目，实现与 Home Assistant 的界面联动。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合想在墙上部署本地触摸控制面板的智能家居 DIY 玩家，配 ESP 设备与屏幕即可搭建。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/MaxGramser/homeassistant_espscreen'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Christmas Movie Town – find movie characters hidden in a small town</title>
+      <link>https://christmas.artconnects.club/</link>
+      <guid isPermaLink="false">28a15c5b8eba9be8</guid>
+      <pubDate>Sat, 26 Dec 2026 09:51:17 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将圣诞电影文化与“隐藏物体”互动玩法结合，是节日季的轻量创意 Web 项目。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：构建了一个圣诞主题小镇场景，用户可在其中寻找藏在各处的电影角色。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合圣诞季想找轻松互动体验的用户，也为节日小游戏开发者提供创意参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://christmas.artconnects.club/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
     <item>
       <title>[HN Show] Show HN: Serious Games Week – poker, chess, Go, bridge, Ultimate, racing, flight</title>
@@ -844,75 +907,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：在 Chromium 主导的市场中，基于独立引擎 Ladybird 打造浏览器，提供了差异化选择。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：发布 Elaris 浏览器，底层采用 Ladybird 引擎，定位为以用户体验为核心的浏览器。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合关注非主流浏览器引擎、Web 多样性与 UX 的开发者和早期采用者试用体验。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://www.elarisbrowser.com/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Say Sans – see how English sounds</title>
-      <link>https://adam.am/saysans/</link>
-      <guid isPermaLink="false">cc74e17558f51429</guid>
-      <pubDate>Wed, 23 Dec 2026 20:34:29 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：提出“看见英语发音”的新思路，为声音可视化与语言学习交叉领域提供了新尝试。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：开发者在 HN 展示 Say Sans 项目，核心是让英语的读音以可视化方式呈现。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合英语学习者、语音教学者及关注发音可视化的开发者访问链接试用体验。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://adam.am/saysans/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Organizational AGI: From Autonomous Agents to Self-Evolving Organizations (↑4)</title>
-      <link>https://huggingface.co/papers/2612.31967</link>
-      <guid isPermaLink="false">27f6e7e0910cc14d</guid>
-      <pubDate>Wed, 23 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：借鉴人类靠持久组织而非个人实现重大突破的规律，将AGI目标从单体模型转向自进化组织。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：形式化“组织型AGI”框架，针对静态管线长程失效（跨会话上下文丢失、级联错误、协作经验随成员流失）提出组织化多智能体设计。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合做多智能体长周期协作系统的设计者，以及Agent框架开发者与AGI路线研究者参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.31967'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.31967 · upvotes=4
-Human civilization achieves major breakthroughs in science, engineering, and global commerce not through isolated individuals, but through lasting organizations whose clear roles, shared memory, and operating rules outlive any single member. By contrast, modern AI research still concentrates capability inside standalone foundation models or wires prompted agents into temporary chat pipelines with fixed roles. While effective on short tasks, static pipelines break down over long horizons: context disappears across sessions, unchecked edits to shared files or databases trigger cascading errors, and replacing one agent erases unwritten teamwork habits. Bridging organization-centered multi-agent design with foundation models, this paper formulates Organizational AGI, shifting the target of gen</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models (↑3)</title>
-      <link>https://huggingface.co/papers/2612.39173</link>
-      <guid isPermaLink="false">d127cf5ee4ddc427</guid>
-      <pubDate>Wed, 23 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：揭示预训练动作条件世界模型的忠实性缺陷——同观测同动作下仅换采样种子就会改变预测结局，影响可信度。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：通过分支去噪轨迹定位变异性：早期去噪步骤决定交互结果，后期仅影响视觉细节；并发现仅用图像相似度奖励做后训练易被钻空子。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用于以世界模型替代真实交互的机器人策略学习、规划与评估，关注模型可靠性的研究者值得参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.39173'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.39173 · upvotes=3
-Action-conditioned world models (ACWMs) predict future observations from past frames and robot actions, and are increasingly used in place of real-world interaction for policy learning, planning, and evaluation. In these settings, a prediction is useful only if it faithfully reflects the consequences of the given actions. We observe that pretrained ACWMs frequently violate this requirement: under identical observations and actions, changing only the sampling seed can alter the predicted interaction outcome. By branching the denoising trajectory, we find that this variation originates mainly in the early denoising steps, which determine the interaction, whereas later steps primarily affect visual detail. We further find that post-training with an image-similarity reward alone can be exploit</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows (↑4)</title>
-      <link>https://huggingface.co/papers/2612.41332</link>
-      <guid isPermaLink="false">e1b97ef941d47e7a</guid>
-      <pubDate>Wed, 23 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：填补现有 CAD 基准只测简单零件与孤立操作的空白，检验多模态智能体能否可靠完成专业级完整工作流。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：推出 CADFlow 基准，含 130 个覆盖机械设计、建筑、电路与 PCB 设计等五个领域的专业 CAD 任务。</p>
-<p style='margin:4px 0'><strong>用途</strong>：面向需要评估多模态大模型视觉空间推理与长程工具使用能力的团队，为生产力场景提供可量化测试。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.41332'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.41332 · upvotes=4
-Multimodal large language models are increasingly deployed as agents for professional work, making it essential to evaluate whether advances in their capabilities translate into reliable completion of workflows traditionally carried out by human experts. We study this question through computer-aided design (CAD), a representative productivity domain that demands visual-spatial reasoning and long-horizon tool use while providing explicit constraints for reliable evaluation. However, existing CAD benchmarks largely focus on simple parts and isolated operations, leaving complete professional workflows underexplored. We therefore introduce CADFlow, a benchmark of 130 professional CAD assignments spanning five domains, from mechanical design and architecture to circuit and PCB design. Each assi</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs (↑2)</title>
-      <link>https://huggingface.co/papers/2612.40097</link>
-      <guid isPermaLink="false">629237f7374d5c70</guid>
-      <pubDate>Wed, 23 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：揭示 LLM 智能体任务交接中自然语言会改变论断状态，可能将需求变建议、未决问题变结论，影响后续工作。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：在六个公开语料库的 360 个任务上评估交接过程，发现 16.8% 的单步交接出现无依据的论断状态偏移。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用于智能体工作流与多智能体协作系统设计，帮助开发者关注交接时的信息保真与关键上下文保留。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.40097'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.40097 · upvotes=2
-LLM agents build on prior work, whether resuming their own tasks or collaborating with others. Natural language offers a flexible way to carry working state across stages. Yet even an agent with a perfect understanding of the past must decide what to carry forward before it knows what will matter next. Each handoff selects, compresses, and reorganizes information for the work ahead. Once the original records fall out of view, one stage&#x27;s interpretation can become the evidence on which the next acts. Across 360 tasks from six public corpora, handoffs filter out noise but can also discard critical context. We detect unwarranted shifts in claim status in 16.8% of single-step handoffs. A requirement may become a suggestion, or an open question a conclusion. Even when all queried topics remain </p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Can Video Models Retake Dynamic Scenes from Extreme Viewpoints? (↑9)</title>
-      <link>https://huggingface.co/papers/2612.41441</link>
-      <guid isPermaLink="false">4f456978a59b3b2b</guid>
-      <pubDate>Wed, 23 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：首次为“极端视角重拍真实动态视频”提供可靠评测基准，填补现有评估无法发现失败的空白。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出 RetakeBench，以物体为中心评估单目视频重定向时的轨迹遵循、主体保真与目标视角位置正确性。</p>
-<p style='margin:4px 0'><strong>用途</strong>：视频生成与相机重定向研究者可用其检测模型失败案例并客观对比。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.41441'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.41441 · upvotes=9
-Camera redirection aims to replay a monocular source video along a target trajectory. Recent video models generate plausible redirected videos, but evaluations miss clear failures. A generated video may ignore the trajectory, distort the moving subject, or misplace it in the target view. Reliable evaluation needs references along the trajectory, yet existing sources are limited. Synthetic data has a domain gap, multi-camera capture covers only recorded views, and most internet videos come from a single camera. As a result, evaluations on real videos rely on realism or semantic metrics, which do not measure camera following or subject preservation. To tackle this, we introduce RetakeBench, an object-centric benchmark for evaluating camera redirection of real dynamic videos under extreme vie</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] WAM Beats VLA on Most Tasks in a Controlled Comparison (↑8)</title>
-      <link>https://huggingface.co/papers/2612.41454</link>
-      <guid isPermaLink="false">a9a3b6347c877c5c</guid>
-      <pubDate>Wed, 23 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：首个受控对比表明，在排除骨干、数据等混杂因素后，WAM 在多数机器人任务上胜过 VLA，为架构选型提供依据。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：用同规模骨干（Qwen3-VL-8B 与 Wan2.2-TI2V-5B）配相同 638M 流匹配动作专家，同数据同调度训练 Q-VLA 与 W-WAM；W-WAM 在 114 项任务中赢 62 项。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用于机器人策略架构与训练范式研究，关注 VLA 与世界模型路线取舍的研究者值得细读。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.41454'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.41454 · upvotes=8
-Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on two pretrained backbones of comparable scale: Qwen3-VL-8B, and Wan2.2-TI2V-5B with its frozen 5.7B UMT5-XXL text encoder. We pair each backbone with an independently trained 638M-parameter flow-matching action expert of identical design, and train the resulting policies, Q-VLA and W-WAM, on the same robot demonstrations and training schedules. Following Fast-WAM, W-WAM predicts future frames only during training, so both policies generate actions directly from the current observation at inference. W-WAM beats Q-VLA on most tasks: it wins 62 of 114 tasks across LIBERO, Robo</p></div>]]></description>
     </item>
   </channel>
 </rss>

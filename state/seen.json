@@ -10,6 +10,61 @@
     "published": 1798305931.0,
     "ai_summary": "- **意义**：降低在安卓设备上使用 Linux 的门槛，无需 ROOT 即可在手机上运行 Arch Linux，值得关注。\n- **做了什么**：用 Kotlin 开发的 Android 启动器，可安装 Arch Linux 并以独立窗口运行 Linux 应用，内置 23 款主题。\n- **用途**：适合想在安卓手机上体验 Linux 应用或 Arch 环境的开发者与极客，安装启动器后即可使用。"
   },
+  "6b0616ec5438bd0d": {
+    "guid": "6b0616ec5438bd0d",
+    "source_id": "gh-trending-weekly",
+    "source_name": "GH Trending Weekly",
+    "channel": "trending-repos",
+    "title": "google/GNM (Python · 7,767 stars this week)",
+    "link": "https://github.com/google/GNM",
+    "original_text": "Python · 7,767 stars this week — An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+    "published": 1798288379.956759,
+    "ai_summary": "- **意义**：Google 开源的参数化人体模型与感知栈开放生态，上线即获周 7,767 星，显示该领域对开放基础组件需求强烈。\n- **做了什么**：构建开放生态，提供参数化人体模型及配套感知栈，首个发布组件为 GNM Head（头部模型）。\n- **用途**：适合从事 3D 人体/头部建模与感知研究的开发者，可直接基于该生态组件开展搭建与开发。"
+  },
+  "8d54f82c5e85644e": {
+    "guid": "8d54f82c5e85644e",
+    "source_id": "gh-trending-daily",
+    "source_name": "GH Trending Daily",
+    "channel": "trending-repos",
+    "title": "thesysdev/openui (TypeScript · 910 stars today)",
+    "link": "https://github.com/thesysdev/openui",
+    "original_text": "TypeScript · 910 stars today — The Open Standard for Generative UI",
+    "published": 1798288379.35784,
+    "ai_summary": "- **意义**：以“开放标准”定位切入生成式 UI 赛道，为 AI 动态生成界面提供规范化方向，单日 910 星反映热度极高。\n- **做了什么**：基于 TypeScript 的开源项目，自称\"The Open Standard for Generative UI\"，主打生成式 UI 的标准化。\n- **用途**：适合前端/全栈开发者及 AI 产品团队关注，用于探索大模型驱动的动态界面生成与交互。"
+  },
+  "23abc29caf5266f1": {
+    "guid": "23abc29caf5266f1",
+    "source_id": "gh-trending-daily",
+    "source_name": "GH Trending Daily",
+    "channel": "trending-repos",
+    "title": "anthropics/claude-code-action (TypeScript · 251 stars today)",
+    "link": "https://github.com/anthropics/claude-code-action",
+    "original_text": "TypeScript · 251 stars today — ",
+    "published": 1798288379.357378,
+    "ai_summary": "- **意义**：Anthropic 官方开源的 Claude Code GitHub Action，今日新增 251 星，反映将 AI 编程智能体接入代码仓库流程的旺盛需求。\n- **做了什么**：以 TypeScript 实现的 GitHub Action，把 Claude Code 集成进 GitHub 工作流，支持在仓库中自动化调用。\n- **用途**：适合希望在自家仓库内集成 Claude Code 自动化能力的开发团队，可参考仓库文档部署使用。"
+  },
+  "78017e78eac9a510": {
+    "guid": "78017e78eac9a510",
+    "source_id": "gh-trending-daily",
+    "source_name": "GH Trending Daily",
+    "channel": "trending-repos",
+    "title": "google/or-tools (C++ · 127 stars today)",
+    "link": "https://github.com/google/or-tools",
+    "original_text": "C++ · 127 stars today — Google's Operations Research tools:",
+    "published": 1798288379.356421,
+    "ai_summary": "- **意义**：Google 官方开源的运筹学工具库，优化求解领域的标杆项目，今日 127 stars 登上趋势榜。\n- **做了什么**：以 C++ 实现运筹学求解工具集，为复杂优化与组合决策问题提供建模求解能力。\n- **用途**：适合需要规划、调度、资源分配等优化决策的工程师与算法研究者，可直接集成使用。"
+  },
+  "d4b3acc7de70db6f": {
+    "guid": "d4b3acc7de70db6f",
+    "source_id": "gh-trending-daily",
+    "source_name": "GH Trending Daily",
+    "channel": "trending-repos",
+    "title": "0x0funky/agent-sprite-forge (Python · 519 stars today)",
+    "link": "https://github.com/0x0funky/agent-sprite-forge",
+    "original_text": "Python · 519 stars today — Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+    "published": 1798288379.355466,
+    "ai_summary": "- **意义**：用 AI Agent 技能把一句话需求变成 2D 游戏内容乃至可玩游戏，大幅降低游戏创作门槛。\n- **做了什么**：提供 Python 编写的 Agent 技能，将请求转化为角色、动作、地图等素材，现可生成浏览器可玩的完整游戏。\n- **用途**：适合独立开发者快速验证游戏创意；该项目单日获 519 星，可在线直接体验生成结果。"
+  },
   "a1fac3d1be32723a": {
     "guid": "a1fac3d1be32723a",
     "source_id": "trendshift-home",
@@ -3859,6 +3914,28 @@
     "original_text": "arXiv:2612.25624 · upvotes=3\nCoding agents increasingly build repositories whose code becomes the starting point for future work, yet benchmarks usually score only passing immediate tests. This overlooks verbose, duplicated, or tangled spaghetti code until a later maintainer must understand or extend it. To measure downstream maintainability directly, we present SpaghettiCodeBench, a two-stage benchmark that decouples from-zero repository construction from independent maintenance. Across 30 task families, builders construct repositories over cumulative requirements, and independent maintainers then solve future maintenance tasks under a fixed 20-turn budget on each repository and a clean reference. We evaluate maintainability primarily through maintenance success (Future Pass@20) and token cost relative to the referen",
     "published": 1797102000.0,
     "ai_summary": "- **意义**：现有基准只看任务是否通过，忽视冗余混乱的“意大利面条式”代码；该基准首次直接衡量编码智能体产出的下游可维护性。\n- **做了什么**：两阶段基准，在 30 个任务族中构建者按累积需求建仓库，独立维护者以 20 轮预算解维护任务，用 Future Pass@20 和 token 成本评估。\n- **用途**：用于评估编码智能体生成仓库的长期质量，智能体开发者与基准评测研究者最值得关注。"
+  },
+  "5c750274cde5e0ae": {
+    "guid": "5c750274cde5e0ae",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+    "link": "https://github.com/MaxGramser/homeassistant_espscreen",
+    "original_text": "Comments",
+    "published": 1798280778.0,
+    "ai_summary": "- **意义**：为 Home Assistant 提供开源 DIY 触摸屏控制面板方案，可替代昂贵的商用智能面板。\n- **做了什么**：基于 ESPHome 与 LVGL 图形库开发 ESP 触摸屏项目，实现与 Home Assistant 的界面联动。\n- **用途**：适合想在墙上部署本地触摸控制面板的智能家居 DIY 玩家，配 ESP 设备与屏幕即可搭建。"
+  },
+  "28a15c5b8eba9be8": {
+    "guid": "28a15c5b8eba9be8",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Christmas Movie Town – find movie characters hidden in a small town",
+    "link": "https://christmas.artconnects.club/",
+    "original_text": "Comments",
+    "published": 1798278677.0,
+    "ai_summary": "- **意义**：将圣诞电影文化与“隐藏物体”互动玩法结合，是节日季的轻量创意 Web 项目。\n- **做了什么**：构建了一个圣诞主题小镇场景，用户可在其中寻找藏在各处的电影角色。\n- **用途**：适合圣诞季想找轻松互动体验的用户，也为节日小游戏开发者提供创意参考。"
   },
   "03e5a17cd5750000": {
     "guid": "03e5a17cd5750000",

@@ -5,7 +5,7 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml</link>
     <description>Trendshift 实时趋势/Signal + GitHub Trending + 近 30 天新热 AI 仓库 + HelloGitHub</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 26 Dec 2026 09:33:56 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 12:34:32 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>[HelloGitHub] SimonSchubert/omalauncher (Kotlin)</title>
@@ -16,6 +16,51 @@
 <p style='margin:4px 0'><strong>做了什么</strong>：用 Kotlin 开发的 Android 启动器，可安装 Arch Linux 并以独立窗口运行 Linux 应用，内置 23 款主题。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合想在安卓手机上体验 Linux 应用或 Arch 环境的开发者与极客，安装启动器后即可使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HelloGitHub）· <a href='https://github.com/SimonSchubert/omalauncher'>查看原文 ↗</a></p><p style='margin:0'>在安卓手机上运行 Arch Linux
 这是一款用 Kotlin 开发的 Android 启动器，无需 ROOT 即可安装 Arch Linux，以独立窗口运行 Linux 应用。它内置 23 款主题</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Weekly] google/GNM (Python · 7,767 stars this week)</title>
+      <link>https://github.com/google/GNM</link>
+      <guid isPermaLink="false">6b0616ec5438bd0d</guid>
+      <pubDate>Sat, 26 Dec 2026 12:32:59 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Google 开源的参数化人体模型与感知栈开放生态，上线即获周 7,767 星，显示该领域对开放基础组件需求强烈。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：构建开放生态，提供参数化人体模型及配套感知栈，首个发布组件为 GNM Head（头部模型）。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合从事 3D 人体/头部建模与感知研究的开发者，可直接基于该生态组件开展搭建与开发。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Weekly）· <a href='https://github.com/google/GNM'>查看原文 ↗</a></p><p style='margin:0'>Python · 7,767 stars this week — An open ecosystem of parametric human models and perception stacks, starting with GNM Head.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] thesysdev/openui (TypeScript · 910 stars today)</title>
+      <link>https://github.com/thesysdev/openui</link>
+      <guid isPermaLink="false">8d54f82c5e85644e</guid>
+      <pubDate>Sat, 26 Dec 2026 12:32:59 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：以“开放标准”定位切入生成式 UI 赛道，为 AI 动态生成界面提供规范化方向，单日 910 星反映热度极高。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：基于 TypeScript 的开源项目，自称&quot;The Open Standard for Generative UI&quot;，主打生成式 UI 的标准化。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合前端/全栈开发者及 AI 产品团队关注，用于探索大模型驱动的动态界面生成与交互。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/thesysdev/openui'>查看原文 ↗</a></p><p style='margin:0'>TypeScript · 910 stars today — The Open Standard for Generative UI</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] anthropics/claude-code-action (TypeScript · 251 stars today)</title>
+      <link>https://github.com/anthropics/claude-code-action</link>
+      <guid isPermaLink="false">23abc29caf5266f1</guid>
+      <pubDate>Sat, 26 Dec 2026 12:32:59 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Anthropic 官方开源的 Claude Code GitHub Action，今日新增 251 星，反映将 AI 编程智能体接入代码仓库流程的旺盛需求。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：以 TypeScript 实现的 GitHub Action，把 Claude Code 集成进 GitHub 工作流，支持在仓库中自动化调用。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合希望在自家仓库内集成 Claude Code 自动化能力的开发团队，可参考仓库文档部署使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/anthropics/claude-code-action'>查看原文 ↗</a></p><p style='margin:0'>TypeScript · 251 stars today — </p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] google/or-tools (C++ · 127 stars today)</title>
+      <link>https://github.com/google/or-tools</link>
+      <guid isPermaLink="false">78017e78eac9a510</guid>
+      <pubDate>Sat, 26 Dec 2026 12:32:59 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Google 官方开源的运筹学工具库，优化求解领域的标杆项目，今日 127 stars 登上趋势榜。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：以 C++ 实现运筹学求解工具集，为复杂优化与组合决策问题提供建模求解能力。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合需要规划、调度、资源分配等优化决策的工程师与算法研究者，可直接集成使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/google/or-tools'>查看原文 ↗</a></p><p style='margin:0'>C++ · 127 stars today — Google&#x27;s Operations Research tools:</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] 0x0funky/agent-sprite-forge (Python · 519 stars today)</title>
+      <link>https://github.com/0x0funky/agent-sprite-forge</link>
+      <guid isPermaLink="false">d4b3acc7de70db6f</guid>
+      <pubDate>Sat, 26 Dec 2026 12:32:59 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：用 AI Agent 技能把一句话需求变成 2D 游戏内容乃至可玩游戏，大幅降低游戏创作门槛。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提供 Python 编写的 Agent 技能，将请求转化为角色、动作、地图等素材，现可生成浏览器可玩的完整游戏。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合独立开发者快速验证游戏创意；该项目单日获 519 星，可在线直接体验生成结果。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/0x0funky/agent-sprite-forge'>查看原文 ↗</a></p><p style='margin:0'>Python · 519 stars today — Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.</p></div>]]></description>
     </item>
     <item>
       <title>[Trendshift Daily] pingdotgg/t3os</title>
@@ -502,51 +547,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：开源 AI 工程平台，统一覆盖 Agents、LLM 与传统 ML 模型的管理需求。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：提供调试、评估、监控与优化能力，并支持成本控制及模型与数据的访问管理。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合各规模团队构建运维生产级 AI 应用，需统一管控模型与数据者尤甚。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/mlflow/mlflow'>查看原文 ↗</a></p><p style='margin:0'>Python · 14 stars today — The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] FareedKhan-dev/kimi-k3-in-c</title>
-      <link>https://github.com/FareedKhan-dev/kimi-k3-in-c</link>
-      <guid isPermaLink="false">9aaeaa32ec85ae18</guid>
-      <pubDate>Thu, 24 Dec 2026 00:24:22 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将前沿模型 Kimi K3 以纯 C 从零实现，是理解大模型底层机制的稀缺开源教材。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：用 C 语言复现 Kimi K3 的模型架构与推理流程，从零构建而非调用框架。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合想吃透 LLM 内部实现、练习底层编程的开发者，可 clone 后阅读和运行。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/FareedKhan-dev/kimi-k3-in-c'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] Zafer-Liu/hivedock</title>
-      <link>https://github.com/Zafer-Liu/hivedock</link>
-      <guid isPermaLink="false">e92a53e719da7f9f</guid>
-      <pubDate>Thu, 24 Dec 2026 00:24:22 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：原文仅含无效 HTML 片段，无实质描述，暂无法评估该项目价值。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：来源内容未提供 hivedock 的功能、技术方案或任何改动说明。</p>
-<p style='margin:4px 0'><strong>用途</strong>：需访问 GitHub 仓库 https://github.com/Zafer-Liu/hivedock 查看详情。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/Zafer-Liu/hivedock'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] pydantic/pydantic</title>
-      <link>https://github.com/pydantic/pydantic</link>
-      <guid isPermaLink="false">094f3943dc981580</guid>
-      <pubDate>Thu, 24 Dec 2026 00:24:22 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Pydantic 是 Python 生态中广泛使用的数据校验库，登上趋势榜说明其在社区中持续保持高热度。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：基于 Python 类型注解定义数据模型，自动完成数据验证、解析与序列化。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合 API 开发、配置管理与数据清洗场景；Web 后端与数据工程师值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/pydantic/pydantic'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] VoltAgent/awesome-design-md</title>
-      <link>https://github.com/VoltAgent/awesome-design-md</link>
-      <guid isPermaLink="false">68ebb55f5aedfd05</guid>
-      <pubDate>Thu, 24 Dec 2026 00:24:22 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：VoltAgent 出品的 awesome 系列清单，聚焦 design-md 资源，值得关注设计规范沉淀的开发者。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：以 Markdown 形式汇总设计相关资源，形成结构化、易检索的精选目录。</p>
-<p style='margin:4px 0'><strong>用途</strong>：前端/设计师及用 AI 编程工具生成界面的用户可查阅、复用其中条目。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/VoltAgent/awesome-design-md'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] mlflow/mlflow</title>
-      <link>https://github.com/mlflow/mlflow</link>
-      <guid isPermaLink="false">d1da8a0324f3d53a</guid>
-      <pubDate>Thu, 24 Dec 2026 00:24:22 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：MLflow 是管理机器学习生命周期的主流开源平台，是 MLOps 领域的代表性工具。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：以开源仓库形式持续维护，提供实验追踪、模型注册与部署管理等核心能力。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合数据科学家与 ML 工程团队记录训练实验、版本化管理模型并简化上线流程。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/mlflow/mlflow'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
     </item>
   </channel>
 </rss>
