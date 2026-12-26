@@ -5,8 +5,17 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml</link>
     <description>Trendshift 实时趋势/Signal + GitHub Trending + 近 30 天新热 AI 仓库 + HelloGitHub</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 26 Dec 2026 15:34:52 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 18:34:21 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Trendshift Daily] arezoumarita2-spec/ai-image-video-generators-no-filter</title>
+      <link>https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter</link>
+      <guid isPermaLink="false">455c0f0808789836</guid>
+      <pubDate>Sat, 26 Dec 2026 18:33:18 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：项目聚焦“无内容过滤”的 AI 图像/视频生成工具，反映对不受限生成方案的需求，值得关注其合规边界。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：源内容仅剩页面框架代码，可确认的只有仓库名称，推测为收录相关生成器资源的清单项目。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合寻找无过滤生成方案的开发者与创作者参考；使用前需自行核实仓库实际内容与合规风险。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
     <item>
       <title>[HelloGitHub] SimonSchubert/omalauncher (Kotlin)</title>
       <link>https://github.com/SimonSchubert/omalauncher</link>
@@ -538,15 +547,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Apache Kafka 是分布式事件流领域最核心的开源项目，登上 Trending 体现其持续影响力。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：Java 实现的分布式事件流平台，支持大规模事件的采集、存储与流式处理，今日获 17 stars。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合构建高吞吐、可扩展的实时事件流系统；后端与数据工程师值得持续关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/apache/kafka'>查看原文 ↗</a></p><p style='margin:0'>Java · 17 stars today — Apache Kafka - A distributed event streaming platform</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Daily] pydantic/pydantic (Python · 34 stars today)</title>
-      <link>https://github.com/pydantic/pydantic</link>
-      <guid isPermaLink="false">b4612337cd6af90d</guid>
-      <pubDate>Thu, 24 Dec 2026 00:24:23 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Python 生态数据校验的基础库，GitHub 热榜活跃（今日 34 星），值得持续关注。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：基于 Python 类型提示实现数据验证，自动校验数据是否符合声明的类型约束。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合 API 参数校验、配置管理等场景，需要数据验证的 Python 开发者值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/pydantic/pydantic'>查看原文 ↗</a></p><p style='margin:0'>Python · 34 stars today — Data validation using Python type hints</p></div>]]></description>
     </item>
   </channel>
 </rss>

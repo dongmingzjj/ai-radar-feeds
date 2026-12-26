@@ -5,7 +5,7 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml</link>
     <description>Simon Willison / Lil'Log / Anthropic Eng / DeepMind / Google Research / BAIR / TLDR AI / Ollama / HN / r/LocalLLaMA</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 26 Dec 2026 15:34:52 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 18:34:21 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>[HN Show] Show HN: Moshammer – FOSS Mosh and SSH Client for iOS</title>
@@ -33,6 +33,15 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：宣称可将3D文件最多缩小700倍，直击3D资源体积大、传输加载慢的行业痛点。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：作者以Show HN发布ES3D项目，主打大幅压缩3D文件体积的方案。</p>
 <p style='margin:4px 0'><strong>用途</strong>：需要轻量化3D模型加载与传输的开发者及Web、游戏等场景值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://news.ycombinator.com/item?id=51061491'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Last Page</title>
+      <link>https://last-page-game.vercel.app</link>
+      <guid isPermaLink="false">9b0051ad958e60b8</guid>
+      <pubDate>Sat, 26 Dec 2026 14:18:15 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：开发者通过 Show HN 发布的浏览器小游戏《Last Page》，属早期独立作品，可在线直接试玩。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：以网页游戏形式上线，部署在 Vercel 上提供公开试玩链接；玩法细节原文未披露。</p>
+<p style='margin:4px 0'><strong>用途</strong>：打开链接即可游玩，适合休闲玩家和关注独立游戏的开发者体验并反馈。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://last-page-game.vercel.app'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
     <item>
       <title>[HN Show] Show HN: Touch screens for Home Assistant – esphome / lvgl</title>
@@ -537,15 +546,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为 Markdown 协作编辑提供开源自托管方案，摆脱对 Google Docs 等云服务的依赖。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：作者 mr-karan 开发了 Paraph，实现类似 Google Docs 的 Markdown 在线协作体验。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合需要协作编辑 Markdown 且重视数据自托管的团队和个人，可从 GitHub 获取部署。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/mr-karan/paraph'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Counting tree rotations without rotating the tree</title>
-      <link>https://enesunal.github.io/19states/</link>
-      <guid isPermaLink="false">86f119fa87a9362f</guid>
-      <pubDate>Tue, 22 Dec 2026 16:57:38 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：树旋转是 AVL 等自平衡二叉搜索树的核心操作，不实际旋转即可计数旋转，为分析平衡开销提供新视角。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：作者提出一种无需真正执行旋转、不改变树结构就能统计/计算树旋转次数的方法（详见项目页面）。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合关注二叉搜索树平衡策略、旋转距离或相关算法教学的开发者与研究者参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://enesunal.github.io/19states/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
   </channel>
 </rss>

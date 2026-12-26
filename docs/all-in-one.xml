@@ -5,8 +5,17 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml</link>
     <description>精选 AI 一手信源与趋势仓库订阅源（Trendshift / GitHub Trending / HF Daily Papers / 模型与工程博客），每条保留原文并附 GLM-5.3-Flash 结构化中文导读。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 26 Dec 2026 15:34:52 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 18:34:21 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Trendshift Daily] arezoumarita2-spec/ai-image-video-generators-no-filter</title>
+      <link>https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter</link>
+      <guid isPermaLink="false">455c0f0808789836</guid>
+      <pubDate>Sat, 26 Dec 2026 18:33:18 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：项目聚焦“无内容过滤”的 AI 图像/视频生成工具，反映对不受限生成方案的需求，值得关注其合规边界。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：源内容仅剩页面框架代码，可确认的只有仓库名称，推测为收录相关生成器资源的清单项目。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合寻找无过滤生成方案的开发者与创作者参考；使用前需自行核实仓库实际内容与合规风险。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
     <item>
       <title>[HelloGitHub] SimonSchubert/omalauncher (Kotlin)</title>
       <link>https://github.com/SimonSchubert/omalauncher</link>
@@ -52,6 +61,15 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：宣称可将3D文件最多缩小700倍，直击3D资源体积大、传输加载慢的行业痛点。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：作者以Show HN发布ES3D项目，主打大幅压缩3D文件体积的方案。</p>
 <p style='margin:4px 0'><strong>用途</strong>：需要轻量化3D模型加载与传输的开发者及Web、游戏等场景值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://news.ycombinator.com/item?id=51061491'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Last Page</title>
+      <link>https://last-page-game.vercel.app</link>
+      <guid isPermaLink="false">9b0051ad958e60b8</guid>
+      <pubDate>Sat, 26 Dec 2026 14:18:15 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：开发者通过 Show HN 发布的浏览器小游戏《Last Page》，属早期独立作品，可在线直接试玩。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：以网页游戏形式上线，部署在 Vercel 上提供公开试玩链接；玩法细节原文未披露。</p>
+<p style='margin:4px 0'><strong>用途</strong>：打开链接即可游玩，适合休闲玩家和关注独立游戏的开发者体验并反馈。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://last-page-game.vercel.app'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
     <item>
       <title>[GH Trending Weekly] google/GNM (Python · 7,767 stars this week)</title>
@@ -889,24 +907,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：原文仅含无效 HTML 片段，无实质描述，暂无法评估该项目价值。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：来源内容未提供 hivedock 的功能、技术方案或任何改动说明。</p>
 <p style='margin:4px 0'><strong>用途</strong>：需访问 GitHub 仓库 https://github.com/Zafer-Liu/hivedock 查看详情。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/Zafer-Liu/hivedock'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] pydantic/pydantic</title>
-      <link>https://github.com/pydantic/pydantic</link>
-      <guid isPermaLink="false">094f3943dc981580</guid>
-      <pubDate>Thu, 24 Dec 2026 00:24:22 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Pydantic 是 Python 生态中广泛使用的数据校验库，登上趋势榜说明其在社区中持续保持高热度。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：基于 Python 类型注解定义数据模型，自动完成数据验证、解析与序列化。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合 API 开发、配置管理与数据清洗场景；Web 后端与数据工程师值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/pydantic/pydantic'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] VoltAgent/awesome-design-md</title>
-      <link>https://github.com/VoltAgent/awesome-design-md</link>
-      <guid isPermaLink="false">68ebb55f5aedfd05</guid>
-      <pubDate>Thu, 24 Dec 2026 00:24:22 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：VoltAgent 出品的 awesome 系列清单，聚焦 design-md 资源，值得关注设计规范沉淀的开发者。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：以 Markdown 形式汇总设计相关资源，形成结构化、易检索的精选目录。</p>
-<p style='margin:4px 0'><strong>用途</strong>：前端/设计师及用 AI 编程工具生成界面的用户可查阅、复用其中条目。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/VoltAgent/awesome-design-md'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
     </item>
   </channel>
 </rss>

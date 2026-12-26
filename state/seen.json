@@ -1,4 +1,15 @@
 {
+  "455c0f0808789836": {
+    "guid": "455c0f0808789836",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "arezoumarita2-spec/ai-image-video-generators-no-filter",
+    "link": "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798309998.431989,
+    "ai_summary": "- **意义**：项目聚焦“无内容过滤”的 AI 图像/视频生成工具，反映对不受限生成方案的需求，值得关注其合规边界。\n- **做了什么**：源内容仅剩页面框架代码，可确认的只有仓库名称，推测为收录相关生成器资源的清单项目。\n- **用途**：适合寻找无过滤生成方案的开发者与创作者参考；使用前需自行核实仓库实际内容与合规风险。"
+  },
   "9f9d57ec31749cdf": {
     "guid": "9f9d57ec31749cdf",
     "source_id": "hellogithub",
@@ -3958,6 +3969,17 @@
     "original_text": "Comments",
     "published": 1798295782.0,
     "ai_summary": "- **意义**：宣称可将3D文件最多缩小700倍，直击3D资源体积大、传输加载慢的行业痛点。\n- **做了什么**：作者以Show HN发布ES3D项目，主打大幅压缩3D文件体积的方案。\n- **用途**：需要轻量化3D模型加载与传输的开发者及Web、游戏等场景值得关注。"
+  },
+  "9b0051ad958e60b8": {
+    "guid": "9b0051ad958e60b8",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Last Page",
+    "link": "https://last-page-game.vercel.app",
+    "original_text": "Comments",
+    "published": 1798294695.0,
+    "ai_summary": "- **意义**：开发者通过 Show HN 发布的浏览器小游戏《Last Page》，属早期独立作品，可在线直接试玩。\n- **做了什么**：以网页游戏形式上线，部署在 Vercel 上提供公开试玩链接；玩法细节原文未披露。\n- **用途**：打开链接即可游玩，适合休闲玩家和关注独立游戏的开发者体验并反馈。"
   },
   "5c750274cde5e0ae": {
     "guid": "5c750274cde5e0ae",
