@@ -5,8 +5,26 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml</link>
     <description>Simon Willison / Lil'Log / Anthropic Eng / DeepMind / Google Research / BAIR / TLDR AI / Ollama / HN / r/LocalLLaMA</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 27 Dec 2026 18:37:38 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 21:37:53 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[HN Show] Show HN:Turn your Claude Code and Codex logs into a 3D planet, in the browser</title>
+      <link>https://onemilliontoken.com</link>
+      <guid isPermaLink="false">bde8ef9ef2ec653f</guid>
+      <pubDate>Sun, 27 Dec 2026 19:58:41 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：把 AI 编码助手日志可视化为 3D 星球，为开发者审视自己的 AI 编程轨迹提供直观形式。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：开发了一款在浏览器中运行的工具，可将 Claude Code 和 Codex 的日志渲染成 3D 星球。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合 Claude Code 或 Codex 用户，直接在浏览器中查看和探索自己的 AI 编码日志。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://onemilliontoken.com'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: A font that styles Markdown as you type</title>
+      <link>https://krzyzanowskim.com/notosans-markdown/</link>
+      <guid isPermaLink="false">75b7eeea4f3344b0</guid>
+      <pubDate>Sun, 27 Dec 2026 19:52:42 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：用字体本身实现 Markdown 实时样式渲染，让任意纯文本编辑器无需插件即可获得所见即所得体验。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：作者发布一款能随输入将 Markdown 语法自动显示为对应样式的字体，并在博客页面介绍该项目。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合常用纯文本编辑器撰写 Markdown、想轻量实现格式预览的用户关注与试用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://krzyzanowskim.com/notosans-markdown/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[HN Show] Show HN: Rubiks cube on my portfolio site, synced between everyone with WebRTC</title>
       <link>https://a.rno.tt/</link>
@@ -528,24 +546,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：个人为幼儿从零自制硬件电子宠物的完整记录，是软硬件结合的趣味 DIY 项目。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：作者打造了一台面向幼儿的手持虚拟宠物机，并在博客中分享其设计与开发过程。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合对自制掌机、电子宠物机或亲子向 DIY 硬件感兴趣的开发者与爱好者参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://joshhummel.com/blog/mfvp/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti</title>
-      <link>https://mackgrenfell.com/berlin-wall</link>
-      <guid isPermaLink="false">ce1af17ef00c62d5</guid>
-      <pubDate>Thu, 24 Dec 2026 11:07:04 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：以数字方式保存柏林墙被拆除前的原始面貌，兼具历史档案与数字人文价值。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：将 5.3 公里柏林墙重建为 3D 模型，并还原其 1984 年时期的涂鸦原貌。</p>
-<p style='margin:4px 0'><strong>用途</strong>：可在线浏览，适合历史教育、文化保存爱好者及 3D 建模/数字人文从业者参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://mackgrenfell.com/berlin-wall'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Wikimile: Pokémon Go for Wikipedia</title>
-      <link>https://wikimile.com/</link>
-      <guid isPermaLink="false">a83dad763d5a7541</guid>
-      <pubDate>Thu, 24 Dec 2026 07:51:17 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：把 Wikipedia 阅读游戏化，借鉴 Pokémon Go 思路为知识类产品探索新的参与和留存方式。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：作者在 HN 发布 Wikimile，自称&quot;Pokémon Go for Wikipedia&quot;；帖子未披露具体玩法细节。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合想以游戏化方式发现百科词条的用户；关注内容游戏化的开发者值得参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://wikimile.com/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
   </channel>
 </rss>

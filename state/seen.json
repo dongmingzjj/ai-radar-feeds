@@ -1,4 +1,15 @@
 {
+  "a7b5f8b0292a1cd2": {
+    "guid": "a7b5f8b0292a1cd2",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "BitterSecurity/Decepticon",
+    "link": "https://github.com/BitterSecurity/Decepticon",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798407398.141886,
+    "ai_summary": "- **意义**：安全组织 BitterSecurity 的开源项目 Decepticon 登上 Trendshift 热榜，名称暗示欺骗式防御方向，值得关注。\n- **做了什么**：原文仅含仓库名与链接、无技术细节，具体功能与实现需查阅仓库说明，不作臆测。\n- **用途**：适合安全研究者与开源情报爱好者点开链接跟进，评估其在攻防场景的实际价值。"
+  },
   "554162afcf8b1dc1": {
     "guid": "554162afcf8b1dc1",
     "source_id": "gh-trending-weekly",
@@ -4167,6 +4178,28 @@
     "original_text": "arXiv:2612.25624 · upvotes=3\nCoding agents increasingly build repositories whose code becomes the starting point for future work, yet benchmarks usually score only passing immediate tests. This overlooks verbose, duplicated, or tangled spaghetti code until a later maintainer must understand or extend it. To measure downstream maintainability directly, we present SpaghettiCodeBench, a two-stage benchmark that decouples from-zero repository construction from independent maintenance. Across 30 task families, builders construct repositories over cumulative requirements, and independent maintainers then solve future maintenance tasks under a fixed 20-turn budget on each repository and a clean reference. We evaluate maintainability primarily through maintenance success (Future Pass@20) and token cost relative to the referen",
     "published": 1797102000.0,
     "ai_summary": "- **意义**：现有基准只看任务是否通过，忽视冗余混乱的“意大利面条式”代码；该基准首次直接衡量编码智能体产出的下游可维护性。\n- **做了什么**：两阶段基准，在 30 个任务族中构建者按累积需求建仓库，独立维护者以 20 轮预算解维护任务，用 Future Pass@20 和 token 成本评估。\n- **用途**：用于评估编码智能体生成仓库的长期质量，智能体开发者与基准评测研究者最值得关注。"
+  },
+  "bde8ef9ef2ec653f": {
+    "guid": "bde8ef9ef2ec653f",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN:Turn your Claude Code and Codex logs into a 3D planet, in the browser",
+    "link": "https://onemilliontoken.com",
+    "original_text": "Comments",
+    "published": 1798401521.0,
+    "ai_summary": "- **意义**：把 AI 编码助手日志可视化为 3D 星球，为开发者审视自己的 AI 编程轨迹提供直观形式。\n- **做了什么**：开发了一款在浏览器中运行的工具，可将 Claude Code 和 Codex 的日志渲染成 3D 星球。\n- **用途**：适合 Claude Code 或 Codex 用户，直接在浏览器中查看和探索自己的 AI 编码日志。"
+  },
+  "75b7eeea4f3344b0": {
+    "guid": "75b7eeea4f3344b0",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: A font that styles Markdown as you type",
+    "link": "https://krzyzanowskim.com/notosans-markdown/",
+    "original_text": "Comments",
+    "published": 1798401162.0,
+    "ai_summary": "- **意义**：用字体本身实现 Markdown 实时样式渲染，让任意纯文本编辑器无需插件即可获得所见即所得体验。\n- **做了什么**：作者发布一款能随输入将 Markdown 语法自动显示为对应样式的字体，并在博客页面介绍该项目。\n- **用途**：适合常用纯文本编辑器撰写 Markdown、想轻量实现格式预览的用户关注与试用。"
   },
   "af93e5fbd3b73bd4": {
     "guid": "af93e5fbd3b73bd4",
