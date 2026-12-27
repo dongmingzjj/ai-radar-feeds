@@ -5,8 +5,98 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml</link>
     <description>精选 AI 一手信源与趋势仓库订阅源（Trendshift / GitHub Trending / HF Daily Papers / 模型与工程博客），每条保留原文并附 GLM-5.3-Flash 结构化中文导读。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 27 Dec 2026 09:36:50 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 12:37:59 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[GH Trending Weekly] Thysrael/Horizon (Python · 2,691 stars this week)</title>
+      <link>https://github.com/Thysrael/Horizon</link>
+      <guid isPermaLink="false">554162afcf8b1dc1</guid>
+      <pubDate>Sun, 27 Dec 2026 12:35:59 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：用 AI 打造个人新闻雷达，自动产出中英双语日报，解决信息过载下的高效情报追踪需求。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：开源 Python 项目 Horizon，可生成每日英文与中文简报；本周获 2,691 星，热度攀升。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合需持续跟进特定领域动态的开发者、研究者与内容创作者，部署后每日自动接收简报。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Weekly）· <a href='https://github.com/Thysrael/Horizon'>查看原文 ↗</a></p><p style='margin:0'>Python · 2,691 stars this week — 📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. | 用 AI 构建你专属的新闻雷达</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Weekly] openhackai/OpenHack (TypeScript · 3,738 stars this week)</title>
+      <link>https://github.com/openhackai/OpenHack</link>
+      <guid isPermaLink="false">a4ae4aad8313d028</guid>
+      <pubDate>Sun, 27 Dec 2026 12:35:59 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：登顶 GitHub 周趋势，本周获 3,738 星，是当前热度最高的开源渗透测试框架，反映安全工具开源化趋势。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：基于 TypeScript 构建，自称“第一”的开源渗透测试 harness，为渗透测试提供统一承载框架。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合安全研究人员、红队与渗透测试工程师跟踪试用，关注安全工具链的开发者值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Weekly）· <a href='https://github.com/openhackai/OpenHack'>查看原文 ↗</a></p><p style='margin:0'>TypeScript · 3,738 stars this week — The #1 Open Source Pentest Harness</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] openai/whisper (Python · 148 stars today)</title>
+      <link>https://github.com/openai/whisper</link>
+      <guid isPermaLink="false">9d2cbca11f11b4d6</guid>
+      <pubDate>Sun, 27 Dec 2026 12:35:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：OpenAI 开源语音识别项目，验证大规模弱监督可实现鲁棒语音识别，今日再获 148 星。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：基于大规模弱监督数据训练，提供 Python 实现的鲁棒语音识别方案。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合需要语音转文字的开发者与研究者，代码已在 GitHub 开放获取。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/openai/whisper'>查看原文 ↗</a></p><p style='margin:0'>Python · 148 stars today — Robust Speech Recognition via Large-Scale Weak Supervision</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] opendatalab/MinerU (Python · 962 stars today)</title>
+      <link>https://github.com/opendatalab/MinerU</link>
+      <guid isPermaLink="false">123dbf9b970ac183</guid>
+      <pubDate>Sun, 27 Dec 2026 12:35:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为 LLM 与 Agentic 工作流提供高质量文档输入，解决复杂文档难以被模型直接利用的问题，当日获 962 星，热度高。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提供 Python 工具，将 PDF、Office 等复杂文档转换为适配大模型的 Markdown/JSON 格式。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合需要批量解析文档喂给 LLM 或构建 Agent 流程的开发者与数据工程团队。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/opendatalab/MinerU'>查看原文 ↗</a></p><p style='margin:0'>Python · 962 stars today — Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] sergebulaev/linkedin-skills (Python · 679 stars today)</title>
+      <link>https://github.com/sergebulaev/linkedin-skills</link>
+      <guid isPermaLink="false">73b24da3c13e377a</guid>
+      <pubDate>Sun, 27 Dec 2026 12:35:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将 Claude 技能体系落地到 LinkedIn 内容运营，展示 AI 编码工具向个人品牌场景的扩展。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提供 12 个 Claude Code 与 Codex 技能，可撰写拟人化帖子、打造吸睛评论、分析信息流并规划发布节奏。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合希望在终端完成 LinkedIn 内容生产的创作者与职场人士；MIT 协议，可自由集成使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/sergebulaev/linkedin-skills'>查看原文 ↗</a></p><p style='margin:0'>Python · 679 stars today — Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] Panniantong/Agent-Reach (Python · 1,925 stars today)</title>
+      <link>https://github.com/Panniantong/Agent-Reach</link>
+      <guid isPermaLink="false">ae71f3ce4b4f478b</guid>
+      <pubDate>Sun, 27 Dec 2026 12:35:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：让 AI Agent 具备读取与搜索全网内容的能力，且零 API 费用，显著降低实时信息接入门槛。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提供一个 CLI 工具，可读取和搜索 Twitter、Reddit、YouTube、GitHub、B站、小红书六大平台。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合为 AI Agent 或自动化工作流接入平台信息，做 Agent 生态与信息聚合的开发者值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/Panniantong/Agent-Reach'>查看原文 ↗</a></p><p style='margin:0'>Python · 1,925 stars today — Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Simon Willison] Publishing Git repos with a static site generator</title>
+      <link>https://simonwillison.net/2026/Dec/27/git-repos-static/</link>
+      <guid isPermaLink="false">5cf347f3f05ad254</guid>
+      <pubDate>Sun, 27 Dec 2026 12:25:25 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：证明无需 GitHub 等动态服务，仅靠静态文件即可对外提供 Git 仓库，摆脱平台依赖。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：Alex Chan 借助 Git 的 “dumb protocol”，将公开项目从 GitHub 迁移到自有静态托管，以 HTTP 静态文件提供只读仓库。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合想自主托管开源项目、简化基础设施或降低对代码托管平台依赖的开发者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/27/git-repos-static/'>查看原文 ↗</a></p><p style='margin:0'>Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git&#x27;s &quot; dumb protocol &quot;, which supports serving a read-only copy of a repository using static file served over HTTP. Via Lobste.rs Tags: git , open-source</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Simon Willison] Endings and Beginnings</title>
+      <link>https://simonwillison.net/2026/Dec/27/endings-and-beginnings/</link>
+      <guid isPermaLink="false">119d46c081794c62</guid>
+      <pubDate>Sun, 27 Dec 2026 11:54:04 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Armin Ronacher 年终复盘智能体工程现状，Simon Willison 转评并认同其核心隐忧。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：回顾智能体工程走向，指出选择退出的资深开发者恰是引导方向最需要的经验来源。</p>
+<p style='margin:4px 0'><strong>用途</strong>：关注 AI 对 Python/Rust/JavaScript 等开源社区冲击的开发者与维护者值得一读。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/27/endings-and-beginnings/'>查看原文 ↗</a></p><p style='margin:0'>Endings and Beginnings Armin Ronacher&#x27;s end-of-year review of the current state of agentic engineering and what needs to come next. There&#x27;s a lot to think about in this one. I share Armin&#x27;s concern that the people who have opted out of this new world are the people who&#x27;s voices and experience are most needed to help guide us all in the right direction: Many of the people I worked with, learned from and spent time with have made the opposite choice. To many of my former colleagues I have lost the plot, and some of what I’m writing will look silly to them. I’m writing it anyway, because this technology is about to have a painful impact on the communities I call my home. It does not matter if it’s Python, Rust or JavaScript, all of them will be affected. [...] The fight of the Open Source and Free Software communities for freely available software under liberal licenses was an important one</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Quartz Key Sounds</title>
+      <link>https://onekeystroke.com/sounds/quartz</link>
+      <guid isPermaLink="false">bbd7ec55ca62f48f</guid>
+      <pubDate>Sun, 27 Dec 2026 10:33:09 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Show HN 亮相的 Quartz Key Sounds 是 onekeystroke.com 上的按键音效项目，关注打字音效的用户值得一看。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：作者上线了名为 Quartz 的键盘敲击音效页面；来源仅含标题，具体技术方案未提及。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合想试听、挑选按键音效的用户访问链接体验；细节需自行查看原页面。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://onekeystroke.com/sounds/quartz'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Simon Willison] You Can't Force People to Fix Things: An Interview with Colin Percival</title>
+      <link>https://simonwillison.net/2026/Dec/27/hn-51072289/</link>
+      <guid isPermaLink="false">865ba18d04a5159f</guid>
+      <pubDate>Sun, 27 Dec 2026 10:05:56 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Simon Willison 指出编程代理大幅降低了重构成本，从根本上改变了“技术债换开发速度”的传统权衡逻辑。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：作者分享实践：用一句提示词让代理把方法重构为新类、同步更新测试、文档及所有调用点，作为“支线任务”稍后审查。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合关注 AI 辅助开发与技术债管理的工程师，可将重构交由代理异步执行，容忍技术债的阈值可显著下调。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/27/hn-51072289/'>查看原文 ↗</a></p><p style='margin:0'>My comment on You Can&#x27;t Force People to Fix Things: An Interview with Colin Percival — Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down. It used to be that taking on technical debt was a development time trade off: the whole point of accumulating it was for a short term advantage in exchange for paying it down later on. Now, telling an agent to &quot;restructure that method into a new class, then update the tests and docs and all points that use it&quot; is a prompt, it can run as a side quest and I can review the resulting work a few minutes later. Tags: technical-debt , hacker-news , coding-agents</p></div>]]></description>
+    </item>
     <item>
       <title>[Trendshift Daily] DensitySparkComply/valorant-menu</title>
       <link>https://github.com/DensitySparkComply/valorant-menu</link>
@@ -817,96 +907,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：本期聚焦三大 AI 动态：Grok 新版本、Anthropic 切入生物领域合作、Pangram 迭代更新，覆盖模型与应用双线进展。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：Grok 1.8 相关细节披露；Anthropic 宣布生物领域合作计划；Pangram 发布 4.2 版本。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合追踪前沿模型迭代、AI 与生命科学交叉动态的技术从业者和关注者快速浏览。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：TLDR AI）· <a href='https://tldr.tech/ai/2026-12-25'>查看原文 ↗</a></p><p style='margin:0'>Grok 1.8 details 🤖, Anthropic bio collabs 🧬, Pangram 4.2 ✍️</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Subway-CLI A command line tool for the New York City Subway system</title>
-      <link>https://github.com/ghaliomar/subway-cli</link>
-      <guid isPermaLink="false">c08d031364e18bbd</guid>
-      <pubDate>Thu, 24 Dec 2026 23:08:09 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将纽约地铁查询搬进终端，为通勤者和终端重度用户提供轻量开源工具。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：发布开源项目 subway-cli，一款面向纽约地铁系统的命令行工具。</p>
-<p style='margin:4px 0'><strong>用途</strong>：纽约通勤者、终端爱好者及地铁数据开发者可通过 GitHub 获取使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/ghaliomar/subway-cli'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Simon Willison] Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)</title>
-      <link>https://simonwillison.net/2026/Dec/24/dbshare-town/</link>
-      <guid isPermaLink="false">2a10f73cbc21a9b7</guid>
-      <pubDate>Thu, 24 Dec 2026 22:58:15 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：展示 AT Protocol 的去中心化托管价值——运营者无需自存任何共享文件即可运营服务。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：Alex Garcia 基于 Bluesky 的 AT Protocol 构建 dbshare.town，用于发布共享 SQLite 数据库，并集成 Datasette Lite。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合需公开分发 SQLite 数据库的用户；可通过其发布的视频了解运作方式与集成用法。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/24/dbshare-town/'>查看原文 ↗</a></p><p style='margin:0'>Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24) dbshare.town is Alex Garcia&#x27;s project that supports publishing SQLite databases using the AT Protocol that backs Bluesky. In today&#x27;s Datasette Advent video Alex shows how it works, its integration with Datasette Lite, and how using AT Protocol means Alex doesn&#x27;t have to host any of the shared files himself despite operating the dbshare.town service. Tags: sqlite , youtube , datasette , datasette-lite , alex-garcia , bluesky</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] future-agi/omega</title>
-      <link>https://github.com/future-agi/omega</link>
-      <guid isPermaLink="false">446ef23c35b5347c</guid>
-      <pubDate>Thu, 24 Dec 2026 15:26:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：future-agi/omega 登上 Trendshift Daily 趋势榜，表明该 AI 组织的新仓库近期热度上升，但原文未给出具体介绍。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：原文仅含网页样式片段，无项目描述、技术方案或改动点信息，无法确认其具体功能。</p>
-<p style='margin:4px 0'><strong>用途</strong>：可访问 GitHub 链接查看 README 获取详情，适合关注 AI 开源趋势的开发者与研究者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/future-agi/omega'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: I made a vintage camera simulator because holding them was the point</title>
-      <link>https://news.ycombinator.com/item?id=51038470</link>
-      <guid isPermaLink="false">69bd5fc614da8f55</guid>
-      <pubDate>Thu, 24 Dec 2026 15:01:10 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将复古相机的“把玩”体验数字化，强调实体触感与仪式感而非拍摄结果，切入点少见。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：开发者制作了一个复古相机模拟器，动机源于“握持老相机本身就是乐趣”，复现把持体验。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合复古摄影爱好者或接触不到实体老相机的人，在网页上体验怀旧相机的操作感受。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://news.ycombinator.com/item?id=51038470'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: BUSE – Block Devices in Userspace</title>
-      <link>https://github.com/guilt/buse</link>
-      <guid isPermaLink="false">6c2961b7a992ba83</guid>
-      <pubDate>Thu, 24 Dec 2026 13:12:45 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将块设备实现从内核态移到用户态，降低开发与调试门槛。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提供 BUSE 库，让开发者以用户态程序方式实现块设备。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合开发自定存储后端、实验性文件系统或调试存储逻辑的人。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/guilt/buse'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Weekly] kalil0321/reverse-api-engineer (Python · 2,748 stars this week)</title>
-      <link>https://github.com/kalil0321/reverse-api-engineer</link>
-      <guid isPermaLink="false">8c3737de94c50cc7</guid>
-      <pubDate>Thu, 24 Dec 2026 12:26:40 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将任意网站逆向为类型化 API 客户端，大幅降低接口对接门槛，一周获 2,748 星。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：Python 工具，自动分析目标网站接口，生成带类型定义的 API 客户端代码。</p>
-<p style='margin:4px 0'><strong>用途</strong>：兼容 Claude Code、Codex、Cursor、OpenCode，适合需快速集成第三方网站的 AI 辅助开发者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Weekly）· <a href='https://github.com/kalil0321/reverse-api-engineer'>查看原文 ↗</a></p><p style='margin:0'>Python · 2,748 stars this week — Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Daily] f/prompts.chat (MDX · 146 stars today)</title>
-      <link>https://github.com/f/prompts.chat</link>
-      <guid isPermaLink="false">1fd20bd8f365f447</guid>
-      <pubDate>Thu, 24 Dec 2026 12:26:40 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：由知名项目 Awesome ChatGPT Prompts 更名而来，是社区提示词共享与发现的老牌开源项目。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：基于 MDX 构建，支持社区共享、发现与收藏提示词，今日获 146 星。</p>
-<p style='margin:4px 0'><strong>用途</strong>：免费开源；组织可私有化部署确保数据隐私，适合需要提示词管理的团队与个人。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/f/prompts.chat'>查看原文 ↗</a></p><p style='margin:0'>MDX · 146 stars today — f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Daily] stablyai/orca (TypeScript · 3,007 stars today)</title>
-      <link>https://github.com/stablyai/orca</link>
-      <guid isPermaLink="false">00a93e8769685e3b</guid>
-      <pubDate>Thu, 24 Dec 2026 12:26:40 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将个人 AI 订阅转化为可集群调度的 bot 算力，提升订阅价值；单日 3 千星反映需求旺盛。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：开源 Orca，基于自有订阅（如 Claude Code、Grok、Agy、Codex）运行一队 bot。</p>
-<p style='margin:4px 0'><strong>用途</strong>：需并行运行多个 AI bot 的开发者；支持桌面、移动端及远程 runtime 部署。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/stablyai/orca'>查看原文 ↗</a></p><p style='margin:0'>TypeScript · 3,007 stars today — Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Daily] earendil-works/pi (TypeScript · 424 stars today)</title>
-      <link>https://github.com/earendil-works/pi</link>
-      <guid isPermaLink="false">a084dba79a24ef0c</guid>
-      <pubDate>Thu, 24 Dec 2026 12:26:40 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将构建 AI Agent 的核心要素整合为一站式 TypeScript 工具包，显著降低智能体开发门槛。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提供统一 LLM API、Agent 循环机制、TUI 终端界面及编码 Agent CLI 四大组件。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合 TypeScript 开发者快速搭建自定义 AI Agent 或命令行编码助手。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/earendil-works/pi'>查看原文 ↗</a></p><p style='margin:0'>TypeScript · 424 stars today — AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Daily] google-gemini/demolab (JavaScript · 550 stars today)</title>
-      <link>https://github.com/google-gemini/demolab</link>
-      <guid isPermaLink="false">dd5e7e4f249393f6</guid>
-      <pubDate>Thu, 24 Dec 2026 12:26:40 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Google Gemini 官方公开构建 Demo 的 Skills、提示词与脚本，是复现官方演示效果的一手参考资料。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：以 JavaScript 开源仓库收录用于搭建和复现 Gemini 模型演示的 Skills、prompts 及 scripts，今日获 550 stars。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合想复刻官方 Gemini 演示、学习官方提示词与脚本写法的开发者直接取用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/google-gemini/demolab'>查看原文 ↗</a></p><p style='margin:0'>JavaScript · 550 stars today — Skills, prompts, and scripts used to build and reproduce Gemini model demos</p></div>]]></description>
     </item>
   </channel>
 </rss>

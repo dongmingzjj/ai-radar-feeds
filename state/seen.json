@@ -1,4 +1,70 @@
 {
+  "554162afcf8b1dc1": {
+    "guid": "554162afcf8b1dc1",
+    "source_id": "gh-trending-weekly",
+    "source_name": "GH Trending Weekly",
+    "channel": "trending-repos",
+    "title": "Thysrael/Horizon (Python · 2,691 stars this week)",
+    "link": "https://github.com/Thysrael/Horizon",
+    "original_text": "Python · 2,691 stars this week — 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+    "published": 1798374959.408045,
+    "ai_summary": "- **意义**：用 AI 打造个人新闻雷达，自动产出中英双语日报，解决信息过载下的高效情报追踪需求。\n- **做了什么**：开源 Python 项目 Horizon，可生成每日英文与中文简报；本周获 2,691 星，热度攀升。\n- **用途**：适合需持续跟进特定领域动态的开发者、研究者与内容创作者，部署后每日自动接收简报。"
+  },
+  "a4ae4aad8313d028": {
+    "guid": "a4ae4aad8313d028",
+    "source_id": "gh-trending-weekly",
+    "source_name": "GH Trending Weekly",
+    "channel": "trending-repos",
+    "title": "openhackai/OpenHack (TypeScript · 3,738 stars this week)",
+    "link": "https://github.com/openhackai/OpenHack",
+    "original_text": "TypeScript · 3,738 stars this week — The #1 Open Source Pentest Harness",
+    "published": 1798374959.406949,
+    "ai_summary": "- **意义**：登顶 GitHub 周趋势，本周获 3,738 星，是当前热度最高的开源渗透测试框架，反映安全工具开源化趋势。\n- **做了什么**：基于 TypeScript 构建，自称“第一”的开源渗透测试 harness，为渗透测试提供统一承载框架。\n- **用途**：适合安全研究人员、红队与渗透测试工程师跟踪试用，关注安全工具链的开发者值得关注。"
+  },
+  "9d2cbca11f11b4d6": {
+    "guid": "9d2cbca11f11b4d6",
+    "source_id": "gh-trending-daily",
+    "source_name": "GH Trending Daily",
+    "channel": "trending-repos",
+    "title": "openai/whisper (Python · 148 stars today)",
+    "link": "https://github.com/openai/whisper",
+    "original_text": "Python · 148 stars today — Robust Speech Recognition via Large-Scale Weak Supervision",
+    "published": 1798374958.807762,
+    "ai_summary": "- **意义**：OpenAI 开源语音识别项目，验证大规模弱监督可实现鲁棒语音识别，今日再获 148 星。\n- **做了什么**：基于大规模弱监督数据训练，提供 Python 实现的鲁棒语音识别方案。\n- **用途**：适合需要语音转文字的开发者与研究者，代码已在 GitHub 开放获取。"
+  },
+  "123dbf9b970ac183": {
+    "guid": "123dbf9b970ac183",
+    "source_id": "gh-trending-daily",
+    "source_name": "GH Trending Daily",
+    "channel": "trending-repos",
+    "title": "opendatalab/MinerU (Python · 962 stars today)",
+    "link": "https://github.com/opendatalab/MinerU",
+    "original_text": "Python · 962 stars today — Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+    "published": 1798374958.806872,
+    "ai_summary": "- **意义**：为 LLM 与 Agentic 工作流提供高质量文档输入，解决复杂文档难以被模型直接利用的问题，当日获 962 星，热度高。\n- **做了什么**：提供 Python 工具，将 PDF、Office 等复杂文档转换为适配大模型的 Markdown/JSON 格式。\n- **用途**：适合需要批量解析文档喂给 LLM 或构建 Agent 流程的开发者与数据工程团队。"
+  },
+  "73b24da3c13e377a": {
+    "guid": "73b24da3c13e377a",
+    "source_id": "gh-trending-daily",
+    "source_name": "GH Trending Daily",
+    "channel": "trending-repos",
+    "title": "sergebulaev/linkedin-skills (Python · 679 stars today)",
+    "link": "https://github.com/sergebulaev/linkedin-skills",
+    "original_text": "Python · 679 stars today — Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+    "published": 1798374958.805907,
+    "ai_summary": "- **意义**：将 Claude 技能体系落地到 LinkedIn 内容运营，展示 AI 编码工具向个人品牌场景的扩展。\n- **做了什么**：提供 12 个 Claude Code 与 Codex 技能，可撰写拟人化帖子、打造吸睛评论、分析信息流并规划发布节奏。\n- **用途**：适合希望在终端完成 LinkedIn 内容生产的创作者与职场人士；MIT 协议，可自由集成使用。"
+  },
+  "ae71f3ce4b4f478b": {
+    "guid": "ae71f3ce4b4f478b",
+    "source_id": "gh-trending-daily",
+    "source_name": "GH Trending Daily",
+    "channel": "trending-repos",
+    "title": "Panniantong/Agent-Reach (Python · 1,925 stars today)",
+    "link": "https://github.com/Panniantong/Agent-Reach",
+    "original_text": "Python · 1,925 stars today — Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+    "published": 1798374958.805423,
+    "ai_summary": "- **意义**：让 AI Agent 具备读取与搜索全网内容的能力，且零 API 费用，显著降低实时信息接入门槛。\n- **做了什么**：提供一个 CLI 工具，可读取和搜索 Twitter、Reddit、YouTube、GitHub、B站、小红书六大平台。\n- **用途**：适合为 AI Agent 或自动化工作流接入平台信息，做 Agent 生态与信息聚合的开发者值得关注。"
+  },
   "4adb19b2fdaf45d1": {
     "guid": "4adb19b2fdaf45d1",
     "source_id": "trendshift-home",
@@ -4101,6 +4167,50 @@
     "original_text": "arXiv:2612.25624 · upvotes=3\nCoding agents increasingly build repositories whose code becomes the starting point for future work, yet benchmarks usually score only passing immediate tests. This overlooks verbose, duplicated, or tangled spaghetti code until a later maintainer must understand or extend it. To measure downstream maintainability directly, we present SpaghettiCodeBench, a two-stage benchmark that decouples from-zero repository construction from independent maintenance. Across 30 task families, builders construct repositories over cumulative requirements, and independent maintainers then solve future maintenance tasks under a fixed 20-turn budget on each repository and a clean reference. We evaluate maintainability primarily through maintenance success (Future Pass@20) and token cost relative to the referen",
     "published": 1797102000.0,
     "ai_summary": "- **意义**：现有基准只看任务是否通过，忽视冗余混乱的“意大利面条式”代码；该基准首次直接衡量编码智能体产出的下游可维护性。\n- **做了什么**：两阶段基准，在 30 个任务族中构建者按累积需求建仓库，独立维护者以 20 轮预算解维护任务，用 Future Pass@20 和 token 成本评估。\n- **用途**：用于评估编码智能体生成仓库的长期质量，智能体开发者与基准评测研究者最值得关注。"
+  },
+  "5cf347f3f05ad254": {
+    "guid": "5cf347f3f05ad254",
+    "source_id": "simon-willison",
+    "source_name": "Simon Willison",
+    "channel": "ai-engineering",
+    "title": "Publishing Git repos with a static site generator",
+    "link": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+    "original_text": "Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which supports serving a read-only copy of a repository using static file served over HTTP. Via Lobste.rs Tags: git , open-source",
+    "published": 1798374325.0,
+    "ai_summary": "- **意义**：证明无需 GitHub 等动态服务，仅靠静态文件即可对外提供 Git 仓库，摆脱平台依赖。\n- **做了什么**：Alex Chan 借助 Git 的 “dumb protocol”，将公开项目从 GitHub 迁移到自有静态托管，以 HTTP 静态文件提供只读仓库。\n- **用途**：适合想自主托管开源项目、简化基础设施或降低对代码托管平台依赖的开发者。"
+  },
+  "119d46c081794c62": {
+    "guid": "119d46c081794c62",
+    "source_id": "simon-willison",
+    "source_name": "Simon Willison",
+    "channel": "ai-engineering",
+    "title": "Endings and Beginnings",
+    "link": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+    "original_text": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are most needed to help guide us all in the right direction: Many of the people I worked with, learned from and spent time with have made the opposite choice. To many of my former colleagues I have lost the plot, and some of what I’m writing will look silly to them. I’m writing it anyway, because this technology is about to have a painful impact on the communities I call my home. It does not matter if it’s Python, Rust or JavaScript, all of them will be affected. [...] The fight of the Open Source and Free Software communities for freely available software under liberal licenses was an important one",
+    "published": 1798372444.0,
+    "ai_summary": "- **意义**：Armin Ronacher 年终复盘智能体工程现状，Simon Willison 转评并认同其核心隐忧。\n- **做了什么**：回顾智能体工程走向，指出选择退出的资深开发者恰是引导方向最需要的经验来源。\n- **用途**：关注 AI 对 Python/Rust/JavaScript 等开源社区冲击的开发者与维护者值得一读。"
+  },
+  "bbd7ec55ca62f48f": {
+    "guid": "bbd7ec55ca62f48f",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Quartz Key Sounds",
+    "link": "https://onekeystroke.com/sounds/quartz",
+    "original_text": "Comments",
+    "published": 1798367589.0,
+    "ai_summary": "- **意义**：Show HN 亮相的 Quartz Key Sounds 是 onekeystroke.com 上的按键音效项目，关注打字音效的用户值得一看。\n- **做了什么**：作者上线了名为 Quartz 的键盘敲击音效页面；来源仅含标题，具体技术方案未提及。\n- **用途**：适合想试听、挑选按键音效的用户访问链接体验；细节需自行查看原页面。"
+  },
+  "865ba18d04a5159f": {
+    "guid": "865ba18d04a5159f",
+    "source_id": "simon-willison",
+    "source_name": "Simon Willison",
+    "channel": "ai-engineering",
+    "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+    "link": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+    "original_text": "My comment on You Can't Force People to Fix Things: An Interview with Colin Percival — Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down. It used to be that taking on technical debt was a development time trade off: the whole point of accumulating it was for a short term advantage in exchange for paying it down later on. Now, telling an agent to \"restructure that method into a new class, then update the tests and docs and all points that use it\" is a prompt, it can run as a side quest and I can review the resulting work a few minutes later. Tags: technical-debt , hacker-news , coding-agents",
+    "published": 1798365956.0,
+    "ai_summary": "- **意义**：Simon Willison 指出编程代理大幅降低了重构成本，从根本上改变了“技术债换开发速度”的传统权衡逻辑。\n- **做了什么**：作者分享实践：用一句提示词让代理把方法重构为新类、同步更新测试、文档及所有调用点，作为“支线任务”稍后审查。\n- **用途**：适合关注 AI 辅助开发与技术债管理的工程师，可将重构交由代理异步执行，容忍技术债的阈值可显著下调。"
   },
   "678604fb6fea5fb8": {
     "guid": "678604fb6fea5fb8",
