@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-27 00:35 UTC",
+  "updated_at": "2026-12-27 03:37 UTC",
   "new_items": 12,
-  "summarized": 12,
-  "pending_unsummarized": 0,
+  "summarized": 11,
+  "pending_unsummarized": 1,
   "sources_ok": 22,
   "sources_total": 22,
   "errors": []

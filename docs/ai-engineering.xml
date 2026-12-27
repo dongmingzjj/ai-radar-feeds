@@ -5,8 +5,35 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml</link>
     <description>Simon Willison / Lil'Log / Anthropic Eng / DeepMind / Google Research / BAIR / TLDR AI / Ollama / HN / r/LocalLLaMA</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 27 Dec 2026 00:35:55 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 03:37:56 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[HN Show] Show HN: An ESP32 Car Gauge</title>
+      <link>https://github.com/zhengnanli/round-gauge</link>
+      <guid isPermaLink="false">f9657db4ffe1c602</guid>
+      <pubDate>Sun, 27 Dec 2026 02:35:48 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将 ESP32 开源硬件引入汽车仪表领域，为车用数据可视化提供可复现的 DIY 方案。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：作者开源了一个基于 ESP32 的圆形汽车仪表项目 round-gauge，代码托管于 GitHub。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合汽车改装爱好者、嵌入式开发者克隆、研究并二次开发自己的车载仪表。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/zhengnanli/round-gauge'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: ScriptPorter Unilang – A Symbolic Language, Windows IDE, and CLI</title>
+      <link>https://scriptporter.com/unilang.html</link>
+      <guid isPermaLink="false">458872209e671317</guid>
+      <pubDate>Sun, 27 Dec 2026 02:23:11 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：提出一种符号化编程语言 Unilang，为脚本开发提供新的抽象方式与完整工具链。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：发布 Unilang 符号语言，配套 Windows 图形 IDE 与 CLI 命令行工具，形成开发闭环。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合对符号语言感兴趣、需在 Windows 环境编写调试脚本的开发者试用并反馈。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://scriptporter.com/unilang.html'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Strip MP4/MOV video metadata in browser RAM (0.25ms, no ffmpeg.wasm)</title>
+      <link>https://localmetaclean.com/remove-metadata-from-video/</link>
+      <guid isPermaLink="false">015346904fde716c</guid>
+      <pubDate>Sun, 27 Dec 2026 01:59:22 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：视频元数据常泄露拍摄位置与设备信息；纯浏览器本地清除兼顾隐私与速度，摆脱 ffmpeg.wasm 重量级依赖。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：在浏览器内存中直接剥离 MP4/MOV 元数据，文件不上传服务器，号称 0.25ms 完成，无需 ffmpeg.wasm。</p>
+<p style='margin:4px 0'><strong>用途</strong>：发帖、投稿前快速清除视频隐私信息的场景；适合注重本地处理、不想上传视频的隐私敏感用户。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://localmetaclean.com/remove-metadata-from-video/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[HN Show] Show HN: Snoqualmie Pass Simulator 2027</title>
       <link>https://thinkeng.netlify.app/games/countersteer</link>
@@ -519,33 +546,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：OpenTelemetry 追踪为 Datasette 带来可观测性，使慢 SQL 查询可以被精确定位和修复。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：Alex Garcia 用 OTel 追踪定位基于 700 万航班数据的仪表盘中的慢 SQL，并加索引修复，同时演示三款相关插件。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合 Datasette 用户排查 SQL 性能；插件支持本地调试、导出至 OTLP 端点及 JSON/Parquet 存档。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/22/opentelemetry-traces/'>查看原文 ↗</a></p><p style='margin:0'>Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today&#x27;s Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7 million flights, then fixes it with indexes. The video features these plugins, all created by Alex: datasette-otel-viewer for debugging traces locally datasette-otel-otlp-exporter for sending them to OTLP endpoints datasette-otel-file-exporter for exporting traces to JSON or Parquet, locally or in S3 Tags: youtube , datasette , alex-garcia , opentelemetry</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Simon Willison] datasette-export-database 0.3a3</title>
-      <link>https://simonwillison.net/2026/Dec/22/datasette-export-database/</link>
-      <guid isPermaLink="false">9fd9a2052c4e744f</guid>
-      <pubDate>Tue, 22 Dec 2026 23:57:20 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该 Datasette 插件修复了恶意文件名可触发代码执行的安全漏洞，且由 Claude Opus 5.6 发现，体现 AI 辅助审查价值。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：发布 0.3a3 版，修复导出含恶意文件名的数据库时可能导致代码执行的 bug（issue #8）。</p>
-<p style='margin:4px 0'><strong>用途</strong>：使用 Datasette 数据库导出插件的用户应升级；关注 AI 发现安全漏洞案例者值得参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/22/datasette-export-database/'>查看原文 ↗</a></p><p style='margin:0'>Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Simon Willison] llm-anthropic 0.32</title>
-      <link>https://simonwillison.net/2026/Dec/22/llm-anthropic/</link>
-      <guid isPermaLink="false">03d50b2d680d8885</guid>
-      <pubDate>Tue, 22 Dec 2026 23:53:09 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Simon Willison 的 LLM 命令行工具 Anthropic 插件更新，跟进最新 Claude 模型系列。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：发布 llm-anthropic 0.32 版本，新增支持 claude-opus-5.6 和 claude-sonnet-5.6 两个模型。</p>
-<p style='margin:4px 0'><strong>用途</strong>：通过 LLM 工具调用 Anthropic 模型的开发者可升级此插件，在命令行中使用新模型。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/22/llm-anthropic/'>查看原文 ↗</a></p><p style='margin:0'>Release: llm-anthropic 0.32 Added models claude-opus-5.6 and claude-sonnet-5.6 #110 Tags: llm , anthropic , claude</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Simon Willison] asgi-gzip 0.4</title>
-      <link>https://simonwillison.net/2026/Dec/22/asgi-gzip/</link>
-      <guid isPermaLink="false">85e4b8d3a11aea83</guid>
-      <pubDate>Tue, 22 Dec 2026 23:49:26 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：独立移植 Starlette 的 gzip 压缩中间件，并用刮取机制监控上游变化，便于持续保持同步。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：0.4 版跟进 Starlette 最新实现，大响应的压缩任务改为在线程中运行（Pyodide 因不支持多线程除外）。</p>
-<p style='margin:4px 0'><strong>用途</strong>：为不依赖 Starlette 全栈的 ASGI 应用提供 gzip 响应压缩，Pyodide 浏览器环境亦可使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/22/asgi-gzip/'>查看原文 ↗</a></p><p style='margin:0'>Release: asgi-gzip 0.4 My asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me to changes in that library. This release catches up to Starlette&#x27;s most recent implementation , including running compression tasks for large responses in a thread (except for in Pyodide, since that platform doesn&#x27;t support additional threads). Tags: starlette , gzip , asgi , pyodide</p></div>]]></description>
     </item>
   </channel>
 </rss>

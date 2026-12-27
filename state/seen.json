@@ -1,4 +1,47 @@
 {
+  "ef539123d34a7ef4": {
+    "guid": "ef539123d34a7ef4",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "meliatikah9/puubg",
+    "link": "https://github.com/meliatikah9/puubg",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798342487.995549,
+    "ai_summary": "- **意义**：来源仅含 GitHub 仓库 meliatikah9/puubg 的链接及残缺 HTML 片段，无实质信息。\n- **做了什么**：未能从提供内容中解析出项目描述、技术方案或任何具体改动点。\n- **用途**：如需了解 puubg 的功能定位，需直接访问该仓库链接查看详情。"
+  },
+  "87b4c868b0579158": {
+    "guid": "87b4c868b0579158",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "thisnick/agent-wechat",
+    "link": "https://github.com/thisnick/agent-wechat",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798342487.995428
+  },
+  "01cf0cfb2d786aa6": {
+    "guid": "01cf0cfb2d786aa6",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "Excellencedicanyon/External-Rob-Run-Renz",
+    "link": "https://github.com/Excellencedicanyon/External-Rob-Run-Renz",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798342487.995195,
+    "ai_summary": "- **意义**：该仓库登上 Trendshift 热榜；从名称看疑似 Roblox 相关外部工具，热度本身值得关注。\n- **做了什么**：原文仅残留 HTML 片段，无实质内容；可确认的只有仓库名 External-Rob-Run-Renz。\n- **用途**：适合想核实热榜项目的读者；建议直接访问链接确认用途，勿凭名称臆断功能。"
+  },
+  "f5068249610bdff1": {
+    "guid": "f5068249610bdff1",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "jualatikah/rob",
+    "link": "https://github.com/jualatikah/rob",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798342487.995072,
+    "ai_summary": "- **意义**：Trendshift Daily 收录了 GitHub 仓库 jualatikah/rob，但原文未提供任何实质性说明。\n- **做了什么**：原文仅含 HTML 类名片段，无项目功能、技术方案或改动内容可提取。\n- **用途**：仅可将其作为线索；想了解详情者需自行访问 https://github.com/jualatikah/rob。"
+  },
   "9d7ea4da6c08b097": {
     "guid": "9d7ea4da6c08b097",
     "source_id": "trendshift-home",
@@ -4002,6 +4045,39 @@
     "original_text": "arXiv:2612.25624 · upvotes=3\nCoding agents increasingly build repositories whose code becomes the starting point for future work, yet benchmarks usually score only passing immediate tests. This overlooks verbose, duplicated, or tangled spaghetti code until a later maintainer must understand or extend it. To measure downstream maintainability directly, we present SpaghettiCodeBench, a two-stage benchmark that decouples from-zero repository construction from independent maintenance. Across 30 task families, builders construct repositories over cumulative requirements, and independent maintainers then solve future maintenance tasks under a fixed 20-turn budget on each repository and a clean reference. We evaluate maintainability primarily through maintenance success (Future Pass@20) and token cost relative to the referen",
     "published": 1797102000.0,
     "ai_summary": "- **意义**：现有基准只看任务是否通过，忽视冗余混乱的“意大利面条式”代码；该基准首次直接衡量编码智能体产出的下游可维护性。\n- **做了什么**：两阶段基准，在 30 个任务族中构建者按累积需求建仓库，独立维护者以 20 轮预算解维护任务，用 Future Pass@20 和 token 成本评估。\n- **用途**：用于评估编码智能体生成仓库的长期质量，智能体开发者与基准评测研究者最值得关注。"
+  },
+  "f9657db4ffe1c602": {
+    "guid": "f9657db4ffe1c602",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: An ESP32 Car Gauge",
+    "link": "https://github.com/zhengnanli/round-gauge",
+    "original_text": "Comments",
+    "published": 1798338948.0,
+    "ai_summary": "- **意义**：将 ESP32 开源硬件引入汽车仪表领域，为车用数据可视化提供可复现的 DIY 方案。\n- **做了什么**：作者开源了一个基于 ESP32 的圆形汽车仪表项目 round-gauge，代码托管于 GitHub。\n- **用途**：适合汽车改装爱好者、嵌入式开发者克隆、研究并二次开发自己的车载仪表。"
+  },
+  "458872209e671317": {
+    "guid": "458872209e671317",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: ScriptPorter Unilang – A Symbolic Language, Windows IDE, and CLI",
+    "link": "https://scriptporter.com/unilang.html",
+    "original_text": "Comments",
+    "published": 1798338191.0,
+    "ai_summary": "- **意义**：提出一种符号化编程语言 Unilang，为脚本开发提供新的抽象方式与完整工具链。\n- **做了什么**：发布 Unilang 符号语言，配套 Windows 图形 IDE 与 CLI 命令行工具，形成开发闭环。\n- **用途**：适合对符号语言感兴趣、需在 Windows 环境编写调试脚本的开发者试用并反馈。"
+  },
+  "015346904fde716c": {
+    "guid": "015346904fde716c",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Strip MP4/MOV video metadata in browser RAM (0.25ms, no ffmpeg.wasm)",
+    "link": "https://localmetaclean.com/remove-metadata-from-video/",
+    "original_text": "Comments",
+    "published": 1798336762.0,
+    "ai_summary": "- **意义**：视频元数据常泄露拍摄位置与设备信息；纯浏览器本地清除兼顾隐私与速度，摆脱 ffmpeg.wasm 重量级依赖。\n- **做了什么**：在浏览器内存中直接剥离 MP4/MOV 元数据，文件不上传服务器，号称 0.25ms 完成，无需 ffmpeg.wasm。\n- **用途**：发帖、投稿前快速清除视频隐私信息的场景；适合注重本地处理、不想上传视频的隐私敏感用户。"
   },
   "450cc51d2938a286": {
     "guid": "450cc51d2938a286",
