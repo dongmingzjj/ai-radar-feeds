@@ -5,8 +5,35 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml</link>
     <description>Trendshift 实时趋势/Signal + GitHub Trending + 近 30 天新热 AI 仓库 + HelloGitHub</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 27 Dec 2026 06:36:52 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 09:36:50 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Trendshift Daily] DensitySparkComply/valorant-menu</title>
+      <link>https://github.com/DensitySparkComply/valorant-menu</link>
+      <guid isPermaLink="false">4adb19b2fdaf45d1</guid>
+      <pubDate>Sun, 27 Dec 2026 09:35:08 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：名为 valorant-menu 的仓库登上 Trendshift 趋势榜，名称指向 Valorant 相关的菜单类工具，短期关注度上升。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文仅含页面样式片段，无实质说明；功能与技术方案无法核实，已知信息限于仓库名与趋势曝光。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合想跟进热门仓库者点开源码自行核实；名称关联游戏 Valorant，使用前应确认合规与安全风险。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/DensitySparkComply/valorant-menu'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] Violetvasolve52/lossless-scaling</title>
+      <link>https://github.com/Violetvasolve52/lossless-scaling</link>
+      <guid isPermaLink="false">cd656ddcd454f071</guid>
+      <pubDate>Sun, 27 Dec 2026 09:35:08 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：仓库主题为“无损缩放”，指向图像/画面放大类项目，但原文正文缺失，信息有限。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：来源仅提供标题与 GitHub 链接，正文只剩 HTML 片段，未披露具体实现或功能改动。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合关注无损缩放、画质增强工具的用户与开发者，点击仓库链接查看真实功能与用法。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/Violetvasolve52/lossless-scaling'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] ThornMinister31/Lossless-Scaling-Desktop</title>
+      <link>https://github.com/ThornMinister31/Lossless-Scaling-Desktop</link>
+      <guid isPermaLink="false">63295561af3e8eb4</guid>
+      <pubDate>Sun, 27 Dec 2026 09:35:08 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：围绕知名缩放工具 Lossless Scaling 的桌面端开源项目，原文详情有限，值得开发者关注跟进。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：来源仅提供仓库名与链接，无正文；从命名推断为无损缩放桌面端相关实现。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合关注无损缩放、桌面显示方案的用户与开发者，直接访问 GitHub 仓库获取细节。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/ThornMinister31/Lossless-Scaling-Desktop'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
     <item>
       <title>[Trendshift Daily] ScorpionMenhir/Lossless-Scaling-FrameGen</title>
       <link>https://github.com/ScorpionMenhir/Lossless-Scaling-FrameGen</link>
@@ -520,33 +547,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：D-Robotics 旗下 moss 项目登上 Trendshift 每日热门榜，但原文正文缺失，具体价值待核实。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：原文仅抓取到网页样式代码片段，未包含项目描述、技术方案等任何有效内容。</p>
 <p style='margin:4px 0'><strong>用途</strong>：建议关注者直接访问 GitHub 仓库链接，查看项目文档与源码获取真实信息。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/D-Robotics/moss'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] khang99kl/ai-pentest</title>
-      <link>https://github.com/khang99kl/ai-pentest</link>
-      <guid isPermaLink="false">8e1833b3a1054668</guid>
-      <pubDate>Thu, 24 Dec 2026 12:26:38 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：仓库名表明其将 AI 应用于渗透测试，且登上 Trendshift 榜单，近期获得开发者关注。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：原文仅提供仓库名 ai-pentest 及 GitHub 链接，未披露具体实现方案或功能细节。</p>
-<p style='margin:4px 0'><strong>用途</strong>：安全研究、红队方向人员可跟进关注，具体能力需自行查看仓库源码验证。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/khang99kl/ai-pentest'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] vunokfertoas/codex-jailbreak</title>
-      <link>https://github.com/vunokfertoas/codex-jailbreak</link>
-      <guid isPermaLink="false">d453f93844c95518</guid>
-      <pubDate>Thu, 24 Dec 2026 12:26:38 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：针对 OpenAI Codex 的“越狱”项目登上 Trendshift 热榜，反映 AI 编码工具安全限制的绕过正受关注。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：原文无正文细节，仅据仓库名可确认其围绕 Codex 越狱/限制绕过主题，具体技术方案未知。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合 AI 安全研究、提示注入防护与红队测试参考；使用前需自行核实内容与合规风险。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/vunokfertoas/codex-jailbreak'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] 11charts/11charts</title>
-      <link>https://github.com/11charts/11charts</link>
-      <guid isPermaLink="false">a1a1324a9fb986ff</guid>
-      <pubDate>Thu, 24 Dec 2026 03:24:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Trendshift Daily 收录的 GitHub 项目，但原文仅剩 HTML 片段，有效信息缺失，价值需自行验证。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：可确认的仅是仓库名 11charts/11charts，从命名看或与图表相关；无正文佐证具体方案。</p>
-<p style='margin:4px 0'><strong>用途</strong>：原文截断无法提炼细节，建议直接访问链接查看 README，图表方向感兴趣者可关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/11charts/11charts'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
     </item>
   </channel>
 </rss>

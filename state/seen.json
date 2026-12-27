@@ -1,4 +1,37 @@
 {
+  "4adb19b2fdaf45d1": {
+    "guid": "4adb19b2fdaf45d1",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "DensitySparkComply/valorant-menu",
+    "link": "https://github.com/DensitySparkComply/valorant-menu",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798364108.158202,
+    "ai_summary": "- **意义**：名为 valorant-menu 的仓库登上 Trendshift 趋势榜，名称指向 Valorant 相关的菜单类工具，短期关注度上升。\n- **做了什么**：原文仅含页面样式片段，无实质说明；功能与技术方案无法核实，已知信息限于仓库名与趋势曝光。\n- **用途**：适合想跟进热门仓库者点开源码自行核实；名称关联游戏 Valorant，使用前应确认合规与安全风险。"
+  },
+  "cd656ddcd454f071": {
+    "guid": "cd656ddcd454f071",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "Violetvasolve52/lossless-scaling",
+    "link": "https://github.com/Violetvasolve52/lossless-scaling",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798364108.158148,
+    "ai_summary": "- **意义**：仓库主题为“无损缩放”，指向图像/画面放大类项目，但原文正文缺失，信息有限。\n- **做了什么**：来源仅提供标题与 GitHub 链接，正文只剩 HTML 片段，未披露具体实现或功能改动。\n- **用途**：适合关注无损缩放、画质增强工具的用户与开发者，点击仓库链接查看真实功能与用法。"
+  },
+  "63295561af3e8eb4": {
+    "guid": "63295561af3e8eb4",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "ThornMinister31/Lossless-Scaling-Desktop",
+    "link": "https://github.com/ThornMinister31/Lossless-Scaling-Desktop",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798364108.15809,
+    "ai_summary": "- **意义**：围绕知名缩放工具 Lossless Scaling 的桌面端开源项目，原文详情有限，值得开发者关注跟进。\n- **做了什么**：来源仅提供仓库名与链接，无正文；从命名推断为无损缩放桌面端相关实现。\n- **用途**：适合关注无损缩放、桌面显示方案的用户与开发者，直接访问 GitHub 仓库获取细节。"
+  },
   "98e5bb725ccf8270": {
     "guid": "98e5bb725ccf8270",
     "source_id": "trendshift-home",
@@ -4068,6 +4101,28 @@
     "original_text": "arXiv:2612.25624 · upvotes=3\nCoding agents increasingly build repositories whose code becomes the starting point for future work, yet benchmarks usually score only passing immediate tests. This overlooks verbose, duplicated, or tangled spaghetti code until a later maintainer must understand or extend it. To measure downstream maintainability directly, we present SpaghettiCodeBench, a two-stage benchmark that decouples from-zero repository construction from independent maintenance. Across 30 task families, builders construct repositories over cumulative requirements, and independent maintainers then solve future maintenance tasks under a fixed 20-turn budget on each repository and a clean reference. We evaluate maintainability primarily through maintenance success (Future Pass@20) and token cost relative to the referen",
     "published": 1797102000.0,
     "ai_summary": "- **意义**：现有基准只看任务是否通过，忽视冗余混乱的“意大利面条式”代码；该基准首次直接衡量编码智能体产出的下游可维护性。\n- **做了什么**：两阶段基准，在 30 个任务族中构建者按累积需求建仓库，独立维护者以 20 轮预算解维护任务，用 Future Pass@20 和 token 成本评估。\n- **用途**：用于评估编码智能体生成仓库的长期质量，智能体开发者与基准评测研究者最值得关注。"
+  },
+  "678604fb6fea5fb8": {
+    "guid": "678604fb6fea5fb8",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Hacker News with the missing slop button",
+    "link": "https://sloppy.news",
+    "original_text": "Comments",
+    "published": 1798355923.0,
+    "ai_summary": "- **意义**：回应 HN 社区对 AI 生成垃圾内容（slop）泛滥的不满，提供第三方过滤方案。\n- **做了什么**：基于 Hacker News 做了一个改版界面，添加标题所称“缺失的 slop 按钮”，用于处理低质 AI 内容。\n- **用途**：适合被 AI 水帖困扰的 HN 用户，访问 sloppy.news 体验净化后的信息流。"
+  },
+  "a3a24923ce24de8e": {
+    "guid": "a3a24923ce24de8e",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: DeepTrainer – An open-source framework for experimental AI research",
+    "link": "https://deeptrainer.com",
+    "original_text": "Comments",
+    "published": 1798355806.0,
+    "ai_summary": "- **意义**：面向实验性 AI 研究的开源框架，为研究人员提供免费可用的工具选择。\n- **做了什么**：发布 DeepTrainer，定位为实验性 AI 研究框架，代码开源；具体细节需参考官网。\n- **用途**：适合需要开展 AI 实验探索的研究者与开发者，可访问官网及 HN 讨论评估适用性。"
   },
   "634227b057239d07": {
     "guid": "634227b057239d07",
