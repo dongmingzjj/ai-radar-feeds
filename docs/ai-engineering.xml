@@ -5,8 +5,35 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml</link>
     <description>Simon Willison / Lil'Log / Anthropic Eng / DeepMind / Google Research / BAIR / TLDR AI / Ollama / HN / r/LocalLLaMA</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 27 Dec 2026 15:37:50 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 18:37:38 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[HN Show] Show HN: Rubiks cube on my portfolio site, synced between everyone with WebRTC</title>
+      <link>https://a.rno.tt/</link>
+      <guid isPermaLink="false">af93e5fbd3b73bd4</guid>
+      <pubDate>Sun, 27 Dec 2026 17:59:30 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：展示 WebRTC 无需服务器中转即可实现多人实时同步，是前端实时交互的趣味实践案例。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：在个人作品集网站嵌入可交互魔方，通过 WebRTC 让所有在线访问者的魔方状态实时同步。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合前端开发者学习 WebRTC 同步实现，也可为创意个人主页、作品集设计提供灵感。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://a.rno.tt/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Look up automaker warranty extensions buried in NHTSA filings</title>
+      <link>https://crewchief.cc/tools/warranty-extensions</link>
+      <guid isPermaLink="false">97cfc0f49f1f543e</guid>
+      <pubDate>Sun, 27 Dec 2026 17:20:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将散落在 NHTSA 文件中、普通车主难以发现的车厂延保信息集中曝光，值得关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：上线了一个查询工具，可检索埋藏在 NHTSA 申报文件里的汽车厂商保修延期记录。</p>
+<p style='margin:4px 0'><strong>用途</strong>：车主或准车主可按品牌/车型查询是否享有免费延保，适合关注车辆售后权益的用户。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://crewchief.cc/tools/warranty-extensions'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Kumo Domain recon – Web recon Tool, 33 modules, no API key needed</title>
+      <link>https://github.com/karim852/KUMO-Domain-Recon-Tool</link>
+      <guid isPermaLink="false">743d7df72a46b4d5</guid>
+      <pubDate>Sun, 27 Dec 2026 15:15:18 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：免 API Key 的开源域名侦察工具，降低了信息收集的使用门槛。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：发布 KUMO Domain Recon，集成 33 个侦察模块，开箱即用无需配置密钥。</p>
+<p style='margin:4px 0'><strong>用途</strong>：面向域名信息收集与安全评估场景，安全研究人员可从 GitHub 直接获取使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/karim852/KUMO-Domain-Recon-Tool'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[HN Show] Show HN: Verified SectorLISP</title>
       <link>https://github.com/jcguu95/verified-sectorlisp/tree/b0a7eecff171b2368b586fe325a1a31e3eef7221</link>
@@ -51,6 +78,15 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：提供一个开放、可自由漫游的伦敦 3D 城市模型，降低高质量城市 3D 内容的获取门槛。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：作者构建伦敦开放 3D 模型并上线网站，支持以步行、驾驶、飞行三种方式探索城市。</p>
 <p style='margin:4px 0'><strong>用途</strong>：访问网站即可体验；适合 3D 开发者、城市可视化与数字孪生相关从业者参考使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://open-3d-london.maxharrison.me'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: A fun chess game I made for my kid</title>
+      <link>https://chess-in-the-park.crisp-rain-5916.chatgpt.site</link>
+      <guid isPermaLink="false">0af2374b1a458a29</guid>
+      <pubDate>Sun, 27 Dec 2026 13:43:09 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：个人开发者借助 ChatGPT 建站工具快速发布定制网页游戏，展示 AI 降低应用开发门槛的潜力。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：作者为孩子制作了一款名为 Chess in the Park 的国际象棋网页游戏，并通过 chatgpt.site 托管发布。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合亲子对弈或儿童国际象棋启蒙；想快速搭建个性化网页应用的用户可作参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://chess-in-the-park.crisp-rain-5916.chatgpt.site'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
     <item>
       <title>[Simon Willison] Publishing Git repos with a static site generator</title>
@@ -510,42 +546,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：把 Wikipedia 阅读游戏化，借鉴 Pokémon Go 思路为知识类产品探索新的参与和留存方式。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：作者在 HN 发布 Wikimile，自称&quot;Pokémon Go for Wikipedia&quot;；帖子未披露具体玩法细节。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合想以游戏化方式发现百科词条的用户；关注内容游戏化的开发者值得参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://wikimile.com/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: First Sky – the real sky over where and when you were born</title>
-      <link>https://firstsky.siddheshnaik.dev/</link>
-      <guid isPermaLink="false">6a1b48070921720b</guid>
-      <pubDate>Thu, 24 Dec 2026 02:10:42 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将个人出生时刻与真实天文状态关联，把星空记录变成可查询的个人化天文数据。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：开发者上线 First Sky 网站，根据用户出生地点和时间，展示当时当地头顶的真实天空。</p>
-<p style='margin:4px 0'><strong>用途</strong>：输入出生时间与地点即可查看出生那一刻的星空，适合对天文或个人纪念感兴趣的用户。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://firstsky.siddheshnaik.dev/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[TLDR AI] OpenAI sound gen 📢, Animating Worlds 🎬, taming reward seeking 🔐</title>
-      <link>https://tldr.tech/ai/2026-12-24</link>
-      <guid isPermaLink="false">5aeda7e45dcaaf7b</guid>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：本期聚焦 OpenAI 声音生成、世界动画与奖励寻求行为治理，横跨生成模型与 AI 安全两条前沿线。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：OpenAI 推出声音生成相关能力；展示世界动画生成方向；探讨如何驯服模型的奖励寻求行为。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合关注多模态生成落地与模型对齐安全的研究者、开发者及产品团队快速浏览。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：TLDR AI）· <a href='https://tldr.tech/ai/2026-12-24'>查看原文 ↗</a></p><p style='margin:0'>OpenAI sound gen 📢, Animating Worlds 🎬, taming reward seeking 🔐</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Simon Willison] Datasette Edit (Datasette Advent Day 23)</title>
-      <link>https://simonwillison.net/2026/Dec/23/datasette-edit/</link>
-      <guid isPermaLink="false">3feabf4620471088</guid>
-      <pubDate>Wed, 23 Dec 2026 23:55:15 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将 Datasette 演进为纯浏览器端工具，可在本地私密完成 SQLite 数据库的创建、修改与清洗，兼顾隐私与低门槛。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：由 Datasette Lite（WebAssembly + Pyodide）演化而来，提供全浏览器内编辑能力，并可选接入 OpenRouter 账号实现 AI 辅助探索与清洗。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合需私密处理 SQLite 文件的用户，直接访问 edit.datasette.io 即可在浏览器中使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/23/datasette-edit/'>查看原文 ↗</a></p><p style='margin:0'>Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io ) provides a new way to use Datasette that&#x27;s designed to help create, modify, and clean SQLite database files. Datasette Edit evolved from Datasette Lite - Datasette in your browser using WebAssembly and Pyodide - but with the new goal of supporting private file manipulation using editing tools that run entirely in your browser. Datasette Edit can optionally provide AI-powered exploration and cleaning operations, using a Datasette Agent backend that runs against your existing OpenRouter account. Tags: projects , youtube , datasette , webassembly , pyodide , datasette-lite , openrouter , datasette-agent</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Elaris – A UX focused browser powered by Ladybird</title>
-      <link>https://www.elarisbrowser.com/</link>
-      <guid isPermaLink="false">247c88dc66816bfa</guid>
-      <pubDate>Wed, 23 Dec 2026 21:16:35 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：在 Chromium 主导的市场中，基于独立引擎 Ladybird 打造浏览器，提供了差异化选择。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：发布 Elaris 浏览器，底层采用 Ladybird 引擎，定位为以用户体验为核心的浏览器。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合关注非主流浏览器引擎、Web 多样性与 UX 的开发者和早期采用者试用体验。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://www.elarisbrowser.com/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
   </channel>
 </rss>

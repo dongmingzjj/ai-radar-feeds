@@ -5,8 +5,35 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml</link>
     <description>精选 AI 一手信源与趋势仓库订阅源（Trendshift / GitHub Trending / HF Daily Papers / 模型与工程博客），每条保留原文并附 GLM-5.3-Flash 结构化中文导读。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 27 Dec 2026 15:37:50 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 18:37:38 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[HN Show] Show HN: Rubiks cube on my portfolio site, synced between everyone with WebRTC</title>
+      <link>https://a.rno.tt/</link>
+      <guid isPermaLink="false">af93e5fbd3b73bd4</guid>
+      <pubDate>Sun, 27 Dec 2026 17:59:30 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：展示 WebRTC 无需服务器中转即可实现多人实时同步，是前端实时交互的趣味实践案例。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：在个人作品集网站嵌入可交互魔方，通过 WebRTC 让所有在线访问者的魔方状态实时同步。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合前端开发者学习 WebRTC 同步实现，也可为创意个人主页、作品集设计提供灵感。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://a.rno.tt/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Look up automaker warranty extensions buried in NHTSA filings</title>
+      <link>https://crewchief.cc/tools/warranty-extensions</link>
+      <guid isPermaLink="false">97cfc0f49f1f543e</guid>
+      <pubDate>Sun, 27 Dec 2026 17:20:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将散落在 NHTSA 文件中、普通车主难以发现的车厂延保信息集中曝光，值得关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：上线了一个查询工具，可检索埋藏在 NHTSA 申报文件里的汽车厂商保修延期记录。</p>
+<p style='margin:4px 0'><strong>用途</strong>：车主或准车主可按品牌/车型查询是否享有免费延保，适合关注车辆售后权益的用户。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://crewchief.cc/tools/warranty-extensions'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Kumo Domain recon – Web recon Tool, 33 modules, no API key needed</title>
+      <link>https://github.com/karim852/KUMO-Domain-Recon-Tool</link>
+      <guid isPermaLink="false">743d7df72a46b4d5</guid>
+      <pubDate>Sun, 27 Dec 2026 15:15:18 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：免 API Key 的开源域名侦察工具，降低了信息收集的使用门槛。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：发布 KUMO Domain Recon，集成 33 个侦察模块，开箱即用无需配置密钥。</p>
+<p style='margin:4px 0'><strong>用途</strong>：面向域名信息收集与安全评估场景，安全研究人员可从 GitHub 直接获取使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/karim852/KUMO-Domain-Recon-Tool'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[HN Show] Show HN: Verified SectorLISP</title>
       <link>https://github.com/jcguu95/verified-sectorlisp/tree/b0a7eecff171b2368b586fe325a1a31e3eef7221</link>
@@ -51,6 +78,15 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：提供一个开放、可自由漫游的伦敦 3D 城市模型，降低高质量城市 3D 内容的获取门槛。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：作者构建伦敦开放 3D 模型并上线网站，支持以步行、驾驶、飞行三种方式探索城市。</p>
 <p style='margin:4px 0'><strong>用途</strong>：访问网站即可体验；适合 3D 开发者、城市可视化与数字孪生相关从业者参考使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://open-3d-london.maxharrison.me'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: A fun chess game I made for my kid</title>
+      <link>https://chess-in-the-park.crisp-rain-5916.chatgpt.site</link>
+      <guid isPermaLink="false">0af2374b1a458a29</guid>
+      <pubDate>Sun, 27 Dec 2026 13:43:09 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：个人开发者借助 ChatGPT 建站工具快速发布定制网页游戏，展示 AI 降低应用开发门槛的潜力。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：作者为孩子制作了一款名为 Chess in the Park 的国际象棋网页游戏，并通过 chatgpt.site 托管发布。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合亲子对弈或儿童国际象棋启蒙；想快速搭建个性化网页应用的用户可作参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://chess-in-the-park.crisp-rain-5916.chatgpt.site'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
     <item>
       <title>[GH Trending Weekly] Thysrael/Horizon (Python · 2,691 stars this week)</title>
@@ -871,42 +907,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该项目聚焦 AI 智能体的记忆管理，是智能体基础设施方向的值得关注的开源实践。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：为 AI 智能体提供记忆能力相关实现（原文正文缺失，仅可从项目名推断其定位）。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合开发智能体或 LLM 应用的工程师参考；建议访问仓库查看具体功能与用法。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/tigerless-labs/agent-memory'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] farmerjiang/Cyber-Museum-Zihan-Meng</title>
-      <link>https://github.com/farmerjiang/Cyber-Museum-Zihan-Meng</link>
-      <guid isPermaLink="false">b820611b3dcd1809</guid>
-      <pubDate>Fri, 25 Dec 2026 03:28:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Trendshift Daily 收录的 GitHub 仓库，但抓取内容仅为 HTML 片段，实际价值有待验证，值得关注但需自行核实。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：仓库名为 Cyber-Museum-Zihan-Meng（疑为“赛博博物馆”相关项目），正文缺失，具体技术方案与功能未知。</p>
-<p style='margin:4px 0'><strong>用途</strong>：对赛博博物馆题材或该作者作品感兴趣者，可访问仓库链接查看 README 获取完整信息。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/farmerjiang/Cyber-Museum-Zihan-Meng'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] yetone/alma</title>
-      <link>https://github.com/yetone/alma</link>
-      <guid isPermaLink="false">4a5af98cadc92b5d</guid>
-      <pubDate>Fri, 25 Dec 2026 03:28:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：源正文仅含页面样式代码、无实质信息，仓库价值暂无法评估，建议直接访问原链接确认。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：Trendshift Daily 收录了 GitHub 仓库 yetone/alma，但原文未提供任何功能或技术描述。</p>
-<p style='margin:4px 0'><strong>用途</strong>：对开源新项目感兴趣者可点开原链接查看 README、Star 数与作者信息获取详情。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/yetone/alma'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] google/skills</title>
-      <link>https://github.com/google/skills</link>
-      <guid isPermaLink="false">11ac56df19476a0c</guid>
-      <pubDate>Fri, 25 Dec 2026 00:27:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Google 官方仓库 google/skills 登上 Trendshift 每日趋势榜，反映其近期社区关注度较高。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：原文抓取内容残缺（仅剩 HTML 片段），仓库具体功能与改动无法核实，不作臆测。</p>
-<p style='margin:4px 0'><strong>用途</strong>：建议直接访问 github.com/google/skills 查看详情；适合关注 Google 开源动向的开发者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/google/skills'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] bex-co/bex</title>
-      <link>https://github.com/bex-co/bex</link>
-      <guid isPermaLink="false">ce3448ae94c50b66</guid>
-      <pubDate>Fri, 25 Dec 2026 00:27:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：bex-co/bex 登上 Trendshift Daily 趋势榜，表明该 GitHub 仓库近期关注度上升，值得留意。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：原文仅抓取到页面样式片段，仓库的具体功能与技术方案信息缺失，无法核实。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合追踪热门开源项目的人；详情需访问仓库 README 或链接确认后再判断。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/bex-co/bex'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
     </item>
   </channel>
 </rss>

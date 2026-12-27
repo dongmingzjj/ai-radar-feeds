@@ -4168,6 +4168,39 @@
     "published": 1797102000.0,
     "ai_summary": "- **意义**：现有基准只看任务是否通过，忽视冗余混乱的“意大利面条式”代码；该基准首次直接衡量编码智能体产出的下游可维护性。\n- **做了什么**：两阶段基准，在 30 个任务族中构建者按累积需求建仓库，独立维护者以 20 轮预算解维护任务，用 Future Pass@20 和 token 成本评估。\n- **用途**：用于评估编码智能体生成仓库的长期质量，智能体开发者与基准评测研究者最值得关注。"
   },
+  "af93e5fbd3b73bd4": {
+    "guid": "af93e5fbd3b73bd4",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Rubiks cube on my portfolio site, synced between everyone with WebRTC",
+    "link": "https://a.rno.tt/",
+    "original_text": "Comments",
+    "published": 1798394370.0,
+    "ai_summary": "- **意义**：展示 WebRTC 无需服务器中转即可实现多人实时同步，是前端实时交互的趣味实践案例。\n- **做了什么**：在个人作品集网站嵌入可交互魔方，通过 WebRTC 让所有在线访问者的魔方状态实时同步。\n- **用途**：适合前端开发者学习 WebRTC 同步实现，也可为创意个人主页、作品集设计提供灵感。"
+  },
+  "97cfc0f49f1f543e": {
+    "guid": "97cfc0f49f1f543e",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Look up automaker warranty extensions buried in NHTSA filings",
+    "link": "https://crewchief.cc/tools/warranty-extensions",
+    "original_text": "Comments",
+    "published": 1798392000.0,
+    "ai_summary": "- **意义**：将散落在 NHTSA 文件中、普通车主难以发现的车厂延保信息集中曝光，值得关注。\n- **做了什么**：上线了一个查询工具，可检索埋藏在 NHTSA 申报文件里的汽车厂商保修延期记录。\n- **用途**：车主或准车主可按品牌/车型查询是否享有免费延保，适合关注车辆售后权益的用户。"
+  },
+  "743d7df72a46b4d5": {
+    "guid": "743d7df72a46b4d5",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Kumo Domain recon – Web recon Tool, 33 modules, no API key needed",
+    "link": "https://github.com/karim852/KUMO-Domain-Recon-Tool",
+    "original_text": "Comments",
+    "published": 1798384518.0,
+    "ai_summary": "- **意义**：免 API Key 的开源域名侦察工具，降低了信息收集的使用门槛。\n- **做了什么**：发布 KUMO Domain Recon，集成 33 个侦察模块，开箱即用无需配置密钥。\n- **用途**：面向域名信息收集与安全评估场景，安全研究人员可从 GitHub 直接获取使用。"
+  },
   "b9930989a7eb4377": {
     "guid": "b9930989a7eb4377",
     "source_id": "hn-show",
@@ -4222,6 +4255,17 @@
     "original_text": "Comments",
     "published": 1798379827.0,
     "ai_summary": "- **意义**：提供一个开放、可自由漫游的伦敦 3D 城市模型，降低高质量城市 3D 内容的获取门槛。\n- **做了什么**：作者构建伦敦开放 3D 模型并上线网站，支持以步行、驾驶、飞行三种方式探索城市。\n- **用途**：访问网站即可体验；适合 3D 开发者、城市可视化与数字孪生相关从业者参考使用。"
+  },
+  "0af2374b1a458a29": {
+    "guid": "0af2374b1a458a29",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: A fun chess game I made for my kid",
+    "link": "https://chess-in-the-park.crisp-rain-5916.chatgpt.site",
+    "original_text": "Comments",
+    "published": 1798378989.0,
+    "ai_summary": "- **意义**：个人开发者借助 ChatGPT 建站工具快速发布定制网页游戏，展示 AI 降低应用开发门槛的潜力。\n- **做了什么**：作者为孩子制作了一款名为 Chess in the Park 的国际象棋网页游戏，并通过 chatgpt.site 托管发布。\n- **用途**：适合亲子对弈或儿童国际象棋启蒙；想快速搭建个性化网页应用的用户可作参考。"
   },
   "5cf347f3f05ad254": {
     "guid": "5cf347f3f05ad254",
