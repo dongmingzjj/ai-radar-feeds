@@ -5,8 +5,53 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml</link>
     <description>精选 AI 一手信源与趋势仓库订阅源（Trendshift / GitHub Trending / HF Daily Papers / 模型与工程博客），每条保留原文并附 GLM-5.3-Flash 结构化中文导读。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 27 Dec 2026 12:37:59 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 15:37:50 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[HN Show] Show HN: Verified SectorLISP</title>
+      <link>https://github.com/jcguu95/verified-sectorlisp/tree/b0a7eecff171b2368b586fe325a1a31e3eef7221</link>
+      <guid isPermaLink="false">b9930989a7eb4377</guid>
+      <pubDate>Sun, 27 Dec 2026 15:04:52 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为极简 LISP 实现 SectorLISP 提供“已验证”版本，把经典的最小编译器从“能跑”推进到“可证明正确”。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：在原 SectorLISP 基础上开展形式化验证工作，用证明工具对实现的正确性进行验证并开源。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合关注形式化方法、极小系统和 LISP 的研究者与爱好者，可读代码与证明作为学习参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/jcguu95/verified-sectorlisp/tree/b0a7eecff171b2368b586fe325a1a31e3eef7221'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Google DeepMind] Dedicated cryptanalysis safeguards for Gemini</title>
+      <link>https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/</link>
+      <guid isPermaLink="false">28e7376a66d4d404</guid>
+      <pubDate>Sun, 27 Dec 2026 14:50:31 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：密码分析是AI的典型双用途能力，DeepMind为Gemini专门针对该风险类别设防，体现前沿模型安全治理走向细化。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：Google DeepMind为Gemini部署了专门的密码分析安全防护措施，以限制模型被用于恶意破解加密。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合AI安全研究者、政策制定者与企业安全团队参考，了解大模型网络安全风险的管控实践。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Google DeepMind）· <a href='https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/'>查看原文 ↗</a></p><p style='margin:0'>Dedicated cryptanalysis safeguards for Gemini</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Hourglass – Step into 60 living historical eras</title>
+      <link>https://enterhourglass.com/</link>
+      <guid isPermaLink="false">29eb1d2e1eb9c1c5</guid>
+      <pubDate>Sun, 27 Dec 2026 14:48:28 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将历史学习从文字阅读转为沉浸体验，让用户直接“走进”60个历史时代。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：构建了名为 Hourglass 的项目，提供60个“活”的历史场景供用户进入探索。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合历史爱好者、教育者用于沉浸式学习或课堂演示，访问 enterhourglass.com 体验。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://enterhourglass.com/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: A FOSS professional video editor on Linux, Windows and macOS</title>
+      <link>https://github.com/OakVideoEditorCommunity/oak-editor</link>
+      <guid isPermaLink="false">5f0ba031a3f314cf</guid>
+      <pubDate>Sun, 27 Dec 2026 14:40:38 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为 Linux 等平台补上专业级免费开源视频编辑器的空白，值得关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：社区推出 Oak 编辑器，定位专业级 FOSS，跨 Linux、Windows、macOS 三平台。</p>
+<p style='margin:4px 0'><strong>用途</strong>：需要免费跨平台剪辑方案者可从 GitHub 获取试用，Linux 用户尤甚。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/OakVideoEditorCommunity/oak-editor'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: An open 3D model of London you can walk, drive and fly around</title>
+      <link>https://open-3d-london.maxharrison.me</link>
+      <guid isPermaLink="false">9d49918b45cd8dca</guid>
+      <pubDate>Sun, 27 Dec 2026 13:57:07 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：提供一个开放、可自由漫游的伦敦 3D 城市模型，降低高质量城市 3D 内容的获取门槛。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：作者构建伦敦开放 3D 模型并上线网站，支持以步行、驾驶、飞行三种方式探索城市。</p>
+<p style='margin:4px 0'><strong>用途</strong>：访问网站即可体验；适合 3D 开发者、城市可视化与数字孪生相关从业者参考使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://open-3d-london.maxharrison.me'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[GH Trending Weekly] Thysrael/Horizon (Python · 2,691 stars this week)</title>
       <link>https://github.com/Thysrael/Horizon</link>
@@ -862,51 +907,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：bex-co/bex 登上 Trendshift Daily 趋势榜，表明该 GitHub 仓库近期关注度上升，值得留意。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：原文仅抓取到页面样式片段，仓库的具体功能与技术方案信息缺失，无法核实。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合追踪热门开源项目的人；详情需访问仓库 README 或链接确认后再判断。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/bex-co/bex'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] sindresorhus/awesome</title>
-      <link>https://github.com/sindresorhus/awesome</link>
-      <guid isPermaLink="false">2a2374198b15d9a4</guid>
-      <pubDate>Fri, 25 Dec 2026 00:27:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：GitHub 上最具影响力的“清单的清单”，是发现各领域优质开源资源的权威入口。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：由 sindresorhus 维护，系统收录各类 Awesome 主题清单，涵盖编程语言、工具与学习资源。</p>
-<p style='margin:4px 0'><strong>用途</strong>：开发者可按主题浏览检索，快速定位某领域的精选项目与入门资料，适合持续收藏参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/sindresorhus/awesome'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] affaan-m/ECC</title>
-      <link>https://github.com/affaan-m/ECC</link>
-      <guid isPermaLink="false">c8d9939eab04dcdb</guid>
-      <pubDate>Fri, 25 Dec 2026 00:27:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该 ECC 仓库登上 Trendshift 趋势榜，是近期获得关注的开源项目。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：affaan-m 发布的 ECC（椭圆曲线密码）相关代码仓库，原文未提供更多细节。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合密码学方向开发者查看源码、参考实现或跟进项目进展。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/affaan-m/ECC'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] pingdotgg/t3code</title>
-      <link>https://github.com/pingdotgg/t3code</link>
-      <guid isPermaLink="false">6249e7f54deb2519</guid>
-      <pubDate>Fri, 25 Dec 2026 00:27:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：T3 团队（pingdotgg，Theo 创办）发布开源新项目 t3code，登上 GitHub 趋势榜，值得关注。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：原文仅含仓库链接与页面残片，未披露具体功能与技术细节，需查阅仓库源码。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合关注 T3 生态与开源新项目的开发者；可访问仓库获取 README 及最新进展。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/pingdotgg/t3code'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] h4ckf0r0day/obscura</title>
-      <link>https://github.com/h4ckf0r0day/obscura</link>
-      <guid isPermaLink="false">74645cd169f27884</guid>
-      <pubDate>Fri, 25 Dec 2026 00:27:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Trendshift 日榜收录的开源项目 obscura，作者组织名 h4ckf0r0day 暗示安全/0day 研究方向。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：本次抓取的正文解析失败，仅残留 CSS 类名片段，无法确认具体功能与技术方案。</p>
-<p style='margin:4px 0'><strong>用途</strong>：详情需访问 GitHub 仓库核实；对安全方向开源项目感兴趣者可自行查看。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/h4ckf0r0day/obscura'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[TLDR AI] Grok 1.8 details 🤖, Anthropic bio collabs 🧬, Pangram 4.2 ✍️</title>
-      <link>https://tldr.tech/ai/2026-12-25</link>
-      <guid isPermaLink="false">71a4cb1dfd1a157a</guid>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：本期聚焦三大 AI 动态：Grok 新版本、Anthropic 切入生物领域合作、Pangram 迭代更新，覆盖模型与应用双线进展。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：Grok 1.8 相关细节披露；Anthropic 宣布生物领域合作计划；Pangram 发布 4.2 版本。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合追踪前沿模型迭代、AI 与生命科学交叉动态的技术从业者和关注者快速浏览。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：TLDR AI）· <a href='https://tldr.tech/ai/2026-12-25'>查看原文 ↗</a></p><p style='margin:0'>Grok 1.8 details 🤖, Anthropic bio collabs 🧬, Pangram 4.2 ✍️</p></div>]]></description>
     </item>
   </channel>
 </rss>

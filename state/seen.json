@@ -4168,6 +4168,61 @@
     "published": 1797102000.0,
     "ai_summary": "- **意义**：现有基准只看任务是否通过，忽视冗余混乱的“意大利面条式”代码；该基准首次直接衡量编码智能体产出的下游可维护性。\n- **做了什么**：两阶段基准，在 30 个任务族中构建者按累积需求建仓库，独立维护者以 20 轮预算解维护任务，用 Future Pass@20 和 token 成本评估。\n- **用途**：用于评估编码智能体生成仓库的长期质量，智能体开发者与基准评测研究者最值得关注。"
   },
+  "b9930989a7eb4377": {
+    "guid": "b9930989a7eb4377",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Verified SectorLISP",
+    "link": "https://github.com/jcguu95/verified-sectorlisp/tree/b0a7eecff171b2368b586fe325a1a31e3eef7221",
+    "original_text": "Comments",
+    "published": 1798383892.0,
+    "ai_summary": "- **意义**：为极简 LISP 实现 SectorLISP 提供“已验证”版本，把经典的最小编译器从“能跑”推进到“可证明正确”。\n- **做了什么**：在原 SectorLISP 基础上开展形式化验证工作，用证明工具对实现的正确性进行验证并开源。\n- **用途**：适合关注形式化方法、极小系统和 LISP 的研究者与爱好者，可读代码与证明作为学习参考。"
+  },
+  "28e7376a66d4d404": {
+    "guid": "28e7376a66d4d404",
+    "source_id": "deepmind-blog",
+    "source_name": "Google DeepMind",
+    "channel": "ai-engineering",
+    "title": "Dedicated cryptanalysis safeguards for Gemini",
+    "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+    "original_text": "Dedicated cryptanalysis safeguards for Gemini",
+    "published": 1798383031.0,
+    "ai_summary": "- **意义**：密码分析是AI的典型双用途能力，DeepMind为Gemini专门针对该风险类别设防，体现前沿模型安全治理走向细化。\n- **做了什么**：Google DeepMind为Gemini部署了专门的密码分析安全防护措施，以限制模型被用于恶意破解加密。\n- **用途**：适合AI安全研究者、政策制定者与企业安全团队参考，了解大模型网络安全风险的管控实践。"
+  },
+  "29eb1d2e1eb9c1c5": {
+    "guid": "29eb1d2e1eb9c1c5",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Hourglass – Step into 60 living historical eras",
+    "link": "https://enterhourglass.com/",
+    "original_text": "Comments",
+    "published": 1798382908.0,
+    "ai_summary": "- **意义**：将历史学习从文字阅读转为沉浸体验，让用户直接“走进”60个历史时代。\n- **做了什么**：构建了名为 Hourglass 的项目，提供60个“活”的历史场景供用户进入探索。\n- **用途**：适合历史爱好者、教育者用于沉浸式学习或课堂演示，访问 enterhourglass.com 体验。"
+  },
+  "5f0ba031a3f314cf": {
+    "guid": "5f0ba031a3f314cf",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: A FOSS professional video editor on Linux, Windows and macOS",
+    "link": "https://github.com/OakVideoEditorCommunity/oak-editor",
+    "original_text": "Comments",
+    "published": 1798382438.0,
+    "ai_summary": "- **意义**：为 Linux 等平台补上专业级免费开源视频编辑器的空白，值得关注。\n- **做了什么**：社区推出 Oak 编辑器，定位专业级 FOSS，跨 Linux、Windows、macOS 三平台。\n- **用途**：需要免费跨平台剪辑方案者可从 GitHub 获取试用，Linux 用户尤甚。"
+  },
+  "9d49918b45cd8dca": {
+    "guid": "9d49918b45cd8dca",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: An open 3D model of London you can walk, drive and fly around",
+    "link": "https://open-3d-london.maxharrison.me",
+    "original_text": "Comments",
+    "published": 1798379827.0,
+    "ai_summary": "- **意义**：提供一个开放、可自由漫游的伦敦 3D 城市模型，降低高质量城市 3D 内容的获取门槛。\n- **做了什么**：作者构建伦敦开放 3D 模型并上线网站，支持以步行、驾驶、飞行三种方式探索城市。\n- **用途**：访问网站即可体验；适合 3D 开发者、城市可视化与数字孪生相关从业者参考使用。"
+  },
   "5cf347f3f05ad254": {
     "guid": "5cf347f3f05ad254",
     "source_id": "simon-willison",
