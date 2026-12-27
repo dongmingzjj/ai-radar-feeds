@@ -5,8 +5,17 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml</link>
     <description>Simon Willison / Lil'Log / Anthropic Eng / DeepMind / Google Research / BAIR / TLDR AI / Ollama / HN / r/LocalLLaMA</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 26 Dec 2026 21:35:02 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 00:35:55 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[HN Show] Show HN: Snoqualmie Pass Simulator 2027</title>
+      <link>https://thinkeng.netlify.app/games/countersteer</link>
+      <guid isPermaLink="false">450cc51d2938a286</guid>
+      <pubDate>Sat, 26 Dec 2026 22:52:17 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Show HN 上的独立网页游戏，把著名雪天险道斯诺夸尔米山口的通行体验做成模拟器，题材新奇有趣。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：作者开发了一款名为 Countersteer 的浏览器驾驶模拟游戏，以 2027 年的斯诺夸尔米山口为背景，在线即可游玩。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合想免费、无需安装体验雪山公路驾驶的休闲玩家；关注独立游戏和 Show HN 创意项目的人也值得一看。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://thinkeng.netlify.app/games/countersteer'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[HN Show] Show HN: WholeChip – Swift Metal 4.1 FP8 training (2.1–2.4× MLX) &amp; M6 probes</title>
       <link>https://github.com/RavenscarAI/WholeChip</link>
@@ -537,15 +546,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：独立移植 Starlette 的 gzip 压缩中间件，并用刮取机制监控上游变化，便于持续保持同步。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：0.4 版跟进 Starlette 最新实现，大响应的压缩任务改为在线程中运行（Pyodide 因不支持多线程除外）。</p>
 <p style='margin:4px 0'><strong>用途</strong>：为不依赖 Starlette 全栈的 ASGI 应用提供 gzip 响应压缩，Pyodide 浏览器环境亦可使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/22/asgi-gzip/'>查看原文 ↗</a></p><p style='margin:0'>Release: asgi-gzip 0.4 My asgi-gzip library imitates gzip compression support from Starlette using a scraping technique to alert me to changes in that library. This release catches up to Starlette&#x27;s most recent implementation , including running compression tasks for large responses in a thread (except for in Pyodide, since that platform doesn&#x27;t support additional threads). Tags: starlette , gzip , asgi , pyodide</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Lone Lisp, a Freestanding Lisp for Linux</title>
-      <link>https://github.com/lone-lang/lone</link>
-      <guid isPermaLink="false">a6f00c3648c05cd4</guid>
-      <pubDate>Tue, 22 Dec 2026 18:58:47 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Lone Lisp 是面向 Linux 的“独立式”Lisp 实现，为不依赖常规运行时的 Lisp 方案提供了新选择。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：作者开源了该项目，实现了可在 Linux 上以独立方式运行的 Lisp 语言环境。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合关注 Lisp、系统编程与最小化运行时的开发者；代码见 GitHub 的 lone-lang/lone 仓库。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/lone-lang/lone'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
   </channel>
 </rss>

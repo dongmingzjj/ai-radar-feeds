@@ -1,4 +1,70 @@
 {
+  "9d7ea4da6c08b097": {
+    "guid": "9d7ea4da6c08b097",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "HeyPuter/everything",
+    "link": "https://github.com/HeyPuter/everything",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798331638.487057,
+    "ai_summary": "- **意义**：HeyPuter/everything 上榜 Trendshift Daily，属当前热度上升的 GitHub 仓库，值得关注。\n- **做了什么**：原文仅残留页面 HTML 片段，未包含项目功能、技术方案或改动等实质信息。\n- **用途**：感兴趣者可访问该 GitHub 链接查看仓库详情，暂无更多可用内容可参考。"
+  },
+  "3e18b2c3e7b37eb8": {
+    "guid": "3e18b2c3e7b37eb8",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "auralis-project/auralis",
+    "link": "https://github.com/auralis-project/auralis",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798331638.486957,
+    "ai_summary": "- **意义**：auralis 登上 Trendshift Daily 热度榜，是近期获社区关注的开源项目。\n- **做了什么**：原文仅提供仓库链接与榜单信息，未披露具体技术方案或改动点。\n- **用途**：感兴趣者可访问 GitHub 仓库（auralis-project/auralis）查看源码与文档了解详情。"
+  },
+  "a437dc9f1942737d": {
+    "guid": "a437dc9f1942737d",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "Capitalflocry/Renz-Hack-Client",
+    "link": "https://github.com/Capitalflocry/Renz-Hack-Client",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798331638.486857,
+    "ai_summary": "- **意义**：Renz-Hack-Client 登上 Trendshift 热榜，是近期受关注的 GitHub 开源项目，值得留意其热度动向。\n- **做了什么**：来源仅含项目名称与链接，正文为页面片段，未披露具体功能或技术方案。\n- **用途**：适合想了解该项目详情的开发者直接访问仓库查阅；使用前需自行评估合规与安全风险。"
+  },
+  "0f2ffd773e18ec73": {
+    "guid": "0f2ffd773e18ec73",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "LiteLoaderCC/LiteloaderCC",
+    "link": "https://github.com/LiteLoaderCC/LiteloaderCC",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798331638.486754,
+    "ai_summary": "- **意义**：原文仅含残留 HTML 片段，无实质介绍，仅能确认这是 GitHub 项目 LiteLoaderCC/LiteloaderCC。\n- **做了什么**：无项目描述、功能或技术方案信息，无法概括其具体内容与改动点。\n- **用途**：信息不足，无法判断适用场景；建议直接打开链接查看 README 获取真实详情。"
+  },
+  "0b550574d47da67d": {
+    "guid": "0b550574d47da67d",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "modelgo/dsh-modelgo-provider",
+    "link": "https://github.com/modelgo/dsh-modelgo-provider",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798331638.48664,
+    "ai_summary": "- **意义**：modelgo 生态下的模型接入扩展；但原文仅返回 HTML 片段，具体内容无法核实。\n- **做了什么**：据仓库名推断，新建 dsh-modelgo-provider，作为 modelgo 对接 dsh 模型服务的 provider 适配模块。\n- **用途**：适合 modelgo 用户评估接入 dsh 模型；建议访问仓库确认实际功能与用法。"
+  },
+  "86d3cc6cb9f32e9c": {
+    "guid": "86d3cc6cb9f32e9c",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "User-fpj/-NSFW-AI-Image-Video-Generator",
+    "link": "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798331638.486542,
+    "ai_summary": "- **意义**：该仓库登上 Trendshift 趋势榜，反映开源 NSFW 图像/视频 AI 生成工具的社区热度。\n- **做了什么**：托管名为 -NSFW-AI-Image-Video-Generator 的项目，据标题涉及成人向图像与视频生成；页面正文未加载，技术细节待核实。\n- **用途**：适合追踪开源 AI 生成生态与内容合规风险的读者，使用前需自行核实许可与合法性。"
+  },
   "455c0f0808789836": {
     "guid": "455c0f0808789836",
     "source_id": "trendshift-home",
@@ -3936,6 +4002,17 @@
     "original_text": "arXiv:2612.25624 · upvotes=3\nCoding agents increasingly build repositories whose code becomes the starting point for future work, yet benchmarks usually score only passing immediate tests. This overlooks verbose, duplicated, or tangled spaghetti code until a later maintainer must understand or extend it. To measure downstream maintainability directly, we present SpaghettiCodeBench, a two-stage benchmark that decouples from-zero repository construction from independent maintenance. Across 30 task families, builders construct repositories over cumulative requirements, and independent maintainers then solve future maintenance tasks under a fixed 20-turn budget on each repository and a clean reference. We evaluate maintainability primarily through maintenance success (Future Pass@20) and token cost relative to the referen",
     "published": 1797102000.0,
     "ai_summary": "- **意义**：现有基准只看任务是否通过，忽视冗余混乱的“意大利面条式”代码；该基准首次直接衡量编码智能体产出的下游可维护性。\n- **做了什么**：两阶段基准，在 30 个任务族中构建者按累积需求建仓库，独立维护者以 20 轮预算解维护任务，用 Future Pass@20 和 token 成本评估。\n- **用途**：用于评估编码智能体生成仓库的长期质量，智能体开发者与基准评测研究者最值得关注。"
+  },
+  "450cc51d2938a286": {
+    "guid": "450cc51d2938a286",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Snoqualmie Pass Simulator 2027",
+    "link": "https://thinkeng.netlify.app/games/countersteer",
+    "original_text": "Comments",
+    "published": 1798325537.0,
+    "ai_summary": "- **意义**：Show HN 上的独立网页游戏，把著名雪天险道斯诺夸尔米山口的通行体验做成模拟器，题材新奇有趣。\n- **做了什么**：作者开发了一款名为 Countersteer 的浏览器驾驶模拟游戏，以 2027 年的斯诺夸尔米山口为背景，在线即可游玩。\n- **用途**：适合想免费、无需安装体验雪山公路驾驶的休闲玩家；关注独立游戏和 Show HN 创意项目的人也值得一看。"
   },
   "c288b989dddd30bc": {
     "guid": "c288b989dddd30bc",
