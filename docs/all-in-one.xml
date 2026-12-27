@@ -5,8 +5,53 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml</link>
     <description>精选 AI 一手信源与趋势仓库订阅源（Trendshift / GitHub Trending / HF Daily Papers / 模型与工程博客），每条保留原文并附 GLM-5.3-Flash 结构化中文导读。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 27 Dec 2026 03:37:56 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 06:36:52 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Trendshift Daily] ScorpionMenhir/Lossless-Scaling-FrameGen</title>
+      <link>https://github.com/ScorpionMenhir/Lossless-Scaling-FrameGen</link>
+      <guid isPermaLink="false">98e5bb725ccf8270</guid>
+      <pubDate>Sun, 27 Dec 2026 06:34:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：围绕 Lossless Scaling 帧生成（FrameGen）的开源项目，值得画面增强与帧率提升方向的用户关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：GitHub 仓库 ScorpionMenhir/Lossless-Scaling-FrameGen；原文仅含页面样式片段，未提供具体方案与改动细节。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合想用 Lossless Scaling 做帧生成的玩家；具体用法请以仓库 README 为准。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/ScorpionMenhir/Lossless-Scaling-FrameGen'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] PennantSortAmend/roblox-solara</title>
+      <link>https://github.com/PennantSortAmend/roblox-solara</link>
+      <guid isPermaLink="false">8714425bfc7c8478</guid>
+      <pubDate>Sun, 27 Dec 2026 06:34:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：原文正文仅残存样式片段，实质内容缺失，本条信息价值有限，仅可确认仓库存在。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：仅可核实这是作者 PennantSortAmend 下的 GitHub 仓库「roblox-solara」，具体改动与技术方案未提供。</p>
+<p style='margin:4px 0'><strong>用途</strong>：详情需访问仓库链接核实；关注 Roblox Solara 相关项目者可自行查看原始页面。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/PennantSortAmend/roblox-solara'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Thava, a compiler that emits Windows and Linux executables directly</title>
+      <link>https://github.com/v2pro1990-proto/Thava-Complier</link>
+      <guid isPermaLink="false">634227b057239d07</guid>
+      <pubDate>Sun, 27 Dec 2026 04:50:57 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Thava 编译器可直接输出 Windows 与 Linux 可执行文件，简化跨平台构建流程，值得关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：作者发布了 Thava 编译器，编译时直接生成两大平台的目标可执行程序。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合需要跨平台发布的开发者试用评估，具体实现细节见其 GitHub 仓库。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/v2pro1990-proto/Thava-Complier'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Reverhost, mini hosting platform your coding agent can deploy to</title>
+      <link>https://reverhost.com/</link>
+      <guid isPermaLink="false">83a0d7bfc7f7b42e</guid>
+      <pubDate>Sun, 27 Dec 2026 04:39:41 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：瞄准 AI 编码智能体的部署缺口——代理能写代码，但缺少专属的托管落点，值得托管与 agent 工具链关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：作者发布 Reverhost，一个迷你托管平台，定位为供编码智能体直接部署应用的目标环境。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合让编码智能体从开发到上线自动完成的开发者，将其作为代理的部署端点使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://reverhost.com/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: LabStock – a marketplace for used and surplus lab equipment</title>
+      <link>https://www.labstock.shop/</link>
+      <guid isPermaLink="false">198a0d2cdfeb1e81</guid>
+      <pubDate>Sun, 27 Dec 2026 03:48:50 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为二手及闲置实验室设备提供交易市场，有助于降低科研采购成本、盘活闲置资产。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：上线了 LabStock——一个专门撮合二手和剩余实验室设备买卖的在线市场平台。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合需要低价采购仪器设备的实验室、初创团队，以及有闲置设备待售的机构关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://www.labstock.shop/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[Trendshift Daily] meliatikah9/puubg</title>
       <link>https://github.com/meliatikah9/puubg</link>
@@ -21,7 +66,9 @@
       <link>https://github.com/thisnick/agent-wechat</link>
       <guid isPermaLink="false">87b4c868b0579158</guid>
       <pubDate>Sun, 27 Dec 2026 03:34:47 +0000</pubDate>
-      <description><![CDATA[<div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/thisnick/agent-wechat'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Trendshift 热榜上的开源项目，探索将 AI Agent 接入微信生态，属当前热门方向。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：项目名为 agent-wechat，聚焦微信与 AI Agent 的对接方案，原文技术细节有限。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合想在微信内搭建 AI 助手或自动化交互的开发者关注并试用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/thisnick/agent-wechat'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
     </item>
     <item>
       <title>[Trendshift Daily] Excellencedicanyon/External-Rob-Run-Renz</title>
@@ -860,51 +907,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：针对 OpenAI Codex 的“越狱”项目登上 Trendshift 热榜，反映 AI 编码工具安全限制的绕过正受关注。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：原文无正文细节，仅据仓库名可确认其围绕 Codex 越狱/限制绕过主题，具体技术方案未知。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合 AI 安全研究、提示注入防护与红队测试参考；使用前需自行核实内容与合规风险。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/vunokfertoas/codex-jailbreak'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Shredproof – how many words a no-AI solver recovers per shredder level</title>
-      <link>https://thewingthewong.github.io/shredproof/web/</link>
-      <guid isPermaLink="false">402e62b769d90e0d</guid>
-      <pubDate>Thu, 24 Dec 2026 11:58:29 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：量化“碎纸≠销毁”的风险，用非 AI 方法检验不同碎纸等级下文件可复原程度，具安全科普价值。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：作者发布 Shredproof 网页工具，测量不用 AI 的人工求解者在各碎纸等级下能还原的单词数量。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合关注纸质文件销毁安全的个人与企业，可在浏览器访问该页面，直观了解碎纸保护的实际强度。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://thewingthewong.github.io/shredproof/web/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Building an over-ambitious handheld virtual pet for my toddler</title>
-      <link>https://joshhummel.com/blog/mfvp/</link>
-      <guid isPermaLink="false">57180d2dd1930e9d</guid>
-      <pubDate>Thu, 24 Dec 2026 11:54:08 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：个人为幼儿从零自制硬件电子宠物的完整记录，是软硬件结合的趣味 DIY 项目。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：作者打造了一台面向幼儿的手持虚拟宠物机，并在博客中分享其设计与开发过程。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合对自制掌机、电子宠物机或亲子向 DIY 硬件感兴趣的开发者与爱好者参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://joshhummel.com/blog/mfvp/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti</title>
-      <link>https://mackgrenfell.com/berlin-wall</link>
-      <guid isPermaLink="false">ce1af17ef00c62d5</guid>
-      <pubDate>Thu, 24 Dec 2026 11:07:04 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：以数字方式保存柏林墙被拆除前的原始面貌，兼具历史档案与数字人文价值。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：将 5.3 公里柏林墙重建为 3D 模型，并还原其 1984 年时期的涂鸦原貌。</p>
-<p style='margin:4px 0'><strong>用途</strong>：可在线浏览，适合历史教育、文化保存爱好者及 3D 建模/数字人文从业者参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://mackgrenfell.com/berlin-wall'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Wikimile: Pokémon Go for Wikipedia</title>
-      <link>https://wikimile.com/</link>
-      <guid isPermaLink="false">a83dad763d5a7541</guid>
-      <pubDate>Thu, 24 Dec 2026 07:51:17 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：把 Wikipedia 阅读游戏化，借鉴 Pokémon Go 思路为知识类产品探索新的参与和留存方式。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：作者在 HN 发布 Wikimile，自称&quot;Pokémon Go for Wikipedia&quot;；帖子未披露具体玩法细节。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合想以游戏化方式发现百科词条的用户；关注内容游戏化的开发者值得参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://wikimile.com/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] 11charts/11charts</title>
-      <link>https://github.com/11charts/11charts</link>
-      <guid isPermaLink="false">a1a1324a9fb986ff</guid>
-      <pubDate>Thu, 24 Dec 2026 03:24:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Trendshift Daily 收录的 GitHub 项目，但原文仅剩 HTML 片段，有效信息缺失，价值需自行验证。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：可确认的仅是仓库名 11charts/11charts，从命名看或与图表相关；无正文佐证具体方案。</p>
-<p style='margin:4px 0'><strong>用途</strong>：原文截断无法提炼细节，建议直接访问链接查看 README，图表方向感兴趣者可关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/11charts/11charts'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
     </item>
   </channel>
 </rss>

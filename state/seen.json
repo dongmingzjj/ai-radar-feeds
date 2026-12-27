@@ -1,4 +1,26 @@
 {
+  "98e5bb725ccf8270": {
+    "guid": "98e5bb725ccf8270",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "ScorpionMenhir/Lossless-Scaling-FrameGen",
+    "link": "https://github.com/ScorpionMenhir/Lossless-Scaling-FrameGen",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798353298.145633,
+    "ai_summary": "- **意义**：围绕 Lossless Scaling 帧生成（FrameGen）的开源项目，值得画面增强与帧率提升方向的用户关注。\n- **做了什么**：GitHub 仓库 ScorpionMenhir/Lossless-Scaling-FrameGen；原文仅含页面样式片段，未提供具体方案与改动细节。\n- **用途**：适合想用 Lossless Scaling 做帧生成的玩家；具体用法请以仓库 README 为准。"
+  },
+  "8714425bfc7c8478": {
+    "guid": "8714425bfc7c8478",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "PennantSortAmend/roblox-solara",
+    "link": "https://github.com/PennantSortAmend/roblox-solara",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798353298.145225,
+    "ai_summary": "- **意义**：原文正文仅残存样式片段，实质内容缺失，本条信息价值有限，仅可确认仓库存在。\n- **做了什么**：仅可核实这是作者 PennantSortAmend 下的 GitHub 仓库「roblox-solara」，具体改动与技术方案未提供。\n- **用途**：详情需访问仓库链接核实；关注 Roblox Solara 相关项目者可自行查看原始页面。"
+  },
   "ef539123d34a7ef4": {
     "guid": "ef539123d34a7ef4",
     "source_id": "trendshift-home",
@@ -18,7 +40,8 @@
     "title": "thisnick/agent-wechat",
     "link": "https://github.com/thisnick/agent-wechat",
     "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
-    "published": 1798342487.995428
+    "published": 1798342487.995428,
+    "ai_summary": "- **意义**：Trendshift 热榜上的开源项目，探索将 AI Agent 接入微信生态，属当前热门方向。\n- **做了什么**：项目名为 agent-wechat，聚焦微信与 AI Agent 的对接方案，原文技术细节有限。\n- **用途**：适合想在微信内搭建 AI 助手或自动化交互的开发者关注并试用。"
   },
   "01cf0cfb2d786aa6": {
     "guid": "01cf0cfb2d786aa6",
@@ -4045,6 +4068,39 @@
     "original_text": "arXiv:2612.25624 · upvotes=3\nCoding agents increasingly build repositories whose code becomes the starting point for future work, yet benchmarks usually score only passing immediate tests. This overlooks verbose, duplicated, or tangled spaghetti code until a later maintainer must understand or extend it. To measure downstream maintainability directly, we present SpaghettiCodeBench, a two-stage benchmark that decouples from-zero repository construction from independent maintenance. Across 30 task families, builders construct repositories over cumulative requirements, and independent maintainers then solve future maintenance tasks under a fixed 20-turn budget on each repository and a clean reference. We evaluate maintainability primarily through maintenance success (Future Pass@20) and token cost relative to the referen",
     "published": 1797102000.0,
     "ai_summary": "- **意义**：现有基准只看任务是否通过，忽视冗余混乱的“意大利面条式”代码；该基准首次直接衡量编码智能体产出的下游可维护性。\n- **做了什么**：两阶段基准，在 30 个任务族中构建者按累积需求建仓库，独立维护者以 20 轮预算解维护任务，用 Future Pass@20 和 token 成本评估。\n- **用途**：用于评估编码智能体生成仓库的长期质量，智能体开发者与基准评测研究者最值得关注。"
+  },
+  "634227b057239d07": {
+    "guid": "634227b057239d07",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Thava, a compiler that emits Windows and Linux executables directly",
+    "link": "https://github.com/v2pro1990-proto/Thava-Complier",
+    "original_text": "Comments",
+    "published": 1798347057.0,
+    "ai_summary": "- **意义**：Thava 编译器可直接输出 Windows 与 Linux 可执行文件，简化跨平台构建流程，值得关注。\n- **做了什么**：作者发布了 Thava 编译器，编译时直接生成两大平台的目标可执行程序。\n- **用途**：适合需要跨平台发布的开发者试用评估，具体实现细节见其 GitHub 仓库。"
+  },
+  "83a0d7bfc7f7b42e": {
+    "guid": "83a0d7bfc7f7b42e",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Reverhost, mini hosting platform your coding agent can deploy to",
+    "link": "https://reverhost.com/",
+    "original_text": "Comments",
+    "published": 1798346381.0,
+    "ai_summary": "- **意义**：瞄准 AI 编码智能体的部署缺口——代理能写代码，但缺少专属的托管落点，值得托管与 agent 工具链关注。\n- **做了什么**：作者发布 Reverhost，一个迷你托管平台，定位为供编码智能体直接部署应用的目标环境。\n- **用途**：适合让编码智能体从开发到上线自动完成的开发者，将其作为代理的部署端点使用。"
+  },
+  "198a0d2cdfeb1e81": {
+    "guid": "198a0d2cdfeb1e81",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: LabStock – a marketplace for used and surplus lab equipment",
+    "link": "https://www.labstock.shop/",
+    "original_text": "Comments",
+    "published": 1798343330.0,
+    "ai_summary": "- **意义**：为二手及闲置实验室设备提供交易市场，有助于降低科研采购成本、盘活闲置资产。\n- **做了什么**：上线了 LabStock——一个专门撮合二手和剩余实验室设备买卖的在线市场平台。\n- **用途**：适合需要低价采购仪器设备的实验室、初创团队，以及有闲置设备待售的机构关注。"
   },
   "f9657db4ffe1c602": {
     "guid": "f9657db4ffe1c602",

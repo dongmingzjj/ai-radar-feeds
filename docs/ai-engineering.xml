@@ -5,8 +5,35 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml</link>
     <description>Simon Willison / Lil'Log / Anthropic Eng / DeepMind / Google Research / BAIR / TLDR AI / Ollama / HN / r/LocalLLaMA</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 27 Dec 2026 03:37:56 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 06:36:52 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[HN Show] Show HN: Thava, a compiler that emits Windows and Linux executables directly</title>
+      <link>https://github.com/v2pro1990-proto/Thava-Complier</link>
+      <guid isPermaLink="false">634227b057239d07</guid>
+      <pubDate>Sun, 27 Dec 2026 04:50:57 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Thava 编译器可直接输出 Windows 与 Linux 可执行文件，简化跨平台构建流程，值得关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：作者发布了 Thava 编译器，编译时直接生成两大平台的目标可执行程序。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合需要跨平台发布的开发者试用评估，具体实现细节见其 GitHub 仓库。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/v2pro1990-proto/Thava-Complier'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Reverhost, mini hosting platform your coding agent can deploy to</title>
+      <link>https://reverhost.com/</link>
+      <guid isPermaLink="false">83a0d7bfc7f7b42e</guid>
+      <pubDate>Sun, 27 Dec 2026 04:39:41 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：瞄准 AI 编码智能体的部署缺口——代理能写代码，但缺少专属的托管落点，值得托管与 agent 工具链关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：作者发布 Reverhost，一个迷你托管平台，定位为供编码智能体直接部署应用的目标环境。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合让编码智能体从开发到上线自动完成的开发者，将其作为代理的部署端点使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://reverhost.com/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: LabStock – a marketplace for used and surplus lab equipment</title>
+      <link>https://www.labstock.shop/</link>
+      <guid isPermaLink="false">198a0d2cdfeb1e81</guid>
+      <pubDate>Sun, 27 Dec 2026 03:48:50 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为二手及闲置实验室设备提供交易市场，有助于降低科研采购成本、盘活闲置资产。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：上线了 LabStock——一个专门撮合二手和剩余实验室设备买卖的在线市场平台。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合需要低价采购仪器设备的实验室、初创团队，以及有闲置设备待售的机构关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://www.labstock.shop/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[HN Show] Show HN: An ESP32 Car Gauge</title>
       <link>https://github.com/zhengnanli/round-gauge</link>
@@ -519,33 +546,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将 UI 组件库定位到“软件工厂”式批量开发场景，瞄准规模化开发中界面搭建的效率问题。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：作者在 GitHub 开源了 Kitbash-UI，一套面向软件开发工厂的 UI 组件库。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合以工厂化方式批量交付软件、需快速组装界面的团队，可从 GitHub 获取使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/plattegruber/kitbash-ui'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Libraries.ink – a home for the books you own</title>
-      <link>https://libraries.ink</link>
-      <guid isPermaLink="false">0e71a7c956404f51</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:14 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：针对藏书者缺乏统一线上归属地的需求，提供个人藏书管理的新选择。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：上线 Libraries.ink 网站，定位为“你拥有书籍的家”，用于集中收录自有图书。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合想在线整理、记录个人书架的藏书爱好者；直接访问 libraries.ink 使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://libraries.ink'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[TLDR AI] METR’s Anthropic report 📝, Mistral Discovery 🔬, Devin on iPhone 📱, agent oversight gaps 🔐</title>
-      <link>https://tldr.tech/ai/2026-12-23</link>
-      <guid isPermaLink="false">d5196fb8727236d8</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：METR 发布 Anthropic 评估报告、Mistral 推出 Discovery、Devin 登陆 iPhone，同时聚焦智能体监督缺口。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：TLDR AI 本期汇总四则动态：Anthropic 评估报告、Mistral Discovery 发布、Devin 移动端上线、智能体监督问题剖析。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合关注模型能力评估、新模型动态、智能体移动端使用与 AI 安全治理的从业者快速浏览。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：TLDR AI）· <a href='https://tldr.tech/ai/2026-12-23'>查看原文 ↗</a></p><p style='margin:0'>METR’s Anthropic report 📝, Mistral Discovery 🔬, Devin on iPhone 📱, agent oversight gaps 🔐</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Simon Willison] Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)</title>
-      <link>https://simonwillison.net/2026/Dec/22/opentelemetry-traces/</link>
-      <guid isPermaLink="false">2f20fe02c4f8eb06</guid>
-      <pubDate>Tue, 22 Dec 2026 23:58:27 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：OpenTelemetry 追踪为 Datasette 带来可观测性，使慢 SQL 查询可以被精确定位和修复。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：Alex Garcia 用 OTel 追踪定位基于 700 万航班数据的仪表盘中的慢 SQL，并加索引修复，同时演示三款相关插件。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合 Datasette 用户排查 SQL 性能；插件支持本地调试、导出至 OTLP 端点及 JSON/Parquet 存档。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/22/opentelemetry-traces/'>查看原文 ↗</a></p><p style='margin:0'>Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22) Alex Garcia added OpenTelemetry support to Datasette earlier this year. In today&#x27;s Datasette Advent video he uses it to track down a slow SQL query in a dashboard built on 7 million flights, then fixes it with indexes. The video features these plugins, all created by Alex: datasette-otel-viewer for debugging traces locally datasette-otel-otlp-exporter for sending them to OTLP endpoints datasette-otel-file-exporter for exporting traces to JSON or Parquet, locally or in S3 Tags: youtube , datasette , alex-garcia , opentelemetry</p></div>]]></description>
     </item>
   </channel>
 </rss>

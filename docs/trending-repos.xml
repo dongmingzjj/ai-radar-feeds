@@ -5,8 +5,26 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml</link>
     <description>Trendshift 实时趋势/Signal + GitHub Trending + 近 30 天新热 AI 仓库 + HelloGitHub</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 27 Dec 2026 03:37:56 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 06:36:52 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Trendshift Daily] ScorpionMenhir/Lossless-Scaling-FrameGen</title>
+      <link>https://github.com/ScorpionMenhir/Lossless-Scaling-FrameGen</link>
+      <guid isPermaLink="false">98e5bb725ccf8270</guid>
+      <pubDate>Sun, 27 Dec 2026 06:34:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：围绕 Lossless Scaling 帧生成（FrameGen）的开源项目，值得画面增强与帧率提升方向的用户关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：GitHub 仓库 ScorpionMenhir/Lossless-Scaling-FrameGen；原文仅含页面样式片段，未提供具体方案与改动细节。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合想用 Lossless Scaling 做帧生成的玩家；具体用法请以仓库 README 为准。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/ScorpionMenhir/Lossless-Scaling-FrameGen'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] PennantSortAmend/roblox-solara</title>
+      <link>https://github.com/PennantSortAmend/roblox-solara</link>
+      <guid isPermaLink="false">8714425bfc7c8478</guid>
+      <pubDate>Sun, 27 Dec 2026 06:34:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：原文正文仅残存样式片段，实质内容缺失，本条信息价值有限，仅可确认仓库存在。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：仅可核实这是作者 PennantSortAmend 下的 GitHub 仓库「roblox-solara」，具体改动与技术方案未提供。</p>
+<p style='margin:4px 0'><strong>用途</strong>：详情需访问仓库链接核实；关注 Roblox Solara 相关项目者可自行查看原始页面。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/PennantSortAmend/roblox-solara'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
     <item>
       <title>[Trendshift Daily] meliatikah9/puubg</title>
       <link>https://github.com/meliatikah9/puubg</link>
@@ -21,7 +39,9 @@
       <link>https://github.com/thisnick/agent-wechat</link>
       <guid isPermaLink="false">87b4c868b0579158</guid>
       <pubDate>Sun, 27 Dec 2026 03:34:47 +0000</pubDate>
-      <description><![CDATA[<div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/thisnick/agent-wechat'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Trendshift 热榜上的开源项目，探索将 AI Agent 接入微信生态，属当前热门方向。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：项目名为 agent-wechat，聚焦微信与 AI Agent 的对接方案，原文技术细节有限。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合想在微信内搭建 AI 助手或自动化交互的开发者关注并试用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/thisnick/agent-wechat'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
     </item>
     <item>
       <title>[Trendshift Daily] Excellencedicanyon/External-Rob-Run-Renz</title>
@@ -527,24 +547,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Trendshift Daily 收录的 GitHub 项目，但原文仅剩 HTML 片段，有效信息缺失，价值需自行验证。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：可确认的仅是仓库名 11charts/11charts，从命名看或与图表相关；无正文佐证具体方案。</p>
 <p style='margin:4px 0'><strong>用途</strong>：原文截断无法提炼细节，建议直接访问链接查看 README，图表方向感兴趣者可关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/11charts/11charts'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] dream-num/openworkspace</title>
-      <link>https://github.com/dream-num/openworkspace</link>
-      <guid isPermaLink="false">58ede3640b9fdc45</guid>
-      <pubDate>Thu, 24 Dec 2026 03:24:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：dream-num 团队的开源仓库 openworkspace 登上 Trendshift 热榜，但本次原文抓取失败，仅能确认项目名与链接，具体价值需查看仓库核实。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：原文正文缺失（仅残留页面样式代码），未提供任何技术方案、改动点或功能描述，无法概括其内容。</p>
-<p style='margin:4px 0'><strong>用途</strong>：建议感兴趣者直接访问 GitHub 链接查看 README 与代码；在获得可靠信息前，不宜对其功能作任何推断。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/dream-num/openworkspace'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] lusor-ai/lusor</title>
-      <link>https://github.com/lusor-ai/lusor</link>
-      <guid isPermaLink="false">016e8e231c38a030</guid>
-      <pubDate>Thu, 24 Dec 2026 03:24:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：原文内容被截断，仅能确认这是 GitHub 仓库 lusor-ai/lusor，其核心价值暂无法判断。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：正文仅残留 HTML 类名片段，未提供项目描述、技术方案或功能说明，无法概括改动点。</p>
-<p style='margin:4px 0'><strong>用途</strong>：建议直接访问仓库链接查看 README 获取真实信息；本次导读因信息缺失暂不给出建议。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/lusor-ai/lusor'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
     </item>
   </channel>
 </rss>
