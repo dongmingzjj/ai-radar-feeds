@@ -5,7 +5,7 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml</link>
     <description>Hugging Face Daily Papers + HF Blog + OpenAI / Anthropic / Qwen / DeepSeek / Google AI / xAI 官方动态</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 28 Dec 2026 00:38:09 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 03:39:51 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>[HF Daily Papers] Organizational AGI: From Autonomous Agents to Self-Evolving Organizations (↑4)</title>
@@ -188,6 +188,16 @@ Knowledge distillation (KD) typically transfers knowledge by matching paired tea
 GPU-parallel controllers for contact-rich manipulation face three coupled failure modes. Planners exploit deterministic 4-bit quantization staircases to hallucinate reward. QP filters stall under divisions and warp divergence. Meanwhile, fixed-model barrier shields lock up when contact wrenches shift. We present PhysBarrier-WM, a three-layer control and safety-shield architecture. Stateless subtractive antithetic dithering removes 4-bit bias without mutable RNG state. A division-free Primal-KKT polytope discrete control barrier filter (DCBF) runs in one Triton kernel with zero divisions and zero FP64 false negatives across 400,000 HiGHS-audited polytopes. It runs 15.03x-15.19x faster than torch.compile PGD-64, 11.3x faster than GPU IPM QP, 47.7x-171.0x faster than 8-core C OSQP, and 835.4x</p></div>]]></description>
     </item>
     <item>
+      <title>[HF Daily Papers] Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback (↑5)</title>
+      <link>https://huggingface.co/papers/2612.40783</link>
+      <guid isPermaLink="false">dc444b1f8ef245da</guid>
+      <pubDate>Wed, 23 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：突破现有智能体“只存文本轨迹、感知原语固定”的局限，让具身操作经验真正可复用、跨回合持续改进。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出Obs2Act协同演化框架，将经验按功能分离为策略文本记忆与自校验的可执行感知工具，共享Blackboard记录结构化执行反馈。</p>
+<p style='margin:4px 0'><strong>用途</strong>：面向长时序机器人操作中视觉、触觉、力反馈的3D几何与接触判据计算，适合具身智能与多模态感知研究者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.40783'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.40783 · upvotes=5
+Reusing execution experience is valuable in embodied manipulation because it lets agents improve across episodes without exploring from scratch. However, existing agentic methods mostly summarize past trajectories as text while keeping sensing and control primitives fixed, leaving agents unable to compute 3D geometry or contact criteria across vision, tactile, and force feedback. In long-horizon manipulation, raw multi-turn visual logs also inflate context and obscure whether failures stem from upstream planning errors or local perceptual defects. Here we present Obs2Act, a co-evolution framework that separates execution experience by function into a text memory for task strategies and validated, self-checking executable tools for perception. During execution, a shared Blackboard records t</p></div>]]></description>
+    </item>
+    <item>
       <title>[OpenAI News] Animating worlds</title>
       <link>https://openai.com/index/animating-worlds</link>
       <guid isPermaLink="false">9a83fbafc3e75b79</guid>
@@ -362,6 +372,26 @@ Your electricity meter may know when you leave home. Your snack bag may remember
 <p style='margin:4px 0'><strong>做了什么</strong>：构造确定性自适应步长策略，每迭代一次梯度查询，末迭代误差达O(T^-51/40)，其指数1.275高于Silver率约1.2716；递归框架还衍生出优化前采样的随机调度。</p>
 <p style='margin:4px 0'><strong>用途</strong>：面向光滑凸优化理论研究，为自适应步长调度设计与一阶方法复杂度分析提供新思路和工具。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.38130'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.38130 · upvotes=1
 Determining the optimal convergence rate of adaptive gradient descent is a fundamental problem in first-order optimization. For smooth convex minimization, the Silver Stepsize Schedule attains the optimal worst-case rate Θ(T^{-s}) among deterministic schedules fixed in advance, where s=log_2(1+2)approx 1.2716. We construct a deterministic adaptive stepsize policy that achieves a last-iterate objective error of O(T^{-51/40}) uniformly over all dimensions and horizons, using one first-order oracle evaluation per iteration. Since 51/40=1.275&gt;s, this establishes a polynomial separation in worst-case oracle complexity between adaptive and predetermined deterministic gradient descent. Our recursive composition framework also yields a randomized schedule that is sampled before optimization begins</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies (↑6)</title>
+      <link>https://huggingface.co/papers/2612.39241</link>
+      <guid isPermaLink="false">2c448ed34d4717bd</guid>
+      <pubDate>Tue, 22 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：现有护栏拒绝动作后缺乏纠正指引，易致任务中断或重复出错；本工作让护栏从“拦截”转向“指路”。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：设计声明式策略语言 WO-TDL，表达动作顺序及数据值间关系规则，通过纠正性反馈引导 LLM agent。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于客服、预订等跨多次工具调用需遵循领域策略的 agent 场景，agent 开发者与护栏研究者值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.39241'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.39241 · upvotes=6
+Large language model (LLM) agents increasingly perform tasks such as resolving customer support requests and making bookings. These tasks require agents to follow domain-specific policies across multiple tool calls. Existing guardrails can miss the future consequences of proposed actions, and many offer little guidance after a rejection. This leaves the model with little context for correcting its mistake, often leading to task abandonment or repeated errors. We aim to steer the model away from these failures through corrective feedback. To this end, we design a declarative policy language, write-once temporal data logic (WO-TDL), for expressing rules about the order of actions and relationships between their data values. Our design builds on the observation that important facts, such as a</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait (↑8)</title>
+      <link>https://huggingface.co/papers/2612.40074</link>
+      <guid isPermaLink="false">4c591df60d0b5e74</guid>
+      <pubDate>Tue, 22 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：证明模型隐性特质会在不含其内容的输出中留下可读取的语义痕迹，而非纯统计模式。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：告知 Qwen3-4B 与 Llama-3.2-3B 偏爱 28 种动物之一，仅续写数字列表；数字大小与动物体重对数相关（r=0.69/0.63），情感、颜色按热度强度排序。</p>
+<p style='margin:4px 0'><strong>用途</strong>：面向可解释性与安全审计——可从看似中性的输出（如数字序列）中检测模型隐藏特质。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.40074'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.40074 · upvotes=8
+Language models leave hidden traces of their traits in data that never mention them. These traces are usually described as statistical patterns with no semantic relation to the trait. Here we show that they carry what the trait means, and that the meaning can be read from the data. We told Qwen3-4B and Llama-3.2-3B that they love one of 28 animals and asked them only to continue lists of three-digit numbers. The heavier the animal, the larger the numbers (r = 0.69 and 0.63 with log body weight). With no animal named, huge things raised the numbers and tiny things lowered them, and emotions, colours and weather were ordered by their warmth and intensity. A preference trained into the weights left a distinct trace for each animal but no order by weight. The order comes from knowledge that th</p></div>]]></description>
     </item>
     <item>
       <title>[OpenAI News] An update on OpenAI’s approach to safety cases</title>
@@ -569,36 +599,6 @@ Recommender systems (RS) research is dominated almost entirely by Business-to-Co
 <p style='margin:4px 0'><strong>做了什么</strong>：将球员建模为独立智能体，以赛前俱乐部赛季统计与评分刻画其习惯和能力，在每个持球动作预测动作类型与传球意图。</p>
 <p style='margin:4px 0'><strong>用途</strong>：在2022世界杯转播追踪数据上验证，适合足球战术分析、赛事预测模型研究者及球探、解说等从业者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.37769'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.37769 · upvotes=0
 Most models that forecast what a soccer player will do with the ball treat the players as interchangeable: two players in the same spot get the same forecast, whoever they are. Most of the few that take identity into account do it through a player ID. An ID adds one dimension per player, so it needs a lot of data for every one of them and overfits when a season or two is all there is; it also says nothing about a player the model has not seen. We model the players as individual agents instead, each described by what he usually does and how well: a few statistics and ratings from his club seasons before the tournament. We test this on broadcast tracking of the 2022 FIFA World Cup. At every action on the ball we forecast the type of action, and for a pass the intended receiver, the height an</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Neural Cellular Automata for Combinatorial Optimization (↑1)</title>
-      <link>https://huggingface.co/papers/2612.37874</link>
-      <guid isPermaLink="false">56f78bbaf4d48495</guid>
-      <pubDate>Mon, 21 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：针对神经求解器在新图族上性能骤降的痛点，探索可学习的局部规则能否替代手工设计启发式。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出神经元胞自动机（NCA），学习神经局部规则求解图上组合优化，兼顾传统启发式与神经求解器。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用于图上组合优化求解，尤其面向需要跨图族泛化能力的研究者与工程师。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.37874'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.37874 · upvotes=1
-Popular heuristics for solving combinatorial optimization problems on graphs, such as greedy descent, simulated annealing, and Langevin-based samplers, often rely on local search and sampling methods. These methods use hand-designed rules to explore the space of feasible solutions. In contrast, neural solvers learn a distribution over the space of feasible solutions, with the goal of assigning more mass to low-energy samples. However, they do not consistently outperform strong sampling methods and can show a significant decrease in performance on unfamiliar graph families. In this work, we investigate whether a learned neural local rule can compete with both traditional heuristics and neural solvers while also transferring to unseen graph families. We introduce Neural Cellular Automata for</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems (↑0)</title>
-      <link>https://huggingface.co/papers/2612.37946</link>
-      <guid isPermaLink="false">f8431905e90b0236</guid>
-      <pubDate>Mon, 21 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：揭示提示注入可在多智能体系统跨代理传播（“提示感染”），单代理级防御不足，凸显多代理信息流安全的必要性。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：实证 FIDES 等单代理 IFC 在跨代理时失效（不可信标签随数据传递丢失），提出面向多代理的信息流控制对抗提示感染。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用于多智能体 LLM 系统的安全架构设计与评审，最值得 AI 安全研究者与智能体框架开发者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.37946'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.37946 · upvotes=0
-In LLM-based multi-agent systems, the well-studied problem of prompt injection escalates since a single injected payload can propagate through routine inter-agent messages. This phenomenon is known as prompt infection. By exploiting inter-agent trust, prompt infection can lead to data exfiltration and unauthorized actions. So far, architecture-level defenses, such as FIDES and CaMeL, are limited to enforcing information-flow control (IFC) within one agent. We show that such single-agent IFC breaks down in multi-agent systems. FIDES blocks an attack within a single agent, but the same attack succeeds across two agents because the data loses its untrusted label as it passes between them. Treating all inter-agent messages as untrusted, in contrast, blocks the attack at the expense of severely</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] SafeJev: Toward Scalable Monitoring through Question-Conditioned Activation Monitoring (↑2)</title>
-      <link>https://huggingface.co/papers/2612.37326</link>
-      <guid isPermaLink="false">d791617bb12e278e</guid>
-      <pubDate>Mon, 21 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：一次激活压缩即可监控同一对话的多种安全行为，显著提升仅凭回复难以判断的知识否认检测能力。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：SafeJev-9B 对冻结 LLM 激活做单次压缩，再用多个训练好的是非问题批量打分；六项任务平均 AUROC 0.768，优于提示探针的 0.692。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合在 Llama-3.3-70B 等模型上构建可扩展安全监测；关注 AI 安全监控的团队值得留意。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.37326'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.37326 · upvotes=2
-A safety monitor may need to check the same conversation for several behaviours, including some that are hard to infer from the reply alone. SafeJev-9B compresses a frozen language model&#x27;s activations once and scores a batch of trained yes/no questions over the resulting vectors. Across six detection tasks on Llama-3.3-70B, it achieves a mean AUROC of 0.768 versus 0.692 for a prompted probe. The gain comes from detecting knowledge denial (0.873 versus 0.378). Without that task the means are 0.748 and 0.755, and SafeJev-9B performs near chance on the related forced-choice task (0.541). Multilayer perceptron heads nearly match the reader&#x27;s mean (0.764), but none of twelve linear or neural classifier checkpoints exceeds 0.75 on knowledge denial. At 90% test recall on three smaller targets, th</p></div>]]></description>
     </item>
   </channel>
 </rss>

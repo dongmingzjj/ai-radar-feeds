@@ -32,6 +32,83 @@
     "published": 1798445442.0,
     "ai_summary": "- **意义**：让 AI 智能体无需安装 Blender 即可生成三维模型，大幅降低程序化 3D 建模的门槛。\n- **做了什么**：用 Rust 编写无界面 3D 建模引擎，以简短脚本描述模型，支持布尔运算、倒角等建模操作。\n- **用途**：适合在智能体工作流中程序化生成 3D 模型的开发者及自动化三维内容创作场景。"
   },
+  "e68f58388d67aa39": {
+    "guid": "e68f58388d67aa39",
+    "source_id": "hellogithub",
+    "source_name": "HelloGitHub",
+    "channel": "trending-repos",
+    "title": "linjiejim/ohmwork (TypeScript)",
+    "link": "https://github.com/linjiejim/ohmwork",
+    "original_text": "动手学电子电路的交互课程\n这是一套交互式电子电路在线学习平台，从欧姆定律讲到电机、射频和 PCB 设计。每个概念都配有可拖动调参的小实验，波形和算式随之实时变化，并提供动画讲解、练习题、",
+    "published": 1798445442.0,
+    "ai_summary": "- **意义**：将电子电路从基础到 PCB 设计的学习做成可视化交互体验，降低入门门槛。\n- **做了什么**：用 TypeScript 构建在线交互课程，覆盖欧姆定律、电机、射频、PCB，配可拖动调参实验与实时波形。\n- **用途**：适合电子初学者边动手边学电路原理，可在线访问免费自学。"
+  },
+  "c2ee6e8aa0a4b7ae": {
+    "guid": "c2ee6e8aa0a4b7ae",
+    "source_id": "hellogithub",
+    "source_name": "HelloGitHub",
+    "channel": "trending-repos",
+    "title": "abhinavxd/libredesk (Go)",
+    "link": "https://github.com/abhinavxd/libredesk",
+    "original_text": "可自托管的开源客服系统\n该项目是基于 Go 和 Vue.js 构建的客服系统，能够将邮件、网站在线聊天和 WhatsApp 的消息汇总到同一个收件箱。支持会话自动分配、知识库和满意度调",
+    "published": 1798445442.0,
+    "ai_summary": "- **意义**：提供可自托管的开源客服方案，让团队无需依赖商业 SaaS 即可自主掌控客服数据与部署。\n- **做了什么**：基于 Go 和 Vue.js 构建，将邮件、网页在线聊天、WhatsApp 消息汇入统一收件箱，支持会话自动分配、知识库和满意度调查。\n- **用途**：适合需要整合多渠道客服消息、且倾向私有化部署的团队自行搭建使用。"
+  },
+  "29e398b73fedbeee": {
+    "guid": "29e398b73fedbeee",
+    "source_id": "hellogithub",
+    "source_name": "HelloGitHub",
+    "channel": "trending-repos",
+    "title": "Ciao1019/kestray (Go)",
+    "link": "https://github.com/Ciao1019/kestray",
+    "original_text": "一句话找到本地文件的搜索工具\n这是一款用自然语言描述来查找本地文件的搜索工具，按下快捷键即可搜索文件名、文档正文、图片文字和视频字幕。索引和模型推理均在本机完成，适用于 macOS 和 Wi",
+    "published": 1798445442.0,
+    "ai_summary": "- **意义**：将自然语言语义搜索引入本地文件检索，且全程本地化处理，兼顾隐私与体验。\n- **做了什么**：用 Go 开发的桌面工具，一键快捷键即可按语义搜文件名、文档正文、图片文字和视频字幕。\n- **用途**：适合需要快速查找散落文件的个人用户；索引与推理均在本地，隐私敏感者尤宜。"
+  },
+  "cd1f1291612f3ad4": {
+    "guid": "cd1f1291612f3ad4",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "linjiejim/ohmwork",
+    "link": "https://github.com/linjiejim/ohmwork",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798429018.417427,
+    "ai_summary": "- **意义**：原文仅残留网页 HTML 标签，正文缺失，暂无法判断该项目的核心价值。\n- **做了什么**：仅可确认仓库名为 linjiejim/ohmwork 及其 GitHub 链接，技术细节未知。\n- **用途**：感兴趣者可直接访问 https://github.com/linjiejim/ohmwork 查看 README 了解详情。"
+  },
+  "3b09a1feafa46d32": {
+    "guid": "3b09a1feafa46d32",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "dkaraush/tinyasr",
+    "link": "https://github.com/dkaraush/tinyasr",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798429018.417097,
+    "ai_summary": "- **意义**：tinyasr 是主打轻量化的开源语音识别（ASR）项目，对低资源场景下的语音转文字有参考价值。\n- **做了什么**：提供小型化语音转文字工具；原文未披露具体模型架构、参数量或性能数据。\n- **用途**：适合需要在本地或边缘设备部署语音识别的开发者，可访问 GitHub 仓库获取代码与用法。"
+  },
+  "b426cb907bb0e386": {
+    "guid": "b426cb907bb0e386",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "TG-Twilight/AWAvenue-Ads-Rule",
+    "link": "https://github.com/TG-Twilight/AWAvenue-Ads-Rule",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798429018.416968,
+    "ai_summary": "- **意义**：一个持续维护的开源广告拦截规则库，为各类去广告工具提供统一规则源，值得关注。\n- **做了什么**：TG-Twilight 在 GitHub 发布并维护 AWAvenue-Ads-Rule 广告规则列表项目。\n- **用途**：适合需要订阅广告拦截规则、搭建去广告网络环境的用户与运维者关注。"
+  },
+  "d0890e2973e29a99": {
+    "guid": "d0890e2973e29a99",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "0x0funky/agent-sprite-forge",
+    "link": "https://github.com/0x0funky/agent-sprite-forge",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798429018.41676,
+    "ai_summary": "- **意义**：该项目以 agent + sprite（精灵图/像素素材）生成为主题登上 Trendshift 日榜，方向受社区关注。\n- **做了什么**：原文仅含仓库名与链接片段，未披露具体技术方案、功能或改动细节。\n- **用途**：需为 AI agent 定制视觉素材的开发者可访问仓库查看 README 与示例后再评估采用。"
+  },
   "d7b3cd1d6fdce816": {
     "guid": "d7b3cd1d6fdce816",
     "source_id": "trendshift-home",
@@ -801,6 +878,17 @@
     "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
     "published": 1798115198.505017,
     "ai_summary": "- **意义**：针对 OpenAI Codex 的“越狱”项目登上 Trendshift 热榜，反映 AI 编码工具安全限制的绕过正受关注。\n- **做了什么**：原文无正文细节，仅据仓库名可确认其围绕 Codex 越狱/限制绕过主题，具体技术方案未知。\n- **用途**：适合 AI 安全研究、提示注入防护与红队测试参考；使用前需自行核实内容与合规风险。"
+  },
+  "45224f5399b35266": {
+    "guid": "45224f5399b35266",
+    "source_id": "gh-new-hot-ai",
+    "source_name": "GH New AI Repos (30d)",
+    "channel": "trending-repos",
+    "title": "yetone/alma (★7093)",
+    "link": "https://github.com/yetone/alma",
+    "original_text": "★7093 · Go · created 2026-12-24 — AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+    "published": 1798114159.0,
+    "ai_summary": "- **意义**：新晋高星（7093★）项目，为 AI agent 提供统一 harness 与多端图形客户端，降低多平台使用门槛。\n- **做了什么**：基于 Go 构建 AI agent harness，并为 herdr 开发覆盖 macOS、Windows、Linux、iPhone、Android 的 GUI 客户端。\n- **用途**：适合需要在桌面与移动端统一运行、管理 AI agent 的开发者和重度用户关注试用。"
   },
   "a1a1324a9fb986ff": {
     "guid": "a1a1324a9fb986ff",
@@ -2221,6 +2309,17 @@
     "published": 1798052400.0,
     "ai_summary": "- **意义**：解决GPU并行控制器在接触丰富操作中规划器利用量化阶梯、QP滤波器除法停滞、屏障固定失效三大耦合故障。\n- **做了什么**：提出三层架构：无状态对偶抖动消除4-bit偏差；无除法Primal-KKT多胞形DCBF单Triton内核运行，40万验证零误报，较PGD-64提速约15倍、最高提速835倍。\n- **用途**：适用于接触丰富机器人操控的实时安全屏蔽与控制，GPU并行控制与安全滤波研究者值得关注。"
   },
+  "dc444b1f8ef245da": {
+    "guid": "dc444b1f8ef245da",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback (↑5)",
+    "link": "https://huggingface.co/papers/2612.40783",
+    "original_text": "arXiv:2612.40783 · upvotes=5\nReusing execution experience is valuable in embodied manipulation because it lets agents improve across episodes without exploring from scratch. However, existing agentic methods mostly summarize past trajectories as text while keeping sensing and control primitives fixed, leaving agents unable to compute 3D geometry or contact criteria across vision, tactile, and force feedback. In long-horizon manipulation, raw multi-turn visual logs also inflate context and obscure whether failures stem from upstream planning errors or local perceptual defects. Here we present Obs2Act, a co-evolution framework that separates execution experience by function into a text memory for task strategies and validated, self-checking executable tools for perception. During execution, a shared Blackboard records t",
+    "published": 1798052400.0,
+    "ai_summary": "- **意义**：突破现有智能体“只存文本轨迹、感知原语固定”的局限，让具身操作经验真正可复用、跨回合持续改进。\n- **做了什么**：提出Obs2Act协同演化框架，将经验按功能分离为策略文本记忆与自校验的可执行感知工具，共享Blackboard记录结构化执行反馈。\n- **用途**：面向长时序机器人操作中视觉、触觉、力反馈的3D几何与接触判据计算，适合具身智能与多模态感知研究者。"
+  },
   "9a83fbafc3e75b79": {
     "guid": "9a83fbafc3e75b79",
     "source_id": "openai-news",
@@ -2418,6 +2517,28 @@
     "original_text": "arXiv:2612.38130 · upvotes=1\nDetermining the optimal convergence rate of adaptive gradient descent is a fundamental problem in first-order optimization. For smooth convex minimization, the Silver Stepsize Schedule attains the optimal worst-case rate Θ(T^{-s}) among deterministic schedules fixed in advance, where s=log_2(1+2)approx 1.2716. We construct a deterministic adaptive stepsize policy that achieves a last-iterate objective error of O(T^{-51/40}) uniformly over all dimensions and horizons, using one first-order oracle evaluation per iteration. Since 51/40=1.275>s, this establishes a polynomial separation in worst-case oracle complexity between adaptive and predetermined deterministic gradient descent. Our recursive composition framework also yields a randomized schedule that is sampled before optimization begins",
     "published": 1797966000.0,
     "ai_summary": "- **意义**：确立自适应与预定确定性梯度下降在最坏情况复杂度上的多项式分离，证明自适应步长可超越Silver最优率。\n- **做了什么**：构造确定性自适应步长策略，每迭代一次梯度查询，末迭代误差达O(T^-51/40)，其指数1.275高于Silver率约1.2716；递归框架还衍生出优化前采样的随机调度。\n- **用途**：面向光滑凸优化理论研究，为自适应步长调度设计与一阶方法复杂度分析提供新思路和工具。"
+  },
+  "2c448ed34d4717bd": {
+    "guid": "2c448ed34d4717bd",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies (↑6)",
+    "link": "https://huggingface.co/papers/2612.39241",
+    "original_text": "arXiv:2612.39241 · upvotes=6\nLarge language model (LLM) agents increasingly perform tasks such as resolving customer support requests and making bookings. These tasks require agents to follow domain-specific policies across multiple tool calls. Existing guardrails can miss the future consequences of proposed actions, and many offer little guidance after a rejection. This leaves the model with little context for correcting its mistake, often leading to task abandonment or repeated errors. We aim to steer the model away from these failures through corrective feedback. To this end, we design a declarative policy language, write-once temporal data logic (WO-TDL), for expressing rules about the order of actions and relationships between their data values. Our design builds on the observation that important facts, such as a",
+    "published": 1797966000.0,
+    "ai_summary": "- **意义**：现有护栏拒绝动作后缺乏纠正指引，易致任务中断或重复出错；本工作让护栏从“拦截”转向“指路”。\n- **做了什么**：设计声明式策略语言 WO-TDL，表达动作顺序及数据值间关系规则，通过纠正性反馈引导 LLM agent。\n- **用途**：适用于客服、预订等跨多次工具调用需遵循领域策略的 agent 场景，agent 开发者与护栏研究者值得关注。"
+  },
+  "4c591df60d0b5e74": {
+    "guid": "4c591df60d0b5e74",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait (↑8)",
+    "link": "https://huggingface.co/papers/2612.40074",
+    "original_text": "arXiv:2612.40074 · upvotes=8\nLanguage models leave hidden traces of their traits in data that never mention them. These traces are usually described as statistical patterns with no semantic relation to the trait. Here we show that they carry what the trait means, and that the meaning can be read from the data. We told Qwen3-4B and Llama-3.2-3B that they love one of 28 animals and asked them only to continue lists of three-digit numbers. The heavier the animal, the larger the numbers (r = 0.69 and 0.63 with log body weight). With no animal named, huge things raised the numbers and tiny things lowered them, and emotions, colours and weather were ordered by their warmth and intensity. A preference trained into the weights left a distinct trace for each animal but no order by weight. The order comes from knowledge that th",
+    "published": 1797966000.0,
+    "ai_summary": "- **意义**：证明模型隐性特质会在不含其内容的输出中留下可读取的语义痕迹，而非纯统计模式。\n- **做了什么**：告知 Qwen3-4B 与 Llama-3.2-3B 偏爱 28 种动物之一，仅续写数字列表；数字大小与动物体重对数相关（r=0.69/0.63），情感、颜色按热度强度排序。\n- **用途**：面向可解释性与安全审计——可从看似中性的输出（如数字序列）中检测模型隐藏特质。"
   },
   "2d807b063b54739e": {
     "guid": "2d807b063b54739e",
@@ -4190,38 +4311,38 @@
     "published": 1797188400.0,
     "ai_summary": "- **意义**：证明视频扩散模型比DINO类图像编码器更适合作为前馈3D重建基础，且容量越大几何精度增益越显著。\n- **做了什么**：提出GenMap，结合预训练视频扩散Transformer与直接几何解码，单次前向从稀疏无位姿图像联合预测几何、相机位姿、内参与真实尺度。\n- **用途**：适用于多视角3D重建与相机标定场景，关注可扩展自监督与几何预测的研究者值得留意。"
   },
-  "0505ae817e66f48c": {
-    "guid": "0505ae817e66f48c",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "Meta-Learning Adaptations for Pretrained Language Models (↑1)",
-    "link": "https://huggingface.co/papers/2612.23287",
-    "original_text": "arXiv:2612.23287 · upvotes=1\nCan a language model learn a classification task from examples once and then classify new cases without reading those examples again? We train the Experience Updater, a 7.9-million-parameter network that predicts how each example should change one layer of a frozen language model. Ridge regression combines these predictions into a single update. With 32 examples per task, the updated model reaches 74.9% accuracy across 53 public tasks, a gain of 4.7 percentage points over prompting (95% interval 0.8 to 8.7). A linear classifier on features from the same layer reaches 77.8%, although it loses more accuracy when we corrupt the labels. On a private expense classification task, the default update reduces accuracy in two time periods, showing the risk of using one strength for every task.",
-    "published": 1797188400.0,
-    "ai_summary": "- **意义**：验证模型可从少量示例一次性学到任务适配并固化，推理时无需重读示例，为替代提示学习提供新路径。\n- **做了什么**：用790万参数网络预测各示例对冻结模型单层的更新，经岭回归融合；32示例下53个任务达74.9%，超提示4.7个百分点。\n- **用途**：适合少样本分类落地；但私有费用任务中默认更新曾降准确率，需按任务评估，宜研究者与工程团队关注。"
+  "e06c81fa419a3cf9": {
+    "guid": "e06c81fa419a3cf9",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Study1Central – Offline-first study workspace (BYOK AI or Ollama)",
+    "link": "https://study1central.pages.dev/",
+    "original_text": "Comments",
+    "published": 1798420540.0,
+    "ai_summary": "- **意义**：为注重隐私的用户提供不依赖云端的学习工作区，AI 可完全本地化，降低数据外泄风险。\n- **做了什么**：构建离线优先的学习工作台，AI 接入支持 BYOK 自带密钥，或用 Ollama 本地运行模型。\n- **用途**：适合离线/弱网环境学习、关注数据自主权的用户；自带 API Key 或本地跑 Ollama 即可使用。"
   },
-  "26e8e293f733b863": {
-    "guid": "26e8e293f733b863",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "vHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture (↑1)",
-    "link": "https://huggingface.co/papers/2612.20556",
-    "original_text": "arXiv:2612.20556 · upvotes=1\nAgent harnesses control what large language models (LLMs) see and what they can do on a user's machine. Bugs in a harness can silently corrupt agent reasoning and local execution. E.g., mis-paired tool results can cause repeated work that burns tokens without progress, while unrevoked tool calls can modify files after user cancellation. Preventing these failures requires async safety, a new correctness property we define for agent harnesses. However, achieving async safety is as error-prone as concurrent programming: events can mutate shared control state while a handler waits on I/O. Existing harnesses such as Pi and DeepSeek Harness have repeatedly fixed bugs that violate async safety. We observe that while harness ecosystems (e.g., UIs and plugins) are massive and evolve rapidly, the st",
-    "published": 1797102000.0,
-    "ai_summary": "- **意义**：Agent harness 缺陷会静默破坏 LLM 推理与本地执行，其定义的“异步安全”是新正确性属性，Pi 与 DeepSeek Harness 均曾因此反复修 bug。\n- **做了什么**：提出 vHarness，借鉴微内核思想，将小而稳定的 harness 核心与庞大易变的生态（UI、插件）分离并对核心做形式化验证。\n- **用途**：适合构建或维护 Agent harness 的开发者，防范工具结果错配、取消后工具未撤销等异步 bug 导致的 token 浪费与误操作。"
+  "eb9cccd0889365a5": {
+    "guid": "eb9cccd0889365a5",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: SalaryData – US wages adjusted for BEA cost-of-living and H-1B filings",
+    "link": "https://salarydata.info",
+    "original_text": "Comments",
+    "published": 1798420068.0,
+    "ai_summary": "- **意义**：将美国名义薪资按 BEA 生活成本换算为真实购买力，弥补常见薪资统计忽视地区差异的问题。\n- **做了什么**：上线 SalaryData 网站，提供经 BEA 生活成本调整的美国工资数据，并纳入 H-1B 申报的薪资记录。\n- **用途**：适合求职者比较不同地区的实际收入水平，或查证雇主 H-1B 申报薪酬作为谈判参考。"
   },
-  "1d7fc1d93b5683d9": {
-    "guid": "1d7fc1d93b5683d9",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "Solving Tasks or Building Spaghetti Repositories? SpaghettiCodeBench: Benchmarking Repository Maintainability Beyond Task Completion (↑3)",
-    "link": "https://huggingface.co/papers/2612.25624",
-    "original_text": "arXiv:2612.25624 · upvotes=3\nCoding agents increasingly build repositories whose code becomes the starting point for future work, yet benchmarks usually score only passing immediate tests. This overlooks verbose, duplicated, or tangled spaghetti code until a later maintainer must understand or extend it. To measure downstream maintainability directly, we present SpaghettiCodeBench, a two-stage benchmark that decouples from-zero repository construction from independent maintenance. Across 30 task families, builders construct repositories over cumulative requirements, and independent maintainers then solve future maintenance tasks under a fixed 20-turn budget on each repository and a clean reference. We evaluate maintainability primarily through maintenance success (Future Pass@20) and token cost relative to the referen",
-    "published": 1797102000.0,
-    "ai_summary": "- **意义**：现有基准只看任务是否通过，忽视冗余混乱的“意大利面条式”代码；该基准首次直接衡量编码智能体产出的下游可维护性。\n- **做了什么**：两阶段基准，在 30 个任务族中构建者按累积需求建仓库，独立维护者以 20 轮预算解维护任务，用 Future Pass@20 和 token 成本评估。\n- **用途**：用于评估编码智能体生成仓库的长期质量，智能体开发者与基准评测研究者最值得关注。"
+  "0defab1425c0ba66": {
+    "guid": "0defab1425c0ba66",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: VersyxDesk – Remote desktop, built for humans and AI",
+    "link": "https://versyx.digital/versyxdesk/",
+    "original_text": "Comments",
+    "published": 1798414730.0,
+    "ai_summary": "- **意义**：将远程桌面同时面向人类与 AI 设计，切中 AI 智能体操作电脑的新兴趋势。\n- **做了什么**：作者在 HN 发布 Show HN 项目 VersyxDesk，一款为人类与 AI 双端设计的远程桌面工具。\n- **用途**：适合需要远程访问桌面、或探索让 AI 操控电脑的用户与开发者关注试用。"
   },
   "413d5033584b06a8": {
     "guid": "413d5033584b06a8",
