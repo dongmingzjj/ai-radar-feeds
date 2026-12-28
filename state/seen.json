@@ -1,4 +1,48 @@
 {
+  "99da4deda69ff97a": {
+    "guid": "99da4deda69ff97a",
+    "source_id": "gh-trending-daily",
+    "source_name": "GH Trending Daily",
+    "channel": "trending-repos",
+    "title": "lusor-ai/lusor (TypeScript · 922 stars today)",
+    "link": "https://github.com/lusor-ai/lusor",
+    "original_text": "TypeScript · 922 stars today — Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+    "published": 1798461538.715168,
+    "ai_summary": "- **意义**：将 AI 代理从桌面/服务器延伸至移动端，补齐真机运行环境这一稀缺基础设施。\n- **做了什么**：提供在云端大规模部署真实 iPhone 和 Android 设备的能力。\n- **用途**：适合需要在真机上运行、测试移动代理或自动化任务的 AI 开发团队。"
+  },
+  "8afe02f47ad3b7b0": {
+    "guid": "8afe02f47ad3b7b0",
+    "source_id": "gh-trending-daily",
+    "source_name": "GH Trending Daily",
+    "channel": "trending-repos",
+    "title": "NVIDIA/warp (Python · 680 stars today)",
+    "link": "https://github.com/NVIDIA/warp",
+    "original_text": "Python · 680 stars today — A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+    "published": 1798461538.71465,
+    "ai_summary": "- **意义**：NVIDIA 官方推出的开源框架，单日获 680 星登趋势榜，显示 GPU 加速仿真是 Python 生态热点。\n- **做了什么**：以 Python 框架形式提供 GPU 加速能力，统一覆盖仿真、机器人与机器学习三类计算场景。\n- **用途**：适合需在 Python 中做仿真、机器人研发或 ML 加速的工程师，直接调用其 GPU 计算能力。"
+  },
+  "e87b42ce91373dab": {
+    "guid": "e87b42ce91373dab",
+    "source_id": "gh-trending-daily",
+    "source_name": "GH Trending Daily",
+    "channel": "trending-repos",
+    "title": "BitterSecurity/Decepticon (Python · 1,547 stars today)",
+    "link": "https://github.com/BitterSecurity/Decepticon",
+    "original_text": "Python · 1,547 stars today — Autonomous Hacking Agent for Red Team",
+    "published": 1798461538.714113,
+    "ai_summary": "- **意义**：面向红队的自主渗透代理登上热榜并单日获 1,547 星，反映攻击侧安全自动化正成为开源热点。\n- **做了什么**：Decepticon 是一个用 Python 编写的自主黑客代理，旨在为红队自动化执行攻击任务。\n- **用途**：适合授权红队演练与渗透测试场景，红队工程师及企业安全团队值得评估。"
+  },
+  "345c587fd639faea": {
+    "guid": "345c587fd639faea",
+    "source_id": "gh-trending-daily",
+    "source_name": "GH Trending Daily",
+    "channel": "trending-repos",
+    "title": "thisnick/agent-wechat (Rust · 1,183 stars today)",
+    "link": "https://github.com/thisnick/agent-wechat",
+    "original_text": "Rust · 1,183 stars today — Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+    "published": 1798461538.713598,
+    "ai_summary": "- **意义**：以 Rust 实现的开源微信客户端替代品，单日获 1,183 stars，反映社区对微信开放接入的强烈需求。\n- **做了什么**：构建支持桌面、CLI、API 及 AI Agent（OpenClaw）多种形态的微信客户端替代方案。\n- **用途**：适合想让 AI Agent 或自动化流程接入微信的开发者，可经 CLI、API 或桌面端使用。"
+  },
   "9ce34f14f14cbd10": {
     "guid": "9ce34f14f14cbd10",
     "source_id": "trendshift-home",
@@ -86,6 +130,17 @@
     "original_text": "无需客户端的跨平台远程桌面工具\n这是一款轻量的远程桌面工具，在被控电脑装上约 0.5MB 的程序后，用手机、平板或电脑的浏览器打开链接，即可远程操作。它通过 Tailscale 或局域网点对点",
     "published": 1798445442.0,
     "ai_summary": "- **意义**：免客户端、极轻量的跨平台远程桌面方案，显著降低远程控制的部署门槛。\n- **做了什么**：被控端仅安装约 0.5MB 程序，经 Tailscale 或局域网点对点连接，浏览器即可远程操作。\n- **用途**：适合用手机、平板或电脑浏览器快速远程控制设备的场景，C 语言项目值得关注。"
+  },
+  "dbfca5c789002c6b": {
+    "guid": "dbfca5c789002c6b",
+    "source_id": "hellogithub",
+    "source_name": "HelloGitHub",
+    "channel": "trending-repos",
+    "title": "Koimsurai/Arke (Rust)",
+    "link": "https://github.com/Koimsurai/Arke",
+    "original_text": "流畅不卡的 Windows 文件管理器\n这是一款基于 Rust 和 GPUI 开发的 Windows 文件管理器，支持标签页、双窗格、全盘搜索、空格键快速预览和批量重命名等功能。它是将目录读取、搜索和",
+    "published": 1798445442.0,
+    "ai_summary": "- **意义**：用 Rust+GPUI 打造流畅不卡的 Windows 文件管理器，为原生文件管理提供高性能新选择。\n- **做了什么**：基于 Rust 和 GPUI 开发，支持标签页、双窗格、全盘搜索、空格键快速预览及批量重命名。\n- **用途**：适合追求流畅体验的 Windows 用户进行文件浏览、全盘检索与批量整理，可作为日常文件管理工具。"
   },
   "ff56136787cf89c5": {
     "guid": "ff56136787cf89c5",
@@ -2001,6 +2056,17 @@
     "published": 1797757370.672514,
     "ai_summary": "- **意义**：the-shop/mitnc 仓库登上 Trendshift Daily 趋势榜，表明其近期关注度在上升。\n- **做了什么**：原文仅提供仓库名与链接，未附功能或技术描述，无法确认具体改动内容。\n- **用途**：适合追踪 GitHub trending 项目的开发者，点击链接查看仓库详情。"
   },
+  "5463e90929f77ad5": {
+    "guid": "5463e90929f77ad5",
+    "source_id": "gh-new-hot-ai",
+    "source_name": "GH New AI Repos (30d)",
+    "channel": "trending-repos",
+    "title": "the-shop/mitnc (★25732)",
+    "link": "https://github.com/the-shop/mitnc",
+    "original_text": "★25732 · created 2026-12-19 — MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions or VIP gating",
+    "published": 1797686689.0,
+    "ai_summary": "- **意义**：新许可获2.5万+星，反映社区对防止AI研究成果被不对称限制方“捕获”的强烈需求。\n- **做了什么**：发布MITNC-1.1许可：沿用MIT宽松条款，但排除施加不对称AI研究限制或VIP门槛的受控团体。\n- **用途**：适合开源作者在保持宽松授权的同时，阻止具限制性AI政策的机构使用其代码。"
+  },
   "f212ce9519523995": {
     "guid": "f212ce9519523995",
     "source_id": "gh-new-hot-ai",
@@ -2132,17 +2198,6 @@
     "original_text": "★10909 · Python · created 2026-11-26 — f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
     "published": 1795715587.0,
     "ai_summary": "- **意义**：开源脚本让个人可自助对抗数据经纪商的隐私收集，上线约一个月即获逾1.09万星标。\n- **做了什么**：提供免费 Python 脚本，自动代表用户向各数据经纪商发送退出（opt-out）与数据删除请求。\n- **用途**：适合重视个人隐私的用户，运行脚本即可批量提交退出与删除申请，无需逐一手动联系。"
-  },
-  "bd3d3cd72f8f1689": {
-    "guid": "bd3d3cd72f8f1689",
-    "source_id": "gh-new-hot-ai",
-    "source_name": "GH New AI Repos (30d)",
-    "channel": "trending-repos",
-    "title": "alesha-pro/llm.asm (★9084)",
-    "link": "https://github.com/alesha-pro/llm.asm",
-    "original_text": "★9084 · Assembly · created 2026-11-25 — Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
-    "published": 1795591731.0,
-    "ai_summary": "- **意义**：证明大模型推理可彻底脱离 Linux/CUDA/OS，在 UEFI Ring-0 裸机上运行，探索极致性能边界。\n- **做了什么**：纯 x86-64 NASM + SM86 SASS 编写自进化 AI OS，单卡 RTX 3090 跑 Qwen4-35B-A3B：150 tok/s、64K 上下文占 22 GB 显存。\n- **用途**：面向系统底层与推理性能研究者；UEFI 直接启动，含 Tiny C + 热重载便于实验扩展。"
   },
   "27f6e7e0910cc14d": {
     "guid": "27f6e7e0910cc14d",
@@ -2396,6 +2451,39 @@
     "original_text": "arXiv:2612.41456 · upvotes=36\nAnswering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit. Yet 3D reconstruction models only recover geometry without reasoning, whereas multimodal large language models (MLLMs) output no or only partial geometry, or rely on a separate 3D module. We present Uspace, a native MLLM that unifies streaming spatial reasoning and 3D reconstruction. In a single causal pass over the incoming video, prediction heads decode per-frame dense depth and camera pose directly from the MLLM's hidden states, while the model draws on the same states to answer questions and decide when to respond as frames arrive. Uspace thus requires no external geometry module, as the MLLM itself serves as the online 3D reconst",
     "published": 1798052400.0,
     "ai_summary": "- **意义**：将流式空间推理与3D重建统一进单一原生MLLM，消除以往几何重建无推理、MLLM无几何或需外挂3D模块的割裂局面。\n- **做了什么**：提出Uspace，单次因果前向处理视频流：预测头从MLLM隐状态直接解码逐帧稠密深度与相机位姿，同一隐状态支持答题与响应时机判断。\n- **用途**：适用于需实时理解视频几何并回答空间问题的场景；关注流式多模态、3D感知与具身智能的研究者值得留意。"
+  },
+  "97cdf19cc04f7106": {
+    "guid": "97cdf19cc04f7106",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests (↑2)",
+    "link": "https://huggingface.co/papers/2612.40707",
+    "original_text": "arXiv:2612.40707 · upvotes=2\nEvaluating AI agents requires testing how they act in real environments, which are costly to build and verify by hand. Existing automated methods either generate static question--answer sets or rely on agents to design and check tasks from scratch, which often yields unreliable tests. We introduce BenchSage, an autonomous pipeline that turns a plain-language request into a verified agent benchmark. BenchSage distills 1167 existing benchmark papers and repositories across 15 domains into 269 reusable skills. It pairs this library with a four-role pipeline where independent agents review the plan before construction and verify the finished tasks through execution. We evaluate 14 solver models across 30 benchmarks constructed for Coding and Scientific Discovery. Baseline methods produce easy ",
+    "published": 1798052400.0,
+    "ai_summary": "- **意义**：解决智能体评测环境搭建昂贵、人工验证难的问题，自动生成可信的可执行基准。\n- **做了什么**：从1167篇基准论文提炼15领域269项技能，以四角色流程规划并经执行验证任务，输入仅需自然语言需求。\n- **用途**：已构建30个编码与科学发现基准并评估14个模型，适合基准构建与智能体评测研究者关注。"
+  },
+  "7a885d2dc9130d14": {
+    "guid": "7a885d2dc9130d14",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Motion World Models for Robot Control (↑3)",
+    "link": "https://huggingface.co/papers/2612.41448",
+    "original_text": "arXiv:2612.41448 · upvotes=3\nWe introduce Motion World Models (MWMs), a framework for language-conditioned robot control that jointly predicts future RGB frames, dense pixel motion, and relative depth with RGB-only visual conditioning. MWMs adapt a pretrained image-text-to-video diffusion model into a Motion Dreamer. Given the current RGB observation and a language instruction, the Motion Dreamer predicts a video using view tiling to combine camera views and all three modalities in each frame. The predicted motion and geometry make future scene changes explicit, providing richer cues for robot control than RGB alone. Then a transformer Action Expert maps the Motion Dreamer's internal features to robot action chunks in one forward pass. Our joint training design makes effective use of the pretrained diffusion model, en",
+    "published": 1798052400.0,
+    "ai_summary": "- **意义**：让机器人控制显式预测运动与几何，比仅用 RGB 提供更丰富的未来场景变化线索。\n- **做了什么**：将预训练图像-文本到视频扩散模型改造为 Motion Dreamer，联合预测 RGB、像素运动与相对深度；Action Expert 一次前向生成动作块。\n- **用途**：面向语言条件机器人控制任务，适合机器人学习与世界模型方向研究者关注。"
+  },
+  "de7bab9970417808": {
+    "guid": "de7bab9970417808",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "UniLatent: Scalable Latent Alignment Across Heterogeneous Image and Video VAEs (↑2)",
+    "link": "https://huggingface.co/papers/2612.40750",
+    "original_text": "arXiv:2612.40750 · upvotes=2\nVisual generative models rely on incompatible VAEs, trapping decoders, super-resolvers, editors, and diffusion transformers in single-tokenizer silos. We present UniLatent, a canonical-space O(N) latent hub enabling pixel-free interoperability across 13 2D and 3D VAEs without non-anchor pairs. Unseen tokenizers onboard to one canonical space U from anchor tuples via analytic phase cores, symmetric grafting, and offline spectral pullback. Folding per-codec LoRA into one frozen backbone cuts backbone storage 3.14times (and nearly halves small standalone copies at compact rank) at zero merged overhead. Two-hop routing matches full-budget pairwise bridges on unseen video and leads editing by +7.59 dB. It speeds video up to 4.12times on NPU (and across all 3D routes on A800) with native composi",
+    "published": 1798052400.0,
+    "ai_summary": "- **意义**：打破异构VAE孤岛，实现免像素解码的潜空间互通，让模型生态摆脱单一tokenizer绑定。\n- **做了什么**：构建O(N)规范潜空间枢纽，经解析相位核与对称嫁接对齐13个2D/3D VAE，LoRA折叠使骨干存储降3.14倍。\n- **用途**：适合跨VAE复用编辑器、超分器与扩散Transformer的团队；两跳路由编辑提升7.59 dB，NPU视频提速4.12倍。"
   },
   "9a83fbafc3e75b79": {
     "guid": "9a83fbafc3e75b79",
@@ -4310,38 +4398,38 @@
     "published": 1797447600.0,
     "ai_summary": "- **意义**：挑战“utm_source=chatgpt.com 即证明访问来自 ChatGPT”的通行解读，揭示该证据并不可靠。\n- **做了什么**：预注册方案下在自建网站实测：20/20 点击带标签且无 referrer，复制或分享链接仍保留该标签（10/10、3/3）。\n- **用途**：提醒流量分析与媒体核查者——标签内嵌于 URL、随复制传播，不能单独证明来源为 ChatGPT。"
   },
-  "66dc4473881010b4": {
-    "guid": "66dc4473881010b4",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "Supercharging Visual Generation: Observations, Insights, and Recipes for Scaling Diffusion Reinforcement Learning (↑1)",
-    "link": "https://huggingface.co/papers/2612.26994",
-    "original_text": "arXiv:2612.26994 · upvotes=1\nReinforcement learning (RL) is emerging as a powerful way to push visual generation beyond the capabilities acquired through pretraining. Yet scaling diffusion RL remains challenging: training can be prohibitively inefficient, highly sensitive to hyperparameters, or unexpectedly unstable. Despite rapid algorithmic progress, a fundamental understanding of what makes diffusion RL efficient, stable, and scalable remains largely underexplored. In this work, we firstly provide an overview of existing paradigms, and then take a unified view of diffusion RL through the lens of policy optimization in continuous time and space. Starting from a series of counterintuitive experimental observations, we develop a common mental model that reveals the underlying mechanisms, fundamental limitations, and d",
-    "published": 1797423529.0,
-    "ai_summary": "- **意义**：系统回答扩散强化学习为何高效、稳定、可扩展，直击视觉生成 RL 训练低效、超参敏感、不稳定的痛点。\n- **做了什么**：以连续时空策略优化视角统一现有范式，从反直觉实验观察提炼通用心智模型，揭示机制与局限并给出扩展配方。\n- **用途**：适合视觉生成与扩散模型 RL 研究者、工程师，用于理解训练不稳根源、优化超参数与训练流程。"
+  "df216889769a6cc9": {
+    "guid": "df216889769a6cc9",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Compare countries' latitudes, longitudes, and sizes on many projections",
+    "link": "https://sameline.world/v/lat/italy,miami-us/globe.c-17487,38102,1428.a1",
+    "original_text": "Comments",
+    "published": 1798457621.0,
+    "ai_summary": "- **意义**：地图投影常扭曲地点的真实位置与大小，该工具让这种对比变得直观可见。\n- **做了什么**：开发网页工具，可在多种地图投影（含地球仪视图）上比较国家或城市的经纬度与尺寸。\n- **用途**：适合地理学习者、教育演示及对地图投影失真感兴趣的用户快速对比不同地点。"
   },
-  "7393a4b486c4823e": {
-    "guid": "7393a4b486c4823e",
-    "source_id": "anthropic-news",
-    "source_name": "Anthropic News",
-    "channel": "papers-models",
-    "title": "Advancing the Model Hardware Standard with Arm",
-    "link": "https://www.anthropic.com/news/model-hardware-standard-arm",
-    "original_text": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.",
-    "published": 1797379200.0,
-    "ai_summary": "- **意义**：推动AI智能体从数字界面扩展到操控物理世界，与Arm合作为硬件标准化落地提供生态基础。\n- **做了什么**：Anthropic联合Arm与HHMI Janelia，通过Model Hardware Standard扩大智能体可操作的物理设备范围。\n- **用途**：适用于需Agent操控实体硬件的场景；硬件厂商、机器人与Agent开发者最值得关注。"
+  "faa9f827e54ae487": {
+    "guid": "faa9f827e54ae487",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: UPL+ v3.4 – C99/WASM polyglot layer with 51–77 KB zero-SDK GPU demos",
+    "link": "https://github.com/cyberenigma-lgtm/UNIVERSAL-POLYGLOT-LAYER-UPL",
+    "original_text": "Comments",
+    "published": 1798455885.0,
+    "ai_summary": "- **意义**：验证 C99/WASM 双目标同源架构的可行性，超小体积零依赖 GPU 演示值得关注。\n- **做了什么**：发布 UPL+ v3.4，构建 C99/WASM polyglot 层，附 51–77 KB 零 SDK GPU 示例。\n- **用途**：适合需在 WASM 与原生 C99 间共享代码、追求极小依赖的开发者，源码开源于 GitHub。"
   },
-  "928d2628efb9a532": {
-    "guid": "928d2628efb9a532",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "Can Weight-Space Programming Replace GRPO for LLM Post-Training? (↑5)",
-    "link": "https://huggingface.co/papers/2612.25872",
-    "original_text": "arXiv:2612.25872 · upvotes=5\nWeight-space programming (WSP) has recently gained rapid traction for enabling frontier LLM agents to directly edit models' weights without gradients, raising the question of whether it can replace reinforcement learning for post-training. To investigate this, we evaluate WSP against GRPO under a matched protocol across language models and four reasoning benchmarks, introducing the Format-Content Split (FCS) to disentangle recovering unparsed correct answers from genuine content improvements. Experiments show that WSP functions as a format and termination repair rather than a substitute for GRPO. Specifically, WSP gains stem from questions whose base answer is unparsed or truncated; on questions with a parsed base answer, WSP improves only one of 20 settings, whereas GRPO improves 12. Abla",
-    "published": 1797361200.0,
-    "ai_summary": "- **意义**：首次在匹配协议下检验权重空间编程能否替代GRPO做LLM后训练，结论是否定，澄清了WSP的能力边界。\n- **做了什么**：跨多语言模型与四个推理基准对比WSP与GRPO，提出格式-内容拆分（FCS）指标，区分解析修复与真实内容提升。\n- **用途**：供选型后训练方法的团队参考；WSP仅修复未解析/截断答案，解析题上20组设置仅1组提升，GRPO提升12组。"
+  "3b4389d36893c679": {
+    "guid": "3b4389d36893c679",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Poldrix – Self-hosted open-source data platform (AGPL-3.0)",
+    "link": "https://github.com/poldrix-org/poldrix",
+    "original_text": "Comments",
+    "published": 1798454420.0,
+    "ai_summary": "- **意义**：提供可自主托管的开源数据平台，为商业数据方案提供替代选项；AGPL-3.0 协议对商用需留意。\n- **做了什么**：在 GitHub 开源发布自托管数据平台 Poldrix，采用 AGPL-3.0 许可证。\n- **用途**：适合需要私有化部署数据基础设施的团队；关注数据平台选型与开源合规者值得查看源码。"
   },
   "8fa4de0649d8976a": {
     "guid": "8fa4de0649d8976a",
@@ -5200,6 +5288,17 @@
     "original_text": "Comments",
     "published": 1798048010.0,
     "ai_summary": "- **意义**：将 HN 社区对 AI 实验室及模型的评价沉淀为可追踪的情绪指标，提供社区口碑的量化视角。\n- **做了什么**：作者构建并上线了一个追踪 Hacker News 上关于 AI 实验室及其模型评论情绪的工具页面。\n- **用途**：适合关注 AI 行业舆论的研究者、从业者参考社区对各实验室与模型的真实态度变化。"
+  },
+  "c560cce124cce0ef": {
+    "guid": "c560cce124cce0ef",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Bureau – Write your C++ game UI with React",
+    "link": "https://bureau.tubatuba.net/",
+    "original_text": "Comments",
+    "published": 1798040821.0,
+    "ai_summary": "- **意义**：将 React 生态引入 C++ 游戏 UI 开发，用前端方式简化游戏界面构建，值得关注。\n- **做了什么**：发布 Bureau，让开发者可以用 React 编写 C++ 游戏的用户界面。\n- **用途**：适合熟悉 React 但使用 C++ 开发游戏、想提升 UI 开发效率的团队与个人。"
   },
   "12222dea0524c964": {
     "guid": "12222dea0524c964",

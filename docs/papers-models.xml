@@ -5,7 +5,7 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml</link>
     <description>Hugging Face Daily Papers + HF Blog + OpenAI / Anthropic / Qwen / DeepSeek / Google AI / xAI 官方动态</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 28 Dec 2026 09:40:18 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 12:42:25 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>[HF Daily Papers] Organizational AGI: From Autonomous Agents to Self-Evolving Organizations (↑4)</title>
@@ -236,6 +236,36 @@ Forecasting hand-object interaction (HOI) in 4D is challenging because severe oc
 <p style='margin:4px 0'><strong>做了什么</strong>：提出Uspace，单次因果前向处理视频流：预测头从MLLM隐状态直接解码逐帧稠密深度与相机位姿，同一隐状态支持答题与响应时机判断。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适用于需实时理解视频几何并回答空间问题的场景；关注流式多模态、3D感知与具身智能的研究者值得留意。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.41456'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.41456 · upvotes=36
 Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit. Yet 3D reconstruction models only recover geometry without reasoning, whereas multimodal large language models (MLLMs) output no or only partial geometry, or rely on a separate 3D module. We present Uspace, a native MLLM that unifies streaming spatial reasoning and 3D reconstruction. In a single causal pass over the incoming video, prediction heads decode per-frame dense depth and camera pose directly from the MLLM&#x27;s hidden states, while the model draws on the same states to answer questions and decide when to respond as frames arrive. Uspace thus requires no external geometry module, as the MLLM itself serves as the online 3D reconst</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests (↑2)</title>
+      <link>https://huggingface.co/papers/2612.40707</link>
+      <guid isPermaLink="false">97cdf19cc04f7106</guid>
+      <pubDate>Wed, 23 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：解决智能体评测环境搭建昂贵、人工验证难的问题，自动生成可信的可执行基准。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：从1167篇基准论文提炼15领域269项技能，以四角色流程规划并经执行验证任务，输入仅需自然语言需求。</p>
+<p style='margin:4px 0'><strong>用途</strong>：已构建30个编码与科学发现基准并评估14个模型，适合基准构建与智能体评测研究者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.40707'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.40707 · upvotes=2
+Evaluating AI agents requires testing how they act in real environments, which are costly to build and verify by hand. Existing automated methods either generate static question--answer sets or rely on agents to design and check tasks from scratch, which often yields unreliable tests. We introduce BenchSage, an autonomous pipeline that turns a plain-language request into a verified agent benchmark. BenchSage distills 1167 existing benchmark papers and repositories across 15 domains into 269 reusable skills. It pairs this library with a four-role pipeline where independent agents review the plan before construction and verify the finished tasks through execution. We evaluate 14 solver models across 30 benchmarks constructed for Coding and Scientific Discovery. Baseline methods produce easy </p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Motion World Models for Robot Control (↑3)</title>
+      <link>https://huggingface.co/papers/2612.41448</link>
+      <guid isPermaLink="false">7a885d2dc9130d14</guid>
+      <pubDate>Wed, 23 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：让机器人控制显式预测运动与几何，比仅用 RGB 提供更丰富的未来场景变化线索。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：将预训练图像-文本到视频扩散模型改造为 Motion Dreamer，联合预测 RGB、像素运动与相对深度；Action Expert 一次前向生成动作块。</p>
+<p style='margin:4px 0'><strong>用途</strong>：面向语言条件机器人控制任务，适合机器人学习与世界模型方向研究者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.41448'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.41448 · upvotes=3
+We introduce Motion World Models (MWMs), a framework for language-conditioned robot control that jointly predicts future RGB frames, dense pixel motion, and relative depth with RGB-only visual conditioning. MWMs adapt a pretrained image-text-to-video diffusion model into a Motion Dreamer. Given the current RGB observation and a language instruction, the Motion Dreamer predicts a video using view tiling to combine camera views and all three modalities in each frame. The predicted motion and geometry make future scene changes explicit, providing richer cues for robot control than RGB alone. Then a transformer Action Expert maps the Motion Dreamer&#x27;s internal features to robot action chunks in one forward pass. Our joint training design makes effective use of the pretrained diffusion model, en</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] UniLatent: Scalable Latent Alignment Across Heterogeneous Image and Video VAEs (↑2)</title>
+      <link>https://huggingface.co/papers/2612.40750</link>
+      <guid isPermaLink="false">de7bab9970417808</guid>
+      <pubDate>Wed, 23 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：打破异构VAE孤岛，实现免像素解码的潜空间互通，让模型生态摆脱单一tokenizer绑定。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：构建O(N)规范潜空间枢纽，经解析相位核与对称嫁接对齐13个2D/3D VAE，LoRA折叠使骨干存储降3.14倍。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合跨VAE复用编辑器、超分器与扩散Transformer的团队；两跳路由编辑提升7.59 dB，NPU视频提速4.12倍。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.40750'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.40750 · upvotes=2
+Visual generative models rely on incompatible VAEs, trapping decoders, super-resolvers, editors, and diffusion transformers in single-tokenizer silos. We present UniLatent, a canonical-space O(N) latent hub enabling pixel-free interoperability across 13 2D and 3D VAEs without non-anchor pairs. Unseen tokenizers onboard to one canonical space U from anchor tuples via analytic phase cores, symmetric grafting, and offline spectral pullback. Folding per-codec LoRA into one frozen backbone cuts backbone storage 3.14times (and nearly halves small standalone copies at compact rank) at zero merged overhead. Two-hop routing matches full-budget pairwise bridges on unseen video and leads editing by +7.59 dB. It speeds video up to 4.12times on NPU (and across all 3D routes on A800) with native composi</p></div>]]></description>
     </item>
     <item>
       <title>[OpenAI News] Animating worlds</title>
@@ -569,36 +599,6 @@ We focus on whole-body coordination, a central problem in mobile manipulation. B
 <p style='margin:4px 0'><strong>做了什么</strong>：3个前沿模型×20个专家验证场景×3种角色框架×2档情境×3种提示技术全交叉，1080条建议经PrOACT框架盲评，场景差异解释28%方差。</p>
 <p style='margin:4px 0'><strong>用途</strong>：供用LLM辅助运营决策的管理者参考——与其精雕提示词，不如优先补充充分的业务情境信息。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.36623'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.36623 · upvotes=1
 Can better prompts compensate for missing information when managers consult large language models (LLMs) on decisions? Prompting advice has shifted toward context engineering, yet the relative weight of situational information, prompting techniques and model choice remains unclear for decisions without a single objectively correct answer. In a fully crossed experiment, three frontier LLMs (April 2026 versions) answered 20 expert-validated operational decision scenarios under three role framings, two levels of situational context and three prompting techniques. The 1,080 recommendations were coded for decision-process quality (PrOACT, 0-5), blind to model and technique, with 25% independently double-coded. Differences between scenarios accounted for more variance (28%) than all prompt and m</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Close encounters: decentralized multi-agent policy learning for contact-rich embodied interaction (↑2)</title>
-      <link>https://huggingface.co/papers/2612.37736</link>
-      <guid isPermaLink="false">79ed56a23c0fb1a8</guid>
-      <pubDate>Mon, 21 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：让虚拟人无需采集双人交互数据即可学会近距离身体接触协作，破解物理辅助中的多智能体协调难题。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：将问题建模为去中心化双虚拟人控制任务，通过共享潜动作空间与在线MARL训练单一策略供两智能体复用。</p>
-<p style='margin:4px 0'><strong>用途</strong>：面向物理辅助、近距离人机协作等仿真场景，关注多智能体强化学习与具身交互的研究者值得留意。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.37736'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.37736 · upvotes=2
-Contact-rich interaction is central to physical assistance and close cooperation, yet poses a challenging coordination problem: agents must make intentional contact, avoid interpenetration, and continually adapt to one another while using only partial, egocentric observations. We formulate this problem as a decentralized multi-agent control task involving two virtual human agents. Each agent has access to partial egocentric observations and fine-grained contact goals specified by body-surface marker pairs. Collaboration emerges through online multi-agent reinforcement learning (MARL) of a single policy that serves both agents across all tasks. We learn this coordination without captured two-person interaction data by introducing a shared latent action space for planning and control. Both a</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Camsistency: Consistent Multi-Trajectory Video Re-Rendering via Training-Free Attention Routing (↑4)</title>
-      <link>https://huggingface.co/papers/2612.37715</link>
-      <guid isPermaLink="false">cdae56387c88dfe7</guid>
-      <pubDate>Mon, 21 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：免训练解决相机控制视频多轨迹重渲染时未观测区域不一致问题，无需额外几何估计或稀缺多视角数据。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：发现冻结模型注意力已能区分未观测内容并定位已生成视图中的对应区域，据此路由注意力实现多视图一致。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用于单目动态场景沿多条相机轨迹的一致性重渲染，值得视频生成与免训练编辑方向研究者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.37715'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.37715 · upvotes=4
-Camera-controlled video diffusion models re-render a monocular video of a dynamic scene along a novel camera trajectory. Along multiple trajectories, however, they generate each view independently, and the views are inconsistent in the unobserved regions, those not visible in the input video. Existing approaches either train on scarce multi-view video data or warp the views with error-prone depth. We present Camsistency, a training-free framework that adds no geometry estimation to the backbone, and instead uses the geometric correspondences implicit in its attention. Our key insight is that the attention of a frozen camera-controlled model already separates unobserved from observed content, and locates the corresponding content in a previously generated view. Building on this, a grounding</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] VoxWM: A Self-Evolving Voxel World Model (↑3)</title>
-      <link>https://huggingface.co/papers/2612.37697</link>
-      <guid isPermaLink="false">0330757207465d44</guid>
-      <pubDate>Mon, 21 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：解耦记忆、物理与外观，突破现有世界模型有界滚动导致的空间持久性差、观测漂移等瓶颈。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出VoxWM，以无界显式全局体素图为唯一跨模块状态接口，确定性存储精确寻址，独立神经算子（VoxGen空间扩展、VoxEvolve离屏演化、无状态单帧渲染）经离散体素读写通信。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用于交互式世界模拟、可编辑虚拟场景生成；关注世界模型与具身智能的研究者值得留意。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.37697'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.37697 · upvotes=3
-Interactive world models struggle to combine unbounded spatial persistence, faithful editing, autonomous dynamics, and drift-free observation because existing video and coupled 3D-state pipelines entangle memory, physics, and appearance inside bounded rollouts. We introduce VoxWM (Self-Evolving Voxel World Model), a decoupled paradigm centered on an unbounded, explicit Global Voxel Map as the sole cross-module and cross-frame state interface. Deterministic external storage handles spatial addressing and user interaction exactly, while independent neural operators--communicating strictly via discrete voxel reads and writes--perform neighbor-conditioned spatial expansion (VoxGen), autonomous off-screen physical evolution with static-preservation gating (VoxEvolve), and stateless single-frame</p></div>]]></description>
     </item>
   </channel>
 </rss>

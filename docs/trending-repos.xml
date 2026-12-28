@@ -5,8 +5,44 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml</link>
     <description>Trendshift 实时趋势/Signal + GitHub Trending + 近 30 天新热 AI 仓库 + HelloGitHub</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 28 Dec 2026 09:40:18 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 12:42:25 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[GH Trending Daily] lusor-ai/lusor (TypeScript · 922 stars today)</title>
+      <link>https://github.com/lusor-ai/lusor</link>
+      <guid isPermaLink="false">99da4deda69ff97a</guid>
+      <pubDate>Mon, 28 Dec 2026 12:38:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将 AI 代理从桌面/服务器延伸至移动端，补齐真机运行环境这一稀缺基础设施。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提供在云端大规模部署真实 iPhone 和 Android 设备的能力。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合需要在真机上运行、测试移动代理或自动化任务的 AI 开发团队。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/lusor-ai/lusor'>查看原文 ↗</a></p><p style='margin:0'>TypeScript · 922 stars today — Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] NVIDIA/warp (Python · 680 stars today)</title>
+      <link>https://github.com/NVIDIA/warp</link>
+      <guid isPermaLink="false">8afe02f47ad3b7b0</guid>
+      <pubDate>Mon, 28 Dec 2026 12:38:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：NVIDIA 官方推出的开源框架，单日获 680 星登趋势榜，显示 GPU 加速仿真是 Python 生态热点。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：以 Python 框架形式提供 GPU 加速能力，统一覆盖仿真、机器人与机器学习三类计算场景。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合需在 Python 中做仿真、机器人研发或 ML 加速的工程师，直接调用其 GPU 计算能力。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/NVIDIA/warp'>查看原文 ↗</a></p><p style='margin:0'>Python · 680 stars today — A Python framework for GPU-accelerated simulation, robotics, and machine learning.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] BitterSecurity/Decepticon (Python · 1,547 stars today)</title>
+      <link>https://github.com/BitterSecurity/Decepticon</link>
+      <guid isPermaLink="false">e87b42ce91373dab</guid>
+      <pubDate>Mon, 28 Dec 2026 12:38:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：面向红队的自主渗透代理登上热榜并单日获 1,547 星，反映攻击侧安全自动化正成为开源热点。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：Decepticon 是一个用 Python 编写的自主黑客代理，旨在为红队自动化执行攻击任务。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合授权红队演练与渗透测试场景，红队工程师及企业安全团队值得评估。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/BitterSecurity/Decepticon'>查看原文 ↗</a></p><p style='margin:0'>Python · 1,547 stars today — Autonomous Hacking Agent for Red Team</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] thisnick/agent-wechat (Rust · 1,183 stars today)</title>
+      <link>https://github.com/thisnick/agent-wechat</link>
+      <guid isPermaLink="false">345c587fd639faea</guid>
+      <pubDate>Mon, 28 Dec 2026 12:38:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：以 Rust 实现的开源微信客户端替代品，单日获 1,183 stars，反映社区对微信开放接入的强烈需求。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：构建支持桌面、CLI、API 及 AI Agent（OpenClaw）多种形态的微信客户端替代方案。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合想让 AI Agent 或自动化流程接入微信的开发者，可经 CLI、API 或桌面端使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/thisnick/agent-wechat'>查看原文 ↗</a></p><p style='margin:0'>Rust · 1,183 stars today — Open source WeChat client alternative for desktop, CLI, API &amp; AI agents (OpenClaw) · 开源微信客户端</p></div>]]></description>
+    </item>
     <item>
       <title>[Trendshift Daily] canaone-ca/canada-one</title>
       <link>https://github.com/canaone-ca/canada-one</link>
@@ -85,6 +121,16 @@
 <p style='margin:4px 0'><strong>做了什么</strong>：被控端仅安装约 0.5MB 程序，经 Tailscale 或局域网点对点连接，浏览器即可远程操作。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合用手机、平板或电脑浏览器快速远程控制设备的场景，C 语言项目值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HelloGitHub）· <a href='https://github.com/LewisOrton/tailremote'>查看原文 ↗</a></p><p style='margin:0'>无需客户端的跨平台远程桌面工具
 这是一款轻量的远程桌面工具，在被控电脑装上约 0.5MB 的程序后，用手机、平板或电脑的浏览器打开链接，即可远程操作。它通过 Tailscale 或局域网点对点</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HelloGitHub] Koimsurai/Arke (Rust)</title>
+      <link>https://github.com/Koimsurai/Arke</link>
+      <guid isPermaLink="false">dbfca5c789002c6b</guid>
+      <pubDate>Mon, 28 Dec 2026 08:10:42 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：用 Rust+GPUI 打造流畅不卡的 Windows 文件管理器，为原生文件管理提供高性能新选择。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：基于 Rust 和 GPUI 开发，支持标签页、双窗格、全盘搜索、空格键快速预览及批量重命名。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合追求流畅体验的 Windows 用户进行文件浏览、全盘检索与批量整理，可作为日常文件管理工具。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HelloGitHub）· <a href='https://github.com/Koimsurai/Arke'>查看原文 ↗</a></p><p style='margin:0'>流畅不卡的 Windows 文件管理器
+这是一款基于 Rust 和 GPUI 开发的 Windows 文件管理器，支持标签页、双窗格、全盘搜索、空格键快速预览和批量重命名等功能。它是将目录读取、搜索和</p></div>]]></description>
     </item>
     <item>
       <title>[Trendshift Daily] gary23w/f-ck_data_brokers</title>
@@ -509,51 +555,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：NVIDIA 出品的 LLM 漏洞扫描工具，本周获 2,487 星，显示大模型安全审计需求升温。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：以 Python 构建面向大模型的漏洞扫描器，用于检测 LLM 潜在安全漏洞。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合 AI 安全团队在模型上线前排查风险；安全研究者与 LLM 开发者值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Weekly）· <a href='https://github.com/NVIDIA/garak'>查看原文 ↗</a></p><p style='margin:0'>Python · 2,487 stars this week — the LLM vulnerability scanner</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Daily] ccch1mneyyy/dsh-TUI (TypeScript · 55 stars today)</title>
-      <link>https://github.com/ccch1mneyyy/dsh-TUI</link>
-      <guid isPermaLink="false">a5fe583be69539ce</guid>
-      <pubDate>Fri, 25 Dec 2026 12:30:23 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：DSH 官方首推的 TUI 插件，今日斩获 55 星，成为终端界面工具中的热门新选择。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：基于 TypeScript 开发，主打高性能低占用，配像素鲸鱼形象，支持流畅鼠标交互。</p>
-<p style='margin:4px 0'><strong>用途</strong>：npm 一键安装即可使用，适合追求美观高效终端体验的开发者关注与尝试。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/ccch1mneyyy/dsh-TUI'>查看原文 ↗</a></p><p style='margin:0'>TypeScript · 55 stars today — DSH&#x27;s officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Daily] Gamer92000/echo-dot-assist (C · 308 stars today)</title>
-      <link>https://github.com/Gamer92000/echo-dot-assist</link>
-      <guid isPermaLink="false">3c5aea3da94e35d5</guid>
-      <pubDate>Fri, 25 Dec 2026 12:30:23 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：让闲置旧款 Echo 脱离亚马逊云，变身本地私有语音卫星，无需购新硬件即得离线语音助手。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：保留亚马逊麦克风处理与唤醒词引擎，以小型 C 守护进程替换 Alexa，经 ESPHome/Wyoming 接入 Home Assistant。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合 HA 用户改造 Echo Dot 2/3、Echo 2；支持 Music Assistant 多房间音乐与蓝牙音箱/代理，全程无云。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/Gamer92000/echo-dot-assist'>查看原文 ↗</a></p><p style='margin:0'>C · 308 stars today — Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon&#x27;s mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Daily] ccch1mneyyy/dsh-Go (Dart · 2,386 stars today)</title>
-      <link>https://github.com/ccch1mneyyy/dsh-Go</link>
-      <guid isPermaLink="false">c53823a6f269eb31</guid>
-      <pubDate>Fri, 25 Dec 2026 12:30:23 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将 DeepSeek、Claude Code、Codex、Antigravity 等主流 Agent 装进手机，让 AI 编程助手可随身携带，今日 2,386 stars 显示需求热度高。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：基于 Dart 开发的移动端 Agent 工具，支持手机本机运行这些 Agent，并可远程遥控电脑执行任务。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合想随时随地使用或管理 AI Agent 的开发者，手机本地运行或遥控 PC，覆盖移动办公场景。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/ccch1mneyyy/dsh-Go'>查看原文 ↗</a></p><p style='margin:0'>Dart · 2,386 stars today — dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] cheng8214/LenoMusic</title>
-      <link>https://github.com/cheng8214/LenoMusic</link>
-      <guid isPermaLink="false">fdc1441cf5c82a0a</guid>
-      <pubDate>Fri, 25 Dec 2026 06:29:18 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：页面正文抓取失败，仅能确认这是 GitHub 用户 cheng8214 旗下名为 LenoMusic 的音乐相关开源项目。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：原文仅含网页样式代码片段，无任何功能或技术方案描述，具体实现内容未知。</p>
-<p style='margin:4px 0'><strong>用途</strong>：详情需直接访问仓库链接查看；对音乐类开源项目感兴趣者可自行关注核实。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/cheng8214/LenoMusic'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] Thysrael/Horizon</title>
-      <link>https://github.com/Thysrael/Horizon</link>
-      <guid isPermaLink="false">c82cc9c0c140aa56</guid>
-      <pubDate>Fri, 25 Dec 2026 03:28:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该项目登上 Trendshift Daily 趋势榜，近期关注度上升；但原文正文加载失败，内容无法确认。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：原文仅残留页面样式代码片段，未含项目描述；可确认的只有 GitHub 仓库 Thysrael/Horizon。</p>
-<p style='margin:4px 0'><strong>用途</strong>：建议直接访问仓库链接查看 README 了解详情；适合追踪 GitHub 趋势项目的开发者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/Thysrael/Horizon'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
     </item>
   </channel>
 </rss>

@@ -5,8 +5,71 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml</link>
     <description>精选 AI 一手信源与趋势仓库订阅源（Trendshift / GitHub Trending / HF Daily Papers / 模型与工程博客），每条保留原文并附 GLM-5.3-Flash 结构化中文导读。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 28 Dec 2026 09:40:18 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 12:42:25 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[GH Trending Daily] lusor-ai/lusor (TypeScript · 922 stars today)</title>
+      <link>https://github.com/lusor-ai/lusor</link>
+      <guid isPermaLink="false">99da4deda69ff97a</guid>
+      <pubDate>Mon, 28 Dec 2026 12:38:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将 AI 代理从桌面/服务器延伸至移动端，补齐真机运行环境这一稀缺基础设施。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提供在云端大规模部署真实 iPhone 和 Android 设备的能力。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合需要在真机上运行、测试移动代理或自动化任务的 AI 开发团队。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/lusor-ai/lusor'>查看原文 ↗</a></p><p style='margin:0'>TypeScript · 922 stars today — Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] NVIDIA/warp (Python · 680 stars today)</title>
+      <link>https://github.com/NVIDIA/warp</link>
+      <guid isPermaLink="false">8afe02f47ad3b7b0</guid>
+      <pubDate>Mon, 28 Dec 2026 12:38:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：NVIDIA 官方推出的开源框架，单日获 680 星登趋势榜，显示 GPU 加速仿真是 Python 生态热点。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：以 Python 框架形式提供 GPU 加速能力，统一覆盖仿真、机器人与机器学习三类计算场景。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合需在 Python 中做仿真、机器人研发或 ML 加速的工程师，直接调用其 GPU 计算能力。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/NVIDIA/warp'>查看原文 ↗</a></p><p style='margin:0'>Python · 680 stars today — A Python framework for GPU-accelerated simulation, robotics, and machine learning.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] BitterSecurity/Decepticon (Python · 1,547 stars today)</title>
+      <link>https://github.com/BitterSecurity/Decepticon</link>
+      <guid isPermaLink="false">e87b42ce91373dab</guid>
+      <pubDate>Mon, 28 Dec 2026 12:38:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：面向红队的自主渗透代理登上热榜并单日获 1,547 星，反映攻击侧安全自动化正成为开源热点。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：Decepticon 是一个用 Python 编写的自主黑客代理，旨在为红队自动化执行攻击任务。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合授权红队演练与渗透测试场景，红队工程师及企业安全团队值得评估。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/BitterSecurity/Decepticon'>查看原文 ↗</a></p><p style='margin:0'>Python · 1,547 stars today — Autonomous Hacking Agent for Red Team</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] thisnick/agent-wechat (Rust · 1,183 stars today)</title>
+      <link>https://github.com/thisnick/agent-wechat</link>
+      <guid isPermaLink="false">345c587fd639faea</guid>
+      <pubDate>Mon, 28 Dec 2026 12:38:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：以 Rust 实现的开源微信客户端替代品，单日获 1,183 stars，反映社区对微信开放接入的强烈需求。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：构建支持桌面、CLI、API 及 AI Agent（OpenClaw）多种形态的微信客户端替代方案。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合想让 AI Agent 或自动化流程接入微信的开发者，可经 CLI、API 或桌面端使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/thisnick/agent-wechat'>查看原文 ↗</a></p><p style='margin:0'>Rust · 1,183 stars today — Open source WeChat client alternative for desktop, CLI, API &amp; AI agents (OpenClaw) · 开源微信客户端</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Compare countries' latitudes, longitudes, and sizes on many projections</title>
+      <link>https://sameline.world/v/lat/italy,miami-us/globe.c-17487,38102,1428.a1</link>
+      <guid isPermaLink="false">df216889769a6cc9</guid>
+      <pubDate>Mon, 28 Dec 2026 11:33:41 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：地图投影常扭曲地点的真实位置与大小，该工具让这种对比变得直观可见。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：开发网页工具，可在多种地图投影（含地球仪视图）上比较国家或城市的经纬度与尺寸。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合地理学习者、教育演示及对地图投影失真感兴趣的用户快速对比不同地点。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://sameline.world/v/lat/italy,miami-us/globe.c-17487,38102,1428.a1'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: UPL+ v3.4 – C99/WASM polyglot layer with 51–77 KB zero-SDK GPU demos</title>
+      <link>https://github.com/cyberenigma-lgtm/UNIVERSAL-POLYGLOT-LAYER-UPL</link>
+      <guid isPermaLink="false">faa9f827e54ae487</guid>
+      <pubDate>Mon, 28 Dec 2026 11:04:45 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：验证 C99/WASM 双目标同源架构的可行性，超小体积零依赖 GPU 演示值得关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：发布 UPL+ v3.4，构建 C99/WASM polyglot 层，附 51–77 KB 零 SDK GPU 示例。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合需在 WASM 与原生 C99 间共享代码、追求极小依赖的开发者，源码开源于 GitHub。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/cyberenigma-lgtm/UNIVERSAL-POLYGLOT-LAYER-UPL'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Poldrix – Self-hosted open-source data platform (AGPL-3.0)</title>
+      <link>https://github.com/poldrix-org/poldrix</link>
+      <guid isPermaLink="false">3b4389d36893c679</guid>
+      <pubDate>Mon, 28 Dec 2026 10:40:20 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：提供可自主托管的开源数据平台，为商业数据方案提供替代选项；AGPL-3.0 协议对商用需留意。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：在 GitHub 开源发布自托管数据平台 Poldrix，采用 AGPL-3.0 许可证。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合需要私有化部署数据基础设施的团队；关注数据平台选型与开源合规者值得查看源码。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/poldrix-org/poldrix'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[Trendshift Daily] canaone-ca/canada-one</title>
       <link>https://github.com/canaone-ca/canada-one</link>
@@ -94,6 +157,16 @@
 <p style='margin:4px 0'><strong>做了什么</strong>：被控端仅安装约 0.5MB 程序，经 Tailscale 或局域网点对点连接，浏览器即可远程操作。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合用手机、平板或电脑浏览器快速远程控制设备的场景，C 语言项目值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HelloGitHub）· <a href='https://github.com/LewisOrton/tailremote'>查看原文 ↗</a></p><p style='margin:0'>无需客户端的跨平台远程桌面工具
 这是一款轻量的远程桌面工具，在被控电脑装上约 0.5MB 的程序后，用手机、平板或电脑的浏览器打开链接，即可远程操作。它通过 Tailscale 或局域网点对点</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HelloGitHub] Koimsurai/Arke (Rust)</title>
+      <link>https://github.com/Koimsurai/Arke</link>
+      <guid isPermaLink="false">dbfca5c789002c6b</guid>
+      <pubDate>Mon, 28 Dec 2026 08:10:42 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：用 Rust+GPUI 打造流畅不卡的 Windows 文件管理器，为原生文件管理提供高性能新选择。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：基于 Rust 和 GPUI 开发，支持标签页、双窗格、全盘搜索、空格键快速预览及批量重命名。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合追求流畅体验的 Windows 用户进行文件浏览、全盘检索与批量整理，可作为日常文件管理工具。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HelloGitHub）· <a href='https://github.com/Koimsurai/Arke'>查看原文 ↗</a></p><p style='margin:0'>流畅不卡的 Windows 文件管理器
+这是一款基于 Rust 和 GPUI 开发的 Windows 文件管理器，支持标签页、双窗格、全盘搜索、空格键快速预览和批量重命名等功能。它是将目录读取、搜索和</p></div>]]></description>
     </item>
     <item>
       <title>[HN Show] Show HN: Apricus – A new open-source browser engine</title>
@@ -842,78 +915,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：DGX Spark 缺乏原生管理工具，该项目为 Mac 用户提供集中管控方案，填补生态空白。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：开发了 Mac 原生应用 Sparkish，作为 NVIDIA DGX Spark 设备的控制平面，代码开源于 GitHub。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合同时使用 Mac 与 DGX Spark 的开发者/团队，通过 GUI 集中管理多台设备。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/ajensenwaud/sparkish'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] pingdotgg/t3os</title>
-      <link>https://github.com/pingdotgg/t3os</link>
-      <guid isPermaLink="false">a1fac3d1be32723a</guid>
-      <pubDate>Sat, 26 Dec 2026 03:31:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：pingdotgg（T3 生态团队 Theo 旗下）新开源项目登上 Trendshift 趋势榜，值得跟进。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：发布开源仓库 t3os；原文仅含标题，技术细节未提供，以仓库 README 为准。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合关注 T3/前端开源动态的开发者点击链接查看代码与项目定位。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/pingdotgg/t3os'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] realMatthewhsu/folkbench-mcp</title>
-      <link>https://github.com/realMatthewhsu/folkbench-mcp</link>
-      <guid isPermaLink="false">74cec8cade274e4b</guid>
-      <pubDate>Sat, 26 Dec 2026 03:31:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：原文仅含仓库名 folkbench-mcp，正文为空，实际价值需进一步核实。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：从命名推测为 MCP（Model Context Protocol）相关评测工具，但原文未提供任何功能描述。</p>
-<p style='margin:4px 0'><strong>用途</strong>：建议直接访问 GitHub 链接查看 README；对关注 MCP 生态的开发者或可参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/realMatthewhsu/folkbench-mcp'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] openai/openai-live-esp32</title>
-      <link>https://github.com/openai/openai-live-esp32</link>
-      <guid isPermaLink="false">92985214f6bef030</guid>
-      <pubDate>Sat, 26 Dec 2026 03:31:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：OpenAI 官方开源仓库，将实时语音能力延伸至 ESP32 硬件端。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：发布 openai-live-esp32 项目，提供在 ESP32 设备上接入 OpenAI 实时服务的代码。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合嵌入式与物联网开发者参考，用于构建硬件端语音交互应用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/openai/openai-live-esp32'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] context-dot-dev/blood-browser</title>
-      <link>https://github.com/context-dot-dev/blood-browser</link>
-      <guid isPermaLink="false">f33defc65e0a11c3</guid>
-      <pubDate>Sat, 26 Dec 2026 03:31:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：原文仅含页面 HTML 片段，无实质信息，暂无法判断该项目意义。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：可确认的仅有仓库名 context-dot-dev/blood-browser，具体内容待查。</p>
-<p style='margin:4px 0'><strong>用途</strong>：信息不足，无法可靠说明；建议直接访问链接核实后评估。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/context-dot-dev/blood-browser'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] anomalyco/bloodshot</title>
-      <link>https://github.com/anomalyco/bloodshot</link>
-      <guid isPermaLink="false">4da2ee36d803d305</guid>
-      <pubDate>Sat, 26 Dec 2026 03:31:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：anomalyco/bloodshot 登上 Trendshift 每日趋势榜，表明该开源项目近期获得社区较高关注。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：原文仅提供仓库名与链接，无有效描述内容，项目具体功能与方案暂不可知。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合作为追踪热门开源项目的线索，详情需自行查看 GitHub 仓库页面。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/anomalyco/bloodshot'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] VUILabsAI/Luna-Translator</title>
-      <link>https://github.com/VUILabsAI/Luna-Translator</link>
-      <guid isPermaLink="false">e1f9cd29571cf794</guid>
-      <pubDate>Sat, 26 Dec 2026 03:31:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：VUILabsAI 开源的翻译工具 Luna-Translator 登上 Trendshift 热榜，近期社区关注度较高，值得关注。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：该项目是一个名为 Luna-Translator 的开源翻译器；原文未提供具体技术细节，需查阅仓库确认。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合有翻译需求、关注开源翻译方案的开发者与用户，可前往 GitHub 仓库了解详情后使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/VUILabsAI/Luna-Translator'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] thesysdev/openui</title>
-      <link>https://github.com/thesysdev/openui</link>
-      <guid isPermaLink="false">06ef56f73a577cab</guid>
-      <pubDate>Sat, 26 Dec 2026 00:31:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：开源 UI 相关项目登上 Trendshift 每日趋势榜，热度信号值得关注。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：原文正文仅为残缺 HTML 片段，未提取到功能或技术细节。</p>
-<p style='margin:4px 0'><strong>用途</strong>：详情需直接访问 GitHub 仓库链接核实，适合关注 UI 开源项目的开发者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/thesysdev/openui'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: I built a browser from scratch in blood</title>
-      <link>https://github.com/context-dot-dev/blood-browser</link>
-      <guid isPermaLink="false">f41e731dc94f584a</guid>
-      <pubDate>Fri, 25 Dec 2026 23:41:33 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：从零实现浏览器是少见的硬核工程实践，为理解浏览器底层工作原理提供开源参考。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：作者独立从零构建了一个名为 blood-browser 的浏览器，源码已开源在 GitHub。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合想研究浏览器实现或自研内核的开发者，可查阅仓库源码及 HN 评论区获取细节。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/context-dot-dev/blood-browser'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
   </channel>
 </rss>
