@@ -5,8 +5,26 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml</link>
     <description>精选 AI 一手信源与趋势仓库订阅源（Trendshift / GitHub Trending / HF Daily Papers / 模型与工程博客），每条保留原文并附 GLM-5.3-Flash 结构化中文导读。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 28 Dec 2026 06:40:20 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 09:40:18 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Trendshift Daily] canaone-ca/canada-one</title>
+      <link>https://github.com/canaone-ca/canada-one</link>
+      <guid isPermaLink="false">9ce34f14f14cbd10</guid>
+      <pubDate>Mon, 28 Dec 2026 09:37:59 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：登上 Trendshift 每日趋势榜的 GitHub 开源项目 canaone-ca/canada-one，热度上升值得关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文仅含仓库名称与链接，未给出功能或技术细节，具体内容需查阅仓库页面。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合跟进新兴开源项目的开发者，可直接访问 GitHub 仓库查看代码与文档。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/canaone-ca/canada-one'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Clangwerk – Ultrafast compiling patch for Clang</title>
+      <link>https://github.com/bonninr/clangwerk</link>
+      <guid isPermaLink="false">8fa4de0649d8976a</guid>
+      <pubDate>Mon, 28 Dec 2026 08:18:52 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：一个面向 Clang 的编译提速补丁，若效果属实可显著缓解 C/C++ 编译耗时痛点。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：以补丁形式修改 Clang 编译器，主打“超快编译”（具体实现细节待查证）。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合受构建速度困扰的 C/C++ 开发者，可访问 GitHub 仓库试用评估。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/bonninr/clangwerk'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[HelloGitHub] babybuddy/babybuddy (Python)</title>
       <link>https://github.com/babybuddy/babybuddy</link>
@@ -76,6 +94,15 @@
 <p style='margin:4px 0'><strong>做了什么</strong>：被控端仅安装约 0.5MB 程序，经 Tailscale 或局域网点对点连接，浏览器即可远程操作。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合用手机、平板或电脑浏览器快速远程控制设备的场景，C 语言项目值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HelloGitHub）· <a href='https://github.com/LewisOrton/tailremote'>查看原文 ↗</a></p><p style='margin:0'>无需客户端的跨平台远程桌面工具
 这是一款轻量的远程桌面工具，在被控电脑装上约 0.5MB 的程序后，用手机、平板或电脑的浏览器打开链接，即可远程操作。它通过 Tailscale 或局域网点对点</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Apricus – A new open-source browser engine</title>
+      <link>https://github.com/hey-arofia/apricus-engine</link>
+      <guid isPermaLink="false">79a88f8e0ccc358b</guid>
+      <pubDate>Mon, 28 Dec 2026 08:06:19 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：浏览器引擎长期由少数大厂主导，新开源引擎为技术生态多样性提供新尝试。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：开发者发布全新开源浏览器引擎 Apricus，代码托管于 GitHub 开放共建。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合关注浏览器内核、Web 渲染技术的开发者试用、研究与参与贡献。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/hey-arofia/apricus-engine'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
     <item>
       <title>[Trendshift Daily] gary23w/f-ck_data_brokers</title>
@@ -887,33 +914,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：从零实现浏览器是少见的硬核工程实践，为理解浏览器底层工作原理提供开源参考。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：作者独立从零构建了一个名为 blood-browser 的浏览器，源码已开源在 GitHub。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合想研究浏览器实现或自研内核的开发者，可查阅仓库源码及 HN 评论区获取细节。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/context-dot-dev/blood-browser'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Daily] Thysrael/Horizon (Python · 1,026 stars today)</title>
-      <link>https://github.com/Thysrael/Horizon</link>
-      <guid isPermaLink="false">e7867b46e219c7bc</guid>
-      <pubDate>Fri, 25 Dec 2026 21:31:08 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：当日斩获 1,026 星的热门开源项目，反映个人化 AI 信息聚合工具的强需求。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：基于 Python 构建 AI 驱动的专属新闻雷达，自动生成中英双语每日简报。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合想高效追踪资讯的个人，部署后每日获取专属的中英文新闻简报。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/Thysrael/Horizon'>查看原文 ↗</a></p><p style='margin:0'>Python · 1,026 stars today — 📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. | 用 AI 构建你专属的新闻雷达</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Zr – Ruby compiler written in Ruby</title>
-      <link>https://github.com/ryanseys/zr</link>
-      <guid isPermaLink="false">0e0b63f14c4f8667</guid>
-      <pubDate>Fri, 25 Dec 2026 21:17:37 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：用 Ruby 编写 Ruby 编译器，实现自举，对研究语言实现与编译原理有参考价值。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：开源了 Zr——一个以 Ruby 自身实现的 Ruby 编译器，代码托管在 GitHub。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合想了解编译器设计、Ruby 底层机制或自举项目的开发者阅读与实验。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/ryanseys/zr'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] fursonek/smooth</title>
-      <link>https://github.com/fursonek/smooth</link>
-      <guid isPermaLink="false">b6631bb066b1af2f</guid>
-      <pubDate>Fri, 25 Dec 2026 18:30:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该项目登上 Trendshift Daily 趋势榜，说明近期在 GitHub 获得关注度，但原文信息有限。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：原文仅提供仓库名 fursonek/smooth 与链接，正文为页面样式代码，无功能描述。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合追踪 GitHub 热门仓库的用户；具体功能需访问仓库链接核实，不宜凭榜单推断。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/fursonek/smooth'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
     </item>
   </channel>
 </rss>

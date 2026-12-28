@@ -5,8 +5,17 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml</link>
     <description>Trendshift 实时趋势/Signal + GitHub Trending + 近 30 天新热 AI 仓库 + HelloGitHub</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 28 Dec 2026 06:40:20 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 09:40:18 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Trendshift Daily] canaone-ca/canada-one</title>
+      <link>https://github.com/canaone-ca/canada-one</link>
+      <guid isPermaLink="false">9ce34f14f14cbd10</guid>
+      <pubDate>Mon, 28 Dec 2026 09:37:59 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：登上 Trendshift 每日趋势榜的 GitHub 开源项目 canaone-ca/canada-one，热度上升值得关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文仅含仓库名称与链接，未给出功能或技术细节，具体内容需查阅仓库页面。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合跟进新兴开源项目的开发者，可直接访问 GitHub 仓库查看代码与文档。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/canaone-ca/canada-one'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
     <item>
       <title>[HelloGitHub] babybuddy/babybuddy (Python)</title>
       <link>https://github.com/babybuddy/babybuddy</link>
@@ -545,15 +554,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该项目登上 Trendshift Daily 趋势榜，近期关注度上升；但原文正文加载失败，内容无法确认。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：原文仅残留页面样式代码片段，未含项目描述；可确认的只有 GitHub 仓库 Thysrael/Horizon。</p>
 <p style='margin:4px 0'><strong>用途</strong>：建议直接访问仓库链接查看 README 了解详情；适合追踪 GitHub 趋势项目的开发者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/Thysrael/Horizon'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] cscsearching/ai-api-price-calculator</title>
-      <link>https://github.com/cscsearching/ai-api-price-calculator</link>
-      <guid isPermaLink="false">ab1fff0838ccc27e</guid>
-      <pubDate>Fri, 25 Dec 2026 03:28:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：一款聚焦 AI API 成本估算的开源工具登上 Trendshift 热榜，切中开发者控制模型调用费用的刚需。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：原文仅有标题与链接，内容缺失；据仓库名可推知其为 AI API 价格计算器，具体实现未提及。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合需要在选用或调用 AI API 前估算成本、对比定价的开发者与团队关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/cscsearching/ai-api-price-calculator'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
     </item>
   </channel>
 </rss>

@@ -1,4 +1,15 @@
 {
+  "9ce34f14f14cbd10": {
+    "guid": "9ce34f14f14cbd10",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "canaone-ca/canada-one",
+    "link": "https://github.com/canaone-ca/canada-one",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798450679.070473,
+    "ai_summary": "- **意义**：登上 Trendshift 每日趋势榜的 GitHub 开源项目 canaone-ca/canada-one，热度上升值得关注。\n- **做了什么**：原文仅含仓库名称与链接，未给出功能或技术细节，具体内容需查阅仓库页面。\n- **用途**：适合跟进新兴开源项目的开发者，可直接访问 GitHub 仓库查看代码与文档。"
+  },
   "f438e05f966315ad": {
     "guid": "f438e05f966315ad",
     "source_id": "hellogithub",
@@ -2914,6 +2925,16 @@
     "published": 1797879600.0,
     "ai_summary": "- **意义**：让单提示视频生成升级为可交付、可审查、可编辑的商业级制作流程。\n- **做了什么**：开源全栈harness，以99 Skills与7 Pipelines调度33个媒体工具，统一协议支持编码agent、可恢复服务及Web时间线编辑器。\n- **用途**：适合需按brief成片、跨镜头风格一致且交付后可修改的广告/短片制作团队及agent开发者。"
   },
+  "0409e0a991e0ec0c": {
+    "guid": "0409e0a991e0ec0c",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training (↑1)",
+    "link": "https://huggingface.co/papers/2612.37545",
+    "original_text": "arXiv:2612.37545 · upvotes=1\nWe present Basil 1B, a one-billion-parameter block diffusion language model trained from scratch to reason about mathematics, code and science. Pretraining and fine-tuning used about 89B tokens and 1,500 H200 GPU-hours on a single node, and the whole pipeline, reinforcement learning included, about 2times10^{21} FLOPs, far less than we estimate for the models we compare with. Basil uses uniform-state diffusion inside blocks of 32 tokens, a diffusion transformer whose middle layers are looped, and self-conditioning between denoising passes. After supervised fine-tuning, we post-train it with reinforcement learning, train three domain experts and merge them, rescaling each merged update so that the sum does not break the model. On four reasoning benchmarks, Basil matches diffusion models of ",
+    "published": 1797879600.0
+  },
   "998b7d74e04c2835": {
     "guid": "998b7d74e04c2835",
     "source_id": "hf-blog",
@@ -3452,6 +3473,17 @@
     "original_text": "arXiv:2612.35525 · upvotes=1\nCausal world models enable interactive video generation under camera and action control, yet their Diffusion Transformer (DiT) backbones incur prohibitive memory footprints and strict latency bottlenecks. While weight-activation quantization effectively alleviates both costs in bi-directional video diffusion models, directly applying it to causal world models causes severe visual degradation over long-horizon rollouts. We trace this temporal drift to causal context propagation: key/value (K/V) projections commit each video chunk into the KV cache once, which is then repeatedly queried by subsequent chunks across multiple denoising steps while continuous latent rollouts progressively compound errors forward. Relying on local, chunk-independent reconstruction objectives, standard quantizers ",
     "published": 1797793200.0,
     "ai_summary": "- **意义**：揭示量化在因果世界模型长时序 rollout 中严重视觉退化的根因——KV 缓存跨块传播使误差逐步累积，为交互式视频生成降本铺路。\n- **做了什么**：提出 TRACER，一种时序响应感知的量化校准方法，针对 KV 缓存跨视频块、跨去噪步的误差传播进行校准以降低误差。\n- **用途**：面向相机/动作可控的交互式视频生成模型的高效部署；关注视频扩散量化、世界模型推理优化的研究者值得一读。"
+  },
+  "14ba53ffa482c5b1": {
+    "guid": "14ba53ffa482c5b1",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Skydive Duo: Bridge, Don't Swallow -- Differentiable Latent Bridging for Drift-Free Multimodality and Full-Duplex Speech (↑8)",
+    "link": "https://huggingface.co/papers/2612.27098",
+    "original_text": "arXiv:2612.27098 · upvotes=8\nBridging modalities matters. It determines how a large language model (LLM) perceives, reasons over, and acts upon continuous sensory streams without sacrificing post-trained intelligence. Yet prevailing designs either force the LLM to swallow raw tokens via brute-force alignment that degrades reasoning, or chain frozen models through discrete text harnesses that strip paralinguistic cues, sever gradients, and enforce turn-by-turn waiting. Observing that frozen linear layers backpropagate exact input-activation gradients while concurrent listening and speaking share one linguistic-acoustic prior across separate causal histories, we introduce Skydive Duo, a differentiable latent bridging framework. Skydive Duo couples a frozen LLM with a lightweight speech tower via layer-wise low-rank addi",
+    "published": 1797793200.0,
+    "ai_summary": "- **意义**：破解多模态LLM两难——强吞原始token损推理、文本中转丢副语言且阻断梯度——实现无损桥接与全双工语音。\n- **做了什么**：提出可微潜在桥接框架Skydive Duo，以逐层低秩注入将轻量语音塔与冻结LLM耦合，梯度可回传，支持边听边说。\n- **用途**：适合构建实时全双工语音交互、多模态智能体的研究与工程团队，兼顾后训练智能不退化。"
   },
   "f7f1ed4a0f455fac": {
     "guid": "f7f1ed4a0f455fac",
@@ -4311,27 +4343,27 @@
     "published": 1797361200.0,
     "ai_summary": "- **意义**：首次在匹配协议下检验权重空间编程能否替代GRPO做LLM后训练，结论是否定，澄清了WSP的能力边界。\n- **做了什么**：跨多语言模型与四个推理基准对比WSP与GRPO，提出格式-内容拆分（FCS）指标，区分解析修复与真实内容提升。\n- **用途**：供选型后训练方法的团队参考；WSP仅修复未解析/截断答案，解析题上20组设置仅1组提升，GRPO提升12组。"
   },
-  "4d6631aeafd09e98": {
-    "guid": "4d6631aeafd09e98",
-    "source_id": "anthropic-news",
-    "source_name": "Anthropic News",
-    "channel": "papers-models",
-    "title": "Policy principles for embedding independent evaluators in frontier AI companies",
-    "link": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
-    "original_text": "Seven principles for laws that would embed independent evaluators inside frontier AI companies, covering access, independence, public reporting, and government action.",
-    "published": 1797292800.0,
-    "ai_summary": "- **意义**：为前沿AI公司引入第三方独立评估的立法提供政策框架，推动AI安全监管落地。\n- **做了什么**：提出七项政策原则，涵盖评估者访问权限、独立性、公开报告及政府行动。\n- **用途**：适合政策制定者、监管机构与AI安全研究者参考，用于设计评估相关法律法规。"
+  "8fa4de0649d8976a": {
+    "guid": "8fa4de0649d8976a",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Clangwerk – Ultrafast compiling patch for Clang",
+    "link": "https://github.com/bonninr/clangwerk",
+    "original_text": "Comments",
+    "published": 1798445932.0,
+    "ai_summary": "- **意义**：一个面向 Clang 的编译提速补丁，若效果属实可显著缓解 C/C++ 编译耗时痛点。\n- **做了什么**：以补丁形式修改 Clang 编译器，主打“超快编译”（具体实现细节待查证）。\n- **用途**：适合受构建速度困扰的 C/C++ 开发者，可访问 GitHub 仓库试用评估。"
   },
-  "56345bbf730e5cea": {
-    "guid": "56345bbf730e5cea",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "Playing the Long Game: Adversarial Self-Play for Multi-Turn Safety (↑1)",
-    "link": "https://huggingface.co/papers/2612.23707",
-    "original_text": "arXiv:2612.23707 · upvotes=1\nLanguage models may refuse a harmful request when asked outright, but will often respond when an adversary decomposes the goal across multiple turns and adapts each follow-up to the model's prior replies. Static multi-turn safety datasets become off-policy as the defender updates. Online self-play eliminates this distribution shift by generating attacks against the current model throughout training, yet existing safety self-play methods are restricted to single-turn interactions and often share weights across roles, allowing attacker updates to directly modify the defender. We introduce PARRY, the first framework to apply online self-play to multi-turn safety alignment, in which an attacker and a defender derived from the same language model are co-trained with multi-agent reinforcement le",
-    "published": 1797274800.0,
-    "ai_summary": "- **意义**：首次将在线自博弈用于多轮安全对齐，解决静态数据集随模型更新而失效（off-policy）的问题。\n- **做了什么**：提出 PARRY，由同一模型派生攻击者与防御者，通过多智能体强化学习协同训练。\n- **用途**：适合大模型安全团队构建动态多轮攻防评测与训练，抵御逐步诱导式越狱攻击。"
+  "79a88f8e0ccc358b": {
+    "guid": "79a88f8e0ccc358b",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Apricus – A new open-source browser engine",
+    "link": "https://github.com/hey-arofia/apricus-engine",
+    "original_text": "Comments",
+    "published": 1798445179.0,
+    "ai_summary": "- **意义**：浏览器引擎长期由少数大厂主导，新开源引擎为技术生态多样性提供新尝试。\n- **做了什么**：开发者发布全新开源浏览器引擎 Apricus，代码托管于 GitHub 开放共建。\n- **用途**：适合关注浏览器内核、Web 渲染技术的开发者试用、研究与参与贡献。"
   },
   "12bb45dde6673010": {
     "guid": "12bb45dde6673010",
