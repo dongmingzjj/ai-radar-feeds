@@ -5,7 +5,7 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml</link>
     <description>Hugging Face Daily Papers + HF Blog + OpenAI / Anthropic / Qwen / DeepSeek / Google AI / xAI 官方动态</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 28 Dec 2026 03:39:51 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 06:40:20 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>[HF Daily Papers] Organizational AGI: From Autonomous Agents to Self-Evolving Organizations (↑4)</title>
@@ -196,6 +196,46 @@ GPU-parallel controllers for contact-rich manipulation face three coupled failur
 <p style='margin:4px 0'><strong>做了什么</strong>：提出Obs2Act协同演化框架，将经验按功能分离为策略文本记忆与自校验的可执行感知工具，共享Blackboard记录结构化执行反馈。</p>
 <p style='margin:4px 0'><strong>用途</strong>：面向长时序机器人操作中视觉、触觉、力反馈的3D几何与接触判据计算，适合具身智能与多模态感知研究者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.40783'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.40783 · upvotes=5
 Reusing execution experience is valuable in embodied manipulation because it lets agents improve across episodes without exploring from scratch. However, existing agentic methods mostly summarize past trajectories as text while keeping sensing and control primitives fixed, leaving agents unable to compute 3D geometry or contact criteria across vision, tactile, and force feedback. In long-horizon manipulation, raw multi-turn visual logs also inflate context and obscure whether failures stem from upstream planning errors or local perceptual defects. Here we present Obs2Act, a co-evolution framework that separates execution experience by function into a text memory for task strategies and validated, self-checking executable tools for perception. During execution, a shared Blackboard records t</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale (↑10)</title>
+      <link>https://huggingface.co/papers/2612.41334</link>
+      <guid isPermaLink="false">825fc9e16a9623ce</guid>
+      <pubDate>Wed, 23 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：LLM在GPU与NPU栈间迁移会产生数值差异，改变预测与参数更新，该框架直击AI基础设施规模化落地的核心痛点。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：开源诊断缓解框架，覆盖推理、SFT与强化学习；一句话指令即可让Agent自主适配环境、定位根因、验证修复并起草上游PR。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合AI基础设施工程师及缺NPU经验的迁移用户，用于对照GPU基线排查偏差；配套开源社区供开发者持续扩展。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.41334'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.41334 · upvotes=10
+Moving large language models between existing GPU and NPU stacks can change their predictions and parameter updates. For AI infrastructure engineers, reproducing, diagnosing, and fixing these discrepancies across software versions can be time-consuming. Users with limited NPU experience may be unsure what to change when their results differ from a GPU baseline. We introduce NumericBridge, an open-source framework for diagnosing and mitigating numerical discrepancies across inference, supervised fine-tuning, and reinforcement learning. Given a single natural-language request, an agent can autonomously adapt both environments, run experiments, identify the cause, implement and verify a fix, and draft an upstream pull request. We also establish an open community where developers extend shared</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Where Ribs Meet Walls: Junction Evidence for CAD Agents on Partially Scanned Thin-Walled Parts (↑0)</title>
+      <link>https://huggingface.co/papers/2612.40423</link>
+      <guid isPermaLink="false">22a406301d79daf2</guid>
+      <pubDate>Wed, 23 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：揭示CAD代码智能体在薄壁件接合处（圆角、筋、角撑板）系统性出错，而IoU/Chamfer等常规指标无法察觉。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出JunctionAgent让智能体逐接合处自审，配免训练工具沿缝剖切候选与扫描比对、逐点判定，并构建含真值接合的TWJ基准。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于部分扫描薄壁件的逆向CAD重建与校验，最值得CAD智能体研发与评测者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.40423'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.40423 · upvotes=0
+Coding agents can now write editable CAD programs for 3D scans, yet on thin-walled parts they get the overall shape right and the junctions wrong: where walls, ribs and bosses meet, fillets are left sharp, ribs stop short of their wall, and gussets go missing. Such errors barely change IoU or Chamfer distance, so neither the agent nor standard benchmarks see them. JunctionAgent makes the agent review its model junction by junction and gives it junction evidence for the review: a training-free tool that cuts every junction of the candidate across its seam, compares it with the scan, and returns one verdict per junction, stating where the scan cannot decide. To measure the effect we build TWJ: thin-walled parts with ground-truth junctions, a virtual scanner, and validated junction metrics. I</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] HOI-World: Joint Video and 4D Geometry Generation for Hand-Object Interaction (↑0)</title>
+      <link>https://huggingface.co/papers/2612.40471</link>
+      <guid isPermaLink="false">110e5e849b032c34</guid>
+      <pubDate>Wed, 23 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：弥合2D视频潜变量与3D交互状态的表征鸿沟，让大规模视频生成先验可用于4D手物交互预测。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：在预训练潜空间视频扩散模型上增设点云潜分支，于统一潜空间联合去噪视频与规范化4D点云几何。</p>
+<p style='margin:4px 0'><strong>用途</strong>：面向手物交互4D预测任务，尤其适合关注视频生成、4D几何与具身智能方向的研究者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.40471'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.40471 · upvotes=0
+Forecasting hand-object interaction (HOI) in 4D is challenging because severe occlusion and limited HOI annotations make it difficult to learn broad interaction priors from task-specific datasets alone. Meanwhile, large-scale video generation models encode rich semantic and motion regularities, but these priors are not directly accessible for geometry-aware HOI reasoning due to a representation gap between 2D video latents and explicit 3D interaction states. We present HOI-World, which bridges this gap by extending a pretrained latent video diffusion model with a point-cloud latent branch and denoising video and geometry together in a unified latent space. We represent geometry as canonicalized 4D point clouds in which every point carries its current position, its position in the first fra</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction (↑36)</title>
+      <link>https://huggingface.co/papers/2612.41456</link>
+      <guid isPermaLink="false">7d399dceb1581028</guid>
+      <pubDate>Wed, 23 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将流式空间推理与3D重建统一进单一原生MLLM，消除以往几何重建无推理、MLLM无几何或需外挂3D模块的割裂局面。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出Uspace，单次因果前向处理视频流：预测头从MLLM隐状态直接解码逐帧稠密深度与相机位姿，同一隐状态支持答题与响应时机判断。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于需实时理解视频几何并回答空间问题的场景；关注流式多模态、3D感知与具身智能的研究者值得留意。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.41456'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.41456 · upvotes=36
+Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit. Yet 3D reconstruction models only recover geometry without reasoning, whereas multimodal large language models (MLLMs) output no or only partial geometry, or rely on a separate 3D module. We present Uspace, a native MLLM that unifies streaming spatial reasoning and 3D reconstruction. In a single causal pass over the incoming video, prediction heads decode per-frame dense depth and camera pose directly from the MLLM&#x27;s hidden states, while the model draws on the same states to answer questions and decide when to respond as frames arrive. Uspace thus requires no external geometry module, as the MLLM itself serves as the online 3D reconst</p></div>]]></description>
     </item>
     <item>
       <title>[OpenAI News] Animating worlds</title>
@@ -394,6 +434,16 @@ Large language model (LLM) agents increasingly perform tasks such as resolving c
 Language models leave hidden traces of their traits in data that never mention them. These traces are usually described as statistical patterns with no semantic relation to the trait. Here we show that they carry what the trait means, and that the meaning can be read from the data. We told Qwen3-4B and Llama-3.2-3B that they love one of 28 animals and asked them only to continue lists of three-digit numbers. The heavier the animal, the larger the numbers (r = 0.69 and 0.63 with log body weight). With no animal named, huge things raised the numbers and tiny things lowered them, and emotions, colours and weather were ordered by their warmth and intensity. A preference trained into the weights left a distinct trace for each animal but no order by weight. The order comes from knowledge that th</p></div>]]></description>
     </item>
     <item>
+      <title>[HF Daily Papers] Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent (↑10)</title>
+      <link>https://huggingface.co/papers/2612.37610</link>
+      <guid isPermaLink="false">88dd98a4355962a1</guid>
+      <pubDate>Tue, 22 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：填补现有VLA方法缺语音交互、语音机器人系统忽视交互历史与物理约束的空白，聚焦不重置环境的任务切换。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：发布Talk2Switch基准（LIBERO-Goal-Switch与Audio-Switch两子集），提出Instr. SR/Inter. SR指标及SHINE方法。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合研究语音修订任务、连续执行不重置环境的机器人系统，可评测语言条件VLA的任务切换与交互能力。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.37610'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.37610 · upvotes=10
+When users speak to revise ongoing tasks, robots must plan from the state left by prior actions and switch tasks without resetting the environment. Existing vision-language-action (VLA) task-switching methods typically lack spoken interaction, while audio-conditioned robotic systems remain limited in accounting for interaction history and physical constraints. We introduce Talk2Switch, a benchmark comprising LIBERO-Goal-Switch for non-reset task switching and Audio-Switch for spoken interaction. We define Instruction Success Rate (Instr. SR), measuring whether the revised goal is achieved and all specified execution constraints are satisfied, and Interaction Success Rate (Inter. SR), measuring correct task-management actions or answers to spoken requests. We propose SHINE (Scene-memory Har</p></div>]]></description>
+    </item>
+    <item>
       <title>[OpenAI News] An update on OpenAI’s approach to safety cases</title>
       <link>https://openai.com/index/openai-safety-cases-update</link>
       <guid isPermaLink="false">2d807b063b54739e</guid>
@@ -549,56 +599,6 @@ Camera-controlled video diffusion models re-render a monocular video of a dynami
 <p style='margin:4px 0'><strong>做了什么</strong>：提出VoxWM，以无界显式全局体素图为唯一跨模块状态接口，确定性存储精确寻址，独立神经算子（VoxGen空间扩展、VoxEvolve离屏演化、无状态单帧渲染）经离散体素读写通信。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适用于交互式世界模拟、可编辑虚拟场景生成；关注世界模型与具身智能的研究者值得留意。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.37697'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.37697 · upvotes=3
 Interactive world models struggle to combine unbounded spatial persistence, faithful editing, autonomous dynamics, and drift-free observation because existing video and coupled 3D-state pipelines entangle memory, physics, and appearance inside bounded rollouts. We introduce VoxWM (Self-Evolving Voxel World Model), a decoupled paradigm centered on an unbounded, explicit Global Voxel Map as the sole cross-module and cross-frame state interface. Deterministic external storage handles spatial addressing and user interaction exactly, while independent neural operators--communicating strictly via discrete voxel reads and writes--perform neighbor-conditioned spatial expansion (VoxGen), autonomous off-screen physical evolution with static-preservation gating (VoxEvolve), and stateless single-frame</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Count the Books, Not the Words: Scaling Laws for Neural PDE Surrogates in Physics (↑0)</title>
-      <link>https://huggingface.co/papers/2612.25545</link>
-      <guid isPermaLink="false">a61c6e2c112bdbea</guid>
-      <pubDate>Mon, 21 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：首次系统检验语言模型的 Chinchilla 缩放律不适用于神经 PDE 代理模型，宽度扩展会早早失效。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：将网格点计为 token，训练 1.3M–1.05B 参数的 ISLA，发现误差在约 38M 参数即平台化，且跨种子、架构与数据集均成立。</p>
-<p style='margin:4px 0'><strong>用途</strong>：为 CFD/PDE 代理模型的参数配置与算力分配提供依据，适合科学机器学习与仿真代理研究者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.25545'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.25545 · upvotes=0
-Language models have well-known scaling laws, popularized as &quot;Chinchilla-optimal scaling&quot;: grow the model with the data, at about 20 tokens per parameter. We test the rule on ISLA, a transformer for boundary-driven PDEs, trained at 1.3M to 1.05B parameters on 7 to 2,011 simulation cases, AeroZoo&#x27;s 3D flow problems. Counting each case&#x27;s millions of volume mesh points (interior points) as tokens, the rule predicts a 640M-parameter model that grows with the data. Instead, we find that parameters added by width stop helping early: at 12 layers and fixed steps, the error stops improving beyond noise near 38M parameters at every training-set size. This plateau holds with three seeds, retuned learning rates, stronger weight decay, a second architecture, 48 layers, and a second dataset, DrivAerML </p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] MAG: Unifying Retrieval, Reranking, and Search Planning through Shared Parameters (↑1)</title>
-      <link>https://huggingface.co/papers/2612.37124</link>
-      <guid isPermaLink="false">5ffdea2f99eec0ea</guid>
-      <pubDate>Mon, 21 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：证明 RAG 检索、重排与规划可共享同一套权重，挑战 Agentic RAG 多模型分工范式。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：单模型统一三阶段：12 层重排器结合问题与查询，MuSiQue 召回 54.0% 超 32 层的 50.0%；浅层预筛仅重排 20/100 条省时 26%。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合构建多跳问答与检索系统的开发者，以及关注重排效率与部署成本的团队。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.37124'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.37124 · upvotes=1
-Agentic retrieval-augmented generation (RAG) often assigns retrieval, reranking, and search planning to separate models. We ask how far these stages can specialize through their inputs and computational depth while sharing one set of weights. In multi-hop search, the agent&#x27;s current query often names the entity that connects a passage to the original question. On identical candidate sets from later hops in MuSiQue, a 12-layer reranker given both the question and the query outperforms a 32-layer reranker given the question alone (54.0% vs. 50.0% recall@10 on previously uncited evidence). Masking that entity drops the 12-layer score to 43.5%. A shallow filter lets us rescore just 20 of 100 passages at full depth, cutting reranking time by 26% at similar final recall. We test parameter sharin</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents (↑16)</title>
-      <link>https://huggingface.co/papers/2612.37536</link>
-      <guid isPermaLink="false">530e38c377997e7d</guid>
-      <pubDate>Mon, 21 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：长期记忆系统的写入环节此前靠通用LLM加提示词，难以兼顾信息完整性、结构一致性与输出成本，专用模型是破局方向。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：基于Qwen3.5-9B打造MemoraX W1系列，五字段协议输出结构化可追溯记忆，SFT+两阶段RL训练，配套评测框架与MemBench基准。</p>
-<p style='margin:4px 0'><strong>用途</strong>：面向需长期记忆的AI智能体，从交互历史中提取、组织记忆；研发智能体记忆系统的团队最值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.37536'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.37536 · upvotes=16
-Long-term memory systems depend on memory writers to extract and organize important information from interaction history, yet a general-purpose LLM guided by prompts alone struggles to simultaneously control information completeness, structural consistency, and output cost. We present MemoraX-Text-Writer-1.0 (MemoraX W1), a family of dedicated memory-writing models built on Qwen3.5-9B, together with the EvalFramework end-to-end evaluation framework and the MemoraX-MemBench private benchmark. Our models use a unified five-field protocol to produce structured, traceable memories. A content-driven multi-route data pipeline provides supervision for two-stage training. Supervised fine-tuning first produces an SFT model, followed by two sequential reinforcement learning phases that use the same </p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] B2B-Parts-Rec: A Novel Dataset to Study Business-to-Business Recommendation Problems (↑0)</title>
-      <link>https://huggingface.co/papers/2612.36801</link>
-      <guid isPermaLink="false">b4edb5e2b853af7a</guid>
-      <pubDate>Mon, 21 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：B2B推荐系统研究因交易数据高度专有而长期空白，该数据集首次填补公开基准的缺失。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：发布首个真实B2B工业采购交易公开数据集，覆盖6年、24,512笔订单、285,919条订单行。</p>
-<p style='margin:4px 0'><strong>用途</strong>：面向B2B场景推荐系统的开发与评测，推荐系统研究者及工业供应链方向团队值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.36801'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.36801 · upvotes=0
-Recommender systems (RS) research is dominated almost entirely by Business-to-Consumer (B2C) benchmarks, such as e-commerce and media streaming, partly because of the wide availability of public datasets in these domains. The Business-to-Business (B2B) domain remains comparatively unexplored, largely because inter-and intra-company transactional data are highly proprietary and no comparable public datasets exist. To support the development of RS tailored to the B2B setting, we introduce B2B-Parts-Rec, the first publicly available large-scale dataset of real-world B2B industrial procurement transactions, comprising 24,512 orders with 285,919 order lines collected over six years from a global network of industrial companies operating in the food and beverage manufacturing sector. After a rig</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Who Is on the Pitch Matters: Skill-Aware Intention Forecasting from Broadcast Tracking in Soccer (↑0)</title>
-      <link>https://huggingface.co/papers/2612.37769</link>
-      <guid isPermaLink="false">cf36c9fe04547045</guid>
-      <pubDate>Mon, 21 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：突破“球员可互换”假设，用技能画像替代球员ID嵌入，缓解数据稀缺、过拟合及陌生球员无法预测的问题。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：将球员建模为独立智能体，以赛前俱乐部赛季统计与评分刻画其习惯和能力，在每个持球动作预测动作类型与传球意图。</p>
-<p style='margin:4px 0'><strong>用途</strong>：在2022世界杯转播追踪数据上验证，适合足球战术分析、赛事预测模型研究者及球探、解说等从业者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.37769'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.37769 · upvotes=0
-Most models that forecast what a soccer player will do with the ball treat the players as interchangeable: two players in the same spot get the same forecast, whoever they are. Most of the few that take identity into account do it through a player ID. An ID adds one dimension per player, so it needs a lot of data for every one of them and overfits when a season or two is all there is; it also says nothing about a player the model has not seen. We model the players as individual agents instead, each described by what he usually does and how well: a few statistics and ratings from his club seasons before the tournament. We test this on broadcast tracking of the 2022 FIFA World Cup. At every action on the ball we forecast the type of action, and for a pass the intended receiver, the height an</p></div>]]></description>
     </item>
   </channel>
 </rss>

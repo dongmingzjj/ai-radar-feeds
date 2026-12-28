@@ -5,7 +5,7 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml</link>
     <description>Trendshift 实时趋势/Signal + GitHub Trending + 近 30 天新热 AI 仓库 + HelloGitHub</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 28 Dec 2026 03:39:51 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 06:40:20 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>[HelloGitHub] babybuddy/babybuddy (Python)</title>
@@ -66,6 +66,25 @@
 <p style='margin:4px 0'><strong>做了什么</strong>：用 Go 开发的桌面工具，一键快捷键即可按语义搜文件名、文档正文、图片文字和视频字幕。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合需要快速查找散落文件的个人用户；索引与推理均在本地，隐私敏感者尤宜。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HelloGitHub）· <a href='https://github.com/Ciao1019/kestray'>查看原文 ↗</a></p><p style='margin:0'>一句话找到本地文件的搜索工具
 这是一款用自然语言描述来查找本地文件的搜索工具，按下快捷键即可搜索文件名、文档正文、图片文字和视频字幕。索引和模型推理均在本机完成，适用于 macOS 和 Wi</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HelloGitHub] LewisOrton/tailremote (C)</title>
+      <link>https://github.com/LewisOrton/tailremote</link>
+      <guid isPermaLink="false">43b7cb1a535f77a4</guid>
+      <pubDate>Mon, 28 Dec 2026 08:10:42 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：免客户端、极轻量的跨平台远程桌面方案，显著降低远程控制的部署门槛。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：被控端仅安装约 0.5MB 程序，经 Tailscale 或局域网点对点连接，浏览器即可远程操作。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合用手机、平板或电脑浏览器快速远程控制设备的场景，C 语言项目值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HelloGitHub）· <a href='https://github.com/LewisOrton/tailremote'>查看原文 ↗</a></p><p style='margin:0'>无需客户端的跨平台远程桌面工具
+这是一款轻量的远程桌面工具，在被控电脑装上约 0.5MB 的程序后，用手机、平板或电脑的浏览器打开链接，即可远程操作。它通过 Tailscale 或局域网点对点</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] gary23w/f-ck_data_brokers</title>
+      <link>https://github.com/gary23w/f-ck_data_brokers</link>
+      <guid isPermaLink="false">ff56136787cf89c5</guid>
+      <pubDate>Mon, 28 Dec 2026 06:37:08 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：项目名称直接对标数据经纪商行业，切中个人信息被批量收集出售的隐私痛点；登上 Trendshift 说明其为 GitHub 热门项目。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：以“对抗数据经纪商”为主题；原文仅抓取到 HTML 片段，未提供具体技术方案与功能描述，无法进一步确认。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合在意个人信息被数据经纪商采集与转售的用户；详情建议直接访问 GitHub 仓库查阅 README。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/gary23w/f-ck_data_brokers'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
     </item>
     <item>
       <title>[Trendshift Daily] linjiejim/ohmwork</title>
@@ -535,24 +554,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：一款聚焦 AI API 成本估算的开源工具登上 Trendshift 热榜，切中开发者控制模型调用费用的刚需。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：原文仅有标题与链接，内容缺失；据仓库名可推知其为 AI API 价格计算器，具体实现未提及。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合需要在选用或调用 AI API 前估算成本、对比定价的开发者与团队关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/cscsearching/ai-api-price-calculator'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] xingrui7878-crypto/LokoSpace-AI-Desktop</title>
-      <link>https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop</link>
-      <guid isPermaLink="false">5e909728574f5063</guid>
-      <pubDate>Fri, 25 Dec 2026 03:28:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：GitHub 新仓库 &quot;LokoSpace-AI-Desktop&quot;，从命名看定位为 AI 桌面端应用，真实价值待验证。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：原文正文仅残留页面样式类名片段，无有效描述，无法确认具体功能与技术方案。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合关注 AI 桌面工具的用户点开原链接自行核实；现有信息不足以支撑进一步判断。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] tigerless-labs/cost-xray</title>
-      <link>https://github.com/tigerless-labs/cost-xray</link>
-      <guid isPermaLink="false">6e0d321432e53188</guid>
-      <pubDate>Fri, 25 Dec 2026 03:28:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：原文仅含仓库名 &quot;cost-xray&quot;，无实质描述；名称暗示“成本透视”类工具，值得关注但信息不足。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：所提供内容仅为残缺 HTML 片段，技术方案与功能改动无法确认，本导读不作编造，详见 GitHub 链接。</p>
-<p style='margin:4px 0'><strong>用途</strong>：研究成本观测/透明化工具者可打开仓库链接自行核实 README，暂勿依赖本条导读下结论。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/tigerless-labs/cost-xray'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
     </item>
   </channel>
 </rss>

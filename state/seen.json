@@ -65,6 +65,28 @@
     "published": 1798445442.0,
     "ai_summary": "- **意义**：将自然语言语义搜索引入本地文件检索，且全程本地化处理，兼顾隐私与体验。\n- **做了什么**：用 Go 开发的桌面工具，一键快捷键即可按语义搜文件名、文档正文、图片文字和视频字幕。\n- **用途**：适合需要快速查找散落文件的个人用户；索引与推理均在本地，隐私敏感者尤宜。"
   },
+  "43b7cb1a535f77a4": {
+    "guid": "43b7cb1a535f77a4",
+    "source_id": "hellogithub",
+    "source_name": "HelloGitHub",
+    "channel": "trending-repos",
+    "title": "LewisOrton/tailremote (C)",
+    "link": "https://github.com/LewisOrton/tailremote",
+    "original_text": "无需客户端的跨平台远程桌面工具\n这是一款轻量的远程桌面工具，在被控电脑装上约 0.5MB 的程序后，用手机、平板或电脑的浏览器打开链接，即可远程操作。它通过 Tailscale 或局域网点对点",
+    "published": 1798445442.0,
+    "ai_summary": "- **意义**：免客户端、极轻量的跨平台远程桌面方案，显著降低远程控制的部署门槛。\n- **做了什么**：被控端仅安装约 0.5MB 程序，经 Tailscale 或局域网点对点连接，浏览器即可远程操作。\n- **用途**：适合用手机、平板或电脑浏览器快速远程控制设备的场景，C 语言项目值得关注。"
+  },
+  "ff56136787cf89c5": {
+    "guid": "ff56136787cf89c5",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "gary23w/f-ck_data_brokers",
+    "link": "https://github.com/gary23w/f-ck_data_brokers",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798439828.240156,
+    "ai_summary": "- **意义**：项目名称直接对标数据经纪商行业，切中个人信息被批量收集出售的隐私痛点；登上 Trendshift 说明其为 GitHub 热门项目。\n- **做了什么**：以“对抗数据经纪商”为主题；原文仅抓取到 HTML 片段，未提供具体技术方案与功能描述，无法进一步确认。\n- **用途**：适合在意个人信息被数据经纪商采集与转售的用户；详情建议直接访问 GitHub 仓库查阅 README。"
+  },
   "cd1f1291612f3ad4": {
     "guid": "cd1f1291612f3ad4",
     "source_id": "trendshift-home",
@@ -2320,6 +2342,50 @@
     "published": 1798052400.0,
     "ai_summary": "- **意义**：突破现有智能体“只存文本轨迹、感知原语固定”的局限，让具身操作经验真正可复用、跨回合持续改进。\n- **做了什么**：提出Obs2Act协同演化框架，将经验按功能分离为策略文本记忆与自校验的可执行感知工具，共享Blackboard记录结构化执行反馈。\n- **用途**：面向长时序机器人操作中视觉、触觉、力反馈的3D几何与接触判据计算，适合具身智能与多模态感知研究者。"
   },
+  "825fc9e16a9623ce": {
+    "guid": "825fc9e16a9623ce",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale (↑10)",
+    "link": "https://huggingface.co/papers/2612.41334",
+    "original_text": "arXiv:2612.41334 · upvotes=10\nMoving large language models between existing GPU and NPU stacks can change their predictions and parameter updates. For AI infrastructure engineers, reproducing, diagnosing, and fixing these discrepancies across software versions can be time-consuming. Users with limited NPU experience may be unsure what to change when their results differ from a GPU baseline. We introduce NumericBridge, an open-source framework for diagnosing and mitigating numerical discrepancies across inference, supervised fine-tuning, and reinforcement learning. Given a single natural-language request, an agent can autonomously adapt both environments, run experiments, identify the cause, implement and verify a fix, and draft an upstream pull request. We also establish an open community where developers extend shared",
+    "published": 1798052400.0,
+    "ai_summary": "- **意义**：LLM在GPU与NPU栈间迁移会产生数值差异，改变预测与参数更新，该框架直击AI基础设施规模化落地的核心痛点。\n- **做了什么**：开源诊断缓解框架，覆盖推理、SFT与强化学习；一句话指令即可让Agent自主适配环境、定位根因、验证修复并起草上游PR。\n- **用途**：适合AI基础设施工程师及缺NPU经验的迁移用户，用于对照GPU基线排查偏差；配套开源社区供开发者持续扩展。"
+  },
+  "22a406301d79daf2": {
+    "guid": "22a406301d79daf2",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Where Ribs Meet Walls: Junction Evidence for CAD Agents on Partially Scanned Thin-Walled Parts (↑0)",
+    "link": "https://huggingface.co/papers/2612.40423",
+    "original_text": "arXiv:2612.40423 · upvotes=0\nCoding agents can now write editable CAD programs for 3D scans, yet on thin-walled parts they get the overall shape right and the junctions wrong: where walls, ribs and bosses meet, fillets are left sharp, ribs stop short of their wall, and gussets go missing. Such errors barely change IoU or Chamfer distance, so neither the agent nor standard benchmarks see them. JunctionAgent makes the agent review its model junction by junction and gives it junction evidence for the review: a training-free tool that cuts every junction of the candidate across its seam, compares it with the scan, and returns one verdict per junction, stating where the scan cannot decide. To measure the effect we build TWJ: thin-walled parts with ground-truth junctions, a virtual scanner, and validated junction metrics. I",
+    "published": 1798052400.0,
+    "ai_summary": "- **意义**：揭示CAD代码智能体在薄壁件接合处（圆角、筋、角撑板）系统性出错，而IoU/Chamfer等常规指标无法察觉。\n- **做了什么**：提出JunctionAgent让智能体逐接合处自审，配免训练工具沿缝剖切候选与扫描比对、逐点判定，并构建含真值接合的TWJ基准。\n- **用途**：适用于部分扫描薄壁件的逆向CAD重建与校验，最值得CAD智能体研发与评测者关注。"
+  },
+  "110e5e849b032c34": {
+    "guid": "110e5e849b032c34",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "HOI-World: Joint Video and 4D Geometry Generation for Hand-Object Interaction (↑0)",
+    "link": "https://huggingface.co/papers/2612.40471",
+    "original_text": "arXiv:2612.40471 · upvotes=0\nForecasting hand-object interaction (HOI) in 4D is challenging because severe occlusion and limited HOI annotations make it difficult to learn broad interaction priors from task-specific datasets alone. Meanwhile, large-scale video generation models encode rich semantic and motion regularities, but these priors are not directly accessible for geometry-aware HOI reasoning due to a representation gap between 2D video latents and explicit 3D interaction states. We present HOI-World, which bridges this gap by extending a pretrained latent video diffusion model with a point-cloud latent branch and denoising video and geometry together in a unified latent space. We represent geometry as canonicalized 4D point clouds in which every point carries its current position, its position in the first fra",
+    "published": 1798052400.0,
+    "ai_summary": "- **意义**：弥合2D视频潜变量与3D交互状态的表征鸿沟，让大规模视频生成先验可用于4D手物交互预测。\n- **做了什么**：在预训练潜空间视频扩散模型上增设点云潜分支，于统一潜空间联合去噪视频与规范化4D点云几何。\n- **用途**：面向手物交互4D预测任务，尤其适合关注视频生成、4D几何与具身智能方向的研究者。"
+  },
+  "7d399dceb1581028": {
+    "guid": "7d399dceb1581028",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction (↑36)",
+    "link": "https://huggingface.co/papers/2612.41456",
+    "original_text": "arXiv:2612.41456 · upvotes=36\nAnswering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit. Yet 3D reconstruction models only recover geometry without reasoning, whereas multimodal large language models (MLLMs) output no or only partial geometry, or rely on a separate 3D module. We present Uspace, a native MLLM that unifies streaming spatial reasoning and 3D reconstruction. In a single causal pass over the incoming video, prediction heads decode per-frame dense depth and camera pose directly from the MLLM's hidden states, while the model draws on the same states to answer questions and decide when to respond as frames arrive. Uspace thus requires no external geometry module, as the MLLM itself serves as the online 3D reconst",
+    "published": 1798052400.0,
+    "ai_summary": "- **意义**：将流式空间推理与3D重建统一进单一原生MLLM，消除以往几何重建无推理、MLLM无几何或需外挂3D模块的割裂局面。\n- **做了什么**：提出Uspace，单次因果前向处理视频流：预测头从MLLM隐状态直接解码逐帧稠密深度与相机位姿，同一隐状态支持答题与响应时机判断。\n- **用途**：适用于需实时理解视频几何并回答空间问题的场景；关注流式多模态、3D感知与具身智能的研究者值得留意。"
+  },
   "9a83fbafc3e75b79": {
     "guid": "9a83fbafc3e75b79",
     "source_id": "openai-news",
@@ -2539,6 +2605,17 @@
     "original_text": "arXiv:2612.40074 · upvotes=8\nLanguage models leave hidden traces of their traits in data that never mention them. These traces are usually described as statistical patterns with no semantic relation to the trait. Here we show that they carry what the trait means, and that the meaning can be read from the data. We told Qwen3-4B and Llama-3.2-3B that they love one of 28 animals and asked them only to continue lists of three-digit numbers. The heavier the animal, the larger the numbers (r = 0.69 and 0.63 with log body weight). With no animal named, huge things raised the numbers and tiny things lowered them, and emotions, colours and weather were ordered by their warmth and intensity. A preference trained into the weights left a distinct trace for each animal but no order by weight. The order comes from knowledge that th",
     "published": 1797966000.0,
     "ai_summary": "- **意义**：证明模型隐性特质会在不含其内容的输出中留下可读取的语义痕迹，而非纯统计模式。\n- **做了什么**：告知 Qwen3-4B 与 Llama-3.2-3B 偏爱 28 种动物之一，仅续写数字列表；数字大小与动物体重对数相关（r=0.69/0.63），情感、颜色按热度强度排序。\n- **用途**：面向可解释性与安全审计——可从看似中性的输出（如数字序列）中检测模型隐藏特质。"
+  },
+  "88dd98a4355962a1": {
+    "guid": "88dd98a4355962a1",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent (↑10)",
+    "link": "https://huggingface.co/papers/2612.37610",
+    "original_text": "arXiv:2612.37610 · upvotes=10\nWhen users speak to revise ongoing tasks, robots must plan from the state left by prior actions and switch tasks without resetting the environment. Existing vision-language-action (VLA) task-switching methods typically lack spoken interaction, while audio-conditioned robotic systems remain limited in accounting for interaction history and physical constraints. We introduce Talk2Switch, a benchmark comprising LIBERO-Goal-Switch for non-reset task switching and Audio-Switch for spoken interaction. We define Instruction Success Rate (Instr. SR), measuring whether the revised goal is achieved and all specified execution constraints are satisfied, and Interaction Success Rate (Inter. SR), measuring correct task-management actions or answers to spoken requests. We propose SHINE (Scene-memory Har",
+    "published": 1797966000.0,
+    "ai_summary": "- **意义**：填补现有VLA方法缺语音交互、语音机器人系统忽视交互历史与物理约束的空白，聚焦不重置环境的任务切换。\n- **做了什么**：发布Talk2Switch基准（LIBERO-Goal-Switch与Audio-Switch两子集），提出Instr. SR/Inter. SR指标及SHINE方法。\n- **用途**：适合研究语音修订任务、连续执行不重置环境的机器人系统，可评测语言条件VLA的任务切换与交互能力。"
   },
   "2d807b063b54739e": {
     "guid": "2d807b063b54739e",
@@ -2825,6 +2902,17 @@
     "original_text": "arXiv:2612.35130 · upvotes=1\nDesigners use existing electronic design automation (EDA) tools to turn specifications into layouts. Can an AI agent build such tools for a given circuit? We call this task MetaEDA. We introduce MetaEDA-Bench, which evaluates agents on the same 15 open-source circuits in 90 standalone tasks and 15 end-to-end tasks. The standalone tasks cover register-transfer level (RTL) design, gate-level netlist construction, placement, clock tree synthesis, detailed routing and repair of design-rule violations. End-to-end tasks span specification to layout. The MetaEDA Score measures delivery and resource use against fixed references. Tools written by GPT-6.3 Astra and DeepSeek-V4.1-Flash-1214 delivered accepted layouts for 15 and seven circuits, respectively. GPT and DeepSeek both delivered RV32IM layo",
     "published": 1797879600.0,
     "ai_summary": "- **意义**：首次提出 MetaEDA 任务——让 AI 智能体自行构建芯片设计自动化工具，检验智能体的工程能力上限。\n- **做了什么**：发布 MetaEDA-Bench，基于 15 个开源电路设 90 个独立任务与 15 个端到端任务，用 MetaEDA Score 评估交付与资源消耗。\n- **用途**：面向 EDA 与智能体研究者；实测 GPT-6.3 Astra 完成 15 个电路布局、DeepSeek-V4.1 完成 7 个，可用于对比模型工程实力。"
+  },
+  "34a4853b7fce6b93": {
+    "guid": "34a4853b7fce6b93",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation (↑3)",
+    "link": "https://huggingface.co/papers/2612.37753",
+    "original_text": "arXiv:2612.37753 · upvotes=3\nVideo models can now render shots that hold up in an advertisement or a short film. A single prompt still rarely yields a film that a client would accept. Commercial work must follow the brief, keep production craft consistent across shots, and remain accountable and editable after delivery. We present UniVA-Skill, an open-source full-stack harness that equips the UniVA Plan-Act agent for this kind of production. The harness packages production knowledge as 99 Skills and seven Pipelines over 33 media tools. One protocol serves coding agents, a resumable service, and a Web timeline editor. Two mechanisms carry a creator's decisions from brief to film. Skill-to-Workflow Planning turns the brief into a storyboard for review, an execution contract with frozen prompts, and checks for the output",
+    "published": 1797879600.0,
+    "ai_summary": "- **意义**：让单提示视频生成升级为可交付、可审查、可编辑的商业级制作流程。\n- **做了什么**：开源全栈harness，以99 Skills与7 Pipelines调度33个媒体工具，统一协议支持编码agent、可恢复服务及Web时间线编辑器。\n- **用途**：适合需按brief成片、跨镜头风格一致且交付后可修改的广告/短片制作团队及agent开发者。"
   },
   "998b7d74e04c2835": {
     "guid": "998b7d74e04c2835",
@@ -3342,6 +3430,28 @@
     "original_text": "arXiv:2612.34280 · upvotes=0\nSelf-diagnosis, self-critique, and cheap bias audits assume that a language model can report its own behavioral tendencies. We test whether models have privileged access to their stereotype bias before answering, or merely infer prompt risk like an outside observer. Across Qwen3.6-27B, Gemma-4-31B, and Mistral Small 3.2 (ten builds, seven quantized), 160 CEB stereotype-continuation prompts, and 400 judge-free BBQ items, we find no detectable first-person advantage. First, adding self-reports to label-free cross-family observers yields near-zero held-out gains on endorsement (upper bounds at or below +0.08 in eight of nine cells, versus +0.15 to +0.45 for an oracle) and at most +0.03 on refusal. Second, causal activation steering (+42.3 percentage points on Qwen) and 54-adapter LoRA plantin",
     "published": 1797793200.0,
     "ai_summary": "- **意义**：证伪“模型能自知偏见”的假设——LLM对自身刻板印象偏见无第一人称特权访问，动摇自诊断与廉价偏见审计的根基。\n- **做了什么**：在Qwen3.6-27B等三家族、十个构建（含7个量化）上测160条CEB与400条无裁判BBQ题，自报增益近零（多数≤+0.08，oracle为+0.15~0.45），并以激活转向（Qwen +42.3pp）与54适配器LoRA验证。\n- **用途**：AI安全与公平性评估者应避免依赖模型自评偏见，改用跨家族外部观察者；模型自省能力研究者值得参考。"
+  },
+  "9b97b07476590db7": {
+    "guid": "9b97b07476590db7",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule (↑35)",
+    "link": "https://huggingface.co/papers/2612.34357",
+    "original_text": "arXiv:2612.34357 · upvotes=35\nMuon orthogonalizes momentum so that the norm of each matrix update is fixed by the learning rate and the matrix shape. However, we observe that weight norms keep growing during training while update norms remain nearly constant, so each update moves the weights by a shrinking fraction even at a constant learning rate. We refer to this as implicit step decay: the angular step, i.e., the update norm relative to the weight norm, decays at a rate dictated by weight growth rather than by the learning-rate schedule. Based on this insight, we propose Angle-Scheduled Muon (ASM), which replaces implicit step decay with an explicit schedule. ASM keeps Muon's orthogonalized update direction and sets each update's length to a prescribed fraction of the current weight norm, so that every weight matrix",
+    "published": 1797793200.0,
+    "ai_summary": "- **意义**：揭示 Muon 优化器的隐式步长衰减——权重范数持续增长而更新范数恒定，有效更新角度不断缩小。\n- **做了什么**：提出 ASM，保留正交化更新方向，将每次更新的长度显式设为当前权重范数的预定比例。\n- **用途**：适用于基于 Muon 的大模型训练，供优化器设计与调参的研究者、训练工程师关注。"
+  },
+  "214e7b1a6afdb55c": {
+    "guid": "214e7b1a6afdb55c",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models (↑1)",
+    "link": "https://huggingface.co/papers/2612.35525",
+    "original_text": "arXiv:2612.35525 · upvotes=1\nCausal world models enable interactive video generation under camera and action control, yet their Diffusion Transformer (DiT) backbones incur prohibitive memory footprints and strict latency bottlenecks. While weight-activation quantization effectively alleviates both costs in bi-directional video diffusion models, directly applying it to causal world models causes severe visual degradation over long-horizon rollouts. We trace this temporal drift to causal context propagation: key/value (K/V) projections commit each video chunk into the KV cache once, which is then repeatedly queried by subsequent chunks across multiple denoising steps while continuous latent rollouts progressively compound errors forward. Relying on local, chunk-independent reconstruction objectives, standard quantizers ",
+    "published": 1797793200.0,
+    "ai_summary": "- **意义**：揭示量化在因果世界模型长时序 rollout 中严重视觉退化的根因——KV 缓存跨块传播使误差逐步累积，为交互式视频生成降本铺路。\n- **做了什么**：提出 TRACER，一种时序响应感知的量化校准方法，针对 KV 缓存跨视频块、跨去噪步的误差传播进行校准以降低误差。\n- **用途**：面向相机/动作可控的交互式视频生成模型的高效部署；关注视频扩散量化、世界模型推理优化的研究者值得一读。"
   },
   "f7f1ed4a0f455fac": {
     "guid": "f7f1ed4a0f455fac",
@@ -4223,93 +4333,49 @@
     "published": 1797274800.0,
     "ai_summary": "- **意义**：首次将在线自博弈用于多轮安全对齐，解决静态数据集随模型更新而失效（off-policy）的问题。\n- **做了什么**：提出 PARRY，由同一模型派生攻击者与防御者，通过多智能体强化学习协同训练。\n- **用途**：适合大模型安全团队构建动态多轮攻防评测与训练，抵御逐步诱导式越狱攻击。"
   },
-  "bdc31c904454b90f": {
-    "guid": "bdc31c904454b90f",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "FEAL: The First Exam for Agentic Laboratories (↑52)",
-    "link": "https://huggingface.co/papers/2612.25628",
-    "original_text": "arXiv:2612.25628 · upvotes=52\nAI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data. In some laboratories, agents now operate equipment and decide what to measure next. That autonomy requires agents to recognize when a measurement has failed. An agent counting cells, for example, might report zero from a blank microscope image without checking whether the stain worked. To evaluate how reliably and safely agents can conduct laboratory experiments on their own, we introduce the First Exam for Agentic Laboratories (FEAL). FEAL tests general scientific and safety competence rather than skill with a specific instrument interface. It evaluates whether agents maintain an evidence-grounded experimental state by selecting informative measurements, detectin",
-    "published": 1797274800.0,
-    "ai_summary": "- **意义**：实验室智能体日益自主操作设备与决策，急需评估其能否安全可靠地独立开展实验。\n- **做了什么**：提出首个智能体实验室考试 FEAL，考察通用科学与安全能力，如选择有效测量、检测失败。\n- **用途**：适用于评估与改进实验室自主智能体的可靠性，实验室自动化与智能体安全研究者应关注。"
+  "12bb45dde6673010": {
+    "guid": "12bb45dde6673010",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Build Full-Stack Web Apps with a Systems Language – Ziex v0.2.0",
+    "link": "https://github.com/ziex-dev/ziex/releases/tag/v0.2.0",
+    "original_text": "Comments",
+    "published": 1798432896.0,
+    "ai_summary": "- **意义**：探索用系统级语言统一全栈 Web 开发，为 Web 框架的语言选型提供新思路。\n- **做了什么**：发布 Ziex v0.2.0，主打以系统语言构建全栈 Web 应用。\n- **用途**：想用系统语言做 Web 全栈开发的开发者，可通过 GitHub release 了解详情。"
   },
-  "595c0f3a25ef3575": {
-    "guid": "595c0f3a25ef3575",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "Don't Restart the Loop: Carrying State in Looped Diffusion Language Models (↑0)",
-    "link": "https://huggingface.co/papers/2612.24815",
-    "original_text": "arXiv:2612.24815 · upvotes=0\nLooped diffusion language models combine masked diffusion, which unmasks a sequence over many denoising steps, with looped transformers, which apply the same block of layers several times. They iterate along two axes, over denoising steps and over loop iterations within each step, and along each, more iterations buy quality at the cost of speed. In their standard form, however, both axes meet the same bottleneck: only the partially unmasked sequence passes from one denoising step to the next, while the final hidden states and predictions at the positions that stay masked, and the state of the loop, are discarded. Carries relieve this bottleneck by passing the discarded state on to the next step: horizontal carries, developed for non-looped models, pass on the final hidden states or predict",
-    "published": 1797274800.0,
-    "ai_summary": "- **意义**：指出循环扩散语言模型在去噪步和循环迭代两轴上均因状态被丢弃而受限，“携带”机制可改善质量与速度的权衡。\n- **做了什么**：提出携带机制，如横向携带将本被丢弃的最终隐状态或预测传入下一步，而非仅传递部分去掩码序列。\n- **用途**：适用于掩码扩散+循环Transformer的生成模型研究与优化，值得关注迭代式文本生成的效率提升者。"
+  "b42287b89f5ddcf9": {
+    "guid": "b42287b89f5ddcf9",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: YearBingo – Time-locked 2027 bingo with server midnight reveal",
+    "link": "https://yearbingo.app/",
+    "original_text": "Comments",
+    "published": 1798428849.0,
+    "ai_summary": "- **意义**：以服务端控制的定时揭晓机制，为跨年预测玩法提供防偷看的信任基础。\n- **做了什么**：推出 2027 年主题 Bingo 游戏，卡片内容时间锁定，跨年夜由服务器按午夜时间统一揭晓。\n- **用途**：适合朋友、社区在跨年时做新年预测竞猜，关注趣味互动与防作弊机制的开发者亦可参考。"
   },
-  "4b23ffe95896f6e1": {
-    "guid": "4b23ffe95896f6e1",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "Surround: Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning (↑3)",
-    "link": "https://huggingface.co/papers/2612.22924",
-    "original_text": "arXiv:2612.22924 · upvotes=3\nGenerating camera-controllable 360° video from a few perspective images enables immersive exploration of real-world scenes. Existing novel-view synthesis (NVS) methods often combine 3D reconstruction with video diffusion priors, but generate perspective videos with a narrow field of view. Current 360° generative models either perform only panoramic outpainting or require a panorama as input, so they cannot use multiple unordered perspective images. We propose Surround, which generates camera-controllable 360° video from a variable number of unordered perspective images by fine-tuning a pretrained video diffusion model with minimal changes. Like recent perspective methods, Surround conditions on point-cloud renders instead of Plucker rays for more accurate camera control with less post-trai",
-    "published": 1797256540.0,
-    "ai_summary": "- **意义**：突破现有局限——NVS 方法仅能生成窄视野视频，360°生成模型又需全景图输入；实现了从稀疏透视图生成可控360°视频。\n- **做了什么**：以点云渲染替代 Plucker 射线作为3D条件，仅做少量改动微调预训练视频扩散模型，支持数量可变的无序透视图输入。\n- **用途**：面向真实场景沉浸式探索（如VR内容），从事视频生成、新视角合成与3D视觉的研究者值得关注。"
+  "2c4f8fefa02f9ab3": {
+    "guid": "2c4f8fefa02f9ab3",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Snowmoon – A machine learning framework in LuaJIT",
+    "link": "https://github.com/snowmoonml/snowmoonml",
+    "original_text": "Comments",
+    "published": 1798428257.0,
+    "ai_summary": "- **意义**：机器学习框架长期由 Python 生态主导，基于 LuaJIT 的实现提供了轻量、高性能的差异化思路。\n- **做了什么**：开发者在 LuaJIT 之上构建了开源机器学习框架 Snowmoon，并发布至 HN 展示以征集社区反馈。\n- **用途**：适合关注 Lua/JIT 技术栈、偏好轻量级 ML 工具或想研究框架底层设计的开发者。"
   },
-  "efeb59c3941a8367": {
-    "guid": "efeb59c3941a8367",
-    "source_id": "deepseek-x",
-    "source_name": "DeepSeek",
-    "channel": "papers-models",
-    "title": "🌐 Open source, as always. DeepSeek-V4.1-Flash-1214 is now available on: 🤗 Hugging Face: https://...",
-    "link": "https://x.com/deepseek_ai/status/2132452707676094917",
-    "original_text": "🌐 Open source, as always. DeepSeek-V4.1-Flash-1214 is now available on: 🤗 Hugging Face huggingface.co/deepseek-ai/De… 55 🔹 ModelScop modelscope.cn/models/deepsee… mF5 Happy building! 🐳 5/5 💬 207 🔄 728 ❤️ 8040 👀 575523 📊 1085 ⚡ Powered by xgo.ing",
-    "published": 1797251319.0,
-    "ai_summary": "- **意义**：DeepSeek 延续开源策略，新模型 V4.1-Flash-1214 免费开放，社区可直接获取使用。\n- **做了什么**：发布 DeepSeek-V4.1-Flash-1214，已上架 Hugging Face 与 ModelScope 两大平台。\n- **用途**：开发者可从上述平台下载模型进行构建与二次开发，适合关注开源大模型的人群。"
-  },
-  "848bd49698689eef": {
-    "guid": "848bd49698689eef",
-    "source_id": "deepseek-x",
-    "source_name": "DeepSeek",
-    "channel": "papers-models",
-    "title": "🔬 Building towards recursive self-improvement V4.1-Flash-1214 strengthens key capabilities needed ...",
-    "link": "https://x.com/deepseek_ai/status/2132452704144458070",
-    "original_text": "🔬 Building towards recursive self-improvement V4.1-Flash-1214 strengthens key capabilities needed for its own training, including kernel development and framework design. To measure these capabilities, we built two internal benchmarks: 🔹 Internal-RSI-Infra-Bench covers distributed parallelism & communication, RL infrastructure, agent harness development, fault-tolerant storage, and failure diagnosis & performance troubleshooting in large-scale clusters. 🔹 Internal-Ascend-Kernel-Bench specifically evaluates the ability to write complex kernels for Ascend 950DT accelerators. Here's how V4.1-Flash-1214 performs on these self-training tasks. 4/5 💬 70 🔄 317 ❤️ 4165 👀 666006 📊 533 ⚡ Powered by xgo.ing",
-    "published": 1797251318.0,
-    "ai_summary": "- **意义**：向递归自我改进（RSI）迈进的标志性发布：让模型掌握为自身训练服务的内核开发与框架设计能力。\n- **做了什么**：发布V4.1-Flash-1214，自建两内部基准：RSI-Infra-Bench考分布式/RL基础设施等，Ascend-Kernel-Bench考昇腾950DT内核编写。\n- **用途**：适合关注AI自训练闭环、RL基础设施与昇腾算力适配的研发团队及研究者，评估模型自训练任务表现。"
-  },
-  "e23cd4f3eff9d1db": {
-    "guid": "e23cd4f3eff9d1db",
-    "source_id": "deepseek-x",
-    "source_name": "DeepSeek",
-    "channel": "papers-models",
-    "title": "✨ Vibe coding, leveled up From a simple idea to a complete project, V4.1-Flash-1214 takes another s...",
-    "link": "https://x.com/deepseek_ai/status/2132452701372125495",
-    "original_text": "✨ Vibe coding, leveled up From a simple idea to a complete project, V4.1-Flash-1214 takes another step forward. With minimal prompting and just a few references, it can now recreate complex, dynamic scenes from videos in 3D. 3/5 Your browser does not support the video tag. 🔗 View on Twitter Your browser does not support the video tag. 🔗 View on Twitter 💬 62 🔄 93 ❤️ 2756 👀 427978 📊 306 ⚡ Powered by xgo.ing",
-    "published": 1797251317.0,
-    "ai_summary": "- **意义**：DeepSeek 更新 V4.1-Flash-1214，展示 vibe coding 能力再进阶，模型可从想法直达完整项目。\n- **做了什么**：仅需极简提示词加少量参考，即可从视频重建复杂动态 3D 场景。\n- **用途**：适合创意原型与快速开发的 vibe coding 用户，及关注视频转 3D 的开发者。"
-  },
-  "12831ee757d2b872": {
-    "guid": "12831ee757d2b872",
-    "source_id": "deepseek-x",
-    "source_name": "DeepSeek",
-    "channel": "papers-models",
-    "title": "🖥️ Computer Use Agent: Let DeepSeek take the wheel V4.1-Flash-1214 brings major improvements to lo...",
-    "link": "https://x.com/deepseek_ai/status/2132452697710457175",
-    "original_text": "🖥️ Computer Use Agent: Let DeepSeek take the wheel V4.1-Flash-1214 brings major improvements to long-horizon computer use. With the right agent framework, permissions and clear instructions, it can read your screen, operate your computer in the background and complete complex tasks for you. 📖 Setup guide api-docs.deepseek.com/guides/compute… Lh 2/5 Your browser does not support the video tag. 🔗 View on Twitter Your browser does not support the video tag. 🔗 View on Twitter 💬 92 🔄 170 ❤️ 4040 👀 587027 📊 507 ⚡ Powered by xgo.ing",
-    "published": 1797251316.0,
-    "ai_summary": "- **意义**：DeepSeek 切入 Computer Use 赛道，模型能直接操控电脑完成长程任务，是迈向自主 Agent 的关键一步。\n- **做了什么**：V4.1-Flash-1214 显著增强长程电脑使用能力，配合合适的 Agent 框架与授权，可读取屏幕、后台操作电脑并完成复杂任务。\n- **用途**：官方已发布接入指南；适合需要桌面任务自动化、构建 Agent 应用的开发者与效率型用户关注。"
-  },
-  "f3562efa57b2ccc2": {
-    "guid": "f3562efa57b2ccc2",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "GenMap: Scaling Feed-Forward 3D Reconstruction with Video Generative Priors (↑1)",
-    "link": "https://huggingface.co/papers/2612.22925",
-    "original_text": "arXiv:2612.22925 · upvotes=1\nMost multi-view feed-forward 3D reconstruction models build on image encoders pretrained through self-distillation (e.g., DINO). We show that video diffusion models offer a stronger foundation for scaling 3D reconstruction, delivering greater gains in geometric accuracy as pretrained model capacity increases. Video generation provides scalable self-supervision for learning relationships across observations, but transferring these priors to multi-view geometric prediction requires an effective architecture. We introduce GenMap, a feed-forward model that combines pretrained video diffusion transformers with direct geometric decoding to jointly predict scene geometry, camera poses, intrinsics, and metric scale from sparse, unposed images in a single forward pass. Using the same training data,",
-    "published": 1797188400.0,
-    "ai_summary": "- **意义**：证明视频扩散模型比DINO类图像编码器更适合作为前馈3D重建基础，且容量越大几何精度增益越显著。\n- **做了什么**：提出GenMap，结合预训练视频扩散Transformer与直接几何解码，单次前向从稀疏无位姿图像联合预测几何、相机位姿、内参与真实尺度。\n- **用途**：适用于多视角3D重建与相机标定场景，关注可扩展自监督与几何预测的研究者值得留意。"
+  "59cff103dfb0c0b5": {
+    "guid": "59cff103dfb0c0b5",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Multiplayer ADE for Teams Alignment",
+    "link": "https://chord.xerus.ai",
+    "original_text": "Comments",
+    "published": 1798428214.0,
+    "ai_summary": "- **意义**：将 ADE（智能体开发环境）引入多人实时协作，瞄准 AI 开发中团队对齐这一痛点。\n- **做了什么**：作者发布 Chord（chord.xerus.ai），一款面向团队对齐的多人 ADE，可在 HN 上试用并反馈。\n- **用途**：适合需要多人共同构建、调试智能体并保持信息同步的开发团队与 AI 工具爱好者。"
   },
   "e06c81fa419a3cf9": {
     "guid": "e06c81fa419a3cf9",
