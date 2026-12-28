@@ -5,8 +5,56 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml</link>
     <description>精选 AI 一手信源与趋势仓库订阅源（Trendshift / GitHub Trending / HF Daily Papers / 模型与工程博客），每条保留原文并附 GLM-5.3-Flash 结构化中文导读。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 27 Dec 2026 21:37:53 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 00:38:09 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[HelloGitHub] babybuddy/babybuddy (Python)</title>
+      <link>https://github.com/babybuddy/babybuddy</link>
+      <guid isPermaLink="false">f438e05f966315ad</guid>
+      <pubDate>Mon, 28 Dec 2026 08:10:42 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：开源育儿记录工具，让新手爸妈用客观数据代替凭感觉猜测宝宝需求。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：基于 Django 构建的 Web 应用，记录喂奶、睡眠、换尿布、趴卧，支持计时器与身高体重记录。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合新手爸妈部署使用，持续追踪宝宝日常作息与成长数据。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HelloGitHub）· <a href='https://github.com/babybuddy/babybuddy'>查看原文 ↗</a></p><p style='margin:0'>开源的宝宝日常记录工具
+这是一款基于 Django 构建的育儿记录 Web 应用，帮助新手爸妈记录宝宝的喂奶、睡眠、换尿布和趴卧练习，减少凭感觉猜宝宝需求的情况。它支持计时器、身高体重</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HelloGitHub] blader/humanizer (Python)</title>
+      <link>https://github.com/blader/humanizer</link>
+      <guid isPermaLink="false">3cd527c664832d9e</guid>
+      <pubDate>Mon, 28 Dec 2026 08:10:42 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：解决 AI 生成英文“机器味”重的痛点，提供自动去 AI 腔的实用改写方案。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：检测并改写 26 种常见 AI 写作模式使英文更自然，支持依据样本模仿个人文风。</p>
+<p style='margin:4px 0'><strong>用途</strong>：可接入 Claude Code、Codex 等工具，适合需自然化英文输出的开发者与写作者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HelloGitHub）· <a href='https://github.com/blader/humanizer'>查看原文 ↗</a></p><p style='margin:0'>去除英文写作 AI 味的技能
+该项目可将带有 AI 腔调的英文文本改写得更自然。它会检查 26 种常见写作模式，支持根据样本模仿个人文风，可用于 Claude Code、Codex 和 Cu</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HelloGitHub] wrong-nebula/sculta (Rust)</title>
+      <link>https://github.com/wrong-nebula/sculta</link>
+      <guid isPermaLink="false">7411399c108179da</guid>
+      <pubDate>Mon, 28 Dec 2026 08:10:42 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：让 AI 智能体无需安装 Blender 即可生成三维模型，大幅降低程序化 3D 建模的门槛。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：用 Rust 编写无界面 3D 建模引擎，以简短脚本描述模型，支持布尔运算、倒角等建模操作。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合在智能体工作流中程序化生成 3D 模型的开发者及自动化三维内容创作场景。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HelloGitHub）· <a href='https://github.com/wrong-nebula/sculta'>查看原文 ↗</a></p><p style='margin:0'>面向 AI 智能体的 3D 建模引擎
+这是一个用 Rust 编写的无界面 3D 建模引擎，让 AI 智能体无需安装 Blender 就能生成三维模型。它通过简短的脚本描述模型，支持布尔运算、倒角、抽</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] SawellApp/Daily-H1B-Sponsorship-Positions-2027</title>
+      <link>https://github.com/SawellApp/Daily-H1B-Sponsorship-Positions-2027</link>
+      <guid isPermaLink="false">d7b3cd1d6fdce816</guid>
+      <pubDate>Mon, 28 Dec 2026 00:36:48 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为寻求美国H-1B工作签证的求职者提供2027年度雇主赞助信息的持续追踪，降低信息搜集成本。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：以仓库形式每日更新2027年提供H-1B签证赞助的职位/雇主名单。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合计划申请H-1B的求职者、留学生每日查阅，锁定可赞助签证的岗位机会。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/SawellApp/Daily-H1B-Sponsorship-Positions-2027'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Console RDP Web – Your Linux desktop in a browser. Four words away</title>
+      <link>https://alfanick.github.io/FreeRDP/Web/</link>
+      <guid isPermaLink="false">413d5033584b06a8</guid>
+      <pubDate>Sun, 27 Dec 2026 22:56:35 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：把 FreeRDP 搬进浏览器，无需装客户端即可在网页中直接访问 Linux 桌面。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：基于 FreeRDP 实现的 Web 版远程桌面客户端，通过浏览器呈现 Linux 远程桌面。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合需要临时或免安装远程连入 Linux 桌面的用户，浏览器输入地址即可使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://alfanick.github.io/FreeRDP/Web/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[Trendshift Daily] BitterSecurity/Decepticon</title>
       <link>https://github.com/BitterSecurity/Decepticon</link>
@@ -862,51 +910,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Datasette 生态新增 sparklines 插件，0.1 为首个发布版本，值得关注其数据可视化方向。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：作者发布 datasette-sparklines 0.1，该插件是其录制视频过程中同步构建的成果。</p>
 <p style='margin:4px 0'><strong>用途</strong>：面向 Datasette 用户与插件开发者，可通过 Datasette 插件机制安装体验。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/25/datasette-sparklines/'>查看原文 ↗</a></p><p style='margin:0'>Release: datasette-sparklines 0.1 The plugin I built while recording this video . Tags: datasette</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Ravens - Start a task in one AI, pick it up in another</title>
-      <link>https://ravens.run/</link>
-      <guid isPermaLink="false">e67614d114231cce</guid>
-      <pubDate>Fri, 25 Dec 2026 08:06:54 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：解决 AI 工具间任务割裂问题，让跨 AI 协作可接续，值得关注。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：发布 Ravens（Show HN），支持在一个 AI 中开始任务，再到另一个 AI 中继续处理。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合同时使用多个 AI 工具、需要任务跨工具交接的开发者和重度用户。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://ravens.run/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] cheng8214/LenoMusic</title>
-      <link>https://github.com/cheng8214/LenoMusic</link>
-      <guid isPermaLink="false">fdc1441cf5c82a0a</guid>
-      <pubDate>Fri, 25 Dec 2026 06:29:18 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：页面正文抓取失败，仅能确认这是 GitHub 用户 cheng8214 旗下名为 LenoMusic 的音乐相关开源项目。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：原文仅含网页样式代码片段，无任何功能或技术方案描述，具体实现内容未知。</p>
-<p style='margin:4px 0'><strong>用途</strong>：详情需直接访问仓库链接查看；对音乐类开源项目感兴趣者可自行关注核实。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/cheng8214/LenoMusic'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: I turned my personal site into a 5-floor concrete listening club</title>
-      <link>https://me.rawshn.com/</link>
-      <guid isPermaLink="false">f33dcfc357e7c09c</guid>
-      <pubDate>Fri, 25 Dec 2026 04:27:20 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：把个人网站从信息展示重塑为沉浸式体验空间，是个人站点创意实验的有趣案例。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：作者将个人站点改造成一个 5 层混凝土风格的“听歌俱乐部”，以楼层形式呈现内容。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合对网页创意设计、个人站点改造感兴趣的开发者与设计师访问体验。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://me.rawshn.com/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] Thysrael/Horizon</title>
-      <link>https://github.com/Thysrael/Horizon</link>
-      <guid isPermaLink="false">c82cc9c0c140aa56</guid>
-      <pubDate>Fri, 25 Dec 2026 03:28:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该项目登上 Trendshift Daily 趋势榜，近期关注度上升；但原文正文加载失败，内容无法确认。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：原文仅残留页面样式代码片段，未含项目描述；可确认的只有 GitHub 仓库 Thysrael/Horizon。</p>
-<p style='margin:4px 0'><strong>用途</strong>：建议直接访问仓库链接查看 README 了解详情；适合追踪 GitHub 趋势项目的开发者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/Thysrael/Horizon'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] cscsearching/ai-api-price-calculator</title>
-      <link>https://github.com/cscsearching/ai-api-price-calculator</link>
-      <guid isPermaLink="false">ab1fff0838ccc27e</guid>
-      <pubDate>Fri, 25 Dec 2026 03:28:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：一款聚焦 AI API 成本估算的开源工具登上 Trendshift 热榜，切中开发者控制模型调用费用的刚需。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：原文仅有标题与链接，内容缺失；据仓库名可推知其为 AI API 价格计算器，具体实现未提及。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合需要在选用或调用 AI API 前估算成本、对比定价的开发者与团队关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/cscsearching/ai-api-price-calculator'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
     </item>
   </channel>
 </rss>

@@ -5,8 +5,17 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml</link>
     <description>Simon Willison / Lil'Log / Anthropic Eng / DeepMind / Google Research / BAIR / TLDR AI / Ollama / HN / r/LocalLLaMA</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sun, 27 Dec 2026 21:37:53 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 00:38:09 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[HN Show] Show HN: Console RDP Web – Your Linux desktop in a browser. Four words away</title>
+      <link>https://alfanick.github.io/FreeRDP/Web/</link>
+      <guid isPermaLink="false">413d5033584b06a8</guid>
+      <pubDate>Sun, 27 Dec 2026 22:56:35 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：把 FreeRDP 搬进浏览器，无需装客户端即可在网页中直接访问 Linux 桌面。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：基于 FreeRDP 实现的 Web 版远程桌面客户端，通过浏览器呈现 Linux 远程桌面。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合需要临时或免安装远程连入 Linux 桌面的用户，浏览器输入地址即可使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://alfanick.github.io/FreeRDP/Web/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[HN Show] Show HN:Turn your Claude Code and Codex logs into a 3D planet, in the browser</title>
       <link>https://onemilliontoken.com</link>
@@ -537,15 +546,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：量化“碎纸≠销毁”的风险，用非 AI 方法检验不同碎纸等级下文件可复原程度，具安全科普价值。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：作者发布 Shredproof 网页工具，测量不用 AI 的人工求解者在各碎纸等级下能还原的单词数量。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合关注纸质文件销毁安全的个人与企业，可在浏览器访问该页面，直观了解碎纸保护的实际强度。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://thewingthewong.github.io/shredproof/web/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Building an over-ambitious handheld virtual pet for my toddler</title>
-      <link>https://joshhummel.com/blog/mfvp/</link>
-      <guid isPermaLink="false">57180d2dd1930e9d</guid>
-      <pubDate>Thu, 24 Dec 2026 11:54:08 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：个人为幼儿从零自制硬件电子宠物的完整记录，是软硬件结合的趣味 DIY 项目。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：作者打造了一台面向幼儿的手持虚拟宠物机，并在博客中分享其设计与开发过程。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合对自制掌机、电子宠物机或亲子向 DIY 硬件感兴趣的开发者与爱好者参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://joshhummel.com/blog/mfvp/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
   </channel>
 </rss>

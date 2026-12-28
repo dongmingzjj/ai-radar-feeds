@@ -1,4 +1,48 @@
 {
+  "f438e05f966315ad": {
+    "guid": "f438e05f966315ad",
+    "source_id": "hellogithub",
+    "source_name": "HelloGitHub",
+    "channel": "trending-repos",
+    "title": "babybuddy/babybuddy (Python)",
+    "link": "https://github.com/babybuddy/babybuddy",
+    "original_text": "开源的宝宝日常记录工具\n这是一款基于 Django 构建的育儿记录 Web 应用，帮助新手爸妈记录宝宝的喂奶、睡眠、换尿布和趴卧练习，减少凭感觉猜宝宝需求的情况。它支持计时器、身高体重",
+    "published": 1798445442.0,
+    "ai_summary": "- **意义**：开源育儿记录工具，让新手爸妈用客观数据代替凭感觉猜测宝宝需求。\n- **做了什么**：基于 Django 构建的 Web 应用，记录喂奶、睡眠、换尿布、趴卧，支持计时器与身高体重记录。\n- **用途**：适合新手爸妈部署使用，持续追踪宝宝日常作息与成长数据。"
+  },
+  "3cd527c664832d9e": {
+    "guid": "3cd527c664832d9e",
+    "source_id": "hellogithub",
+    "source_name": "HelloGitHub",
+    "channel": "trending-repos",
+    "title": "blader/humanizer (Python)",
+    "link": "https://github.com/blader/humanizer",
+    "original_text": "去除英文写作 AI 味的技能\n该项目可将带有 AI 腔调的英文文本改写得更自然。它会检查 26 种常见写作模式，支持根据样本模仿个人文风，可用于 Claude Code、Codex 和 Cu",
+    "published": 1798445442.0,
+    "ai_summary": "- **意义**：解决 AI 生成英文“机器味”重的痛点，提供自动去 AI 腔的实用改写方案。\n- **做了什么**：检测并改写 26 种常见 AI 写作模式使英文更自然，支持依据样本模仿个人文风。\n- **用途**：可接入 Claude Code、Codex 等工具，适合需自然化英文输出的开发者与写作者。"
+  },
+  "7411399c108179da": {
+    "guid": "7411399c108179da",
+    "source_id": "hellogithub",
+    "source_name": "HelloGitHub",
+    "channel": "trending-repos",
+    "title": "wrong-nebula/sculta (Rust)",
+    "link": "https://github.com/wrong-nebula/sculta",
+    "original_text": "面向 AI 智能体的 3D 建模引擎\n这是一个用 Rust 编写的无界面 3D 建模引擎，让 AI 智能体无需安装 Blender 就能生成三维模型。它通过简短的脚本描述模型，支持布尔运算、倒角、抽",
+    "published": 1798445442.0,
+    "ai_summary": "- **意义**：让 AI 智能体无需安装 Blender 即可生成三维模型，大幅降低程序化 3D 建模的门槛。\n- **做了什么**：用 Rust 编写无界面 3D 建模引擎，以简短脚本描述模型，支持布尔运算、倒角等建模操作。\n- **用途**：适合在智能体工作流中程序化生成 3D 模型的开发者及自动化三维内容创作场景。"
+  },
+  "d7b3cd1d6fdce816": {
+    "guid": "d7b3cd1d6fdce816",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "SawellApp/Daily-H1B-Sponsorship-Positions-2027",
+    "link": "https://github.com/SawellApp/Daily-H1B-Sponsorship-Positions-2027",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798418208.341729,
+    "ai_summary": "- **意义**：为寻求美国H-1B工作签证的求职者提供2027年度雇主赞助信息的持续追踪，降低信息搜集成本。\n- **做了什么**：以仓库形式每日更新2027年提供H-1B签证赞助的职位/雇主名单。\n- **用途**：适合计划申请H-1B的求职者、留学生每日查阅，锁定可赞助签证的岗位机会。"
+  },
   "a7b5f8b0292a1cd2": {
     "guid": "a7b5f8b0292a1cd2",
     "source_id": "trendshift-home",
@@ -4178,6 +4222,17 @@
     "original_text": "arXiv:2612.25624 · upvotes=3\nCoding agents increasingly build repositories whose code becomes the starting point for future work, yet benchmarks usually score only passing immediate tests. This overlooks verbose, duplicated, or tangled spaghetti code until a later maintainer must understand or extend it. To measure downstream maintainability directly, we present SpaghettiCodeBench, a two-stage benchmark that decouples from-zero repository construction from independent maintenance. Across 30 task families, builders construct repositories over cumulative requirements, and independent maintainers then solve future maintenance tasks under a fixed 20-turn budget on each repository and a clean reference. We evaluate maintainability primarily through maintenance success (Future Pass@20) and token cost relative to the referen",
     "published": 1797102000.0,
     "ai_summary": "- **意义**：现有基准只看任务是否通过，忽视冗余混乱的“意大利面条式”代码；该基准首次直接衡量编码智能体产出的下游可维护性。\n- **做了什么**：两阶段基准，在 30 个任务族中构建者按累积需求建仓库，独立维护者以 20 轮预算解维护任务，用 Future Pass@20 和 token 成本评估。\n- **用途**：用于评估编码智能体生成仓库的长期质量，智能体开发者与基准评测研究者最值得关注。"
+  },
+  "413d5033584b06a8": {
+    "guid": "413d5033584b06a8",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Console RDP Web – Your Linux desktop in a browser. Four words away",
+    "link": "https://alfanick.github.io/FreeRDP/Web/",
+    "original_text": "Comments",
+    "published": 1798412195.0,
+    "ai_summary": "- **意义**：把 FreeRDP 搬进浏览器，无需装客户端即可在网页中直接访问 Linux 桌面。\n- **做了什么**：基于 FreeRDP 实现的 Web 版远程桌面客户端，通过浏览器呈现 Linux 远程桌面。\n- **用途**：适合需要临时或免安装远程连入 Linux 桌面的用户，浏览器输入地址即可使用。"
   },
   "bde8ef9ef2ec653f": {
     "guid": "bde8ef9ef2ec653f",
