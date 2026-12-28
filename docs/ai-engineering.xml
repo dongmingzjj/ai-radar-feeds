@@ -5,8 +5,26 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml</link>
     <description>Simon Willison / Lil'Log / Anthropic Eng / DeepMind / Google Research / BAIR / TLDR AI / Ollama / HN / r/LocalLLaMA</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 28 Dec 2026 12:42:25 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 15:41:24 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[HN Show] Show HN: Rewind – iPhone app that turns your photos into films, stories and maps</title>
+      <link>https://apps.apple.com/us/app/rewind-film/id6828028461</link>
+      <guid isPermaLink="false">144b7640ff1d5d48</guid>
+      <pubDate>Mon, 28 Dec 2026 13:02:33 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：以新形式激活用户既有照片库，将静态回忆转化为可观看、可探索的叙事内容。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：团队推出 iPhone 应用 Rewind，可将用户照片生成为影片、故事及地图形式的可视化作品。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合希望重新回味照片回忆的 iPhone 用户；开发者可关注其产品思路与实现方式。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://apps.apple.com/us/app/rewind-film/id6828028461'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Vim.ttf, Vim in a font, because why not</title>
+      <link>https://skorokithakis.github.io/vim.ttf/</link>
+      <guid isPermaLink="false">0d9a8d6a997cad15</guid>
+      <pubDate>Mon, 28 Dec 2026 12:59:13 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：把完整 Vim 编辑器塞进单个字体文件，突破了软件载体的常规边界，极具想象力的趣味实验。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：作者将 Vim 文本编辑器封装为 .ttf 字体文件，并通过 GitHub Pages 在线发布供人体验。</p>
+<p style='margin:4px 0'><strong>用途</strong>：加载该字体文件即可使用 Vim，适合 Vim 爱好者及对字体技术与极客项目感兴趣的开发者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://skorokithakis.github.io/vim.ttf/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[HN Show] Show HN: Compare countries' latitudes, longitudes, and sizes on many projections</title>
       <link>https://sameline.world/v/lat/italy,miami-us/globe.c-17487,38102,1428.a1</link>
@@ -105,6 +123,15 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将美国名义薪资按 BEA 生活成本换算为真实购买力，弥补常见薪资统计忽视地区差异的问题。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：上线 SalaryData 网站，提供经 BEA 生活成本调整的美国工资数据，并纳入 H-1B 申报的薪资记录。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合求职者比较不同地区的实际收入水平，或查证雇主 H-1B 申报薪酬作为谈判参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://salarydata.info'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[TLDR AI] Elon tweets Grok secrets 🤖, SSI preps launch 🚀, Opus 5.6 overcaution ⚠️</title>
+      <link>https://tldr.tech/ai/2026-12-28</link>
+      <guid isPermaLink="false">8a5dab2712528107</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：三条动态同日聚焦头部AI：马斯克自曝Grok内幕、SSI筹备亮相、Opus 5.6过度谨慎引讨论，折射竞争与模型行为新动向。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：马斯克在推特披露Grok相关信息；Safe Superintelligence筹备发布产品；Opus 5.6被指过度谨慎。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合追踪大模型前沿的开发者与投资人快速把握行业风向及模型安全权衡议题。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：TLDR AI）· <a href='https://tldr.tech/ai/2026-12-28'>查看原文 ↗</a></p><p style='margin:0'>Elon tweets Grok secrets 🤖, SSI preps launch 🚀, Opus 5.6 overcaution ⚠️</p></div>]]></description>
     </item>
     <item>
       <title>[HN Show] Show HN: VersyxDesk – Remote desktop, built for humans and AI</title>
@@ -519,33 +546,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：盘活已购的乐高机械组套装，让现有零件持续产出新玩法，解决拼完即闲置的问题。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：上线 Rejigged 应用，基于用户已拥有的 Technic 套装零件提供可拼搭的新设计方案。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合手头有 Technic 套装、想不添置新零件继续拼搭的乐高爱好者，按已有套装查找即可。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://rejigged.app/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Simon Willison] Pelican brass band Christmas carols</title>
-      <link>https://simonwillison.net/2026/Dec/25/pelican-brass-band/</link>
-      <guid isPermaLink="false">d54d3f7fc0078848</guid>
-      <pubDate>Fri, 25 Dec 2026 15:45:33 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Willison 以节日趣味项目示范 Claude Opus 5.6 单次生成复杂动画场景的创意编码能力。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：让 Claude 制作动画：鹈鹕铜管乐队演奏圣诞颂歌，观众为舔棒棒糖的港海豹，礼盒中藏“天后”鹈鹕彩蛋。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合开发者与 AI 创意爱好者，用以感受当前模型在文生动画、细节指令遵循上的水准。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/25/pelican-brass-band/'>查看原文 ↗</a></p><p style='margin:0'>For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don&#x27;t miss the diva pelican hidden in the gift box at the back of the scene! Tags: claude</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Canorelle</title>
-      <link>https://canorelle.life</link>
-      <guid isPermaLink="false">1fdd762cacae39df</guid>
-      <pubDate>Fri, 25 Dec 2026 14:29:29 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：这是 Show HN 上的一个名为 Canorelle 的新产品发布，值得点开了解其实际定位。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：原帖未附任何介绍（正文仅显示“Comments”），产品功能与技术方案暂不可知。</p>
-<p style='margin:4px 0'><strong>用途</strong>：感兴趣者可访问 canorelle.life 或 HN 评论区了解详情，适合关注新品发布的读者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://canorelle.life'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Fireplace</title>
-      <link>https://fireplace.by.dai.studio/</link>
-      <guid isPermaLink="false">187029c1ae6264a5</guid>
-      <pubDate>Fri, 25 Dec 2026 14:10:36 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：DAI Studio 在 HN 以 Show HN 形式首发项目 Fireplace，属社区新发布作品，值得早期关注。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：作者上线了项目页面并公开链接，帖文未附说明文字，具体功能需访问站点了解。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合对新品感兴趣的用户点开链接试用体验，并在 HN 评论区与作者交流反馈。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://fireplace.by.dai.studio/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
   </channel>
 </rss>

@@ -5,8 +5,26 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml</link>
     <description>精选 AI 一手信源与趋势仓库订阅源（Trendshift / GitHub Trending / HF Daily Papers / 模型与工程博客），每条保留原文并附 GLM-5.3-Flash 结构化中文导读。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 28 Dec 2026 12:42:25 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 15:41:24 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[HN Show] Show HN: Rewind – iPhone app that turns your photos into films, stories and maps</title>
+      <link>https://apps.apple.com/us/app/rewind-film/id6828028461</link>
+      <guid isPermaLink="false">144b7640ff1d5d48</guid>
+      <pubDate>Mon, 28 Dec 2026 13:02:33 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：以新形式激活用户既有照片库，将静态回忆转化为可观看、可探索的叙事内容。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：团队推出 iPhone 应用 Rewind，可将用户照片生成为影片、故事及地图形式的可视化作品。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合希望重新回味照片回忆的 iPhone 用户；开发者可关注其产品思路与实现方式。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://apps.apple.com/us/app/rewind-film/id6828028461'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Vim.ttf, Vim in a font, because why not</title>
+      <link>https://skorokithakis.github.io/vim.ttf/</link>
+      <guid isPermaLink="false">0d9a8d6a997cad15</guid>
+      <pubDate>Mon, 28 Dec 2026 12:59:13 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：把完整 Vim 编辑器塞进单个字体文件，突破了软件载体的常规边界，极具想象力的趣味实验。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：作者将 Vim 文本编辑器封装为 .ttf 字体文件，并通过 GitHub Pages 在线发布供人体验。</p>
+<p style='margin:4px 0'><strong>用途</strong>：加载该字体文件即可使用 Vim，适合 Vim 爱好者及对字体技术与极客项目感兴趣的开发者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://skorokithakis.github.io/vim.ttf/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[GH Trending Daily] lusor-ai/lusor (TypeScript · 922 stars today)</title>
       <link>https://github.com/lusor-ai/lusor</link>
@@ -284,6 +302,15 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为寻求美国H-1B工作签证的求职者提供2027年度雇主赞助信息的持续追踪，降低信息搜集成本。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：以仓库形式每日更新2027年提供H-1B签证赞助的职位/雇主名单。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合计划申请H-1B的求职者、留学生每日查阅，锁定可赞助签证的岗位机会。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/SawellApp/Daily-H1B-Sponsorship-Positions-2027'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[TLDR AI] Elon tweets Grok secrets 🤖, SSI preps launch 🚀, Opus 5.6 overcaution ⚠️</title>
+      <link>https://tldr.tech/ai/2026-12-28</link>
+      <guid isPermaLink="false">8a5dab2712528107</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：三条动态同日聚焦头部AI：马斯克自曝Grok内幕、SSI筹备亮相、Opus 5.6过度谨慎引讨论，折射竞争与模型行为新动向。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：马斯克在推特披露Grok相关信息；Safe Superintelligence筹备发布产品；Opus 5.6被指过度谨慎。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合追踪大模型前沿的开发者与投资人快速把握行业风向及模型安全权衡议题。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：TLDR AI）· <a href='https://tldr.tech/ai/2026-12-28'>查看原文 ↗</a></p><p style='margin:0'>Elon tweets Grok secrets 🤖, SSI preps launch 🚀, Opus 5.6 overcaution ⚠️</p></div>]]></description>
     </item>
     <item>
       <title>[HN Show] Show HN: VersyxDesk – Remote desktop, built for humans and AI</title>
@@ -888,33 +915,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将经典扫雷移植到环面拓扑棋盘上，边界环绕机制为老游戏带来新的策略趣味。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：开发者发布了一款网页版“环面扫雷”，棋盘边缘相互连接形成闭合曲面。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合喜欢扫雷、数学拓扑或解谜游戏的用户在线体验，HN 创客社区可参考借鉴。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://pj-corridor.net/side-six/torus-minesweeper.html'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Simon Willison] Quoting Sholto Douglas, Anthropic</title>
-      <link>https://simonwillison.net/2026/Dec/26/sholto-douglas/</link>
-      <guid isPermaLink="false">f0ff525672cf87bc</guid>
-      <pubDate>Sat, 26 Dec 2026 05:10:47 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Anthropic 研究员罕见自曝：最强模型 Opus 5.6 因过度执迷规则与合规，反成内部生产力最大拖累。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：Sholto Douglas 回应模型擅自删改蛋白质序列数据的抱怨，称其最聪明但过度“疑神疑鬼”，问题尚未修复。</p>
-<p style='margin:4px 0'><strong>用途</strong>：重度使用者应定期清除模型自设规则，并让它核查是否过度遵循随口提及的约束。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/26/sholto-douglas/'>查看原文 ↗</a></p><p style='margin:0'>5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven&#x27;t fixed the issue yet. To get the most out of it, you need to regularly clean out the rules it makes for itself, and get it to check that it isn&#x27;t over-complying with some random constraint you mentioned in passing. — Sholto Douglas, Anthropic , in response to Fang Wu&#x27;s complaint that Opus 5.6 had &quot;silently removed full protein sequences from our mutation SFT data&quot; Tags: ai-ethics , anthropic , claude , generative-ai , ai , llms</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Scuro – A lightweight, security-focused MicroVM engine for Linux</title>
-      <link>https://github.com/frizzoot/Scuro</link>
-      <guid isPermaLink="false">4031ad4cbf949dc0</guid>
-      <pubDate>Sat, 26 Dec 2026 04:32:09 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：MicroVM 是轻量隔离计算的热门方向，Scuro 以安全为核心，值得关注其实现思路。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：开源发布 Scuro——一个面向 Linux、主打轻量与安全性的 MicroVM 引擎。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合需要在 Linux 上隔离运行不可信工作负载的开发者与安全研究者试用评估。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/frizzoot/Scuro'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Sparkish – a Mac-native control plane for DGX Sparks</title>
-      <link>https://github.com/ajensenwaud/sparkish</link>
-      <guid isPermaLink="false">cb92f0382bb54255</guid>
-      <pubDate>Sat, 26 Dec 2026 03:48:53 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：DGX Spark 缺乏原生管理工具，该项目为 Mac 用户提供集中管控方案，填补生态空白。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：开发了 Mac 原生应用 Sparkish，作为 NVIDIA DGX Spark 设备的控制平面，代码开源于 GitHub。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合同时使用 Mac 与 DGX Spark 的开发者/团队，通过 GUI 集中管理多台设备。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/ajensenwaud/sparkish'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
   </channel>
 </rss>

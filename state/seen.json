@@ -3021,7 +3021,8 @@
     "title": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training (↑1)",
     "link": "https://huggingface.co/papers/2612.37545",
     "original_text": "arXiv:2612.37545 · upvotes=1\nWe present Basil 1B, a one-billion-parameter block diffusion language model trained from scratch to reason about mathematics, code and science. Pretraining and fine-tuning used about 89B tokens and 1,500 H200 GPU-hours on a single node, and the whole pipeline, reinforcement learning included, about 2times10^{21} FLOPs, far less than we estimate for the models we compare with. Basil uses uniform-state diffusion inside blocks of 32 tokens, a diffusion transformer whose middle layers are looped, and self-conditioning between denoising passes. After supervised fine-tuning, we post-train it with reinforcement learning, train three domain experts and merge them, rescaling each merged update so that the sum does not break the model. On four reasoning benchmarks, Basil matches diffusion models of ",
-    "published": 1797879600.0
+    "published": 1797879600.0,
+    "ai_summary": "- **意义**：证明10亿参数扩散语言模型可用约2×10²¹ FLOPs、1500 H200 GPU小时的低成本学会数学、代码与科学推理。\n- **做了什么**：从头训练块扩散模型：32 token块内均匀扩散、中层循环与自条件化；SFT后经RL，训练三领域专家并缩放合并。\n- **用途**：适合关注资源高效训练、扩散语言模型的团队；在四项推理基准上与对比扩散模型表现相当。"
   },
   "998b7d74e04c2835": {
     "guid": "998b7d74e04c2835",
@@ -3771,6 +3772,17 @@
     "published": 1797620400.0,
     "ai_summary": "- **意义**：首次揭示混合架构LLM在淘汰KV缓存时保留循环状态会破坏注意力汇聚点，导致严重重复死循环，而纯注意力模型不受影响。\n- **做了什么**：跨9个混合模型家族分析，发现零初始线性状态触发边界sink；跨越淘汰缝携带状态会抹除该触发，零值虚拟sink亦引发状态漂移。\n- **用途**：为混合架构长上下文推理的KV缓存淘汰与sink机制修复提供诊断依据，长文本serving与推理优化研究者最值得关注。"
   },
+  "a227cb61f2f802e3": {
+    "guid": "a227cb61f2f802e3",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Towards Everyday Egocentric Assistants: Benchmarking Memory Across Recurring Daily Experiences (↑3)",
+    "link": "https://huggingface.co/papers/2612.32646",
+    "original_text": "arXiv:2612.32646 · upvotes=3\nPowered by multimodal large language models, egocentric assistants on smart glasses promise to extend human memory by recalling details of daily life that people have forgotten. Yet everyday life is full of familiar routines whose details change from day to day. An assistant must distinguish these similar experiences and recall the right one when needed. Existing benchmarks rely on recorded histories, whose routines are fixed and which are costly to extend, leaving a key question open: can memory methods recognize daily routines and detect deviations as similar days accumulate? To answer it, we present EgoSandbox, a scalable framework that composes multi-day egocentric histories from existing recordings according to configurable schedules and automatically generates grounded question-answe",
+    "published": 1797620400.0,
+    "ai_summary": "- **意义**：回应“随相似日程累积，记忆方法能否区分各天经历并识别偏差”这一开放问题，弥补现有固定录制基准难扩展的不足。\n- **做了什么**：提出 EgoSandbox 框架，按可配置日程将现有录像组合成多日第一视角历史，并自动生成有依据的问答评测。\n- **用途**：面向智能眼镜/第一视角助手的记忆研究，用于评测日程识别与偏差检测，相关开发者最值得关注。"
+  },
   "a899645a1a4176d6": {
     "guid": "a899645a1a4176d6",
     "source_id": "google-ai-blog",
@@ -4387,16 +4399,27 @@
     "published": 1797447600.0,
     "ai_summary": "- **意义**：解决零样本目标导航中“路过目标区域却错过目标、无法回溯”的痛点，让探索不再只朝未探索区域推进。\n- **做了什么**：提出SAFARI，将支持共享功能的邻近物体增量聚合为功能区域，形成紧凑局部功能上下文，并引入VLM引导的目标自适应搜索。\n- **用途**：面向在未知环境中寻找目标物体的机器人导航，值得具身智能与零样本导航研究者关注。"
   },
-  "1618d253682d5bc9": {
-    "guid": "1618d253682d5bc9",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "What does utm_source=chatgpt.com on a visit prove? Measurements on one site, December 2026 (↑1)",
-    "link": "https://huggingface.co/papers/2612.28568",
-    "original_text": "arXiv:2612.28568 · upvotes=1\nPublic sources read the address tag utm_source=chatgpt.com on a visit as a sign that ChatGPT used the page as a source, or as proof that the link came from a ChatGPT answer. We tested whether ChatGPT added the tag to the links it displayed in conditions fixed in advance, using clicks we made ourselves on one small, new website in December 2026, with each plan written to a timestamped repository before its first ask. On ChatGPT's web app (signed in, free plan), every click on the link in an answer that had opened our page arrived with the tag and no referrer (20 of 20; exact 95% interval 83% to 100%). The tag is part of the link's address: a link copied out of the answer kept it (10 of 10), as did the link on a shared-chat page in the owner's browser (3 of 3). When we pasted a full address ",
-    "published": 1797447600.0,
-    "ai_summary": "- **意义**：挑战“utm_source=chatgpt.com 即证明访问来自 ChatGPT”的通行解读，揭示该证据并不可靠。\n- **做了什么**：预注册方案下在自建网站实测：20/20 点击带标签且无 referrer，复制或分享链接仍保留该标签（10/10、3/3）。\n- **用途**：提醒流量分析与媒体核查者——标签内嵌于 URL、随复制传播，不能单独证明来源为 ChatGPT。"
+  "144b7640ff1d5d48": {
+    "guid": "144b7640ff1d5d48",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Rewind – iPhone app that turns your photos into films, stories and maps",
+    "link": "https://apps.apple.com/us/app/rewind-film/id6828028461",
+    "original_text": "Comments",
+    "published": 1798462953.0,
+    "ai_summary": "- **意义**：以新形式激活用户既有照片库，将静态回忆转化为可观看、可探索的叙事内容。\n- **做了什么**：团队推出 iPhone 应用 Rewind，可将用户照片生成为影片、故事及地图形式的可视化作品。\n- **用途**：适合希望重新回味照片回忆的 iPhone 用户；开发者可关注其产品思路与实现方式。"
+  },
+  "0d9a8d6a997cad15": {
+    "guid": "0d9a8d6a997cad15",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Vim.ttf, Vim in a font, because why not",
+    "link": "https://skorokithakis.github.io/vim.ttf/",
+    "original_text": "Comments",
+    "published": 1798462753.0,
+    "ai_summary": "- **意义**：把完整 Vim 编辑器塞进单个字体文件，突破了软件载体的常规边界，极具想象力的趣味实验。\n- **做了什么**：作者将 Vim 文本编辑器封装为 .ttf 字体文件，并通过 GitHub Pages 在线发布供人体验。\n- **用途**：加载该字体文件即可使用 Vim，适合 Vim 爱好者及对字体技术与极客项目感兴趣的开发者。"
   },
   "df216889769a6cc9": {
     "guid": "df216889769a6cc9",
@@ -4518,6 +4541,17 @@
     "original_text": "Comments",
     "published": 1798420068.0,
     "ai_summary": "- **意义**：将美国名义薪资按 BEA 生活成本换算为真实购买力，弥补常见薪资统计忽视地区差异的问题。\n- **做了什么**：上线 SalaryData 网站，提供经 BEA 生活成本调整的美国工资数据，并纳入 H-1B 申报的薪资记录。\n- **用途**：适合求职者比较不同地区的实际收入水平，或查证雇主 H-1B 申报薪酬作为谈判参考。"
+  },
+  "8a5dab2712528107": {
+    "guid": "8a5dab2712528107",
+    "source_id": "tldr-ai",
+    "source_name": "TLDR AI",
+    "channel": "ai-engineering",
+    "title": "Elon tweets Grok secrets 🤖, SSI preps launch 🚀, Opus 5.6 overcaution ⚠️",
+    "link": "https://tldr.tech/ai/2026-12-28",
+    "original_text": "Elon tweets Grok secrets 🤖, SSI preps launch 🚀, Opus 5.6 overcaution ⚠️",
+    "published": 1798416000.0,
+    "ai_summary": "- **意义**：三条动态同日聚焦头部AI：马斯克自曝Grok内幕、SSI筹备亮相、Opus 5.6过度谨慎引讨论，折射竞争与模型行为新动向。\n- **做了什么**：马斯克在推特披露Grok相关信息；Safe Superintelligence筹备发布产品；Opus 5.6被指过度谨慎。\n- **用途**：适合追踪大模型前沿的开发者与投资人快速把握行业风向及模型安全权衡议题。"
   },
   "0defab1425c0ba66": {
     "guid": "0defab1425c0ba66",
