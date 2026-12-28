@@ -1,4 +1,15 @@
 {
+  "df51c6ee025cf360": {
+    "guid": "df51c6ee025cf360",
+    "source_id": "gh-trending-daily",
+    "source_name": "GH Trending Daily",
+    "channel": "trending-repos",
+    "title": "yushui2022/Moltskin-Browser (Python · 532 stars today)",
+    "link": "https://github.com/yushui2022/Moltskin-Browser",
+    "original_text": "Python · 532 stars today — Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+    "published": 1798493989.385478,
+    "ai_summary": "- **意义**：开源反检测指纹浏览器，为 AI Agent 提供本地化隐匿运行环境，今日 532 星登顶趋势。\n- **做了什么**：基于补丁版 Chromium 构建，提供隔离配置文件、代理支持与本地运行时。\n- **用途**：面向 Claude、GPT/Codex、Antigravity 及 MCP 等 AI 智能体的浏览任务场景。"
+  },
   "99da4deda69ff97a": {
     "guid": "99da4deda69ff97a",
     "source_id": "gh-trending-daily",
@@ -2188,17 +2199,6 @@
     "published": 1795767097.0,
     "ai_summary": "- **意义**：将静态 PDF 教材和故事转为可交互讲解的网页，把单向阅读升级为主动式学习体验。\n- **做了什么**：基于 Claude Code 和 OpenCode 的 AI 技能，将 PDF 教材、故事转化为带旁白、动画、随堂测验和学习进度追踪的网页。\n- **用途**：教师、家长与学生可借此快速把教材或故事做成互动课件，在 AI 编码工具中调用即可使用。"
   },
-  "cc41fbfc4a1527a1": {
-    "guid": "cc41fbfc4a1527a1",
-    "source_id": "gh-new-hot-ai",
-    "source_name": "GH New AI Repos (30d)",
-    "channel": "trending-repos",
-    "title": "gary23w/f-ck_data_brokers (★10909)",
-    "link": "https://github.com/gary23w/f-ck_data_brokers",
-    "original_text": "★10909 · Python · created 2026-11-26 — f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-    "published": 1795715587.0,
-    "ai_summary": "- **意义**：开源脚本让个人可自助对抗数据经纪商的隐私收集，上线约一个月即获逾1.09万星标。\n- **做了什么**：提供免费 Python 脚本，自动代表用户向各数据经纪商发送退出（opt-out）与数据删除请求。\n- **用途**：适合重视个人隐私的用户，运行脚本即可批量提交退出与删除申请，无需逐一手动联系。"
-  },
   "d7597511dc95dd38": {
     "guid": "d7597511dc95dd38",
     "source_id": "google-ai-blog",
@@ -2506,6 +2506,17 @@
     "original_text": "arXiv:2612.40950 · upvotes=0\nRobust 4D reconstruction and tracking are crucial for understanding the dynamic world. While recent feed-forward 4D models scale effectively on synthetic data, adapting them to real-world videos remains largely underexplored. Visual foundation models can provide rich and diverse pseudo-labels from real-world videos to complement training data; however, these labels are inherently noisy, redundant, and unevenly distributed across geometry and motion supervision. Thus, effectively transferring this real-world knowledge without causing imbalanced learning or capability degradation remains a critical challenge. We introduce SIFT-4D, a reinforcement learning framework for selective knowledge transfer from real-world videos. SIFT-4D combines motion-aware filtering and supervision with a lightwei",
     "published": 1798052400.0,
     "ai_summary": "- **意义**：突破前馈4D模型依赖合成数据、难以适配真实视频的瓶颈，提升动态世界理解的鲁棒性。\n- **做了什么**：提出强化学习框架SIFT-4D，结合运动感知过滤与监督，从基础模型伪标签中选择性迁移真实世界知识，避免噪声和不均衡学习。\n- **用途**：面向真实视频的4D重建与追踪任务，适合关注动态场景重建、视频理解方向的研究者。"
+  },
+  "7b0e4eee21ef8f75": {
+    "guid": "7b0e4eee21ef8f75",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Product Error Networks: A Deep Learning Framework for Probabilistic Bias Correction of Radar Rainfall Errors across CONUS (↑0)",
+    "link": "https://huggingface.co/papers/2612.40160",
+    "original_text": "arXiv:2612.40160 · upvotes=0\nGround radar networks supply near-real-time precipitation observations over large areas, providing essential decision support to transportation managers, aviators, hydrologists, and meteorologists across the contiguous United States (CONUS). For practical reasons, raw radar observations are processed into gridded datasets that enable additional applications to hydrologic modeling, water balance studies, and forecast validation. However, these products are known to degrade substantially in regions with coverage gaps and complex mountainous terrain, including large swaths of California and the Pacific Northwest. While machine learning methods have been proposed for deterministic bias correction, prior studies have been limited to regional or local scales and focus on daily rather than hourly",
+    "published": 1798052400.0,
+    "ai_summary": "- **意义**：首个面向全美本土（CONUS）的雷达降雨误差概率化深度学习订正框架，突破以往方法仅限区域尺度、只做确定性订正且仅达日尺度的局限。\n- **做了什么**：提出Product Error Networks，对雷达降雨网格产品的误差进行概率性偏差订正，应对覆盖缺口和复杂山区（如加州、太平洋西北）导致的精度退化。\n- **用途**：服务于交通、航空、水文、气象领域的实时降水决策，可用于水文建模、水量平衡研究与预报检验。"
   },
   "9a83fbafc3e75b79": {
     "guid": "9a83fbafc3e75b79",
@@ -4387,16 +4398,38 @@
     "published": 1797447600.0,
     "ai_summary": "- **意义**：以 Lean 4 零依赖模块（2,032 条机器验证定理）形式化确立符号计算与密码学相关算法的复杂度改进，结论可信可复现。\n- **做了什么**：结合不变量门控多模型发现与裸核 Lean 验证，证明六项结果，如 3×3 结式无除法电路降至 12 次通用乘法（原 15/65）。\n- **用途**：涉及零知识见证表优化（219 列，较 817 降 3.73 倍）、子集和算法等，适合密码工程与形式化验证研究者关注。"
   },
-  "f6ac927c08978a1d": {
-    "guid": "f6ac927c08978a1d",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "Amnesic Orchestration: Multi-Model Agentic Mathematical Discovery on Small Token Budgets (↑2)",
-    "link": "https://huggingface.co/papers/2612.29781",
-    "original_text": "arXiv:2612.29781 · upvotes=2\nCurrent autonomous research systems follow two designs: single-model extended thinking that runs one continuous reasoning trace for hours per problem, or context-engineered multi-agent loops that pass growing narrative summaries across turns. We audit 809 long-context sessions (74,175 planner steps, 123,786 tool calls) and 44 cross-platform transcripts (82.14 MB). Exact file-edit recall stays flat through 510k active prompt tokens (98.11% above 500k versus 98.34% at 100k to 200k, r = +0.0081). Long sessions stall from Frame Lock. Past 200k transcript characters, one untested reduction stop cuts subsequent tool calls by 32.4%, and auto-compaction copies dead coordinate choices and unproved impossibility claims into every restart. We present Amnesic Orchestration, an operating method impleme",
-    "published": 1797447600.0,
-    "ai_summary": "- **意义**：实证挑战“长上下文=强推理”——编辑召回在51万token内持平（98.11% vs 98.34%），长会话反因Frame Lock停滞。\n- **做了什么**：审计809个会话与44份记录，发现自动压缩将死坐标与未证“不可能”结论复制进重启，提出Amnesic Orchestration方法。\n- **用途**：面向自主数学发现/研究系统开发者，指导以小token预算编排多模型代理，规避上下文污染与浪费。"
+  "db9ca6b74b9cce01": {
+    "guid": "db9ca6b74b9cce01",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Learn to crew and skipper a yacht - theory and 3D simulated exercises",
+    "link": "https://yacht-simulator.up.railway.app",
+    "original_text": "Comments",
+    "published": 1798490137.0,
+    "ai_summary": "- **意义**：用在线 3D 模拟降低游艇驾驶学习门槛，可在虚拟环境中先行练习操船。\n- **做了什么**：上线浏览器版游艇模拟器，结合理论讲解与 3D 模拟练习两种学习方式。\n- **用途**：想学习担任船长或船员角色的新手，打开网页即可进行模拟操船训练。"
+  },
+  "593cd3d4503bc7ee": {
+    "guid": "593cd3d4503bc7ee",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Weight-space pruning - LLM agents prune models by editing weights",
+    "link": "https://research.bioscope.ai/posts/agentic-weight-space-pruning/",
+    "original_text": "Comments",
+    "published": 1798489768.0,
+    "ai_summary": "- **意义**：让 LLM 智能体直接在权重空间执行剪枝，为模型压缩提供了一条自动化、智能体驱动的新路径。\n- **做了什么**：展示了一种\"智能体权重空间剪枝\"方法，由 LLM 智能体通过直接编辑模型权重来完成剪枝。\n- **用途**：适合关注模型压缩、部署小型化及 LLM 智能体应用的工程师与研究者参考。"
+  },
+  "3b558cb384e305c0": {
+    "guid": "3b558cb384e305c0",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Denkink – the smoothest infinite canvas on the Mac, P2P and with agents",
+    "link": "https://denkink.app/",
+    "original_text": "Comments",
+    "published": 1798488144.0,
+    "ai_summary": "- **意义**：一款将无限画布、P2P 连接与 AI 智能体结合的 Mac 应用，探索更流畅的本地优先思考与协作方式。\n- **做了什么**：发布 Denkink，主打 Mac 上最流畅的无限画布体验，支持 P2P 互联并可接入智能体。\n- **用途**：适合在 Mac 上进行头脑风暴、可视化梳理思路，或希望脱离中心服务器直接协作的用户。"
   },
   "eae2d28dbf06b05d": {
     "guid": "eae2d28dbf06b05d",

@@ -5,8 +5,35 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml</link>
     <description>Simon Willison / Lil'Log / Anthropic Eng / DeepMind / Google Research / BAIR / TLDR AI / Ollama / HN / r/LocalLLaMA</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 28 Dec 2026 18:41:26 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 21:42:25 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[HN Show] Show HN: Learn to crew and skipper a yacht - theory and 3D simulated exercises</title>
+      <link>https://yacht-simulator.up.railway.app</link>
+      <guid isPermaLink="false">db9ca6b74b9cce01</guid>
+      <pubDate>Mon, 28 Dec 2026 20:35:37 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：用在线 3D 模拟降低游艇驾驶学习门槛，可在虚拟环境中先行练习操船。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：上线浏览器版游艇模拟器，结合理论讲解与 3D 模拟练习两种学习方式。</p>
+<p style='margin:4px 0'><strong>用途</strong>：想学习担任船长或船员角色的新手，打开网页即可进行模拟操船训练。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://yacht-simulator.up.railway.app'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Weight-space pruning - LLM agents prune models by editing weights</title>
+      <link>https://research.bioscope.ai/posts/agentic-weight-space-pruning/</link>
+      <guid isPermaLink="false">593cd3d4503bc7ee</guid>
+      <pubDate>Mon, 28 Dec 2026 20:29:28 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：让 LLM 智能体直接在权重空间执行剪枝，为模型压缩提供了一条自动化、智能体驱动的新路径。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：展示了一种&quot;智能体权重空间剪枝&quot;方法，由 LLM 智能体通过直接编辑模型权重来完成剪枝。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合关注模型压缩、部署小型化及 LLM 智能体应用的工程师与研究者参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://research.bioscope.ai/posts/agentic-weight-space-pruning/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Denkink – the smoothest infinite canvas on the Mac, P2P and with agents</title>
+      <link>https://denkink.app/</link>
+      <guid isPermaLink="false">3b558cb384e305c0</guid>
+      <pubDate>Mon, 28 Dec 2026 20:02:24 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：一款将无限画布、P2P 连接与 AI 智能体结合的 Mac 应用，探索更流畅的本地优先思考与协作方式。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：发布 Denkink，主打 Mac 上最流畅的无限画布体验，支持 P2P 互联并可接入智能体。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合在 Mac 上进行头脑风暴、可视化梳理思路，或希望脱离中心服务器直接协作的用户。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://denkink.app/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[HN Show] Show HN: Dines - A formally verified recursive DNS resolver</title>
       <link>https://github.com/MathieuBordere/dines</link>
@@ -519,33 +546,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：从零实现浏览器是少见的硬核工程实践，为理解浏览器底层工作原理提供开源参考。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：作者独立从零构建了一个名为 blood-browser 的浏览器，源码已开源在 GitHub。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合想研究浏览器实现或自研内核的开发者，可查阅仓库源码及 HN 评论区获取细节。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/context-dot-dev/blood-browser'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Zr – Ruby compiler written in Ruby</title>
-      <link>https://github.com/ryanseys/zr</link>
-      <guid isPermaLink="false">0e0b63f14c4f8667</guid>
-      <pubDate>Fri, 25 Dec 2026 21:17:37 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：用 Ruby 编写 Ruby 编译器，实现自举，对研究语言实现与编译原理有参考价值。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：开源了 Zr——一个以 Ruby 自身实现的 Ruby 编译器，代码托管在 GitHub。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合想了解编译器设计、Ruby 底层机制或自举项目的开发者阅读与实验。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/ryanseys/zr'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Rogue – Edit open-weight language models without using a refusal vector</title>
-      <link>https://github.com/italianconcerto/roguelm</link>
-      <guid isPermaLink="false">8589327438d1cd92</guid>
-      <pubDate>Fri, 25 Dec 2026 17:48:18 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：提供绕开“拒绝向量”方式直接编辑开放权重语言模型的路径，对模型行为定制与对齐机制研究有价值。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：开源了 Rogue 工具，可在不使用拒绝向量的前提下对开放权重语言模型进行编辑修改。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合研究模型内部机制、微调或定制本地开源模型行为的开发者与对齐研究人员，可从 GitHub 获取。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/italianconcerto/roguelm'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview</title>
-      <link>https://github.com/ErikHellman/kiri/</link>
-      <guid isPermaLink="false">d79ee04563f91859</guid>
-      <pubDate>Fri, 25 Dec 2026 17:15:56 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：macOS 原生编辑器将 SSH 远程编辑、GB 级大文件处理与 Markdown 实时预览集成于一体，填补常见编辑器的短板。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：开发者 ErikHellman 开源了 Kiri，支持直连 SSH 编辑远程文件、流畅打开超大文件并实时预览 Markdown。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合需远程改代码、处理大日志/数据文件或撰写文档的 macOS 开发者，可从 GitHub 获取使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/ErikHellman/kiri/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
   </channel>
 </rss>

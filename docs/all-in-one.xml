@@ -5,8 +5,44 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml</link>
     <description>精选 AI 一手信源与趋势仓库订阅源（Trendshift / GitHub Trending / HF Daily Papers / 模型与工程博客），每条保留原文并附 GLM-5.3-Flash 结构化中文导读。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 28 Dec 2026 18:41:26 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 21:42:25 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[GH Trending Daily] yushui2022/Moltskin-Browser (Python · 532 stars today)</title>
+      <link>https://github.com/yushui2022/Moltskin-Browser</link>
+      <guid isPermaLink="false">df51c6ee025cf360</guid>
+      <pubDate>Mon, 28 Dec 2026 21:39:49 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：开源反检测指纹浏览器，为 AI Agent 提供本地化隐匿运行环境，今日 532 星登顶趋势。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：基于补丁版 Chromium 构建，提供隔离配置文件、代理支持与本地运行时。</p>
+<p style='margin:4px 0'><strong>用途</strong>：面向 Claude、GPT/Codex、Antigravity 及 MCP 等 AI 智能体的浏览任务场景。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/yushui2022/Moltskin-Browser'>查看原文 ↗</a></p><p style='margin:0'>Python · 532 stars today — Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies &amp; local runtime for AI agents (Claude, GPT/Codex, Antigravity &amp; MCP).</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Learn to crew and skipper a yacht - theory and 3D simulated exercises</title>
+      <link>https://yacht-simulator.up.railway.app</link>
+      <guid isPermaLink="false">db9ca6b74b9cce01</guid>
+      <pubDate>Mon, 28 Dec 2026 20:35:37 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：用在线 3D 模拟降低游艇驾驶学习门槛，可在虚拟环境中先行练习操船。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：上线浏览器版游艇模拟器，结合理论讲解与 3D 模拟练习两种学习方式。</p>
+<p style='margin:4px 0'><strong>用途</strong>：想学习担任船长或船员角色的新手，打开网页即可进行模拟操船训练。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://yacht-simulator.up.railway.app'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Weight-space pruning - LLM agents prune models by editing weights</title>
+      <link>https://research.bioscope.ai/posts/agentic-weight-space-pruning/</link>
+      <guid isPermaLink="false">593cd3d4503bc7ee</guid>
+      <pubDate>Mon, 28 Dec 2026 20:29:28 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：让 LLM 智能体直接在权重空间执行剪枝，为模型压缩提供了一条自动化、智能体驱动的新路径。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：展示了一种&quot;智能体权重空间剪枝&quot;方法，由 LLM 智能体通过直接编辑模型权重来完成剪枝。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合关注模型压缩、部署小型化及 LLM 智能体应用的工程师与研究者参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://research.bioscope.ai/posts/agentic-weight-space-pruning/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Denkink – the smoothest infinite canvas on the Mac, P2P and with agents</title>
+      <link>https://denkink.app/</link>
+      <guid isPermaLink="false">3b558cb384e305c0</guid>
+      <pubDate>Mon, 28 Dec 2026 20:02:24 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：一款将无限画布、P2P 连接与 AI 智能体结合的 Mac 应用，探索更流畅的本地优先思考与协作方式。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：发布 Denkink，主打 Mac 上最流畅的无限画布体验，支持 P2P 互联并可接入智能体。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合在 Mac 上进行头脑风暴、可视化梳理思路，或希望脱离中心服务器直接协作的用户。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://denkink.app/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[Google AI Blog] 6 ways to stick to your 2027 resolutions with Search</title>
       <link>https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/</link>
@@ -879,42 +915,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Anthropic 官方开源的 Claude Code GitHub Action，今日新增 251 星，反映将 AI 编程智能体接入代码仓库流程的旺盛需求。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：以 TypeScript 实现的 GitHub Action，把 Claude Code 集成进 GitHub 工作流，支持在仓库中自动化调用。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合希望在自家仓库内集成 Claude Code 自动化能力的开发团队，可参考仓库文档部署使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/anthropics/claude-code-action'>查看原文 ↗</a></p><p style='margin:0'>TypeScript · 251 stars today — </p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Daily] google/or-tools (C++ · 127 stars today)</title>
-      <link>https://github.com/google/or-tools</link>
-      <guid isPermaLink="false">78017e78eac9a510</guid>
-      <pubDate>Sat, 26 Dec 2026 12:32:59 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Google 官方开源的运筹学工具库，优化求解领域的标杆项目，今日 127 stars 登上趋势榜。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：以 C++ 实现运筹学求解工具集，为复杂优化与组合决策问题提供建模求解能力。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合需要规划、调度、资源分配等优化决策的工程师与算法研究者，可直接集成使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/google/or-tools'>查看原文 ↗</a></p><p style='margin:0'>C++ · 127 stars today — Google&#x27;s Operations Research tools:</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Daily] 0x0funky/agent-sprite-forge (Python · 519 stars today)</title>
-      <link>https://github.com/0x0funky/agent-sprite-forge</link>
-      <guid isPermaLink="false">d4b3acc7de70db6f</guid>
-      <pubDate>Sat, 26 Dec 2026 12:32:59 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：用 AI Agent 技能把一句话需求变成 2D 游戏内容乃至可玩游戏，大幅降低游戏创作门槛。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提供 Python 编写的 Agent 技能，将请求转化为角色、动作、地图等素材，现可生成浏览器可玩的完整游戏。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合独立开发者快速验证游戏创意；该项目单日获 519 星，可在线直接体验生成结果。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/0x0funky/agent-sprite-forge'>查看原文 ↗</a></p><p style='margin:0'>Python · 519 stars today — Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Touch screens for Home Assistant – esphome / lvgl</title>
-      <link>https://github.com/MaxGramser/homeassistant_espscreen</link>
-      <guid isPermaLink="false">5c750274cde5e0ae</guid>
-      <pubDate>Sat, 26 Dec 2026 10:26:18 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为 Home Assistant 提供开源 DIY 触摸屏控制面板方案，可替代昂贵的商用智能面板。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：基于 ESPHome 与 LVGL 图形库开发 ESP 触摸屏项目，实现与 Home Assistant 的界面联动。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合想在墙上部署本地触摸控制面板的智能家居 DIY 玩家，配 ESP 设备与屏幕即可搭建。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/MaxGramser/homeassistant_espscreen'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Christmas Movie Town – find movie characters hidden in a small town</title>
-      <link>https://christmas.artconnects.club/</link>
-      <guid isPermaLink="false">28a15c5b8eba9be8</guid>
-      <pubDate>Sat, 26 Dec 2026 09:51:17 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将圣诞电影文化与“隐藏物体”互动玩法结合，是节日季的轻量创意 Web 项目。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：构建了一个圣诞主题小镇场景，用户可在其中寻找藏在各处的电影角色。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合圣诞季想找轻松互动体验的用户，也为节日小游戏开发者提供创意参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://christmas.artconnects.club/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
   </channel>
 </rss>

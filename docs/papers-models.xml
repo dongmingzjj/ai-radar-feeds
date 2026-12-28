@@ -5,7 +5,7 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml</link>
     <description>Hugging Face Daily Papers + HF Blog + OpenAI / Anthropic / Qwen / DeepSeek / Google AI / xAI 官方动态</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 28 Dec 2026 18:41:26 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 21:42:25 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>[Google AI Blog] 6 ways to stick to your 2027 resolutions with Search</title>
@@ -285,6 +285,16 @@ Visual generative models rely on incompatible VAEs, trapping decoders, super-res
 <p style='margin:4px 0'><strong>做了什么</strong>：提出强化学习框架SIFT-4D，结合运动感知过滤与监督，从基础模型伪标签中选择性迁移真实世界知识，避免噪声和不均衡学习。</p>
 <p style='margin:4px 0'><strong>用途</strong>：面向真实视频的4D重建与追踪任务，适合关注动态场景重建、视频理解方向的研究者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.40950'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.40950 · upvotes=0
 Robust 4D reconstruction and tracking are crucial for understanding the dynamic world. While recent feed-forward 4D models scale effectively on synthetic data, adapting them to real-world videos remains largely underexplored. Visual foundation models can provide rich and diverse pseudo-labels from real-world videos to complement training data; however, these labels are inherently noisy, redundant, and unevenly distributed across geometry and motion supervision. Thus, effectively transferring this real-world knowledge without causing imbalanced learning or capability degradation remains a critical challenge. We introduce SIFT-4D, a reinforcement learning framework for selective knowledge transfer from real-world videos. SIFT-4D combines motion-aware filtering and supervision with a lightwei</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Product Error Networks: A Deep Learning Framework for Probabilistic Bias Correction of Radar Rainfall Errors across CONUS (↑0)</title>
+      <link>https://huggingface.co/papers/2612.40160</link>
+      <guid isPermaLink="false">7b0e4eee21ef8f75</guid>
+      <pubDate>Wed, 23 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：首个面向全美本土（CONUS）的雷达降雨误差概率化深度学习订正框架，突破以往方法仅限区域尺度、只做确定性订正且仅达日尺度的局限。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出Product Error Networks，对雷达降雨网格产品的误差进行概率性偏差订正，应对覆盖缺口和复杂山区（如加州、太平洋西北）导致的精度退化。</p>
+<p style='margin:4px 0'><strong>用途</strong>：服务于交通、航空、水文、气象领域的实时降水决策，可用于水文建模、水量平衡研究与预报检验。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.40160'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.40160 · upvotes=0
+Ground radar networks supply near-real-time precipitation observations over large areas, providing essential decision support to transportation managers, aviators, hydrologists, and meteorologists across the contiguous United States (CONUS). For practical reasons, raw radar observations are processed into gridded datasets that enable additional applications to hydrologic modeling, water balance studies, and forecast validation. However, these products are known to degrade substantially in regions with coverage gaps and complex mountainous terrain, including large swaths of California and the Pacific Northwest. While machine learning methods have been proposed for deterministic bias correction, prior studies have been limited to regional or local scales and focus on daily rather than hourly</p></div>]]></description>
     </item>
     <item>
       <title>[OpenAI News] Animating worlds</title>
@@ -586,16 +596,6 @@ Reinforcement learning with verifiable rewards (RLVR) has advanced medical visio
 <p style='margin:4px 0'><strong>做了什么</strong>：提出 RwR，直接由高-低分辨率特征亲和度构建“oracle kernel”，按语义一致性聚合低分辨率特征，无需重构损失。</p>
 <p style='margin:4px 0'><strong>用途</strong>：为任意视觉基础模型恢复高分辨率特征，oracle kernel 已超越近期 SOTA，适合特征上采样研究者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.36271'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.36271 · upvotes=13
 Universal feature upsamplers recover high-resolution (HR) features from arbitrary vision foundation models (VFMs), which is done by aggregating low-resolution (LR) features with a predicted kernel. Here, the kernel alone determines how LR features are aggregated, making it a key component in universal feature upsampling. However, existing methods supervise the kernel only by proxy through an output-level reconstruction. This leaves room for shortcuts such as RGB appearance or spatial proximity. In constrast, we find that a desirable kernel that aggregates LR features by semantic coherence is already available: a kernel directly built from the HR-LR feature affinity. We refer to this as the oracle kernel and show that, oracle kernels already outperform recent state-of-the-art learned featur</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations (↑4)</title>
-      <link>https://huggingface.co/papers/2612.37754</link>
-      <guid isPermaLink="false">77b5e1917f8e9423</guid>
-      <pubDate>Mon, 21 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：首个统一自我中心世界模型，联合建模视频、头部相机轨迹与重力对齐全身运动的内在耦合，单一模型覆盖三项任务。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：将相机与身体姿态表示为类视频2D图（规范身体图含视野外身体），用具身塔耦合预训练视频Transformer联合处理。</p>
-<p style='margin:4px 0'><strong>用途</strong>：支持首帧+文本生成三信号、从视频反推相机与身体运动、按给定运动合成视频，适合具身智能与自我中心视频研究者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.37754'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.37754 · upvotes=4
-In an egocentric video, the wearer&#x27;s motion shapes both the camera trajectory and the visual observations, inherently coupling video, camera, and full-body motion. We present EgoUniVerse, a unified egocentric world model that jointly models video, metric head-camera trajectory, and gravity-aligned full-body motion. A single model handles three tasks: it generates all three signals from only a first frame and a text prompt, recovers camera and body motion from a video alone, and synthesizes video that follows a given camera and body motion. Our key idea is to represent camera and body pose as video-like 2D maps. We introduce a canonical body map that stores the full body, including the parts outside the view, and process the maps with an embodied tower coupled to a pretrained video transfor</p></div>]]></description>
     </item>
   </channel>
 </rss>
