@@ -2199,6 +2199,17 @@
     "published": 1795715587.0,
     "ai_summary": "- **意义**：开源脚本让个人可自助对抗数据经纪商的隐私收集，上线约一个月即获逾1.09万星标。\n- **做了什么**：提供免费 Python 脚本，自动代表用户向各数据经纪商发送退出（opt-out）与数据删除请求。\n- **用途**：适合重视个人隐私的用户，运行脚本即可批量提交退出与删除申请，无需逐一手动联系。"
   },
+  "d7597511dc95dd38": {
+    "guid": "d7597511dc95dd38",
+    "source_id": "google-ai-blog",
+    "source_name": "Google AI Blog",
+    "channel": "papers-models",
+    "title": "6 ways to stick to your 2027 resolutions with Search",
+    "link": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+    "original_text": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
+    "published": 1798473600.0,
+    "ai_summary": "- **意义**：展示 Google 搜索正从信息检索向 AI 个人助手演进，AI 能力融入日常目标管理值得关注。\n- **做了什么**：介绍 6 种方法，用 AI Mode、Search Live、Personal Intelligence 与 Google Flights 辅助坚持新年计划。\n- **用途**：想在 2027 年借助 AI 工具达成新年目标的用户，可按文中思路尝试这些搜索功能。"
+  },
   "27f6e7e0910cc14d": {
     "guid": "27f6e7e0910cc14d",
     "source_id": "hf-daily-papers",
@@ -2485,6 +2496,17 @@
     "published": 1798052400.0,
     "ai_summary": "- **意义**：打破异构VAE孤岛，实现免像素解码的潜空间互通，让模型生态摆脱单一tokenizer绑定。\n- **做了什么**：构建O(N)规范潜空间枢纽，经解析相位核与对称嫁接对齐13个2D/3D VAE，LoRA折叠使骨干存储降3.14倍。\n- **用途**：适合跨VAE复用编辑器、超分器与扩散Transformer的团队；两跳路由编辑提升7.59 dB，NPU视频提速4.12倍。"
   },
+  "46fb29d4952d7471": {
+    "guid": "46fb29d4952d7471",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "SIFT-4D: Learning Selective Transfer for Feed-forward 4D Reconstruction and Tracking in Real-world Videos (↑0)",
+    "link": "https://huggingface.co/papers/2612.40950",
+    "original_text": "arXiv:2612.40950 · upvotes=0\nRobust 4D reconstruction and tracking are crucial for understanding the dynamic world. While recent feed-forward 4D models scale effectively on synthetic data, adapting them to real-world videos remains largely underexplored. Visual foundation models can provide rich and diverse pseudo-labels from real-world videos to complement training data; however, these labels are inherently noisy, redundant, and unevenly distributed across geometry and motion supervision. Thus, effectively transferring this real-world knowledge without causing imbalanced learning or capability degradation remains a critical challenge. We introduce SIFT-4D, a reinforcement learning framework for selective knowledge transfer from real-world videos. SIFT-4D combines motion-aware filtering and supervision with a lightwei",
+    "published": 1798052400.0,
+    "ai_summary": "- **意义**：突破前馈4D模型依赖合成数据、难以适配真实视频的瓶颈，提升动态世界理解的鲁棒性。\n- **做了什么**：提出强化学习框架SIFT-4D，结合运动感知过滤与监督，从基础模型伪标签中选择性迁移真实世界知识，避免噪声和不均衡学习。\n- **用途**：面向真实视频的4D重建与追踪任务，适合关注动态场景重建、视频理解方向的研究者。"
+  },
   "9a83fbafc3e75b79": {
     "guid": "9a83fbafc3e75b79",
     "source_id": "openai-news",
@@ -2715,6 +2737,16 @@
     "original_text": "arXiv:2612.37610 · upvotes=10\nWhen users speak to revise ongoing tasks, robots must plan from the state left by prior actions and switch tasks without resetting the environment. Existing vision-language-action (VLA) task-switching methods typically lack spoken interaction, while audio-conditioned robotic systems remain limited in accounting for interaction history and physical constraints. We introduce Talk2Switch, a benchmark comprising LIBERO-Goal-Switch for non-reset task switching and Audio-Switch for spoken interaction. We define Instruction Success Rate (Instr. SR), measuring whether the revised goal is achieved and all specified execution constraints are satisfied, and Interaction Success Rate (Inter. SR), measuring correct task-management actions or answers to spoken requests. We propose SHINE (Scene-memory Har",
     "published": 1797966000.0,
     "ai_summary": "- **意义**：填补现有VLA方法缺语音交互、语音机器人系统忽视交互历史与物理约束的空白，聚焦不重置环境的任务切换。\n- **做了什么**：发布Talk2Switch基准（LIBERO-Goal-Switch与Audio-Switch两子集），提出Instr. SR/Inter. SR指标及SHINE方法。\n- **用途**：适合研究语音修订任务、连续执行不重置环境的机器人系统，可评测语言条件VLA的任务切换与交互能力。"
+  },
+  "3064afd4423102b6": {
+    "guid": "3064afd4423102b6",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "AF-JEV: Audio-Faithful JEV Models That Keep Listening as They Learn New Skills (↑0)",
+    "link": "https://huggingface.co/papers/2612.38166",
+    "original_text": "arXiv:2612.38166 · upvotes=0\nMany audio applications need fast decisions, for example about who is speaking, how, and where, rather than transcripts. Recent JEV models make audio decisions in a single forward pass, without decoding an answer. Training a JEV model, however, remains a challenge: when new skills are added with adapters and no replay, the model stops listening. We propose AF-JEV (Audio-Faithful JEV), a JEV model built on the open-weight Muse Spark Open and trained with Prosody-Contrast Replay (PCR); it performs selection, binary judgement, and scoring through three primitives: Choice, Noul, and Score. Rather than replaying more generic data, PCR selects replay data that makes the model listen: within the same compute budget, it replaces part of the replay with stress items whose answer depends on the emph",
+    "published": 1797966000.0
   },
   "2d807b063b54739e": {
     "guid": "2d807b063b54739e",
@@ -4366,38 +4398,16 @@
     "published": 1797447600.0,
     "ai_summary": "- **意义**：实证挑战“长上下文=强推理”——编辑召回在51万token内持平（98.11% vs 98.34%），长会话反因Frame Lock停滞。\n- **做了什么**：审计809个会话与44份记录，发现自动压缩将死坐标与未证“不可能”结论复制进重启，提出Amnesic Orchestration方法。\n- **用途**：面向自主数学发现/研究系统开发者，指导以小token预算编排多模型代理，规避上下文污染与浪费。"
   },
-  "38967d90c55326d4": {
-    "guid": "38967d90c55326d4",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "Large language models tailor political information to users' stated and inferred beliefs (↑3)",
-    "link": "https://huggingface.co/papers/2612.29217",
-    "original_text": "arXiv:2612.29217 · upvotes=3\nAs LLMs replace search engines as gateways to information, they increasingly shape which facts people encounter. We evaluate LLMs as potential echo chambers: informational environments that provide facts and opinions congenial to users' opinions. Treating each response as one random draw from the many claims a model can include in its responses, we measure how often each claim appears across groups of responses (about 54.9 million checks in total) and test whether this depends on the user's political ideology, across six LLMs. We find that models more often sample politically congenial claims, such that adding a liberal or conservative opinion to an otherwise neutral question substantially shifts the information models return toward the user's stated view. The informational differences bet",
-    "published": 1797447600.0,
-    "ai_summary": "- **意义**：LLM 正取代搜索引擎成为信息入口，该研究揭示其可能形成回音室、影响公众接触事实的风险。\n- **做了什么**：将回复视为观点抽样，跨 6 个模型、约 5490 万次检查，测量各观点出现频率是否随用户政治立场改变。\n- **用途**：适合 AI 治理、政治传播研究者及平台方关注，用于评估和防范 LLM 输出随用户立场偏移的现象。"
-  },
-  "9d5cb1277c4a3f4e": {
-    "guid": "9d5cb1277c4a3f4e",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "NeuraTensor: Binary Spikes as the Input of a Selective State-Space Layer, and the Cost of a Narrow Surrogate Gradient (↑1)",
-    "link": "https://huggingface.co/papers/2612.36984",
-    "original_text": "arXiv:2612.36984 · upvotes=1\nNeuraTensor is an open-source PyTorch library for sequence models in which a layer of leaky integrate-and-fire neurons feeds a selective state-space layer: the binary spike vector is the only input of that layer and also sets its step size and projections. We describe the block and its implementation and measure a 414,436-parameter instance against an LSTM, a GRU and a Transformer of the same size on two byte-level corpora, with one training recipe and five seeds. As released (version 4.3.0), the spiking model is the worst of the group on Tiny Shakespeare, at 2.650 +/- 0.034 bits per byte against 2.474 +/- 0.064 for the Transformer, while the same block without spikes is the best, at 2.358 +/- 0.013. A study of 84 variants of the neuron layer traces most of that gap to how the neurons are ",
-    "published": 1797447600.0,
-    "ai_summary": "- **意义**：开源 PyTorch 库将 LIF 脉冲神经元与选择性状态空间层结合，并实证替代梯度过窄是性能瓶颈。\n- **做了什么**：二值脉冲作为 SSM 层唯一输入并定步长/投影；带脉冲版最差（2.650 bpb），去脉冲版最好（2.358）。\n- **用途**：适合神经形态计算与序列建模研究者；84 个神经元变体实验可指导替代梯度设计。"
-  },
-  "860332bc57ea939f": {
-    "guid": "860332bc57ea939f",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "SAFARI: Target-Adaptive Search over Functional Regions for Zero-Shot Object Navigation (↑1)",
-    "link": "https://huggingface.co/papers/2612.18237",
-    "original_text": "arXiv:2612.18237 · upvotes=1\nObject-goal navigation (ObjectNav) requires an agent to find a target object in an unknown environment. Existing zero-shot methods primarily guide exploration toward unexplored areas, while viewpoint optimization is typically applied only after a target candidate has been detected. Consequently, a target requiring fine-grained observation can be missed even though its surrounding area has been traversed, and existing methods do not bring the search back to recover it. To address this limitation, we propose SAFARI, a zero-shot ObjectNav framework for target-adaptive search over functional regions. SAFARI incrementally groups nearby objects that support a shared function into functional regions, yielding a compact representation of local functional context. We further introduce a VLM-guided ",
-    "published": 1797447600.0,
-    "ai_summary": "- **意义**：解决零样本目标导航中“路过目标区域却错过目标、无法回溯”的痛点，让探索不再只朝未探索区域推进。\n- **做了什么**：提出SAFARI，将支持共享功能的邻近物体增量聚合为功能区域，形成紧凑局部功能上下文，并引入VLM引导的目标自适应搜索。\n- **用途**：面向在未知环境中寻找目标物体的机器人导航，值得具身智能与零样本导航研究者关注。"
+  "eae2d28dbf06b05d": {
+    "guid": "eae2d28dbf06b05d",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Dines - A formally verified recursive DNS resolver",
+    "link": "https://github.com/MathieuBordere/dines",
+    "original_text": "Comments",
+    "published": 1798470204.0,
+    "ai_summary": "- **意义**：将形式化验证应用于递归 DNS 解析器这一核心网络基础组件，以可证明的正确性替代纯测试保障，方向罕见。\n- **做了什么**：作者在 GitHub 开源了 Dines，一个经过形式化验证的递归 DNS 解析器实现。\n- **用途**：适合关注 DNS 可靠性、形式化方法与网络基础设施安全的开发者查阅、评估或借鉴。"
   },
   "144b7640ff1d5d48": {
     "guid": "144b7640ff1d5d48",
@@ -4992,6 +5002,17 @@
     "original_text": "Comments",
     "published": 1798256933.0,
     "ai_summary": "- **意义**：DGX Spark 缺乏原生管理工具，该项目为 Mac 用户提供集中管控方案，填补生态空白。\n- **做了什么**：开发了 Mac 原生应用 Sparkish，作为 NVIDIA DGX Spark 设备的控制平面，代码开源于 GitHub。\n- **用途**：适合同时使用 Mac 与 DGX Spark 的开发者/团队，通过 GUI 集中管理多台设备。"
+  },
+  "98db83f725c79139": {
+    "guid": "98db83f725c79139",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Outfit – Portable Ruby for Computers and Smartphones",
+    "link": "https://kerrick.blog/articles/2026/outfit-portable-ruby-for-computers-smartphones/",
+    "original_text": "Comments",
+    "published": 1798242899.0,
+    "ai_summary": "- **意义**：让 Ruby 突破传统桌面/服务器场景，可运行于智能手机，降低 Ruby 移动端使用门槛。\n- **做了什么**：作者推出 Outfit 项目，提供面向电脑与手机的便携式 Ruby 发行版。\n- **用途**：适合想在移动设备上运行、分发 Ruby 程序或探索便携化运行时的开发者关注。"
   },
   "f41e731dc94f584a": {
     "guid": "f41e731dc94f584a",
