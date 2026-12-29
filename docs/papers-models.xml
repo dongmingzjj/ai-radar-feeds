@@ -5,7 +5,7 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml</link>
     <description>Hugging Face Daily Papers + HF Blog + OpenAI / Anthropic / Qwen / DeepSeek / Google AI / xAI 官方动态</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 29 Dec 2026 12:45:35 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 15:46:01 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>[Google AI Blog] 6 ways to stick to your 2027 resolutions with Search</title>
@@ -97,6 +97,46 @@ Cross-architecture kernel migration requires both functional correctness and hig
 In speculative decoding, a small drafter predicts several tokens ahead, and the target model checks them in one pass. On long inputs, attending to the whole input needs long-context training and a growing KV cache, while a sliding window drops the text before it. We find that the target, which has already read the whole input, can read for the drafter with one group of its attention heads: from 4K to 1M tokens, this group attends mostly to the sentence that holds the answer while the target writes it. From this finding, we build LEND (learn near, borrow far), in which draft layers attend to the latest tokens and borrow the far context through frozen copies of these heads, which read the target&#x27;s KV cache. LEND leaves the training of parallel drafters such as DFlash and DSpark unchanged: tr</p></div>]]></description>
     </item>
     <item>
+      <title>[HF Daily Papers] CodeWM-RL: Training a Small Language Model to Write Executable World Models from Verifier Feedback (↑1)</title>
+      <link>https://huggingface.co/papers/2612.44518</link>
+      <guid isPermaLink="false">cb34bf01ef961dfc</guid>
+      <pubDate>Sun, 27 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：让小模型从随机游玩日志学写“可执行世界模型”供规划器使用，破解微调与RL的三大失效模式，是模型驱动规划的新路线。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出CodeWM-RL，针对回放偏捷径、RL损奖励预测、预测准≠规划好等问题，用匹配信号（如平衡稀有交互的回放奖励）分部训练程序。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合需要用代码模拟环境响应、支持智能体规划的场景；关注世界模型、RL与代码生成交叉方向的研究者值得留意。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.44518'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.44518 · upvotes=1
+An executable world model is a program that simulates how an environment responds to actions, so that a planner can use it to act. We train small open models to write such programs from a short log of random play, but standard fine-tuning and reinforcement learning fall short for three reasons. First, exact replay of the log favors shortcut programs that ignore rare interactions such as picking up a key. Second, reinforcement learning improves the prediction of state changes but harms the prediction of rewards, which random play rarely reveals. Third, more accurate transition prediction does not mean better planning. We propose CodeWM-RL, which trains each part of the program with the signal that can teach it: a replay reward that weighs rare interactions equally, the fine-tuned model with</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Gamma-Zero (γ_0): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation (↑6)</title>
+      <link>https://huggingface.co/papers/2612.44265</link>
+      <guid isPermaLink="false">6451f73bc8e8f64d</guid>
+      <pubDate>Sun, 27 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：以“同一手物交互可由不同全身动作实现”为切入点，用易采集的人类第一视角演示替代昂贵的全身机器人演示数据，降低人形全身操控学习成本。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出由粗到细的世界-动作模型 γ_0，在三个抽象层级上运行，从大规模人类自我中心演示中学习交互先验，引导全身动作生成。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于人形机器人移动与操控协同的全身控制研究，适合具身智能、模仿学习方向的团队关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.44265'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.44265 · upvotes=6
+Humanoid whole-body loco-manipulation requires continuous coordination between how a robot moves through its environment and how it interacts with objects. Learning such coordination across diverse tasks and environments remains challenging, particularly given the cost of collecting large-scale whole-body demonstrations. In this report, we present γ_0, a coarse-to-fine world-action model for humanoid whole-body loco-manipulation. Our approach builds on the observation that the same hand-object interaction can be realized through different whole-body motions. This flexibility allows us to learn interaction priors from large-scale egocentric human demonstrations and use them to guide whole-body motion generation. γ_0 operates at three levels of abstraction. System 2 jointly predicts future e</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] OMNIVIA Technical Report (↑4)</title>
+      <link>https://huggingface.co/papers/2612.45296</link>
+      <guid isPermaLink="false">29c510b813ca67b0</guid>
+      <pubDate>Sun, 27 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：首个开源俄语全双工全模态实时对话系统，填补该语言生态空白。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：Thinker+Talker串联架构：3B全双工语音模型边听边说、80ms响应打断、支持声音克隆；语言模型升级无需重训语音。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合开发俄语实时语音助手；关注全双工语音交互与多模态系统的研究者、开发者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.45296'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.45296 · upvotes=4
+We present OMNIVIA, the first open-source Russian omni-modal system for real-time full-duplex dialogue. The system is built on a tandem architecture combining an external language model, Thinker, with a 3B-parameter full-duplex speech model, Talker. While Thinker prepares a response, analyzes a video stream, or invokes external tools, Talker continues interacting with the user. Talker can simultaneously listen and speak, sustain the conversation with short backchannels, and react to interruptions with an 80 ms control step. This tandem architecture makes it possible to expand the assistant&#x27;s intellectual capabilities without retraining the speech model. The system also supports voice cloning from an audio sample. To train Talker, we developed two large-scale data preparation pipelines: one</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Code2Pref: Visual Code as an Interface for Constructing Multimodal Preference (↑7)</title>
+      <link>https://huggingface.co/papers/2612.45136</link>
+      <guid isPermaLink="false">75207404980f35ee</guid>
+      <pubDate>Sun, 27 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：奖励模型可靠性依赖偏好数据，现有人工采集成本高且难以针对特定失败模式，此工作提供新思路。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：以SVG程序为接口，将视觉属性暴露为可编辑结构，从提示词派生可执行约束来构建多模态偏好数据。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于训练和评估视觉生成模型的奖励模型，从事生成模型对齐研究的团队值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.45136'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.45136 · upvotes=7
+Reward models are essential for evaluating and aligning visual generative models, and their reliability is largely determined by the preference data used to train them. Human preference datasets are costly to collect and typically rely on post-hoc comparisons of sampled images, which provide limited supervision on specific failure modes. Meanwhile, recent methods that extract rubrics or synthesize negatives through natural language offer no direct check in the visual space. To address these limitations, we introduce Code2Pref, which uses visual code as an interface for constructing multimodal preference data. Building on SVG programs that render directly into images while exposing visual attributes as editable structure, Code2Pref derives executable constraints from a prompt, generates pre</p></div>]]></description>
+    </item>
+    <item>
       <title>[HF Daily Papers] Sim-to-Real Distillation and Adapter Scaling for Autonomous Laboratory Agents (↑2)</title>
       <link>https://huggingface.co/papers/2612.44020</link>
       <guid isPermaLink="false">8cac3f83b2864b80</guid>
@@ -155,6 +195,16 @@ We introduce Chronicle and WavAgentBench, a unified data synthesis, post-trainin
 <p style='margin:4px 0'><strong>做了什么</strong>：提出TerraWeld，先以TerraAlign逐块深度对齐建立几何脚手架，再用TerraInit前馈高斯预测器按位置逐步焊接视觉细节。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适用于世界生成与新视角渲染，最值得3D重建、世界模型方向的研究者与开发者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.42213'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.42213 · upvotes=11
 World generation requires high-quality novel views as well as persistent 3D reconstructions that preserve scene structure and texture detail at novel viewpoints. We present TerraWeld, which reconstructs persistent 3D Gaussian scenes from sparse generated panoramas by first building a geometric scaffold and then welding visual details into it one location at a time. We refine geometry predicted by a camera-conditioned feed-forward 3D reconstruction model through patch-wise depth alignment (TerraAlign) to reduce cross-view surface separation and establish a coherent scene scaffold. A tailored feed-forward Gaussian predictor (TerraInit) then initializes scene attributes to improve rendering at novel viewpoints while preserving the recovered geometry. For scene refinement, our location-wise sc</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Position Without Positional Embeddings: A Directional Mechanism in NoPE Transformers (↑2)</title>
+      <link>https://huggingface.co/papers/2612.41896</link>
+      <guid isPermaLink="false">3e7168cb1c8c27b9</guid>
+      <pubDate>Thu, 24 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：揭示无位置编码Transformer仍能恢复绝对位置的内在机制，纠正“方差信号”旧解释忽略LayerNorm的盲点。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：识别出基于共享BOS token的两层机制：首层将BOS方向写入各位置，次层BOS注意力份额随位置递减。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合研究位置编码与Transformer可解释性的学者，为理解及设计无位置编码架构提供依据。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.41896'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.41896 · upvotes=2
+Autoregressive Transformers without positional embeddings (NoPE) can recover absolute position. A common explanation is that the causal attention can create a position-dependent variance signal, but this ignores LayerNorm which removes per-token scale. We identify a two-layer mechanism that encodes position in the attention weight on a shared beginning-of-sequence (BOS) token. Because BOS participates in every prefix, the first attention layer writes the BOS direction into every position. The first layer&#x27;s MLP with its succeeding LayerNorm then makes the BOS projection nearly constant across later tokens while keeping it distinct at BOS. In the second layer, each additional token contributes roughly the same amount to the attention denominator, so the share of attention paid to BOS decreas</p></div>]]></description>
     </item>
     <item>
       <title>[HF Daily Papers] Organizational AGI: From Autonomous Agents to Self-Evolving Organizations (↑4)</title>
@@ -551,56 +601,6 @@ Disaggregated asynchronous RL (Async RL) assigns training and rollout to dedicat
 <p style='margin:4px 0'><strong>做了什么</strong>：构建覆盖驾驶、室内、桌面场景的基准，评估VLM将真实场景重建为可执行3D程序，联合考察几何、语义与视觉保真度。</p>
 <p style='margin:4px 0'><strong>用途</strong>：经Sim2Sim2Sim与Real2Sim2Real实验验证实用性，适合评测VLM空间理解与3D重建能力的研究者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.39846'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.39846 · upvotes=2
 We introduce Spatial Coding First Exam, a benchmark for evaluating the native spatial coding capabilities of vision-language models (VLMs) in metric space. The benchmark assesses the ability of VLMs to reconstruct real-world scenes as executable 3D programs across driving, indoor, and tabletop environments, jointly evaluating geometric, semantic, and visual fidelity. Our results show that GPT-6.3 Astra, given a single uncalibrated RGB image, outperforms all five evaluated dedicated depth models in both macro-average AbsRel and δ_1 across six datasets. To establish the practical relevance of spatial coding, we further conduct Sim2Sim2Sim and Real2Sim2Real experiments. Across all three simulated domains, depth-assisted reconstruction reduces mean geometric errors and improves aggregate downs</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets (↑6)</title>
-      <link>https://huggingface.co/papers/2612.39800</link>
-      <guid isPermaLink="false">0b1d252bcbcb10d9</guid>
-      <pubDate>Tue, 22 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：现有3D生成多为静态资产，难以用于物理仿真与具身学习，该工作打通了生成式3D到仿真可用可动资产的空白。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出自底向上自回归框架，将细粒度几何部件与刚体运动学链接建模为分层相连的两级，统一生成仿真就绪的可动3D资产。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用于物理仿真与具身学习场景，需要可参与模拟的可动3D资产的机器人与具身智能研究者值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.39800'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.39800 · upvotes=6
-Recent advances in 3D generation have enabled high-quality object synthesis, yet most generated assets remain static, limiting their use in physical simulation and embodied learning. A simulation-ready articulated asset must specify not only its geometry and appearance, but also how its components are organized, how they move, and which physical properties govern their interactions. Existing approaches often recover articulation after geometry generation or represent geometric parts and kinematic links at the same granularity, making it difficult to preserve fine details while maintaining a compact physical structure. We present a bottom-up autoregressive framework that models fine-grained geometric components and rigid kinematic links as distinct but connected levels, enabling the unified</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence (↑4)</title>
-      <link>https://huggingface.co/papers/2612.38897</link>
-      <guid isPermaLink="false">11cf60ffb0e4c96b</guid>
-      <pubDate>Tue, 22 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：以视频码流编码代价驱动高效视觉分词，推动多模态模型迈向全帧率流式智能。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：发布4B/9B模型OV2.5，共享权重统一离线与流式视频理解，经编解码分词支持最高30fps流式，APC按编码代价选活跃块。</p>
-<p style='margin:4px 0'><strong>用途</strong>：面向计算机操作智能体、具身AI等高帧率连续感知场景，适合流式多模态研究者与实践者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.38897'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.38897 · upvotes=4
-High-frame-rate visual perception is important for computer-use agents and embodied AI. For example, GPT-6.3 Astra can perceive motion directly from video and revisit key moments at a higher frame rate. This requires efficient encoding of dense visual inputs and continuous perception during response generation. To this end, we present LLaVA-OneVision-2.5 (OV2.5), a family of 4B and 9B multimodal models that unify offline and streaming video understanding with shared weights and support full-frame-rate streaming at up to 30 fps through codec-based tokenization. Specifically, Adaptive Peak-Canvas (APC) uses coding costs from the video bitstream to select the most active block at each spatial location across frames, ensuring full spatial coverage within a fixed visual token budget. During str</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] WorldVerse: Any Views To Compose, One World To Traverse (↑19)</title>
-      <link>https://huggingface.co/papers/2612.39578</link>
-      <guid isPermaLink="false">55ef06a34bf50be9</guid>
-      <pubDate>Tue, 22 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：统一视角合成与轨迹生成两种范式，实现稀疏视角下连贯的3D世界遍历与跨视角一致性。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出视频扩散模型WorldVerse，以帧级VAE潜变量和双向联合注意力一次生成离散/连续/混合视角布局，并设计RankRoPE位置编码。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合需要精确相机控制、多路线遍历与回访一致性的生成式世界建模研究与开发。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.39578'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.39578 · upvotes=19
-Generative world modeling transforms limited observations into a coherent 3D world for traversal across sparse views, continuous trajectories, and multiple routes. View-based models synthesize separated views without guaranteeing trajectory smoothness, whereas trajectory-based video models waste computation on transition frames and weaken consistency across routes and revisits. We introduce WorldVerse, a versatile video-diffusion world model unifying precise camera control, flexible view organization, and consistent cross-view synthesis through three designs. First, frame-wise VAE latents and bidirectional joint attention decouple views from sequential clips to compose discrete, continuous, and hybrid layouts in one pass. Second, Rank-Based Rotary Positional Encoding (RankRoPE) replaces fr</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts (↑3)</title>
-      <link>https://huggingface.co/papers/2612.39741</link>
-      <guid isPermaLink="false">863c22c2e7ce956f</guid>
-      <pubDate>Tue, 22 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：填补模型合并方法空白，首次针对RLVR强化专家的更新结构，揭示低精度下表观稀疏与专家间能量异质两大关键特性。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出DESA，基于送达能量进行谱分配，纠正现有谱方法因稀疏失效导致的能量供给不均及合并后按轴恢复受损问题。</p>
-<p style='margin:4px 0'><strong>用途</strong>：将多个RLVR专家免再训练、零推理开销合并为单一模型，值得模型合并与可验证奖励强化学习研究者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.39741'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.39741 · upvotes=3
-Model merging provides a practical way to combine multiple experts into a single model without retraining or increasing inference cost. However, existing merging methods are largely developed for supervised fine-tuning and do not account for the distinctive structure of reinforcement learning with verifiable rewards (RLVR) updates. We show that RLVR task vectors exhibit two properties that are especially important for merging: (i) apparent sparsity under low-precision representation, and (ii) substantial heterogeneity in update energy across experts. These properties make sparsification-based heuristics unreliable and cause existing spectral methods to impose an uneven, supply-determined allocation of delivered energy, which strongly affects axis-wise recovery after merging. Motivated by t</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Big Agent is Watching You: An Empirical Study of Things That Should Probably Not Work (↑8)</title>
-      <link>https://huggingface.co/papers/2612.39025</link>
-      <guid isPermaLink="false">5f5c5d95293893ba</guid>
-      <pubDate>Tue, 22 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：首次系统验证通用编码智能体能否端到端破解侧信道信息，揭示电表、音频节奏等隐蔽泄露的现实风险。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：发布BenchImpossible基准，涵盖5类真实场景60项推断任务，智能体须自主设计并实现方法还原隐藏信息。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合安全与情报方向研究者评估智能体推断力；15个配置中GPT-6.3 Astra平均通过率达77.2%。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.39025'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.39025 · upvotes=8
-Your electricity meter may know when you leave home. Your snack bag may remember the music playing nearby. Even the rhythm of an AI&#x27;s reply may reveal which deployment it came from. Extracting information from such side channels has traditionally required specialized expertise, and someone who knows how to read a meter may not know how to listen to a snack bag. Can one general-purpose coding agent do it all? We introduce BenchImpossible, a benchmark of 60 inference tasks across five real-world settings. Given recorded observations and a single user prompt, agents must independently devise and implement a method to recover hidden information. Among 15 agent configurations, GPT-6.3 Astra achieves a 77.2 percent average pass rate and solves 51 of 60 tasks at least once in three attempts. Even</p></div>]]></description>
     </item>
   </channel>
 </rss>

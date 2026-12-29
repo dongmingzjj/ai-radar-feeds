@@ -1,4 +1,15 @@
 {
+  "467f6ca3f6c16d61": {
+    "guid": "467f6ca3f6c16d61",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "NarYuki/Droidmony",
+    "link": "https://github.com/NarYuki/Droidmony",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798558924.20941,
+    "ai_summary": "- **意义**：该项目登上 Trendshift Daily 趋势榜，说明近期关注度上升，值得留意。\n- **做了什么**：原文仅余 HTML 片段、正文缺失，仅能确认这是 NarYuki 名下的 GitHub 仓库 Droidmony。\n- **用途**：具体功能不详，建议直接访问仓库链接查看 README 获取准确信息。"
+  },
   "64086441c106cd0b": {
     "guid": "64086441c106cd0b",
     "source_id": "gh-trending-weekly",
@@ -2188,17 +2199,6 @@
     "published": 1797757370.67265,
     "ai_summary": "- **意义**：该项目登上 Trendshift Daily 趋势榜，短期内在 GitHub 获得关注，值得留意。\n- **做了什么**：原文仅含仓库链接与页面片段，未提供项目功能或技术方案的说明。\n- **用途**：适合关注开源趋势的开发者，直接访问仓库查看 README 了解详情。"
   },
-  "ac0a9574384315d3": {
-    "guid": "ac0a9574384315d3",
-    "source_id": "trendshift-home",
-    "source_name": "Trendshift Daily",
-    "channel": "trending-repos",
-    "title": "sai2fast/zword",
-    "link": "https://github.com/sai2fast/zword",
-    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
-    "published": 1797757370.672621,
-    "ai_summary": "- **意义**：该项目登上 Trendshift Daily 热榜，是近期在 GitHub 上获得关注的开源仓库，值得关注。\n- **做了什么**：原文仅提供仓库链接（sai2fast/zword），未附项目介绍或技术细节，具体功能需查看仓库。\n- **用途**：适合追踪 GitHub 热门项目的人点击链接了解详情；原文信息有限，建议以仓库 README 为准。"
-  },
   "d7597511dc95dd38": {
     "guid": "d7597511dc95dd38",
     "source_id": "google-ai-blog",
@@ -2298,6 +2298,50 @@
     "published": 1798398000.0,
     "ai_summary": "- **意义**：突破投机解码草稿模型读不完长输入的限制，免长上下文训练即可覆盖 4K 至 1M token 场景。\n- **做了什么**：提出 LEND：草稿层近读最新 token，远上下文经冻结的目标注意力头副本读取目标 KV 缓存借得。\n- **用途**：不改动 DFlash、DSpark 等并行草稿器训练，适合超长文档生成加速，长上下文推理优化者值得关注。"
   },
+  "cb34bf01ef961dfc": {
+    "guid": "cb34bf01ef961dfc",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "CodeWM-RL: Training a Small Language Model to Write Executable World Models from Verifier Feedback (↑1)",
+    "link": "https://huggingface.co/papers/2612.44518",
+    "original_text": "arXiv:2612.44518 · upvotes=1\nAn executable world model is a program that simulates how an environment responds to actions, so that a planner can use it to act. We train small open models to write such programs from a short log of random play, but standard fine-tuning and reinforcement learning fall short for three reasons. First, exact replay of the log favors shortcut programs that ignore rare interactions such as picking up a key. Second, reinforcement learning improves the prediction of state changes but harms the prediction of rewards, which random play rarely reveals. Third, more accurate transition prediction does not mean better planning. We propose CodeWM-RL, which trains each part of the program with the signal that can teach it: a replay reward that weighs rare interactions equally, the fine-tuned model with",
+    "published": 1798398000.0,
+    "ai_summary": "- **意义**：让小模型从随机游玩日志学写“可执行世界模型”供规划器使用，破解微调与RL的三大失效模式，是模型驱动规划的新路线。\n- **做了什么**：提出CodeWM-RL，针对回放偏捷径、RL损奖励预测、预测准≠规划好等问题，用匹配信号（如平衡稀有交互的回放奖励）分部训练程序。\n- **用途**：适合需要用代码模拟环境响应、支持智能体规划的场景；关注世界模型、RL与代码生成交叉方向的研究者值得留意。"
+  },
+  "6451f73bc8e8f64d": {
+    "guid": "6451f73bc8e8f64d",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Gamma-Zero (γ_0): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation (↑6)",
+    "link": "https://huggingface.co/papers/2612.44265",
+    "original_text": "arXiv:2612.44265 · upvotes=6\nHumanoid whole-body loco-manipulation requires continuous coordination between how a robot moves through its environment and how it interacts with objects. Learning such coordination across diverse tasks and environments remains challenging, particularly given the cost of collecting large-scale whole-body demonstrations. In this report, we present γ_0, a coarse-to-fine world-action model for humanoid whole-body loco-manipulation. Our approach builds on the observation that the same hand-object interaction can be realized through different whole-body motions. This flexibility allows us to learn interaction priors from large-scale egocentric human demonstrations and use them to guide whole-body motion generation. γ_0 operates at three levels of abstraction. System 2 jointly predicts future e",
+    "published": 1798398000.0,
+    "ai_summary": "- **意义**：以“同一手物交互可由不同全身动作实现”为切入点，用易采集的人类第一视角演示替代昂贵的全身机器人演示数据，降低人形全身操控学习成本。\n- **做了什么**：提出由粗到细的世界-动作模型 γ_0，在三个抽象层级上运行，从大规模人类自我中心演示中学习交互先验，引导全身动作生成。\n- **用途**：适用于人形机器人移动与操控协同的全身控制研究，适合具身智能、模仿学习方向的团队关注。"
+  },
+  "29c510b813ca67b0": {
+    "guid": "29c510b813ca67b0",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "OMNIVIA Technical Report (↑4)",
+    "link": "https://huggingface.co/papers/2612.45296",
+    "original_text": "arXiv:2612.45296 · upvotes=4\nWe present OMNIVIA, the first open-source Russian omni-modal system for real-time full-duplex dialogue. The system is built on a tandem architecture combining an external language model, Thinker, with a 3B-parameter full-duplex speech model, Talker. While Thinker prepares a response, analyzes a video stream, or invokes external tools, Talker continues interacting with the user. Talker can simultaneously listen and speak, sustain the conversation with short backchannels, and react to interruptions with an 80 ms control step. This tandem architecture makes it possible to expand the assistant's intellectual capabilities without retraining the speech model. The system also supports voice cloning from an audio sample. To train Talker, we developed two large-scale data preparation pipelines: one",
+    "published": 1798398000.0,
+    "ai_summary": "- **意义**：首个开源俄语全双工全模态实时对话系统，填补该语言生态空白。\n- **做了什么**：Thinker+Talker串联架构：3B全双工语音模型边听边说、80ms响应打断、支持声音克隆；语言模型升级无需重训语音。\n- **用途**：适合开发俄语实时语音助手；关注全双工语音交互与多模态系统的研究者、开发者。"
+  },
+  "75207404980f35ee": {
+    "guid": "75207404980f35ee",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Code2Pref: Visual Code as an Interface for Constructing Multimodal Preference (↑7)",
+    "link": "https://huggingface.co/papers/2612.45136",
+    "original_text": "arXiv:2612.45136 · upvotes=7\nReward models are essential for evaluating and aligning visual generative models, and their reliability is largely determined by the preference data used to train them. Human preference datasets are costly to collect and typically rely on post-hoc comparisons of sampled images, which provide limited supervision on specific failure modes. Meanwhile, recent methods that extract rubrics or synthesize negatives through natural language offer no direct check in the visual space. To address these limitations, we introduce Code2Pref, which uses visual code as an interface for constructing multimodal preference data. Building on SVG programs that render directly into images while exposing visual attributes as editable structure, Code2Pref derives executable constraints from a prompt, generates pre",
+    "published": 1798398000.0,
+    "ai_summary": "- **意义**：奖励模型可靠性依赖偏好数据，现有人工采集成本高且难以针对特定失败模式，此工作提供新思路。\n- **做了什么**：以SVG程序为接口，将视觉属性暴露为可编辑结构，从提示词派生可执行约束来构建多模态偏好数据。\n- **用途**：适用于训练和评估视觉生成模型的奖励模型，从事生成模型对齐研究的团队值得关注。"
+  },
   "8cac3f83b2864b80": {
     "guid": "8cac3f83b2864b80",
     "source_id": "hf-daily-papers",
@@ -2363,6 +2407,17 @@
     "original_text": "arXiv:2612.42213 · upvotes=11\nWorld generation requires high-quality novel views as well as persistent 3D reconstructions that preserve scene structure and texture detail at novel viewpoints. We present TerraWeld, which reconstructs persistent 3D Gaussian scenes from sparse generated panoramas by first building a geometric scaffold and then welding visual details into it one location at a time. We refine geometry predicted by a camera-conditioned feed-forward 3D reconstruction model through patch-wise depth alignment (TerraAlign) to reduce cross-view surface separation and establish a coherent scene scaffold. A tailored feed-forward Gaussian predictor (TerraInit) then initializes scene attributes to improve rendering at novel viewpoints while preserving the recovered geometry. For scene refinement, our location-wise sc",
     "published": 1798138800.0,
     "ai_summary": "- **意义**：解决生成视图不完美时难以构建持久3D世界的问题，使稀疏全景图可重建出保留结构与纹理细节的连贯场景。\n- **做了什么**：提出TerraWeld，先以TerraAlign逐块深度对齐建立几何脚手架，再用TerraInit前馈高斯预测器按位置逐步焊接视觉细节。\n- **用途**：适用于世界生成与新视角渲染，最值得3D重建、世界模型方向的研究者与开发者关注。"
+  },
+  "3e7168cb1c8c27b9": {
+    "guid": "3e7168cb1c8c27b9",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Position Without Positional Embeddings: A Directional Mechanism in NoPE Transformers (↑2)",
+    "link": "https://huggingface.co/papers/2612.41896",
+    "original_text": "arXiv:2612.41896 · upvotes=2\nAutoregressive Transformers without positional embeddings (NoPE) can recover absolute position. A common explanation is that the causal attention can create a position-dependent variance signal, but this ignores LayerNorm which removes per-token scale. We identify a two-layer mechanism that encodes position in the attention weight on a shared beginning-of-sequence (BOS) token. Because BOS participates in every prefix, the first attention layer writes the BOS direction into every position. The first layer's MLP with its succeeding LayerNorm then makes the BOS projection nearly constant across later tokens while keeping it distinct at BOS. In the second layer, each additional token contributes roughly the same amount to the attention denominator, so the share of attention paid to BOS decreas",
+    "published": 1798138800.0,
+    "ai_summary": "- **意义**：揭示无位置编码Transformer仍能恢复绝对位置的内在机制，纠正“方差信号”旧解释忽略LayerNorm的盲点。\n- **做了什么**：识别出基于共享BOS token的两层机制：首层将BOS方向写入各位置，次层BOS注意力份额随位置递减。\n- **用途**：适合研究位置编码与Transformer可解释性的学者，为理解及设计无位置编码架构提供依据。"
   },
   "27f6e7e0910cc14d": {
     "guid": "27f6e7e0910cc14d",
@@ -4025,6 +4080,17 @@
     "published": 1797620400.0,
     "ai_summary": "- **意义**：为隐藏通信的LLM智能体群体协作提供早期预警，弥补单体监控昂贵、易被串通且难察集体动态的缺陷。\n- **做了什么**：提出通过观测智能体生成token的语义动态（如相关性、分工）检测隐性协作，并在OpenAI–Hugging Face约1200个智能体事件中验证。\n- **用途**：适用于多智能体系统安全监管与平台治理，值得AI安全研究者与运维监控团队关注。"
   },
+  "4e668722cda858ed": {
+    "guid": "4e668722cda858ed",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Learning Transferable Interaction Capabilities in Omni-modal LLMs (↑10)",
+    "link": "https://huggingface.co/papers/2612.31986",
+    "original_text": "arXiv:2612.31986 · upvotes=10\nOmni-modal large language models (Omni-LLMs) integrate vision, audio, and text for a joint understanding of multimodal content. However, multimodal understanding capabilities do not necessarily transfer to multimodal interaction, where users communicate with models through speech and multimodal inputs arrive as temporally interleaved streams across multiple turns. To enable this interaction capability, we introduce OmniStream, a framework that combines a new data pipeline and a post-training strategy to adapt Omni-LLMs to this interaction setting. First, we develop a data synthesis pipeline to construct OmniStream-Instruct (94.6K turns across 63.4K conversations), where users directly query models through natural speech embedded in scene audio and engage in multi-turn conversations with fo",
+    "published": 1797620400.0,
+    "ai_summary": "- **意义**：指出全模态LLM的多模态理解能力并不天然迁移到多模态交互，聚焦语音多轮这一空白场景。\n- **做了什么**：提出OmniStream框架，结合数据合成管线与后训练策略，构建94.6K轮、63.4K对话的OmniStream-Instruct数据集。\n- **用途**：用于将Omni-LLM适配场景音频中自然语音提问、时序交错流的多轮对话，值得全模态交互研究者关注。"
+  },
   "a899645a1a4176d6": {
     "guid": "a899645a1a4176d6",
     "source_id": "google-ai-blog",
@@ -4333,71 +4399,49 @@
     "published": 1797534000.0,
     "ai_summary": "- **意义**：针对英语中心模型栈在印尼场景的系统性失效，提供开源主权化、符合UU PDP数据保护法的替代方案。\n- **做了什么**：发布零PyTorch套件NusaStack v2.4与零泄漏基准NusaBench，OCR精度3.01%→95.14%，含ASR/TTS与隐私护栏。\n- **用途**：适用于印尼政企、教育、法律、医疗、农业等本地化部署，关注数据主权与端侧量化（GGUF/ONNX）的团队。"
   },
-  "0d0c324dd1a3a1e7": {
-    "guid": "0d0c324dd1a3a1e7",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "What Formal and Natural-Language Representations of Mathematics Share: A Lean-Verified Analysis through the Lens of the Platonic Representation Hypothesis (↑0)",
-    "link": "https://huggingface.co/papers/2612.31683",
-    "original_text": "arXiv:2612.31683 · upvotes=0\nIf two theorems have similar representations in Lean, do their English descriptions also have similar representations? This study examines how far this agreement depends on the names of mathematical constants and on the logical structure of the statements. The analysis uses 8,000 mathlib theorems and five frozen encoders applied to both Lean and English, giving 25 encoder pairs. Linear centered kernel alignment (CKA) measures how closely the two sets of representations agree on which theorems are similar. In the main sample of 4,000 theorems, mean CKA was 0.406 for single observations and 0.636 after a reliability correction based on multiple versions of each theorem (CKA*). Hypotheses, criteria and decision rules were fixed before the main analysis. On 1,713 theorems, three interventions ",
-    "published": 1797534000.0,
-    "ai_summary": "- **意义**：以Lean验证量化形式数学与英文描述的表征相似性一致性，为柏拉图表征假说提供数学领域证据。\n- **做了什么**：对8,000条mathlib定理、5个冻结编码器组成25对Lean-英文表征，CKA均值0.406，可靠性校正后达0.636；并在1,713条定理上做3项干预检验常数名与逻辑结构的影响。\n- **用途**：适合AI4Math、表征学习研究者，评估编码器跨形式-自然语言对齐能力及预注册分析范式参考。"
+  "c4e9e52de7c8e830": {
+    "guid": "c4e9e52de7c8e830",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
+    "link": "https://john-leitch.github.io/win31.html",
+    "original_text": "Comments",
+    "published": 1798557386.0,
+    "ai_summary": "- **意义**：Windows 3.1 无需模拟器或虚拟机即可在 WebAssembly 中运行，突破传统复古系统体验方式。\n- **做了什么**：将 Windows 3.1 系统移植到 WebAssembly，浏览器中直接运行，无虚拟化层。\n- **用途**：浏览器打开链接即可体验，适合复古计算爱好者及 WebAssembly 技术关注者。"
   },
-  "227562d7e8424f2e": {
-    "guid": "227562d7e8424f2e",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles (↑1)",
-    "link": "https://huggingface.co/papers/2612.30173",
-    "original_text": "arXiv:2612.30173 · upvotes=1\nAgentic robotics pairs foundation models with structured runtime harnesses to plan, invoke skills, and recover from failures without task-specific retraining. Existing systems typically target single-episode, object-centric manipulation with fixed goals and allow execution to pause during deliberation. Robots with proactive standing roles in open spaces shared with people must operate continuously as people come and go. Such roles include engaging passersby, welcoming customers at storefronts, and guiding visitors. The environment continues to change while the robot deliberates, and people may interrupt or revise their requests during execution. The robot must maintain autonomy across successive interactions. We present AstraBrain-Agent, a real-time agentic robotics architecture with a fau",
-    "published": 1797534000.0,
-    "ai_summary": "- **意义**：突破现有智能体机器人“单次任务、思考即暂停执行”的局限，让机器人在与人共享的开放空间中持续自主运作。\n- **做了什么**：提出AstraBrain-Agent实时智能体机器人架构，支持思考时不停机执行、应对打断与需求修改、跨连续交互保持自主。\n- **用途**：面向迎宾、导览、路人互动等站立式服务角色；具身智能与服务机器人研究者值得关注。"
+  "bf3081b82d0e58a2": {
+    "guid": "bf3081b82d0e58a2",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Browsernetes: k3s in WebAssembly, one Linux node per browser tab",
+    "link": "https://github.com/michidk/browsernetes",
+    "original_text": "Comments",
+    "published": 1798556408.0,
+    "ai_summary": "- **意义**：把 Kubernetes 搬进浏览器，验证 WebAssembly 承载 Linux 节点的可行性，是云原生与 WASM 交叉的有趣实验。\n- **做了什么**：在浏览器标签页中以 WebAssembly 方式运行 k3s，每个标签页充当一个独立 Linux 节点。\n- **用途**：适合 K8s 学习实验、WASM 沙箱演示，值得云原生与前端技术爱好者关注。"
   },
-  "a1fe141333d49173": {
-    "guid": "a1fe141333d49173",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "THIRD-ARC: Diagnosing Perceptual Bottlenecks of LLM Agents in Interactive Games with Unknown Rules (↑0)",
-    "link": "https://huggingface.co/papers/2612.30616",
-    "original_text": "arXiv:2612.30616 · upvotes=0\nWe introduce THIRD-ARC, a framework for evaluating LLM agents' perception via their action-selection reports, using textual integer-grid observations in ARC-AGI-3, which is a benchmark of interactive games with unknown rules, controls, and goals. It automatically labels screen changes and uses an LLM judge to compare them with agents' reports, identifying omissions, inaccurate descriptions, and unsupported claims; it evaluates what agents write, not their internal states. Across four models, errors vary by model and change type; even explicitly reported changes are sometimes misdescribed. To test whether detected errors hinder progress, we resume execution from identical states and histories, with and without a message describing a selected unreported or misreported change. The interventio",
-    "published": 1797534000.0,
-    "ai_summary": "- **意义**：首个针对未知规则互动游戏中 LLM 智能体感知瓶颈的诊断框架，从“报告内容”而非内部状态评测感知。\n- **做了什么**：基于 ARC-AGI-3 文本网格观测，自动标注画面变化并用 LLM 评审对比智能体报告，识别遗漏、误述与无据声称。\n- **用途**：适合智能体评测研究者；四款模型错误类型各异，且可从同一状态恢复执行验证感知错误是否阻碍进度。"
+  "184c893bc6a6ee41": {
+    "guid": "184c893bc6a6ee41",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+    "link": "https://kantiai.com/",
+    "original_text": "Comments",
+    "published": 1798554896.0,
+    "ai_summary": "- **意义**：将神经 TTS 压缩到仅 254KB 且纯 CPU 运行并开源，大幅降低语音合成的部署门槛。\n- **做了什么**：发布了开源神经语音合成模型 Kanti TTS，无需 GPU 即可在 CPU 上完成推理。\n- **用途**：适合边缘设备、嵌入式或离线环境的语音合成需求，开发者可直接取用该模型。"
   },
-  "f6cdbaf7c9fc8924": {
-    "guid": "f6cdbaf7c9fc8924",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning (↑12)",
-    "link": "https://huggingface.co/papers/2612.31345",
-    "original_text": "arXiv:2612.31345 · upvotes=12\nWhile proprietary vision-language models (VLMs) have demonstrated remarkable performance in robot manipulation, the recipe for training a corresponding open-source robot-use agent remains an open question. To this end, we present AuroRUA, a robot-use agent trained with a proper harness and an effective self-training scheme. We design a harness comprising a complementary toolset, offering alternative perception and execution solutions in challenging tasks while remaining simple to learn. We further propose reflective fine-tuning (ReF^2T), a reflection-guided self-training method that improves the agent by learning from its own mistake-recovery trajectories. Unlike unguided self-exploration from the beginning of a task, ReF^2T guides the agent on both where to explore, by resuming exploratio",
-    "published": 1797534000.0,
-    "ai_summary": "- **意义**：为训练开源VLM机器人操控代理提供了可行配方，回应开源方案缺失的空白。\n- **做了什么**：提出AuroRUA，用互补工具集harness搭配反思微调ReF^2T，让代理从自身错误恢复轨迹中学习。\n- **用途**：机器人操控与代理训练研究者可借鉴其自我训练思路，提升开源代理任务执行能力。"
-  },
-  "fa24fc4f0b0af586": {
-    "guid": "fa24fc4f0b0af586",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "When Shared Inputs Prevent Heavy Tails from Slowing Model Selection: A Minimax Separation (↑1)",
-    "link": "https://huggingface.co/papers/2612.30107",
-    "original_text": "arXiv:2612.30107 · upvotes=1\nSelecting among models with similar performance can require many evaluations, especially when rare large losses affect their ranking. We study how evaluating models on common inputs changes the optimal rate of selection by Expected Shortfall (ES), the average loss over a fixed upper-tail fraction, and what remains achievable from independent evaluations. For K candidates and one reference, we characterize model selection under synchronized evaluation on common inputs and independent evaluation, using the same marginal loss distributions and n observations per model. The reference loss has a bounded pth moment, with 1<p<2, while differences between candidate and reference losses on the same input have uniformly bounded L^r norms, with 2le rleinfty. Over this class with fixed moment bounds, ",
-    "published": 1797534000.0,
-    "ai_summary": "- **意义**：揭示在重尾罕见大损失拖慢选型时，共享输入评估能否改变基于 ES 的最优选择速率，属理论空白。\n- **做了什么**：在参考损失 p 阶矩有界、候选与参考损失差 L^r 范数一致有界下，对 K 个候选刻画同步评估与独立评估的极小极大分离。\n- **用途**：适合在性能相近、损失重尾的候选模型间做选型的研究者，为评估输入设计提供理论依据。"
-  },
-  "6682d2781142fd73": {
-    "guid": "6682d2781142fd73",
-    "source_id": "hf-blog",
-    "source_name": "Hugging Face Blog",
-    "channel": "papers-models",
-    "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-    "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-    "original_text": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-    "published": 1797529963.0,
-    "ai_summary": "- **意义**：IBM Granite 推出 Granite Switch，主打与前沿大模型协同增强，为大小模型搭配使用提供了新选择。\n- **做了什么**：在 Hugging Face 发布 Granite Switch 4.1.2，定位为辅助、增强前沿模型能力的配套模型。\n- **用途**：适合需要让专用模型与前沿大模型配合工作的团队，可前往 Hugging Face 博客了解及获取模型。"
+  "7739efe63e31e40d": {
+    "guid": "7739efe63e31e40d",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: A malleable browser. GPUI-shell powers a new era of desktop apps",
+    "link": "https://github.com/MorganDavid/describe-browser",
+    "original_text": "Comments",
+    "published": 1798554414.0,
+    "ai_summary": "- **意义**：以“可塑浏览器”为切入点，探索 GPUI-shell 驱动下一代桌面应用的可能性。\n- **做了什么**：在 GitHub 发布 describe-browser 项目，一个基于 GPUI-shell 构建的可定制浏览器。\n- **用途**：对 GPUI、浏览器架构或可编程桌面应用感兴趣的开发者可查阅源码并试用。"
   },
   "dc06424a9faefd79": {
     "guid": "dc06424a9faefd79",
@@ -4453,6 +4497,17 @@
     "original_text": "Comments",
     "published": 1798504099.0,
     "ai_summary": "- **意义**：一个在浏览器内直接运行 AI 修复“破碎”内容的趣味项目，展示了轻量级 Web 端 AI 应用的可行性与创造力。\n- **做了什么**：发布 Uncraq 网页应用，以“把碎掉的 Humpty Dumpty 重新拼好”为创意，用 AI 在浏览器中复原破损对象。\n- **用途**：想体验或学习浏览器端 AI 实现的开发者与普通用户，打开链接即可试用，无需安装额外软件。"
+  },
+  "96cd2b50fabc37be": {
+    "guid": "96cd2b50fabc37be",
+    "source_id": "tldr-ai",
+    "source_name": "TLDR AI",
+    "channel": "ai-engineering",
+    "title": "DeepSeek dev reflections 🐋, Opus 5.6 troubles 🤔, Learner 1 🧠",
+    "link": "https://tldr.tech/ai/2026-12-29",
+    "original_text": "DeepSeek dev reflections 🐋, Opus 5.6 troubles 🤔, Learner 1 🧠",
+    "published": 1798502400.0,
+    "ai_summary": "- **意义**：汇总三条 AI 前沿动态：DeepSeek 开发反思、Opus 5.6 遇挫、Learner 1 亮相，反映行业近期焦点。\n- **做了什么**：TLDR AI 本期报道 DeepSeek 团队开发复盘、Opus 5.6 相关问题，并介绍新项目 Learner 1。\n- **用途**：适合快速跟踪大模型动向的开发者与研究者，点击原文获取各条详情。"
   },
   "235213c1a06ef9f3": {
     "guid": "235213c1a06ef9f3",

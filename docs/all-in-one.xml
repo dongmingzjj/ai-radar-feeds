@@ -5,8 +5,53 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml</link>
     <description>精选 AI 一手信源与趋势仓库订阅源（Trendshift / GitHub Trending / HF Daily Papers / 模型与工程博客），每条保留原文并附 GLM-5.3-Flash 结构化中文导读。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 29 Dec 2026 12:45:35 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 15:46:01 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Trendshift Daily] NarYuki/Droidmony</title>
+      <link>https://github.com/NarYuki/Droidmony</link>
+      <guid isPermaLink="false">467f6ca3f6c16d61</guid>
+      <pubDate>Tue, 29 Dec 2026 15:42:04 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该项目登上 Trendshift Daily 趋势榜，说明近期关注度上升，值得留意。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文仅余 HTML 片段、正文缺失，仅能确认这是 NarYuki 名下的 GitHub 仓库 Droidmony。</p>
+<p style='margin:4px 0'><strong>用途</strong>：具体功能不详，建议直接访问仓库链接查看 README 获取准确信息。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/NarYuki/Droidmony'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM</title>
+      <link>https://john-leitch.github.io/win31.html</link>
+      <guid isPermaLink="false">c4e9e52de7c8e830</guid>
+      <pubDate>Tue, 29 Dec 2026 15:16:26 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Windows 3.1 无需模拟器或虚拟机即可在 WebAssembly 中运行，突破传统复古系统体验方式。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：将 Windows 3.1 系统移植到 WebAssembly，浏览器中直接运行，无虚拟化层。</p>
+<p style='margin:4px 0'><strong>用途</strong>：浏览器打开链接即可体验，适合复古计算爱好者及 WebAssembly 技术关注者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://john-leitch.github.io/win31.html'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Browsernetes: k3s in WebAssembly, one Linux node per browser tab</title>
+      <link>https://github.com/michidk/browsernetes</link>
+      <guid isPermaLink="false">bf3081b82d0e58a2</guid>
+      <pubDate>Tue, 29 Dec 2026 15:00:08 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：把 Kubernetes 搬进浏览器，验证 WebAssembly 承载 Linux 节点的可行性，是云原生与 WASM 交叉的有趣实验。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：在浏览器标签页中以 WebAssembly 方式运行 k3s，每个标签页充当一个独立 Linux 节点。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合 K8s 学习实验、WASM 沙箱演示，值得云原生与前端技术爱好者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/michidk/browsernetes'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model</title>
+      <link>https://kantiai.com/</link>
+      <guid isPermaLink="false">184c893bc6a6ee41</guid>
+      <pubDate>Tue, 29 Dec 2026 14:34:56 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将神经 TTS 压缩到仅 254KB 且纯 CPU 运行并开源，大幅降低语音合成的部署门槛。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：发布了开源神经语音合成模型 Kanti TTS，无需 GPU 即可在 CPU 上完成推理。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合边缘设备、嵌入式或离线环境的语音合成需求，开发者可直接取用该模型。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://kantiai.com/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: A malleable browser. GPUI-shell powers a new era of desktop apps</title>
+      <link>https://github.com/MorganDavid/describe-browser</link>
+      <guid isPermaLink="false">7739efe63e31e40d</guid>
+      <pubDate>Tue, 29 Dec 2026 14:26:54 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：以“可塑浏览器”为切入点，探索 GPUI-shell 驱动下一代桌面应用的可能性。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：在 GitHub 发布 describe-browser 项目，一个基于 GPUI-shell 构建的可定制浏览器。</p>
+<p style='margin:4px 0'><strong>用途</strong>：对 GPUI、浏览器架构或可编程桌面应用感兴趣的开发者可查阅源码并试用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/MorganDavid/describe-browser'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[GH Trending Weekly] hacksider/Deep-Live-Cam (Python · 2,978 stars this week)</title>
       <link>https://github.com/hacksider/Deep-Live-Cam</link>
@@ -186,6 +231,15 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：一个在浏览器内直接运行 AI 修复“破碎”内容的趣味项目，展示了轻量级 Web 端 AI 应用的可行性与创造力。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：发布 Uncraq 网页应用，以“把碎掉的 Humpty Dumpty 重新拼好”为创意，用 AI 在浏览器中复原破损对象。</p>
 <p style='margin:4px 0'><strong>用途</strong>：想体验或学习浏览器端 AI 实现的开发者与普通用户，打开链接即可试用，无需安装额外软件。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://omalled.com/projects/apps/uncraq/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[TLDR AI] DeepSeek dev reflections 🐋, Opus 5.6 troubles 🤔, Learner 1 🧠</title>
+      <link>https://tldr.tech/ai/2026-12-29</link>
+      <guid isPermaLink="false">96cd2b50fabc37be</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：汇总三条 AI 前沿动态：DeepSeek 开发反思、Opus 5.6 遇挫、Learner 1 亮相，反映行业近期焦点。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：TLDR AI 本期报道 DeepSeek 团队开发复盘、Opus 5.6 相关问题，并介绍新项目 Learner 1。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合快速跟踪大模型动向的开发者与研究者，点击原文获取各条详情。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：TLDR AI）· <a href='https://tldr.tech/ai/2026-12-29'>查看原文 ↗</a></p><p style='margin:0'>DeepSeek dev reflections 🐋, Opus 5.6 troubles 🤔, Learner 1 🧠</p></div>]]></description>
     </item>
     <item>
       <title>[GH Trending Daily] yushui2022/Moltskin-Browser (Python · 532 stars today)</title>
@@ -690,6 +744,46 @@ Cross-architecture kernel migration requires both functional correctness and hig
 In speculative decoding, a small drafter predicts several tokens ahead, and the target model checks them in one pass. On long inputs, attending to the whole input needs long-context training and a growing KV cache, while a sliding window drops the text before it. We find that the target, which has already read the whole input, can read for the drafter with one group of its attention heads: from 4K to 1M tokens, this group attends mostly to the sentence that holds the answer while the target writes it. From this finding, we build LEND (learn near, borrow far), in which draft layers attend to the latest tokens and borrow the far context through frozen copies of these heads, which read the target&#x27;s KV cache. LEND leaves the training of parallel drafters such as DFlash and DSpark unchanged: tr</p></div>]]></description>
     </item>
     <item>
+      <title>[HF Daily Papers] CodeWM-RL: Training a Small Language Model to Write Executable World Models from Verifier Feedback (↑1)</title>
+      <link>https://huggingface.co/papers/2612.44518</link>
+      <guid isPermaLink="false">cb34bf01ef961dfc</guid>
+      <pubDate>Sun, 27 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：让小模型从随机游玩日志学写“可执行世界模型”供规划器使用，破解微调与RL的三大失效模式，是模型驱动规划的新路线。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出CodeWM-RL，针对回放偏捷径、RL损奖励预测、预测准≠规划好等问题，用匹配信号（如平衡稀有交互的回放奖励）分部训练程序。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合需要用代码模拟环境响应、支持智能体规划的场景；关注世界模型、RL与代码生成交叉方向的研究者值得留意。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.44518'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.44518 · upvotes=1
+An executable world model is a program that simulates how an environment responds to actions, so that a planner can use it to act. We train small open models to write such programs from a short log of random play, but standard fine-tuning and reinforcement learning fall short for three reasons. First, exact replay of the log favors shortcut programs that ignore rare interactions such as picking up a key. Second, reinforcement learning improves the prediction of state changes but harms the prediction of rewards, which random play rarely reveals. Third, more accurate transition prediction does not mean better planning. We propose CodeWM-RL, which trains each part of the program with the signal that can teach it: a replay reward that weighs rare interactions equally, the fine-tuned model with</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Gamma-Zero (γ_0): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation (↑6)</title>
+      <link>https://huggingface.co/papers/2612.44265</link>
+      <guid isPermaLink="false">6451f73bc8e8f64d</guid>
+      <pubDate>Sun, 27 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：以“同一手物交互可由不同全身动作实现”为切入点，用易采集的人类第一视角演示替代昂贵的全身机器人演示数据，降低人形全身操控学习成本。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出由粗到细的世界-动作模型 γ_0，在三个抽象层级上运行，从大规模人类自我中心演示中学习交互先验，引导全身动作生成。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于人形机器人移动与操控协同的全身控制研究，适合具身智能、模仿学习方向的团队关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.44265'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.44265 · upvotes=6
+Humanoid whole-body loco-manipulation requires continuous coordination between how a robot moves through its environment and how it interacts with objects. Learning such coordination across diverse tasks and environments remains challenging, particularly given the cost of collecting large-scale whole-body demonstrations. In this report, we present γ_0, a coarse-to-fine world-action model for humanoid whole-body loco-manipulation. Our approach builds on the observation that the same hand-object interaction can be realized through different whole-body motions. This flexibility allows us to learn interaction priors from large-scale egocentric human demonstrations and use them to guide whole-body motion generation. γ_0 operates at three levels of abstraction. System 2 jointly predicts future e</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] OMNIVIA Technical Report (↑4)</title>
+      <link>https://huggingface.co/papers/2612.45296</link>
+      <guid isPermaLink="false">29c510b813ca67b0</guid>
+      <pubDate>Sun, 27 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：首个开源俄语全双工全模态实时对话系统，填补该语言生态空白。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：Thinker+Talker串联架构：3B全双工语音模型边听边说、80ms响应打断、支持声音克隆；语言模型升级无需重训语音。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合开发俄语实时语音助手；关注全双工语音交互与多模态系统的研究者、开发者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.45296'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.45296 · upvotes=4
+We present OMNIVIA, the first open-source Russian omni-modal system for real-time full-duplex dialogue. The system is built on a tandem architecture combining an external language model, Thinker, with a 3B-parameter full-duplex speech model, Talker. While Thinker prepares a response, analyzes a video stream, or invokes external tools, Talker continues interacting with the user. Talker can simultaneously listen and speak, sustain the conversation with short backchannels, and react to interruptions with an 80 ms control step. This tandem architecture makes it possible to expand the assistant&#x27;s intellectual capabilities without retraining the speech model. The system also supports voice cloning from an audio sample. To train Talker, we developed two large-scale data preparation pipelines: one</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Code2Pref: Visual Code as an Interface for Constructing Multimodal Preference (↑7)</title>
+      <link>https://huggingface.co/papers/2612.45136</link>
+      <guid isPermaLink="false">75207404980f35ee</guid>
+      <pubDate>Sun, 27 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：奖励模型可靠性依赖偏好数据，现有人工采集成本高且难以针对特定失败模式，此工作提供新思路。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：以SVG程序为接口，将视觉属性暴露为可编辑结构，从提示词派生可执行约束来构建多模态偏好数据。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于训练和评估视觉生成模型的奖励模型，从事生成模型对齐研究的团队值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.45136'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.45136 · upvotes=7
+Reward models are essential for evaluating and aligning visual generative models, and their reliability is largely determined by the preference data used to train them. Human preference datasets are costly to collect and typically rely on post-hoc comparisons of sampled images, which provide limited supervision on specific failure modes. Meanwhile, recent methods that extract rubrics or synthesize negatives through natural language offer no direct check in the visual space. To address these limitations, we introduce Code2Pref, which uses visual code as an interface for constructing multimodal preference data. Building on SVG programs that render directly into images while exposing visual attributes as editable structure, Code2Pref derives executable constraints from a prompt, generates pre</p></div>]]></description>
+    </item>
+    <item>
       <title>[HN Show] Show HN: Rubiks cube on my portfolio site, synced between everyone with WebRTC</title>
       <link>https://a.rno.tt/</link>
       <guid isPermaLink="false">af93e5fbd3b73bd4</guid>
@@ -832,96 +926,6 @@ In speculative decoding, a small drafter predicts several tokens ahead, and the 
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：证明无需 GitHub 等动态服务，仅靠静态文件即可对外提供 Git 仓库，摆脱平台依赖。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：Alex Chan 借助 Git 的 “dumb protocol”，将公开项目从 GitHub 迁移到自有静态托管，以 HTTP 静态文件提供只读仓库。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合想自主托管开源项目、简化基础设施或降低对代码托管平台依赖的开发者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/27/git-repos-static/'>查看原文 ↗</a></p><p style='margin:0'>Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git&#x27;s &quot; dumb protocol &quot;, which supports serving a read-only copy of a repository using static file served over HTTP. Via Lobste.rs Tags: git , open-source</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Simon Willison] Endings and Beginnings</title>
-      <link>https://simonwillison.net/2026/Dec/27/endings-and-beginnings/</link>
-      <guid isPermaLink="false">119d46c081794c62</guid>
-      <pubDate>Sun, 27 Dec 2026 11:54:04 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Armin Ronacher 年终复盘智能体工程现状，Simon Willison 转评并认同其核心隐忧。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：回顾智能体工程走向，指出选择退出的资深开发者恰是引导方向最需要的经验来源。</p>
-<p style='margin:4px 0'><strong>用途</strong>：关注 AI 对 Python/Rust/JavaScript 等开源社区冲击的开发者与维护者值得一读。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/27/endings-and-beginnings/'>查看原文 ↗</a></p><p style='margin:0'>Endings and Beginnings Armin Ronacher&#x27;s end-of-year review of the current state of agentic engineering and what needs to come next. There&#x27;s a lot to think about in this one. I share Armin&#x27;s concern that the people who have opted out of this new world are the people who&#x27;s voices and experience are most needed to help guide us all in the right direction: Many of the people I worked with, learned from and spent time with have made the opposite choice. To many of my former colleagues I have lost the plot, and some of what I’m writing will look silly to them. I’m writing it anyway, because this technology is about to have a painful impact on the communities I call my home. It does not matter if it’s Python, Rust or JavaScript, all of them will be affected. [...] The fight of the Open Source and Free Software communities for freely available software under liberal licenses was an important one</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Quartz Key Sounds</title>
-      <link>https://onekeystroke.com/sounds/quartz</link>
-      <guid isPermaLink="false">bbd7ec55ca62f48f</guid>
-      <pubDate>Sun, 27 Dec 2026 10:33:09 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Show HN 亮相的 Quartz Key Sounds 是 onekeystroke.com 上的按键音效项目，关注打字音效的用户值得一看。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：作者上线了名为 Quartz 的键盘敲击音效页面；来源仅含标题，具体技术方案未提及。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合想试听、挑选按键音效的用户访问链接体验；细节需自行查看原页面。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://onekeystroke.com/sounds/quartz'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Simon Willison] You Can't Force People to Fix Things: An Interview with Colin Percival</title>
-      <link>https://simonwillison.net/2026/Dec/27/hn-51072289/</link>
-      <guid isPermaLink="false">865ba18d04a5159f</guid>
-      <pubDate>Sun, 27 Dec 2026 10:05:56 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Simon Willison 指出编程代理大幅降低了重构成本，从根本上改变了“技术债换开发速度”的传统权衡逻辑。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：作者分享实践：用一句提示词让代理把方法重构为新类、同步更新测试、文档及所有调用点，作为“支线任务”稍后审查。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合关注 AI 辅助开发与技术债管理的工程师，可将重构交由代理异步执行，容忍技术债的阈值可显著下调。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/27/hn-51072289/'>查看原文 ↗</a></p><p style='margin:0'>My comment on You Can&#x27;t Force People to Fix Things: An Interview with Colin Percival — Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down. It used to be that taking on technical debt was a development time trade off: the whole point of accumulating it was for a short term advantage in exchange for paying it down later on. Now, telling an agent to &quot;restructure that method into a new class, then update the tests and docs and all points that use it&quot; is a prompt, it can run as a side quest and I can review the resulting work a few minutes later. Tags: technical-debt , hacker-news , coding-agents</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] DensitySparkComply/valorant-menu</title>
-      <link>https://github.com/DensitySparkComply/valorant-menu</link>
-      <guid isPermaLink="false">4adb19b2fdaf45d1</guid>
-      <pubDate>Sun, 27 Dec 2026 09:35:08 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：名为 valorant-menu 的仓库登上 Trendshift 趋势榜，名称指向 Valorant 相关的菜单类工具，短期关注度上升。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：原文仅含页面样式片段，无实质说明；功能与技术方案无法核实，已知信息限于仓库名与趋势曝光。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合想跟进热门仓库者点开源码自行核实；名称关联游戏 Valorant，使用前应确认合规与安全风险。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/DensitySparkComply/valorant-menu'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] Violetvasolve52/lossless-scaling</title>
-      <link>https://github.com/Violetvasolve52/lossless-scaling</link>
-      <guid isPermaLink="false">cd656ddcd454f071</guid>
-      <pubDate>Sun, 27 Dec 2026 09:35:08 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：仓库主题为“无损缩放”，指向图像/画面放大类项目，但原文正文缺失，信息有限。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：来源仅提供标题与 GitHub 链接，正文只剩 HTML 片段，未披露具体实现或功能改动。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合关注无损缩放、画质增强工具的用户与开发者，点击仓库链接查看真实功能与用法。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/Violetvasolve52/lossless-scaling'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] ThornMinister31/Lossless-Scaling-Desktop</title>
-      <link>https://github.com/ThornMinister31/Lossless-Scaling-Desktop</link>
-      <guid isPermaLink="false">63295561af3e8eb4</guid>
-      <pubDate>Sun, 27 Dec 2026 09:35:08 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：围绕知名缩放工具 Lossless Scaling 的桌面端开源项目，原文详情有限，值得开发者关注跟进。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：来源仅提供仓库名与链接，无正文；从命名推断为无损缩放桌面端相关实现。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合关注无损缩放、桌面显示方案的用户与开发者，直接访问 GitHub 仓库获取细节。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/ThornMinister31/Lossless-Scaling-Desktop'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Hacker News with the missing slop button</title>
-      <link>https://sloppy.news</link>
-      <guid isPermaLink="false">678604fb6fea5fb8</guid>
-      <pubDate>Sun, 27 Dec 2026 07:18:43 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：回应 HN 社区对 AI 生成垃圾内容（slop）泛滥的不满，提供第三方过滤方案。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：基于 Hacker News 做了一个改版界面，添加标题所称“缺失的 slop 按钮”，用于处理低质 AI 内容。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合被 AI 水帖困扰的 HN 用户，访问 sloppy.news 体验净化后的信息流。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://sloppy.news'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: DeepTrainer – An open-source framework for experimental AI research</title>
-      <link>https://deeptrainer.com</link>
-      <guid isPermaLink="false">a3a24923ce24de8e</guid>
-      <pubDate>Sun, 27 Dec 2026 07:16:46 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：面向实验性 AI 研究的开源框架，为研究人员提供免费可用的工具选择。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：发布 DeepTrainer，定位为实验性 AI 研究框架，代码开源；具体细节需参考官网。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合需要开展 AI 实验探索的研究者与开发者，可访问官网及 HN 讨论评估适用性。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://deeptrainer.com'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] ScorpionMenhir/Lossless-Scaling-FrameGen</title>
-      <link>https://github.com/ScorpionMenhir/Lossless-Scaling-FrameGen</link>
-      <guid isPermaLink="false">98e5bb725ccf8270</guid>
-      <pubDate>Sun, 27 Dec 2026 06:34:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：围绕 Lossless Scaling 帧生成（FrameGen）的开源项目，值得画面增强与帧率提升方向的用户关注。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：GitHub 仓库 ScorpionMenhir/Lossless-Scaling-FrameGen；原文仅含页面样式片段，未提供具体方案与改动细节。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合想用 Lossless Scaling 做帧生成的玩家；具体用法请以仓库 README 为准。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/ScorpionMenhir/Lossless-Scaling-FrameGen'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] PennantSortAmend/roblox-solara</title>
-      <link>https://github.com/PennantSortAmend/roblox-solara</link>
-      <guid isPermaLink="false">8714425bfc7c8478</guid>
-      <pubDate>Sun, 27 Dec 2026 06:34:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：原文正文仅残存样式片段，实质内容缺失，本条信息价值有限，仅可确认仓库存在。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：仅可核实这是作者 PennantSortAmend 下的 GitHub 仓库「roblox-solara」，具体改动与技术方案未提供。</p>
-<p style='margin:4px 0'><strong>用途</strong>：详情需访问仓库链接核实；关注 Roblox Solara 相关项目者可自行查看原始页面。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/PennantSortAmend/roblox-solara'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
     </item>
   </channel>
 </rss>
