@@ -5,8 +5,62 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml</link>
     <description>Trendshift 实时趋势/Signal + GitHub Trending + 近 30 天新热 AI 仓库 + HelloGitHub</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 29 Dec 2026 09:45:27 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 12:45:35 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[GH Trending Weekly] hacksider/Deep-Live-Cam (Python · 2,978 stars this week)</title>
+      <link>https://github.com/hacksider/Deep-Live-Cam</link>
+      <guid isPermaLink="false">64086441c106cd0b</guid>
+      <pubDate>Tue, 29 Dec 2026 12:41:40 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：仅凭一张图片即可实时换脸并一键生成深度伪造视频，本周获 2,978 星，反映此类工具热度极高。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：基于 Python 实现实时人脸替换，单张图片输入即可一键完成视频换脸。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合视频创作、娱乐特效；内容鉴伪与安全从业者也应关注其滥用风险。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Weekly）· <a href='https://github.com/hacksider/Deep-Live-Cam'>查看原文 ↗</a></p><p style='margin:0'>Python · 2,978 stars this week — real time face swap and one-click video deepfake with only a single image</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Weekly] 0x0funky/agent-sprite-forge (Python · 3,153 stars this week)</title>
+      <link>https://github.com/0x0funky/agent-sprite-forge</link>
+      <guid isPermaLink="false">f326f1f33e1434c5</guid>
+      <pubDate>Tue, 29 Dec 2026 12:41:40 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：以 Agent 技能自动生成 2D 游戏美术乃至完整可玩游戏，大幅降低游戏创作门槛。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：Python 项目，将请求转化为角色、动作、地图等 2D 素材，现可生成浏览器可玩的游戏；本周获 3,153 stars。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合独立开发者与原型设计者快速产出游戏美术资产和可玩 demo。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Weekly）· <a href='https://github.com/0x0funky/agent-sprite-forge'>查看原文 ↗</a></p><p style='margin:0'>Python · 3,153 stars this week — Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Weekly] NVIDIA/NOCA (Python · 7,304 stars this week)</title>
+      <link>https://github.com/NVIDIA/NOCA</link>
+      <guid isPermaLink="false">b70b7d5bde4d0957</guid>
+      <pubDate>Tue, 29 Dec 2026 12:41:40 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：NVIDIA 开源计算机操作智能体，直接切入火热的 computer-use 赛道，上线一周即获 7300+ 星。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：基于 Python 构建 computer-use agent 及配套 CLI，可在隔离的目标机器上执行桌面、浏览器与终端工作流。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合需自动化 GUI 与命令行操作的开发者，通过 CLI 在隔离环境中安全调度任务。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Weekly）· <a href='https://github.com/NVIDIA/NOCA'>查看原文 ↗</a></p><p style='margin:0'>Python · 7,304 stars this week — NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] infiniflow/ragflow (Go · 273 stars today)</title>
+      <link>https://github.com/infiniflow/ragflow</link>
+      <guid isPermaLink="false">952476c1d3aaa7d8</guid>
+      <pubDate>Tue, 29 Dec 2026 12:41:40 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：RAGFlow 从 RAG 引擎演进为“智能体原生数据库”，体现检索增强向上下文基础设施演进的趋势。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：将原有 RAG 检索能力扩展为面向智能体的上下文基础设施，GitHub 当日获 273 星。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合需要为智能体应用构建检索与上下文管理能力的开发者及团队关注、使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/infiniflow/ragflow'>查看原文 ↗</a></p><p style='margin:0'>Go · 273 stars today — RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] shinyobjectz/raea (TypeScript · 222 stars today)</title>
+      <link>https://github.com/shinyobjectz/raea</link>
+      <guid isPermaLink="false">9b75780e5871c784</guid>
+      <pubDate>Tue, 29 Dec 2026 12:41:40 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将视频、动效、3D 和游戏创作统一为 React+TypeScript 代码，由 AI 生成、本地 GPU 渲染，降低创作门槛。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：基于 Rust+Bevy 构建 Render Anything Engine，用自然语言描述即可生成内容，支持 macOS/Linux/Windows。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合前端开发者与独立创作者快速产出视频、动效或小游戏；今日获 222 stars。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/shinyobjectz/raea'>查看原文 ↗</a></p><p style='margin:0'>TypeScript · 222 stars today — Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] cursor/plugins</title>
+      <link>https://github.com/cursor/plugins</link>
+      <guid isPermaLink="false">3a05275c62cbab38</guid>
+      <pubDate>Tue, 29 Dec 2026 12:41:38 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Cursor 官方上线插件仓库，预示 AI 编辑器向可扩展生态演进，值得跟踪。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：发布 cursor/plugins 仓库，承载插件体系相关代码与文档；原文正文缺失，具体功能待确认。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合 Cursor 用户与插件开发者关注，用于跟踪插件接入方式与后续更新。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/cursor/plugins'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
     <item>
       <title>[Trendshift Daily] zhinea/tinydroid</title>
       <link>https://github.com/zhinea/tinydroid</link>
@@ -501,60 +555,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：开源项目 Agent-Reach 登上 Trendshift Daily 趋势榜，反映近期社区关注度上升，方向指向 Agent 能力触达。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：本次源内容仅含 GitHub 仓库链接与上榜信息，未提供技术细节，具体实现以仓库 README 为准。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合关注 AI Agent 生态的开发者点开仓库链接自行验证；本导读不添加未证实功能描述。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/Panniantong/Agent-Reach'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Weekly] google/GNM (Python · 7,767 stars this week)</title>
-      <link>https://github.com/google/GNM</link>
-      <guid isPermaLink="false">6b0616ec5438bd0d</guid>
-      <pubDate>Sat, 26 Dec 2026 12:32:59 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Google 开源的参数化人体模型与感知栈开放生态，上线即获周 7,767 星，显示该领域对开放基础组件需求强烈。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：构建开放生态，提供参数化人体模型及配套感知栈，首个发布组件为 GNM Head（头部模型）。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合从事 3D 人体/头部建模与感知研究的开发者，可直接基于该生态组件开展搭建与开发。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Weekly）· <a href='https://github.com/google/GNM'>查看原文 ↗</a></p><p style='margin:0'>Python · 7,767 stars this week — An open ecosystem of parametric human models and perception stacks, starting with GNM Head.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Daily] thesysdev/openui (TypeScript · 910 stars today)</title>
-      <link>https://github.com/thesysdev/openui</link>
-      <guid isPermaLink="false">8d54f82c5e85644e</guid>
-      <pubDate>Sat, 26 Dec 2026 12:32:59 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：以“开放标准”定位切入生成式 UI 赛道，为 AI 动态生成界面提供规范化方向，单日 910 星反映热度极高。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：基于 TypeScript 的开源项目，自称&quot;The Open Standard for Generative UI&quot;，主打生成式 UI 的标准化。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合前端/全栈开发者及 AI 产品团队关注，用于探索大模型驱动的动态界面生成与交互。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/thesysdev/openui'>查看原文 ↗</a></p><p style='margin:0'>TypeScript · 910 stars today — The Open Standard for Generative UI</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Daily] anthropics/claude-code-action (TypeScript · 251 stars today)</title>
-      <link>https://github.com/anthropics/claude-code-action</link>
-      <guid isPermaLink="false">23abc29caf5266f1</guid>
-      <pubDate>Sat, 26 Dec 2026 12:32:59 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Anthropic 官方开源的 Claude Code GitHub Action，今日新增 251 星，反映将 AI 编程智能体接入代码仓库流程的旺盛需求。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：以 TypeScript 实现的 GitHub Action，把 Claude Code 集成进 GitHub 工作流，支持在仓库中自动化调用。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合希望在自家仓库内集成 Claude Code 自动化能力的开发团队，可参考仓库文档部署使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/anthropics/claude-code-action'>查看原文 ↗</a></p><p style='margin:0'>TypeScript · 251 stars today — </p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Daily] google/or-tools (C++ · 127 stars today)</title>
-      <link>https://github.com/google/or-tools</link>
-      <guid isPermaLink="false">78017e78eac9a510</guid>
-      <pubDate>Sat, 26 Dec 2026 12:32:59 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Google 官方开源的运筹学工具库，优化求解领域的标杆项目，今日 127 stars 登上趋势榜。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：以 C++ 实现运筹学求解工具集，为复杂优化与组合决策问题提供建模求解能力。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合需要规划、调度、资源分配等优化决策的工程师与算法研究者，可直接集成使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/google/or-tools'>查看原文 ↗</a></p><p style='margin:0'>C++ · 127 stars today — Google&#x27;s Operations Research tools:</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Daily] 0x0funky/agent-sprite-forge (Python · 519 stars today)</title>
-      <link>https://github.com/0x0funky/agent-sprite-forge</link>
-      <guid isPermaLink="false">d4b3acc7de70db6f</guid>
-      <pubDate>Sat, 26 Dec 2026 12:32:59 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：用 AI Agent 技能把一句话需求变成 2D 游戏内容乃至可玩游戏，大幅降低游戏创作门槛。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提供 Python 编写的 Agent 技能，将请求转化为角色、动作、地图等素材，现可生成浏览器可玩的完整游戏。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合独立开发者快速验证游戏创意；该项目单日获 519 星，可在线直接体验生成结果。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/0x0funky/agent-sprite-forge'>查看原文 ↗</a></p><p style='margin:0'>Python · 519 stars today — Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] pingdotgg/t3os</title>
-      <link>https://github.com/pingdotgg/t3os</link>
-      <guid isPermaLink="false">a1fac3d1be32723a</guid>
-      <pubDate>Sat, 26 Dec 2026 03:31:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：pingdotgg（T3 生态团队 Theo 旗下）新开源项目登上 Trendshift 趋势榜，值得跟进。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：发布开源仓库 t3os；原文仅含标题，技术细节未提供，以仓库 README 为准。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合关注 T3/前端开源动态的开发者点击链接查看代码与项目定位。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/pingdotgg/t3os'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
     </item>
   </channel>
 </rss>

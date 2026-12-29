@@ -1,4 +1,70 @@
 {
+  "64086441c106cd0b": {
+    "guid": "64086441c106cd0b",
+    "source_id": "gh-trending-weekly",
+    "source_name": "GH Trending Weekly",
+    "channel": "trending-repos",
+    "title": "hacksider/Deep-Live-Cam (Python · 2,978 stars this week)",
+    "link": "https://github.com/hacksider/Deep-Live-Cam",
+    "original_text": "Python · 2,978 stars this week — real time face swap and one-click video deepfake with only a single image",
+    "published": 1798548100.541564,
+    "ai_summary": "- **意义**：仅凭一张图片即可实时换脸并一键生成深度伪造视频，本周获 2,978 星，反映此类工具热度极高。\n- **做了什么**：基于 Python 实现实时人脸替换，单张图片输入即可一键完成视频换脸。\n- **用途**：适合视频创作、娱乐特效；内容鉴伪与安全从业者也应关注其滥用风险。"
+  },
+  "f326f1f33e1434c5": {
+    "guid": "f326f1f33e1434c5",
+    "source_id": "gh-trending-weekly",
+    "source_name": "GH Trending Weekly",
+    "channel": "trending-repos",
+    "title": "0x0funky/agent-sprite-forge (Python · 3,153 stars this week)",
+    "link": "https://github.com/0x0funky/agent-sprite-forge",
+    "original_text": "Python · 3,153 stars this week — Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+    "published": 1798548100.541035,
+    "ai_summary": "- **意义**：以 Agent 技能自动生成 2D 游戏美术乃至完整可玩游戏，大幅降低游戏创作门槛。\n- **做了什么**：Python 项目，将请求转化为角色、动作、地图等 2D 素材，现可生成浏览器可玩的游戏；本周获 3,153 stars。\n- **用途**：适合独立开发者与原型设计者快速产出游戏美术资产和可玩 demo。"
+  },
+  "b70b7d5bde4d0957": {
+    "guid": "b70b7d5bde4d0957",
+    "source_id": "gh-trending-weekly",
+    "source_name": "GH Trending Weekly",
+    "channel": "trending-repos",
+    "title": "NVIDIA/NOCA (Python · 7,304 stars this week)",
+    "link": "https://github.com/NVIDIA/NOCA",
+    "original_text": "Python · 7,304 stars this week — NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+    "published": 1798548100.540161,
+    "ai_summary": "- **意义**：NVIDIA 开源计算机操作智能体，直接切入火热的 computer-use 赛道，上线一周即获 7300+ 星。\n- **做了什么**：基于 Python 构建 computer-use agent 及配套 CLI，可在隔离的目标机器上执行桌面、浏览器与终端工作流。\n- **用途**：适合需自动化 GUI 与命令行操作的开发者，通过 CLI 在隔离环境中安全调度任务。"
+  },
+  "952476c1d3aaa7d8": {
+    "guid": "952476c1d3aaa7d8",
+    "source_id": "gh-trending-daily",
+    "source_name": "GH Trending Daily",
+    "channel": "trending-repos",
+    "title": "infiniflow/ragflow (Go · 273 stars today)",
+    "link": "https://github.com/infiniflow/ragflow",
+    "original_text": "Go · 273 stars today — RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+    "published": 1798548100.144064,
+    "ai_summary": "- **意义**：RAGFlow 从 RAG 引擎演进为“智能体原生数据库”，体现检索增强向上下文基础设施演进的趋势。\n- **做了什么**：将原有 RAG 检索能力扩展为面向智能体的上下文基础设施，GitHub 当日获 273 星。\n- **用途**：适合需要为智能体应用构建检索与上下文管理能力的开发者及团队关注、使用。"
+  },
+  "9b75780e5871c784": {
+    "guid": "9b75780e5871c784",
+    "source_id": "gh-trending-daily",
+    "source_name": "GH Trending Daily",
+    "channel": "trending-repos",
+    "title": "shinyobjectz/raea (TypeScript · 222 stars today)",
+    "link": "https://github.com/shinyobjectz/raea",
+    "original_text": "TypeScript · 222 stars today — Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+    "published": 1798548100.143594,
+    "ai_summary": "- **意义**：将视频、动效、3D 和游戏创作统一为 React+TypeScript 代码，由 AI 生成、本地 GPU 渲染，降低创作门槛。\n- **做了什么**：基于 Rust+Bevy 构建 Render Anything Engine，用自然语言描述即可生成内容，支持 macOS/Linux/Windows。\n- **用途**：适合前端开发者与独立创作者快速产出视频、动效或小游戏；今日获 222 stars。"
+  },
+  "3a05275c62cbab38": {
+    "guid": "3a05275c62cbab38",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "cursor/plugins",
+    "link": "https://github.com/cursor/plugins",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798548098.350212,
+    "ai_summary": "- **意义**：Cursor 官方上线插件仓库，预示 AI 编辑器向可扩展生态演进，值得跟踪。\n- **做了什么**：发布 cursor/plugins 仓库，承载插件体系相关代码与文档；原文正文缺失，具体功能待确认。\n- **用途**：适合 Cursor 用户与插件开发者关注，用于跟踪插件接入方式与后续更新。"
+  },
   "a5ad3d43ffbec16e": {
     "guid": "a5ad3d43ffbec16e",
     "source_id": "trendshift-home",
@@ -2133,72 +2199,6 @@
     "published": 1797757370.672621,
     "ai_summary": "- **意义**：该项目登上 Trendshift Daily 热榜，是近期在 GitHub 上获得关注的开源仓库，值得关注。\n- **做了什么**：原文仅提供仓库链接（sai2fast/zword），未附项目介绍或技术细节，具体功能需查看仓库。\n- **用途**：适合追踪 GitHub 热门项目的人点击链接了解详情；原文信息有限，建议以仓库 README 为准。"
   },
-  "ec7f818000eae585": {
-    "guid": "ec7f818000eae585",
-    "source_id": "trendshift-home",
-    "source_name": "Trendshift Daily",
-    "channel": "trending-repos",
-    "title": "anthropics/rattle",
-    "link": "https://github.com/anthropics/rattle",
-    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
-    "published": 1797757370.672594,
-    "ai_summary": "- **意义**：Anthropic 新仓库 rattle 登上 Trendshift 热榜，反映其近期获得社区较高关注度。\n- **做了什么**：原文仅剩页面样式片段、内容被截断，项目具体功能与技术方案无法确认。\n- **用途**：建议直接访问仓库链接查看 README；关注 Anthropic 开源动态的开发者适用。"
-  },
-  "0b8f6b95a9a86c4b": {
-    "guid": "0b8f6b95a9a86c4b",
-    "source_id": "trendshift-home",
-    "source_name": "Trendshift Daily",
-    "channel": "trending-repos",
-    "title": "Bndrwe/bob",
-    "link": "https://github.com/Bndrwe/bob",
-    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
-    "published": 1797757370.67256,
-    "ai_summary": "- **意义**：该项目登上 Trendshift Daily 趋势榜，显示近期关注度上升，值得关注。\n- **做了什么**：原文仅含页面片段（HTML 代码），未提供任何功能或技术说明可提取。\n- **用途**：建议直接访问 GitHub 链接查看 README"
-  },
-  "ca1e8405ecd07919": {
-    "guid": "ca1e8405ecd07919",
-    "source_id": "trendshift-home",
-    "source_name": "Trendshift Daily",
-    "channel": "trending-repos",
-    "title": "the-shop/mitnc",
-    "link": "https://github.com/the-shop/mitnc",
-    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
-    "published": 1797757370.672514,
-    "ai_summary": "- **意义**：the-shop/mitnc 仓库登上 Trendshift Daily 趋势榜，表明其近期关注度在上升。\n- **做了什么**：原文仅提供仓库名与链接，未附功能或技术描述，无法确认具体改动内容。\n- **用途**：适合追踪 GitHub trending 项目的开发者，点击链接查看仓库详情。"
-  },
-  "5463e90929f77ad5": {
-    "guid": "5463e90929f77ad5",
-    "source_id": "gh-new-hot-ai",
-    "source_name": "GH New AI Repos (30d)",
-    "channel": "trending-repos",
-    "title": "the-shop/mitnc (★25732)",
-    "link": "https://github.com/the-shop/mitnc",
-    "original_text": "★25732 · created 2026-12-19 — MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions or VIP gating",
-    "published": 1797686689.0,
-    "ai_summary": "- **意义**：新许可获2.5万+星，反映社区对防止AI研究成果被不对称限制方“捕获”的强烈需求。\n- **做了什么**：发布MITNC-1.1许可：沿用MIT宽松条款，但排除施加不对称AI研究限制或VIP门槛的受控团体。\n- **用途**：适合开源作者在保持宽松授权的同时，阻止具限制性AI政策的机构使用其代码。"
-  },
-  "f212ce9519523995": {
-    "guid": "f212ce9519523995",
-    "source_id": "gh-new-hot-ai",
-    "source_name": "GH New AI Repos (30d)",
-    "channel": "trending-repos",
-    "title": "walidboulanouar/freefall (★34701)",
-    "link": "https://github.com/walidboulanouar/freefall",
-    "original_text": "★34701 · Python · created 2026-12-15 — The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-    "published": 1797293015.0,
-    "ai_summary": "- **意义**：自称 OpenAI Skydive 的头号开源替代，上线约一月即获 3.4 万+ star，反映语音操作代理的开源需求旺盛。\n- **做了什么**：基于 Python 构建 macOS 语音+屏幕代理，用户开口说话即自动点击操作，且可接入任意模型。\n- **用途**：适合 macOS 用户以语音驱动电脑操作；关注跨模型兼容代理方案的开发者尤值得一试。"
-  },
-  "6bd98e82dbd93ada": {
-    "guid": "6bd98e82dbd93ada",
-    "source_id": "gh-new-hot-ai",
-    "source_name": "GH New AI Repos (30d)",
-    "channel": "trending-repos",
-    "title": "51bodila/all-uncensored-ai (★8184)",
-    "link": "https://github.com/51bodila/all-uncensored-ai",
-    "original_text": "★8184 · Python · created 2026-12-10 — Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
-    "published": 1796919928.0,
-    "ai_summary": "- **意义**：大幅降低本地运行无审查模型的门槛，一条命令即完成检测、选型与配置，主打免费、离线、隐私。\n- **做了什么**：一条命令检测设备性能，自动挑选排名最优模型，在 Ollama 中安装并调参，支持电脑与手机。\n- **用途**：适合想在本地或离线环境私有部署大模型的个人用户及对隐私敏感的使用场景。"
-  },
   "d7597511dc95dd38": {
     "guid": "d7597511dc95dd38",
     "source_id": "google-ai-blog",
@@ -2218,7 +2218,8 @@
     "title": "Codar-DNA-Bench: systematic evaluation of DNA language models on homologous and repetitive regions of the human genome (↑9)",
     "link": "https://huggingface.co/papers/2612.44391",
     "original_text": "arXiv:2612.44391 · upvotes=9\nBackground: Assigning a variant to a gene copy may depend on a few distinguishing bases. Benchmarks of gene function and regulatory activity rarely test whether DNA language models can locate each copy and identify those differences. Results: We developed Codar-DNA-Bench with 555 controlled items spanning paralog discrimination, copy localization, rearrangements, haplotype recombination and tandem repeats in human DNA. Six DNA language models with fixed decoders scored 9.41-42.42 out of 100 overall, compared with 82.52 for task-specific algorithms. The best-performing pretrained DNA model, GENERator-3B, distinguished paralogous sequences from controls (AUROC 0.853), whereas the Evo 2 models detected few of the nucleotide differences between copies (mean recall 0.129 and 0.102). None of the",
-    "published": 1798398000.0
+    "published": 1798398000.0,
+    "ai_summary": "- **意义**：首次系统评估DNA语言模型在同源与重复基因区的能力，揭示其区分拷贝差异远逊专用算法。\n- **做了什么**：构建555项受控基准，涵盖旁系判别、拷贝定位、重排、单倍型重组与串联重复；6个模型仅得9.41–42.42分。\n- **用途**：适合DNA模型开发者与基因组变异研究者，用于诊断同源区短板并对照任务专用算法基线。"
   },
   "fd7192e19eac2229": {
     "guid": "fd7192e19eac2229",
@@ -2263,6 +2264,50 @@
     "original_text": "arXiv:2612.44721 · upvotes=36\nWe introduce LLaDA3.0-Live, an open-source full-duplex speech-to-speech model integrating a streaming audio encoder, a 7.9B mixture-of-experts language backbone Thinker (1.3B active), and an expressive streaming audio decoder (Talker). Designed for real-time interaction, it aligns perception, generation, and delegation along a unified causal timeline to handle pauses, backchannels, and interruptions. For advanced delegation such as search and computer-use agents, it decouples dialogue from background execution and information integration. To reduce latency, Thinker jointly optimizes autoregressive and block diffusion objectives in a shared backbone for self-speculative decoding, while Talker achieves ~10~ms first-frame latency with fine-grained control over prosody, emotion, dialects, and ",
     "published": 1798398000.0,
     "ai_summary": "- **意义**：开源全双工语音到语音模型，让AI实时“边听边说”、可被打断，并能委托后台智能体执行任务。\n- **做了什么**：构建流式编码器+7.9B MoE Thinker（激活1.3B）+流式Talker；自推测解码降延迟，首帧约10ms。\n- **用途**：适用实时语音助手等交互场景；关注全双工语音、低延迟推理与智能体协作的开发者值得参考。"
+  },
+  "9459389b1cbd67b9": {
+    "guid": "9459389b1cbd67b9",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "WeTrain: Decoupling an Agent-Native Training Control Plane from Heterogeneous Execution Engines (↑1)",
+    "link": "https://huggingface.co/papers/2612.45090",
+    "original_text": "arXiv:2612.45090 · upvotes=1\nDistributed training frameworks differ in when and how external agents can intervene in optimizer updates. We present WeTrain, a control plane that separates agent proposals, policy validation, and execution across heterogeneous training frameworks. A common adapter contract specifies observable state and permitted interventions while leaving the training loop, optimizer, and checkpoints under framework control. We analyze two failure modes of agent intervention. Under AdamW, restoring model parameters after a faulty update leaves both moment estimates contaminated. If all workers honor a shared veto before the update, parameters, moment estimates, and the optimizer step counter remain unchanged. For learning-rate control, we derive a necessary and sufficient condition for an absolute rang",
+    "published": 1798398000.0,
+    "ai_summary": "- **意义**：将外部智能体对训练的干预从异构框架中解耦，为安全可控的智能体训练控制提供统一入口。\n- **做了什么**：提出控制平面分离智能体提议、策略校验与执行，以适配器契约限定可观测状态与许可干预，训练循环仍归框架掌控。\n- **用途**：揭示AdamW回滚污染动量、共享否决可保全状态等失效模式，适合跨框架安全接入训练智能体的研究者与团队。"
+  },
+  "711142c01eeeedd7": {
+    "guid": "711142c01eeeedd7",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "C2A-Kernel-Bench: Benchmarking Continuous Kernel Evolution for CUDA-to-Ascend Migration (↑8)",
+    "link": "https://huggingface.co/papers/2612.44332",
+    "original_text": "arXiv:2612.44332 · upvotes=8\nCross-architecture kernel migration requires both functional correctness and high performance. Adapting to architectural differences often involves repeated profiling, optimization, and validation on target hardware, a feedback-driven process we call Continuous Kernel Evolution. Autonomous coding agents offer a promising path to automating it. Continually refining optimization strategies from hardware feedback under time constraints is a hallmark of intelligence in coding agents, and with objectively measurable migration time, correctness, and speed, continuous kernel evolution provides a natural testbed for assessing this capability. Migrating kernels from NVIDIA GPUs to Huawei's Ascend 910B3 NPUs exemplifies this challenge: moving from NVIDIA's unified SIMT execution model to the Da Vinc",
+    "published": 1798398000.0,
+    "ai_summary": "- **意义**：将 CUDA 到昇腾的内核迁移建模为“持续内核演化”，为评估编码智能体依据硬件反馈持续优化提供客观测试床。\n- **做了什么**：构建基准，要求将 NVIDIA GPU 内核迁移至昇腾 910B3，在时限内通过剖析—优化—验证迭代，量化迁移时间、正确性与速度。\n- **用途**：用于测评与改进自动编码智能体的跨架构内核移植能力，适合 NPU 生态开发者与 Agent 研究者关注。"
+  },
+  "ee1a7ae3ebedef30": {
+    "guid": "ee1a7ae3ebedef30",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "LEND: Ultra-Long-Context Speculative Decoding Needs Only One Reader (↑1)",
+    "link": "https://huggingface.co/papers/2612.45079",
+    "original_text": "arXiv:2612.45079 · upvotes=1\nIn speculative decoding, a small drafter predicts several tokens ahead, and the target model checks them in one pass. On long inputs, attending to the whole input needs long-context training and a growing KV cache, while a sliding window drops the text before it. We find that the target, which has already read the whole input, can read for the drafter with one group of its attention heads: from 4K to 1M tokens, this group attends mostly to the sentence that holds the answer while the target writes it. From this finding, we build LEND (learn near, borrow far), in which draft layers attend to the latest tokens and borrow the far context through frozen copies of these heads, which read the target's KV cache. LEND leaves the training of parallel drafters such as DFlash and DSpark unchanged: tr",
+    "published": 1798398000.0,
+    "ai_summary": "- **意义**：突破投机解码草稿模型读不完长输入的限制，免长上下文训练即可覆盖 4K 至 1M token 场景。\n- **做了什么**：提出 LEND：草稿层近读最新 token，远上下文经冻结的目标注意力头副本读取目标 KV 缓存借得。\n- **用途**：不改动 DFlash、DSpark 等并行草稿器训练，适合超长文档生成加速，长上下文推理优化者值得关注。"
+  },
+  "8cac3f83b2864b80": {
+    "guid": "8cac3f83b2864b80",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Sim-to-Real Distillation and Adapter Scaling for Autonomous Laboratory Agents (↑2)",
+    "link": "https://huggingface.co/papers/2612.44020",
+    "original_text": "arXiv:2612.44020 · upvotes=2\nMeasurement automation is a long-horizon task in which later steps depend on earlier instrument states and readings. An autonomous agent must verify instrument identity, match load, range and time base to the signal, allow circuits to settle, acquire fresh readings after each change and safely disable all outputs. A wrong load setting or a stale waveform can invalidate subsequent measurements even when the final report appears plausible. Small language models can run on laboratory hardware, yet they lack the instrumentation knowledge of frontier models and drift over long procedures. Distilling from a larger teacher transfers procedural skills, but distilled models struggle to recover from errors, and backtracking in their reasoning spirals into loops. We fine-tuned Qwen3.5 models with 4 a",
+    "published": 1798311600.0,
+    "ai_summary": "- **意义**：让小模型能在实验室硬件上自主执行长流程测量自动化，弥补其仪器知识与长程序稳定性不足。\n- **做了什么**：采用模拟到真实蒸馏与适配器扩展策略微调 Qwen3.5 小模型，解决蒸馏模型错误回溯易陷入循环的问题。\n- **用途**：适用于实验室仪器的本地化自动测量控制，关注自主实验与仪器自动化的研究者最值得参考。"
   },
   "9884429c55365457": {
     "guid": "9884429c55365457",
@@ -4354,49 +4399,38 @@
     "published": 1797529963.0,
     "ai_summary": "- **意义**：IBM Granite 推出 Granite Switch，主打与前沿大模型协同增强，为大小模型搭配使用提供了新选择。\n- **做了什么**：在 Hugging Face 发布 Granite Switch 4.1.2，定位为辅助、增强前沿模型能力的配套模型。\n- **用途**：适合需要让专用模型与前沿大模型配合工作的团队，可前往 Hugging Face 博客了解及获取模型。"
   },
-  "46be169062de5c1e": {
-    "guid": "46be169062de5c1e",
-    "source_id": "google-ai-blog",
-    "source_name": "Google AI Blog",
-    "channel": "papers-models",
-    "title": "Introducing EmbeddingGemma for Biomedicine",
-    "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-    "original_text": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
-    "published": 1797526800.0,
-    "ai_summary": "- **意义**：Google 推出面向生物医学的嵌入模型，支持私有部署与多模态处理，推动医疗科研中隐私保护的 AI 检索与分类。\n- **做了什么**：发布 EmbeddingGemma 生物医学版，支持文本、图像与单细胞数据的统一嵌入，用于构建私有多模态搜索与分类。\n- **用途**：适合需隐私保护的医疗及生物机构构建跨模态检索、分类应用，医疗信息化与生物信息开发者值得关注。"
+  "dc06424a9faefd79": {
+    "guid": "dc06424a9faefd79",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Running Qwen4-35B-A3B without quantization on a 4GB laptop GPU",
+    "link": "https://github.com/AmaLS367/AmaFloat",
+    "original_text": "Comments",
+    "published": 1798545766.0,
+    "ai_summary": "- **意义**：让仅4GB显存的笔记本GPU也能运行35B级MoE模型且无需量化，显著降低本地推理硬件门槛。\n- **做了什么**：开源项目AmaFloat，据称在4GB笔记本GPU上无量化运行Qwen4-35B-A3B，代码已发布于GitHub。\n- **用途**：适合想在低端GPU上本地跑大模型、或关注低精度推理技术的开发者，可到仓库查看并验证方案。"
   },
-  "5f2ff78ded257554": {
-    "guid": "5f2ff78ded257554",
-    "source_id": "google-ai-blog",
-    "source_name": "Google AI Blog",
-    "channel": "papers-models",
-    "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-    "link": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
-    "original_text": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
-    "published": 1797526800.0,
-    "ai_summary": "- **意义**：Google Finance 新应用登陆 iOS，把实时行情与 AI 洞察整合到移动端，值得关注。\n- **做了什么**：推出 iOS 版应用，支持实时市场数据跟踪投资组合，并提供即时 AI 洞察。\n- **用途**：适合 iOS 用户随时监控持仓、获取市场分析；下载应用即可体验。"
+  "2473149aad11329a": {
+    "guid": "2473149aad11329a",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+    "link": "https://github.com/colombo-77/trapman",
+    "original_text": "Comments",
+    "published": 1798543835.0,
+    "ai_summary": "- **意义**：为 AI 驱动的自动化攻击提供新防御思路：不靠硬拦截，而用“无限蜜罐迷宫”困住并消耗 AI 攻击代理。\n- **做了什么**：开源了 Trapman 工具，构建一个无终止的蜜罐迷宫环境，专门针对 ARTEX 等类的 AI 攻击代理。\n- **用途**：适合安全研究者与蓝队防御者，作为欺骗/陷阱层部署，用于拖慢并观察 AI 自动化攻击行为。"
   },
-  "2473ed668fb48d2e": {
-    "guid": "2473ed668fb48d2e",
-    "source_id": "google-ai-blog",
-    "source_name": "Google AI Blog",
-    "channel": "papers-models",
-    "title": "What artists taught us about creative tools in 2026",
-    "link": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
-    "original_text": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
-    "published": 1797516000.0,
-    "ai_summary": "- **意义**：Google 总结艺术家对 AI 创作工具的真实需求，为工具开发提供方向参考。\n- **做了什么**：梳理 2026 年导演、音乐人、设计师与策展人的反馈，提炼出 4 条要点。\n- **用途**：适合关注 AI 创作工具演进的开发者、产品团队及创意从业者阅读。"
-  },
-  "75e5cba77155dcbb": {
-    "guid": "75e5cba77155dcbb",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking (↑1)",
-    "link": "https://huggingface.co/papers/2612.29448",
-    "original_text": "arXiv:2612.29448 · upvotes=1\nGroup Relative Policy Optimization (GRPO) has driven remarkable progress in aligning large language models, but extending it to video diffusion models remains a severe bottleneck. The most efficient video samplers are flow-matching models built on deterministic ODE-based generative processes, and this determinism fundamentally conflicts with the stochastic sampling that GRPO's policy-gradient framework requires. Existing work bridges the gap through ODE-to-SDE conversion, transforming the deterministic ODE into an equivalent SDE to inject the noise GRPO needs, but the resulting samplers are inefficient and converge slowly. We propose a groupwise policy optimization algorithm that directly learns from the relative ranking among samples drawn from the same prompt. Intuitively, the model is t",
-    "published": 1797515998.0,
-    "ai_summary": "- **意义**：破解GRPO随机采样需求与视频流匹配模型确定性ODE生成的根本冲突，绕开低效收敛慢的ODE转SDE方案。\n- **做了什么**：提出RankGPO组内策略优化算法，直接从同一prompt生成样本间的相对排序（listwise ranking）学习，实现奖励对齐。\n- **用途**：面向视频流匹配/扩散模型的对齐训练场景，适合研究视频生成后训练与策略优化的团队关注。"
+  "5f79ef2f9f38f32c": {
+    "guid": "5f79ef2f9f38f32c",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Night Photography Planner",
+    "link": "https://starposure.com/",
+    "original_text": "Comments",
+    "published": 1798543288.0,
+    "ai_summary": "- **意义**：将夜间摄影的复杂规划（光线、时机等）工具化，降低夜景拍摄的准备门槛。\n- **做了什么**：作者在 Show HN 发布了网页版夜间摄影规划工具 Starposure。\n- **用途**：适合夜景/星空摄影爱好者在出发前制定拍摄计划、把握拍摄时机。"
   },
   "538e1f15d5100ba4": {
     "guid": "538e1f15d5100ba4",
