@@ -5,8 +5,35 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml</link>
     <description>Simon Willison / Lil'Log / Anthropic Eng / DeepMind / Google Research / BAIR / TLDR AI / Ollama / HN / r/LocalLLaMA</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 29 Dec 2026 18:45:12 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 21:45:24 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Simon Willison] Datasette video advent calendar retrospective</title>
+      <link>https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/</link>
+      <guid isPermaLink="false">fbea2105b24ee690</guid>
+      <pubDate>Tue, 29 Dec 2026 20:24:35 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：视频演示填补文档空白，弥补新功能仅靠 README、发布说明和博客记录的不足。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：12月1–25日每日发布一条短视频演示 Datasette 生态新功能，共25条（作者录22条），并用编码代理辅助剪辑、构建注释字幕。</p>
+<p style='margin:4px 0'><strong>用途</strong>：开源维护者可借鉴“降临日历”形式做功能推广，其录制剪辑经验与复盘教训尤具参考价值。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/'>查看原文 ↗</a></p><p style='margin:0'>From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here&#x27;s a retrospective on the Datasette advent calendar project. Project goals Big feature launches Alex Garcia&#x27;s video contributions Recording and editing the videos Using coding agents to edit video Building the annotated transcripts Recovering a crashed Descript session By the numbers Lessons for next year Project goals I had two goals in mind when I decided to take on this project. The first was to fill a sizable gap in Datasette&#x27;s documentation: we shipped a lot of stuff this year, but most of it is documented just as README updates, release notes, and the occasional blog post. Part of building software is explaining what you&#x27;ve built and video demos are an</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Proofsheet – open-source agentic video editing</title>
+      <link>https://proofsheet.cc/</link>
+      <guid isPermaLink="false">6b148b5f2bef2721</guid>
+      <pubDate>Tue, 29 Dec 2026 20:03:03 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将 AI 智能体引入视频剪辑流程，且开源，值得剪辑工具与 Agent 应用方向关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：发布 Proofsheet，一个开源的 agentic（智能代理驱动）视频编辑工具。</p>
+<p style='margin:4px 0'><strong>用途</strong>：视频创作者与开发者可经官网了解或试用，也可参与开源共建。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://proofsheet.cc/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Self-hosted archive for all your AI chats, instantly searchable</title>
+      <link>https://github.com/ameesme/fiche</link>
+      <guid isPermaLink="false">329a25330f6691e5</guid>
+      <pubDate>Tue, 29 Dec 2026 19:53:18 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：AI 聊天记录散落各平台，自托管归档可摆脱厂商锁定，本地留存更可控。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：开源项目 fiche，将用户的 AI 聊天集中存档为可自部署的库，支持即时搜索。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合重度使用多个 AI 工具、想本地统一留存并快速检索历史对话的用户。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/ameesme/fiche'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[HN Show] Show HN: Tilted Pint, a browser tribute to 1983's arcade game Ice Cold Beer</title>
       <link>https://tiltedpint.com/</link>
@@ -519,33 +546,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：视频元数据常泄露拍摄位置与设备信息；纯浏览器本地清除兼顾隐私与速度，摆脱 ffmpeg.wasm 重量级依赖。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：在浏览器内存中直接剥离 MP4/MOV 元数据，文件不上传服务器，号称 0.25ms 完成，无需 ffmpeg.wasm。</p>
 <p style='margin:4px 0'><strong>用途</strong>：发帖、投稿前快速清除视频隐私信息的场景；适合注重本地处理、不想上传视频的隐私敏感用户。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://localmetaclean.com/remove-metadata-from-video/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Snoqualmie Pass Simulator 2027</title>
-      <link>https://thinkeng.netlify.app/games/countersteer</link>
-      <guid isPermaLink="false">450cc51d2938a286</guid>
-      <pubDate>Sat, 26 Dec 2026 22:52:17 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Show HN 上的独立网页游戏，把著名雪天险道斯诺夸尔米山口的通行体验做成模拟器，题材新奇有趣。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：作者开发了一款名为 Countersteer 的浏览器驾驶模拟游戏，以 2027 年的斯诺夸尔米山口为背景，在线即可游玩。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合想免费、无需安装体验雪山公路驾驶的休闲玩家；关注独立游戏和 Show HN 创意项目的人也值得一看。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://thinkeng.netlify.app/games/countersteer'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: WholeChip – Swift Metal 4.1 FP8 training (2.1–2.4× MLX) &amp; M6 probes</title>
-      <link>https://github.com/RavenscarAI/WholeChip</link>
-      <guid isPermaLink="false">c288b989dddd30bc</guid>
-      <pubDate>Sat, 26 Dec 2026 21:03:07 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：在苹果芯片上用 Swift/Metal 实现 FP8 训练并大幅超越 MLX，为 Mac 端训练提供新路径。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：基于 Swift Metal 4.1 构建 FP8 训练框架，性能达 MLX 的 2.1–2.4 倍，并附带 M6 探针工具。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合在 Apple Silicon 上做大模型训练与性能调优的开发者参考或试用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/RavenscarAI/WholeChip'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Monitoring My Happiness</title>
-      <link>https://vanhunteradams.com/Math/Journal/Journal.html</link>
-      <guid isPermaLink="false">9843abc4e8e9dcdd</guid>
-      <pubDate>Sat, 26 Dec 2026 20:09:17 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：展示个人如何用数学方法量化并追踪自身幸福感，是“量化自我”领域的一份实践案例。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：作者以日记形式持续记录生活数据，结合数学分析来监测自己的幸福感变化。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合对量化自我、个人数据追踪与自我分析感兴趣的读者参考借鉴。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://vanhunteradams.com/Math/Journal/Journal.html'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
   </channel>
 </rss>

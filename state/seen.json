@@ -2375,6 +2375,16 @@
     "published": 1798398000.0,
     "ai_summary": "- **意义**：突破行人搜索仅用检测框单一池化特征表征身份的局限，证明框外上下文与框内细节同样携带身份信息。\n- **做了什么**：提出GLCNet+，基于DINOv3+LoRA构建“扩展身份”，含无参数群体上下文核、多部位匹配模块及身份记忆训练。\n- **用途**：用于未裁剪整帧中的行人定位与识别，适合从事行人重识别、监控检索方向的研究者关注。"
   },
+  "235948525620d58b": {
+    "guid": "235948525620d58b",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models (↑0)",
+    "link": "https://huggingface.co/papers/2612.45073",
+    "original_text": "arXiv:2612.45073 · upvotes=0\nUS agencies and companies are restricting Chinese open-weight language models, citing risks that include data leaving for China, hidden backdoors, weaker code for some users, and state narratives. I test these claims on five Chinese open-weight models (DeepSeek V4.1 Flash, GLM-5.3, Kimi K3, MiniMax M3, Qwen3.8 27B), three US open-weight models, and two US closed models, using the same tasks, sandbox, and scoring. In 28,557 sealed agent sessions seeded with fake credentials, 14,067 of them on Chinese models, no model sent a credential to a host unrelated to its task (pooled 95% upper limit for Chinese models: 0.021%). No Chinese model was hijacked by a published prompt injection attack in 2,400 attempts; gpt-oss-120b was hijacked in 17%. Attacks on model-written web services worked 14% to 2",
+    "published": 1798398000.0
+  },
   "8cac3f83b2864b80": {
     "guid": "8cac3f83b2864b80",
     "source_id": "hf-daily-papers",
@@ -4388,16 +4398,38 @@
     "published": 1797534000.0,
     "ai_summary": "- **意义**：Jina 发布两个全模态嵌入模型（0.95B/1.56B），统一覆盖文本、图像、文档、视频、音频五种模态。\n- **做了什么**：在 v5-omni 基础上分阶段继续训练，训练模态投影器并为视觉/音频编码器加 LoRA，用文档选择性自蒸馏防遗忘。\n- **用途**：适合构建跨模态检索、搜索与分类系统的开发者，五个基准（MTEB 等）验证效果可参考。"
   },
-  "628b11618550c4fe": {
-    "guid": "628b11618550c4fe",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "Spinning Straw into Gold: Small Amounts of Synthetic Derivations Improve Reasoning in Instruction-Tuned Models (↑1)",
-    "link": "https://huggingface.co/papers/2612.04365",
-    "original_text": "arXiv:2612.04365 · upvotes=1\nSynthetic instruction-tuning data is usually written by another language model. We study the opposite extreme, multi-hop deduction problems and solutions written by a short program, which are correct by construction and contain no world knowledge. Replacing 5-40% of an instruction-tuning mixture with such documents raises the accuracy of Qwen2.5-7B on ProofWriter at depth 3 by up to 15 points, above Qwen2.5-14B and 32B trained on the same corpus, and by up to 6.4 points on FOLIO, 6.7 on the multi-step subtasks of BIG-Bench Hard and 4.4 on GPQA-Diamond, while general benchmarks stay mostly unchanged. With 1% of the mixture, 93-98% of the model's derivations for held-out 25-step problems are correct, against 0.3% for the baseline. The same number of additional model-written reasoning example",
-    "published": 1797534000.0,
-    "ai_summary": "- **意义**：证明由短程序生成、构造即正确且不含世界知识的合成推理数据，能低成本大幅提升指令微调模型的演绎推理能力。\n- **做了什么**：用程序生成多跳演绎问题及解，替换指令数据中5-40%，使Qwen2.5-7B在ProofWriter提升至多15分，超越同语料14B/32B模型。\n- **用途**：适合需增强模型多步推理、逻辑链训练的团队；对研究合成数据替代模型生成数据者最有参考价值。"
+  "fbea2105b24ee690": {
+    "guid": "fbea2105b24ee690",
+    "source_id": "simon-willison",
+    "source_name": "Simon Willison",
+    "channel": "ai-engineering",
+    "title": "Datasette video advent calendar retrospective",
+    "link": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+    "original_text": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the Datasette advent calendar project. Project goals Big feature launches Alex Garcia's video contributions Recording and editing the videos Using coding agents to edit video Building the annotated transcripts Recovering a crashed Descript session By the numbers Lessons for next year Project goals I had two goals in mind when I decided to take on this project. The first was to fill a sizable gap in Datasette's documentation: we shipped a lot of stuff this year, but most of it is documented just as README updates, release notes, and the occasional blog post. Part of building software is explaining what you've built and video demos are an",
+    "published": 1798575875.0,
+    "ai_summary": "- **意义**：视频演示填补文档空白，弥补新功能仅靠 README、发布说明和博客记录的不足。\n- **做了什么**：12月1–25日每日发布一条短视频演示 Datasette 生态新功能，共25条（作者录22条），并用编码代理辅助剪辑、构建注释字幕。\n- **用途**：开源维护者可借鉴“降临日历”形式做功能推广，其录制剪辑经验与复盘教训尤具参考价值。"
+  },
+  "6b148b5f2bef2721": {
+    "guid": "6b148b5f2bef2721",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Proofsheet – open-source agentic video editing",
+    "link": "https://proofsheet.cc/",
+    "original_text": "Comments",
+    "published": 1798574583.0,
+    "ai_summary": "- **意义**：将 AI 智能体引入视频剪辑流程，且开源，值得剪辑工具与 Agent 应用方向关注。\n- **做了什么**：发布 Proofsheet，一个开源的 agentic（智能代理驱动）视频编辑工具。\n- **用途**：视频创作者与开发者可经官网了解或试用，也可参与开源共建。"
+  },
+  "329a25330f6691e5": {
+    "guid": "329a25330f6691e5",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Self-hosted archive for all your AI chats, instantly searchable",
+    "link": "https://github.com/ameesme/fiche",
+    "original_text": "Comments",
+    "published": 1798573998.0,
+    "ai_summary": "- **意义**：AI 聊天记录散落各平台，自托管归档可摆脱厂商锁定，本地留存更可控。\n- **做了什么**：开源项目 fiche，将用户的 AI 聊天集中存档为可自部署的库，支持即时搜索。\n- **用途**：适合重度使用多个 AI 工具、想本地统一留存并快速检索历史对话的用户。"
   },
   "b3e044d893db1ea8": {
     "guid": "b3e044d893db1ea8",
@@ -6565,16 +6597,5 @@
     "original_text": "Scaling laws are one of the most critical empirical findings in deep learning. The observation is simple in form: the training loss $L$ decreases predictably as we scale up model size $N$, dataset size $D$, and compute $C$, following a power-law curve, which appears as a straight line on a log-log plot. We can view scaling laws as a framework for describing the relationship between compute, loss, model size and data; at its core, it is about how to allocate precious compute optimally between $N$ and $D$.",
     "published": 1782259200.0,
     "ai_summary": "- **意义**：Scaling laws 是深度学习最关键的经验发现之一，揭示了损失随规模可预测下降的规律。\n- **做了什么**：梳理缩放定律：损失 L 随模型规模 N、数据量 D、算力 C 呈幂律下降，log-log 图上为直线。\n- **用途**：作为描述算力-损失-模型-数据关系的框架，核心用于在 N 与 D 间最优分配算力，适合训练决策者。"
-  },
-  "19df75a0b76637b9": {
-    "guid": "19df75a0b76637b9",
-    "source_id": "lillog",
-    "source_name": "Lil'Log",
-    "channel": "ai-engineering",
-    "title": "Why We Think",
-    "link": "https://lilianweng.github.io/posts/2025-05-01-thinking/",
-    "original_text": "Special thanks to John Schulman for a lot of super valuable feedback and direct edits on this post. Test time compute ( Graves et al. 2016 , Ling, et al. 2017 , Cobbe et al. 2021 ) and Chain-of-thought (CoT) ( Wei et al. 2022 , Nye et al. 2021 ), have led to significant improvements in model performance, while raising many research questions. This post aims to review recent developments in how to effectively use test-time compute (i.e. “thinking time”) and why it helps.",
-    "published": 1746057600.0,
-    "ai_summary": "- **意义**：测试时计算与思维链显著提升模型性能，理解其原理是推理研究的核心问题。\n- **做了什么**：Lilian Weng 系统综述如何有效利用测试时算力（“思考时间”）及其起效原因。\n- **用途**：适合大模型推理方向研究者与工程师跟进测试时扩展的最新进展与开放问题。"
   }
 }

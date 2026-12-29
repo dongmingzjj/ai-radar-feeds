@@ -5,8 +5,35 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml</link>
     <description>精选 AI 一手信源与趋势仓库订阅源（Trendshift / GitHub Trending / HF Daily Papers / 模型与工程博客），每条保留原文并附 GLM-5.3-Flash 结构化中文导读。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 29 Dec 2026 18:45:12 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 21:45:24 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Simon Willison] Datasette video advent calendar retrospective</title>
+      <link>https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/</link>
+      <guid isPermaLink="false">fbea2105b24ee690</guid>
+      <pubDate>Tue, 29 Dec 2026 20:24:35 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：视频演示填补文档空白，弥补新功能仅靠 README、发布说明和博客记录的不足。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：12月1–25日每日发布一条短视频演示 Datasette 生态新功能，共25条（作者录22条），并用编码代理辅助剪辑、构建注释字幕。</p>
+<p style='margin:4px 0'><strong>用途</strong>：开源维护者可借鉴“降临日历”形式做功能推广，其录制剪辑经验与复盘教训尤具参考价值。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/'>查看原文 ↗</a></p><p style='margin:0'>From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here&#x27;s a retrospective on the Datasette advent calendar project. Project goals Big feature launches Alex Garcia&#x27;s video contributions Recording and editing the videos Using coding agents to edit video Building the annotated transcripts Recovering a crashed Descript session By the numbers Lessons for next year Project goals I had two goals in mind when I decided to take on this project. The first was to fill a sizable gap in Datasette&#x27;s documentation: we shipped a lot of stuff this year, but most of it is documented just as README updates, release notes, and the occasional blog post. Part of building software is explaining what you&#x27;ve built and video demos are an</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Proofsheet – open-source agentic video editing</title>
+      <link>https://proofsheet.cc/</link>
+      <guid isPermaLink="false">6b148b5f2bef2721</guid>
+      <pubDate>Tue, 29 Dec 2026 20:03:03 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将 AI 智能体引入视频剪辑流程，且开源，值得剪辑工具与 Agent 应用方向关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：发布 Proofsheet，一个开源的 agentic（智能代理驱动）视频编辑工具。</p>
+<p style='margin:4px 0'><strong>用途</strong>：视频创作者与开发者可经官网了解或试用，也可参与开源共建。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://proofsheet.cc/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Self-hosted archive for all your AI chats, instantly searchable</title>
+      <link>https://github.com/ameesme/fiche</link>
+      <guid isPermaLink="false">329a25330f6691e5</guid>
+      <pubDate>Tue, 29 Dec 2026 19:53:18 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：AI 聊天记录散落各平台，自托管归档可摆脱厂商锁定，本地留存更可控。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：开源项目 fiche，将用户的 AI 聊天集中存档为可自部署的库，支持即时搜索。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合重度使用多个 AI 工具、想本地统一留存并快速检索历史对话的用户。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/ameesme/fiche'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[HN Show] Show HN: Tilted Pint, a browser tribute to 1983's arcade game Ice Cold Beer</title>
       <link>https://tiltedpint.com/</link>
@@ -830,6 +857,14 @@ Reward models are essential for evaluating and aligning visual generative models
 Person search localizes and identifies a query person in uncropped frames. Most methods represent the identity of a person by one pooled feature of its detection box, although evidence of identity also lies in the context around the box and in the detail within it. Built on a DINOv3 backbone with low-rank adaptation, GLCNet+ uses this context and detail to extend the identity embedding of each person; we call the result its extended identity. Group context, redesigned as a test-time set kernel without learnable parameters, tells look-alikes apart by their companions. Multi-part matching, a new module, fine-tunes two more DINOv3 blocks on the tokens of each person box and compares the detail within it part by part. Identity context trains the embedding against a memory of the training ident</p></div>]]></description>
     </item>
     <item>
+      <title>[HF Daily Papers] Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models (↑0)</title>
+      <link>https://huggingface.co/papers/2612.45073</link>
+      <guid isPermaLink="false">235948525620d58b</guid>
+      <pubDate>Sun, 27 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.45073'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.45073 · upvotes=0
+US agencies and companies are restricting Chinese open-weight language models, citing risks that include data leaving for China, hidden backdoors, weaker code for some users, and state narratives. I test these claims on five Chinese open-weight models (DeepSeek V4.1 Flash, GLM-5.3, Kimi K3, MiniMax M3, Qwen3.8 27B), three US open-weight models, and two US closed models, using the same tasks, sandbox, and scoring. In 28,557 sealed agent sessions seeded with fake credentials, 14,067 of them on Chinese models, no model sent a credential to a host unrelated to its task (pooled 95% upper limit for Chinese models: 0.021%). No Chinese model was hijacked by a published prompt injection attack in 2,400 attempts; gpt-oss-120b was hijacked in 17%. Attacks on model-written web services worked 14% to 2</p></div>]]></description>
+    </item>
+    <item>
       <title>[HN Show] Show HN: Rubiks cube on my portfolio site, synced between everyone with WebRTC</title>
       <link>https://a.rno.tt/</link>
       <guid isPermaLink="false">af93e5fbd3b73bd4</guid>
@@ -891,42 +926,6 @@ Person search localizes and identifies a query person in uncropped frames. Most 
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为 Linux 等平台补上专业级免费开源视频编辑器的空白，值得关注。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：社区推出 Oak 编辑器，定位专业级 FOSS，跨 Linux、Windows、macOS 三平台。</p>
 <p style='margin:4px 0'><strong>用途</strong>：需要免费跨平台剪辑方案者可从 GitHub 获取试用，Linux 用户尤甚。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/OakVideoEditorCommunity/oak-editor'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: An open 3D model of London you can walk, drive and fly around</title>
-      <link>https://open-3d-london.maxharrison.me</link>
-      <guid isPermaLink="false">9d49918b45cd8dca</guid>
-      <pubDate>Sun, 27 Dec 2026 13:57:07 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：提供一个开放、可自由漫游的伦敦 3D 城市模型，降低高质量城市 3D 内容的获取门槛。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：作者构建伦敦开放 3D 模型并上线网站，支持以步行、驾驶、飞行三种方式探索城市。</p>
-<p style='margin:4px 0'><strong>用途</strong>：访问网站即可体验；适合 3D 开发者、城市可视化与数字孪生相关从业者参考使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://open-3d-london.maxharrison.me'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: A fun chess game I made for my kid</title>
-      <link>https://chess-in-the-park.crisp-rain-5916.chatgpt.site</link>
-      <guid isPermaLink="false">0af2374b1a458a29</guid>
-      <pubDate>Sun, 27 Dec 2026 13:43:09 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：个人开发者借助 ChatGPT 建站工具快速发布定制网页游戏，展示 AI 降低应用开发门槛的潜力。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：作者为孩子制作了一款名为 Chess in the Park 的国际象棋网页游戏，并通过 chatgpt.site 托管发布。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合亲子对弈或儿童国际象棋启蒙；想快速搭建个性化网页应用的用户可作参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://chess-in-the-park.crisp-rain-5916.chatgpt.site'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Weekly] Thysrael/Horizon (Python · 2,691 stars this week)</title>
-      <link>https://github.com/Thysrael/Horizon</link>
-      <guid isPermaLink="false">554162afcf8b1dc1</guid>
-      <pubDate>Sun, 27 Dec 2026 12:35:59 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：用 AI 打造个人新闻雷达，自动产出中英双语日报，解决信息过载下的高效情报追踪需求。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：开源 Python 项目 Horizon，可生成每日英文与中文简报；本周获 2,691 星，热度攀升。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合需持续跟进特定领域动态的开发者、研究者与内容创作者，部署后每日自动接收简报。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Weekly）· <a href='https://github.com/Thysrael/Horizon'>查看原文 ↗</a></p><p style='margin:0'>Python · 2,691 stars this week — 📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. | 用 AI 构建你专属的新闻雷达</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Weekly] openhackai/OpenHack (TypeScript · 3,738 stars this week)</title>
-      <link>https://github.com/openhackai/OpenHack</link>
-      <guid isPermaLink="false">a4ae4aad8313d028</guid>
-      <pubDate>Sun, 27 Dec 2026 12:35:59 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：登顶 GitHub 周趋势，本周获 3,738 星，是当前热度最高的开源渗透测试框架，反映安全工具开源化趋势。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：基于 TypeScript 构建，自称“第一”的开源渗透测试 harness，为渗透测试提供统一承载框架。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合安全研究人员、红队与渗透测试工程师跟踪试用，关注安全工具链的开发者值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Weekly）· <a href='https://github.com/openhackai/OpenHack'>查看原文 ↗</a></p><p style='margin:0'>TypeScript · 3,738 stars this week — The #1 Open Source Pentest Harness</p></div>]]></description>
     </item>
   </channel>
 </rss>
