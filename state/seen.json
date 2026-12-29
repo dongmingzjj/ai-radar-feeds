@@ -1,4 +1,70 @@
 {
+  "5393a89c00028971": {
+    "guid": "5393a89c00028971",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "abedelez/assemblium",
+    "link": "https://github.com/abedelez/assemblium",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798504798.384661,
+    "ai_summary": "- **意义**：该项目被 Trendshift Daily 收录，但原文仅残留 HTML 片段，无实质介绍，实际价值有待核实。\n- **做了什么**：原文除仓库名 \"abedelez/assemblium\" 和链接外无有效内容，无法确认其功能与技术方案。\n- **用途**：建议感兴趣者直接访问 GitHub 链接查看 README 与源码，获取准确信息后再评估关注。"
+  },
+  "fbc29efa8b6578da": {
+    "guid": "fbc29efa8b6578da",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "OpenBMB/VoxCPM",
+    "link": "https://github.com/OpenBMB/VoxCPM",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798504798.384555,
+    "ai_summary": "- **意义**：OpenBMB 开源项目 VoxCPM 登上 Trendshift 每日趋势榜，是近期受关注的新仓库。\n- **做了什么**：原文仅含页面链接且正文缺失，未能提供项目内容或技术方案的描述。\n- **用途**：想了解详情需直接访问 GitHub 仓库查看 README；建议补充完整原文后重新生成导读。"
+  },
+  "90031714932884a1": {
+    "guid": "90031714932884a1",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "facebookresearch/stem-fission",
+    "link": "https://github.com/facebookresearch/stem-fission",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798504798.384454,
+    "ai_summary": "- **意义**：Meta 研究团队（facebookresearch）新开源项目，名称显示与 STEM（理工科）方向相关，值得关注。\n- **做了什么**：原文未提供实质介绍，仅可见项目名 stem-fission，具体方案需查阅仓库。\n- **用途**：对 STEM 研究感兴趣的开发者与研究者，可直接访问 GitHub 链接查看代码与文档。"
+  },
+  "01eaeb9ab8a7f91f": {
+    "guid": "01eaeb9ab8a7f91f",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "LayoutXML/Umber-Finch-check",
+    "link": "https://github.com/LayoutXML/Umber-Finch-check",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798504798.384356,
+    "ai_summary": "- **意义**：LayoutXML/Umber-Finch-check 登上 Trendshift Daily 趋势榜，属近期受关注的开源仓库。\n- **做了什么**：原文仅含页面样式代码片段，未披露该项目的具体功能与技术细节。\n- **用途**：适合追踪趋势项目的开发者，可访问仓库链接查看完整介绍与源码。"
+  },
+  "77dfe531471fd4b3": {
+    "guid": "77dfe531471fd4b3",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "therandomsecurityguy/signet",
+    "link": "https://github.com/therandomsecurityguy/signet",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798504798.384167,
+    "ai_summary": "- **意义**：安全领域作者的 signet 项目登上 Trendshift 每日热榜，值得安全方向开发者关注。\n- **做了什么**：原文仅截取到页面样式代码，未含项目功能或技术方案描述，具体实现无法确认。\n- **用途**：建议直接访问 GitHub 链接查看 README；安全工具爱好者可优先留意该项目。"
+  },
+  "e7929ea5dd19a847": {
+    "guid": "e7929ea5dd19a847",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "sharemarinehallway/Val-Menu",
+    "link": "https://github.com/sharemarinehallway/Val-Menu",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798504798.383909,
+    "ai_summary": "- **意义**：该项目登上 Trendshift 热榜，说明短期获得 GitHub 社区关注，值得跟踪。\n- **做了什么**：原文仅捕获到 HTML 片段，仓库 Val-Menu 的具体功能与技术方案无法确认。\n- **用途**：适合关注新热项目者优先收藏仓库，待 README 补全后再评估是否采用。"
+  },
   "df51c6ee025cf360": {
     "guid": "df51c6ee025cf360",
     "source_id": "gh-trending-daily",
@@ -2132,72 +2198,6 @@
     "original_text": "★8603 · JavaScript · created 2026-12-06 — Game-Anything: Play Games. Learn Anything",
     "published": 1796533955.0,
     "ai_summary": "- **意义**：主打“玩游戏、学一切”的游戏化学习项目，上线约一个月即获 8600+ 星，热度突出。\n- **做了什么**：HKUDS 开源的 JavaScript 项目，以游戏为载体帮助用户学习各类知识。\n- **用途**：适合对游戏化学习感兴趣的开发者与学习者，可克隆体验或参与二次开发。"
-  },
-  "894a2550c28ca0c0": {
-    "guid": "894a2550c28ca0c0",
-    "source_id": "gh-new-hot-ai",
-    "source_name": "GH New AI Repos (30d)",
-    "channel": "trending-repos",
-    "title": "wrong-nebula/sculta (★33448)",
-    "link": "https://github.com/wrong-nebula/sculta",
-    "original_text": "★33448 · Rust · created 2026-12-02 — A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
-    "published": 1796234947.0,
-    "ai_summary": "- **意义**：发布约一个月即获3.3万星，以1.2 MB纯Rust体量为AI代理提供独立于headless Blender的开源3D建模引擎。\n- **做了什么**：纯Rust实现B-rep建模核心，提供CLI与MCP server两种接口，无需Blender即可运行。\n- **用途**：适合在AI代理/LLM工作流中集成程序化3D建模的开发者，经MCP协议或命令行调用。"
-  },
-  "9a26b14dab9aa504": {
-    "guid": "9a26b14dab9aa504",
-    "source_id": "hellogithub",
-    "source_name": "HelloGitHub",
-    "channel": "trending-repos",
-    "title": "baidu-baige/LoongSage (Python)",
-    "link": "https://github.com/baidu-baige/LoongSage",
-    "original_text": "轻量易用的大模型强化学习框架\n这是一款面向前沿大模型的工业级高效 Agentic RL 框架，提供经过数千卡时验证的开箱即用配方，持续覆盖最新的 DeepSeek V4.1(QAT)、ERN",
-    "published": 1795811051.0,
-    "ai_summary": "- **意义**：为大模型强化学习提供工业级方案，降低前沿模型 Agentic RL 训练门槛。\n- **做了什么**：开源轻量易用的 Agentic RL 框架，含经数千卡时验证的开箱即用配方，持续适配 DeepSeek V4.1(QAT)、ERN 等新模型。\n- **用途**：适合需训练或微调前沿大模型的工程团队，可直接采用其验证配方上手。"
-  },
-  "38470cad7d292fee": {
-    "guid": "38470cad7d292fee",
-    "source_id": "hellogithub",
-    "source_name": "HelloGitHub",
-    "channel": "trending-repos",
-    "title": "setube/github-chinese (TypeScript)",
-    "link": "https://github.com/setube/github-chinese",
-    "original_text": "GitHub 界面汉化与增强插件\n这是一款将 GitHub 界面翻译成中文的浏览器插件，可跟随页面切换实时翻译，支持下载加速、搜索结果过滤、图片预览和文件夹打包下载，适用于 Chrome、Edg",
-    "published": 1795767097.0,
-    "ai_summary": "- **意义**：降低中文用户使用 GitHub 的语言门槛，兼顾功能增强，提升浏览与操作效率。\n- **做了什么**：开发浏览器插件，实现 GitHub 界面随页面切换实时汉化，并集成下载加速、搜索结果过滤、图片预览、文件夹打包下载。\n- **用途**：适合中文开发者日常浏览 GitHub 时安装使用，支持 Chrome、Edge 等浏览器。"
-  },
-  "775905d2c1c65c80": {
-    "guid": "775905d2c1c65c80",
-    "source_id": "hellogithub",
-    "source_name": "HelloGitHub",
-    "channel": "trending-repos",
-    "title": "t8y2/motty (Go)",
-    "link": "https://github.com/t8y2/motty",
-    "original_text": "集成 AI 助手的远程连接工具\n这是一款用 Go 编写的桌面 SSH 客户端，不依赖 Electron 和内嵌浏览器。它把终端、SFTP 文件面板、端口转发、远程桌面和 AI 助手放在同一个窗",
-    "published": 1795767097.0,
-    "ai_summary": "- **意义**：在 SSH 客户端中融入 AI 助手，且摆脱 Electron 臃肿架构，为远程运维提供轻量化新选择。\n- **做了什么**：用 Go 编写桌面客户端，将终端、SFTP、端口转发、远程桌面与 AI 助手整合进单窗口。\n- **用途**：适合运维和开发者集中管理远程服务器；关注轻量 SSH 工具与 AI 辅助操作的用户可试用。"
-  },
-  "513317fafe6b9610": {
-    "guid": "513317fafe6b9610",
-    "source_id": "hellogithub",
-    "source_name": "HelloGitHub",
-    "channel": "trending-repos",
-    "title": "Ciao1019/ArcMD (Go)",
-    "link": "https://github.com/Ciao1019/ArcMD",
-    "original_text": "Arc 风格的 Markdown 编辑器\n这是一款用纯 Go 开发的 Markdown 编辑器，借鉴 Arc 浏览器的侧边栏与多空间设计，直接读写本地文件。它支持所见即所得编辑、12 种手绘标注、双向链",
-    "published": 1795767097.0,
-    "ai_summary": "- **意义**：将 Arc 浏览器式侧边栏与多空间交互引入本地 Markdown 编辑，为 Go 生态提供轻量笔记工具。\n- **做了什么**：纯 Go 开发的 Markdown 编辑器，支持所见即所得、12 种手绘标注、双向链接，直接读写本地文件。\n- **用途**：适合追求简洁界面的本地写作与知识管理用户，克隆后即可编辑本机 Markdown 文件。"
-  },
-  "320ddfb77aa34044": {
-    "guid": "320ddfb77aa34044",
-    "source_id": "hellogithub",
-    "source_name": "HelloGitHub",
-    "channel": "trending-repos",
-    "title": "DozenTwelve/Papermorph (JavaScript)",
-    "link": "https://github.com/DozenTwelve/Papermorph",
-    "original_text": "把课本变成会讲解的互动网页\n这是一款适用于 Claude Code 和 OpenCode 的 AI 技能，可将 PDF 教材、故事转化为带旁白、动画和交互内容的网页。支持随堂测验、学习进度",
-    "published": 1795767097.0,
-    "ai_summary": "- **意义**：将静态 PDF 教材和故事转为可交互讲解的网页，把单向阅读升级为主动式学习体验。\n- **做了什么**：基于 Claude Code 和 OpenCode 的 AI 技能，将 PDF 教材、故事转化为带旁白、动画、随堂测验和学习进度追踪的网页。\n- **用途**：教师、家长与学生可借此快速把教材或故事做成互动课件，在 AI 编码工具中调用即可使用。"
   },
   "d7597511dc95dd38": {
     "guid": "d7597511dc95dd38",
@@ -4397,6 +4397,28 @@
     "original_text": "arXiv:2612.29654 · upvotes=1\nUsing invariant-gated multi-model discovery paired with bare-kernel Lean 4.37.0 verification (11 standalone zero-import modules, 2,032 machine-checked theorems), we establish six results across symbolic computation, subset-sum algorithms, elliptic-curve summation ideals, integer straight-line programs, and combinatorics on words: (1) Division-free resultant circuits over arbitrary commutative rings computing the monic cubic resultant Res_{3,3} in 12 generic multiplications (down from 15 via Bezoutian expansion and 65 via Sylvester determinants, with an F_2-optimal 5-product bilinear stage), Res_{3,2} in 6, Res_{4,3} in 15, the symmetric 4 times 4 determinant in 22, and non-native elliptic-curve zero-knowledge witness tables in 219 columns (3.73times down from 817). (2) A depth-3 eight-arm ",
     "published": 1797447600.0,
     "ai_summary": "- **意义**：以 Lean 4 零依赖模块（2,032 条机器验证定理）形式化确立符号计算与密码学相关算法的复杂度改进，结论可信可复现。\n- **做了什么**：结合不变量门控多模型发现与裸核 Lean 验证，证明六项结果，如 3×3 结式无除法电路降至 12 次通用乘法（原 15/65）。\n- **用途**：涉及零知识见证表优化（219 列，较 817 降 3.73 倍）、子集和算法等，适合密码工程与形式化验证研究者关注。"
+  },
+  "ca9d0b602f02fd49": {
+    "guid": "ca9d0b602f02fd49",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser",
+    "link": "https://omalled.com/projects/apps/uncraq/",
+    "original_text": "Comments",
+    "published": 1798504099.0,
+    "ai_summary": "- **意义**：一个在浏览器内直接运行 AI 修复“破碎”内容的趣味项目，展示了轻量级 Web 端 AI 应用的可行性与创造力。\n- **做了什么**：发布 Uncraq 网页应用，以“把碎掉的 Humpty Dumpty 重新拼好”为创意，用 AI 在浏览器中复原破损对象。\n- **用途**：想体验或学习浏览器端 AI 实现的开发者与普通用户，打开链接即可试用，无需安装额外软件。"
+  },
+  "235213c1a06ef9f3": {
+    "guid": "235213c1a06ef9f3",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Stem Fission, a new music source separation model",
+    "link": "https://github.com/facebookresearch/stem-fission",
+    "original_text": "Comments",
+    "published": 1798493327.0,
+    "ai_summary": "- **意义**：Meta 研究团队开源音乐源分离模型 Stem Fission，为音频 AI 领域提供新的分离方案。\n- **做了什么**：在 GitHub 发布该模型代码，实现从混合音乐中分离出独立音源（stems）。\n- **用途**：适合音乐制作、remix、音频分析及源分离研究者，可直接从仓库获取使用。"
   },
   "db9ca6b74b9cce01": {
     "guid": "db9ca6b74b9cce01",

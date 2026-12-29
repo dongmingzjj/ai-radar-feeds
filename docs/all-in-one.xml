@@ -5,8 +5,71 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml</link>
     <description>精选 AI 一手信源与趋势仓库订阅源（Trendshift / GitHub Trending / HF Daily Papers / 模型与工程博客），每条保留原文并附 GLM-5.3-Flash 结构化中文导读。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 28 Dec 2026 21:42:25 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 00:42:44 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Trendshift Daily] abedelez/assemblium</title>
+      <link>https://github.com/abedelez/assemblium</link>
+      <guid isPermaLink="false">5393a89c00028971</guid>
+      <pubDate>Tue, 29 Dec 2026 00:39:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该项目被 Trendshift Daily 收录，但原文仅残留 HTML 片段，无实质介绍，实际价值有待核实。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文除仓库名 &quot;abedelez/assemblium&quot; 和链接外无有效内容，无法确认其功能与技术方案。</p>
+<p style='margin:4px 0'><strong>用途</strong>：建议感兴趣者直接访问 GitHub 链接查看 README 与源码，获取准确信息后再评估关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/abedelez/assemblium'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] OpenBMB/VoxCPM</title>
+      <link>https://github.com/OpenBMB/VoxCPM</link>
+      <guid isPermaLink="false">fbc29efa8b6578da</guid>
+      <pubDate>Tue, 29 Dec 2026 00:39:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：OpenBMB 开源项目 VoxCPM 登上 Trendshift 每日趋势榜，是近期受关注的新仓库。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文仅含页面链接且正文缺失，未能提供项目内容或技术方案的描述。</p>
+<p style='margin:4px 0'><strong>用途</strong>：想了解详情需直接访问 GitHub 仓库查看 README；建议补充完整原文后重新生成导读。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/OpenBMB/VoxCPM'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] facebookresearch/stem-fission</title>
+      <link>https://github.com/facebookresearch/stem-fission</link>
+      <guid isPermaLink="false">90031714932884a1</guid>
+      <pubDate>Tue, 29 Dec 2026 00:39:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Meta 研究团队（facebookresearch）新开源项目，名称显示与 STEM（理工科）方向相关，值得关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文未提供实质介绍，仅可见项目名 stem-fission，具体方案需查阅仓库。</p>
+<p style='margin:4px 0'><strong>用途</strong>：对 STEM 研究感兴趣的开发者与研究者，可直接访问 GitHub 链接查看代码与文档。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/facebookresearch/stem-fission'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] LayoutXML/Umber-Finch-check</title>
+      <link>https://github.com/LayoutXML/Umber-Finch-check</link>
+      <guid isPermaLink="false">01eaeb9ab8a7f91f</guid>
+      <pubDate>Tue, 29 Dec 2026 00:39:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：LayoutXML/Umber-Finch-check 登上 Trendshift Daily 趋势榜，属近期受关注的开源仓库。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文仅含页面样式代码片段，未披露该项目的具体功能与技术细节。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合追踪趋势项目的开发者，可访问仓库链接查看完整介绍与源码。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/LayoutXML/Umber-Finch-check'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] therandomsecurityguy/signet</title>
+      <link>https://github.com/therandomsecurityguy/signet</link>
+      <guid isPermaLink="false">77dfe531471fd4b3</guid>
+      <pubDate>Tue, 29 Dec 2026 00:39:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：安全领域作者的 signet 项目登上 Trendshift 每日热榜，值得安全方向开发者关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文仅截取到页面样式代码，未含项目功能或技术方案描述，具体实现无法确认。</p>
+<p style='margin:4px 0'><strong>用途</strong>：建议直接访问 GitHub 链接查看 README；安全工具爱好者可优先留意该项目。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/therandomsecurityguy/signet'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] sharemarinehallway/Val-Menu</title>
+      <link>https://github.com/sharemarinehallway/Val-Menu</link>
+      <guid isPermaLink="false">e7929ea5dd19a847</guid>
+      <pubDate>Tue, 29 Dec 2026 00:39:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该项目登上 Trendshift 热榜，说明短期获得 GitHub 社区关注，值得跟踪。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文仅捕获到 HTML 片段，仓库 Val-Menu 的具体功能与技术方案无法确认。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合关注新热项目者优先收藏仓库，待 README 补全后再评估是否采用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/sharemarinehallway/Val-Menu'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser</title>
+      <link>https://omalled.com/projects/apps/uncraq/</link>
+      <guid isPermaLink="false">ca9d0b602f02fd49</guid>
+      <pubDate>Tue, 29 Dec 2026 00:28:19 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：一个在浏览器内直接运行 AI 修复“破碎”内容的趣味项目，展示了轻量级 Web 端 AI 应用的可行性与创造力。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：发布 Uncraq 网页应用，以“把碎掉的 Humpty Dumpty 重新拼好”为创意，用 AI 在浏览器中复原破损对象。</p>
+<p style='margin:4px 0'><strong>用途</strong>：想体验或学习浏览器端 AI 实现的开发者与普通用户，打开链接即可试用，无需安装额外软件。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://omalled.com/projects/apps/uncraq/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[GH Trending Daily] yushui2022/Moltskin-Browser (Python · 532 stars today)</title>
       <link>https://github.com/yushui2022/Moltskin-Browser</link>
@@ -15,6 +78,15 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：开源反检测指纹浏览器，为 AI Agent 提供本地化隐匿运行环境，今日 532 星登顶趋势。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：基于补丁版 Chromium 构建，提供隔离配置文件、代理支持与本地运行时。</p>
 <p style='margin:4px 0'><strong>用途</strong>：面向 Claude、GPT/Codex、Antigravity 及 MCP 等 AI 智能体的浏览任务场景。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/yushui2022/Moltskin-Browser'>查看原文 ↗</a></p><p style='margin:0'>Python · 532 stars today — Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies &amp; local runtime for AI agents (Claude, GPT/Codex, Antigravity &amp; MCP).</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Stem Fission, a new music source separation model</title>
+      <link>https://github.com/facebookresearch/stem-fission</link>
+      <guid isPermaLink="false">235213c1a06ef9f3</guid>
+      <pubDate>Mon, 28 Dec 2026 21:28:47 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Meta 研究团队开源音乐源分离模型 Stem Fission，为音频 AI 领域提供新的分离方案。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：在 GitHub 发布该模型代码，实现从混合音乐中分离出独立音源（stems）。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合音乐制作、remix、音频分析及源分离研究者，可直接从仓库获取使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/facebookresearch/stem-fission'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
     <item>
       <title>[HN Show] Show HN: Learn to crew and skipper a yacht - theory and 3D simulated exercises</title>
@@ -843,78 +915,6 @@
 <p style='margin:4px 0'><strong>做了什么</strong>：用 Kotlin 开发的 Android 启动器，可安装 Arch Linux 并以独立窗口运行 Linux 应用，内置 23 款主题。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合想在安卓手机上体验 Linux 应用或 Arch 环境的开发者与极客，安装启动器后即可使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HelloGitHub）· <a href='https://github.com/SimonSchubert/omalauncher'>查看原文 ↗</a></p><p style='margin:0'>在安卓手机上运行 Arch Linux
 这是一款用 Kotlin 开发的 Android 启动器，无需 ROOT 即可安装 Arch Linux，以独立窗口运行 Linux 应用。它内置 23 款主题</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] Panniantong/Agent-Reach</title>
-      <link>https://github.com/Panniantong/Agent-Reach</link>
-      <guid isPermaLink="false">c459ff17da5cb0ce</guid>
-      <pubDate>Sat, 26 Dec 2026 15:33:09 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：开源项目 Agent-Reach 登上 Trendshift Daily 趋势榜，反映近期社区关注度上升，方向指向 Agent 能力触达。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：本次源内容仅含 GitHub 仓库链接与上榜信息，未提供技术细节，具体实现以仓库 README 为准。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合关注 AI Agent 生态的开发者点开仓库链接自行验证；本导读不添加未证实功能描述。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/Panniantong/Agent-Reach'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Moshammer – FOSS Mosh and SSH Client for iOS</title>
-      <link>https://github.com/grlbrwrg/moshammer</link>
-      <guid isPermaLink="false">be5864ec1341418f</guid>
-      <pubDate>Sat, 26 Dec 2026 15:10:03 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将开源的 Mosh 与 SSH 客户端带入 iOS 平台，为移动端远程终端访问提供 FOSS（自由开源）选择。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：开发者发布名为 Moshammer 的开源项目，实现 iOS 上的 Mosh 和 SSH 客户端，代码托管于 GitHub。</p>
-<p style='margin:4px 0'><strong>用途</strong>：iPhone/iPad 用户可通过 Mosh 或 SSH 协议远程连接服务器，适合开发者与运维人员关注使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/grlbrwrg/moshammer'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Lodge – Open-source alternative to Palantir Foundry</title>
-      <link>https://github.com/lodge-data/lodge</link>
-      <guid isPermaLink="false">ce431f9612c1dc86</guid>
-      <pubDate>Sat, 26 Dec 2026 14:48:23 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为商业闭源数据平台 Palantir Foundry 提供开源替代选项，值得关注。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：发布开源项目 Lodge，定位为 Palantir Foundry 的替代方案，代码托管于 GitHub。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合寻找 Foundry 开源替代、偏好自建数据平台的团队试用与评估。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/lodge-data/lodge'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: ES3D – Making 3D files up to 700 times smaller</title>
-      <link>https://news.ycombinator.com/item?id=51061491</link>
-      <guid isPermaLink="false">d9c040dfce050a0b</guid>
-      <pubDate>Sat, 26 Dec 2026 14:36:22 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：宣称可将3D文件最多缩小700倍，直击3D资源体积大、传输加载慢的行业痛点。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：作者以Show HN发布ES3D项目，主打大幅压缩3D文件体积的方案。</p>
-<p style='margin:4px 0'><strong>用途</strong>：需要轻量化3D模型加载与传输的开发者及Web、游戏等场景值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://news.ycombinator.com/item?id=51061491'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Last Page</title>
-      <link>https://last-page-game.vercel.app</link>
-      <guid isPermaLink="false">9b0051ad958e60b8</guid>
-      <pubDate>Sat, 26 Dec 2026 14:18:15 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：开发者通过 Show HN 发布的浏览器小游戏《Last Page》，属早期独立作品，可在线直接试玩。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：以网页游戏形式上线，部署在 Vercel 上提供公开试玩链接；玩法细节原文未披露。</p>
-<p style='margin:4px 0'><strong>用途</strong>：打开链接即可游玩，适合休闲玩家和关注独立游戏的开发者体验并反馈。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://last-page-game.vercel.app'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Weekly] google/GNM (Python · 7,767 stars this week)</title>
-      <link>https://github.com/google/GNM</link>
-      <guid isPermaLink="false">6b0616ec5438bd0d</guid>
-      <pubDate>Sat, 26 Dec 2026 12:32:59 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Google 开源的参数化人体模型与感知栈开放生态，上线即获周 7,767 星，显示该领域对开放基础组件需求强烈。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：构建开放生态，提供参数化人体模型及配套感知栈，首个发布组件为 GNM Head（头部模型）。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合从事 3D 人体/头部建模与感知研究的开发者，可直接基于该生态组件开展搭建与开发。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Weekly）· <a href='https://github.com/google/GNM'>查看原文 ↗</a></p><p style='margin:0'>Python · 7,767 stars this week — An open ecosystem of parametric human models and perception stacks, starting with GNM Head.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Daily] thesysdev/openui (TypeScript · 910 stars today)</title>
-      <link>https://github.com/thesysdev/openui</link>
-      <guid isPermaLink="false">8d54f82c5e85644e</guid>
-      <pubDate>Sat, 26 Dec 2026 12:32:59 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：以“开放标准”定位切入生成式 UI 赛道，为 AI 动态生成界面提供规范化方向，单日 910 星反映热度极高。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：基于 TypeScript 的开源项目，自称&quot;The Open Standard for Generative UI&quot;，主打生成式 UI 的标准化。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合前端/全栈开发者及 AI 产品团队关注，用于探索大模型驱动的动态界面生成与交互。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/thesysdev/openui'>查看原文 ↗</a></p><p style='margin:0'>TypeScript · 910 stars today — The Open Standard for Generative UI</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Daily] anthropics/claude-code-action (TypeScript · 251 stars today)</title>
-      <link>https://github.com/anthropics/claude-code-action</link>
-      <guid isPermaLink="false">23abc29caf5266f1</guid>
-      <pubDate>Sat, 26 Dec 2026 12:32:59 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Anthropic 官方开源的 Claude Code GitHub Action，今日新增 251 星，反映将 AI 编程智能体接入代码仓库流程的旺盛需求。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：以 TypeScript 实现的 GitHub Action，把 Claude Code 集成进 GitHub 工作流，支持在仓库中自动化调用。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合希望在自家仓库内集成 Claude Code 自动化能力的开发团队，可参考仓库文档部署使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/anthropics/claude-code-action'>查看原文 ↗</a></p><p style='margin:0'>TypeScript · 251 stars today — </p></div>]]></description>
     </item>
   </channel>
 </rss>

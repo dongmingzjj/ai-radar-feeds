@@ -5,8 +5,26 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml</link>
     <description>Simon Willison / Lil'Log / Anthropic Eng / DeepMind / Google Research / BAIR / TLDR AI / Ollama / HN / r/LocalLLaMA</description>
     <language>zh-CN</language>
-    <lastBuildDate>Mon, 28 Dec 2026 21:42:25 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 00:42:44 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[HN Show] Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser</title>
+      <link>https://omalled.com/projects/apps/uncraq/</link>
+      <guid isPermaLink="false">ca9d0b602f02fd49</guid>
+      <pubDate>Tue, 29 Dec 2026 00:28:19 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：一个在浏览器内直接运行 AI 修复“破碎”内容的趣味项目，展示了轻量级 Web 端 AI 应用的可行性与创造力。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：发布 Uncraq 网页应用，以“把碎掉的 Humpty Dumpty 重新拼好”为创意，用 AI 在浏览器中复原破损对象。</p>
+<p style='margin:4px 0'><strong>用途</strong>：想体验或学习浏览器端 AI 实现的开发者与普通用户，打开链接即可试用，无需安装额外软件。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://omalled.com/projects/apps/uncraq/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Stem Fission, a new music source separation model</title>
+      <link>https://github.com/facebookresearch/stem-fission</link>
+      <guid isPermaLink="false">235213c1a06ef9f3</guid>
+      <pubDate>Mon, 28 Dec 2026 21:28:47 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Meta 研究团队开源音乐源分离模型 Stem Fission，为音频 AI 领域提供新的分离方案。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：在 GitHub 发布该模型代码，实现从混合音乐中分离出独立音源（stems）。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合音乐制作、remix、音频分析及源分离研究者，可直接从仓库获取使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/facebookresearch/stem-fission'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[HN Show] Show HN: Learn to crew and skipper a yacht - theory and 3D simulated exercises</title>
       <link>https://yacht-simulator.up.railway.app</link>
@@ -528,24 +546,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：DGX Spark 缺乏原生管理工具，该项目为 Mac 用户提供集中管控方案，填补生态空白。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：开发了 Mac 原生应用 Sparkish，作为 NVIDIA DGX Spark 设备的控制平面，代码开源于 GitHub。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合同时使用 Mac 与 DGX Spark 的开发者/团队，通过 GUI 集中管理多台设备。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/ajensenwaud/sparkish'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Outfit – Portable Ruby for Computers and Smartphones</title>
-      <link>https://kerrick.blog/articles/2026/outfit-portable-ruby-for-computers-smartphones/</link>
-      <guid isPermaLink="false">98db83f725c79139</guid>
-      <pubDate>Fri, 25 Dec 2026 23:54:59 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：让 Ruby 突破传统桌面/服务器场景，可运行于智能手机，降低 Ruby 移动端使用门槛。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：作者推出 Outfit 项目，提供面向电脑与手机的便携式 Ruby 发行版。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合想在移动设备上运行、分发 Ruby 程序或探索便携化运行时的开发者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://kerrick.blog/articles/2026/outfit-portable-ruby-for-computers-smartphones/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: I built a browser from scratch in blood</title>
-      <link>https://github.com/context-dot-dev/blood-browser</link>
-      <guid isPermaLink="false">f41e731dc94f584a</guid>
-      <pubDate>Fri, 25 Dec 2026 23:41:33 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：从零实现浏览器是少见的硬核工程实践，为理解浏览器底层工作原理提供开源参考。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：作者独立从零构建了一个名为 blood-browser 的浏览器，源码已开源在 GitHub。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合想研究浏览器实现或自研内核的开发者，可查阅仓库源码及 HN 评论区获取细节。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/context-dot-dev/blood-browser'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
   </channel>
 </rss>
