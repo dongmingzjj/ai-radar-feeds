@@ -5,7 +5,7 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml</link>
     <description>Hugging Face Daily Papers + HF Blog + OpenAI / Anthropic / Qwen / DeepSeek / Google AI / xAI 官方动态</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 29 Dec 2026 00:42:44 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 03:42:55 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>[Google AI Blog] 6 ways to stick to your 2027 resolutions with Search</title>
@@ -507,7 +507,9 @@ When users speak to revise ongoing tasks, robots must plan from the state left b
       <link>https://huggingface.co/papers/2612.38166</link>
       <guid isPermaLink="false">3064afd4423102b6</guid>
       <pubDate>Tue, 22 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.38166'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.38166 · upvotes=0
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：修复 JEV 音频模型新增技能后“停止倾听”的持续学习退化问题，使单次前向的快速音频决策模型可扩展。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：基于开源 Muse Spark Open 构建 AF-JEV，提出 Prosody-Contrast Replay，同算力预算下将部分回放数据替换为答案取决于重音的压力样本。</p>
+<p style='margin:4px 0'><strong>用途</strong>：以 Choice/Noul/Score 三原语实现选择、判断与打分，适合说话人等快速音频决策场景及持续学习研究者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.38166'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.38166 · upvotes=0
 Many audio applications need fast decisions, for example about who is speaking, how, and where, rather than transcripts. Recent JEV models make audio decisions in a single forward pass, without decoding an answer. Training a JEV model, however, remains a challenge: when new skills are added with adapters and no replay, the model stops listening. We propose AF-JEV (Audio-Faithful JEV), a JEV model built on the open-weight Muse Spark Open and trained with Prosody-Contrast Replay (PCR); it performs selection, binary judgement, and scoring through three primitives: Choice, Noul, and Score. Rather than replaying more generic data, PCR selects replay data that makes the model listen: within the same compute budget, it replaces part of the replay with stress items whose answer depends on the emph</p></div>]]></description>
     </item>
     <item>

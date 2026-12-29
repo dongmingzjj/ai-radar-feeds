@@ -2757,7 +2757,8 @@
     "title": "AF-JEV: Audio-Faithful JEV Models That Keep Listening as They Learn New Skills (↑0)",
     "link": "https://huggingface.co/papers/2612.38166",
     "original_text": "arXiv:2612.38166 · upvotes=0\nMany audio applications need fast decisions, for example about who is speaking, how, and where, rather than transcripts. Recent JEV models make audio decisions in a single forward pass, without decoding an answer. Training a JEV model, however, remains a challenge: when new skills are added with adapters and no replay, the model stops listening. We propose AF-JEV (Audio-Faithful JEV), a JEV model built on the open-weight Muse Spark Open and trained with Prosody-Contrast Replay (PCR); it performs selection, binary judgement, and scoring through three primitives: Choice, Noul, and Score. Rather than replaying more generic data, PCR selects replay data that makes the model listen: within the same compute budget, it replaces part of the replay with stress items whose answer depends on the emph",
-    "published": 1797966000.0
+    "published": 1797966000.0,
+    "ai_summary": "- **意义**：修复 JEV 音频模型新增技能后“停止倾听”的持续学习退化问题，使单次前向的快速音频决策模型可扩展。\n- **做了什么**：基于开源 Muse Spark Open 构建 AF-JEV，提出 Prosody-Contrast Replay，同算力预算下将部分回放数据替换为答案取决于重音的压力样本。\n- **用途**：以 Choice/Noul/Score 三原语实现选择、判断与打分，适合说话人等快速音频决策场景及持续学习研究者。"
   },
   "2d807b063b54739e": {
     "guid": "2d807b063b54739e",
