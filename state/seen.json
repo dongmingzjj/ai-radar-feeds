@@ -2199,6 +2199,28 @@
     "published": 1797757370.67265,
     "ai_summary": "- **意义**：该项目登上 Trendshift Daily 趋势榜，短期内在 GitHub 获得关注，值得留意。\n- **做了什么**：原文仅含仓库链接与页面片段，未提供项目功能或技术方案的说明。\n- **用途**：适合关注开源趋势的开发者，直接访问仓库查看 README 了解详情。"
   },
+  "7f91282c29973598": {
+    "guid": "7f91282c29973598",
+    "source_id": "google-ai-blog",
+    "source_name": "Google AI Blog",
+    "channel": "papers-models",
+    "title": "60 of our biggest announcements in 2026",
+    "link": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+    "original_text": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+    "published": 1798556400.0,
+    "ai_summary": "- **意义**：Google 官方年度盘点，一文梳理 2026 年 60 项重大 AI 发布，是了解其全年 AI 战略布局的高效入口。\n- **做了什么**：按月份时间线汇总全年最重要发布，涵盖 Gemini 4、Gemini Omni、Pixel 11 等产品与模型更新。\n- **用途**：适合追踪 Google AI 产品节奏、撰写年度回顾或做行业与竞品分析的人快速检索与查阅。"
+  },
+  "f417329491a0c31d": {
+    "guid": "f417329491a0c31d",
+    "source_id": "google-ai-blog",
+    "source_name": "Google AI Blog",
+    "channel": "papers-models",
+    "title": "The latest AI news we announced in December 2026",
+    "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+    "original_text": "Here are Google’s latest AI updates from December 2026",
+    "published": 1798556400.0,
+    "ai_summary": "- **意义**：谷歌官方月度汇总，集中盘点其 2026 年 12 月 AI 动态，是追踪谷歌 AI 战略的权威入口。\n- **做了什么**：谷歌在官网发布 December 2026 更新页，汇总当月各项 AI 新闻与产品进展。\n- **用途**：适合关注谷歌 AI 节奏的开发者、研究者与行业分析师快速浏览当月更新。"
+  },
   "d7597511dc95dd38": {
     "guid": "d7597511dc95dd38",
     "source_id": "google-ai-blog",
@@ -2342,6 +2364,17 @@
     "published": 1798398000.0,
     "ai_summary": "- **意义**：奖励模型可靠性依赖偏好数据，现有人工采集成本高且难以针对特定失败模式，此工作提供新思路。\n- **做了什么**：以SVG程序为接口，将视觉属性暴露为可编辑结构，从提示词派生可执行约束来构建多模态偏好数据。\n- **用途**：适用于训练和评估视觉生成模型的奖励模型，从事生成模型对齐研究的团队值得关注。"
   },
+  "2b62a05493d2f862": {
+    "guid": "2b62a05493d2f862",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Contextual Person Search with Extended Identity (↑0)",
+    "link": "https://huggingface.co/papers/2612.44197",
+    "original_text": "arXiv:2612.44197 · upvotes=0\nPerson search localizes and identifies a query person in uncropped frames. Most methods represent the identity of a person by one pooled feature of its detection box, although evidence of identity also lies in the context around the box and in the detail within it. Built on a DINOv3 backbone with low-rank adaptation, GLCNet+ uses this context and detail to extend the identity embedding of each person; we call the result its extended identity. Group context, redesigned as a test-time set kernel without learnable parameters, tells look-alikes apart by their companions. Multi-part matching, a new module, fine-tunes two more DINOv3 blocks on the tokens of each person box and compares the detail within it part by part. Identity context trains the embedding against a memory of the training ident",
+    "published": 1798398000.0,
+    "ai_summary": "- **意义**：突破行人搜索仅用检测框单一池化特征表征身份的局限，证明框外上下文与框内细节同样携带身份信息。\n- **做了什么**：提出GLCNet+，基于DINOv3+LoRA构建“扩展身份”，含无参数群体上下文核、多部位匹配模块及身份记忆训练。\n- **用途**：用于未裁剪整帧中的行人定位与识别，适合从事行人重识别、监控检索方向的研究者关注。"
+  },
   "8cac3f83b2864b80": {
     "guid": "8cac3f83b2864b80",
     "source_id": "hf-daily-papers",
@@ -2374,6 +2407,28 @@
     "original_text": "arXiv:2612.42665 · upvotes=9\nPersonal file assistants must find and interpret evidence across documents, images, audio, and video. Reusable representations can reduce repeated processing, but a representation useful for retrieval may omit details needed to answer a particular question. We call this mismatch \"the level-of-detail gap\" and introduce FileMem, a memory system that stores observations at multiple fidelities. For each required claim, FileMem assesses whether an observation is eligible for the claim type and whether its content supports the claim. When evidence is insufficient, it inspects the relevant source region under a cost budget and retains reusable observations for later questions. On HippoCamp, FileMem outperforms all evaluated research baselines in both file retrieval and answer accuracy on the fact",
     "published": 1798225200.0,
     "ai_summary": "- **意义**：提出“细节层级鸿沟”问题——利于检索的记忆表示可能缺失回答特定问题所需细节，值得个人助手领域关注。\n- **做了什么**：FileMem 多精度存储观察，按声明评估资格与内容支持度，证据不足时在成本预算内回查源区域并留存可复用观察。\n- **用途**：面向跨文档、图像、音频、视频的个人文件助手；在 HippoCamp 上检索与答案准确率均超越研究基线。"
+  },
+  "4ca5cbed11de6ffb": {
+    "guid": "4ca5cbed11de6ffb",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "HOIDirector: Unified Co-Generation of Motion and Videos for Hand-Object Interaction (↑0)",
+    "link": "https://huggingface.co/papers/2612.42892",
+    "original_text": "arXiv:2612.42892 · upvotes=0\nVideo diffusion models synthesize complex and visually-compelling dynamical scenes, but extending their capabilities beyond pixels requires generating explicit motion that faithfully matches the video. Such co-generation could power animation engines and provide structured demonstrations for embodied AI. In particular, generation of dexterous manipulations could resolve the data scarcity problem in Human-Object Interaction (HOI), yet the alignment between generated actions and their visual appearance remains challenging. To this end, we introduce HOIDirector, a framework that learns a joint representation of videos, 3D hand motion, and 2D trajectories of manipulated objects within a pretrained video diffusion transformer. These complementary modalities describe the visual context, hand art",
+    "published": 1798225200.0,
+    "ai_summary": "- **意义**：缓解手-物体交互（HOI）训练数据稀缺问题，解决生成动作与视觉画面难对齐的挑战。\n- **做了什么**：在预训练视频扩散 Transformer 中学习视频、3D 手部动作与物体 2D 轨迹的联合表征，实现三者统一协同生成。\n- **用途**：可为动画引擎提供素材、为具身 AI 提供结构化示范，机器人与动画方向研究者值得关注。"
+  },
+  "620949282a9dfab1": {
+    "guid": "620949282a9dfab1",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "LiveOPD: Advantage Freshness Governs Stability in Asynchronous On-Policy Distillation (↑1)",
+    "link": "https://huggingface.co/papers/2612.42984",
+    "original_text": "arXiv:2612.42984 · upvotes=1\nAsynchronous on-policy distillation removes the straggler waits of training a student model on its own rollouts with teacher feedback, but stale rollouts destabilize reverse-KL learning. Across 60 math runs and 64k-context multi-turn agents using one teacher score per token, we compare keeping the student probability live inside the advantage against rebuilding rollout KV caches after weight updates. We show that the advantage baseline, not the KV cache, governs stability. Blending the stale rollout baseline (α=0) with the live trainer baseline (α=1) yields an exact gradient decomposition: any α<1 repels the student from the sampling policy, while α>1 adds a stabilizing anchor toward it. Off-policy drift drops 569times across α=1 on non-thinking math (stabilizing by α=0.5 on thinking math)",
+    "published": 1798225200.0,
+    "ai_summary": "- **意义**：揭示异步在策略蒸馏的稳定性由优势基线新鲜度而非KV缓存决定，破解陈旧rollout致reverse-KL训练不稳的难题。\n- **做了什么**：经60组数学与64k多轮智能体实验证明混合陈旧/实时基线可精确分解梯度，α>1提供锚向采样策略的稳定项。\n- **用途**：用于异步蒸馏LLM调参，α=1使非思考数学离策略漂移降569倍，适合做RL蒸馏训练系统的开发者。"
   },
   "81ae017b7e9f3e5b": {
     "guid": "81ae017b7e9f3e5b",
@@ -3309,6 +3364,17 @@
     "original_text": "arXiv:2612.37771 · upvotes=1\nAs execution gets faster with AI agents, we are increasingly bottlenecked by our ability to decide what to do. Superintelligence should help us make better decisions. We take a step towards this vision by training language models to predict the consequences of any action in free-form natural language. Users can then decide which action to take based on their preferences. We curate personal, public, and scientific decision instances from the web, as for decisions taken in the real-world, we can eventually know their outcomes. We ask models open-ended questions about the consequences of actions, which makes the predictions long-form, and not formally verifiable. We solve this challenge by measuring reader outcomes: a reader model uses the long-form prediction to answer relevant verifiable fo",
     "published": 1797879600.0,
     "ai_summary": "- **意义**：AI 代理加速执行后，人类决策成为新瓶颈，该工作迈向用模型辅助人类做出更好决策。\n- **做了什么**：训练语言模型以自由格式自然语言预测任意行动的后果，并用读者模型回答可验证问题来评估长篇预测。\n- **用途**：用户可依据预测按自身偏好选择行动，适用于个人、公共及科学决策场景。"
+  },
+  "07146f8b17b358ad": {
+    "guid": "07146f8b17b358ad",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Trust, but Countersign: Building the Laboratory Around Pathology Agents (↑1)",
+    "link": "https://huggingface.co/papers/2612.37636",
+    "original_text": "arXiv:2612.37636 · upvotes=1\nWhen a pathology agent finds a metastasis on a gigapixel slide, it can point to the lesion. But when it reports no metastasis, the evidence lies in how thoroughly it searched. How can we verify that search independently of the agent's own account? With the search record fixed, 12 of 15 evaluable LLM judges gave incorrect answers higher scores on average after we added an unsupported claim of complete screening. To address this problem, we draw on the division of labor in a pathology laboratory, where the reader signs the report and the laboratory oversees the examination. Our environment, SlideTwin, records every view an agent receives. Across nineteen systems, correct negative answers rested on a median 1.6% of the tissue. Our agent-agnostic harness, Countersign, controls the survey order",
+    "published": 1797879600.0,
+    "ai_summary": "- **意义**：揭示病理AI阴性结论难以自证搜查充分、LLM评委易被虚假“完整筛查”声明误导，凸显独立核查必要性。\n- **做了什么**：构建SlideTwin环境记录智能体每次查看，推出智能体无关的Countersign框架控制筛查顺序并独立审核搜索记录。\n- **用途**：用于数字病理阴性报告的质量把关；实测19个系统发现阴性判断中位数仅基于1.6%组织，值得病理AI开发者关注。"
   },
   "998b7d74e04c2835": {
     "guid": "998b7d74e04c2835",
@@ -4333,71 +4399,27 @@
     "published": 1797534000.0,
     "ai_summary": "- **意义**：证明由短程序生成、构造即正确且不含世界知识的合成推理数据，能低成本大幅提升指令微调模型的演绎推理能力。\n- **做了什么**：用程序生成多跳演绎问题及解，替换指令数据中5-40%，使Qwen2.5-7B在ProofWriter提升至多15分，超越同语料14B/32B模型。\n- **用途**：适合需增强模型多步推理、逻辑链训练的团队；对研究合成数据替代模型生成数据者最有参考价值。"
   },
-  "480099fb29f96ad8": {
-    "guid": "480099fb29f96ad8",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions (↑1)",
-    "link": "https://huggingface.co/papers/2612.31328",
-    "original_text": "arXiv:2612.31328 · upvotes=1\nOnline reinforcement learning (RL) has driven progress in large language model (LLM) agents, but building and running RL environments that faithfully simulate real-world workflows has become a bottleneck. We propose SOLO, a framework for on-policy RL from recorded interactions (i.e., offline trajectories) without building or simulating such environments. Our key idea is to turn offline trajectories into self-supervised tasks that train agents to reason about how actions play out in the environment. Specifically, we replace random actions or observations with plausible alternatives and reward the policy for identifying them in a single response. Across agent benchmarks, SOLO outperforms behavior cloning and world modeling baselines and provides an effective initialization for online RL. Mor",
-    "published": 1797534000.0,
-    "ai_summary": "- **意义**：绕过构建和运行在线 RL 环境这一瓶颈，让 LLM 智能体直接从离线交互记录中做 on-policy 强化学习。\n- **做了什么**：将离线轨迹转为自监督任务——把动作或观测替换为合理替代项，奖励策略在单次响应中识别出被替换处。\n- **用途**：在智能体基准上优于行为克隆与世界模型基线，可作在线 RL 的有效初始化，适合智能体 RL 研究者。"
+  "b3e044d893db1ea8": {
+    "guid": "b3e044d893db1ea8",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Tilted Pint, a browser tribute to 1983's arcade game Ice Cold Beer",
+    "link": "https://tiltedpint.com/",
+    "original_text": "Comments",
+    "published": 1798566717.0,
+    "ai_summary": "- **意义**：将 1983 年街机经典《Ice Cold Beer》以网页形式复刻，让老游戏免装即可重温。\n- **做了什么**：开发浏览器版致敬作品 Tilted Pint，还原原作街机玩法。\n- **用途**：复古街机爱好者可直接访问 tiltedpint.com 在浏览器中游玩。"
   },
-  "53bed2e4806f28d3": {
-    "guid": "53bed2e4806f28d3",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "Etak: General Embodied Navigation with Evolving Associative Memory and Agentic Harness (↑0)",
-    "link": "https://huggingface.co/papers/2612.30218",
-    "original_text": "arXiv:2612.30218 · upvotes=0\nGeneral embodied navigation requires a robot to understand requests in any form and reach the right place in any environment. We present Etak, which combines an off-the-shelf vision-language model (VLM) and an off-the-shelf VLN model. At its core is Evolving Associative Memory (EAM), built on the insight that environment knowledge should stay close to raw experience and evolve with every task. EAM keeps the robot's trajectories, raw frames, and task outcomes. It associates fragments from different trajectories by semantic region to infer routes the robot has never traveled in full, and each new task confirms or corrects these associations. An agentic navigation harness lets the VLM supervise the whole task while the VLN model executes local goals, and multi-level verification catches and c",
-    "published": 1797534000.0,
-    "ai_summary": "- **意义**：迈向通用具身导航，让机器人在任意环境理解任意形式请求并到达目标，环境知识随任务持续积累。\n- **做了什么**：组合现成VLM与VLN模型，提出进化联想记忆（EAM）：按语义区域关联不同轨迹片段、推断未走完路线并随任务演进；VLM监督、VLN执行局部目标。\n- **用途**：适用于需跨环境泛化的机器人导航研究与部署，最值得具身智能与VLN方向研究者关注。"
-  },
-  "20697012bb2fb750": {
-    "guid": "20697012bb2fb750",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "StateFlow: Modeling Out-of-Sight State Evolution of Video World Model (↑2)",
-    "link": "https://huggingface.co/papers/2612.31529",
-    "original_text": "arXiv:2612.31529 · upvotes=2\nCurrent world models can predict future videos conditioned on control signals and historical observations, but mostly focus on static scenes and fail to model how the world evolves out of sight. We study Out-of-Sight State Evolution, predicting how previously observed states have progressed when they return to view, requiring plausible state evolution and consistent static attributes. To address this, we propose StateFlow. First, Space-Time Aware Memory organizes historical frames in a spatio-temporal space indexed by camera pose and time. When generating each chunk, we select frames to maximize spatio-temporal coverage, providing spatial context and temporal evidence for consistent, plausible state prediction. Second, we introduce a two-stage training curriculum: video-splicing pretrainin",
-    "published": 1797534000.0,
-    "ai_summary": "- **意义**：现有世界模型多关注静态场景，该工作首次系统研究“视野外状态演化”，即离开视野的事物回来时状态如何变化。\n- **做了什么**：提出 StateFlow，用按相机位姿和时间索引的时空感知记忆选取历史帧提供时空覆盖，并设计两阶段训练课程。\n- **用途**：适合视频世界模型、长时一致性生成研究方向，关注视野外状态预测与静态属性一致性的研究者值得留意。"
-  },
-  "f2ab0512d1477f24": {
-    "guid": "f2ab0512d1477f24",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges (↑5)",
-    "link": "https://huggingface.co/papers/2612.31362",
-    "original_text": "arXiv:2612.31362 · upvotes=5\nThe pursuit of spatial intelligence, i.e., enabling agents to perceive, represent, reason about, and act within complex environments, is a foundational pillar on the path toward Artificial General Intelligence (AGI). From embodied perception to multimodal understanding and interactive world modeling, spatial intelligence spans a broad range of research domains and applications. This handbook offers a systematic and forward-looking overview of spatial intelligence, bridging insights across computer vision, natural language processing, 3D/4D modeling, robotics, and cognitive reasoning. We organize it into five parts. Part I motivates why spatial intelligence matters now, traces how the representation of space has evolved, and gives a working definition. Part II lays the groundwork in Spatial",
-    "published": 1797534000.0,
-    "ai_summary": "- **意义**：空间智能是通往AGI的基础支柱，涵盖感知、表征、推理与行动，系统性梳理极具价值。\n- **做了什么**：推出五部分体系化手册，融合计算机视觉、NLP、3D/4D建模、机器人学与认知推理的前沿综述。\n- **用途**：适合研究者与工程师把握领域全景与趋势，可作为入门或选题方向时的参考工具书。"
-  },
-  "fbff4c6ac44720d4": {
-    "guid": "fbff4c6ac44720d4",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "Flash4DGS: Fast and Compact 4D Gaussian Splatting for Dynamic Scene Rendering (↑4)",
-    "link": "https://huggingface.co/papers/2612.30011",
-    "original_text": "arXiv:2612.30011 · upvotes=4\nCapturing view- and time-dependent appearance with explicit Gaussian models can be costly when every primitive receives a full angular-temporal basis. Gaussians contribute unequally to rendered images, and their needs for directional and temporal variation differ. Uniform allocation therefore devotes storage and computation to capacity that may do little for reconstruction. Useful extensions are hard to identify before fitting them, because motion and residual magnitude are indirect cues, and updates to different Gaussians can interact. We introduce Flash4DGS, which activates appearance capacity only after verifying that a concrete joint update improves rendering. Starting from base color, we probe candidate four-dimensional spherical-harmonic (4DSH) bands with zero coefficients, preservin",
-    "published": 1797534000.0,
-    "ai_summary": "- **意义**：解决4D高斯渲染中每个基元均获完整角向-时间外观基的高成本问题，实现更快、更紧凑的动态场景渲染。\n- **做了什么**：提出Flash4dGS，仅在验证具体联合更新确能提升渲染后才激活外观容量：从基色起步，以零系数探测候选4D球谐频带。\n- **用途**：适用于动态场景的高效渲染与紧凑建模，关注实时4D重建及存储/算力受限部署的开发者值得参考。"
-  },
-  "1eeb011f8bfcee95": {
-    "guid": "1eeb011f8bfcee95",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "NusaStack: An Open Zero-PyTorch Sovereign Indonesian AI Suite and NusaBench 1.0 Zero-Leakage Benchmarks (↑0)",
-    "link": "https://huggingface.co/papers/2612.31735",
-    "original_text": "arXiv:2612.31735 · upvotes=0\nProduction Indonesian AI deployments across enterprises, education, law, primary care, GovTech engineering, agriculture, and public services fail systematically under off-the-shelf English-centric model stacks due to short context limits, unredacted national identifiers violating Indonesia's Personal Data Protection Law (UU PDP No. 27/2022), dialect and code-switching collapse, domain hallucination, and edge quantization instability. We present NusaStack v2.4 and NusaBench 1.0, an open-weight, zero-PyTorch 15-model sovereign Indonesian AI suite spanning 12-genre multimodal document OCR (NusaDoc v3.0: 3.01%->95.14% exact record, 99.52% field accuracy across n=432 with standalone Q4_K_M + mmproj GGUF), speech ASR/TTS (NusaVoice, NusaSpeak), UU-PDP privacy guardrails (TamengNusa: 0.9756 ONNX ",
-    "published": 1797534000.0,
-    "ai_summary": "- **意义**：针对英语中心模型栈在印尼场景的系统性失效，提供开源主权化、符合UU PDP数据保护法的替代方案。\n- **做了什么**：发布零PyTorch套件NusaStack v2.4与零泄漏基准NusaBench，OCR精度3.01%→95.14%，含ASR/TTS与隐私护栏。\n- **用途**：适用于印尼政企、教育、法律、医疗、农业等本地化部署，关注数据主权与端侧量化（GGUF/ONNX）的团队。"
+  "c3be3efcd991c7a8": {
+    "guid": "c3be3efcd991c7a8",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: ZymeOS – an image collage operating system",
+    "link": "https://github.com/Zyme-Research/ZymeOS",
+    "original_text": "Comments",
+    "published": 1798561719.0,
+    "ai_summary": "- **意义**：将“操作系统”概念引入图像拼贴领域，是对图像组织与交互方式的实验性探索。\n- **做了什么**：Zyme-Research 在 GitHub 开源了 ZymeOS，一个以图像拼贴为核心的“操作系统”项目。\n- **用途**：对创意工具、图像管理或实验性界面感兴趣的开发者可查看仓库并参与讨论。"
   },
   "c4e9e52de7c8e830": {
     "guid": "c4e9e52de7c8e830",

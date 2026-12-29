@@ -5,8 +5,26 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml</link>
     <description>Simon Willison / Lil'Log / Anthropic Eng / DeepMind / Google Research / BAIR / TLDR AI / Ollama / HN / r/LocalLLaMA</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 29 Dec 2026 15:46:01 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 18:45:12 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[HN Show] Show HN: Tilted Pint, a browser tribute to 1983's arcade game Ice Cold Beer</title>
+      <link>https://tiltedpint.com/</link>
+      <guid isPermaLink="false">b3e044d893db1ea8</guid>
+      <pubDate>Tue, 29 Dec 2026 17:51:57 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将 1983 年街机经典《Ice Cold Beer》以网页形式复刻，让老游戏免装即可重温。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：开发浏览器版致敬作品 Tilted Pint，还原原作街机玩法。</p>
+<p style='margin:4px 0'><strong>用途</strong>：复古街机爱好者可直接访问 tiltedpint.com 在浏览器中游玩。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://tiltedpint.com/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: ZymeOS – an image collage operating system</title>
+      <link>https://github.com/Zyme-Research/ZymeOS</link>
+      <guid isPermaLink="false">c3be3efcd991c7a8</guid>
+      <pubDate>Tue, 29 Dec 2026 16:28:39 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将“操作系统”概念引入图像拼贴领域，是对图像组织与交互方式的实验性探索。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：Zyme-Research 在 GitHub 开源了 ZymeOS，一个以图像拼贴为核心的“操作系统”项目。</p>
+<p style='margin:4px 0'><strong>用途</strong>：对创意工具、图像管理或实验性界面感兴趣的开发者可查看仓库并参与讨论。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/Zyme-Research/ZymeOS'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[HN Show] Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM</title>
       <link>https://john-leitch.github.io/win31.html</link>
@@ -528,24 +546,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：展示个人如何用数学方法量化并追踪自身幸福感，是“量化自我”领域的一份实践案例。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：作者以日记形式持续记录生活数据，结合数学分析来监测自己的幸福感变化。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合对量化自我、个人数据追踪与自我分析感兴趣的读者参考借鉴。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://vanhunteradams.com/Math/Journal/Journal.html'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: NYC Overworld – a 1:1 free-roam Manhattan in the browser</title>
-      <link>https://nycoverworld.volkopat.me</link>
-      <guid isPermaLink="false">8d5c68f42511192f</guid>
-      <pubDate>Sat, 26 Dec 2026 18:58:43 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：在浏览器中实现 1:1 比例的曼哈顿自由漫游，展示 Web 端承载超大规模 3D 城市场景的能力。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：构建了一个免安装、直接访问的在线 3D 曼哈顿，用户无需客户端即可在网页中自由穿行全城。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合关注 Web 3D、城市数字化的开发者与普通用户，打开链接即可直接漫游纽约街景。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://nycoverworld.volkopat.me'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Moshammer – FOSS Mosh and SSH Client for iOS</title>
-      <link>https://github.com/grlbrwrg/moshammer</link>
-      <guid isPermaLink="false">be5864ec1341418f</guid>
-      <pubDate>Sat, 26 Dec 2026 15:10:03 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将开源的 Mosh 与 SSH 客户端带入 iOS 平台，为移动端远程终端访问提供 FOSS（自由开源）选择。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：开发者发布名为 Moshammer 的开源项目，实现 iOS 上的 Mosh 和 SSH 客户端，代码托管于 GitHub。</p>
-<p style='margin:4px 0'><strong>用途</strong>：iPhone/iPad 用户可通过 Mosh 或 SSH 协议远程连接服务器，适合开发者与运维人员关注使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/grlbrwrg/moshammer'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
   </channel>
 </rss>
