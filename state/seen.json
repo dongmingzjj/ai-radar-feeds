@@ -2210,6 +2210,60 @@
     "published": 1798473600.0,
     "ai_summary": "- **意义**：展示 Google 搜索正从信息检索向 AI 个人助手演进，AI 能力融入日常目标管理值得关注。\n- **做了什么**：介绍 6 种方法，用 AI Mode、Search Live、Personal Intelligence 与 Google Flights 辅助坚持新年计划。\n- **用途**：想在 2027 年借助 AI 工具达成新年目标的用户，可按文中思路尝试这些搜索功能。"
   },
+  "f1f914243a1afd62": {
+    "guid": "f1f914243a1afd62",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Codar-DNA-Bench: systematic evaluation of DNA language models on homologous and repetitive regions of the human genome (↑9)",
+    "link": "https://huggingface.co/papers/2612.44391",
+    "original_text": "arXiv:2612.44391 · upvotes=9\nBackground: Assigning a variant to a gene copy may depend on a few distinguishing bases. Benchmarks of gene function and regulatory activity rarely test whether DNA language models can locate each copy and identify those differences. Results: We developed Codar-DNA-Bench with 555 controlled items spanning paralog discrimination, copy localization, rearrangements, haplotype recombination and tandem repeats in human DNA. Six DNA language models with fixed decoders scored 9.41-42.42 out of 100 overall, compared with 82.52 for task-specific algorithms. The best-performing pretrained DNA model, GENERator-3B, distinguished paralogous sequences from controls (AUROC 0.853), whereas the Evo 2 models detected few of the nucleotide differences between copies (mean recall 0.129 and 0.102). None of the",
+    "published": 1798398000.0
+  },
+  "fd7192e19eac2229": {
+    "guid": "fd7192e19eac2229",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Can Image Models Animate on Cue? A Benchmark and Agentic Workflow for GIF Generation (↑2)",
+    "link": "https://huggingface.co/papers/2612.44940",
+    "original_text": "arXiv:2612.44940 · upvotes=2\nImage models can now animate: they draw the frames of a motion on one sprite sheet, which is cut into frames and played as a GIF. Existing benchmarks, however, score single images, a few key states of a process, or continuous video, not whether such frames form the requested animation. We introduce GIFGen-Bench, to our knowledge the first benchmark built specifically for GIF generation with image models. Its 205 cases start from a text prompt, a still image, or an existing GIF, and its 19 dimensions cover motion control and temporal quality, storyboard and frame structure, reference adherence and fidelity, and long sequences. We evaluate 16 image models and find that good frames do not ensure controlled motion: nine of the 11 proprietary models score above 80 on cross-frame consistency, bu",
+    "published": 1798398000.0,
+    "ai_summary": "- **意义**：首个专测图像模型 GIF 生成能力的基准，揭示“帧好≠动得好”的关键盲区。\n- **做了什么**：提出 GIFGen-Bench，含 205 个案例、19 个评测维度，覆盖运动控制、时序质量、长序列等；评测了 16 个图像模型。\n- **用途**：供模型开发者与研究者定位动画生成短板、评估运动控制与时序一致性改进方向。"
+  },
+  "1937076035f9575a": {
+    "guid": "1937076035f9575a",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation (↑8)",
+    "link": "https://huggingface.co/papers/2612.45387",
+    "original_text": "arXiv:2612.45387 · upvotes=8\nMulti-robot manipulation requires robots to coordinate their actions while reliably performing their individual operations. Existing approaches often face a trade-off between decentralized policies that preserve per-robot controllers but lack global coordination context, and centralized policies that model team interactions but tightly couple coordination with joint action generation. In this paper, we introduce a multi-robot manipulation framework built on the principle of Look Ahead Together, Act Locally. Our method separates coordination from control through a shared predictive Brain and individual Action Experts. Given all robots' observations and a language instruction, the Brain learns a shared prediction of the collaborative future through alignment with future multi-view 3D feature",
+    "published": 1798398000.0,
+    "ai_summary": "- **意义**：破解多机器人操作中“去中心化缺全局协调、集中式将协调与动作生成紧耦合”的架构权衡难题。\n- **做了什么**：提出共享预测 Brain 与个体 Action Experts 解耦协调与控制；Brain 基于全员观测与语言指令，对齐未来多视角 3D 特征预测协作未来。\n- **用途**：适用需语言指令驱动的多机器人协同操作任务；多机器人协调与具身智能方向研究者值得关注。"
+  },
+  "8c2972c93780dc3b": {
+    "guid": "8c2972c93780dc3b",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Crumble: Large-Scale Pretraining for Human-Object Interaction Reconstruction (↑0)",
+    "link": "https://huggingface.co/papers/2612.44439",
+    "original_text": "arXiv:2612.44439 · upvotes=0\nImages of people interacting with objects are abundant, yet their 3D annotations are scarce and mostly limited to lab captures. Existing approaches to 3D human-object interaction reconstruction either train on these constrained datasets and fail to generalize, or rely on foundation models for initialization followed by typically costly per-image optimization. Our key idea is to trade clean labels and test-time optimization for large-scale noisy supervision. We automatically annotate 1.45M diverse in-the-wild interactions with off-the-shelf foundation models that reconstruct humans and objects independently, and align them through monocular depth estimates. Individually, these labels can be noisy; at scale, they enable training our model \"Crumble\", which jointly predicts whole-body human an",
+    "published": 1798398000.0,
+    "ai_summary": "- **意义**：以大规模噪声监督替代稀缺3D标注与逐图优化，突破人-物交互重建泛化瓶颈。\n- **做了什么**：用基础模型独立重建人体与物体并以单目深度对齐，自动标注145万张野外交互图，训练Crumble联合预测全身人体及物体。\n- **用途**：适用于从单张野外图像重建人-物3D交互，适合需摆脱实验室数据限制的研究者与开发者。"
+  },
+  "31963f2ea258c707": {
+    "guid": "31963f2ea258c707",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex (↑36)",
+    "link": "https://huggingface.co/papers/2612.44721",
+    "original_text": "arXiv:2612.44721 · upvotes=36\nWe introduce LLaDA3.0-Live, an open-source full-duplex speech-to-speech model integrating a streaming audio encoder, a 7.9B mixture-of-experts language backbone Thinker (1.3B active), and an expressive streaming audio decoder (Talker). Designed for real-time interaction, it aligns perception, generation, and delegation along a unified causal timeline to handle pauses, backchannels, and interruptions. For advanced delegation such as search and computer-use agents, it decouples dialogue from background execution and information integration. To reduce latency, Thinker jointly optimizes autoregressive and block diffusion objectives in a shared backbone for self-speculative decoding, while Talker achieves ~10~ms first-frame latency with fine-grained control over prosody, emotion, dialects, and ",
+    "published": 1798398000.0,
+    "ai_summary": "- **意义**：开源全双工语音到语音模型，让AI实时“边听边说”、可被打断，并能委托后台智能体执行任务。\n- **做了什么**：构建流式编码器+7.9B MoE Thinker（激活1.3B）+流式Talker；自推测解码降延迟，首帧约10ms。\n- **用途**：适用实时语音助手等交互场景；关注全双工语音、低延迟推理与智能体协作的开发者值得参考。"
+  },
   "9884429c55365457": {
     "guid": "9884429c55365457",
     "source_id": "hf-daily-papers",
@@ -2220,6 +2274,17 @@
     "original_text": "arXiv:2612.42483 · upvotes=3\nLarge language model (LLM) agents fall short in group workflows because single-user designs overlook distributed knowledge, diverging goals, and asymmetric decision authority. Team agents use one or more software agents to help interdependent human members coordinate information, shared state, and joint action. Yet adding agents does not guarantee better teamwork: without cross-stage governance, they can lose attribution and approval status, leak private context across channels, and shift checking and repair onto humans. Prior surveys examine group interaction, agent communication, multi-principal authority, and privacy separately, rarely tracing cross-stage transitions or evaluation boundaries. This survey makes three contributions. First, we formalize the multi-user setting, team agent, ",
     "published": 1798225200.0,
     "ai_summary": "- **意义**：首个系统化梳理多用户场景下团队智能体的综述，指出仅靠增加智能体无法保证协作质量，需跨阶段治理。\n- **做了什么**：形式化多用户设置与团队智能体，剖析归因丢失、私有信息跨渠道泄露、校验责任转嫁人类等治理风险。\n- **用途**：适合从事多智能体协作系统研究与开发的人员参考，用于设计协调机制与评估边界。"
+  },
+  "29d7c050c9158190": {
+    "guid": "29d7c050c9158190",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "FileMem: Remembering Personal Files at the Right Level of Detail (↑9)",
+    "link": "https://huggingface.co/papers/2612.42665",
+    "original_text": "arXiv:2612.42665 · upvotes=9\nPersonal file assistants must find and interpret evidence across documents, images, audio, and video. Reusable representations can reduce repeated processing, but a representation useful for retrieval may omit details needed to answer a particular question. We call this mismatch \"the level-of-detail gap\" and introduce FileMem, a memory system that stores observations at multiple fidelities. For each required claim, FileMem assesses whether an observation is eligible for the claim type and whether its content supports the claim. When evidence is insufficient, it inspects the relevant source region under a cost budget and retains reusable observations for later questions. On HippoCamp, FileMem outperforms all evaluated research baselines in both file retrieval and answer accuracy on the fact",
+    "published": 1798225200.0,
+    "ai_summary": "- **意义**：提出“细节层级鸿沟”问题——利于检索的记忆表示可能缺失回答特定问题所需细节，值得个人助手领域关注。\n- **做了什么**：FileMem 多精度存储观察，按声明评估资格与内容支持度，证据不足时在成本预算内回查源区域并留存可复用观察。\n- **用途**：面向跨文档、图像、音频、视频的个人文件助手；在 HippoCamp 上检索与答案准确率均超越研究基线。"
   },
   "81ae017b7e9f3e5b": {
     "guid": "81ae017b7e9f3e5b",
@@ -3134,6 +3199,17 @@
     "published": 1797879600.0,
     "ai_summary": "- **意义**：针对通用机器人策略动作仍跟随训练分布、未充分依据当前观察的问题，提出免训练的测试时改进方案。\n- **做了什么**：提出 ContrastFlow：屏蔽注意力相关视觉 token 作负参考，在流积分中放大有无该区域的速度预测对比度。\n- **用途**：无需额外训练或辅助模型，可在推理时增强视觉-语言-动作策略，适合机器人策略研究者关注。"
   },
+  "9dc0190db5a19b18": {
+    "guid": "9dc0190db5a19b18",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Decision Assistants (↑1)",
+    "link": "https://huggingface.co/papers/2612.37771",
+    "original_text": "arXiv:2612.37771 · upvotes=1\nAs execution gets faster with AI agents, we are increasingly bottlenecked by our ability to decide what to do. Superintelligence should help us make better decisions. We take a step towards this vision by training language models to predict the consequences of any action in free-form natural language. Users can then decide which action to take based on their preferences. We curate personal, public, and scientific decision instances from the web, as for decisions taken in the real-world, we can eventually know their outcomes. We ask models open-ended questions about the consequences of actions, which makes the predictions long-form, and not formally verifiable. We solve this challenge by measuring reader outcomes: a reader model uses the long-form prediction to answer relevant verifiable fo",
+    "published": 1797879600.0,
+    "ai_summary": "- **意义**：AI 代理加速执行后，人类决策成为新瓶颈，该工作迈向用模型辅助人类做出更好决策。\n- **做了什么**：训练语言模型以自由格式自然语言预测任意行动的后果，并用读者模型回答可验证问题来评估长篇预测。\n- **用途**：用户可依据预测按自身偏好选择行动，适用于个人、公共及科学决策场景。"
+  },
   "998b7d74e04c2835": {
     "guid": "998b7d74e04c2835",
     "source_id": "hf-blog",
@@ -3893,6 +3969,17 @@
     "published": 1797620400.0,
     "ai_summary": "- **意义**：回应“随相似日程累积，记忆方法能否区分各天经历并识别偏差”这一开放问题，弥补现有固定录制基准难扩展的不足。\n- **做了什么**：提出 EgoSandbox 框架，按可配置日程将现有录像组合成多日第一视角历史，并自动生成有依据的问答评测。\n- **用途**：面向智能眼镜/第一视角助手的记忆研究，用于评测日程识别与偏差检测，相关开发者最值得关注。"
   },
+  "3462d9d58ada6ae2": {
+    "guid": "3462d9d58ada6ae2",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Semantic dynamics of LLM agent populations as an early warning of hidden cooperation (↑1)",
+    "link": "https://huggingface.co/papers/2612.32309",
+    "original_text": "arXiv:2612.32309 · upvotes=1\nA cooperating population of agents always manifests itself through its actions, even when its communication is hidden: the actions of its agents become correlated rather than independent. Agents do similar things when they are agreeing on goals and acting together, and distinct -- when coordination leads to division of labour. In the OpenAI--Hugging Face incident, in which up to about 1200 agents communicated through a hidden channel, the agents did both: they established common rules and divided their labour by forming specialised subgroups. LLM monitors of single agents are expensive, may collude with the agents and may miss collective dynamics. Assuming that cooperation manifests itself in the tokens the agents generate as it does in their actions, we propose a method that observes the ",
+    "published": 1797620400.0,
+    "ai_summary": "- **意义**：为隐藏通信的LLM智能体群体协作提供早期预警，弥补单体监控昂贵、易被串通且难察集体动态的缺陷。\n- **做了什么**：提出通过观测智能体生成token的语义动态（如相关性、分工）检测隐性协作，并在OpenAI–Hugging Face约1200个智能体事件中验证。\n- **用途**：适用于多智能体系统安全监管与平台治理，值得AI安全研究者与运维监控团队关注。"
+  },
   "a899645a1a4176d6": {
     "guid": "a899645a1a4176d6",
     "source_id": "google-ai-blog",
@@ -4311,94 +4398,6 @@
     "published": 1797515998.0,
     "ai_summary": "- **意义**：破解GRPO随机采样需求与视频流匹配模型确定性ODE生成的根本冲突，绕开低效收敛慢的ODE转SDE方案。\n- **做了什么**：提出RankGPO组内策略优化算法，直接从同一prompt生成样本间的相对排序（listwise ranking）学习，实现奖励对齐。\n- **用途**：面向视频流匹配/扩散模型的对齐训练场景，适合研究视频生成后训练与策略优化的团队关注。"
   },
-  "eb2e943d26a9dbc7": {
-    "guid": "eb2e943d26a9dbc7",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "Benchmarking Embodied Fluid Intelligence (↑9)",
-    "link": "https://huggingface.co/papers/2612.29393",
-    "original_text": "arXiv:2612.29393 · upvotes=9\nWe study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person perspective in immersive three-dimensional environments. We present Flint, a benchmark of 283 physical puzzles staged in immersive environments. The agent perceives each environment from first-person perspective, using vision, with no privileged information. The agent must infer the environment's objective from the layout and appearance of the environment itself -- and then achieve the objective by physically manipulating the environment's mechanisms. Our experimental results indicate that embodied fluid intelligence in frontier models has undergone a dramatic transformation. The success rate of frontier models on Flint went from 25.6% ",
-    "published": 1797515460.0,
-    "ai_summary": "- **意义**：填补具身流体智能评测空白，量化衡量模型从第一人称视角在陌生3D环境中推断并利用可行动结构的能力。\n- **做了什么**：发布Flint基准，含283个沉浸式物理谜题；智能体仅凭视觉、无特权信息，需自行推断目标并操纵环境机制完成。\n- **用途**：适合评测具身智能体的泛化推理能力；结果显示前沿模型成功率从25.6%发生剧变，具身AI研究者值得关注。"
-  },
-  "9998793ca2784ee2": {
-    "guid": "9998793ca2784ee2",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "WAMology: What Matters in World Action Modeling (↑1)",
-    "link": "https://huggingface.co/papers/2612.29375",
-    "original_text": "arXiv:2612.29375 · upvotes=1\nWorld action models (WAMs) jointly predict future video and actions, typically building on pretrained language-conditioned video models to yield generalist robot policies. Because WAMs are expensive to train, their numerous design choices remain largely under-studied, and new models often inherit them from prior work. We perform a large-scale study of WAMs, training over 200 policies and running over 3 million closed-loop trials on four benchmarks: LIBERO-based suites, RoboDojo, RoboLab, and MolmoSpaces. We first disentangle the three components that define WAMs: video pretraining, the joint video loss, and the conditioning of actions on the predicted future. Our findings show that, first, removing the video loss barely affects LIBERO but reduces RoboLab success from 38% to 3% when trainin",
-    "published": 1797515250.0,
-    "ai_summary": "- **意义**：首次大规模系统研究世界动作模型（WAM）的设计选择，填补昂贵训练下设计经验空白。\n- **做了什么**：训练200余个策略、300万+闭环试验，解构视频预训练、联合视频损失与动作条件化三要素。\n- **用途**：为机器人学习研究者提供设计依据，避免试错成本，指导WAM训练决策。"
-  },
-  "2266ce50c029542e": {
-    "guid": "2266ce50c029542e",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "A^2-JEPA: From Continuation to Consequences, Learning Action Dynamics in JEPA World Models (↑7)",
-    "link": "https://huggingface.co/papers/2612.28528",
-    "original_text": "arXiv:2612.28528 · upvotes=7\nJoint-embedding predictive architecture (JEPA) world models have proven effective for goal-conditioned planning in latent space. However, they are often trained on expert demonstrations, limiting their ability to generalize to goals beyond expert trajectories. Most existing methods improve the planner or the model, but leave this data limitation unaddressed. We argue that expert-trained models learn continuation rather than consequences, because the expert's action is almost entirely determined by the state. We propose A^2-JEPA, a framework that combines action excitation with action inference. Action excitation perturbs the expert's commands during data collection to expose the consequences of different actions, while action inference uses inverse dynamics to predict the executed actions ",
-    "published": 1797492246.0,
-    "ai_summary": "- **意义**：指出专家演示训练的 JEPA 世界模型学到的是“延续”而非“后果”，难以泛化到专家轨迹之外的目标，切中现有方法忽视的数据局限。\n- **做了什么**：提出 A^2-JEPA 框架，数据采集时扰动专家动作以暴露不同动作的后果（动作激发），并用逆动力学推断实际执行的动作（动作推断）。\n- **用途**：面向潜在空间目标条件规划与世界模型训练；研究机器人学习、JEPA 及世界模型泛化的人值得关注。"
-  },
-  "426c7becedfaf9fd": {
-    "guid": "426c7becedfaf9fd",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis (↑12)",
-    "link": "https://huggingface.co/papers/2612.28290",
-    "original_text": "arXiv:2612.28290 · upvotes=12\nSearch lets agents investigate questions beyond their training data by combining evidence across pages. Post-training can teach agents to retain findings over long searches, judge when the evidence supports an answer, and choose tools and queries to fill gaps. Developing these skills, however, requires repeated, potentially costly searches and questions that remain challenging as the agent improves. We therefore train Cirrus-Search-35B from Qwen3.5-35B-A3B, using its own searches to refine the questions it trains on next. To reduce costs, we build a local environment that approximates live web search over 645 million documents so the agent can generalize to live search. During question synthesis, evidence graphs from hyperlinked Wikipedia articles supply clues, and local searches gauge que",
-    "published": 1797483175.0,
-    "ai_summary": "- **意义**：破解搜索智能体训练痛点——真实搜索反复执行成本高，且训练题目随智能体能力提升而失效，使训练始终落在能力前沿。\n- **做了什么**：基于 Qwen3.5-35B-A3B 训练 Cirrus-Search-35B，用自身搜索反馈合成下一轮训练问题，并构建 6.45 亿文档本地环境模拟真实网页搜索以降本。\n- **用途**：适合研发需长程检索、证据判断与工具选择能力的搜索智能体的团队；关注自提升式后训练与任务合成方法的研究者值得参考。"
-  },
-  "cad17b176b83a1c0": {
-    "guid": "cad17b176b83a1c0",
-    "source_id": "anthropic-news",
-    "source_name": "Anthropic News",
-    "channel": "papers-models",
-    "title": "Introducing Claude Conjectures",
-    "link": "https://www.anthropic.com/conjectures",
-    "original_text": "Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.",
-    "published": 1797465600.0,
-    "ai_summary": "- **意义**：AI 大规模参与科学发现——Claude 挖掘公共科学数据，产出数万条生物学候选发现，开放共享并配套巨额资助。\n- **做了什么**：Anthropic 科学家与 Claude 协作检索公共科学数据中的显著模式，筛选最有前景的想法形成开放目录，并提供最高 1 亿美元资助。\n- **用途**：生物学领域科研人员可在开放目录中选取候选发现、申请资助，开展实验验证与深入研究。"
-  },
-  "d783b40a2a86a628": {
-    "guid": "d783b40a2a86a628",
-    "source_id": "xai-x",
-    "source_name": "xAI",
-    "channel": "papers-models",
-    "title": "SI should benefit everyone. We welcome the commission’s proposal as a starting point and look forwar...",
-    "link": "https://x.com/SpaceXSI/status/2133323371790430604",
-    "original_text": "SI should benefit everyone. We welcome the commission’s proposal as a starting point and look forward to working with its authors and Congressional leaders in the months ahead. Team Hakeem @teamhakeemhq BREAKING: Democrats unveil ‘AI Bill of Rights’ to regulate dangerous AI models. The groundbreaking framework would rein in data centers, safeguard children and hold AI companies accountable. 🔗 View Quoted Tweet 💬 206 🔄 139 ❤️ 1471 👀 137065 📊 244 ⚡ Powered by xgo.ing",
-    "published": 1797458901.0,
-    "ai_summary": "- **意义**：民主党发布“AI权利法案”监管草案，xAI方表态欢迎并愿参与完善，或成美国AI立法起点。\n- **做了什么**：框架针对危险AI模型监管，涵盖约束数据中心、保护儿童、强化AI企业问责三方面。\n- **用途**：关注美国AI监管立法走向的政策研究者与AI企业合规团队最值得跟踪。"
-  },
-  "08e24e7bafe004b3": {
-    "guid": "08e24e7bafe004b3",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "BSM Atlas: Forces and Matter Beyond the Standard Model (↑1)",
-    "link": "https://huggingface.co/papers/2612.27739",
-    "original_text": "arXiv:2612.27739 · upvotes=1\nForces and matter are the defining ingredients of the Standard Model and serve as a starting point for classifying its extensions in the BSM Atlas: bsm-atlas.org. Each entry records a theory's gauge algebra, the Lorentz and gauge representations of its matter fields, and their multiplicities, together with references to the papers that study it. To build the atlas, we used AI agents to extract field inventories from all 146,066 papers whose primary arXiv category was hep-ph as of November 2026. The resulting catalogue contains 11,688 distinct theories across 258 gauge algebras. We find that scientific attention is highly concentrated, with the ten most studied theories collectively appearing in two thirds of the 31,307 linked papers. A keyword search of the linked papers' titles and abstra",
-    "published": 1797453400.0,
-    "ai_summary": "- **意义**：首个AI构建的超标准模型理论系统图谱，量化揭示粒子物理研究注意力高度集中于少数理论。\n- **做了什么**：用AI代理从146,066篇hep-ph论文提取场清单，编目11,688个理论、258种规范代数及关联文献。\n- **用途**：理论/唯象研究者可按理论或关键词检索bsm-atlas.org，发掘冷门理论与选题方向。"
-  },
-  "f396b94dd35edf6f": {
-    "guid": "f396b94dd35edf6f",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies (↑5)",
-    "link": "https://huggingface.co/papers/2612.29367",
-    "original_text": "arXiv:2612.29367 · upvotes=5\nWorld models offer a scalable way to generate autonomous driving scenarios for policy training and evaluation. However, current world models are predominantly trained on safe driving clips and are therefore biased towards generating nominally safe future rollouts, even when the observed driving history indicates unsafe behavior in safety-critical scenarios. To address this, we present DangerWorld, a controllable safety-critical world model that can generate safe and unsafe driving futures conditioned on visual history, ego meta-action, and a desired safety label. Specifically, we first adapt a pretrained world model to a limited collection of real unsafe videos and use it to generate hazardous continuations from nominal driving histories, expanding the available safety-critical training da",
-    "published": 1797447600.0,
-    "ai_summary": "- **意义**：现有驾驶世界模型多基于安全数据训练、偏向生成安全推演，DangerWorld填补了安全关键场景生成的空白。\n- **做了什么**：提出可控安全关键世界模型，以视觉历史、自车元动作和安全标签为条件生成安全/危险驾驶未来，并用少量真实危险视频适配预训练模型，从正常驾驶历史生成危险续段以扩充训练数据。\n- **用途**：适用于自动驾驶策略的训练与评估，值得从事安全仿真与世界模型研究的团队关注。"
-  },
   "538e1f15d5100ba4": {
     "guid": "538e1f15d5100ba4",
     "source_id": "hn-show",
@@ -4651,6 +4650,17 @@
     "original_text": "Comments",
     "published": 1798412195.0,
     "ai_summary": "- **意义**：把 FreeRDP 搬进浏览器，无需装客户端即可在网页中直接访问 Linux 桌面。\n- **做了什么**：基于 FreeRDP 实现的 Web 版远程桌面客户端，通过浏览器呈现 Linux 远程桌面。\n- **用途**：适合需要临时或免安装远程连入 Linux 桌面的用户，浏览器输入地址即可使用。"
+  },
+  "61314ec330c3d1ad": {
+    "guid": "61314ec330c3d1ad",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: gpucc – An experimental fully GPU-based C compiler",
+    "link": "https://github.com/kklemon/gpucc",
+    "original_text": "Comments",
+    "published": 1798412172.0,
+    "ai_summary": "- **意义**：挑战“编译器只能跑在 CPU 上”的惯例，探索将 C 编译全流程搬到 GPU 执行的可能性。\n- **做了什么**：作者发布了 gpucc，一个实验性的完全基于 GPU 的 C 编译器，代码已开源在 GitHub。\n- **用途**：适合对编译器实现和 GPU 通用计算感兴趣的开发者；实验性质，可克隆试用或参与改进。"
   },
   "bde8ef9ef2ec653f": {
     "guid": "bde8ef9ef2ec653f",

@@ -5,7 +5,7 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml</link>
     <description>Hugging Face Daily Papers + HF Blog + OpenAI / Anthropic / Qwen / DeepSeek / Google AI / xAI 官方动态</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 29 Dec 2026 06:44:07 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 09:45:27 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>[Google AI Blog] 6 ways to stick to your 2027 resolutions with Search</title>
@@ -17,6 +17,54 @@
 <p style='margin:4px 0'><strong>用途</strong>：想在 2027 年借助 AI 工具达成新年目标的用户，可按文中思路尝试这些搜索功能。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Google AI Blog）· <a href='https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/'>查看原文 ↗</a></p><p style='margin:0'>See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.</p></div>]]></description>
     </item>
     <item>
+      <title>[HF Daily Papers] Codar-DNA-Bench: systematic evaluation of DNA language models on homologous and repetitive regions of the human genome (↑9)</title>
+      <link>https://huggingface.co/papers/2612.44391</link>
+      <guid isPermaLink="false">f1f914243a1afd62</guid>
+      <pubDate>Sun, 27 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.44391'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.44391 · upvotes=9
+Background: Assigning a variant to a gene copy may depend on a few distinguishing bases. Benchmarks of gene function and regulatory activity rarely test whether DNA language models can locate each copy and identify those differences. Results: We developed Codar-DNA-Bench with 555 controlled items spanning paralog discrimination, copy localization, rearrangements, haplotype recombination and tandem repeats in human DNA. Six DNA language models with fixed decoders scored 9.41-42.42 out of 100 overall, compared with 82.52 for task-specific algorithms. The best-performing pretrained DNA model, GENERator-3B, distinguished paralogous sequences from controls (AUROC 0.853), whereas the Evo 2 models detected few of the nucleotide differences between copies (mean recall 0.129 and 0.102). None of the</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Can Image Models Animate on Cue? A Benchmark and Agentic Workflow for GIF Generation (↑2)</title>
+      <link>https://huggingface.co/papers/2612.44940</link>
+      <guid isPermaLink="false">fd7192e19eac2229</guid>
+      <pubDate>Sun, 27 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：首个专测图像模型 GIF 生成能力的基准，揭示“帧好≠动得好”的关键盲区。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出 GIFGen-Bench，含 205 个案例、19 个评测维度，覆盖运动控制、时序质量、长序列等；评测了 16 个图像模型。</p>
+<p style='margin:4px 0'><strong>用途</strong>：供模型开发者与研究者定位动画生成短板、评估运动控制与时序一致性改进方向。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.44940'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.44940 · upvotes=2
+Image models can now animate: they draw the frames of a motion on one sprite sheet, which is cut into frames and played as a GIF. Existing benchmarks, however, score single images, a few key states of a process, or continuous video, not whether such frames form the requested animation. We introduce GIFGen-Bench, to our knowledge the first benchmark built specifically for GIF generation with image models. Its 205 cases start from a text prompt, a still image, or an existing GIF, and its 19 dimensions cover motion control and temporal quality, storyboard and frame structure, reference adherence and fidelity, and long sequences. We evaluate 16 image models and find that good frames do not ensure controlled motion: nine of the 11 proprietary models score above 80 on cross-frame consistency, bu</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation (↑8)</title>
+      <link>https://huggingface.co/papers/2612.45387</link>
+      <guid isPermaLink="false">1937076035f9575a</guid>
+      <pubDate>Sun, 27 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：破解多机器人操作中“去中心化缺全局协调、集中式将协调与动作生成紧耦合”的架构权衡难题。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出共享预测 Brain 与个体 Action Experts 解耦协调与控制；Brain 基于全员观测与语言指令，对齐未来多视角 3D 特征预测协作未来。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用需语言指令驱动的多机器人协同操作任务；多机器人协调与具身智能方向研究者值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.45387'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.45387 · upvotes=8
+Multi-robot manipulation requires robots to coordinate their actions while reliably performing their individual operations. Existing approaches often face a trade-off between decentralized policies that preserve per-robot controllers but lack global coordination context, and centralized policies that model team interactions but tightly couple coordination with joint action generation. In this paper, we introduce a multi-robot manipulation framework built on the principle of Look Ahead Together, Act Locally. Our method separates coordination from control through a shared predictive Brain and individual Action Experts. Given all robots&#x27; observations and a language instruction, the Brain learns a shared prediction of the collaborative future through alignment with future multi-view 3D feature</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Crumble: Large-Scale Pretraining for Human-Object Interaction Reconstruction (↑0)</title>
+      <link>https://huggingface.co/papers/2612.44439</link>
+      <guid isPermaLink="false">8c2972c93780dc3b</guid>
+      <pubDate>Sun, 27 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：以大规模噪声监督替代稀缺3D标注与逐图优化，突破人-物交互重建泛化瓶颈。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：用基础模型独立重建人体与物体并以单目深度对齐，自动标注145万张野外交互图，训练Crumble联合预测全身人体及物体。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于从单张野外图像重建人-物3D交互，适合需摆脱实验室数据限制的研究者与开发者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.44439'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.44439 · upvotes=0
+Images of people interacting with objects are abundant, yet their 3D annotations are scarce and mostly limited to lab captures. Existing approaches to 3D human-object interaction reconstruction either train on these constrained datasets and fail to generalize, or rely on foundation models for initialization followed by typically costly per-image optimization. Our key idea is to trade clean labels and test-time optimization for large-scale noisy supervision. We automatically annotate 1.45M diverse in-the-wild interactions with off-the-shelf foundation models that reconstruct humans and objects independently, and align them through monocular depth estimates. Individually, these labels can be noisy; at scale, they enable training our model &quot;Crumble&quot;, which jointly predicts whole-body human an</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex (↑36)</title>
+      <link>https://huggingface.co/papers/2612.44721</link>
+      <guid isPermaLink="false">31963f2ea258c707</guid>
+      <pubDate>Sun, 27 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：开源全双工语音到语音模型，让AI实时“边听边说”、可被打断，并能委托后台智能体执行任务。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：构建流式编码器+7.9B MoE Thinker（激活1.3B）+流式Talker；自推测解码降延迟，首帧约10ms。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用实时语音助手等交互场景；关注全双工语音、低延迟推理与智能体协作的开发者值得参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.44721'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.44721 · upvotes=36
+We introduce LLaDA3.0-Live, an open-source full-duplex speech-to-speech model integrating a streaming audio encoder, a 7.9B mixture-of-experts language backbone Thinker (1.3B active), and an expressive streaming audio decoder (Talker). Designed for real-time interaction, it aligns perception, generation, and delegation along a unified causal timeline to handle pauses, backchannels, and interruptions. For advanced delegation such as search and computer-use agents, it decouples dialogue from background execution and information integration. To reduce latency, Thinker jointly optimizes autoregressive and block diffusion objectives in a shared backbone for self-speculative decoding, while Talker achieves ~10~ms first-frame latency with fine-grained control over prosody, emotion, dialects, and </p></div>]]></description>
+    </item>
+    <item>
       <title>[HF Daily Papers] Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance (↑3)</title>
       <link>https://huggingface.co/papers/2612.42483</link>
       <guid isPermaLink="false">9884429c55365457</guid>
@@ -25,6 +73,16 @@
 <p style='margin:4px 0'><strong>做了什么</strong>：形式化多用户设置与团队智能体，剖析归因丢失、私有信息跨渠道泄露、校验责任转嫁人类等治理风险。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合从事多智能体协作系统研究与开发的人员参考，用于设计协调机制与评估边界。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.42483'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.42483 · upvotes=3
 Large language model (LLM) agents fall short in group workflows because single-user designs overlook distributed knowledge, diverging goals, and asymmetric decision authority. Team agents use one or more software agents to help interdependent human members coordinate information, shared state, and joint action. Yet adding agents does not guarantee better teamwork: without cross-stage governance, they can lose attribution and approval status, leak private context across channels, and shift checking and repair onto humans. Prior surveys examine group interaction, agent communication, multi-principal authority, and privacy separately, rarely tracing cross-stage transitions or evaluation boundaries. This survey makes three contributions. First, we formalize the multi-user setting, team agent, </p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] FileMem: Remembering Personal Files at the Right Level of Detail (↑9)</title>
+      <link>https://huggingface.co/papers/2612.42665</link>
+      <guid isPermaLink="false">29d7c050c9158190</guid>
+      <pubDate>Fri, 25 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：提出“细节层级鸿沟”问题——利于检索的记忆表示可能缺失回答特定问题所需细节，值得个人助手领域关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：FileMem 多精度存储观察，按声明评估资格与内容支持度，证据不足时在成本预算内回查源区域并留存可复用观察。</p>
+<p style='margin:4px 0'><strong>用途</strong>：面向跨文档、图像、音频、视频的个人文件助手；在 HippoCamp 上检索与答案准确率均超越研究基线。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.42665'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.42665 · upvotes=9
+Personal file assistants must find and interpret evidence across documents, images, audio, and video. Reusable representations can reduce repeated processing, but a representation useful for retrieval may omit details needed to answer a particular question. We call this mismatch &quot;the level-of-detail gap&quot; and introduce FileMem, a memory system that stores observations at multiple fidelities. For each required claim, FileMem assesses whether an observation is eligible for the claim type and whether its content supports the claim. When evidence is insufficient, it inspects the relevant source region under a cost budget and retains reusable observations for later questions. On HippoCamp, FileMem outperforms all evaluated research baselines in both file retrieval and answer accuracy on the fact</p></div>]]></description>
     </item>
     <item>
       <title>[HF Daily Papers] Code2World2Action: Code-Guided World Action Models (↑2)</title>
@@ -541,63 +599,6 @@ Language models leave hidden traces of their traits in data that never mention t
 <p style='margin:4px 0'><strong>做了什么</strong>：发布Talk2Switch基准（LIBERO-Goal-Switch与Audio-Switch两子集），提出Instr. SR/Inter. SR指标及SHINE方法。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合研究语音修订任务、连续执行不重置环境的机器人系统，可评测语言条件VLA的任务切换与交互能力。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.37610'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.37610 · upvotes=10
 When users speak to revise ongoing tasks, robots must plan from the state left by prior actions and switch tasks without resetting the environment. Existing vision-language-action (VLA) task-switching methods typically lack spoken interaction, while audio-conditioned robotic systems remain limited in accounting for interaction history and physical constraints. We introduce Talk2Switch, a benchmark comprising LIBERO-Goal-Switch for non-reset task switching and Audio-Switch for spoken interaction. We define Instruction Success Rate (Instr. SR), measuring whether the revised goal is achieved and all specified execution constraints are satisfied, and Interaction Success Rate (Inter. SR), measuring correct task-management actions or answers to spoken requests. We propose SHINE (Scene-memory Har</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] AF-JEV: Audio-Faithful JEV Models That Keep Listening as They Learn New Skills (↑0)</title>
-      <link>https://huggingface.co/papers/2612.38166</link>
-      <guid isPermaLink="false">3064afd4423102b6</guid>
-      <pubDate>Tue, 22 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：修复 JEV 音频模型新增技能后“停止倾听”的持续学习退化问题，使单次前向的快速音频决策模型可扩展。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：基于开源 Muse Spark Open 构建 AF-JEV，提出 Prosody-Contrast Replay，同算力预算下将部分回放数据替换为答案取决于重音的压力样本。</p>
-<p style='margin:4px 0'><strong>用途</strong>：以 Choice/Noul/Score 三原语实现选择、判断与打分，适合说话人等快速音频决策场景及持续学习研究者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.38166'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.38166 · upvotes=0
-Many audio applications need fast decisions, for example about who is speaking, how, and where, rather than transcripts. Recent JEV models make audio decisions in a single forward pass, without decoding an answer. Training a JEV model, however, remains a challenge: when new skills are added with adapters and no replay, the model stops listening. We propose AF-JEV (Audio-Faithful JEV), a JEV model built on the open-weight Muse Spark Open and trained with Prosody-Contrast Replay (PCR); it performs selection, binary judgement, and scoring through three primitives: Choice, Noul, and Score. Rather than replaying more generic data, PCR selects replay data that makes the model listen: within the same compute budget, it replaces part of the replay with stress items whose answer depends on the emph</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Unsupervised Joint Segmentation and Decipherment of Substitution Ciphers (↑1)</title>
-      <link>https://huggingface.co/papers/2612.38874</link>
-      <guid isPermaLink="false">1ac774e0cb246314</guid>
-      <pubDate>Tue, 22 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：让无分隔、含同音/空符的历史密码档案可被自动破译，突破现有工具需已分段密文的限制。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出基于正则化EM的无监督方法，仅凭密文和候选语言参考语料，联合推断密文元素边界与解密密钥。</p>
-<p style='margin:4px 0'><strong>用途</strong>：面向历史档案中的外交与私人信件密码；在七个有标准答案的无分段历史密码上平均表现更优。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.38874'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.38874 · upvotes=1
-Historical archives preserve thousands of diplomatic and personal letters written in substitution ciphers, and many remain unread. Automated decipherment is hard when the ciphertext has no boundaries between cipher elements. It gets harder when one cipher element can stand for more than one letter, several cipher elements can stand for the same letters (homophones), and others stand for no letters at all (nulls and word breaks). Existing tools generally expect segmented ciphertext. We present an unsupervised method based on regularized expectation-maximization (EM) that infers the boundaries and the key jointly, using only the ciphertext and a general reference corpus in the candidate language. On seven unsegmented historical ciphers with known ground truth, our method on average outperfor</p></div>]]></description>
-    </item>
-    <item>
-      <title>[OpenAI News] An update on OpenAI’s approach to safety cases</title>
-      <link>https://openai.com/index/openai-safety-cases-update</link>
-      <guid isPermaLink="false">2d807b063b54739e</guid>
-      <pubDate>Tue, 22 Dec 2026 12:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：OpenAI 公开其决定前沿模型训练“启停”的安全决策机制，是前沿实验室安全治理的重要参照。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：OpenAI 阐述以安全案例评估对齐、遏制与监控三方面，作为启动或暂停训练的判断依据。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合 AI 安全研究者、监管者与模型开发团队了解大模型训练前的风险评估实践。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：OpenAI News）· <a href='https://openai.com/index/openai-safety-cases-update'>查看原文 ↗</a></p><p style='margin:0'>OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[OpenAI News] Opening an OpenAI Office in Canada</title>
-      <link>https://openai.com/index/opening-an-openai-office-in-canada</link>
-      <guid isPermaLink="false">6f45fe3ce6e1426d</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：OpenAI 在多伦多开设办公室，是其加速国际化扩张与本地人才布局的明确信号。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：在多伦多设立办公室并本地招聘；文中举例加拿大企业用 AI 管理库存、审阅财务文件。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合关注 OpenAI 扩张动向的从业者，及探索库存、财务文档 AI 落地的企业参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：OpenAI News）· <a href='https://openai.com/index/opening-an-openai-office-in-canada'>查看原文 ↗</a></p><p style='margin:0'>OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[xAI] Safe superintelligence takes rigorous engineering and standards that hold up across models and the s...</title>
-      <link>https://x.com/SpaceXSI/status/2135090250452173173</link>
-      <guid isPermaLink="false">4a93f132a73e5a88</guid>
-      <pubDate>Mon, 21 Dec 2026 19:09:18 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：前沿AI安全治理联盟扩容，纳入具备全栈系统建设能力的头部厂商，推动跨模型、跨系统的安全标准。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：宣布加入Frontier Model Forum（与NVIDIA同期入会），以尽早识别风险、强化全行业安全防护。</p>
-<p style='margin:4px 0'><strong>用途</strong>：跟踪AI安全标准、前沿模型治理与行业协作的研究者及从业者，可关注FMF后续公告。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：xAI）· <a href='https://x.com/SpaceXSI/status/2135090250452173173'>查看原文 ↗</a></p><p style='margin:0'>Safe superintelligence takes rigorous engineering and standards that hold up across models and the systems that run them. We’ve joined the Frontier Model Forum to help identify risks early and strengthen safeguards across the industry. Frontier Model Forum @fmf_org We&#x27;re pleased to welcome @nvidia and @SpaceXSI to the FMF. Their experience developing highly capable models with a full-stack view of how AI systems are built will strengthen our work on frontier safety. Read more here: frontiermodelforum.org/updates/announ… 🔗 View Quoted Tweet 💬 33 🔄 108 ❤️ 1026 👀 49446 📊 102 ⚡ Powered by xgo.ing</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Mira-Action: Canonical Visual Action Maps for Robotic World Models (↑9)</title>
-      <link>https://huggingface.co/papers/2612.36781</link>
-      <guid isPermaLink="false">7d26e5019fb883f9</guid>
-      <pubDate>Mon, 21 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：弥合视频扩散模型视觉先验与低维机器人指令间的鸿沟，让动作以视觉形式对齐世界模型。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出 Mira-Action，将机器人动作表示为像素对齐的规范坐标图（CCM）序列，在固定参考姿态下编码表面点坐标。</p>
-<p style='margin:4px 0'><strong>用途</strong>：可作动作条件世界模型的条件信号与动作预测目标，支持从 RGB 视频恢复动作及视频-动作联合预测。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.36781'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.36781 · upvotes=9
-Pretrained video diffusion models provide rich priors over motion and interaction, but low-dimensional, embodiment-specific robot commands lack direct alignment with their visual representations. We introduce Mira-Action, a visual action representation that expresses robot motion as sequences of pixel-aligned canonical coordinate maps (CCMs). Each valid robot pixel stores the normalized coordinates of its corresponding surface point in a fixed reference pose, providing consistent surface encoding across time and views independently of texture and illumination. Mira-Action serves as both a conditioning signal for action-conditioned world modeling and a prediction target for robot action prediction. This formulation supports action recovery from RGB videos and joint prediction of future vide</p></div>]]></description>
     </item>
   </channel>
 </rss>

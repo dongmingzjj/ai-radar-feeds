@@ -5,7 +5,7 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml</link>
     <description>精选 AI 一手信源与趋势仓库订阅源（Trendshift / GitHub Trending / HF Daily Papers / 模型与工程博客），每条保留原文并附 GLM-5.3-Flash 结构化中文导读。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 29 Dec 2026 06:44:07 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 09:45:27 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>[Trendshift Daily] zhinea/tinydroid</title>
@@ -493,6 +493,15 @@
 <p style='margin:4px 0'><strong>用途</strong>：适合需要临时或免安装远程连入 Linux 桌面的用户，浏览器输入地址即可使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://alfanick.github.io/FreeRDP/Web/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
     <item>
+      <title>[HN Show] Show HN: gpucc – An experimental fully GPU-based C compiler</title>
+      <link>https://github.com/kklemon/gpucc</link>
+      <guid isPermaLink="false">61314ec330c3d1ad</guid>
+      <pubDate>Sun, 27 Dec 2026 22:56:12 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：挑战“编译器只能跑在 CPU 上”的惯例，探索将 C 编译全流程搬到 GPU 执行的可能性。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：作者发布了 gpucc，一个实验性的完全基于 GPU 的 C 编译器，代码已开源在 GitHub。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合对编译器实现和 GPU 通用计算感兴趣的开发者；实验性质，可克隆试用或参与改进。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/kklemon/gpucc'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
       <title>[Trendshift Daily] BitterSecurity/Decepticon</title>
       <link>https://github.com/BitterSecurity/Decepticon</link>
       <guid isPermaLink="false">a7b5f8b0292a1cd2</guid>
@@ -518,6 +527,54 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：用字体本身实现 Markdown 实时样式渲染，让任意纯文本编辑器无需插件即可获得所见即所得体验。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：作者发布一款能随输入将 Markdown 语法自动显示为对应样式的字体，并在博客页面介绍该项目。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合常用纯文本编辑器撰写 Markdown、想轻量实现格式预览的用户关注与试用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://krzyzanowskim.com/notosans-markdown/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Codar-DNA-Bench: systematic evaluation of DNA language models on homologous and repetitive regions of the human genome (↑9)</title>
+      <link>https://huggingface.co/papers/2612.44391</link>
+      <guid isPermaLink="false">f1f914243a1afd62</guid>
+      <pubDate>Sun, 27 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.44391'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.44391 · upvotes=9
+Background: Assigning a variant to a gene copy may depend on a few distinguishing bases. Benchmarks of gene function and regulatory activity rarely test whether DNA language models can locate each copy and identify those differences. Results: We developed Codar-DNA-Bench with 555 controlled items spanning paralog discrimination, copy localization, rearrangements, haplotype recombination and tandem repeats in human DNA. Six DNA language models with fixed decoders scored 9.41-42.42 out of 100 overall, compared with 82.52 for task-specific algorithms. The best-performing pretrained DNA model, GENERator-3B, distinguished paralogous sequences from controls (AUROC 0.853), whereas the Evo 2 models detected few of the nucleotide differences between copies (mean recall 0.129 and 0.102). None of the</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Can Image Models Animate on Cue? A Benchmark and Agentic Workflow for GIF Generation (↑2)</title>
+      <link>https://huggingface.co/papers/2612.44940</link>
+      <guid isPermaLink="false">fd7192e19eac2229</guid>
+      <pubDate>Sun, 27 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：首个专测图像模型 GIF 生成能力的基准，揭示“帧好≠动得好”的关键盲区。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出 GIFGen-Bench，含 205 个案例、19 个评测维度，覆盖运动控制、时序质量、长序列等；评测了 16 个图像模型。</p>
+<p style='margin:4px 0'><strong>用途</strong>：供模型开发者与研究者定位动画生成短板、评估运动控制与时序一致性改进方向。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.44940'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.44940 · upvotes=2
+Image models can now animate: they draw the frames of a motion on one sprite sheet, which is cut into frames and played as a GIF. Existing benchmarks, however, score single images, a few key states of a process, or continuous video, not whether such frames form the requested animation. We introduce GIFGen-Bench, to our knowledge the first benchmark built specifically for GIF generation with image models. Its 205 cases start from a text prompt, a still image, or an existing GIF, and its 19 dimensions cover motion control and temporal quality, storyboard and frame structure, reference adherence and fidelity, and long sequences. We evaluate 16 image models and find that good frames do not ensure controlled motion: nine of the 11 proprietary models score above 80 on cross-frame consistency, bu</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation (↑8)</title>
+      <link>https://huggingface.co/papers/2612.45387</link>
+      <guid isPermaLink="false">1937076035f9575a</guid>
+      <pubDate>Sun, 27 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：破解多机器人操作中“去中心化缺全局协调、集中式将协调与动作生成紧耦合”的架构权衡难题。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出共享预测 Brain 与个体 Action Experts 解耦协调与控制；Brain 基于全员观测与语言指令，对齐未来多视角 3D 特征预测协作未来。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用需语言指令驱动的多机器人协同操作任务；多机器人协调与具身智能方向研究者值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.45387'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.45387 · upvotes=8
+Multi-robot manipulation requires robots to coordinate their actions while reliably performing their individual operations. Existing approaches often face a trade-off between decentralized policies that preserve per-robot controllers but lack global coordination context, and centralized policies that model team interactions but tightly couple coordination with joint action generation. In this paper, we introduce a multi-robot manipulation framework built on the principle of Look Ahead Together, Act Locally. Our method separates coordination from control through a shared predictive Brain and individual Action Experts. Given all robots&#x27; observations and a language instruction, the Brain learns a shared prediction of the collaborative future through alignment with future multi-view 3D feature</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Crumble: Large-Scale Pretraining for Human-Object Interaction Reconstruction (↑0)</title>
+      <link>https://huggingface.co/papers/2612.44439</link>
+      <guid isPermaLink="false">8c2972c93780dc3b</guid>
+      <pubDate>Sun, 27 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：以大规模噪声监督替代稀缺3D标注与逐图优化，突破人-物交互重建泛化瓶颈。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：用基础模型独立重建人体与物体并以单目深度对齐，自动标注145万张野外交互图，训练Crumble联合预测全身人体及物体。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于从单张野外图像重建人-物3D交互，适合需摆脱实验室数据限制的研究者与开发者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.44439'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.44439 · upvotes=0
+Images of people interacting with objects are abundant, yet their 3D annotations are scarce and mostly limited to lab captures. Existing approaches to 3D human-object interaction reconstruction either train on these constrained datasets and fail to generalize, or rely on foundation models for initialization followed by typically costly per-image optimization. Our key idea is to trade clean labels and test-time optimization for large-scale noisy supervision. We automatically annotate 1.45M diverse in-the-wild interactions with off-the-shelf foundation models that reconstruct humans and objects independently, and align them through monocular depth estimates. Individually, these labels can be noisy; at scale, they enable training our model &quot;Crumble&quot;, which jointly predicts whole-body human an</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex (↑36)</title>
+      <link>https://huggingface.co/papers/2612.44721</link>
+      <guid isPermaLink="false">31963f2ea258c707</guid>
+      <pubDate>Sun, 27 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：开源全双工语音到语音模型，让AI实时“边听边说”、可被打断，并能委托后台智能体执行任务。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：构建流式编码器+7.9B MoE Thinker（激活1.3B）+流式Talker；自推测解码降延迟，首帧约10ms。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用实时语音助手等交互场景；关注全双工语音、低延迟推理与智能体协作的开发者值得参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.44721'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.44721 · upvotes=36
+We introduce LLaDA3.0-Live, an open-source full-duplex speech-to-speech model integrating a streaming audio encoder, a 7.9B mixture-of-experts language backbone Thinker (1.3B active), and an expressive streaming audio decoder (Talker). Designed for real-time interaction, it aligns perception, generation, and delegation along a unified causal timeline to handle pauses, backchannels, and interruptions. For advanced delegation such as search and computer-use agents, it decouples dialogue from background execution and information integration. To reduce latency, Thinker jointly optimizes autoregressive and block diffusion objectives in a shared backbone for self-speculative decoding, while Talker achieves ~10~ms first-frame latency with fine-grained control over prosody, emotion, dialects, and </p></div>]]></description>
     </item>
     <item>
       <title>[HN Show] Show HN: Rubiks cube on my portfolio site, synced between everyone with WebRTC</title>
@@ -860,60 +917,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：auralis 登上 Trendshift Daily 热度榜，是近期获社区关注的开源项目。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：原文仅提供仓库链接与榜单信息，未披露具体技术方案或改动点。</p>
 <p style='margin:4px 0'><strong>用途</strong>：感兴趣者可访问 GitHub 仓库（auralis-project/auralis）查看源码与文档了解详情。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/auralis-project/auralis'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] Capitalflocry/Renz-Hack-Client</title>
-      <link>https://github.com/Capitalflocry/Renz-Hack-Client</link>
-      <guid isPermaLink="false">a437dc9f1942737d</guid>
-      <pubDate>Sun, 27 Dec 2026 00:33:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Renz-Hack-Client 登上 Trendshift 热榜，是近期受关注的 GitHub 开源项目，值得留意其热度动向。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：来源仅含项目名称与链接，正文为页面片段，未披露具体功能或技术方案。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合想了解该项目详情的开发者直接访问仓库查阅；使用前需自行评估合规与安全风险。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/Capitalflocry/Renz-Hack-Client'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] LiteLoaderCC/LiteloaderCC</title>
-      <link>https://github.com/LiteLoaderCC/LiteloaderCC</link>
-      <guid isPermaLink="false">0f2ffd773e18ec73</guid>
-      <pubDate>Sun, 27 Dec 2026 00:33:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：原文仅含残留 HTML 片段，无实质介绍，仅能确认这是 GitHub 项目 LiteLoaderCC/LiteloaderCC。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：无项目描述、功能或技术方案信息，无法概括其具体内容与改动点。</p>
-<p style='margin:4px 0'><strong>用途</strong>：信息不足，无法判断适用场景；建议直接打开链接查看 README 获取真实详情。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/LiteLoaderCC/LiteloaderCC'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] modelgo/dsh-modelgo-provider</title>
-      <link>https://github.com/modelgo/dsh-modelgo-provider</link>
-      <guid isPermaLink="false">0b550574d47da67d</guid>
-      <pubDate>Sun, 27 Dec 2026 00:33:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：modelgo 生态下的模型接入扩展；但原文仅返回 HTML 片段，具体内容无法核实。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：据仓库名推断，新建 dsh-modelgo-provider，作为 modelgo 对接 dsh 模型服务的 provider 适配模块。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合 modelgo 用户评估接入 dsh 模型；建议访问仓库确认实际功能与用法。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/modelgo/dsh-modelgo-provider'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] User-fpj/-NSFW-AI-Image-Video-Generator</title>
-      <link>https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator</link>
-      <guid isPermaLink="false">86d3cc6cb9f32e9c</guid>
-      <pubDate>Sun, 27 Dec 2026 00:33:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该仓库登上 Trendshift 趋势榜，反映开源 NSFW 图像/视频 AI 生成工具的社区热度。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：托管名为 -NSFW-AI-Image-Video-Generator 的项目，据标题涉及成人向图像与视频生成；页面正文未加载，技术细节待核实。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合追踪开源 AI 生成生态与内容合规风险的读者，使用前需自行核实许可与合法性。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Snoqualmie Pass Simulator 2027</title>
-      <link>https://thinkeng.netlify.app/games/countersteer</link>
-      <guid isPermaLink="false">450cc51d2938a286</guid>
-      <pubDate>Sat, 26 Dec 2026 22:52:17 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Show HN 上的独立网页游戏，把著名雪天险道斯诺夸尔米山口的通行体验做成模拟器，题材新奇有趣。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：作者开发了一款名为 Countersteer 的浏览器驾驶模拟游戏，以 2027 年的斯诺夸尔米山口为背景，在线即可游玩。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合想免费、无需安装体验雪山公路驾驶的休闲玩家；关注独立游戏和 Show HN 创意项目的人也值得一看。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://thinkeng.netlify.app/games/countersteer'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: WholeChip – Swift Metal 4.1 FP8 training (2.1–2.4× MLX) &amp; M6 probes</title>
-      <link>https://github.com/RavenscarAI/WholeChip</link>
-      <guid isPermaLink="false">c288b989dddd30bc</guid>
-      <pubDate>Sat, 26 Dec 2026 21:03:07 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：在苹果芯片上用 Swift/Metal 实现 FP8 训练并大幅超越 MLX，为 Mac 端训练提供新路径。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：基于 Swift Metal 4.1 构建 FP8 训练框架，性能达 MLX 的 2.1–2.4 倍，并附带 M6 探针工具。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合在 Apple Silicon 上做大模型训练与性能调优的开发者参考或试用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/RavenscarAI/WholeChip'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
   </channel>
 </rss>
