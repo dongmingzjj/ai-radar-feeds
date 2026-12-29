@@ -5,8 +5,35 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml</link>
     <description>Trendshift 实时趋势/Signal + GitHub Trending + 近 30 天新热 AI 仓库 + HelloGitHub</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 29 Dec 2026 03:42:55 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 06:44:07 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Trendshift Daily] zhinea/tinydroid</title>
+      <link>https://github.com/zhinea/tinydroid</link>
+      <guid isPermaLink="false">a5ad3d43ffbec16e</guid>
+      <pubDate>Tue, 29 Dec 2026 06:40:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Trendshift Daily 收录的开源仓库，但原文仅含页面标记，正文缺失，可确认信息极少。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：仅能确认是 zhinea 发布的 GitHub 项目 tinydroid，具体内容与技术方案未能加载，无法概括。</p>
+<p style='margin:4px 0'><strong>用途</strong>：需直接访问仓库链接核实功能；对信息完整性有要求的读者建议勿仅凭此条导读决策。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/zhinea/tinydroid'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] fournarin/claymation</title>
+      <link>https://github.com/fournarin/claymation</link>
+      <guid isPermaLink="false">9764c79790685e80</guid>
+      <pubDate>Tue, 29 Dec 2026 06:40:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：原文内容仅剩页面残留代码，未含任何项目描述，暂无法判断其核心价值。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：仅能确认仓库名 fournarin/claymation，从命名推测与黏土动画（claymation）相关，细节未知。</p>
+<p style='margin:4px 0'><strong>用途</strong>：建议直接访问该 GitHub 链接查看 README，获取真实功能与适用场景后再评估。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/fournarin/claymation'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] yungSNAT/reformed-agent</title>
+      <link>https://github.com/yungSNAT/reformed-agent</link>
+      <guid isPermaLink="false">d988b864a44f3722</guid>
+      <pubDate>Tue, 29 Dec 2026 06:40:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：一个登上 Trendshift 每日热榜的开源 Agent 项目，热度值得关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文内容为不完整的页面片段，仅能确认仓库名 reformed-agent，具体方案未提及。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合关注 Agent 方向的用户直接访问 GitHub 仓库查看代码与说明。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/yungSNAT/reformed-agent'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
     <item>
       <title>[Trendshift Daily] abedelez/assemblium</title>
       <link>https://github.com/abedelez/assemblium</link>
@@ -528,33 +555,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：pingdotgg（T3 生态团队 Theo 旗下）新开源项目登上 Trendshift 趋势榜，值得跟进。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：发布开源仓库 t3os；原文仅含标题，技术细节未提供，以仓库 README 为准。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合关注 T3/前端开源动态的开发者点击链接查看代码与项目定位。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/pingdotgg/t3os'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] realMatthewhsu/folkbench-mcp</title>
-      <link>https://github.com/realMatthewhsu/folkbench-mcp</link>
-      <guid isPermaLink="false">74cec8cade274e4b</guid>
-      <pubDate>Sat, 26 Dec 2026 03:31:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：原文仅含仓库名 folkbench-mcp，正文为空，实际价值需进一步核实。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：从命名推测为 MCP（Model Context Protocol）相关评测工具，但原文未提供任何功能描述。</p>
-<p style='margin:4px 0'><strong>用途</strong>：建议直接访问 GitHub 链接查看 README；对关注 MCP 生态的开发者或可参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/realMatthewhsu/folkbench-mcp'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] openai/openai-live-esp32</title>
-      <link>https://github.com/openai/openai-live-esp32</link>
-      <guid isPermaLink="false">92985214f6bef030</guid>
-      <pubDate>Sat, 26 Dec 2026 03:31:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：OpenAI 官方开源仓库，将实时语音能力延伸至 ESP32 硬件端。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：发布 openai-live-esp32 项目，提供在 ESP32 设备上接入 OpenAI 实时服务的代码。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合嵌入式与物联网开发者参考，用于构建硬件端语音交互应用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/openai/openai-live-esp32'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] context-dot-dev/blood-browser</title>
-      <link>https://github.com/context-dot-dev/blood-browser</link>
-      <guid isPermaLink="false">f33defc65e0a11c3</guid>
-      <pubDate>Sat, 26 Dec 2026 03:31:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：原文仅含页面 HTML 片段，无实质信息，暂无法判断该项目意义。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：可确认的仅有仓库名 context-dot-dev/blood-browser，具体内容待查。</p>
-<p style='margin:4px 0'><strong>用途</strong>：信息不足，无法可靠说明；建议直接访问链接核实后评估。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/context-dot-dev/blood-browser'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
     </item>
   </channel>
 </rss>

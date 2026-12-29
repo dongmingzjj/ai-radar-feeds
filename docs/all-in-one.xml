@@ -5,8 +5,44 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml</link>
     <description>精选 AI 一手信源与趋势仓库订阅源（Trendshift / GitHub Trending / HF Daily Papers / 模型与工程博客），每条保留原文并附 GLM-5.3-Flash 结构化中文导读。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 29 Dec 2026 03:42:55 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 06:44:07 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Trendshift Daily] zhinea/tinydroid</title>
+      <link>https://github.com/zhinea/tinydroid</link>
+      <guid isPermaLink="false">a5ad3d43ffbec16e</guid>
+      <pubDate>Tue, 29 Dec 2026 06:40:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Trendshift Daily 收录的开源仓库，但原文仅含页面标记，正文缺失，可确认信息极少。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：仅能确认是 zhinea 发布的 GitHub 项目 tinydroid，具体内容与技术方案未能加载，无法概括。</p>
+<p style='margin:4px 0'><strong>用途</strong>：需直接访问仓库链接核实功能；对信息完整性有要求的读者建议勿仅凭此条导读决策。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/zhinea/tinydroid'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] fournarin/claymation</title>
+      <link>https://github.com/fournarin/claymation</link>
+      <guid isPermaLink="false">9764c79790685e80</guid>
+      <pubDate>Tue, 29 Dec 2026 06:40:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：原文内容仅剩页面残留代码，未含任何项目描述，暂无法判断其核心价值。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：仅能确认仓库名 fournarin/claymation，从命名推测与黏土动画（claymation）相关，细节未知。</p>
+<p style='margin:4px 0'><strong>用途</strong>：建议直接访问该 GitHub 链接查看 README，获取真实功能与适用场景后再评估。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/fournarin/claymation'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] yungSNAT/reformed-agent</title>
+      <link>https://github.com/yungSNAT/reformed-agent</link>
+      <guid isPermaLink="false">d988b864a44f3722</guid>
+      <pubDate>Tue, 29 Dec 2026 06:40:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：一个登上 Trendshift 每日热榜的开源 Agent 项目，热度值得关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文内容为不完整的页面片段，仅能确认仓库名 reformed-agent，具体方案未提及。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合关注 Agent 方向的用户直接访问 GitHub 仓库查看代码与说明。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/yungSNAT/reformed-agent'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Analogous Colors – OKLCH, APCA and Tailwind v4 color token studio</title>
+      <link>https://analogouscolor.com/</link>
+      <guid isPermaLink="false">538e1f15d5100ba4</guid>
+      <pubDate>Tue, 29 Dec 2026 04:49:29 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将 OKLCH、APCA 等现代色彩标准与 Tailwind v4 令牌结合，降低可访问配色门槛。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：推出 Analogous Colors 在线色彩工作室，基于 OKLCH 与 APCA 生成 Tailwind v4 色彩令牌。</p>
+<p style='margin:4px 0'><strong>用途</strong>：前端开发者与设计师可用其快速产出高对比、可访问且兼容 Tailwind v4 的配色方案。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://analogouscolor.com/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[Trendshift Daily] abedelez/assemblium</title>
       <link>https://github.com/abedelez/assemblium</link>
@@ -878,43 +914,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：在苹果芯片上用 Swift/Metal 实现 FP8 训练并大幅超越 MLX，为 Mac 端训练提供新路径。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：基于 Swift Metal 4.1 构建 FP8 训练框架，性能达 MLX 的 2.1–2.4 倍，并附带 M6 探针工具。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合在 Apple Silicon 上做大模型训练与性能调优的开发者参考或试用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/RavenscarAI/WholeChip'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Monitoring My Happiness</title>
-      <link>https://vanhunteradams.com/Math/Journal/Journal.html</link>
-      <guid isPermaLink="false">9843abc4e8e9dcdd</guid>
-      <pubDate>Sat, 26 Dec 2026 20:09:17 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：展示个人如何用数学方法量化并追踪自身幸福感，是“量化自我”领域的一份实践案例。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：作者以日记形式持续记录生活数据，结合数学分析来监测自己的幸福感变化。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合对量化自我、个人数据追踪与自我分析感兴趣的读者参考借鉴。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://vanhunteradams.com/Math/Journal/Journal.html'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: NYC Overworld – a 1:1 free-roam Manhattan in the browser</title>
-      <link>https://nycoverworld.volkopat.me</link>
-      <guid isPermaLink="false">8d5c68f42511192f</guid>
-      <pubDate>Sat, 26 Dec 2026 18:58:43 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：在浏览器中实现 1:1 比例的曼哈顿自由漫游，展示 Web 端承载超大规模 3D 城市场景的能力。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：构建了一个免安装、直接访问的在线 3D 曼哈顿，用户无需客户端即可在网页中自由穿行全城。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合关注 Web 3D、城市数字化的开发者与普通用户，打开链接即可直接漫游纽约街景。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://nycoverworld.volkopat.me'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] arezoumarita2-spec/ai-image-video-generators-no-filter</title>
-      <link>https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter</link>
-      <guid isPermaLink="false">455c0f0808789836</guid>
-      <pubDate>Sat, 26 Dec 2026 18:33:18 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：项目聚焦“无内容过滤”的 AI 图像/视频生成工具，反映对不受限生成方案的需求，值得关注其合规边界。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：源内容仅剩页面框架代码，可确认的只有仓库名称，推测为收录相关生成器资源的清单项目。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合寻找无过滤生成方案的开发者与创作者参考；使用前需自行核实仓库实际内容与合规风险。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HelloGitHub] SimonSchubert/omalauncher (Kotlin)</title>
-      <link>https://github.com/SimonSchubert/omalauncher</link>
-      <guid isPermaLink="false">9f9d57ec31749cdf</guid>
-      <pubDate>Sat, 26 Dec 2026 17:25:31 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：降低在安卓设备上使用 Linux 的门槛，无需 ROOT 即可在手机上运行 Arch Linux，值得关注。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：用 Kotlin 开发的 Android 启动器，可安装 Arch Linux 并以独立窗口运行 Linux 应用，内置 23 款主题。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合想在安卓手机上体验 Linux 应用或 Arch 环境的开发者与极客，安装启动器后即可使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HelloGitHub）· <a href='https://github.com/SimonSchubert/omalauncher'>查看原文 ↗</a></p><p style='margin:0'>在安卓手机上运行 Arch Linux
-这是一款用 Kotlin 开发的 Android 启动器，无需 ROOT 即可安装 Arch Linux，以独立窗口运行 Linux 应用。它内置 23 款主题</p></div>]]></description>
     </item>
   </channel>
 </rss>

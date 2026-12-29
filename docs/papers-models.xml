@@ -5,7 +5,7 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml</link>
     <description>Hugging Face Daily Papers + HF Blog + OpenAI / Anthropic / Qwen / DeepSeek / Google AI / xAI 官方动态</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 29 Dec 2026 03:42:55 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 06:44:07 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>[Google AI Blog] 6 ways to stick to your 2027 resolutions with Search</title>
@@ -15,6 +15,46 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：展示 Google 搜索正从信息检索向 AI 个人助手演进，AI 能力融入日常目标管理值得关注。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：介绍 6 种方法，用 AI Mode、Search Live、Personal Intelligence 与 Google Flights 辅助坚持新年计划。</p>
 <p style='margin:4px 0'><strong>用途</strong>：想在 2027 年借助 AI 工具达成新年目标的用户，可按文中思路尝试这些搜索功能。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Google AI Blog）· <a href='https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/'>查看原文 ↗</a></p><p style='margin:0'>See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance (↑3)</title>
+      <link>https://huggingface.co/papers/2612.42483</link>
+      <guid isPermaLink="false">9884429c55365457</guid>
+      <pubDate>Fri, 25 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：首个系统化梳理多用户场景下团队智能体的综述，指出仅靠增加智能体无法保证协作质量，需跨阶段治理。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：形式化多用户设置与团队智能体，剖析归因丢失、私有信息跨渠道泄露、校验责任转嫁人类等治理风险。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合从事多智能体协作系统研究与开发的人员参考，用于设计协调机制与评估边界。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.42483'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.42483 · upvotes=3
+Large language model (LLM) agents fall short in group workflows because single-user designs overlook distributed knowledge, diverging goals, and asymmetric decision authority. Team agents use one or more software agents to help interdependent human members coordinate information, shared state, and joint action. Yet adding agents does not guarantee better teamwork: without cross-stage governance, they can lose attribution and approval status, leak private context across channels, and shift checking and repair onto humans. Prior surveys examine group interaction, agent communication, multi-principal authority, and privacy separately, rarely tracing cross-stage transitions or evaluation boundaries. This survey makes three contributions. First, we formalize the multi-user setting, team agent, </p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Code2World2Action: Code-Guided World Action Models (↑2)</title>
+      <link>https://huggingface.co/papers/2612.42338</link>
+      <guid isPermaLink="false">81ae017b7e9f3e5b</guid>
+      <pubDate>Thu, 24 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将测试时推理与物理验证引入世界动作模型，减少预测运动误差向机器人动作的传播。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出 Coding-WAM，编码智能体先在代码与仿真中求解任务，并从单张 RGB-D 图像构建场景物理孪生。</p>
+<p style='margin:4px 0'><strong>用途</strong>：面向机器人操控任务的规划与验证，适合关注世界模型、具身智能与代码智能体结合的研究者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.42338'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.42338 · upvotes=2
+World action models (WAMs) control robots by predicting a video of how a manipulation task will unfold and acting on this prediction. To generate this video, the model must infer a feasible sequence of robot motions from a language instruction. Errors in the predicted motion can then propagate to the robot&#x27;s actions. Recent methods guide the prediction with a human video of the task, but the WAM must still adapt the shown motion to the robot&#x27;s embodiment and current scene. We instead follow a Code2World2Action pipeline, in which a coding agent solves the task in code and in a simulated world before the robot acts. This brings test-time reasoning and physics-based verification to the WAM. Our method, Coding-WAM, builds a physics twin of the current scene from a single RGB-D image. The agent</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents (↑5)</title>
+      <link>https://huggingface.co/papers/2612.41890</link>
+      <guid isPermaLink="false">234616c81bb303dd</guid>
+      <pubDate>Thu, 24 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为“双脑”实时语音代理（全双工前台+异步后台）提供首个统一的数据合成、后训练与评测框架。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：推出Chronicle与WavAgentBench，含1007个实时沙盒实例（749单轮+258端到端），支持前台、跨模型及全系统解耦评测。</p>
+<p style='margin:4px 0'><strong>用途</strong>：面向构建与评测实时语音代理的研究者，覆盖直接对话、本地工具调用和异步委派三类场景。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.41890'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.41890 · upvotes=5
+We introduce Chronicle and WavAgentBench, a unified data synthesis, post-training, and evaluation framework for voice agents that coordinate a real-time full-duplex front-brain with an asynchronous generalist back-brain. WavAgentBench comprises 1,007 live sandbox instances (749 single-turn snapshots and 258 end-to-end tasks) across code and generalist domains; through a harness-agnostic design, it enables decoupled evaluation of standalone front-brains, single-harness cross-model generalization, and full system performance across direct chat, local tool use, and asynchronous delegation. For data construction, we build a live-execution closed-loop collection pipeline that decouples offline user behavior specifications encoding task constraints, knowledge boundaries, and dependency-gated nod</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] TerraWeld: Persistent 3D Worlds from Imperfect Generated Views (↑11)</title>
+      <link>https://huggingface.co/papers/2612.42213</link>
+      <guid isPermaLink="false">e7b00b331260800b</guid>
+      <pubDate>Thu, 24 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：解决生成视图不完美时难以构建持久3D世界的问题，使稀疏全景图可重建出保留结构与纹理细节的连贯场景。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出TerraWeld，先以TerraAlign逐块深度对齐建立几何脚手架，再用TerraInit前馈高斯预测器按位置逐步焊接视觉细节。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于世界生成与新视角渲染，最值得3D重建、世界模型方向的研究者与开发者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.42213'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.42213 · upvotes=11
+World generation requires high-quality novel views as well as persistent 3D reconstructions that preserve scene structure and texture detail at novel viewpoints. We present TerraWeld, which reconstructs persistent 3D Gaussian scenes from sparse generated panoramas by first building a geometric scaffold and then welding visual details into it one location at a time. We refine geometry predicted by a camera-conditioned feed-forward 3D reconstruction model through patch-wise depth alignment (TerraAlign) to reduce cross-view surface separation and establish a coherent scene scaffold. A tailored feed-forward Gaussian predictor (TerraInit) then initializes scene attributes to improve rendering at novel viewpoints while preserving the recovered geometry. For scene refinement, our location-wise sc</p></div>]]></description>
     </item>
     <item>
       <title>[HF Daily Papers] Organizational AGI: From Autonomous Agents to Self-Evolving Organizations (↑4)</title>
@@ -513,6 +553,16 @@ When users speak to revise ongoing tasks, robots must plan from the state left b
 Many audio applications need fast decisions, for example about who is speaking, how, and where, rather than transcripts. Recent JEV models make audio decisions in a single forward pass, without decoding an answer. Training a JEV model, however, remains a challenge: when new skills are added with adapters and no replay, the model stops listening. We propose AF-JEV (Audio-Faithful JEV), a JEV model built on the open-weight Muse Spark Open and trained with Prosody-Contrast Replay (PCR); it performs selection, binary judgement, and scoring through three primitives: Choice, Noul, and Score. Rather than replaying more generic data, PCR selects replay data that makes the model listen: within the same compute budget, it replaces part of the replay with stress items whose answer depends on the emph</p></div>]]></description>
     </item>
     <item>
+      <title>[HF Daily Papers] Unsupervised Joint Segmentation and Decipherment of Substitution Ciphers (↑1)</title>
+      <link>https://huggingface.co/papers/2612.38874</link>
+      <guid isPermaLink="false">1ac774e0cb246314</guid>
+      <pubDate>Tue, 22 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：让无分隔、含同音/空符的历史密码档案可被自动破译，突破现有工具需已分段密文的限制。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出基于正则化EM的无监督方法，仅凭密文和候选语言参考语料，联合推断密文元素边界与解密密钥。</p>
+<p style='margin:4px 0'><strong>用途</strong>：面向历史档案中的外交与私人信件密码；在七个有标准答案的无分段历史密码上平均表现更优。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.38874'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.38874 · upvotes=1
+Historical archives preserve thousands of diplomatic and personal letters written in substitution ciphers, and many remain unread. Automated decipherment is hard when the ciphertext has no boundaries between cipher elements. It gets harder when one cipher element can stand for more than one letter, several cipher elements can stand for the same letters (homophones), and others stand for no letters at all (nulls and word breaks). Existing tools generally expect segmented ciphertext. We present an unsupervised method based on regularized expectation-maximization (EM) that infers the boundaries and the key jointly, using only the ciphertext and a general reference corpus in the candidate language. On seven unsegmented historical ciphers with known ground truth, our method on average outperfor</p></div>]]></description>
+    </item>
+    <item>
       <title>[OpenAI News] An update on OpenAI’s approach to safety cases</title>
       <link>https://openai.com/index/openai-safety-cases-update</link>
       <guid isPermaLink="false">2d807b063b54739e</guid>
@@ -548,56 +598,6 @@ Many audio applications need fast decisions, for example about who is speaking, 
 <p style='margin:4px 0'><strong>做了什么</strong>：提出 Mira-Action，将机器人动作表示为像素对齐的规范坐标图（CCM）序列，在固定参考姿态下编码表面点坐标。</p>
 <p style='margin:4px 0'><strong>用途</strong>：可作动作条件世界模型的条件信号与动作预测目标，支持从 RGB 视频恢复动作及视频-动作联合预测。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.36781'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.36781 · upvotes=9
 Pretrained video diffusion models provide rich priors over motion and interaction, but low-dimensional, embodiment-specific robot commands lack direct alignment with their visual representations. We introduce Mira-Action, a visual action representation that expresses robot motion as sequences of pixel-aligned canonical coordinate maps (CCMs). Each valid robot pixel stores the normalized coordinates of its corresponding surface point in a fixed reference pose, providing consistent surface encoding across time and views independently of texture and illumination. Mira-Action serves as both a conditioning signal for action-conditioned world modeling and a prediction target for robot action prediction. This formulation supports action recovery from RGB videos and joint prediction of future vide</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Knowing That, Knowing How, Not Knowing When: Conditional Knowledge Failures in LLM Reasoning (↑3)</title>
-      <link>https://huggingface.co/papers/2612.28209</link>
-      <guid isPermaLink="false">e845060659a198a7</guid>
-      <pubDate>Mon, 21 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：系统揭示LLM“知规则、会用法、却不知何时用”的条件知识缺陷，补充传统事实与解题能力评测的盲区。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：构造规则有效/致错的配对题测7类推理任务，6组模型-任务反复误用规则，判断适用时机的中位平衡准确率仅56%。</p>
-<p style='margin:4px 0'><strong>用途</strong>：为元认知与规则适用性评测提供新范式；激活引导可减少不必要规则误用，但在部分场景收益有限。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.28209'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.28209 · upvotes=3
-Language models can know a rule and how to use it, yet struggle to tell when it applies. We test this aspect of conditional knowledge across seven families of reasoning tasks. We pair problems where a familiar rule helps with similar ones where it leads to an error. Models judge whether to use the rule in one prompt and solve the problem in another. In six model-task pairs, models repeatedly misapplied a rule despite strong factual recall and high accuracy on control problems. Their median balanced accuracy in judging when to use the rule was just 56%. Steering one model reduced unnecessary unit conversions while preserving accuracy when conversion was needed. On short errands, however, steering reduced correct and incorrect recommendations to walk almost equally. Without testing both case</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation (↑11)</title>
-      <link>https://huggingface.co/papers/2612.37602</link>
-      <guid isPermaLink="false">4fc4b19b701dd099</guid>
-      <pubDate>Mon, 21 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：首个要求 AI 通过自主实验发现未知“反事实”科学定律的基准，将评测从预测能力推进到真正的科学发现。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：构建 116 个（共 348 实例）光线追踪 3D 实验室，覆盖物理、化学、生物与地学，用智能体未知的外星定律替换现实定律。</p>
-<p style='margin:4px 0'><strong>用途</strong>：智能体需自主操作仪器、观察图像发现规律，假设须能预测 held-out 测试方算掌握；适合 AI 科学发现评测研究者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.37602'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.37602 · upvotes=11
-We introduce AlienLab, a benchmark for evaluating whether AI agents can discover new scientific laws through their own experiments. AlienLab consists of 116 ray-traced 3D laboratories built from university-level experiments in physics, chemistry, biology and earth science, with three instances each and 348 in total. Compared to prior benchmarks, AlienLab features three key advancements. First, each instance replaces one to three real-world laws with alien laws that are new to the agent yet known to the evaluator. Second, agents discover laws as in a real laboratory, operating its instruments and observing in images every outcome that an alien law affects. Finally, AlienLab evaluates discovery beyond prediction: a law counts as grounded only when the agent&#x27;s hypothesis predicts held-out tes</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] RUA-Arena: Benchmarking Recursive Self-Improvement for Robot-Use Agents (↑6)</title>
-      <link>https://huggingface.co/papers/2612.37516</link>
-      <guid isPermaLink="false">81ffcd939d2ea1e5</guid>
-      <pubDate>Mon, 21 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：首个以软件 harness 为核心的具身递归自我提升基准，填补了跨系统迁移能力评估的空白。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：构建覆盖 3 基础模型、7 套 harness、4 机器人、8 室内场景、4410 回合的基准，用“练习→冻结→迁移”协议检验场景变化下的泛化。</p>
-<p style='margin:4px 0'><strong>用途</strong>：评估机器人智能体自我提升与迁移能力，适合机器人研究者与基准设计者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.37516'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.37516 · upvotes=6
-Robot-Use Agents (RUAs) pair a foundation model with a software harness of code, skills, and memory, enabling iterative self-improvement through physical trial and error. Existing robotics benchmarks mainly compare models under one fixed harness or examine self-improvement within a single system, leaving open how competing harnesses transfer beyond their practice environments. We introduce RUA-Arena, a harness-centric benchmark for embodied recursive self-improvement that compares seven harnesses on three base models across four robots and eight indoor scenes, totaling 4,410 evaluation episodes drawn from 539 verified instances. Under a Practice rightarrow Freeze rightarrow Transfer protocol, six adaptive harnesses and a zero-shot baseline are evaluated across five targeted shifts in scene</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] MedTrace: Step-Verifiable Data and Reinforcement Learning for Medical Image Reasoning (↑4)</title>
-      <link>https://huggingface.co/papers/2612.36561</link>
-      <guid isPermaLink="false">fa3fa9f0847a07b6</guid>
-      <pubDate>Mon, 21 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：仅用结果奖励训练医疗视觉模型会掩盖视觉幻觉且错误难追溯，逐步验证可提升诊断可靠性。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：基于 Qwen3.5 构建 MedTrace 系列模型，将回答拆为读片步骤，逐项对照图像标注验证并按步骤分配奖励。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用于医学影像推理诊断场景，关注可验证、可追溯诊断过程的医疗 AI 研究者值得参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.36561'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.36561 · upvotes=4
-Reinforcement learning with verifiable rewards (RLVR) has advanced medical vision-language models (Med-VLMs), yet outcome-only supervision leaves intermediate visual reasoning unverified. Reliable diagnosis demands a rigorous clinical trajectory before reaching a conclusion; collapsing this multi-step process into a single scalar reward allows correct answers to mask severe visual hallucinations while leaving errors untraceable. In this work, we introduce MedTrace, a family of Med-VLMs built upon Qwen3.5 and trained via step-grounded reinforcement learning. Specifically, we decompose each response into reading steps, from the examination and the findings in each image to the conclusion, verify each step against existing image annotations, and credit the resulting reward only to the step th</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] RwR: Reconstructing High-Resolution Features without Reconstruction Loss (↑13)</title>
-      <link>https://huggingface.co/papers/2612.36271</link>
-      <guid isPermaLink="false">e1a295d714fe8c33</guid>
-      <pubDate>Mon, 21 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：揭示现有通用特征上采样仅靠输出级重构监督核，易走RGB外观或空间邻近等捷径，限制性能。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出 RwR，直接由高-低分辨率特征亲和度构建“oracle kernel”，按语义一致性聚合低分辨率特征，无需重构损失。</p>
-<p style='margin:4px 0'><strong>用途</strong>：为任意视觉基础模型恢复高分辨率特征，oracle kernel 已超越近期 SOTA，适合特征上采样研究者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.36271'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.36271 · upvotes=13
-Universal feature upsamplers recover high-resolution (HR) features from arbitrary vision foundation models (VFMs), which is done by aggregating low-resolution (LR) features with a predicted kernel. Here, the kernel alone determines how LR features are aggregated, making it a key component in universal feature upsampling. However, existing methods supervise the kernel only by proxy through an output-level reconstruction. This leaves room for shortcuts such as RGB appearance or spatial proximity. In constrast, we find that a desirable kernel that aggregates LR features by semantic coherence is already available: a kernel directly built from the HR-LR feature affinity. We refer to this as the oracle kernel and show that, oracle kernels already outperform recent state-of-the-art learned featur</p></div>]]></description>
     </item>
   </channel>
 </rss>
