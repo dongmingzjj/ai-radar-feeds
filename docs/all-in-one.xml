@@ -5,8 +5,26 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml</link>
     <description>精选 AI 一手信源与趋势仓库订阅源（Trendshift / GitHub Trending / HF Daily Papers / 模型与工程博客），每条保留原文并附 GLM-5.3-Flash 结构化中文导读。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 03:48:15 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 06:48:01 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Trendshift Daily] FreewayHelper45/roblox-solara</title>
+      <link>https://github.com/FreewayHelper45/roblox-solara</link>
+      <guid isPermaLink="false">1478af574f116e21</guid>
+      <pubDate>Wed, 30 Dec 2026 06:43:38 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该仓库登上 Trendshift Daily 热榜，名称指向 Roblox Solara 相关项目，反映 Roblox 工具生态的社区关注度。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文正文缺失（仅剩 HTML 片段），仅可确认是 FreewayHelper45 发布的 GitHub 仓库 roblox-solara。</p>
+<p style='margin:4px 0'><strong>用途</strong>：关注 Roblox 脚本工具、Solara 执行器生态的开发者可访问仓库链接自行查看详情。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/FreewayHelper45/roblox-solara'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Godot 4.8 game template with Gemini (Planner) &amp; Antigravity (Builder)</title>
+      <link>https://github.com/sanjsanj/godot-gemini-antigravity</link>
+      <guid isPermaLink="false">2050d0092f09f932</guid>
+      <pubDate>Wed, 30 Dec 2026 06:25:29 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：展示了“规划+构建”双 AI 分工的开发范式，为 AI 辅助游戏开发提供了可复用的模板参考。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：发布一个 Godot 4.8 游戏项目模板，集成 Gemini 作为 Planner、Antigravity 作为 Builder 协同工作。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合想尝试 AI 驱动工作流的 Godot 开发者，可基于模板快速搭建项目并验证双智能体协作流程。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/sanjsanj/godot-gemini-antigravity'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[Trendshift Daily] constantterm/gln</title>
       <link>https://github.com/constantterm/gln</link>
@@ -469,6 +487,46 @@ A world model for planning should focus its predictive capacity on the changes t
 Tabular foundation models (TFMs) enable in-context learning to rank, but their limited context windows hinder applications in large-scale search and recommendation. Per-query retrieval preserves local relevance but repeatedly encodes overlapping historical data, whereas a single shared context sacrifices query specificity. To address this trade-off, we propose TFM-Rank, which combines three components: (i) Adaptive Query Clustering to group historical queries with similar candidate features, (ii) Anchored Compression to construct compact, reusable contexts that preserve within-query relevance contrasts, and (iii) a Shared Ranking Adapter trained on pairwise preferences to refine the frozen TFM&#x27;s predictions. We also introduce TFM-Rank Lite, a training-free variant that omits the adapter an</p></div>]]></description>
     </item>
     <item>
+      <title>[HF Daily Papers] PixelWorld: Physically Consistent Video Generation with Pixel Programming (↑14)</title>
+      <link>https://huggingface.co/papers/2612.47147</link>
+      <guid isPermaLink="false">76d243ab4809dcdd</guid>
+      <pubDate>Mon, 28 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：跳过3D仿真与扩散渲染的失真环节，用像素编程从源头保证视频的物理一致性。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出免训练的PixelWorld：LLM写并执行Python代码计算场景动力学、直接输出RGB帧，无需物理引擎、渲染器或扩散模型。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合对物理一致性要求高的视频生成场景；AI视频生成与物理建模研究者最值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.47147'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.47147 · upvotes=14
+Video generators produce visually realistic videos, yet still struggle with physical consistency. To better model physics, recent hybrid approaches decouple 3D simulation from diffusion rendering, but 3D scene construction can distort geometry or materials and downstream diffusion can still alter the prescribed motion. We observe that LLMs can write code not only to model a scene and its physical dynamics, but also to directly output the resulting RGB frames. Building on this observation, we introduce PixelWorld, a simple, training-free framework for pixel programming, in which an LLM writes and executes Python code to compute scene dynamics and output raw RGB frames directly, without external physics engines, 3D renderers, or diffusion models. Across 9 benchmarks covering physical video, </p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] MemGist: Towards Autonomous Hybrid Memory for Large Language Models (↑10)</title>
+      <link>https://huggingface.co/papers/2612.45943</link>
+      <guid isPermaLink="false">f791838ded4deef6</guid>
+      <pubDate>Mon, 28 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：针对原生记忆架构的信息丢失与策略僵化两大痛点，提出混合记忆与自主管理的新方向。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：将历史信息编码进所选记忆 token 的上下文隐状态，兼顾混合表征与端到端可训练的自主记忆管理。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于长期对话与长程智能体任务；LLM 记忆机制研究者值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.45943'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.45943 · upvotes=10
+The growing use of large language models (LLMs) in long-term interactions and long-horizon agentic tasks calls for efficient and reliable memory mechanisms. Recent work has explored native memory architectures that integrate memory operations into the LLM&#x27;s own computation, enabling efficient and end-to-end trainable memory management. However, existing native memory architectures often suffer from information loss due to latent compression and limited adaptability due to predefined memory management strategies. To address these challenges, we propose MemGist, a native memory architecture featuring hybrid memory representations and autonomous memory management. MemGist encodes historical information into contextualized hidden states of selected memory tokens that serve both as compact work</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation (↑1)</title>
+      <link>https://huggingface.co/papers/2612.46308</link>
+      <guid isPermaLink="false">d744c331ff83e640</guid>
+      <pubDate>Mon, 28 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：解决VLM机器人智能体长思维链拖慢每步控制、强化学习训练昂贵的问题，同时压缩推理并加速训练。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：纯RL中同源VLM师生同起点，教师凭更高推理量或仿真真值仅经奖励与优势指导学生；Fast版思考token减2.5-2.7倍。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合机器人智能体研发者，用于压缩现有智能体推理（LIBERO 13.3%→46.3%）或从纯RGB训练新智能体。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.46308'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.46308 · upvotes=1
+Robot-use agents place a vision-language model (VLM) inside the control loop, where long chains of thought slow each step and reinforcement learning (RL) is expensive. We introduce Robota-PD, a privileged distillation method that reduces both costs within pure RL. A student and a frozen teacher from the same VLM family start from the same state. The teacher holds a privilege, either higher reasoning effort or simulator ground truth, and influences the student only through rewards and advantages. Robota-PD-Fast shortens the reasoning of an existing agent: low-effort success rises from 13.3% to 46.3% on LIBERO and from 17.7% to 29.3% on zero-shot RoboDojo, with 2.5-2.7x fewer thinking tokens per turn. Robota-PD-Lite trains a new agent through an explicit perception harness. From RGB alone, i</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] LossSlice: Decoupling Context Access from Token Updates in Shared-KV Transformers (↑11)</title>
+      <link>https://huggingface.co/papers/2612.46746</link>
+      <guid isPermaLink="false">4e49f9f9ad1eb01f</guid>
+      <pubDate>Mon, 28 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：多轮智能体训练中仅9–15%位置产生损失却需逐层全量更新，该工作证明上下文访问与token更新可解耦，显著降低训练开销。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出LossSlice，借助Shared-KV让上层复用下层KV读上下文，从监督位置回溯依赖并分片到多GPU，仅更新监督位置且参数梯度不丢。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合多轮工具调用场景的大模型微调；Gemma-4-E4B上三个epoch微调提速1.47倍（搜索）/1.37倍（编码），训练工程团队值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.46746'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.46746 · upvotes=11
+In multi-turn agent training, short actions alternate with long tool outputs. Only 9--15% of positions contribute to the loss in two agent corpora, yet later predictions can depend on the entire preceding context. We show that retaining access to this context does not require updating every position at every layer. In Shared-KV Transformers, upper layers can read keys and values (KV) computed by lower layers. We introduce LossSlice, which traces dependencies from supervised positions and distributes the remaining work across GPUs. When upper layers read context solely through shared KV, LossSlice preserves all parameter gradients while updating only supervised positions in those layers. On Gemma-4-E4B, this speeds up three epochs of fine-tuning by 1.47times on search and 1.37times on codin</p></div>]]></description>
+    </item>
+    <item>
       <title>[Google AI Blog] 6 ways to stick to your 2027 resolutions with Search</title>
       <link>https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/</link>
       <guid isPermaLink="false">d7597511dc95dd38</guid>
@@ -864,66 +922,6 @@ Background: Assigning a variant to a gene copy may depend on a few distinguishin
 <p style='margin:4px 0'><strong>做了什么</strong>：提出 GIFGen-Bench，含 205 个案例、19 个评测维度，覆盖运动控制、时序质量、长序列等；评测了 16 个图像模型。</p>
 <p style='margin:4px 0'><strong>用途</strong>：供模型开发者与研究者定位动画生成短板、评估运动控制与时序一致性改进方向。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.44940'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.44940 · upvotes=2
 Image models can now animate: they draw the frames of a motion on one sprite sheet, which is cut into frames and played as a GIF. Existing benchmarks, however, score single images, a few key states of a process, or continuous video, not whether such frames form the requested animation. We introduce GIFGen-Bench, to our knowledge the first benchmark built specifically for GIF generation with image models. Its 205 cases start from a text prompt, a still image, or an existing GIF, and its 19 dimensions cover motion control and temporal quality, storyboard and frame structure, reference adherence and fidelity, and long sequences. We evaluate 16 image models and find that good frames do not ensure controlled motion: nine of the 11 proprietary models score above 80 on cross-frame consistency, bu</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation (↑8)</title>
-      <link>https://huggingface.co/papers/2612.45387</link>
-      <guid isPermaLink="false">1937076035f9575a</guid>
-      <pubDate>Sun, 27 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：破解多机器人操作中“去中心化缺全局协调、集中式将协调与动作生成紧耦合”的架构权衡难题。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出共享预测 Brain 与个体 Action Experts 解耦协调与控制；Brain 基于全员观测与语言指令，对齐未来多视角 3D 特征预测协作未来。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用需语言指令驱动的多机器人协同操作任务；多机器人协调与具身智能方向研究者值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.45387'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.45387 · upvotes=8
-Multi-robot manipulation requires robots to coordinate their actions while reliably performing their individual operations. Existing approaches often face a trade-off between decentralized policies that preserve per-robot controllers but lack global coordination context, and centralized policies that model team interactions but tightly couple coordination with joint action generation. In this paper, we introduce a multi-robot manipulation framework built on the principle of Look Ahead Together, Act Locally. Our method separates coordination from control through a shared predictive Brain and individual Action Experts. Given all robots&#x27; observations and a language instruction, the Brain learns a shared prediction of the collaborative future through alignment with future multi-view 3D feature</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Crumble: Large-Scale Pretraining for Human-Object Interaction Reconstruction (↑0)</title>
-      <link>https://huggingface.co/papers/2612.44439</link>
-      <guid isPermaLink="false">8c2972c93780dc3b</guid>
-      <pubDate>Sun, 27 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：以大规模噪声监督替代稀缺3D标注与逐图优化，突破人-物交互重建泛化瓶颈。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：用基础模型独立重建人体与物体并以单目深度对齐，自动标注145万张野外交互图，训练Crumble联合预测全身人体及物体。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用于从单张野外图像重建人-物3D交互，适合需摆脱实验室数据限制的研究者与开发者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.44439'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.44439 · upvotes=0
-Images of people interacting with objects are abundant, yet their 3D annotations are scarce and mostly limited to lab captures. Existing approaches to 3D human-object interaction reconstruction either train on these constrained datasets and fail to generalize, or rely on foundation models for initialization followed by typically costly per-image optimization. Our key idea is to trade clean labels and test-time optimization for large-scale noisy supervision. We automatically annotate 1.45M diverse in-the-wild interactions with off-the-shelf foundation models that reconstruct humans and objects independently, and align them through monocular depth estimates. Individually, these labels can be noisy; at scale, they enable training our model &quot;Crumble&quot;, which jointly predicts whole-body human an</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex (↑36)</title>
-      <link>https://huggingface.co/papers/2612.44721</link>
-      <guid isPermaLink="false">31963f2ea258c707</guid>
-      <pubDate>Sun, 27 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：开源全双工语音到语音模型，让AI实时“边听边说”、可被打断，并能委托后台智能体执行任务。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：构建流式编码器+7.9B MoE Thinker（激活1.3B）+流式Talker；自推测解码降延迟，首帧约10ms。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用实时语音助手等交互场景；关注全双工语音、低延迟推理与智能体协作的开发者值得参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.44721'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.44721 · upvotes=36
-We introduce LLaDA3.0-Live, an open-source full-duplex speech-to-speech model integrating a streaming audio encoder, a 7.9B mixture-of-experts language backbone Thinker (1.3B active), and an expressive streaming audio decoder (Talker). Designed for real-time interaction, it aligns perception, generation, and delegation along a unified causal timeline to handle pauses, backchannels, and interruptions. For advanced delegation such as search and computer-use agents, it decouples dialogue from background execution and information integration. To reduce latency, Thinker jointly optimizes autoregressive and block diffusion objectives in a shared backbone for self-speculative decoding, while Talker achieves ~10~ms first-frame latency with fine-grained control over prosody, emotion, dialects, and </p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] WeTrain: Decoupling an Agent-Native Training Control Plane from Heterogeneous Execution Engines (↑1)</title>
-      <link>https://huggingface.co/papers/2612.45090</link>
-      <guid isPermaLink="false">9459389b1cbd67b9</guid>
-      <pubDate>Sun, 27 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将外部智能体对训练的干预从异构框架中解耦，为安全可控的智能体训练控制提供统一入口。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出控制平面分离智能体提议、策略校验与执行，以适配器契约限定可观测状态与许可干预，训练循环仍归框架掌控。</p>
-<p style='margin:4px 0'><strong>用途</strong>：揭示AdamW回滚污染动量、共享否决可保全状态等失效模式，适合跨框架安全接入训练智能体的研究者与团队。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.45090'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.45090 · upvotes=1
-Distributed training frameworks differ in when and how external agents can intervene in optimizer updates. We present WeTrain, a control plane that separates agent proposals, policy validation, and execution across heterogeneous training frameworks. A common adapter contract specifies observable state and permitted interventions while leaving the training loop, optimizer, and checkpoints under framework control. We analyze two failure modes of agent intervention. Under AdamW, restoring model parameters after a faulty update leaves both moment estimates contaminated. If all workers honor a shared veto before the update, parameters, moment estimates, and the optimizer step counter remain unchanged. For learning-rate control, we derive a necessary and sufficient condition for an absolute rang</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] C2A-Kernel-Bench: Benchmarking Continuous Kernel Evolution for CUDA-to-Ascend Migration (↑8)</title>
-      <link>https://huggingface.co/papers/2612.44332</link>
-      <guid isPermaLink="false">711142c01eeeedd7</guid>
-      <pubDate>Sun, 27 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将 CUDA 到昇腾的内核迁移建模为“持续内核演化”，为评估编码智能体依据硬件反馈持续优化提供客观测试床。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：构建基准，要求将 NVIDIA GPU 内核迁移至昇腾 910B3，在时限内通过剖析—优化—验证迭代，量化迁移时间、正确性与速度。</p>
-<p style='margin:4px 0'><strong>用途</strong>：用于测评与改进自动编码智能体的跨架构内核移植能力，适合 NPU 生态开发者与 Agent 研究者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.44332'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.44332 · upvotes=8
-Cross-architecture kernel migration requires both functional correctness and high performance. Adapting to architectural differences often involves repeated profiling, optimization, and validation on target hardware, a feedback-driven process we call Continuous Kernel Evolution. Autonomous coding agents offer a promising path to automating it. Continually refining optimization strategies from hardware feedback under time constraints is a hallmark of intelligence in coding agents, and with objectively measurable migration time, correctness, and speed, continuous kernel evolution provides a natural testbed for assessing this capability. Migrating kernels from NVIDIA GPUs to Huawei&#x27;s Ascend 910B3 NPUs exemplifies this challenge: moving from NVIDIA&#x27;s unified SIMT execution model to the Da Vinc</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] LEND: Ultra-Long-Context Speculative Decoding Needs Only One Reader (↑1)</title>
-      <link>https://huggingface.co/papers/2612.45079</link>
-      <guid isPermaLink="false">ee1a7ae3ebedef30</guid>
-      <pubDate>Sun, 27 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：突破投机解码草稿模型读不完长输入的限制，免长上下文训练即可覆盖 4K 至 1M token 场景。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出 LEND：草稿层近读最新 token，远上下文经冻结的目标注意力头副本读取目标 KV 缓存借得。</p>
-<p style='margin:4px 0'><strong>用途</strong>：不改动 DFlash、DSpark 等并行草稿器训练，适合超长文档生成加速，长上下文推理优化者值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.45079'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.45079 · upvotes=1
-In speculative decoding, a small drafter predicts several tokens ahead, and the target model checks them in one pass. On long inputs, attending to the whole input needs long-context training and a growing KV cache, while a sliding window drops the text before it. We find that the target, which has already read the whole input, can read for the drafter with one group of its attention heads: from 4K to 1M tokens, this group attends mostly to the sentence that holds the answer while the target writes it. From this finding, we build LEND (learn near, borrow far), in which draft layers attend to the latest tokens and borrow the far context through frozen copies of these heads, which read the target&#x27;s KV cache. LEND leaves the training of parallel drafters such as DFlash and DSpark unchanged: tr</p></div>]]></description>
     </item>
   </channel>
 </rss>

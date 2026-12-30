@@ -5,7 +5,7 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml</link>
     <description>Hugging Face Daily Papers + HF Blog + OpenAI / Anthropic / Qwen / DeepSeek / Google AI / xAI 官方动态</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 03:48:15 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 06:48:01 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>[Google AI Blog] 60 of our biggest announcements in 2026</title>
@@ -44,6 +44,46 @@ A world model for planning should focus its predictive capacity on the changes t
 <p style='margin:4px 0'><strong>做了什么</strong>：提出TFM-Rank，组合自适应查询聚类、锚定压缩构建紧凑可复用上下文，及成对偏好训练的共享排序适配器。</p>
 <p style='margin:4px 0'><strong>用途</strong>：面向大规模搜索与推荐排序场景；无需训练可选用TFM-Rank Lite，适合推荐/检索系统开发者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.46070'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.46070 · upvotes=6
 Tabular foundation models (TFMs) enable in-context learning to rank, but their limited context windows hinder applications in large-scale search and recommendation. Per-query retrieval preserves local relevance but repeatedly encodes overlapping historical data, whereas a single shared context sacrifices query specificity. To address this trade-off, we propose TFM-Rank, which combines three components: (i) Adaptive Query Clustering to group historical queries with similar candidate features, (ii) Anchored Compression to construct compact, reusable contexts that preserve within-query relevance contrasts, and (iii) a Shared Ranking Adapter trained on pairwise preferences to refine the frozen TFM&#x27;s predictions. We also introduce TFM-Rank Lite, a training-free variant that omits the adapter an</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] PixelWorld: Physically Consistent Video Generation with Pixel Programming (↑14)</title>
+      <link>https://huggingface.co/papers/2612.47147</link>
+      <guid isPermaLink="false">76d243ab4809dcdd</guid>
+      <pubDate>Mon, 28 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：跳过3D仿真与扩散渲染的失真环节，用像素编程从源头保证视频的物理一致性。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出免训练的PixelWorld：LLM写并执行Python代码计算场景动力学、直接输出RGB帧，无需物理引擎、渲染器或扩散模型。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合对物理一致性要求高的视频生成场景；AI视频生成与物理建模研究者最值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.47147'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.47147 · upvotes=14
+Video generators produce visually realistic videos, yet still struggle with physical consistency. To better model physics, recent hybrid approaches decouple 3D simulation from diffusion rendering, but 3D scene construction can distort geometry or materials and downstream diffusion can still alter the prescribed motion. We observe that LLMs can write code not only to model a scene and its physical dynamics, but also to directly output the resulting RGB frames. Building on this observation, we introduce PixelWorld, a simple, training-free framework for pixel programming, in which an LLM writes and executes Python code to compute scene dynamics and output raw RGB frames directly, without external physics engines, 3D renderers, or diffusion models. Across 9 benchmarks covering physical video, </p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] MemGist: Towards Autonomous Hybrid Memory for Large Language Models (↑10)</title>
+      <link>https://huggingface.co/papers/2612.45943</link>
+      <guid isPermaLink="false">f791838ded4deef6</guid>
+      <pubDate>Mon, 28 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：针对原生记忆架构的信息丢失与策略僵化两大痛点，提出混合记忆与自主管理的新方向。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：将历史信息编码进所选记忆 token 的上下文隐状态，兼顾混合表征与端到端可训练的自主记忆管理。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于长期对话与长程智能体任务；LLM 记忆机制研究者值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.45943'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.45943 · upvotes=10
+The growing use of large language models (LLMs) in long-term interactions and long-horizon agentic tasks calls for efficient and reliable memory mechanisms. Recent work has explored native memory architectures that integrate memory operations into the LLM&#x27;s own computation, enabling efficient and end-to-end trainable memory management. However, existing native memory architectures often suffer from information loss due to latent compression and limited adaptability due to predefined memory management strategies. To address these challenges, we propose MemGist, a native memory architecture featuring hybrid memory representations and autonomous memory management. MemGist encodes historical information into contextualized hidden states of selected memory tokens that serve both as compact work</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation (↑1)</title>
+      <link>https://huggingface.co/papers/2612.46308</link>
+      <guid isPermaLink="false">d744c331ff83e640</guid>
+      <pubDate>Mon, 28 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：解决VLM机器人智能体长思维链拖慢每步控制、强化学习训练昂贵的问题，同时压缩推理并加速训练。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：纯RL中同源VLM师生同起点，教师凭更高推理量或仿真真值仅经奖励与优势指导学生；Fast版思考token减2.5-2.7倍。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合机器人智能体研发者，用于压缩现有智能体推理（LIBERO 13.3%→46.3%）或从纯RGB训练新智能体。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.46308'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.46308 · upvotes=1
+Robot-use agents place a vision-language model (VLM) inside the control loop, where long chains of thought slow each step and reinforcement learning (RL) is expensive. We introduce Robota-PD, a privileged distillation method that reduces both costs within pure RL. A student and a frozen teacher from the same VLM family start from the same state. The teacher holds a privilege, either higher reasoning effort or simulator ground truth, and influences the student only through rewards and advantages. Robota-PD-Fast shortens the reasoning of an existing agent: low-effort success rises from 13.3% to 46.3% on LIBERO and from 17.7% to 29.3% on zero-shot RoboDojo, with 2.5-2.7x fewer thinking tokens per turn. Robota-PD-Lite trains a new agent through an explicit perception harness. From RGB alone, i</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] LossSlice: Decoupling Context Access from Token Updates in Shared-KV Transformers (↑11)</title>
+      <link>https://huggingface.co/papers/2612.46746</link>
+      <guid isPermaLink="false">4e49f9f9ad1eb01f</guid>
+      <pubDate>Mon, 28 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：多轮智能体训练中仅9–15%位置产生损失却需逐层全量更新，该工作证明上下文访问与token更新可解耦，显著降低训练开销。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出LossSlice，借助Shared-KV让上层复用下层KV读上下文，从监督位置回溯依赖并分片到多GPU，仅更新监督位置且参数梯度不丢。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合多轮工具调用场景的大模型微调；Gemma-4-E4B上三个epoch微调提速1.47倍（搜索）/1.37倍（编码），训练工程团队值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.46746'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.46746 · upvotes=11
+In multi-turn agent training, short actions alternate with long tool outputs. Only 9--15% of positions contribute to the loss in two agent corpora, yet later predictions can depend on the entire preceding context. We show that retaining access to this context does not require updating every position at every layer. In Shared-KV Transformers, upper layers can read keys and values (KV) computed by lower layers. We introduce LossSlice, which traces dependencies from supervised positions and distributes the remaining work across GPUs. When upper layers read context solely through shared KV, LossSlice preserves all parameter gradients while updating only supervised positions in those layers. On Gemma-4-E4B, this speeds up three epochs of fine-tuning by 1.47times on search and 1.37times on codin</p></div>]]></description>
     </item>
     <item>
       <title>[Google AI Blog] 6 ways to stick to your 2027 resolutions with Search</title>
@@ -215,6 +255,26 @@ Monocular 3D hand motion reconstruction remains challenging in hand-object inter
 Interactive video generation requires models to respond to a sequence of control signals while maintaining temporal coherence. Recent advances in multimodal conditioning and real-time generation have enabled applications ranging from digital human assistants to interactive video editing and film production. We introduce YiMu, a family of models for interactive video generation. The first model in the series, YiMu v1, focuses on real-time audiovisual avatar generation. Given a reference image, a voice reference, and a stream of text instructions, YiMu v1 jointly generates synchronized speech and video. Users can select the avatar&#x27;s timbre, direct its speech and body movements, specify how it interacts with objects, and edit the scene during generation. We adapt the bidirectional MiniMax-H3 </p></div>]]></description>
     </item>
     <item>
+      <title>[HF Daily Papers] SWE-Xplorer: Scaling Coding Agents through Iterative Tree Search (↑6)</title>
+      <link>https://huggingface.co/papers/2612.44936</link>
+      <guid isPermaLink="false">62a79cd2a580aa46</guid>
+      <pubDate>Sun, 27 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：证明树搜索式测试时扩展能让编码代理有效利用更多算力，修复率提升远超既有 SWE-Search。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出迭代树搜索框架：每轮探索备选路径、合并同代码状态信息、按分数筛选路径，最终用锦标赛选出最优补丁。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合提升代码修复性能的开发者；SWE-bench Verified（gpt-5-mini）上迭代从 3 轮增至 5 轮，成绩由 54.6% 升至 61.4%。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.44936'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.44936 · upvotes=6
+Test-time scaling is a promising way to improve LLM-based coding agents. However, giving a coding agent more steps or branches does not always improve its repairs. We present SWE-Xplorer, a tree-search framework that uses additional compute through repeated search iterations. Each iteration explores alternative paths, combines information from paths with the same code state, and selects the most promising paths to continue in the next iteration. Path scores guide exploration within each iteration, and a final tournament selects the best patch found during the search. On SWE-bench Verified (gpt-5-mini), increasing from three to five iterations improves SWE-Xplorer from 54.6% to 61.4%, while the prior tree-search framework SWE-Search improves from 54.2% to 54.8%. SWE-Xplorer achieves this hi</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] When Agents Can Rewrite Model Weights (↑46)</title>
+      <link>https://huggingface.co/papers/2612.44245</link>
+      <guid isPermaLink="false">53499aa1c0c4d497</guid>
+      <pubDate>Sun, 27 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：首次系统验证前沿模型可无梯度直接编辑权重修复模型，且此能力仅在近几个月涌现（GPT-5.6几乎完全失败）。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：测试编码智能体改权重：修复受损RL运行12次平均恢复78.2%损失分（固定脚本仅23.5%），GPT-6.3五项输出规则合规95.6%。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合修bug、救崩溃RL训练、控格式、改架构等模型修复场景；值得研究智能体权重编辑与模型维护者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.44245'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.44245 · upvotes=46
+Can an LLM agent improve a model&#x27;s performance by directly editing its weights? Testing coding agents without gradients, we found improving reasoning difficult: fixing a repetition bug accounted for much of a previously reported gain on MATH-500. Agents had more success controlling reply format, repairing training faults and restructuring architectures. GPT-6.3 achieved 95.6% mean compliance across five output rules, and across twelve damaged RL runs recovered 78.2% of the lost score, compared with 23.5% for a fixed script. In an 800M model, editing about a thousand weights nearly eliminated post-answer restarts. This ability emerged only in recent months: an earlier frontier model (GPT-5.6) failed almost completely without gradients. Directly editing a model&#x27;s weights could now offer a th</p></div>]]></description>
+    </item>
+    <item>
       <title>[HF Daily Papers] Sim-to-Real Distillation and Adapter Scaling for Autonomous Laboratory Agents (↑2)</title>
       <link>https://huggingface.co/papers/2612.44020</link>
       <guid isPermaLink="false">8cac3f83b2864b80</guid>
@@ -233,6 +293,16 @@ Measurement automation is a long-horizon task in which later steps depend on ear
 <p style='margin:4px 0'><strong>做了什么</strong>：提出ManyWorlds，保留录制动作为标签，用视频生成器改换环境外观，比对源/编辑视频中机器人与物体轨迹，筛除失配样本。</p>
 <p style='margin:4px 0'><strong>用途</strong>：RoboTwin平均成功率由29.2%（随机选）升至38.3%，真实机器人抗三种视觉变化；开源80,894条视频-动作数据，适合机器人学习研究者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.43752'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.43752 · upvotes=0
 Can one recorded grasp teach a robot to pick up a bottle in many kitchens? A video generator can change the lighting yet show the bottle rising before the fingers close. ManyWorlds keeps the recorded actions as labels. We check that the edit took effect and compare visible robot and object tracks at corresponding times in the source and edited videos. In a human audit, screening reduced the estimated share of action-incompatible videos from 23.9% to 3.3%. With equal numbers of variants per demonstration from the same pool, mean RoboTwin success rose from 29.2% with random selection to 38.3% with screening. Screening also helped under three visual shifts on a real robot. Screened videos outperformed our strongest 2D augmentation on two of four RoboTwin tasks. We release 80,894 video-action </p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Human-Centered Reinforcement Learning (↑4)</title>
+      <link>https://huggingface.co/papers/2612.43363</link>
+      <guid isPermaLink="false">252b63f1aa0a0eab</guid>
+      <pubDate>Sat, 26 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：指出强化学习在医疗、教育、交通、网络安全等中高风险领域落地，仍受信任、可解释与奖励设计三大障碍制约。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出以人为中心的强化学习视角，梳理智能体行为须符合人类直觉、决策需可解释可审计、代理奖励函数过简等问题。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合从事高风险场景 RL 部署、人机协作与 AI 可审计性研究的设计者和研究者参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.43363'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.43363 · upvotes=4
+Artificially intelligent (AI) agents are increasingly entrusted with making decisions in medium- to high-stakes domains such as healthcare, education, transportation, and cybersecurity. Reinforcement learning (RL) offers a natural and powerful framework for training such agents through experience, but key barriers to deployment and adoption remain. First, a capable RL agent can behave in ways that violate human expectations, so developing agents that exhibit intuitive behavior is often a prerequisite for human-AI coordination and trust. Second, most RL agents make decisions using deep neural networks, which are challenging for people to understand, even as the ability to explain and audit AI decisions is becoming a formal requirement. Third, designers often rely on simple proxy reward func</p></div>]]></description>
     </item>
     <item>
       <title>[HF Daily Papers] Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance (↑3)</title>
@@ -533,76 +603,6 @@ Coding agents can now write editable CAD programs for 3D scans, yet on thin-wall
 <p style='margin:4px 0'><strong>做了什么</strong>：在预训练潜空间视频扩散模型上增设点云潜分支，于统一潜空间联合去噪视频与规范化4D点云几何。</p>
 <p style='margin:4px 0'><strong>用途</strong>：面向手物交互4D预测任务，尤其适合关注视频生成、4D几何与具身智能方向的研究者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.40471'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.40471 · upvotes=0
 Forecasting hand-object interaction (HOI) in 4D is challenging because severe occlusion and limited HOI annotations make it difficult to learn broad interaction priors from task-specific datasets alone. Meanwhile, large-scale video generation models encode rich semantic and motion regularities, but these priors are not directly accessible for geometry-aware HOI reasoning due to a representation gap between 2D video latents and explicit 3D interaction states. We present HOI-World, which bridges this gap by extending a pretrained latent video diffusion model with a point-cloud latent branch and denoising video and geometry together in a unified latent space. We represent geometry as canonicalized 4D point clouds in which every point carries its current position, its position in the first fra</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction (↑36)</title>
-      <link>https://huggingface.co/papers/2612.41456</link>
-      <guid isPermaLink="false">7d399dceb1581028</guid>
-      <pubDate>Wed, 23 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将流式空间推理与3D重建统一进单一原生MLLM，消除以往几何重建无推理、MLLM无几何或需外挂3D模块的割裂局面。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出Uspace，单次因果前向处理视频流：预测头从MLLM隐状态直接解码逐帧稠密深度与相机位姿，同一隐状态支持答题与响应时机判断。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用于需实时理解视频几何并回答空间问题的场景；关注流式多模态、3D感知与具身智能的研究者值得留意。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.41456'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.41456 · upvotes=36
-Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit. Yet 3D reconstruction models only recover geometry without reasoning, whereas multimodal large language models (MLLMs) output no or only partial geometry, or rely on a separate 3D module. We present Uspace, a native MLLM that unifies streaming spatial reasoning and 3D reconstruction. In a single causal pass over the incoming video, prediction heads decode per-frame dense depth and camera pose directly from the MLLM&#x27;s hidden states, while the model draws on the same states to answer questions and decide when to respond as frames arrive. Uspace thus requires no external geometry module, as the MLLM itself serves as the online 3D reconst</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests (↑2)</title>
-      <link>https://huggingface.co/papers/2612.40707</link>
-      <guid isPermaLink="false">97cdf19cc04f7106</guid>
-      <pubDate>Wed, 23 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：解决智能体评测环境搭建昂贵、人工验证难的问题，自动生成可信的可执行基准。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：从1167篇基准论文提炼15领域269项技能，以四角色流程规划并经执行验证任务，输入仅需自然语言需求。</p>
-<p style='margin:4px 0'><strong>用途</strong>：已构建30个编码与科学发现基准并评估14个模型，适合基准构建与智能体评测研究者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.40707'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.40707 · upvotes=2
-Evaluating AI agents requires testing how they act in real environments, which are costly to build and verify by hand. Existing automated methods either generate static question--answer sets or rely on agents to design and check tasks from scratch, which often yields unreliable tests. We introduce BenchSage, an autonomous pipeline that turns a plain-language request into a verified agent benchmark. BenchSage distills 1167 existing benchmark papers and repositories across 15 domains into 269 reusable skills. It pairs this library with a four-role pipeline where independent agents review the plan before construction and verify the finished tasks through execution. We evaluate 14 solver models across 30 benchmarks constructed for Coding and Scientific Discovery. Baseline methods produce easy </p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Motion World Models for Robot Control (↑3)</title>
-      <link>https://huggingface.co/papers/2612.41448</link>
-      <guid isPermaLink="false">7a885d2dc9130d14</guid>
-      <pubDate>Wed, 23 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：让机器人控制显式预测运动与几何，比仅用 RGB 提供更丰富的未来场景变化线索。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：将预训练图像-文本到视频扩散模型改造为 Motion Dreamer，联合预测 RGB、像素运动与相对深度；Action Expert 一次前向生成动作块。</p>
-<p style='margin:4px 0'><strong>用途</strong>：面向语言条件机器人控制任务，适合机器人学习与世界模型方向研究者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.41448'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.41448 · upvotes=3
-We introduce Motion World Models (MWMs), a framework for language-conditioned robot control that jointly predicts future RGB frames, dense pixel motion, and relative depth with RGB-only visual conditioning. MWMs adapt a pretrained image-text-to-video diffusion model into a Motion Dreamer. Given the current RGB observation and a language instruction, the Motion Dreamer predicts a video using view tiling to combine camera views and all three modalities in each frame. The predicted motion and geometry make future scene changes explicit, providing richer cues for robot control than RGB alone. Then a transformer Action Expert maps the Motion Dreamer&#x27;s internal features to robot action chunks in one forward pass. Our joint training design makes effective use of the pretrained diffusion model, en</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] UniLatent: Scalable Latent Alignment Across Heterogeneous Image and Video VAEs (↑2)</title>
-      <link>https://huggingface.co/papers/2612.40750</link>
-      <guid isPermaLink="false">de7bab9970417808</guid>
-      <pubDate>Wed, 23 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：打破异构VAE孤岛，实现免像素解码的潜空间互通，让模型生态摆脱单一tokenizer绑定。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：构建O(N)规范潜空间枢纽，经解析相位核与对称嫁接对齐13个2D/3D VAE，LoRA折叠使骨干存储降3.14倍。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合跨VAE复用编辑器、超分器与扩散Transformer的团队；两跳路由编辑提升7.59 dB，NPU视频提速4.12倍。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.40750'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.40750 · upvotes=2
-Visual generative models rely on incompatible VAEs, trapping decoders, super-resolvers, editors, and diffusion transformers in single-tokenizer silos. We present UniLatent, a canonical-space O(N) latent hub enabling pixel-free interoperability across 13 2D and 3D VAEs without non-anchor pairs. Unseen tokenizers onboard to one canonical space U from anchor tuples via analytic phase cores, symmetric grafting, and offline spectral pullback. Folding per-codec LoRA into one frozen backbone cuts backbone storage 3.14times (and nearly halves small standalone copies at compact rank) at zero merged overhead. Two-hop routing matches full-budget pairwise bridges on unseen video and leads editing by +7.59 dB. It speeds video up to 4.12times on NPU (and across all 3D routes on A800) with native composi</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] SIFT-4D: Learning Selective Transfer for Feed-forward 4D Reconstruction and Tracking in Real-world Videos (↑0)</title>
-      <link>https://huggingface.co/papers/2612.40950</link>
-      <guid isPermaLink="false">46fb29d4952d7471</guid>
-      <pubDate>Wed, 23 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：突破前馈4D模型依赖合成数据、难以适配真实视频的瓶颈，提升动态世界理解的鲁棒性。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出强化学习框架SIFT-4D，结合运动感知过滤与监督，从基础模型伪标签中选择性迁移真实世界知识，避免噪声和不均衡学习。</p>
-<p style='margin:4px 0'><strong>用途</strong>：面向真实视频的4D重建与追踪任务，适合关注动态场景重建、视频理解方向的研究者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.40950'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.40950 · upvotes=0
-Robust 4D reconstruction and tracking are crucial for understanding the dynamic world. While recent feed-forward 4D models scale effectively on synthetic data, adapting them to real-world videos remains largely underexplored. Visual foundation models can provide rich and diverse pseudo-labels from real-world videos to complement training data; however, these labels are inherently noisy, redundant, and unevenly distributed across geometry and motion supervision. Thus, effectively transferring this real-world knowledge without causing imbalanced learning or capability degradation remains a critical challenge. We introduce SIFT-4D, a reinforcement learning framework for selective knowledge transfer from real-world videos. SIFT-4D combines motion-aware filtering and supervision with a lightwei</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Product Error Networks: A Deep Learning Framework for Probabilistic Bias Correction of Radar Rainfall Errors across CONUS (↑0)</title>
-      <link>https://huggingface.co/papers/2612.40160</link>
-      <guid isPermaLink="false">7b0e4eee21ef8f75</guid>
-      <pubDate>Wed, 23 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：首个面向全美本土（CONUS）的雷达降雨误差概率化深度学习订正框架，突破以往方法仅限区域尺度、只做确定性订正且仅达日尺度的局限。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出Product Error Networks，对雷达降雨网格产品的误差进行概率性偏差订正，应对覆盖缺口和复杂山区（如加州、太平洋西北）导致的精度退化。</p>
-<p style='margin:4px 0'><strong>用途</strong>：服务于交通、航空、水文、气象领域的实时降水决策，可用于水文建模、水量平衡研究与预报检验。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.40160'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.40160 · upvotes=0
-Ground radar networks supply near-real-time precipitation observations over large areas, providing essential decision support to transportation managers, aviators, hydrologists, and meteorologists across the contiguous United States (CONUS). For practical reasons, raw radar observations are processed into gridded datasets that enable additional applications to hydrologic modeling, water balance studies, and forecast validation. However, these products are known to degrade substantially in regions with coverage gaps and complex mountainous terrain, including large swaths of California and the Pacific Northwest. While machine learning methods have been proposed for deterministic bias correction, prior studies have been limited to regional or local scales and focus on daily rather than hourly</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] From Lexical Baselines to Agentic Retrieval-Augmented Generation: Structured Skill and Responsibility-Level Extraction with the SFIA Framework (↑1)</title>
-      <link>https://huggingface.co/papers/2609.35806</link>
-      <guid isPermaLink="false">e26797fe6a80da01</guid>
-      <pubDate>Wed, 23 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：首个面向SFIA框架（147项技能×7个责任层级）的LLM自动技能抽取研究，弥补了技能表示缺乏责任层级信息的空白。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：将任务形式化为从自由文本预测（技能，层级）结构化对，系统对比从词汇基线、检索重排到Agentic RAG的五种策略。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用于劳动力规划、岗位分析与技能盘点场景，最值得HR科技与人才管理系统的开发者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2609.35806'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2609.35806 · upvotes=1
-Automated skill extraction underpins workforce planning, yet most systems represent skills as flat labels with no notion of the responsibility level at which a skill is practiced. The Skills Framework for the Information Age (SFIA) captures exactly this dimension, defining 147 professional skills across seven responsibility levels, but no automated LLM-based extraction targeting SFIA has been reported. We formalize the task as structured prediction of (skill, level) pairs from free text and ask how accurately text maps onto SFIA&#x27;s closed vocabulary, which strategies reliably predict the level, and whether agentic designs improve on simpler retrieval and prompting. We evaluate five strategies (a lexical baseline, dense retrieval with LLM reranking, a zero-shot schema-constrained LLM, single</p></div>]]></description>
     </item>
   </channel>
 </rss>

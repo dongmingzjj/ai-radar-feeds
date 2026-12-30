@@ -1,4 +1,15 @@
 {
+  "1478af574f116e21": {
+    "guid": "1478af574f116e21",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "FreewayHelper45/roblox-solara",
+    "link": "https://github.com/FreewayHelper45/roblox-solara",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798613018.640102,
+    "ai_summary": "- **意义**：该仓库登上 Trendshift Daily 热榜，名称指向 Roblox Solara 相关项目，反映 Roblox 工具生态的社区关注度。\n- **做了什么**：原文正文缺失（仅剩 HTML 片段），仅可确认是 FreewayHelper45 发布的 GitHub 仓库 roblox-solara。\n- **用途**：关注 Roblox 脚本工具、Solara 执行器生态的开发者可访问仓库链接自行查看详情。"
+  },
   "860528381d126057": {
     "guid": "860528381d126057",
     "source_id": "trendshift-home",
@@ -2188,17 +2199,6 @@
     "published": 1797757371.779474,
     "ai_summary": "Let me analyze this. The source is GitHub Trending Daily. The project is mattpocock/skills, Shell language, 1,170 stars today. Description: \"Skills for Real Engineers. Straight from my .agents directory.\"\n\nMatt Pocock is a well-known TypeScript educator. The project appears to be a collection of skills (likely Claude Code / AI agent skills) from his .agents directory — \"Skills for Real Engineers.\"\n\nI need to output 3 lines in Chinese, strictly following the format:\n- **意义**: one sentence on core significance\n- **做了什么**: one sentence summarizing content\n- **用途**: one sentence on applicable scenarios\n\nEach line no more than 60 characters (Chinese characters). Based strictly on provided content, no fabricated numbers or features. I can mention 1,170 stars today since it's mentioned. The link is given but I probably shouldn't add markdown links beyond what's needed — actually format doesn't ask for link. Keep it tight.\n\nDraft:\n- **意义**：Matt Pocock 开源的 AI Agent 技能库，单日 1,170 星，反映工程师对规范化 agent 配置的需求。\n- **做了什么**：作者直接公开其 .agents 目录中的技能配置，面向真实工程实践。\n- **用途**：适合想为 Claude Code 等 AI 编码工具配置技能的工程师直接参考或套用。\n\nWait — should I mention \"Claude Code\"? The content doesn't mention it. \"Skills\" and \".agents directory\" strongly implies agent skills (Claude Code uses .claude/skills, but .agents is his own directory). To avoid fabrication, I should be careful. The description says \"Skills for Real Engineers. Straight from my .agents directory.\" So I can say it's a collection of agent skills from his personal .agents directory, Shell scripts. Language is Shell — that's mentioned.\n\nLet me count characters to stay under 60 per line.\n\nLine 1: \"TypeScript 教育者 Matt Pocock 开源的 AI Agent 技能集，单日获 1,170 星，热度高。\" — hmm, \"TypeScript 教育者\" — is that fabricating? Matt Pocock is known as TypeScript educator but the source doesn't say that. Strictly based on content: it says mattpocock/skills, Shell, 1,170 stars today, \"Skills for Real Engineers. Straight from my .agents directory.\" I shouldn't add his TS background since instructions say don't fabricate features/numbers; background info might be acceptable but safer to stick to given content.\n\nLine 1: \"知名开发者开源的 Agent 技能集单日冲上 1,170 星，显示工程化 AI 技能配置受关注。\" — \"知名开发者\" is an inference. Fine-ish, but keep minimal.\n\nMaybe:\n- **意义**：开源个人 .agents"
   },
-  "28f04d201846ca42": {
-    "guid": "28f04d201846ca42",
-    "source_id": "gh-trending-daily",
-    "source_name": "GH Trending Daily",
-    "channel": "trending-repos",
-    "title": "HiveForensics-AI/knolo-core (JavaScript · 21 stars today)",
-    "link": "https://github.com/HiveForensics-AI/knolo-core",
-    "original_text": "JavaScript · 21 stars today — The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
-    "published": 1797757371.779348,
-    "ai_summary": "- **意义**：为 AI Agent 间知识共享提供可验证机制，让知识来源与实际使用可追溯、可证明。\n- **做了什么**：将知识打包为便携可验证的 Knowledge Image，按 digest 锁定，经 MCP 本地挂载并证明所用内容；本地优先、确定性、无需向量库。\n- **用途**：适用于多 Agent 协作与知识审计场景，构建此类系统的开发者值得关注。"
-  },
   "7f91282c29973598": {
     "guid": "7f91282c29973598",
     "source_id": "google-ai-blog",
@@ -2242,6 +2242,50 @@
     "original_text": "arXiv:2612.46070 · upvotes=6\nTabular foundation models (TFMs) enable in-context learning to rank, but their limited context windows hinder applications in large-scale search and recommendation. Per-query retrieval preserves local relevance but repeatedly encodes overlapping historical data, whereas a single shared context sacrifices query specificity. To address this trade-off, we propose TFM-Rank, which combines three components: (i) Adaptive Query Clustering to group historical queries with similar candidate features, (ii) Anchored Compression to construct compact, reusable contexts that preserve within-query relevance contrasts, and (iii) a Shared Ranking Adapter trained on pairwise preferences to refine the frozen TFM's predictions. We also introduce TFM-Rank Lite, a training-free variant that omits the adapter an",
     "published": 1798484400.0,
     "ai_summary": "- **意义**：突破表格基础模型上下文窗口受限问题，使其可用于大规模搜索与推荐的排序任务。\n- **做了什么**：提出TFM-Rank，组合自适应查询聚类、锚定压缩构建紧凑可复用上下文，及成对偏好训练的共享排序适配器。\n- **用途**：面向大规模搜索与推荐排序场景；无需训练可选用TFM-Rank Lite，适合推荐/检索系统开发者关注。"
+  },
+  "76d243ab4809dcdd": {
+    "guid": "76d243ab4809dcdd",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming (↑14)",
+    "link": "https://huggingface.co/papers/2612.47147",
+    "original_text": "arXiv:2612.47147 · upvotes=14\nVideo generators produce visually realistic videos, yet still struggle with physical consistency. To better model physics, recent hybrid approaches decouple 3D simulation from diffusion rendering, but 3D scene construction can distort geometry or materials and downstream diffusion can still alter the prescribed motion. We observe that LLMs can write code not only to model a scene and its physical dynamics, but also to directly output the resulting RGB frames. Building on this observation, we introduce PixelWorld, a simple, training-free framework for pixel programming, in which an LLM writes and executes Python code to compute scene dynamics and output raw RGB frames directly, without external physics engines, 3D renderers, or diffusion models. Across 9 benchmarks covering physical video, ",
+    "published": 1798484400.0,
+    "ai_summary": "- **意义**：跳过3D仿真与扩散渲染的失真环节，用像素编程从源头保证视频的物理一致性。\n- **做了什么**：提出免训练的PixelWorld：LLM写并执行Python代码计算场景动力学、直接输出RGB帧，无需物理引擎、渲染器或扩散模型。\n- **用途**：适合对物理一致性要求高的视频生成场景；AI视频生成与物理建模研究者最值得关注。"
+  },
+  "f791838ded4deef6": {
+    "guid": "f791838ded4deef6",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "MemGist: Towards Autonomous Hybrid Memory for Large Language Models (↑10)",
+    "link": "https://huggingface.co/papers/2612.45943",
+    "original_text": "arXiv:2612.45943 · upvotes=10\nThe growing use of large language models (LLMs) in long-term interactions and long-horizon agentic tasks calls for efficient and reliable memory mechanisms. Recent work has explored native memory architectures that integrate memory operations into the LLM's own computation, enabling efficient and end-to-end trainable memory management. However, existing native memory architectures often suffer from information loss due to latent compression and limited adaptability due to predefined memory management strategies. To address these challenges, we propose MemGist, a native memory architecture featuring hybrid memory representations and autonomous memory management. MemGist encodes historical information into contextualized hidden states of selected memory tokens that serve both as compact work",
+    "published": 1798484400.0,
+    "ai_summary": "- **意义**：针对原生记忆架构的信息丢失与策略僵化两大痛点，提出混合记忆与自主管理的新方向。\n- **做了什么**：将历史信息编码进所选记忆 token 的上下文隐状态，兼顾混合表征与端到端可训练的自主记忆管理。\n- **用途**：适用于长期对话与长程智能体任务；LLM 记忆机制研究者值得关注。"
+  },
+  "d744c331ff83e640": {
+    "guid": "d744c331ff83e640",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation (↑1)",
+    "link": "https://huggingface.co/papers/2612.46308",
+    "original_text": "arXiv:2612.46308 · upvotes=1\nRobot-use agents place a vision-language model (VLM) inside the control loop, where long chains of thought slow each step and reinforcement learning (RL) is expensive. We introduce Robota-PD, a privileged distillation method that reduces both costs within pure RL. A student and a frozen teacher from the same VLM family start from the same state. The teacher holds a privilege, either higher reasoning effort or simulator ground truth, and influences the student only through rewards and advantages. Robota-PD-Fast shortens the reasoning of an existing agent: low-effort success rises from 13.3% to 46.3% on LIBERO and from 17.7% to 29.3% on zero-shot RoboDojo, with 2.5-2.7x fewer thinking tokens per turn. Robota-PD-Lite trains a new agent through an explicit perception harness. From RGB alone, i",
+    "published": 1798484400.0,
+    "ai_summary": "- **意义**：解决VLM机器人智能体长思维链拖慢每步控制、强化学习训练昂贵的问题，同时压缩推理并加速训练。\n- **做了什么**：纯RL中同源VLM师生同起点，教师凭更高推理量或仿真真值仅经奖励与优势指导学生；Fast版思考token减2.5-2.7倍。\n- **用途**：适合机器人智能体研发者，用于压缩现有智能体推理（LIBERO 13.3%→46.3%）或从纯RGB训练新智能体。"
+  },
+  "4e49f9f9ad1eb01f": {
+    "guid": "4e49f9f9ad1eb01f",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "LossSlice: Decoupling Context Access from Token Updates in Shared-KV Transformers (↑11)",
+    "link": "https://huggingface.co/papers/2612.46746",
+    "original_text": "arXiv:2612.46746 · upvotes=11\nIn multi-turn agent training, short actions alternate with long tool outputs. Only 9--15% of positions contribute to the loss in two agent corpora, yet later predictions can depend on the entire preceding context. We show that retaining access to this context does not require updating every position at every layer. In Shared-KV Transformers, upper layers can read keys and values (KV) computed by lower layers. We introduce LossSlice, which traces dependencies from supervised positions and distributes the remaining work across GPUs. When upper layers read context solely through shared KV, LossSlice preserves all parameter gradients while updating only supervised positions in those layers. On Gemma-4-E4B, this speeds up three epochs of fine-tuning by 1.47times on search and 1.37times on codin",
+    "published": 1798484400.0,
+    "ai_summary": "- **意义**：多轮智能体训练中仅9–15%位置产生损失却需逐层全量更新，该工作证明上下文访问与token更新可解耦，显著降低训练开销。\n- **做了什么**：提出LossSlice，借助Shared-KV让上层复用下层KV读上下文，从监督位置回溯依赖并分片到多GPU，仅更新监督位置且参数梯度不丢。\n- **用途**：适合多轮工具调用场景的大模型微调；Gemma-4-E4B上三个epoch微调提速1.47倍（搜索）/1.37倍（编码），训练工程团队值得关注。"
   },
   "d7597511dc95dd38": {
     "guid": "d7597511dc95dd38",
@@ -2430,6 +2474,28 @@
     "published": 1798398000.0,
     "ai_summary": "- **意义**：实现实时可控的音视频联合生成，是数字人助手与交互式视频内容的关键技术突破。\n- **做了什么**：推出YiMu系列模型，v1以参考图、声音参考和文本指令流为输入，基于MiniMax-H3实时生成同步语音与视频。\n- **用途**：可实时指定音色、语音动作、物体交互并边生成边改场景，适合数字人、互动剪辑与影视制作。"
   },
+  "62a79cd2a580aa46": {
+    "guid": "62a79cd2a580aa46",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "SWE-Xplorer: Scaling Coding Agents through Iterative Tree Search (↑6)",
+    "link": "https://huggingface.co/papers/2612.44936",
+    "original_text": "arXiv:2612.44936 · upvotes=6\nTest-time scaling is a promising way to improve LLM-based coding agents. However, giving a coding agent more steps or branches does not always improve its repairs. We present SWE-Xplorer, a tree-search framework that uses additional compute through repeated search iterations. Each iteration explores alternative paths, combines information from paths with the same code state, and selects the most promising paths to continue in the next iteration. Path scores guide exploration within each iteration, and a final tournament selects the best patch found during the search. On SWE-bench Verified (gpt-5-mini), increasing from three to five iterations improves SWE-Xplorer from 54.6% to 61.4%, while the prior tree-search framework SWE-Search improves from 54.2% to 54.8%. SWE-Xplorer achieves this hi",
+    "published": 1798398000.0,
+    "ai_summary": "- **意义**：证明树搜索式测试时扩展能让编码代理有效利用更多算力，修复率提升远超既有 SWE-Search。\n- **做了什么**：提出迭代树搜索框架：每轮探索备选路径、合并同代码状态信息、按分数筛选路径，最终用锦标赛选出最优补丁。\n- **用途**：适合提升代码修复性能的开发者；SWE-bench Verified（gpt-5-mini）上迭代从 3 轮增至 5 轮，成绩由 54.6% 升至 61.4%。"
+  },
+  "53499aa1c0c4d497": {
+    "guid": "53499aa1c0c4d497",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "When Agents Can Rewrite Model Weights (↑46)",
+    "link": "https://huggingface.co/papers/2612.44245",
+    "original_text": "arXiv:2612.44245 · upvotes=46\nCan an LLM agent improve a model's performance by directly editing its weights? Testing coding agents without gradients, we found improving reasoning difficult: fixing a repetition bug accounted for much of a previously reported gain on MATH-500. Agents had more success controlling reply format, repairing training faults and restructuring architectures. GPT-6.3 achieved 95.6% mean compliance across five output rules, and across twelve damaged RL runs recovered 78.2% of the lost score, compared with 23.5% for a fixed script. In an 800M model, editing about a thousand weights nearly eliminated post-answer restarts. This ability emerged only in recent months: an earlier frontier model (GPT-5.6) failed almost completely without gradients. Directly editing a model's weights could now offer a th",
+    "published": 1798398000.0,
+    "ai_summary": "- **意义**：首次系统验证前沿模型可无梯度直接编辑权重修复模型，且此能力仅在近几个月涌现（GPT-5.6几乎完全失败）。\n- **做了什么**：测试编码智能体改权重：修复受损RL运行12次平均恢复78.2%损失分（固定脚本仅23.5%），GPT-6.3五项输出规则合规95.6%。\n- **用途**：适合修bug、救崩溃RL训练、控格式、改架构等模型修复场景；值得研究智能体权重编辑与模型维护者关注。"
+  },
   "8cac3f83b2864b80": {
     "guid": "8cac3f83b2864b80",
     "source_id": "hf-daily-papers",
@@ -2451,6 +2517,17 @@
     "original_text": "arXiv:2612.43752 · upvotes=0\nCan one recorded grasp teach a robot to pick up a bottle in many kitchens? A video generator can change the lighting yet show the bottle rising before the fingers close. ManyWorlds keeps the recorded actions as labels. We check that the edit took effect and compare visible robot and object tracks at corresponding times in the source and edited videos. In a human audit, screening reduced the estimated share of action-incompatible videos from 23.9% to 3.3%. With equal numbers of variants per demonstration from the same pool, mean RoboTwin success rose from 29.2% with random selection to 38.3% with screening. Screening also helped under three visual shifts on a real robot. Screened videos outperformed our strongest 2D augmentation on two of four RoboTwin tasks. We release 80,894 video-action ",
     "published": 1798311600.0,
     "ai_summary": "- **意义**：证明生成式重渲染可低成本扩增机器人视频-动作数据，但需质量筛查：筛后动作不兼容样本占比从23.9%降至3.3%。\n- **做了什么**：提出ManyWorlds，保留录制动作为标签，用视频生成器改换环境外观，比对源/编辑视频中机器人与物体轨迹，筛除失配样本。\n- **用途**：RoboTwin平均成功率由29.2%（随机选）升至38.3%，真实机器人抗三种视觉变化；开源80,894条视频-动作数据，适合机器人学习研究者。"
+  },
+  "252b63f1aa0a0eab": {
+    "guid": "252b63f1aa0a0eab",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Human-Centered Reinforcement Learning (↑4)",
+    "link": "https://huggingface.co/papers/2612.43363",
+    "original_text": "arXiv:2612.43363 · upvotes=4\nArtificially intelligent (AI) agents are increasingly entrusted with making decisions in medium- to high-stakes domains such as healthcare, education, transportation, and cybersecurity. Reinforcement learning (RL) offers a natural and powerful framework for training such agents through experience, but key barriers to deployment and adoption remain. First, a capable RL agent can behave in ways that violate human expectations, so developing agents that exhibit intuitive behavior is often a prerequisite for human-AI coordination and trust. Second, most RL agents make decisions using deep neural networks, which are challenging for people to understand, even as the ability to explain and audit AI decisions is becoming a formal requirement. Third, designers often rely on simple proxy reward func",
+    "published": 1798311600.0,
+    "ai_summary": "- **意义**：指出强化学习在医疗、教育、交通、网络安全等中高风险领域落地，仍受信任、可解释与奖励设计三大障碍制约。\n- **做了什么**：提出以人为中心的强化学习视角，梳理智能体行为须符合人类直觉、决策需可解释可审计、代理奖励函数过简等问题。\n- **用途**：适合从事高风险场景 RL 部署、人机协作与 AI 可审计性研究的设计者和研究者参考。"
   },
   "9884429c55365457": {
     "guid": "9884429c55365457",
@@ -4322,82 +4399,16 @@
     "published": 1797552000.0,
     "ai_summary": "- **意义**：单一 LoRA 适配器即可覆盖各级推理水平的智能体编程，降低微调与部署成本。\n- **做了什么**：Hugging Face 发布 Qwen4 harness 适配器，一个 LoRA 即可在不同推理档位下实现高效智能体编码。\n- **用途**：适合需要在智能体编码任务中按推理强度灵活使用 Qwen4 的开发者关注与部署。"
   },
-  "16c08392abd5e9d5": {
-    "guid": "16c08392abd5e9d5",
-    "source_id": "openai-news",
-    "source_name": "OpenAI News",
-    "channel": "papers-models",
-    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-    "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-    "original_text": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
-    "published": 1797552000.0,
-    "ai_summary": "- **意义**：小型财富管理公司借助 AI 实现日常运营自动化，展示 AI 在传统金融服务业的落地路径。\n- **做了什么**：用 ChatGPT 自动化文书处理，用 Codex 构建定制工具，并提前发现潜在问题。\n- **用途**：适合关注 AI 落地的中小型财富管理、咨询机构及金融服务从业者参考借鉴。"
-  },
-  "fc89d3f259756fd9": {
-    "guid": "fc89d3f259756fd9",
-    "source_id": "anthropic-news",
-    "source_name": "Anthropic News",
-    "channel": "papers-models",
-    "title": "Expanding our safeguards on AI research",
-    "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-    "original_text": "Our Responsible Scaling Officer, Sam McCandlish, explains why Anthropic will block pretraining research on our next Opus model and slow how quickly Claude improves at LLM research and development.",
-    "published": 1797552000.0,
-    "ai_summary": "- **意义**：Anthropic 主动限制前沿模型研发，是“负责任扩展政策”（RSP）实际落地的标志性安全治理案例。\n- **做了什么**：责任扩展官 Sam McCandlish 宣布：暂停下一代 Opus 模型的预训练研究，并放缓 Claude 在 LLM 研发能力上的提升速度。\n- **用途**：关注 AI 安全治理、前沿模型能力管控的研究者与政策制定者，可将其作为 RSP 执行范例参考。"
-  },
-  "c61c8ecdfd0e534a": {
-    "guid": "c61c8ecdfd0e534a",
-    "source_id": "hf-blog",
-    "source_name": "Hugging Face Blog",
-    "channel": "papers-models",
-    "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-    "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
-    "original_text": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-    "published": 1797535458.0,
-    "ai_summary": "- **意义**：让 Molmo 3 的视觉定位与分割能力接入 vLLM 高性能推理引擎，降低部署门槛。\n- **做了什么**：为 vLLM 适配 Molmo 3，新增图像分割与免文本指向两项视觉能力支持。\n- **用途**：需要目标指点、区域分割等视觉定位任务的开发者，可在 vLLM 中直接部署调用。"
-  },
-  "93714f69973dc194": {
-    "guid": "93714f69973dc194",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents (↑2)",
-    "link": "https://huggingface.co/papers/2612.30215",
-    "original_text": "arXiv:2612.30215 · upvotes=2\nRecent advances in embodied AI demonstrate the navigation capabilities of vision-language models (VLMs). However, many specialized vision-and-language navigation (VLN) systems use fixed, task-specific interaction loops, limiting their ability to adapt to complex, long-horizon navigation and to general-purpose tasks beyond navigation. Even with a harness designed to help them complete navigation tasks, frontier VLMs still exhibit failures such as losing their bearings during extended exploration or stopping prematurely after mistaking a visually similar candidate for the intended target. We introduce WorldWalker, an approach for equipping general-purpose agents with embodied navigation capabilities. We build WorldWalker-Harness (WWH) by extending a general coding agent with navigation capab",
-    "published": 1797534000.0,
-    "ai_summary": "- **意义**：将具身导航定位为通用智能体的子任务，突破专用VLN系统固定交互循环、难泛化的局限。\n- **做了什么**：提出WorldWalker，扩展通用编码智能体构建WWH导航框架，针对长时程探索迷路、误认相似目标等问题。\n- **用途**：面向需要导航能力的通用智能体开发，关注具身AI与通用智能体结合的研究者值得参考。"
-  },
-  "4eb5382c700c7fde": {
-    "guid": "4eb5382c700c7fde",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "Drift-WAM: Tailoring Video and Action Objectives for One-Step World-Action Models (↑1)",
-    "link": "https://huggingface.co/papers/2612.29867",
-    "original_text": "arXiv:2612.29867 · upvotes=1\nWe introduce Drift-WAM, a method for training one-step world-action models (WAMs) without a pretrained multi-step teacher. Recent efficient WAMs compute video features in a single pass, but iterative action sampling still dominates latency, and sampling actions in one step lowers the success rate on RoboTwin 2.0 from 93.1% to 68.9%. We address this drop by tailoring each branch's objective to its role in one-step control. For the video branch, we find that action prediction depends on how much of the future its single-pass features capture rather than on the quality of the generated video, and propose Future Video Alignment (FVA), which aligns these features with those computed from the ground-truth future. For the action branch, a drifting loss applied separately to each action component ",
-    "published": 1797534000.0,
-    "ai_summary": "- **意义**：解决单步动作采样使 RoboTwin 2.0 成功率从 93.1% 降至 68.9% 的问题，且无需预训练多步教师。\n- **做了什么**：视频分支提出未来视频对齐（FVA），将单遍特征对齐真实未来；动作分支对各动作分量分别施加漂移损失。\n- **用途**：面向需低延迟的机器人操控与世界-动作模型训练，关注具身智能推理加速的研究者值得关注。"
-  },
-  "26f62de4e3195285": {
-    "guid": "26f62de4e3195285",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "PITA: Unified Multimodal Flow Modeling in Raw Pixel Space (↑10)",
-    "link": "https://huggingface.co/papers/2612.30448",
-    "original_text": "arXiv:2612.30448 · upvotes=10\nUnified continuous multimodal flows model images and text inside a single flow-matching Transformer, yet existing methods still operate in frozen latent spaces through external visual codecs. This design imposes a single-encoder trade-off between spatial structure and semantics, adds deployment overhead, and relies on lossy fixed-resolution representations. In this work, we propose PITA, a unified continuous multimodal flow operating directly on raw pixels without external visual encoders or decoders at inference. During training, PITA internalizes complementary geometric and semantic priors into a middle Transformer layer through bidirectional dual-teacher alignment, paired with stabilized single-pass pixel-text flow modeling and confidence-gated parallel text decoding. Controlled compari",
-    "published": 1797534000.0,
-    "ai_summary": "- **意义**：摆脱外部视觉编解码器与冻结潜空间限制，让单一Transformer直接在原始像素上统一建模图像与文本流。\n- **做了什么**：提出PITA，通过双向双教师对齐将几何与语义先验注入中间层，配合稳定单次像素-文本流建模及置信度门控并行文本解码。\n- **用途**：适合需要降低部署开销、保留空间结构与语义的多模态生成研究者和统一流模型实践者关注。"
-  },
-  "ebcc38816bac088b": {
-    "guid": "ebcc38816bac088b",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "Learning Spatial-Pyramid Visual Representations for Autoregressive Image Generation (↑0)",
-    "link": "https://huggingface.co/papers/2612.30465",
-    "original_text": "arXiv:2612.30465 · upvotes=0\nAutoregressive image generation relies on two coupled components: visual token representation and token distribution modeling. Many existing tokenizers preserve spatial correspondence through single-scale grids or aggregate global information with flat sequences, leaving the organization of tokens across spatial granularities largely unexplored. Although end-to-end training aligns representation learning with generation objectives, it does not by itself determine how hierarchical visual information should be organized for conditional prediction. We introduce a spatial-pyramid 1D visual representation that organizes global tokens and regional tokens at multiple spatial granularities within a single 1D sequence. The corresponding context model generates global tokens causally and predicts ea",
-    "published": 1797534000.0,
-    "ai_summary": "- **意义**：自回归图像生成中，token在多空间粒度上的组织方式长期未被探索，此工作填补了该空白。\n- **做了什么**：提出空间金字塔式1D视觉表示，在单一1D序列内组织多粒度的全局token与区域token。\n- **用途**：适用于自回归图像生成研究，关注视觉tokenizer与上下文建模的设计者值得参考。"
+  "2050d0092f09f932": {
+    "guid": "2050d0092f09f932",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Godot 4.8 game template with Gemini (Planner) & Antigravity (Builder)",
+    "link": "https://github.com/sanjsanj/godot-gemini-antigravity",
+    "original_text": "Comments",
+    "published": 1798611929.0,
+    "ai_summary": "- **意义**：展示了“规划+构建”双 AI 分工的开发范式，为 AI 辅助游戏开发提供了可复用的模板参考。\n- **做了什么**：发布一个 Godot 4.8 游戏项目模板，集成 Gemini 作为 Planner、Antigravity 作为 Builder 协同工作。\n- **用途**：适合想尝试 AI 驱动工作流的 Godot 开发者，可基于模板快速搭建项目并验证双智能体协作流程。"
   },
   "b0bd9b1f59a1d8a2": {
     "guid": "b0bd9b1f59a1d8a2",
@@ -6587,16 +6598,5 @@
     "original_text": "Recommendations for designing, running, and reporting safety evaluations, based on our own experiences.",
     "published": 1794528000.0,
     "ai_summary": "- **意义**：安全评估是衡量 AI 模型风险的关键手段，Anthropic 公开自身方法论，为该领域提供可借鉴的实践标准。\n- **做了什么**：基于内部经验，给出安全评估的设计、运行与结果报告三个环节的具体建议。\n- **用途**：适合 AI 安全团队、评估开发者和模型发布审核方参考，用于搭建或改进自有评测流程。"
-  },
-  "b20d88fe1b26e5a4": {
-    "guid": "b20d88fe1b26e5a4",
-    "source_id": "anthropic-eng",
-    "source_name": "Anthropic Engineering",
-    "channel": "ai-engineering",
-    "title": "The components of agent memory",
-    "link": "https://www.anthropic.com/research/components-of-agent-memory",
-    "original_text": "For Claude to learn from experience, it has to decide what’s worth remembering before it knows what’s next. Here’s how “dreaming” helps it organize memory and correct mistakes.",
-    "published": 1793923200.0,
-    "ai_summary": "- **意义**：让 agent 从经验中学习的关键在于：在不知道下一步之前，先判断什么值得记住。\n- **做了什么**：拆解 agent 记忆的组成组件，提出类似“做梦”（dreaming）的机制来组织记忆并修正错误。\n- **用途**：适合构建具备长期记忆与持续学习能力的 AI Agent 的工程师与研究者参考。"
   }
 }

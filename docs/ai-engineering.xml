@@ -5,8 +5,17 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml</link>
     <description>Simon Willison / Lil'Log / Anthropic Eng / DeepMind / Google Research / BAIR / TLDR AI / Ollama / HN / r/LocalLLaMA</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 03:48:15 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 06:48:01 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[HN Show] Show HN: Godot 4.8 game template with Gemini (Planner) &amp; Antigravity (Builder)</title>
+      <link>https://github.com/sanjsanj/godot-gemini-antigravity</link>
+      <guid isPermaLink="false">2050d0092f09f932</guid>
+      <pubDate>Wed, 30 Dec 2026 06:25:29 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：展示了“规划+构建”双 AI 分工的开发范式，为 AI 辅助游戏开发提供了可复用的模板参考。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：发布一个 Godot 4.8 游戏项目模板，集成 Gemini 作为 Planner、Antigravity 作为 Builder 协同工作。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合想尝试 AI 驱动工作流的 Godot 开发者，可基于模板快速搭建项目并验证双智能体协作流程。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/sanjsanj/godot-gemini-antigravity'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[HN Show] Show HN: VG – A heterogeneous parallel language for CPUs and GPUs</title>
       <link>https://github.com/Kaiyao-Ge/vg-api</link>
@@ -537,15 +546,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Thava 编译器可直接输出 Windows 与 Linux 可执行文件，简化跨平台构建流程，值得关注。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：作者发布了 Thava 编译器，编译时直接生成两大平台的目标可执行程序。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合需要跨平台发布的开发者试用评估，具体实现细节见其 GitHub 仓库。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/v2pro1990-proto/Thava-Complier'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Reverhost, mini hosting platform your coding agent can deploy to</title>
-      <link>https://reverhost.com/</link>
-      <guid isPermaLink="false">83a0d7bfc7f7b42e</guid>
-      <pubDate>Sun, 27 Dec 2026 04:39:41 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：瞄准 AI 编码智能体的部署缺口——代理能写代码，但缺少专属的托管落点，值得托管与 agent 工具链关注。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：作者发布 Reverhost，一个迷你托管平台，定位为供编码智能体直接部署应用的目标环境。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合让编码智能体从开发到上线自动完成的开发者，将其作为代理的部署端点使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://reverhost.com/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
   </channel>
 </rss>
