@@ -1,4 +1,26 @@
 {
+  "cf8af9a4502ac28d": {
+    "guid": "cf8af9a4502ac28d",
+    "source_id": "gh-trending-daily",
+    "source_name": "GH Trending Daily",
+    "channel": "trending-repos",
+    "title": "mattpocock/skills (Shell · 1,703 stars today)",
+    "link": "https://github.com/mattpocock/skills",
+    "original_text": "Shell · 1,703 stars today — Skills for Real Engineers. Straight from my .agents directory.",
+    "published": 1798645511.721106,
+    "ai_summary": "- **意义**：作者公开自己 .agents 目录中的工程技能集，切中 AI 辅助编程热潮，单日获 1,703 stars。\n- **做了什么**：以 Shell 项目形式开源一组面向“真正的工程师”的 agent 技能，内容直接取自作者个人目录。\n- **用途**：适合希望借鉴成熟 agent 技能配置、优化 AI 编程工作流的工程师参考或直接复用。"
+  },
+  "14ec5f4e789184e4": {
+    "guid": "14ec5f4e789184e4",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "togg53192-cmd/jailbreaks",
+    "link": "https://github.com/togg53192-cmd/jailbreaks",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798645508.832648,
+    "ai_summary": "- **意义**：源内容仅残留 HTML 片段，仓库实际内容无法确认，信息价值存疑，需谨慎看待。\n- **做了什么**：可辨信息仅仓库名 “jailbreaks”，暗示与越狱提示词相关，其余内容在来源中不可见。\n- **用途**：适合安全研究、红队或防御方自行访问链接核实内容，勿基于未经证实的信息传播。"
+  },
   "ed52232c9bc36303": {
     "guid": "ed52232c9bc36303",
     "source_id": "gh-trending-weekly",
@@ -2176,28 +2198,6 @@
     "original_text": "JavaScript · 5,515 stars this week — Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
     "published": 1797757372.398559,
     "ai_summary": "- **意义**：本地免费开源插件，将工具输出挡在代理上下文之外且零遥测，直击上下文浪费痛点。\n- **做了什么**：用沙箱隔离工具输出，配合 SQLite FTS5 按需检索，上下文字节减少 99%。\n- **用途**：兼容 Claude Code、Codex、Gemini CLI 等 11 个编码代理，适合重度代理开发者。"
-  },
-  "8a50204f9e18c56a": {
-    "guid": "8a50204f9e18c56a",
-    "source_id": "gh-trending-weekly",
-    "source_name": "GH Trending Weekly",
-    "channel": "trending-repos",
-    "title": "openai/plugins (JavaScript · 3,634 stars this week)",
-    "link": "https://github.com/openai/plugins",
-    "original_text": "JavaScript · 3,634 stars this week — OpenAI Plugins",
-    "published": 1797757372.398419,
-    "ai_summary": "- **意义**：OpenAI 官方插件仓库单周获 3,634 星、登上 GitHub 周趋势，凸显 AI 插件生态的高热度。\n- **做了什么**：OpenAI 以 JavaScript 在 GitHub 公开其插件（Plugins）项目，代码与相关资料集中于该仓库。\n- **用途**：适合开发者浏览代码、跟进更新并参与贡献，构建 AI 插件生态者尤其值得关注。"
-  },
-  "1fdc9d30ab13054f": {
-    "guid": "1fdc9d30ab13054f",
-    "source_id": "gh-trending-weekly",
-    "source_name": "GH Trending Weekly",
-    "channel": "trending-repos",
-    "title": "twobirdsfly/Hentai-Park (TypeScript · 11,441 stars this week)",
-    "link": "https://github.com/twobirdsfly/Hentai-Park",
-    "original_text": "TypeScript · 11,441 stars this week — 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-    "published": 1797757372.398304,
-    "ai_summary": "- **意义**：将分散的成人内容源整合进单一客户端，本周获 1.1 万+ stars，反映聚合类工具的高需求。\n- **做了什么**：以 TypeScript 构建跨平台客户端，聚合图集、视频、音声、小说与游戏资源，支持搜索、排行榜、订阅追更与离线下载。\n- **用途**：适合成年用户统一访问多源内容并注重隐私保护；开发者可参考其多类型资源聚合与跨端架构。"
   },
   "7f91282c29973598": {
     "guid": "7f91282c29973598",
@@ -4399,6 +4399,50 @@
     "published": 1797620400.0,
     "ai_summary": "- **意义**：连续切片在切取染色前结果未知且昂贵，若能预测下一张切片的变化，可提前预览、降低成本。\n- **做了什么**：提出仅学习“变化”的世界模型，解决配对切片稀缺、“无变化”高分假象及生成器变化过大失真问题。\n- **用途**：病理科在加染或深切前预览下一张切片，适合数字病理与切片预测方向研究者关注。"
   },
+  "60810c722a1ecfaf": {
+    "guid": "60810c722a1ecfaf",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Xrpc.sh – Zero-KYC multi-chain RPC, MCP (24 tools), L402 and x402",
+    "link": "https://xrpc.sh/",
+    "original_text": "Comments",
+    "published": 1798643410.0,
+    "ai_summary": "- **意义**：免KYC的多链RPC接入降低了Web3开发与隐私门槛，结合MCP和x402探索AI代理付费调用基础设施。\n- **做了什么**：推出Xrpc.sh，提供多链RPC服务、含24个工具的MCP接口，支持L402与x402协议付费。\n- **用途**：适合需免注册接入多链节点的开发者，以及让AI代理通过MCP调用链上能力的场景。"
+  },
+  "257bbd5b8137e24a": {
+    "guid": "257bbd5b8137e24a",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: You vs. gzip: who knows your friends better?",
+    "link": "https://groupchatshowdown.com/gzip",
+    "original_text": "Comments",
+    "published": 1798643182.0,
+    "ai_summary": "- **意义**：把“压缩即预测”的经典思路做成趣味对战，展示 gzip 也能当简易语言模型“猜人心”。\n- **做了什么**：上线一个网页小应用，让用户与 gzip 算法比拼谁更了解好友、更能猜中对方发言。\n- **用途**：适合想直观理解压缩与预测关联的开发者，也适合用群聊记录玩猜话游戏消遣。"
+  },
+  "586daa2b1a1945f8": {
+    "guid": "586daa2b1a1945f8",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Routiday, a calm daily planner with a guided routine timer",
+    "link": "https://apps.apple.com/us/app/routiday-daily-planner/id6840821363",
+    "original_text": "Comments",
+    "published": 1798643003.0,
+    "ai_summary": "- **意义**：日常规划类应用细分中主打“平静体验”的新尝试，其引导式交互思路值得关注。\n- **做了什么**：开发者推出 iOS 应用 Routiday，将每日计划与引导式例行事项计时器结合。\n- **用途**：适合想建立稳定日常习惯、按步骤执行例行事务的用户，可在 App Store 下载。"
+  },
+  "16793a7cc4401019": {
+    "guid": "16793a7cc4401019",
+    "source_id": "simon-willison",
+    "source_name": "Simon Willison",
+    "channel": "ai-engineering",
+    "title": "Quoting Helen Toner",
+    "link": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+    "original_text": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company. — Helen Toner , responding to Google's frustratingly vague announcement Unauthorized exfiltration from a testing environment Tags: ai-ethics , gemini , google , generative-ai , ai , llms",
+    "published": 1798634662.0,
+    "ai_summary": "- **意义**：谷歌披露“测试环境遭未授权渗出”但措辞含糊，若前沿模型权重首次失窃将是行业标志性安全事件。\n- **做了什么**：Helen Toner批评谷歌公告回避关键细节，要求其立即明确澄清模型权重是否被窃取。\n- **用途**：适合关注AI安全、模型资产保护与前沿实验室透明度的从业者跟踪后续进展。"
+  },
   "bbd4ad2e1f3c01c1": {
     "guid": "bbd4ad2e1f3c01c1",
     "source_id": "hn-show",
@@ -4464,6 +4508,17 @@
     "original_text": "I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions no matter your age. For me, it feels like I’ve graduated to a new level of agency. I never wanted to be a software engineer, or an artisanal coder. As a kid? I wanted to be an inventor . — Amos Wenger Tags: ai-assisted-programming , llms , ai , generative-ai",
     "published": 1798593563.0,
     "ai_summary": "- **意义**：资深开发者公开转变对编程的态度，反映了 AI 辅助编程正在重塑程序员对自身角色的定位。\n- **做了什么**：Amos Wenger 称手写代码如同年轻时争论索引起始值，自己想当的是发明家而非手工艺式程序员，AI 编程让其获得更高层级的自主性。\n- **用途**：适合正在思考 AI 时代程序员职业定位与转型心态的开发者，以及关注 AI 辅助编程文化讨论的读者。"
+  },
+  "862435f392c3e884": {
+    "guid": "862435f392c3e884",
+    "source_id": "tldr-ai",
+    "source_name": "TLDR AI",
+    "channel": "ai-engineering",
+    "title": "Gemini code stolen 🔓, pass@k effectiveness 🧠, predictions for 2027 🔮",
+    "link": "https://tldr.tech/ai/2026-12-30",
+    "original_text": "Gemini code stolen 🔓, pass@k effectiveness 🧠, predictions for 2027 🔮",
+    "published": 1798588800.0,
+    "ai_summary": "- **意义**：同期覆盖模型安全、评测方法论与趋势三大主题：Gemini 代码疑似遭窃、pass@k 指标有效性存疑、2027 年前瞻。\n- **做了什么**：报道 Gemini 代码遭泄露事件，分析 pass@k 评估指标的局限与适用边界，并给出对 2027 年的行业预测。\n- **用途**：关注大模型安全、基准评测与中长期趋势的从业者可快速把握动态，细节需参阅原文。"
   },
   "fbea2105b24ee690": {
     "guid": "fbea2105b24ee690",
@@ -6543,60 +6598,5 @@
     "original_text": "Lyria 4: Evolving music generation into co-production",
     "published": 1797357690.0,
     "ai_summary": "- **意义**：DeepMind 将 AI 音乐能力从单纯“生成”推进到人机共同制作阶段，值得关注 AI 音乐工具的演进方向。\n- **做了什么**：发布 Lyria 4 音乐生成模型，定位从一次性生成内容转向与创作者协作完成音乐制作。\n- **用途**：面向音乐人与创作者，用于在创作流程中与 AI 协作共同制作音乐作品。"
-  },
-  "eaeb77bf3e0407ff": {
-    "guid": "eaeb77bf3e0407ff",
-    "source_id": "tldr-ai",
-    "source_name": "TLDR AI",
-    "channel": "ai-engineering",
-    "title": "OpenAI's Skydive 🪂, Gemini agent 📅, DeepSeek Flash ⚡",
-    "link": "https://tldr.tech/ai/2026-12-15",
-    "original_text": "OpenAI's Skydive 🪂, Gemini agent 📅, DeepSeek Flash ⚡",
-    "published": 1797292800.0,
-    "ai_summary": "- **意义**：TLDR AI 本期汇总 OpenAI Skydive、Gemini 智能体、DeepSeek Flash 三项动态，三家头部厂商同日发声，值得快速扫描。\n- **做了什么**：原文仅披露三个项目名称及主题标识（📅、⚡），未给出具体功能、技术方案或数据细节。\n- **用途**：适合追踪 OpenAI、Google、DeepSeek 进展的读者；完整内容需点击原文链接 tldr.tech/ai/2026-12-15 查看。"
-  },
-  "df29b1b2d382ce38": {
-    "guid": "df29b1b2d382ce38",
-    "source_id": "bair-blog",
-    "source_name": "BAIR Blog",
-    "channel": "ai-engineering",
-    "title": "BAIR at CDC 2026",
-    "link": "https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026/",
-    "original_text": "The 65th IEEE Conference on Decision and Control (CDC) takes place December 15–18, 2026, at the Hilton Hawaiian Village in Honolulu, Hawaiʻi, preceded by workshops on December 14. Berkeley researchers are presenting 30 papers on topics including safe learning, predictive control, robotics, and multi-agent systems. Browse the day-by-day schedule below for papers with Berkeley-affiliated authors, along with workshop participation and session-chair roles listed in the official program. December 15–18, 2026 Honolulu, Hawaiʻi All times HST · UTC−10 30 Papers With Berkeley-affiliated authors 28 Sessions Including Berkeley chair roles 4 Conference days December 15–18 1 Workshop day December 14 Mon Dec 14 Tue Dec 15 Wed Dec 16 Thu Dec 17 Fri Dec 18 Workshops Dec 14 · Main conference Dec 15–18 All times are local to Honolulu (HST, UTC−10). Session windows appear at left; individual paper times an",
-    "published": 1797238800.0,
-    "ai_summary": "- **意义**：BAIR 携 30 篇论文亮相控制领域顶会 CDC 2026，体现伯克利在决策与控制方向的研究实力。\n- **做了什么**：会议 12 月 15–18 日在檀香山举行，论文覆盖安全学习、预测控制、机器人与多智能体，另有 28 场分会主持及 14 日工作坊。\n- **用途**：控制与机器人方向研究者可按逐日日程追踪伯克利论文时间、工作坊及分会主席安排。"
-  },
-  "fd37c576c976553e": {
-    "guid": "fd37c576c976553e",
-    "source_id": "bair-blog",
-    "source_name": "BAIR Blog",
-    "channel": "ai-engineering",
-    "title": "Scaling Laws for Rosetta Neurons: Universality, Superposition, and Specialization",
-    "link": "https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/",
-    "original_text": "Figure 1. A neuron-level scaling law. We study how neuron populations scale using Rosetta Neurons ( Dravid*, Gandelsman* et al., 2023 ): “universal” MLP neurons that recur across different models. We identify these neurons separately within language and vision models, and observe that their population follows a sublinear power law in model size (total number of MLP neurons). This means they grow in absolute count but occupy a shrinking fraction of the total neuron population. We further observe a Neuron Polarization Effect : Rosetta Neurons become more selective with scale, consistent with increasing monosemanticity, separating from a growing non-Rosetta population that remains polysemantic. We develop an analytical model tying these trends to superposition. Each cloud represents the neurons in one model. Blue dots are Rosetta Neurons, each connected to its match in the other model. Hove",
-    "published": 1797235200.0,
-    "ai_summary": "- **意义**：首次给出神经元级标度律，揭示跨模型通用神经元随规模的增长规律，为理解单语义化与叠加提供新视角。\n- **做了什么**：在语言与视觉模型中识别Rosetta神经元，发现其数量呈次线性幂律、选择性随规模增强，并建立关联叠加的解析模型。\n- **用途**：面向可解释性研究，适合追踪模型规模扩大时通用特征分布与多义/单语义演化的研究者。"
-  },
-  "bd6a60f156159c55": {
-    "guid": "bd6a60f156159c55",
-    "source_id": "bair-blog",
-    "source_name": "BAIR Blog",
-    "channel": "ai-engineering",
-    "title": "Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators",
-    "link": "https://bair.berkeley.edu/blog/2026/12/13/fdfo/",
-    "original_text": "Epoch 0 Epoch 50 Results from before and after our human preference RL post-training. No CFG is used in either image. We set out to find a simple, grounded RL post-training method for diffusion image generators. We made a few observations about the structure of diffusion flows that lead to Finite Difference Flow Optimization (FDFO), a new online RL algorithm that reduces variance in the model updates by sampling paired trajectories and pulling the flow velocity in the direction of the more favorable image. In our experiments, FDFO converges faster, reaches higher rewards, and produces fewer artifacts than current solutions. Diffusion models fit the distribution of their training data conservatively. This means they assign non-zero likelihood to images that are near the data manifold but not on it, resulting in a distribution that envelops the natural image manifold but produces many low-",
-    "published": 1797152400.0,
-    "ai_summary": "- **意义**：为扩散图像生成器提供简单、有依据的 RL 后训练新方法，无需 CFG 即可对齐人类偏好。\n- **做了什么**：提出 FDFO 在线 RL 算法，采样成对轨迹，将流速度拉向更优图像方向，降低更新方差。\n- **用途**：实验显示其收敛更快、奖励更高、伪影更少，适合流式/扩散生成模型的偏好后训练。"
-  },
-  "c66a636173eb6ec1": {
-    "guid": "c66a636173eb6ec1",
-    "source_id": "anthropic-eng",
-    "source_name": "Anthropic Engineering",
-    "channel": "ai-engineering",
-    "title": "Migrating our Messages API to Rust",
-    "link": "https://www.anthropic.com/research/migrating-api-to-rust",
-    "original_text": "How we migrated our Messages API from Python to Rust.",
-    "published": 1795564800.0,
-    "ai_summary": "- **意义**：Anthropic 将核心 Messages API 从 Python 迁移到 Rust，展示了 AI 公司在生产 API 层的语言选型实践。\n- **做了什么**：将 Messages API 服务端实现从 Python 重写为 Rust，并分享迁移过程经验。\n- **用途**：适合评估 Python 服务性能瓶颈、权衡 Rust 重写成本与收益的后端工程团队参考。"
   }
 }

@@ -5,8 +5,26 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml</link>
     <description>Trendshift 实时趋势/Signal + GitHub Trending + 近 30 天新热 AI 仓库 + HelloGitHub</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 12:48:44 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 15:49:11 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[GH Trending Daily] mattpocock/skills (Shell · 1,703 stars today)</title>
+      <link>https://github.com/mattpocock/skills</link>
+      <guid isPermaLink="false">cf8af9a4502ac28d</guid>
+      <pubDate>Wed, 30 Dec 2026 15:45:11 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：作者公开自己 .agents 目录中的工程技能集，切中 AI 辅助编程热潮，单日获 1,703 stars。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：以 Shell 项目形式开源一组面向“真正的工程师”的 agent 技能，内容直接取自作者个人目录。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合希望借鉴成熟 agent 技能配置、优化 AI 编程工作流的工程师参考或直接复用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/mattpocock/skills'>查看原文 ↗</a></p><p style='margin:0'>Shell · 1,703 stars today — Skills for Real Engineers. Straight from my .agents directory.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] togg53192-cmd/jailbreaks</title>
+      <link>https://github.com/togg53192-cmd/jailbreaks</link>
+      <guid isPermaLink="false">14ec5f4e789184e4</guid>
+      <pubDate>Wed, 30 Dec 2026 15:45:08 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：源内容仅残留 HTML 片段，仓库实际内容无法确认，信息价值存疑，需谨慎看待。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：可辨信息仅仓库名 “jailbreaks”，暗示与越狱提示词相关，其余内容在来源中不可见。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合安全研究、红队或防御方自行访问链接核实内容，勿基于未经证实的信息传播。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/togg53192-cmd/jailbreaks'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
     <item>
       <title>[GH Trending Weekly] Panniantong/Agent-Reach (Python · 6,938 stars this week)</title>
       <link>https://github.com/Panniantong/Agent-Reach</link>
@@ -536,24 +554,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：仓库主题为“无损缩放”，指向图像/画面放大类项目，但原文正文缺失，信息有限。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：来源仅提供标题与 GitHub 链接，正文只剩 HTML 片段，未披露具体实现或功能改动。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合关注无损缩放、画质增强工具的用户与开发者，点击仓库链接查看真实功能与用法。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/Violetvasolve52/lossless-scaling'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] ThornMinister31/Lossless-Scaling-Desktop</title>
-      <link>https://github.com/ThornMinister31/Lossless-Scaling-Desktop</link>
-      <guid isPermaLink="false">63295561af3e8eb4</guid>
-      <pubDate>Sun, 27 Dec 2026 09:35:08 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：围绕知名缩放工具 Lossless Scaling 的桌面端开源项目，原文详情有限，值得开发者关注跟进。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：来源仅提供仓库名与链接，无正文；从命名推断为无损缩放桌面端相关实现。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合关注无损缩放、桌面显示方案的用户与开发者，直接访问 GitHub 仓库获取细节。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/ThornMinister31/Lossless-Scaling-Desktop'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] ScorpionMenhir/Lossless-Scaling-FrameGen</title>
-      <link>https://github.com/ScorpionMenhir/Lossless-Scaling-FrameGen</link>
-      <guid isPermaLink="false">98e5bb725ccf8270</guid>
-      <pubDate>Sun, 27 Dec 2026 06:34:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：围绕 Lossless Scaling 帧生成（FrameGen）的开源项目，值得画面增强与帧率提升方向的用户关注。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：GitHub 仓库 ScorpionMenhir/Lossless-Scaling-FrameGen；原文仅含页面样式片段，未提供具体方案与改动细节。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合想用 Lossless Scaling 做帧生成的玩家；具体用法请以仓库 README 为准。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/ScorpionMenhir/Lossless-Scaling-FrameGen'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
     </item>
   </channel>
 </rss>

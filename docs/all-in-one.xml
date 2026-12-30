@@ -5,8 +5,53 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml</link>
     <description>精选 AI 一手信源与趋势仓库订阅源（Trendshift / GitHub Trending / HF Daily Papers / 模型与工程博客），每条保留原文并附 GLM-5.3-Flash 结构化中文导读。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 12:48:44 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 15:49:11 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[GH Trending Daily] mattpocock/skills (Shell · 1,703 stars today)</title>
+      <link>https://github.com/mattpocock/skills</link>
+      <guid isPermaLink="false">cf8af9a4502ac28d</guid>
+      <pubDate>Wed, 30 Dec 2026 15:45:11 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：作者公开自己 .agents 目录中的工程技能集，切中 AI 辅助编程热潮，单日获 1,703 stars。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：以 Shell 项目形式开源一组面向“真正的工程师”的 agent 技能，内容直接取自作者个人目录。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合希望借鉴成熟 agent 技能配置、优化 AI 编程工作流的工程师参考或直接复用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/mattpocock/skills'>查看原文 ↗</a></p><p style='margin:0'>Shell · 1,703 stars today — Skills for Real Engineers. Straight from my .agents directory.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] togg53192-cmd/jailbreaks</title>
+      <link>https://github.com/togg53192-cmd/jailbreaks</link>
+      <guid isPermaLink="false">14ec5f4e789184e4</guid>
+      <pubDate>Wed, 30 Dec 2026 15:45:08 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：源内容仅残留 HTML 片段，仓库实际内容无法确认，信息价值存疑，需谨慎看待。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：可辨信息仅仓库名 “jailbreaks”，暗示与越狱提示词相关，其余内容在来源中不可见。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合安全研究、红队或防御方自行访问链接核实内容，勿基于未经证实的信息传播。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/togg53192-cmd/jailbreaks'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Xrpc.sh – Zero-KYC multi-chain RPC, MCP (24 tools), L402 and x402</title>
+      <link>https://xrpc.sh/</link>
+      <guid isPermaLink="false">60810c722a1ecfaf</guid>
+      <pubDate>Wed, 30 Dec 2026 15:10:10 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：免KYC的多链RPC接入降低了Web3开发与隐私门槛，结合MCP和x402探索AI代理付费调用基础设施。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：推出Xrpc.sh，提供多链RPC服务、含24个工具的MCP接口，支持L402与x402协议付费。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合需免注册接入多链节点的开发者，以及让AI代理通过MCP调用链上能力的场景。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://xrpc.sh/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: You vs. gzip: who knows your friends better?</title>
+      <link>https://groupchatshowdown.com/gzip</link>
+      <guid isPermaLink="false">257bbd5b8137e24a</guid>
+      <pubDate>Wed, 30 Dec 2026 15:06:22 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：把“压缩即预测”的经典思路做成趣味对战，展示 gzip 也能当简易语言模型“猜人心”。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：上线一个网页小应用，让用户与 gzip 算法比拼谁更了解好友、更能猜中对方发言。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合想直观理解压缩与预测关联的开发者，也适合用群聊记录玩猜话游戏消遣。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://groupchatshowdown.com/gzip'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Routiday, a calm daily planner with a guided routine timer</title>
+      <link>https://apps.apple.com/us/app/routiday-daily-planner/id6840821363</link>
+      <guid isPermaLink="false">586daa2b1a1945f8</guid>
+      <pubDate>Wed, 30 Dec 2026 15:03:23 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：日常规划类应用细分中主打“平静体验”的新尝试，其引导式交互思路值得关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：开发者推出 iOS 应用 Routiday，将每日计划与引导式例行事项计时器结合。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合想建立稳定日常习惯、按步骤执行例行事务的用户，可在 App Store 下载。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://apps.apple.com/us/app/routiday-daily-planner/id6840821363'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[GH Trending Weekly] Panniantong/Agent-Reach (Python · 6,938 stars this week)</title>
       <link>https://github.com/Panniantong/Agent-Reach</link>
@@ -51,6 +96,15 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Cursor 官方推出插件规范，为其编辑器扩展生态建立统一标准，单日 2,631 星反映社区关注度极高。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：以 TypeScript 发布 Cursor 插件规范文档及配套官方插件集合。</p>
 <p style='margin:4px 0'><strong>用途</strong>：开发者可参照规范开发插件或直接安装官方插件，扩展 Cursor 功能；适合 Cursor 用户与扩展开发者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/cursor/plugins'>查看原文 ↗</a></p><p style='margin:0'>TypeScript · 2,631 stars today — Cursor plugin specification and official plugins</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Simon Willison] Quoting Helen Toner</title>
+      <link>https://simonwillison.net/2026/Dec/30/helen-toner/</link>
+      <guid isPermaLink="false">16793a7cc4401019</guid>
+      <pubDate>Wed, 30 Dec 2026 12:44:22 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：谷歌披露“测试环境遭未授权渗出”但措辞含糊，若前沿模型权重首次失窃将是行业标志性安全事件。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：Helen Toner批评谷歌公告回避关键细节，要求其立即明确澄清模型权重是否被窃取。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合关注AI安全、模型资产保护与前沿实验室透明度的从业者跟踪后续进展。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/30/helen-toner/'>查看原文 ↗</a></p><p style='margin:0'>If Google&#x27;s model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company. — Helen Toner , responding to Google&#x27;s frustratingly vague announcement Unauthorized exfiltration from a testing environment Tags: ai-ethics , gemini , google , generative-ai , ai , llms</p></div>]]></description>
     </item>
     <item>
       <title>[HN Show] Show HN: Canvas-Pulse – MCP Server for Canvas/WebGL Frame and UI Debugging</title>
@@ -177,6 +231,15 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：正文抓取失败，仅获取到仓库名 git-wallet/gitwallet，无法确认项目核心价值。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：本次仅得到仓库标识与链接，未获取有效描述、改动点或技术方案信息。</p>
 <p style='margin:4px 0'><strong>用途</strong>：如需了解详情请访问 GitHub 链接核实；对 Git 与钱包结合方向感兴趣者可自行查阅。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/git-wallet/gitwallet'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[TLDR AI] Gemini code stolen 🔓, pass@k effectiveness 🧠, predictions for 2027 🔮</title>
+      <link>https://tldr.tech/ai/2026-12-30</link>
+      <guid isPermaLink="false">862435f392c3e884</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：同期覆盖模型安全、评测方法论与趋势三大主题：Gemini 代码疑似遭窃、pass@k 指标有效性存疑、2027 年前瞻。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：报道 Gemini 代码遭泄露事件，分析 pass@k 评估指标的局限与适用边界，并给出对 2027 年的行业预测。</p>
+<p style='margin:4px 0'><strong>用途</strong>：关注大模型安全、基准评测与中长期趋势的从业者可快速把握动态，细节需参阅原文。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：TLDR AI）· <a href='https://tldr.tech/ai/2026-12-30'>查看原文 ↗</a></p><p style='margin:0'>Gemini code stolen 🔓, pass@k effectiveness 🧠, predictions for 2027 🔮</p></div>]]></description>
     </item>
     <item>
       <title>[Simon Willison] Datasette video advent calendar retrospective</title>
@@ -865,69 +928,6 @@ Latent scene representations have emerged as a promising alternative for novel v
 <p style='margin:4px 0'><strong>做了什么</strong>：基于 Rust 和 GPUI 开发，支持标签页、双窗格、全盘搜索、空格键快速预览及批量重命名。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合追求流畅体验的 Windows 用户进行文件浏览、全盘检索与批量整理，可作为日常文件管理工具。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HelloGitHub）· <a href='https://github.com/Koimsurai/Arke'>查看原文 ↗</a></p><p style='margin:0'>流畅不卡的 Windows 文件管理器
 这是一款基于 Rust 和 GPUI 开发的 Windows 文件管理器，支持标签页、双窗格、全盘搜索、空格键快速预览和批量重命名等功能。它是将目录读取、搜索和</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Apricus – A new open-source browser engine</title>
-      <link>https://github.com/hey-arofia/apricus-engine</link>
-      <guid isPermaLink="false">79a88f8e0ccc358b</guid>
-      <pubDate>Mon, 28 Dec 2026 08:06:19 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：浏览器引擎长期由少数大厂主导，新开源引擎为技术生态多样性提供新尝试。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：开发者发布全新开源浏览器引擎 Apricus，代码托管于 GitHub 开放共建。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合关注浏览器内核、Web 渲染技术的开发者试用、研究与参与贡献。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/hey-arofia/apricus-engine'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] gary23w/f-ck_data_brokers</title>
-      <link>https://github.com/gary23w/f-ck_data_brokers</link>
-      <guid isPermaLink="false">ff56136787cf89c5</guid>
-      <pubDate>Mon, 28 Dec 2026 06:37:08 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：项目名称直接对标数据经纪商行业，切中个人信息被批量收集出售的隐私痛点；登上 Trendshift 说明其为 GitHub 热门项目。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：以“对抗数据经纪商”为主题；原文仅抓取到 HTML 片段，未提供具体技术方案与功能描述，无法进一步确认。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合在意个人信息被数据经纪商采集与转售的用户；详情建议直接访问 GitHub 仓库查阅 README。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/gary23w/f-ck_data_brokers'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Build Full-Stack Web Apps with a Systems Language – Ziex v0.2.0</title>
-      <link>https://github.com/ziex-dev/ziex/releases/tag/v0.2.0</link>
-      <guid isPermaLink="false">12bb45dde6673010</guid>
-      <pubDate>Mon, 28 Dec 2026 04:41:36 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：探索用系统级语言统一全栈 Web 开发，为 Web 框架的语言选型提供新思路。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：发布 Ziex v0.2.0，主打以系统语言构建全栈 Web 应用。</p>
-<p style='margin:4px 0'><strong>用途</strong>：想用系统语言做 Web 全栈开发的开发者，可通过 GitHub release 了解详情。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/ziex-dev/ziex/releases/tag/v0.2.0'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] linjiejim/ohmwork</title>
-      <link>https://github.com/linjiejim/ohmwork</link>
-      <guid isPermaLink="false">cd1f1291612f3ad4</guid>
-      <pubDate>Mon, 28 Dec 2026 03:36:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：原文仅残留网页 HTML 标签，正文缺失，暂无法判断该项目的核心价值。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：仅可确认仓库名为 linjiejim/ohmwork 及其 GitHub 链接，技术细节未知。</p>
-<p style='margin:4px 0'><strong>用途</strong>：感兴趣者可直接访问 https://github.com/linjiejim/ohmwork 查看 README 了解详情。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/linjiejim/ohmwork'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] dkaraush/tinyasr</title>
-      <link>https://github.com/dkaraush/tinyasr</link>
-      <guid isPermaLink="false">3b09a1feafa46d32</guid>
-      <pubDate>Mon, 28 Dec 2026 03:36:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：tinyasr 是主打轻量化的开源语音识别（ASR）项目，对低资源场景下的语音转文字有参考价值。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提供小型化语音转文字工具；原文未披露具体模型架构、参数量或性能数据。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合需要在本地或边缘设备部署语音识别的开发者，可访问 GitHub 仓库获取代码与用法。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/dkaraush/tinyasr'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] TG-Twilight/AWAvenue-Ads-Rule</title>
-      <link>https://github.com/TG-Twilight/AWAvenue-Ads-Rule</link>
-      <guid isPermaLink="false">b426cb907bb0e386</guid>
-      <pubDate>Mon, 28 Dec 2026 03:36:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：一个持续维护的开源广告拦截规则库，为各类去广告工具提供统一规则源，值得关注。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：TG-Twilight 在 GitHub 发布并维护 AWAvenue-Ads-Rule 广告规则列表项目。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合需要订阅广告拦截规则、搭建去广告网络环境的用户与运维者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/TG-Twilight/AWAvenue-Ads-Rule'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] 0x0funky/agent-sprite-forge</title>
-      <link>https://github.com/0x0funky/agent-sprite-forge</link>
-      <guid isPermaLink="false">d0890e2973e29a99</guid>
-      <pubDate>Mon, 28 Dec 2026 03:36:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该项目以 agent + sprite（精灵图/像素素材）生成为主题登上 Trendshift 日榜，方向受社区关注。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：原文仅含仓库名与链接片段，未披露具体技术方案、功能或改动细节。</p>
-<p style='margin:4px 0'><strong>用途</strong>：需为 AI agent 定制视觉素材的开发者可访问仓库查看 README 与示例后再评估采用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/0x0funky/agent-sprite-forge'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
     </item>
   </channel>
 </rss>

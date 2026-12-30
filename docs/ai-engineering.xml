@@ -5,8 +5,44 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml</link>
     <description>Simon Willison / Lil'Log / Anthropic Eng / DeepMind / Google Research / BAIR / TLDR AI / Ollama / HN / r/LocalLLaMA</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 12:48:44 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 15:49:11 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[HN Show] Show HN: Xrpc.sh – Zero-KYC multi-chain RPC, MCP (24 tools), L402 and x402</title>
+      <link>https://xrpc.sh/</link>
+      <guid isPermaLink="false">60810c722a1ecfaf</guid>
+      <pubDate>Wed, 30 Dec 2026 15:10:10 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：免KYC的多链RPC接入降低了Web3开发与隐私门槛，结合MCP和x402探索AI代理付费调用基础设施。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：推出Xrpc.sh，提供多链RPC服务、含24个工具的MCP接口，支持L402与x402协议付费。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合需免注册接入多链节点的开发者，以及让AI代理通过MCP调用链上能力的场景。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://xrpc.sh/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: You vs. gzip: who knows your friends better?</title>
+      <link>https://groupchatshowdown.com/gzip</link>
+      <guid isPermaLink="false">257bbd5b8137e24a</guid>
+      <pubDate>Wed, 30 Dec 2026 15:06:22 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：把“压缩即预测”的经典思路做成趣味对战，展示 gzip 也能当简易语言模型“猜人心”。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：上线一个网页小应用，让用户与 gzip 算法比拼谁更了解好友、更能猜中对方发言。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合想直观理解压缩与预测关联的开发者，也适合用群聊记录玩猜话游戏消遣。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://groupchatshowdown.com/gzip'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Routiday, a calm daily planner with a guided routine timer</title>
+      <link>https://apps.apple.com/us/app/routiday-daily-planner/id6840821363</link>
+      <guid isPermaLink="false">586daa2b1a1945f8</guid>
+      <pubDate>Wed, 30 Dec 2026 15:03:23 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：日常规划类应用细分中主打“平静体验”的新尝试，其引导式交互思路值得关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：开发者推出 iOS 应用 Routiday，将每日计划与引导式例行事项计时器结合。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合想建立稳定日常习惯、按步骤执行例行事务的用户，可在 App Store 下载。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://apps.apple.com/us/app/routiday-daily-planner/id6840821363'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Simon Willison] Quoting Helen Toner</title>
+      <link>https://simonwillison.net/2026/Dec/30/helen-toner/</link>
+      <guid isPermaLink="false">16793a7cc4401019</guid>
+      <pubDate>Wed, 30 Dec 2026 12:44:22 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：谷歌披露“测试环境遭未授权渗出”但措辞含糊，若前沿模型权重首次失窃将是行业标志性安全事件。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：Helen Toner批评谷歌公告回避关键细节，要求其立即明确澄清模型权重是否被窃取。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合关注AI安全、模型资产保护与前沿实验室透明度的从业者跟踪后续进展。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/30/helen-toner/'>查看原文 ↗</a></p><p style='margin:0'>If Google&#x27;s model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company. — Helen Toner , responding to Google&#x27;s frustratingly vague announcement Unauthorized exfiltration from a testing environment Tags: ai-ethics , gemini , google , generative-ai , ai , llms</p></div>]]></description>
+    </item>
     <item>
       <title>[HN Show] Show HN: Canvas-Pulse – MCP Server for Canvas/WebGL Frame and UI Debugging</title>
       <link>https://github.com/gurneev-singh/canvas-pulse-mcp</link>
@@ -60,6 +96,15 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：资深开发者公开转变对编程的态度，反映了 AI 辅助编程正在重塑程序员对自身角色的定位。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：Amos Wenger 称手写代码如同年轻时争论索引起始值，自己想当的是发明家而非手工艺式程序员，AI 编程让其获得更高层级的自主性。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合正在思考 AI 时代程序员职业定位与转型心态的开发者，以及关注 AI 辅助编程文化讨论的读者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/30/amos-wenger/'>查看原文 ↗</a></p><p style='margin:0'>I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions no matter your age. For me, it feels like I’ve graduated to a new level of agency. I never wanted to be a software engineer, or an artisanal coder. As a kid? I wanted to be an inventor . — Amos Wenger Tags: ai-assisted-programming , llms , ai , generative-ai</p></div>]]></description>
+    </item>
+    <item>
+      <title>[TLDR AI] Gemini code stolen 🔓, pass@k effectiveness 🧠, predictions for 2027 🔮</title>
+      <link>https://tldr.tech/ai/2026-12-30</link>
+      <guid isPermaLink="false">862435f392c3e884</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：同期覆盖模型安全、评测方法论与趋势三大主题：Gemini 代码疑似遭窃、pass@k 指标有效性存疑、2027 年前瞻。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：报道 Gemini 代码遭泄露事件，分析 pass@k 评估指标的局限与适用边界，并给出对 2027 年的行业预测。</p>
+<p style='margin:4px 0'><strong>用途</strong>：关注大模型安全、基准评测与中长期趋势的从业者可快速把握动态，细节需参阅原文。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：TLDR AI）· <a href='https://tldr.tech/ai/2026-12-30'>查看原文 ↗</a></p><p style='margin:0'>Gemini code stolen 🔓, pass@k effectiveness 🧠, predictions for 2027 🔮</p></div>]]></description>
     </item>
     <item>
       <title>[Simon Willison] Datasette video advent calendar retrospective</title>
@@ -501,51 +546,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：个人开发者借助 ChatGPT 建站工具快速发布定制网页游戏，展示 AI 降低应用开发门槛的潜力。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：作者为孩子制作了一款名为 Chess in the Park 的国际象棋网页游戏，并通过 chatgpt.site 托管发布。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合亲子对弈或儿童国际象棋启蒙；想快速搭建个性化网页应用的用户可作参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://chess-in-the-park.crisp-rain-5916.chatgpt.site'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Simon Willison] Publishing Git repos with a static site generator</title>
-      <link>https://simonwillison.net/2026/Dec/27/git-repos-static/</link>
-      <guid isPermaLink="false">5cf347f3f05ad254</guid>
-      <pubDate>Sun, 27 Dec 2026 12:25:25 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：证明无需 GitHub 等动态服务，仅靠静态文件即可对外提供 Git 仓库，摆脱平台依赖。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：Alex Chan 借助 Git 的 “dumb protocol”，将公开项目从 GitHub 迁移到自有静态托管，以 HTTP 静态文件提供只读仓库。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合想自主托管开源项目、简化基础设施或降低对代码托管平台依赖的开发者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/27/git-repos-static/'>查看原文 ↗</a></p><p style='margin:0'>Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git&#x27;s &quot; dumb protocol &quot;, which supports serving a read-only copy of a repository using static file served over HTTP. Via Lobste.rs Tags: git , open-source</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Simon Willison] Endings and Beginnings</title>
-      <link>https://simonwillison.net/2026/Dec/27/endings-and-beginnings/</link>
-      <guid isPermaLink="false">119d46c081794c62</guid>
-      <pubDate>Sun, 27 Dec 2026 11:54:04 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Armin Ronacher 年终复盘智能体工程现状，Simon Willison 转评并认同其核心隐忧。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：回顾智能体工程走向，指出选择退出的资深开发者恰是引导方向最需要的经验来源。</p>
-<p style='margin:4px 0'><strong>用途</strong>：关注 AI 对 Python/Rust/JavaScript 等开源社区冲击的开发者与维护者值得一读。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/27/endings-and-beginnings/'>查看原文 ↗</a></p><p style='margin:0'>Endings and Beginnings Armin Ronacher&#x27;s end-of-year review of the current state of agentic engineering and what needs to come next. There&#x27;s a lot to think about in this one. I share Armin&#x27;s concern that the people who have opted out of this new world are the people who&#x27;s voices and experience are most needed to help guide us all in the right direction: Many of the people I worked with, learned from and spent time with have made the opposite choice. To many of my former colleagues I have lost the plot, and some of what I’m writing will look silly to them. I’m writing it anyway, because this technology is about to have a painful impact on the communities I call my home. It does not matter if it’s Python, Rust or JavaScript, all of them will be affected. [...] The fight of the Open Source and Free Software communities for freely available software under liberal licenses was an important one</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Quartz Key Sounds</title>
-      <link>https://onekeystroke.com/sounds/quartz</link>
-      <guid isPermaLink="false">bbd7ec55ca62f48f</guid>
-      <pubDate>Sun, 27 Dec 2026 10:33:09 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Show HN 亮相的 Quartz Key Sounds 是 onekeystroke.com 上的按键音效项目，关注打字音效的用户值得一看。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：作者上线了名为 Quartz 的键盘敲击音效页面；来源仅含标题，具体技术方案未提及。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合想试听、挑选按键音效的用户访问链接体验；细节需自行查看原页面。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://onekeystroke.com/sounds/quartz'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Simon Willison] You Can't Force People to Fix Things: An Interview with Colin Percival</title>
-      <link>https://simonwillison.net/2026/Dec/27/hn-51072289/</link>
-      <guid isPermaLink="false">865ba18d04a5159f</guid>
-      <pubDate>Sun, 27 Dec 2026 10:05:56 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Simon Willison 指出编程代理大幅降低了重构成本，从根本上改变了“技术债换开发速度”的传统权衡逻辑。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：作者分享实践：用一句提示词让代理把方法重构为新类、同步更新测试、文档及所有调用点，作为“支线任务”稍后审查。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合关注 AI 辅助开发与技术债管理的工程师，可将重构交由代理异步执行，容忍技术债的阈值可显著下调。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/27/hn-51072289/'>查看原文 ↗</a></p><p style='margin:0'>My comment on You Can&#x27;t Force People to Fix Things: An Interview with Colin Percival — Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down. It used to be that taking on technical debt was a development time trade off: the whole point of accumulating it was for a short term advantage in exchange for paying it down later on. Now, telling an agent to &quot;restructure that method into a new class, then update the tests and docs and all points that use it&quot; is a prompt, it can run as a side quest and I can review the resulting work a few minutes later. Tags: technical-debt , hacker-news , coding-agents</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Hacker News with the missing slop button</title>
-      <link>https://sloppy.news</link>
-      <guid isPermaLink="false">678604fb6fea5fb8</guid>
-      <pubDate>Sun, 27 Dec 2026 07:18:43 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：回应 HN 社区对 AI 生成垃圾内容（slop）泛滥的不满，提供第三方过滤方案。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：基于 Hacker News 做了一个改版界面，添加标题所称“缺失的 slop 按钮”，用于处理低质 AI 内容。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合被 AI 水帖困扰的 HN 用户，访问 sloppy.news 体验净化后的信息流。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://sloppy.news'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
   </channel>
 </rss>
