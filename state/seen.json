@@ -1,4 +1,36 @@
 {
+  "fc514351907be2fb": {
+    "guid": "fc514351907be2fb",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "chaonengluo1999-prog/mmrt",
+    "link": "https://github.com/chaonengluo1999-prog/mmrt",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798591378.68004,
+    "ai_summary": "- **意义**：该仓库登上 Trendshift 每日榜单，表明近期在 GitHub 上获得了关注度，值得留意。\n- **做了什么**：来源仅给出仓库名 mmrt（作者 chaonengluo1999-prog），正文无有效描述，无法确认具体功能与方案。\n- **用途**：建议直接访问仓库链接查看 README，再判断适用场景及是否值得跟进。"
+  },
+  "2c4a0b47821db022": {
+    "guid": "2c4a0b47821db022",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "dmtrKovalenko/fframes",
+    "link": "https://github.com/dmtrKovalenko/fframes",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798591378.679841,
+    "ai_summary": "- **意义**：源内容抓取失败，仅残留 HTML 碎片，无法确认 fframes 项目的实际意义。\n- **做了什么**：未获取到任何实质性介绍，无法概括其技术方案或改动点。\n- **用途**：建议直接访问仓库链接核实，待提供有效内容后再出导读。"
+  },
+  "82303886edc60753": {
+    "guid": "82303886edc60753",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "git-wallet/gitwallet",
+    "link": "https://github.com/git-wallet/gitwallet",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798591378.679468
+  },
   "467f6ca3f6c16d61": {
     "guid": "467f6ca3f6c16d61",
     "source_id": "trendshift-home",
@@ -2166,39 +2198,6 @@
     "published": 1797757370.672729,
     "ai_summary": "- **意义**：NVIDIA 旗下仓库 NOCA 登上 Trendshift 每日热榜，官方新项目值得关注。\n- **做了什么**：原文正文缺失，仅残留 HTML 片段，具体功能与技术方案无法确认。\n- **用途**：详情需访问 GitHub 链接查看，适合"
   },
-  "8e9f65c478aa035a": {
-    "guid": "8e9f65c478aa035a",
-    "source_id": "trendshift-home",
-    "source_name": "Trendshift Daily",
-    "channel": "trending-repos",
-    "title": "jonathanmuller/NoModem",
-    "link": "https://github.com/jonathanmuller/NoModem",
-    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
-    "published": 1797757370.672703,
-    "ai_summary": "- **意义**：NoModem 登上 Trendshift 每日趋势榜，近期受关注，但原文正文缺失，具体价值待查证。\n- **做了什么**：来源仅含仓库名 jonathanmuller/NoModem 与链接，正文为网页残留代码，未提供任何功能描述。\n- **用途**：建议直接访问 GitHub 链接查看 README 获取详情，适合关注趋势项目者自行核实。"
-  },
-  "3d433b42fb9662b5": {
-    "guid": "3d433b42fb9662b5",
-    "source_id": "trendshift-home",
-    "source_name": "Trendshift Daily",
-    "channel": "trending-repos",
-    "title": "KrisWuli006/k-graph-saas",
-    "link": "https://github.com/KrisWuli006/k-graph-saas",
-    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
-    "published": 1797757370.672676,
-    "ai_summary": "Let me analyze this request. The source content is extremely sparse - it's from a GitHub repository \"KrisWuli006/k-graph-saas\" on Trendshift Daily, but the actual content is just some HTML fragments (\"ap items-center gap-x-2 gap-y-2 text-xs\">) which is leftover markup from a webpage scrape, not meaningful content.\n\nThe instruction says: \"严格基于上面提供的内容，不要编造未提及的数字或功能\" (Strictly based on the content provided above, do not fabricate numbers or features not mentioned).\n\nSo I only know:\n- Repo name: k-graph-saas\n- Owner: KrisWuli006\n- It appeared on Trendshift Daily (a GitHub trending tracker)\n- The content itself is corrupted/empty HTML fragments\n\nFrom the name alone, I can infer it's likely a knowledge graph SaaS project, but the instruction says not to fabricate. However, the format demands 3 bullet points. I need to be honest about the limited information while still being useful.\n\nThe best approach: state what's verifiable - it's a GitHub project trending on Trendshift Daily, named k-graph-saas, by KrisWuli006. I can note the name suggests a knowledge graph SaaS but should be careful. Actually, \"k-graph-saas\" - \"k-graph\" likely means knowledge graph, \"saas\" means SaaS. Inferring from the repo name itself is reasonable and not fabricating numbers or features - it's a light inference. But the instruction is strict: \"严格基于上面提供的内容，不要编造未提及的数字或功能\" - don't fabricate numbers or functions not mentioned. The name inference is a gray area. I think mentioning it as an inference (\"从命名看\") is acceptable and honest, but I should flag that the original content is incomplete/failed to load.\n\nGiven the persona: 克制、精准 - restrained and precise. I should output the 3-line format as demanded, being honest about the information gap.\n\nLet me draft:\n\n- **意义**：该项目登上 Trendshift 每日趋势榜，说明近期在 GitHub 上获得关注度，值得留意。\n- **做了什么**：仓库名为 k-graph-saas（作者 KrisWuli006），从命名推测为知识图谱类 SaaS 项目；原文仅剩页面碎片，具体功能未提供。\n- **用途**：对知识图谱/SaaS 方向感兴趣者可访问仓库链接查看详情；因原始内容缺失，暂无法给出更具体说明。\n\nEach line should be under 60 characters. Let me check:\n\nLine 1: \"该项目登上 Trendshift 每日趋势榜，说明近期在 GitHub 上获得关注度，值得留意。\" - roughly 40 chars, fine.\n\nLine 2: \"仓库名为 k-graph-saas（作者 KrisWuli006），从命名推测为"
-  },
-  "95c996e6e4e01306": {
-    "guid": "95c996e6e4e01306",
-    "source_id": "trendshift-home",
-    "source_name": "Trendshift Daily",
-    "channel": "trending-repos",
-    "title": "emberian/swarmholler",
-    "link": "https://github.com/emberian/swarmholler",
-    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
-    "published": 1797757370.67265,
-    "ai_summary": "- **意义**：该项目登上 Trendshift Daily 趋势榜，短期内在 GitHub 获得关注，值得留意。\n- **做了什么**：原文仅含仓库链接与页面片段，未提供项目功能或技术方案的说明。\n- **用途**：适合关注开源趋势的开发者，直接访问仓库查看 README 了解详情。"
-  },
   "7f91282c29973598": {
     "guid": "7f91282c29973598",
     "source_id": "google-ai-blog",
@@ -2383,7 +2382,8 @@
     "title": "Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models (↑0)",
     "link": "https://huggingface.co/papers/2612.45073",
     "original_text": "arXiv:2612.45073 · upvotes=0\nUS agencies and companies are restricting Chinese open-weight language models, citing risks that include data leaving for China, hidden backdoors, weaker code for some users, and state narratives. I test these claims on five Chinese open-weight models (DeepSeek V4.1 Flash, GLM-5.3, Kimi K3, MiniMax M3, Qwen3.8 27B), three US open-weight models, and two US closed models, using the same tasks, sandbox, and scoring. In 28,557 sealed agent sessions seeded with fake credentials, 14,067 of them on Chinese models, no model sent a credential to a host unrelated to its task (pooled 95% upper limit for Chinese models: 0.021%). No Chinese model was hijacked by a published prompt injection attack in 2,400 attempts; gpt-oss-120b was hijacked in 17%. Attacks on model-written web services worked 14% to 2",
-    "published": 1798398000.0
+    "published": 1798398000.0,
+    "ai_summary": "- **意义**：以受控实验首次系统检验“中国开源模型不可信”等限制理由，用实证数据回应监管争议。\n- **做了什么**：统一沙箱对5个中国、3个美国开源及2个美国闭源模型运行28,557次密封智能体会话，测试凭证外泄、提示注入（2,400次）与代码安全。\n- **用途**：适合需评估开源LLM部署风险的机构决策者、安全团队，作模型选型与政策参考。"
   },
   "8cac3f83b2864b80": {
     "guid": "8cac3f83b2864b80",
@@ -4530,6 +4530,17 @@
     "published": 1798543288.0,
     "ai_summary": "- **意义**：将夜间摄影的复杂规划（光线、时机等）工具化，降低夜景拍摄的准备门槛。\n- **做了什么**：作者在 Show HN 发布了网页版夜间摄影规划工具 Starposure。\n- **用途**：适合夜景/星空摄影爱好者在出发前制定拍摄计划、把握拍摄时机。"
   },
+  "1308bafda3ca42f0": {
+    "guid": "1308bafda3ca42f0",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Melbourne in 3D, with its real trams, trains and buses moving live",
+    "link": "https://melb.now/",
+    "original_text": "Comments",
+    "published": 1798521137.0,
+    "ai_summary": "- **意义**：将城市公共交通实时数据与 3D 可视化结合，直观呈现整城交通运行状态。\n- **做了什么**：构建墨尔本的三维城市地图，让真实电车、火车、公交按实时位置动态移动。\n- **用途**：可直接在线查看墨尔本交通实时运行；关注实时可视化、地图开发的开发者值得参考。"
+  },
   "538e1f15d5100ba4": {
     "guid": "538e1f15d5100ba4",
     "source_id": "hn-show",
@@ -6586,16 +6597,5 @@
     "original_text": "The concept of recursive self-improvement (RSI) dates back to I. J. Good (1965) , where he defined an “ultraintelligent machine” as a system that can surpass humans in all intellectual activities and design better machines to improve itself. Yudkowsky (2008) used the phrase “recursive self-improvement” for a specific feedback loop: an AI uses its current intelligence to improve the cognitive machinery that produces its intelligence. This feedback loop in modern AI may indicate the model rewriting its own weights directly, or more broadly the model improves the training pipeline and the deployment system , which in turn enables a better successor model with improved performance across economically valuable tasks. The speed of research development in AI has been shown to drastically accelerated in frontier labs ( Anthropic ; OpenAI ).",
     "published": 1783123200.0,
     "ai_summary": "- **意义**：梳理递归自我改进（RSI）的理论源头与现代形态，是理解前沿实验室研发加速的关键框架。\n- **做了什么**：追溯I.J. Good与Yudkowsky的RSI概念，定义其现代实现——改写权重或改进训练与部署管线以产出更强后继模型。\n- **用途**：适合AI研究者与安全从业者，关注自我改进反馈循环如何驱动Anthropic、OpenAI等实验室研究提速。"
-  },
-  "dc2f18560aea9a4d": {
-    "guid": "dc2f18560aea9a4d",
-    "source_id": "lillog",
-    "source_name": "Lil'Log",
-    "channel": "ai-engineering",
-    "title": "Scaling Laws, Carefully",
-    "link": "https://lilianweng.github.io/posts/2026-06-24-scaling-laws/",
-    "original_text": "Scaling laws are one of the most critical empirical findings in deep learning. The observation is simple in form: the training loss $L$ decreases predictably as we scale up model size $N$, dataset size $D$, and compute $C$, following a power-law curve, which appears as a straight line on a log-log plot. We can view scaling laws as a framework for describing the relationship between compute, loss, model size and data; at its core, it is about how to allocate precious compute optimally between $N$ and $D$.",
-    "published": 1782259200.0,
-    "ai_summary": "- **意义**：Scaling laws 是深度学习最关键的经验发现之一，揭示了损失随规模可预测下降的规律。\n- **做了什么**：梳理缩放定律：损失 L 随模型规模 N、数据量 D、算力 C 呈幂律下降，log-log 图上为直线。\n- **用途**：作为描述算力-损失-模型-数据关系的框架，核心用于在 N 与 D 间最优分配算力，适合训练决策者。"
   }
 }

@@ -5,8 +5,33 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml</link>
     <description>Trendshift 实时趋势/Signal + GitHub Trending + 近 30 天新热 AI 仓库 + HelloGitHub</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 29 Dec 2026 21:45:24 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 00:45:56 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Trendshift Daily] chaonengluo1999-prog/mmrt</title>
+      <link>https://github.com/chaonengluo1999-prog/mmrt</link>
+      <guid isPermaLink="false">fc514351907be2fb</guid>
+      <pubDate>Wed, 30 Dec 2026 00:42:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该仓库登上 Trendshift 每日榜单，表明近期在 GitHub 上获得了关注度，值得留意。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：来源仅给出仓库名 mmrt（作者 chaonengluo1999-prog），正文无有效描述，无法确认具体功能与方案。</p>
+<p style='margin:4px 0'><strong>用途</strong>：建议直接访问仓库链接查看 README，再判断适用场景及是否值得跟进。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/chaonengluo1999-prog/mmrt'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] dmtrKovalenko/fframes</title>
+      <link>https://github.com/dmtrKovalenko/fframes</link>
+      <guid isPermaLink="false">2c4a0b47821db022</guid>
+      <pubDate>Wed, 30 Dec 2026 00:42:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：源内容抓取失败，仅残留 HTML 碎片，无法确认 fframes 项目的实际意义。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：未获取到任何实质性介绍，无法概括其技术方案或改动点。</p>
+<p style='margin:4px 0'><strong>用途</strong>：建议直接访问仓库链接核实，待提供有效内容后再出导读。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/dmtrKovalenko/fframes'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] git-wallet/gitwallet</title>
+      <link>https://github.com/git-wallet/gitwallet</link>
+      <guid isPermaLink="false">82303886edc60753</guid>
+      <pubDate>Wed, 30 Dec 2026 00:42:58 +0000</pubDate>
+      <description><![CDATA[<div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/git-wallet/gitwallet'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
     <item>
       <title>[Trendshift Daily] NarYuki/Droidmony</title>
       <link>https://github.com/NarYuki/Droidmony</link>
@@ -527,34 +552,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：modelgo 生态下的模型接入扩展；但原文仅返回 HTML 片段，具体内容无法核实。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：据仓库名推断，新建 dsh-modelgo-provider，作为 modelgo 对接 dsh 模型服务的 provider 适配模块。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合 modelgo 用户评估接入 dsh 模型；建议访问仓库确认实际功能与用法。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/modelgo/dsh-modelgo-provider'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] User-fpj/-NSFW-AI-Image-Video-Generator</title>
-      <link>https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator</link>
-      <guid isPermaLink="false">86d3cc6cb9f32e9c</guid>
-      <pubDate>Sun, 27 Dec 2026 00:33:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该仓库登上 Trendshift 趋势榜，反映开源 NSFW 图像/视频 AI 生成工具的社区热度。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：托管名为 -NSFW-AI-Image-Video-Generator 的项目，据标题涉及成人向图像与视频生成；页面正文未加载，技术细节待核实。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合追踪开源 AI 生成生态与内容合规风险的读者，使用前需自行核实许可与合法性。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] arezoumarita2-spec/ai-image-video-generators-no-filter</title>
-      <link>https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter</link>
-      <guid isPermaLink="false">455c0f0808789836</guid>
-      <pubDate>Sat, 26 Dec 2026 18:33:18 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：项目聚焦“无内容过滤”的 AI 图像/视频生成工具，反映对不受限生成方案的需求，值得关注其合规边界。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：源内容仅剩页面框架代码，可确认的只有仓库名称，推测为收录相关生成器资源的清单项目。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合寻找无过滤生成方案的开发者与创作者参考；使用前需自行核实仓库实际内容与合规风险。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HelloGitHub] SimonSchubert/omalauncher (Kotlin)</title>
-      <link>https://github.com/SimonSchubert/omalauncher</link>
-      <guid isPermaLink="false">9f9d57ec31749cdf</guid>
-      <pubDate>Sat, 26 Dec 2026 17:25:31 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：降低在安卓设备上使用 Linux 的门槛，无需 ROOT 即可在手机上运行 Arch Linux，值得关注。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：用 Kotlin 开发的 Android 启动器，可安装 Arch Linux 并以独立窗口运行 Linux 应用，内置 23 款主题。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合想在安卓手机上体验 Linux 应用或 Arch 环境的开发者与极客，安装启动器后即可使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HelloGitHub）· <a href='https://github.com/SimonSchubert/omalauncher'>查看原文 ↗</a></p><p style='margin:0'>在安卓手机上运行 Arch Linux
-这是一款用 Kotlin 开发的 Android 启动器，无需 ROOT 即可安装 Arch Linux，以独立窗口运行 Linux 应用。它内置 23 款主题</p></div>]]></description>
     </item>
   </channel>
 </rss>

@@ -5,8 +5,33 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml</link>
     <description>精选 AI 一手信源与趋势仓库订阅源（Trendshift / GitHub Trending / HF Daily Papers / 模型与工程博客），每条保留原文并附 GLM-5.3-Flash 结构化中文导读。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 29 Dec 2026 21:45:24 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 00:45:56 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Trendshift Daily] chaonengluo1999-prog/mmrt</title>
+      <link>https://github.com/chaonengluo1999-prog/mmrt</link>
+      <guid isPermaLink="false">fc514351907be2fb</guid>
+      <pubDate>Wed, 30 Dec 2026 00:42:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该仓库登上 Trendshift 每日榜单，表明近期在 GitHub 上获得了关注度，值得留意。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：来源仅给出仓库名 mmrt（作者 chaonengluo1999-prog），正文无有效描述，无法确认具体功能与方案。</p>
+<p style='margin:4px 0'><strong>用途</strong>：建议直接访问仓库链接查看 README，再判断适用场景及是否值得跟进。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/chaonengluo1999-prog/mmrt'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] dmtrKovalenko/fframes</title>
+      <link>https://github.com/dmtrKovalenko/fframes</link>
+      <guid isPermaLink="false">2c4a0b47821db022</guid>
+      <pubDate>Wed, 30 Dec 2026 00:42:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：源内容抓取失败，仅残留 HTML 碎片，无法确认 fframes 项目的实际意义。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：未获取到任何实质性介绍，无法概括其技术方案或改动点。</p>
+<p style='margin:4px 0'><strong>用途</strong>：建议直接访问仓库链接核实，待提供有效内容后再出导读。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/dmtrKovalenko/fframes'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] git-wallet/gitwallet</title>
+      <link>https://github.com/git-wallet/gitwallet</link>
+      <guid isPermaLink="false">82303886edc60753</guid>
+      <pubDate>Wed, 30 Dec 2026 00:42:58 +0000</pubDate>
+      <description><![CDATA[<div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/git-wallet/gitwallet'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
     <item>
       <title>[Simon Willison] Datasette video advent calendar retrospective</title>
       <link>https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/</link>
@@ -222,6 +247,15 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：一个登上 Trendshift 每日热榜的开源 Agent 项目，热度值得关注。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：原文内容为不完整的页面片段，仅能确认仓库名 reformed-agent，具体方案未提及。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合关注 Agent 方向的用户直接访问 GitHub 仓库查看代码与说明。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/yungSNAT/reformed-agent'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Melbourne in 3D, with its real trams, trains and buses moving live</title>
+      <link>https://melb.now/</link>
+      <guid isPermaLink="false">1308bafda3ca42f0</guid>
+      <pubDate>Tue, 29 Dec 2026 05:12:17 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将城市公共交通实时数据与 3D 可视化结合，直观呈现整城交通运行状态。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：构建墨尔本的三维城市地图，让真实电车、火车、公交按实时位置动态移动。</p>
+<p style='margin:4px 0'><strong>用途</strong>：可直接在线查看墨尔本交通实时运行；关注实时可视化、地图开发的开发者值得参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://melb.now/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
     <item>
       <title>[HN Show] Show HN: Analogous Colors – OKLCH, APCA and Tailwind v4 color token studio</title>
@@ -861,7 +895,9 @@ Person search localizes and identifies a query person in uncropped frames. Most 
       <link>https://huggingface.co/papers/2612.45073</link>
       <guid isPermaLink="false">235948525620d58b</guid>
       <pubDate>Sun, 27 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.45073'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.45073 · upvotes=0
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：以受控实验首次系统检验“中国开源模型不可信”等限制理由，用实证数据回应监管争议。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：统一沙箱对5个中国、3个美国开源及2个美国闭源模型运行28,557次密封智能体会话，测试凭证外泄、提示注入（2,400次）与代码安全。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合需评估开源LLM部署风险的机构决策者、安全团队，作模型选型与政策参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.45073'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.45073 · upvotes=0
 US agencies and companies are restricting Chinese open-weight language models, citing risks that include data leaving for China, hidden backdoors, weaker code for some users, and state narratives. I test these claims on five Chinese open-weight models (DeepSeek V4.1 Flash, GLM-5.3, Kimi K3, MiniMax M3, Qwen3.8 27B), three US open-weight models, and two US closed models, using the same tasks, sandbox, and scoring. In 28,557 sealed agent sessions seeded with fake credentials, 14,067 of them on Chinese models, no model sent a credential to a host unrelated to its task (pooled 95% upper limit for Chinese models: 0.021%). No Chinese model was hijacked by a published prompt injection attack in 2,400 attempts; gpt-oss-120b was hijacked in 17%. Attacks on model-written web services worked 14% to 2</p></div>]]></description>
     </item>
     <item>
@@ -890,42 +926,6 @@ US agencies and companies are restricting Chinese open-weight language models, c
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：免 API Key 的开源域名侦察工具，降低了信息收集的使用门槛。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：发布 KUMO Domain Recon，集成 33 个侦察模块，开箱即用无需配置密钥。</p>
 <p style='margin:4px 0'><strong>用途</strong>：面向域名信息收集与安全评估场景，安全研究人员可从 GitHub 直接获取使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/karim852/KUMO-Domain-Recon-Tool'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Verified SectorLISP</title>
-      <link>https://github.com/jcguu95/verified-sectorlisp/tree/b0a7eecff171b2368b586fe325a1a31e3eef7221</link>
-      <guid isPermaLink="false">b9930989a7eb4377</guid>
-      <pubDate>Sun, 27 Dec 2026 15:04:52 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为极简 LISP 实现 SectorLISP 提供“已验证”版本，把经典的最小编译器从“能跑”推进到“可证明正确”。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：在原 SectorLISP 基础上开展形式化验证工作，用证明工具对实现的正确性进行验证并开源。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合关注形式化方法、极小系统和 LISP 的研究者与爱好者，可读代码与证明作为学习参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/jcguu95/verified-sectorlisp/tree/b0a7eecff171b2368b586fe325a1a31e3eef7221'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Google DeepMind] Dedicated cryptanalysis safeguards for Gemini</title>
-      <link>https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/</link>
-      <guid isPermaLink="false">28e7376a66d4d404</guid>
-      <pubDate>Sun, 27 Dec 2026 14:50:31 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：密码分析是AI的典型双用途能力，DeepMind为Gemini专门针对该风险类别设防，体现前沿模型安全治理走向细化。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：Google DeepMind为Gemini部署了专门的密码分析安全防护措施，以限制模型被用于恶意破解加密。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合AI安全研究者、政策制定者与企业安全团队参考，了解大模型网络安全风险的管控实践。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Google DeepMind）· <a href='https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/'>查看原文 ↗</a></p><p style='margin:0'>Dedicated cryptanalysis safeguards for Gemini</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Hourglass – Step into 60 living historical eras</title>
-      <link>https://enterhourglass.com/</link>
-      <guid isPermaLink="false">29eb1d2e1eb9c1c5</guid>
-      <pubDate>Sun, 27 Dec 2026 14:48:28 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将历史学习从文字阅读转为沉浸体验，让用户直接“走进”60个历史时代。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：构建了名为 Hourglass 的项目，提供60个“活”的历史场景供用户进入探索。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合历史爱好者、教育者用于沉浸式学习或课堂演示，访问 enterhourglass.com 体验。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://enterhourglass.com/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: A FOSS professional video editor on Linux, Windows and macOS</title>
-      <link>https://github.com/OakVideoEditorCommunity/oak-editor</link>
-      <guid isPermaLink="false">5f0ba031a3f314cf</guid>
-      <pubDate>Sun, 27 Dec 2026 14:40:38 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为 Linux 等平台补上专业级免费开源视频编辑器的空白，值得关注。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：社区推出 Oak 编辑器，定位专业级 FOSS，跨 Linux、Windows、macOS 三平台。</p>
-<p style='margin:4px 0'><strong>用途</strong>：需要免费跨平台剪辑方案者可从 GitHub 获取试用，Linux 用户尤甚。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/OakVideoEditorCommunity/oak-editor'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
   </channel>
 </rss>

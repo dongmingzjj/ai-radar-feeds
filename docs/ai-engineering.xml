@@ -5,7 +5,7 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml</link>
     <description>Simon Willison / Lil'Log / Anthropic Eng / DeepMind / Google Research / BAIR / TLDR AI / Ollama / HN / r/LocalLLaMA</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 29 Dec 2026 21:45:24 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 00:45:56 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>[Simon Willison] Datasette video advent calendar retrospective</title>
@@ -114,6 +114,15 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将夜间摄影的复杂规划（光线、时机等）工具化，降低夜景拍摄的准备门槛。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：作者在 Show HN 发布了网页版夜间摄影规划工具 Starposure。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合夜景/星空摄影爱好者在出发前制定拍摄计划、把握拍摄时机。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://starposure.com/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Melbourne in 3D, with its real trams, trains and buses moving live</title>
+      <link>https://melb.now/</link>
+      <guid isPermaLink="false">1308bafda3ca42f0</guid>
+      <pubDate>Tue, 29 Dec 2026 05:12:17 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将城市公共交通实时数据与 3D 可视化结合，直观呈现整城交通运行状态。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：构建墨尔本的三维城市地图，让真实电车、火车、公交按实时位置动态移动。</p>
+<p style='margin:4px 0'><strong>用途</strong>：可直接在线查看墨尔本交通实时运行；关注实时可视化、地图开发的开发者值得参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://melb.now/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
     <item>
       <title>[HN Show] Show HN: Analogous Colors – OKLCH, APCA and Tailwind v4 color token studio</title>
@@ -537,15 +546,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：提出一种符号化编程语言 Unilang，为脚本开发提供新的抽象方式与完整工具链。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：发布 Unilang 符号语言，配套 Windows 图形 IDE 与 CLI 命令行工具，形成开发闭环。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合对符号语言感兴趣、需在 Windows 环境编写调试脚本的开发者试用并反馈。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://scriptporter.com/unilang.html'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Strip MP4/MOV video metadata in browser RAM (0.25ms, no ffmpeg.wasm)</title>
-      <link>https://localmetaclean.com/remove-metadata-from-video/</link>
-      <guid isPermaLink="false">015346904fde716c</guid>
-      <pubDate>Sun, 27 Dec 2026 01:59:22 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：视频元数据常泄露拍摄位置与设备信息；纯浏览器本地清除兼顾隐私与速度，摆脱 ffmpeg.wasm 重量级依赖。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：在浏览器内存中直接剥离 MP4/MOV 元数据，文件不上传服务器，号称 0.25ms 完成，无需 ffmpeg.wasm。</p>
-<p style='margin:4px 0'><strong>用途</strong>：发帖、投稿前快速清除视频隐私信息的场景；适合注重本地处理、不想上传视频的隐私敏感用户。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://localmetaclean.com/remove-metadata-from-video/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
   </channel>
 </rss>

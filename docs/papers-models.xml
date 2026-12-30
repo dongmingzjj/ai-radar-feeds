@@ -5,7 +5,7 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml</link>
     <description>Hugging Face Daily Papers + HF Blog + OpenAI / Anthropic / Qwen / DeepSeek / Google AI / xAI 官方动态</description>
     <language>zh-CN</language>
-    <lastBuildDate>Tue, 29 Dec 2026 21:45:24 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 00:45:56 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>[Google AI Blog] 60 of our biggest announcements in 2026</title>
@@ -169,7 +169,9 @@ Person search localizes and identifies a query person in uncropped frames. Most 
       <link>https://huggingface.co/papers/2612.45073</link>
       <guid isPermaLink="false">235948525620d58b</guid>
       <pubDate>Sun, 27 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.45073'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.45073 · upvotes=0
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：以受控实验首次系统检验“中国开源模型不可信”等限制理由，用实证数据回应监管争议。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：统一沙箱对5个中国、3个美国开源及2个美国闭源模型运行28,557次密封智能体会话，测试凭证外泄、提示注入（2,400次）与代码安全。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合需评估开源LLM部署风险的机构决策者、安全团队，作模型选型与政策参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.45073'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.45073 · upvotes=0
 US agencies and companies are restricting Chinese open-weight language models, citing risks that include data leaving for China, hidden backdoors, weaker code for some users, and state narratives. I test these claims on five Chinese open-weight models (DeepSeek V4.1 Flash, GLM-5.3, Kimi K3, MiniMax M3, Qwen3.8 27B), three US open-weight models, and two US closed models, using the same tasks, sandbox, and scoring. In 28,557 sealed agent sessions seeded with fake credentials, 14,067 of them on Chinese models, no model sent a credential to a host unrelated to its task (pooled 95% upper limit for Chinese models: 0.021%). No Chinese model was hijacked by a published prompt injection attack in 2,400 attempts; gpt-oss-120b was hijacked in 17%. Attacks on model-written web services worked 14% to 2</p></div>]]></description>
     </item>
     <item>
