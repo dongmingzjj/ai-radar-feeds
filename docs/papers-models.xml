@@ -5,7 +5,7 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml</link>
     <description>Hugging Face Daily Papers + HF Blog + OpenAI / Anthropic / Qwen / DeepSeek / Google AI / xAI 官方动态</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 18:49:52 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 21:49:51 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>[Google AI Blog] 60 of our biggest announcements in 2026</title>
@@ -365,6 +365,16 @@ Can an LLM agent improve a model&#x27;s performance by directly editing its weig
 Can a robot navigate Disneyland with only a visitor map, or locate victims after an earthquake using a map from before? Maps made for people, such as visitor maps, floor plans and hand-drawn sketches, could let a robot reach a named destination without first scanning the place. A vision-language model (VLM) that calls tools can steer such a robot, but the map is never the world: it is simplified, out of scale, or out of date. We present MapNavBench, a benchmark that makes this map-to-world gap measurable. We formalize the gap as two ladders: a Map Ladder M1-M5, from a to-scale top view down to a sketch of landmarks and their links, and a World Ladder W1-W5, in which one fixed map meets the same building at successive stages of its construction. We construct 75 ladder maps, 68 worlds and ni</p></div>]]></description>
     </item>
     <item>
+      <title>[HF Daily Papers] Astreon: Sensor-Agnostic Self-Supervised Learning for Multi-Band Astronomical Imaging (↑3)</title>
+      <link>https://huggingface.co/papers/2612.45362</link>
+      <guid isPermaLink="false">b9ed3e81b6fb9228</guid>
+      <pubDate>Sun, 27 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：突破模型依赖固定测光波段的限制，使学习表征能跨天文仪器迁移。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出Astreon自监督框架，共享tokenizer按有效波长编码各波段并以跨波段注意力融合，适配可变滤光片与缺失波段；用LeJEPA预训练Rubin、Roman两模型。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合多巡天数据联合分析与跨望远镜表征迁移，天文AI与巡天研究者值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.45362'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.45362 · upvotes=3
+Astronomical surveys observe the sky at different wavelengths, spatial resolutions, and depths. These differences complicate the transfer of learned representations across instruments, particularly for models that assume a fixed set of photometric bands. We introduce Astreon, a self-supervised learning framework for multi-band astronomical imaging. Astreon encodes each band independently through a shared tokenizer conditioned on its effective wavelength and combines the resulting representations through cross-band attention. This design accommodates variable filter sets and incomplete band coverage within a single architecture. Using LeJEPA, we independently pretrain two models, Astreon-Rubin and Astreon-Roman, on observations from the Vera C. Rubin Observatory and the Nancy Grace Roman Sp</p></div>]]></description>
+    </item>
+    <item>
       <title>[HF Daily Papers] Sim-to-Real Distillation and Adapter Scaling for Autonomous Laboratory Agents (↑2)</title>
       <link>https://huggingface.co/papers/2612.44020</link>
       <guid isPermaLink="false">8cac3f83b2864b80</guid>
@@ -593,16 +603,6 @@ Generative reference renderers turn the rough output of a game engine or simulat
 <p style='margin:4px 0'><strong>做了什么</strong>：基于策略镜像下降结合Nesterov更新，提出离策略RL算法NPO，修复GRPO等方法任务精度崩塌与困惑度漂移。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适用于异步rollout、策略过时等真实离策略训练场景，适合做大模型RL推理训练的研究者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.41057'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.41057 · upvotes=3
 Reinforcement learning (RL) with verifiable rewards substantially improves the reasoning ability of large language models (LLMs), yet realistic off-policy training, characterized by asynchronous rollouts, policy staleness, and training-inference mismatch, exposes a sharp trade-off between advancing task-specific capability and preserving general capability (measured by perplexity on general pre-training text). In this regime, widely used algorithms such as GRPO and Score Centering variants suffer severe instability: task accuracy collapses while general-text perplexity drifts substantially. To maximize task-specific gains while keeping general capability intact, we propose Nesterov Policy Optimization (NPO), an off-policy RL algorithm derived from Policy Mirror Descent with a Nesterov-upda</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf (↑1)</title>
-      <link>https://huggingface.co/papers/2612.40954</link>
-      <guid isPermaLink="false">7f84babe9e01b6ab</guid>
-      <pubDate>Wed, 23 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为具身 AI 执行效率提供系统化评测，弥补现有评测不可比、忽略高低层协同干扰、以推理指标替代任务级效率的不足。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出 EmbodiedPerf 基准套件与方法论，实现可比较、感知干扰、以任务为基准的效率评估，覆盖操作、全身控制与协同执行。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合机器人策略与运行时的效率瓶颈分析，助研究者定位控制延迟与任务成本，应对机载算力与能耗受限场景。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.40954'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.40954 · upvotes=1
-Embodied AI policies are increasingly capable, but their growing computational demands strain robots&#x27; limited onboard compute and energy budgets. Improving efficiency requires a systematic understanding of execution costs and bottlenecks. Yet existing evaluations (1) lack comparable measurement, (2) overlook co-execution interference between high-level policies and low-level control, and (3) often use inference metrics as a proxy for task-level efficiency. As a result, published efficiency numbers are hard to compare and hide control delays and task costs. We present EmbodiedPerf, a benchmark suite and methodology for comparable, interference-aware, and task-grounded efficiency evaluation. It covers manipulation, whole-body control, and co-execution across diverse task suites, runtimes, an</p></div>]]></description>
     </item>
   </channel>
 </rss>

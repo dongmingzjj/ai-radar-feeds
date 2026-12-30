@@ -5,8 +5,44 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml</link>
     <description>精选 AI 一手信源与趋势仓库订阅源（Trendshift / GitHub Trending / HF Daily Papers / 模型与工程博客），每条保留原文并附 GLM-5.3-Flash 结构化中文导读。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 18:49:52 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 21:49:51 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[HN Show] Show HN: Nodra</title>
+      <link>https://playnodra.com/</link>
+      <guid isPermaLink="false">634b532106bf8733</guid>
+      <pubDate>Wed, 30 Dec 2026 21:14:49 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Nodra 以 Show HN 形式在 Hacker News 发布，属新项目首发动向，值得关注其后续反馈。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：作者公开了项目网站并接受社区讨论；原文未披露具体功能或技术细节。</p>
+<p style='margin:4px 0'><strong>用途</strong>：想了解详情者可访问 playnodra.com 或查看 HN 评论区获取第一手信息。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://playnodra.com/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Paulette 1, a frontier model with 8 billion experts</title>
+      <link>https://askpaulette.com/</link>
+      <guid isPermaLink="false">2402f3c687dc573e</guid>
+      <pubDate>Wed, 30 Dec 2026 21:11:15 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：发布号称拥有 80 亿专家的前沿模型 Paulette 1，超大专家规模的说法较为罕见。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：推出名为 Paulette 1 的模型，核心卖点是 80 亿专家；官方未披露更多技术细节。</p>
+<p style='margin:4px 0'><strong>用途</strong>：可访问 askpaulette.com 试用或了解；适合关注前沿大模型与稀疏架构路线者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://askpaulette.com/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: I indexed 200k UI components so Claude stops building its own</title>
+      <link>https://github.com/mishafyi/OpenDesign-MCP</link>
+      <guid isPermaLink="false">acc368c2077d24a4</guid>
+      <pubDate>Wed, 30 Dec 2026 20:18:17 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为 AI 编程助手提供现成组件索引，避免每次重复造轮子，提升前端生成代码的复用率与一致性。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：作者索引了 20 万个 UI 组件，以 MCP 服务（OpenDesign-MCP）形式供 Claude 检索复用而非自行编写。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合用 Claude 等 AI 工具写前端的开发者，在客户端接入该 MCP 后即可让 AI 优先复用已有组件。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/mishafyi/OpenDesign-MCP'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale</title>
+      <link>https://strict.ai/blog/peer-to-peer-mac-screen-sharing</link>
+      <guid isPermaLink="false">c2a3359f17a9f362</guid>
+      <pubDate>Wed, 30 Dec 2026 19:16:35 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：基于 Tailscale 的 Mac 屏幕共享工具，提供点对点直连方案，值得关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：开发 Strict 应用，借助 Tailscale 网络实现 Mac 之间的 P2P 屏幕共享。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合需要安全远程协作的 Mac 用户，尤其是已在用 Tailscale 的团队与个人。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://strict.ai/blog/peer-to-peer-mac-screen-sharing'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[Trendshift Daily] physicsdolphin/nv-uefi-unlocker</title>
       <link>https://github.com/physicsdolphin/nv-uefi-unlocker</link>
@@ -885,46 +921,6 @@ Latent scene representations have emerged as a promising alternative for novel v
 <p style='margin:4px 0'><strong>做了什么</strong>：基于 Django 构建的 Web 应用，记录喂奶、睡眠、换尿布、趴卧，支持计时器与身高体重记录。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合新手爸妈部署使用，持续追踪宝宝日常作息与成长数据。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HelloGitHub）· <a href='https://github.com/babybuddy/babybuddy'>查看原文 ↗</a></p><p style='margin:0'>开源的宝宝日常记录工具
 这是一款基于 Django 构建的育儿记录 Web 应用，帮助新手爸妈记录宝宝的喂奶、睡眠、换尿布和趴卧练习，减少凭感觉猜宝宝需求的情况。它支持计时器、身高体重</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HelloGitHub] blader/humanizer (Python)</title>
-      <link>https://github.com/blader/humanizer</link>
-      <guid isPermaLink="false">3cd527c664832d9e</guid>
-      <pubDate>Mon, 28 Dec 2026 08:10:42 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：解决 AI 生成英文“机器味”重的痛点，提供自动去 AI 腔的实用改写方案。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：检测并改写 26 种常见 AI 写作模式使英文更自然，支持依据样本模仿个人文风。</p>
-<p style='margin:4px 0'><strong>用途</strong>：可接入 Claude Code、Codex 等工具，适合需自然化英文输出的开发者与写作者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HelloGitHub）· <a href='https://github.com/blader/humanizer'>查看原文 ↗</a></p><p style='margin:0'>去除英文写作 AI 味的技能
-该项目可将带有 AI 腔调的英文文本改写得更自然。它会检查 26 种常见写作模式，支持根据样本模仿个人文风，可用于 Claude Code、Codex 和 Cu</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HelloGitHub] wrong-nebula/sculta (Rust)</title>
-      <link>https://github.com/wrong-nebula/sculta</link>
-      <guid isPermaLink="false">7411399c108179da</guid>
-      <pubDate>Mon, 28 Dec 2026 08:10:42 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：让 AI 智能体无需安装 Blender 即可生成三维模型，大幅降低程序化 3D 建模的门槛。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：用 Rust 编写无界面 3D 建模引擎，以简短脚本描述模型，支持布尔运算、倒角等建模操作。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合在智能体工作流中程序化生成 3D 模型的开发者及自动化三维内容创作场景。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HelloGitHub）· <a href='https://github.com/wrong-nebula/sculta'>查看原文 ↗</a></p><p style='margin:0'>面向 AI 智能体的 3D 建模引擎
-这是一个用 Rust 编写的无界面 3D 建模引擎，让 AI 智能体无需安装 Blender 就能生成三维模型。它通过简短的脚本描述模型，支持布尔运算、倒角、抽</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HelloGitHub] linjiejim/ohmwork (TypeScript)</title>
-      <link>https://github.com/linjiejim/ohmwork</link>
-      <guid isPermaLink="false">e68f58388d67aa39</guid>
-      <pubDate>Mon, 28 Dec 2026 08:10:42 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将电子电路从基础到 PCB 设计的学习做成可视化交互体验，降低入门门槛。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：用 TypeScript 构建在线交互课程，覆盖欧姆定律、电机、射频、PCB，配可拖动调参实验与实时波形。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合电子初学者边动手边学电路原理，可在线访问免费自学。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HelloGitHub）· <a href='https://github.com/linjiejim/ohmwork'>查看原文 ↗</a></p><p style='margin:0'>动手学电子电路的交互课程
-这是一套交互式电子电路在线学习平台，从欧姆定律讲到电机、射频和 PCB 设计。每个概念都配有可拖动调参的小实验，波形和算式随之实时变化，并提供动画讲解、练习题、</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HelloGitHub] abhinavxd/libredesk (Go)</title>
-      <link>https://github.com/abhinavxd/libredesk</link>
-      <guid isPermaLink="false">c2ee6e8aa0a4b7ae</guid>
-      <pubDate>Mon, 28 Dec 2026 08:10:42 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：提供可自托管的开源客服方案，让团队无需依赖商业 SaaS 即可自主掌控客服数据与部署。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：基于 Go 和 Vue.js 构建，将邮件、网页在线聊天、WhatsApp 消息汇入统一收件箱，支持会话自动分配、知识库和满意度调查。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合需要整合多渠道客服消息、且倾向私有化部署的团队自行搭建使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HelloGitHub）· <a href='https://github.com/abhinavxd/libredesk'>查看原文 ↗</a></p><p style='margin:0'>可自托管的开源客服系统
-该项目是基于 Go 和 Vue.js 构建的客服系统，能够将邮件、网站在线聊天和 WhatsApp 的消息汇总到同一个收件箱。支持会话自动分配、知识库和满意度调</p></div>]]></description>
     </item>
   </channel>
 </rss>

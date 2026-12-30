@@ -2595,6 +2595,17 @@
     "published": 1798398000.0,
     "ai_summary": "- **意义**：首次将人用地图（游客图、平面图、手绘草图）与真实世界的差距量化为可测基准，检验VLM免预先扫描完成导航的能力。\n- **做了什么**：提出MapNavBench，以M1-M5地图阶梯（比例俯视图至地标草图）与W1-W5世界阶梯（同楼不同施工阶段）构建75张地图、68个世界。\n- **用途**：用于测量和诊断调用工具的VLM在“地图-世界”差距下的导航表现，适合机器人导航与VLM评测研究者关注。"
   },
+  "b9ed3e81b6fb9228": {
+    "guid": "b9ed3e81b6fb9228",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Astreon: Sensor-Agnostic Self-Supervised Learning for Multi-Band Astronomical Imaging (↑3)",
+    "link": "https://huggingface.co/papers/2612.45362",
+    "original_text": "arXiv:2612.45362 · upvotes=3\nAstronomical surveys observe the sky at different wavelengths, spatial resolutions, and depths. These differences complicate the transfer of learned representations across instruments, particularly for models that assume a fixed set of photometric bands. We introduce Astreon, a self-supervised learning framework for multi-band astronomical imaging. Astreon encodes each band independently through a shared tokenizer conditioned on its effective wavelength and combines the resulting representations through cross-band attention. This design accommodates variable filter sets and incomplete band coverage within a single architecture. Using LeJEPA, we independently pretrain two models, Astreon-Rubin and Astreon-Roman, on observations from the Vera C. Rubin Observatory and the Nancy Grace Roman Sp",
+    "published": 1798398000.0,
+    "ai_summary": "- **意义**：突破模型依赖固定测光波段的限制，使学习表征能跨天文仪器迁移。\n- **做了什么**：提出Astreon自监督框架，共享tokenizer按有效波长编码各波段并以跨波段注意力融合，适配可变滤光片与缺失波段；用LeJEPA预训练Rubin、Roman两模型。\n- **用途**：适合多巡天数据联合分析与跨望远镜表征迁移，天文AI与巡天研究者值得关注。"
+  },
   "8cac3f83b2864b80": {
     "guid": "8cac3f83b2864b80",
     "source_id": "hf-daily-papers",
@@ -4388,16 +4399,49 @@
     "published": 1797620400.0,
     "ai_summary": "- **意义**：将 GUI 定位从坐标预测重构为意图级目标检测，弥补 VLM 坐标预测缺乏显式空间监督的不足。\n- **做了什么**：提出 IntentLoc，以高层语义查询赋予检测器意图理解能力，并用 Crosshair Attention 逐步定位小型 GUI 元素。\n- **用途**：适用于 GUI 自动化智能体的元素定位；同等骨干与训练数据下优于纯坐标方法，适合研究者关注。"
   },
-  "ade949f0bbc97b93": {
-    "guid": "ade949f0bbc97b93",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "LiveAct: A Lightweight Agentic Full-Duplex Speech-to-Speech Framework (↑2)",
-    "link": "https://huggingface.co/papers/2612.32383",
-    "original_text": "arXiv:2612.32383 · upvotes=2\nEnd-to-end full-duplex speech models continuously process incoming audio and autonomously decide when to listen and speak, enabling more natural interaction than turn-based cascades. However, full-duplex dialogue demands second-level immediacy, whereas agentic tasks require long-horizon reasoning, schema binding, and variable-latency tool execution. Existing approaches either embed tools inside monolithic acoustic models, which scales poorly under spoken disfluency, or train collaborative architectures with tens of thousands of hours of supervised fine-tuning and costly reinforcement learning. We propose LiveAct, a lightweight agentic full-duplex framework that decouples floor control from asynchronous tool execution while utilizing only 1,082 hours of speech. LiveAct combines a minimalist",
-    "published": 1797620400.0,
-    "ai_summary": "- **意义**：让全双工语音模型具备智能体工具执行能力，且仅需1,082小时语音训练，远低于数万小时的既有方案。\n- **做了什么**：提出轻量级框架LiveAct，将话轮控制与异步工具执行解耦，兼顾秒级即时响应与长程推理。\n- **用途**：适用于构建实时语音助手与语音智能体；关注全双工对话、语音工具调用架构的研究者值得留意。"
+  "634b532106bf8733": {
+    "guid": "634b532106bf8733",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Nodra",
+    "link": "https://playnodra.com/",
+    "original_text": "Comments",
+    "published": 1798665289.0,
+    "ai_summary": "- **意义**：Nodra 以 Show HN 形式在 Hacker News 发布，属新项目首发动向，值得关注其后续反馈。\n- **做了什么**：作者公开了项目网站并接受社区讨论；原文未披露具体功能或技术细节。\n- **用途**：想了解详情者可访问 playnodra.com 或查看 HN 评论区获取第一手信息。"
+  },
+  "2402f3c687dc573e": {
+    "guid": "2402f3c687dc573e",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Paulette 1, a frontier model with 8 billion experts",
+    "link": "https://askpaulette.com/",
+    "original_text": "Comments",
+    "published": 1798665075.0,
+    "ai_summary": "- **意义**：发布号称拥有 80 亿专家的前沿模型 Paulette 1，超大专家规模的说法较为罕见。\n- **做了什么**：推出名为 Paulette 1 的模型，核心卖点是 80 亿专家；官方未披露更多技术细节。\n- **用途**：可访问 askpaulette.com 试用或了解；适合关注前沿大模型与稀疏架构路线者。"
+  },
+  "acc368c2077d24a4": {
+    "guid": "acc368c2077d24a4",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: I indexed 200k UI components so Claude stops building its own",
+    "link": "https://github.com/mishafyi/OpenDesign-MCP",
+    "original_text": "Comments",
+    "published": 1798661897.0,
+    "ai_summary": "- **意义**：为 AI 编程助手提供现成组件索引，避免每次重复造轮子，提升前端生成代码的复用率与一致性。\n- **做了什么**：作者索引了 20 万个 UI 组件，以 MCP 服务（OpenDesign-MCP）形式供 Claude 检索复用而非自行编写。\n- **用途**：适合用 Claude 等 AI 工具写前端的开发者，在客户端接入该 MCP 后即可让 AI 优先复用已有组件。"
+  },
+  "c2a3359f17a9f362": {
+    "guid": "c2a3359f17a9f362",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Strict – Peer-to-peer Mac screen sharing powered by Tailscale",
+    "link": "https://strict.ai/blog/peer-to-peer-mac-screen-sharing",
+    "original_text": "Comments",
+    "published": 1798658195.0,
+    "ai_summary": "- **意义**：基于 Tailscale 的 Mac 屏幕共享工具，提供点对点直连方案，值得关注。\n- **做了什么**：开发 Strict 应用，借助 Tailscale 网络实现 Mac 之间的 P2P 屏幕共享。\n- **用途**：适合需要安全远程协作的 Mac 用户，尤其是已在用 Tailscale 的团队与个人。"
   },
   "ec9f911d39bb205b": {
     "guid": "ec9f911d39bb205b",
@@ -6554,49 +6598,5 @@
     "original_text": "Comments",
     "published": 1797529300.0,
     "ai_summary": "- **意义**：把激光雷达与SLAM集成进微型相机，有望降低无人机和机器人空间感知方案的门槛与复杂度。\n- **做了什么**：开发者在HN发布MightyCamera Pro——一款带LiDAR、支持SLAM的微型相机模块，用于定位与建图。\n- **用途**：适合无人机、机器人及自主导航领域开发者关注，可考察其避障、导航等感知场景的适配性。"
-  },
-  "89ab8cda86ff9d3b": {
-    "guid": "89ab8cda86ff9d3b",
-    "source_id": "hn-show",
-    "source_name": "HN Show",
-    "channel": "ai-engineering",
-    "title": "Show HN: UMI-101 – Teach a low-cost robot arm new tasks using only a camera",
-    "link": "https://github.com/walterjansma/umi-101",
-    "original_text": "Comments",
-    "published": 1797513789.0,
-    "ai_summary": "- **意义**：让低成本机械臂仅凭摄像头就能学会新任务，显著降低机器人编程与实验门槛。\n- **做了什么**：开源项目 UMI-101，提供仅用摄像头教廉价机械臂执行新任务的完整方案。\n- **用途**：适合机器人爱好者与开发者在低成本硬件上快速上手机械臂任务学习。"
-  },
-  "31dfd018a1d49393": {
-    "guid": "31dfd018a1d49393",
-    "source_id": "tldr-ai",
-    "source_name": "TLDR AI",
-    "channel": "ai-engineering",
-    "title": "Gemini Titanium 🔐, Muse Video 2 🎬, Jev 1.16 💡",
-    "link": "https://tldr.tech/ai/2026-12-17",
-    "original_text": "Gemini Titanium 🔐, Muse Video 2 🎬, Jev 1.16 💡",
-    "published": 1797465600.0,
-    "ai_summary": "- **意义**：TLDR AI 本期汇总三则动态——Gemini Titanium、Muse Video 2、Jev 1.16，值得跟进后续细节。\n- **做了什么**：来源仅披露名称：Gemini Titanium（含安全暗示）、Muse Video 2（视频方向）、Jev 更新至 1.16。\n- **用途**：具体功能需查看原文链接；适合想追踪新模型与视频工具动态的读者。"
-  },
-  "15067bbd146871b1": {
-    "guid": "15067bbd146871b1",
-    "source_id": "deepmind-blog",
-    "source_name": "Google DeepMind",
-    "channel": "ai-engineering",
-    "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-    "link": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-    "original_text": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-    "published": 1797451418.0,
-    "ai_summary": "- **意义**：Google DeepMind 推出两款新模型，将自然对话能力推向新前沿，是实时语音交互方向的重要进展。\n- **做了什么**：发布 Gemini Live 1 与 Gemini Live Duplex 1，聚焦实现更自然的实时对话体验。\n- **用途**：适用于语音助手等实时对话场景；关注对话式 AI 演进的开发者与产品团队值得跟踪。"
-  },
-  "7f797fcfef1e7bee": {
-    "guid": "7f797fcfef1e7bee",
-    "source_id": "deepmind-blog",
-    "source_name": "Google DeepMind",
-    "channel": "ai-engineering",
-    "title": "Advancing frontier cyber defense with Gemini Titanium",
-    "link": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-    "original_text": "Advancing frontier cyber defense with Gemini Titanium",
-    "published": 1797436835.0,
-    "ai_summary": "- **意义**：DeepMind 将 Gemini Titanium 投入网络安全防御，显示前沿 AI 能力正向网络防御领域延伸。\n- **做了什么**：Google DeepMind 发布 Gemini Titanium，旨在推进前沿级别的网络安全防御能力。\n- **用途**：适用于网络安全防御场景；安全团队与关注 AI 安全落地的研究者最值得关注。"
   }
 }
