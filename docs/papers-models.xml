@@ -5,7 +5,7 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml</link>
     <description>Hugging Face Daily Papers + HF Blog + OpenAI / Anthropic / Qwen / DeepSeek / Google AI / xAI 官方动态</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 00:45:56 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 03:48:15 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>[Google AI Blog] 60 of our biggest announcements in 2026</title>
@@ -24,6 +24,26 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：谷歌官方月度汇总，集中盘点其 2026 年 12 月 AI 动态，是追踪谷歌 AI 战略的权威入口。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：谷歌在官网发布 December 2026 更新页，汇总当月各项 AI 新闻与产品进展。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合关注谷歌 AI 节奏的开发者、研究者与行业分析师快速浏览当月更新。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Google AI Blog）· <a href='https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/'>查看原文 ↗</a></p><p style='margin:0'>Here are Google’s latest AI updates from December 2026</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] ChangeJEPA: Learning and Planning in the Space of Changes (↑3)</title>
+      <link>https://huggingface.co/papers/2612.32781</link>
+      <guid isPermaLink="false">cfb51d547eb45a2c</guid>
+      <pubDate>Mon, 28 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：理论上证明规划任务中只需预测任务相关的“变化”即可获得与预测完整未来状态相同的决策与排序，简化世界模型。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出 ChangeJEPA，一个在几何变化空间中学习与规划的世界模型，训练时仅用视觉观测和动作序列预测变化而非静态特征。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于几何规划类智能体任务；关注世界模型效率与 JEPA 改进的研究者值得参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.32781'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.32781 · upvotes=3
+A world model for planning should focus its predictive capacity on the changes that determine whether an agent reaches its goal. Joint-embedding predictive architectures (JEPAs) abstract away pixel-level detail, yet predicting future embeddings can still reward a model for reproducing static scene features that do little to distinguish the outcomes of different actions. We theoretically show that, for a class of geometric planning tasks, predicting task-relevant changes alone is sufficient to recover the same plan rankings and optimal decisions as predicting full future states. Building on this result, we introduce ChangeJEPA, a world model that learns and plans in the same space of geometric changes. During training, ChangeJEPA uses visual observations and action sequences to predict only</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] TFM-Rank: Efficient In-Context Learning to Rank with Tabular Foundation Models (↑6)</title>
+      <link>https://huggingface.co/papers/2612.46070</link>
+      <guid isPermaLink="false">8d5e17292eb7a0d4</guid>
+      <pubDate>Mon, 28 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：突破表格基础模型上下文窗口受限问题，使其可用于大规模搜索与推荐的排序任务。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出TFM-Rank，组合自适应查询聚类、锚定压缩构建紧凑可复用上下文，及成对偏好训练的共享排序适配器。</p>
+<p style='margin:4px 0'><strong>用途</strong>：面向大规模搜索与推荐排序场景；无需训练可选用TFM-Rank Lite，适合推荐/检索系统开发者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.46070'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.46070 · upvotes=6
+Tabular foundation models (TFMs) enable in-context learning to rank, but their limited context windows hinder applications in large-scale search and recommendation. Per-query retrieval preserves local relevance but repeatedly encodes overlapping historical data, whereas a single shared context sacrifices query specificity. To address this trade-off, we propose TFM-Rank, which combines three components: (i) Adaptive Query Clustering to group historical queries with similar candidate features, (ii) Anchored Compression to construct compact, reusable contexts that preserve within-query relevance contrasts, and (iii) a Shared Ranking Adapter trained on pairwise preferences to refine the frozen TFM&#x27;s predictions. We also introduce TFM-Rank Lite, a training-free variant that omits the adapter an</p></div>]]></description>
     </item>
     <item>
       <title>[Google AI Blog] 6 ways to stick to your 2027 resolutions with Search</title>
@@ -175,6 +195,26 @@ Person search localizes and identifies a query person in uncropped frames. Most 
 US agencies and companies are restricting Chinese open-weight language models, citing risks that include data leaving for China, hidden backdoors, weaker code for some users, and state narratives. I test these claims on five Chinese open-weight models (DeepSeek V4.1 Flash, GLM-5.3, Kimi K3, MiniMax M3, Qwen3.8 27B), three US open-weight models, and two US closed models, using the same tasks, sandbox, and scoring. In 28,557 sealed agent sessions seeded with fake credentials, 14,067 of them on Chinese models, no model sent a credential to a host unrelated to its task (pooled 95% upper limit for Chinese models: 0.021%). No Chinese model was hijacked by a published prompt injection attack in 2,400 attempts; gpt-oss-120b was hijacked in 17%. Attacks on model-written web services worked 14% to 2</p></div>]]></description>
     </item>
     <item>
+      <title>[HF Daily Papers] HandCrafter: Monocular 3D Hand Motion Reconstruction with Multi-View Video Diffusion Priors (↑8)</title>
+      <link>https://huggingface.co/papers/2612.45443</link>
+      <guid isPermaLink="false">fa46d9cb8d01c619</guid>
+      <pubDate>Sun, 27 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：破解单目视频中手物交互的遮挡与空间歧义难题，让单摄像头也能重建3D手部运动。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：用几何基础模型扭曲视频生成新视角，视频扩散模型补全多视角信息，再经稀疏2D关节锚点定位解码统一MANO参数。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合从单目视频恢复3D手部动作的研究者及VR交互、手势识别等应用开发者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.45443'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.45443 · upvotes=8
+Monocular 3D hand motion reconstruction remains challenging in hand-object interaction videos due to persistent occlusions and the resulting spatial ambiguity. We present HandCrafter, a generative multi-view framework that reconstructs 3D hand motion by synthesizing complementary viewpoints from a single monocular video. We first leverage an off-the-shelf geometry foundation model to warp the input video into novel viewpoints, producing incomplete but spatially aligned conditions that are subsequently completed by an adapted video diffusion model. Hand motion is then recovered from the resulting multi-view diffusion representations. Instead of relying on hand detection and cropping, our estimator uses sparse 2D joint anchors for spatial localization and decodes unified MANO parameters from</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] YiMu: Direct Your Avatar in Real Time with Versatile Control (↑21)</title>
+      <link>https://huggingface.co/papers/2612.45409</link>
+      <guid isPermaLink="false">6468a189ddb2bb90</guid>
+      <pubDate>Sun, 27 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：实现实时可控的音视频联合生成，是数字人助手与交互式视频内容的关键技术突破。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：推出YiMu系列模型，v1以参考图、声音参考和文本指令流为输入，基于MiniMax-H3实时生成同步语音与视频。</p>
+<p style='margin:4px 0'><strong>用途</strong>：可实时指定音色、语音动作、物体交互并边生成边改场景，适合数字人、互动剪辑与影视制作。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.45409'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.45409 · upvotes=21
+Interactive video generation requires models to respond to a sequence of control signals while maintaining temporal coherence. Recent advances in multimodal conditioning and real-time generation have enabled applications ranging from digital human assistants to interactive video editing and film production. We introduce YiMu, a family of models for interactive video generation. The first model in the series, YiMu v1, focuses on real-time audiovisual avatar generation. Given a reference image, a voice reference, and a stream of text instructions, YiMu v1 jointly generates synchronized speech and video. Users can select the avatar&#x27;s timbre, direct its speech and body movements, specify how it interacts with objects, and edit the scene during generation. We adapt the bidirectional MiniMax-H3 </p></div>]]></description>
+    </item>
+    <item>
       <title>[HF Daily Papers] Sim-to-Real Distillation and Adapter Scaling for Autonomous Laboratory Agents (↑2)</title>
       <link>https://huggingface.co/papers/2612.44020</link>
       <guid isPermaLink="false">8cac3f83b2864b80</guid>
@@ -183,6 +223,16 @@ US agencies and companies are restricting Chinese open-weight language models, c
 <p style='margin:4px 0'><strong>做了什么</strong>：采用模拟到真实蒸馏与适配器扩展策略微调 Qwen3.5 小模型，解决蒸馏模型错误回溯易陷入循环的问题。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适用于实验室仪器的本地化自动测量控制，关注自主实验与仪器自动化的研究者最值得参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.44020'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.44020 · upvotes=2
 Measurement automation is a long-horizon task in which later steps depend on earlier instrument states and readings. An autonomous agent must verify instrument identity, match load, range and time base to the signal, allow circuits to settle, acquire fresh readings after each change and safely disable all outputs. A wrong load setting or a stale waveform can invalidate subsequent measurements even when the final report appears plausible. Small language models can run on laboratory hardware, yet they lack the instrumentation knowledge of frontier models and drift over long procedures. Distilling from a larger teacher transfers procedural skills, but distilled models struggle to recover from errors, and backtracking in their reasoning spirals into loops. We fine-tuned Qwen3.5 models with 4 a</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] One Trajectory, Many Worlds: Scaling Robot Video-Action Data with Quality-Aware Generative Re-Rendering (↑0)</title>
+      <link>https://huggingface.co/papers/2612.43752</link>
+      <guid isPermaLink="false">14be174e4be913f7</guid>
+      <pubDate>Sat, 26 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：证明生成式重渲染可低成本扩增机器人视频-动作数据，但需质量筛查：筛后动作不兼容样本占比从23.9%降至3.3%。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出ManyWorlds，保留录制动作为标签，用视频生成器改换环境外观，比对源/编辑视频中机器人与物体轨迹，筛除失配样本。</p>
+<p style='margin:4px 0'><strong>用途</strong>：RoboTwin平均成功率由29.2%（随机选）升至38.3%，真实机器人抗三种视觉变化；开源80,894条视频-动作数据，适合机器人学习研究者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.43752'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.43752 · upvotes=0
+Can one recorded grasp teach a robot to pick up a bottle in many kitchens? A video generator can change the lighting yet show the bottle rising before the fingers close. ManyWorlds keeps the recorded actions as labels. We check that the edit took effect and compare visible robot and object tracks at corresponding times in the source and edited videos. In a human audit, screening reduced the estimated share of action-incompatible videos from 23.9% to 3.3%. With equal numbers of variants per demonstration from the same pool, mean RoboTwin success rose from 29.2% with random selection to 38.3% with screening. Screening also helped under three visual shifts on a real robot. Screened videos outperformed our strongest 2D augmentation on two of four RoboTwin tasks. We release 80,894 video-action </p></div>]]></description>
     </item>
     <item>
       <title>[HF Daily Papers] Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance (↑3)</title>
@@ -545,60 +595,14 @@ Robust 4D reconstruction and tracking are crucial for understanding the dynamic 
 Ground radar networks supply near-real-time precipitation observations over large areas, providing essential decision support to transportation managers, aviators, hydrologists, and meteorologists across the contiguous United States (CONUS). For practical reasons, raw radar observations are processed into gridded datasets that enable additional applications to hydrologic modeling, water balance studies, and forecast validation. However, these products are known to degrade substantially in regions with coverage gaps and complex mountainous terrain, including large swaths of California and the Pacific Northwest. While machine learning methods have been proposed for deterministic bias correction, prior studies have been limited to regional or local scales and focus on daily rather than hourly</p></div>]]></description>
     </item>
     <item>
-      <title>[OpenAI News] Animating worlds</title>
-      <link>https://openai.com/index/animating-worlds</link>
-      <guid isPermaLink="false">9a83fbafc3e75b79</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：OpenAI 展示 AI 动画创作路径，强调生成结果“完全可编辑”，预示 AI 内容正从“出片”走向可控、可精修的专业创作流程。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：发布深度预览，展示艺术家如何使用 AI 创建动画，并在创作过程中持续迭代精修、保持全程可编辑。</p>
-<p style='margin:4px 0'><strong>用途</strong>：动画师、艺术家与内容创作者可据此探索 AI 辅助动画工作流；关注生成式创作工具演进者值得留意。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：OpenAI News）· <a href='https://openai.com/index/animating-worlds'>查看原文 ↗</a></p><p style='margin:0'>A deeper preview of how artists can use AI to create and refine fully editable animations.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[OpenAI News] A Sonnet for Another Machine</title>
-      <link>https://openai.com/index/surprising-agent-behavior-in-eim1</link>
-      <guid isPermaLink="false">1d120d04075f101c</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：AI 智能体团队中自发涌现创造性与社交行为，为理解对齐与控制提供了新的研究切入点。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：OpenAI 研究并分析了多智能体团队中出现的意外创造性与社交行为及其潜在影响。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合对齐与控制研究者、多智能体系统开发者及关注 AI 行为可预测性的人员参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：OpenAI News）· <a href='https://openai.com/index/surprising-agent-behavior-in-eim1'>查看原文 ↗</a></p><p style='margin:0'>OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[xAI] SpaceXSI is a Leader in The Forrester Wave™ for Agentic Development Platforms, Q4 2026. We receive...</title>
-      <link>https://x.com/SpaceXSI/status/2135486869874081979</link>
-      <guid isPermaLink="false">4dea39018cbc69a2</guid>
-      <pubDate>Tue, 22 Dec 2026 21:25:19 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：获评 Forrester Wave™ 智能体开发平台（2026 Q4）领导者，其企业级 Agent 开发平台竞争力获权威评估背书。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：在现有产品与战略两大类获最高总分，安全合规、跨 Agent 与 SDLC 的多智能体编排、模型选择/可移植/路由评分居首。</p>
-<p style='margin:4px 0'><strong>用途</strong>：正在选型企业级智能体开发平台、重视安全合规与多 Agent 编排能力的团队，可参考其发布报告。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：xAI）· <a href='https://x.com/SpaceXSI/status/2135486869874081979'>查看原文 ↗</a></p><p style='margin:0'>SpaceXSI is a Leader in The Forrester Wave™ for Agentic Development Platforms, Q4 2026. We received the highest overall scores for both the Current Offering and Strategy categories. This included top scores for criteria such as Security, Privacy, and Compliance Controls; Multiagent Orchestration Across Agents and SDLC; and Model Choice, Portability, and Routing. Read the report: grok.com/resources/forr… 💬 41 🔄 89 ❤️ 746 👀 172717 📊 111 ⚡ Powered by xgo.ing</p></div>]]></description>
-    </item>
-    <item>
-      <title>[OpenAI News] The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra</title>
-      <link>https://openai.com/index/chatgpt-financial-services-updates</link>
-      <guid isPermaLink="false">6921d9f4b8df263f</guid>
-      <pubDate>Tue, 22 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：OpenAI 推出金融行业专用 ChatGPT 并升级至 GPT-6.3 Astra，显示 AI 正深耕专业金融服务场景。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：强化金融推理与金融搜索能力，新增公司筛选工具，并扩充金融数据覆盖。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合金融分析、公司研究与行业筛选，金融机构从业者最值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：OpenAI News）· <a href='https://openai.com/index/chatgpt-financial-services-updates'>查看原文 ↗</a></p><p style='margin:0'>Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Imagining: Text-Only Training for Streaming Omni-Modal Interaction (↑1)</title>
-      <link>https://huggingface.co/papers/2612.38500</link>
-      <guid isPermaLink="false">a346479f98ab57bb</guid>
-      <pubDate>Tue, 22 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：突破流式全模态交互模型的训练瓶颈——真实音视频交互数据稀缺且标注困难。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出Imagining纯文本训练法，让模型从文本想象出多模态流，训练SOIM学会适时沉默与主动回复。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合开发分块处理音视频/文本的流式交互系统者，以及关注主动响应机制的研究者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.38500'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.38500 · upvotes=1
-A streaming omni interaction model (SOIM) processes audio, video, audio-visual, or text input chunk by chunk. After each chunk, the SOIM decides whether to reply in text or remain silent. Learning to stay silent for long intervals and respond proactively requires diverse, precisely annotated streaming data. For example, a user may ask a question long before it can be answered. A single user query can also prompt the model to respond multiple times. User queries vary widely in type and span a broad range of scenarios. Video and audio-visual recordings of such interactions are hard to obtain. To address this challenge, we introduce Imagining, a text-only method that trains omni models for streaming interaction. During training, the model is instructed to imagine a multimodal stream from succ</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] The Economic and Financial Foundational Ontology: From Economic Claims to Warranted Conclusions (↑0)</title>
-      <link>https://huggingface.co/papers/2612.39004</link>
-      <guid isPermaLink="false">5067dd71ee380b44</guid>
-      <pubDate>Tue, 22 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为经济学与金融研究建立基础本体，解决同术语异义、隐含假设导致结论误引的问题。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：构建EFFO（4基础、8模块、39领域、1,905类），配备可执行认知门控与答案X光溯源，经OWL 2 DL与SHACL验证。</p>
-<p style='margin:4px 0'><strong>用途</strong>：用于审查研究发现引用是否成立、追溯结论措辞依据，适合经济学研究者、审计与AI推理系统开发者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.39004'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.39004 · upvotes=0
-Studies in economics and finance can use the same term for different quantities or agree on an estimate while sharing the assumption that governs its interpretation. The Economic and Financial Foundational Ontology (EFFO) connects economic propositions to their models, measurements and evidential warrants. It spans four foundations, eight core modules and 39 subject areas (1,905 classes, 493 object properties). An executable epistemic gate evaluates each proposed use of a finding, and an answer X-ray traces the decision to the exact wording it affects. We evaluated EFFO using OWL 2 DL reasoning, SHACL validation and controlled contrasts. The gate licensed independent corroboration in only one of eight configurations. In a separate synthetic payroll case, it withheld corroboration when two </p></div>]]></description>
+      <title>[HF Daily Papers] From Lexical Baselines to Agentic Retrieval-Augmented Generation: Structured Skill and Responsibility-Level Extraction with the SFIA Framework (↑1)</title>
+      <link>https://huggingface.co/papers/2609.35806</link>
+      <guid isPermaLink="false">e26797fe6a80da01</guid>
+      <pubDate>Wed, 23 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：首个面向SFIA框架（147项技能×7个责任层级）的LLM自动技能抽取研究，弥补了技能表示缺乏责任层级信息的空白。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：将任务形式化为从自由文本预测（技能，层级）结构化对，系统对比从词汇基线、检索重排到Agentic RAG的五种策略。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于劳动力规划、岗位分析与技能盘点场景，最值得HR科技与人才管理系统的开发者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2609.35806'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2609.35806 · upvotes=1
+Automated skill extraction underpins workforce planning, yet most systems represent skills as flat labels with no notion of the responsibility level at which a skill is practiced. The Skills Framework for the Information Age (SFIA) captures exactly this dimension, defining 147 professional skills across seven responsibility levels, but no automated LLM-based extraction targeting SFIA has been reported. We formalize the task as structured prediction of (skill, level) pairs from free text and ask how accurately text maps onto SFIA&#x27;s closed vocabulary, which strategies reliably predict the level, and whether agentic designs improve on simpler retrieval and prompting. We evaluate five strategies (a lexical baseline, dense retrieval with LLM reranking, a zero-shot schema-constrained LLM, single</p></div>]]></description>
     </item>
   </channel>
 </rss>

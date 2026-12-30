@@ -5,8 +5,35 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml</link>
     <description>Simon Willison / Lil'Log / Anthropic Eng / DeepMind / Google Research / BAIR / TLDR AI / Ollama / HN / r/LocalLLaMA</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 00:45:56 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 03:48:15 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[HN Show] Show HN: VG – A heterogeneous parallel language for CPUs and GPUs</title>
+      <link>https://github.com/Kaiyao-Ge/vg-api</link>
+      <guid isPermaLink="false">b0bd9b1f59a1d8a2</guid>
+      <pubDate>Wed, 30 Dec 2026 02:00:08 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：单一语言统一 CPU 与 GPU 编程，可降低异构并行开发中多套代码栈的维护成本。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：发布 VG 异构并行语言及其 API（vg-api），支持面向 CPU 和 GPU 编写并行程序。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合需要跨 CPU/GPU 进行并行计算的开发者与 HPC/GPGPU 场景，可直接从 GitHub 获取使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/Kaiyao-Ge/vg-api'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Simon Willison] Jarvis</title>
+      <link>https://simonwillison.net/2026/Dec/30/jarvis/</link>
+      <guid isPermaLink="false">4b1e85fb29ad6774</guid>
+      <pubDate>Wed, 30 Dec 2026 01:28:11 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：展示“语音口述→AI建模→直接3D打印”的完整链路，是极接近钢铁侠“贾维斯”式的自然交互体验。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：作者用 OpenAI 的 Skydive 在 Mac 上语音控制 Bambu Studio，口头描述简单物体即可自动建模并发送到打印机。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合关注生成式 AI、LLM 与 3D 打印结合的开发者和创客，参考语音驱动设计与打印的实践。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/30/jarvis/'>查看原文 ↗</a></p><p style='margin:0'>Using OpenAI&#x27;s Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I&#x27;ve ever had. Tags: generative-ai , openai , 3d-printing , ai , llms</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Simon Willison] Quoting Amos Wenger</title>
+      <link>https://simonwillison.net/2026/Dec/30/amos-wenger/</link>
+      <guid isPermaLink="false">5134376664da03a9</guid>
+      <pubDate>Wed, 30 Dec 2026 01:19:23 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：资深开发者公开转变对编程的态度，反映了 AI 辅助编程正在重塑程序员对自身角色的定位。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：Amos Wenger 称手写代码如同年轻时争论索引起始值，自己想当的是发明家而非手工艺式程序员，AI 编程让其获得更高层级的自主性。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合正在思考 AI 时代程序员职业定位与转型心态的开发者，以及关注 AI 辅助编程文化讨论的读者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/30/amos-wenger/'>查看原文 ↗</a></p><p style='margin:0'>I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions no matter your age. For me, it feels like I’ve graduated to a new level of agency. I never wanted to be a software engineer, or an artisanal coder. As a kid? I wanted to be an inventor . — Amos Wenger Tags: ai-assisted-programming , llms , ai , generative-ai</p></div>]]></description>
+    </item>
     <item>
       <title>[Simon Willison] Datasette video advent calendar retrospective</title>
       <link>https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/</link>
@@ -519,33 +546,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：瞄准 AI 编码智能体的部署缺口——代理能写代码，但缺少专属的托管落点，值得托管与 agent 工具链关注。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：作者发布 Reverhost，一个迷你托管平台，定位为供编码智能体直接部署应用的目标环境。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合让编码智能体从开发到上线自动完成的开发者，将其作为代理的部署端点使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://reverhost.com/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: LabStock – a marketplace for used and surplus lab equipment</title>
-      <link>https://www.labstock.shop/</link>
-      <guid isPermaLink="false">198a0d2cdfeb1e81</guid>
-      <pubDate>Sun, 27 Dec 2026 03:48:50 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为二手及闲置实验室设备提供交易市场，有助于降低科研采购成本、盘活闲置资产。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：上线了 LabStock——一个专门撮合二手和剩余实验室设备买卖的在线市场平台。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合需要低价采购仪器设备的实验室、初创团队，以及有闲置设备待售的机构关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://www.labstock.shop/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: An ESP32 Car Gauge</title>
-      <link>https://github.com/zhengnanli/round-gauge</link>
-      <guid isPermaLink="false">f9657db4ffe1c602</guid>
-      <pubDate>Sun, 27 Dec 2026 02:35:48 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将 ESP32 开源硬件引入汽车仪表领域，为车用数据可视化提供可复现的 DIY 方案。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：作者开源了一个基于 ESP32 的圆形汽车仪表项目 round-gauge，代码托管于 GitHub。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合汽车改装爱好者、嵌入式开发者克隆、研究并二次开发自己的车载仪表。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/zhengnanli/round-gauge'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: ScriptPorter Unilang – A Symbolic Language, Windows IDE, and CLI</title>
-      <link>https://scriptporter.com/unilang.html</link>
-      <guid isPermaLink="false">458872209e671317</guid>
-      <pubDate>Sun, 27 Dec 2026 02:23:11 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：提出一种符号化编程语言 Unilang，为脚本开发提供新的抽象方式与完整工具链。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：发布 Unilang 符号语言，配套 Windows 图形 IDE 与 CLI 命令行工具，形成开发闭环。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合对符号语言感兴趣、需在 Windows 环境编写调试脚本的开发者试用并反馈。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://scriptporter.com/unilang.html'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
   </channel>
 </rss>

@@ -5,8 +5,71 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml</link>
     <description>精选 AI 一手信源与趋势仓库订阅源（Trendshift / GitHub Trending / HF Daily Papers / 模型与工程博客），每条保留原文并附 GLM-5.3-Flash 结构化中文导读。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 00:45:56 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 03:48:15 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Trendshift Daily] constantterm/gln</title>
+      <link>https://github.com/constantterm/gln</link>
+      <guid isPermaLink="false">860528381d126057</guid>
+      <pubDate>Wed, 30 Dec 2026 03:43:28 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：源内容仅为网页 HTML 片段，未包含任何项目说明，暂无法判断 gln 的核心价值。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文缺失有效正文，仅能确认仓库标识 constantterm/gln 及其 GitHub 链接。</p>
+<p style='margin:4px 0'><strong>用途</strong>：建议直接访问仓库链接查看 README，或重新提供完整原文后再生成导读。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/constantterm/gln'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] poteto/noodle</title>
+      <link>https://github.com/poteto/noodle</link>
+      <guid isPermaLink="false">2a151c701ca3cb6d</guid>
+      <pubDate>Wed, 30 Dec 2026 03:43:28 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：原文正文提取失败，仅剩标题与链接，项目价值无法核实，需谨慎看待此条情报。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：可确认信息仅有 GitHub 仓库 poteto/noodle 一项，正文缺失，无法概括其技术方案或改动。</p>
+<p style='margin:4px 0'><strong>用途</strong>：对该仓库感兴趣者请直接访问链接查看 README 与源码，勿依赖本条导读做决策。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/poteto/noodle'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] shinyobjectz/raea</title>
+      <link>https://github.com/shinyobjectz/raea</link>
+      <guid isPermaLink="false">9b51ab5eddd82fb7</guid>
+      <pubDate>Wed, 30 Dec 2026 03:43:28 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该仓库登上 GitHub 趋势榜 Trendshift Daily，表明近期获得社区关注度，值得关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文内容缺失，仅含页面残留标记，无法确认 raea 的具体功能与实现方案。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合关注 GitHub 动态的开发者，建议点击链接自行核实项目详情后再评估。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/shinyobjectz/raea'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] zuhairhalawa/AdvisoryGuard</title>
+      <link>https://github.com/zuhairhalawa/AdvisoryGuard</link>
+      <guid isPermaLink="false">2affdaf2a8353e40</guid>
+      <pubDate>Wed, 30 Dec 2026 03:43:28 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：AdvisoryGuard 是 Trendshift Daily 收录的 trending 开源项目，仅凭名称推测与安全通告防护相关，具体价值需进一步核实。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文正文被截断，仅提供仓库地址 zuhairhalawa/AdvisoryGuard，未包含任何技术方案或功能描述。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合关注安全通告自动化或开源趋势的读者，访问仓库链接查看 README 获取实际详情。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/zuhairhalawa/AdvisoryGuard'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: VG – A heterogeneous parallel language for CPUs and GPUs</title>
+      <link>https://github.com/Kaiyao-Ge/vg-api</link>
+      <guid isPermaLink="false">b0bd9b1f59a1d8a2</guid>
+      <pubDate>Wed, 30 Dec 2026 02:00:08 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：单一语言统一 CPU 与 GPU 编程，可降低异构并行开发中多套代码栈的维护成本。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：发布 VG 异构并行语言及其 API（vg-api），支持面向 CPU 和 GPU 编写并行程序。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合需要跨 CPU/GPU 进行并行计算的开发者与 HPC/GPGPU 场景，可直接从 GitHub 获取使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/Kaiyao-Ge/vg-api'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Simon Willison] Jarvis</title>
+      <link>https://simonwillison.net/2026/Dec/30/jarvis/</link>
+      <guid isPermaLink="false">4b1e85fb29ad6774</guid>
+      <pubDate>Wed, 30 Dec 2026 01:28:11 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：展示“语音口述→AI建模→直接3D打印”的完整链路，是极接近钢铁侠“贾维斯”式的自然交互体验。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：作者用 OpenAI 的 Skydive 在 Mac 上语音控制 Bambu Studio，口头描述简单物体即可自动建模并发送到打印机。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合关注生成式 AI、LLM 与 3D 打印结合的开发者和创客，参考语音驱动设计与打印的实践。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/30/jarvis/'>查看原文 ↗</a></p><p style='margin:0'>Using OpenAI&#x27;s Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I&#x27;ve ever had. Tags: generative-ai , openai , 3d-printing , ai , llms</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Simon Willison] Quoting Amos Wenger</title>
+      <link>https://simonwillison.net/2026/Dec/30/amos-wenger/</link>
+      <guid isPermaLink="false">5134376664da03a9</guid>
+      <pubDate>Wed, 30 Dec 2026 01:19:23 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：资深开发者公开转变对编程的态度，反映了 AI 辅助编程正在重塑程序员对自身角色的定位。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：Amos Wenger 称手写代码如同年轻时争论索引起始值，自己想当的是发明家而非手工艺式程序员，AI 编程让其获得更高层级的自主性。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合正在思考 AI 时代程序员职业定位与转型心态的开发者，以及关注 AI 辅助编程文化讨论的读者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/30/amos-wenger/'>查看原文 ↗</a></p><p style='margin:0'>I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions no matter your age. For me, it feels like I’ve graduated to a new level of agency. I never wanted to be a software engineer, or an artisanal coder. As a kid? I wanted to be an inventor . — Amos Wenger Tags: ai-assisted-programming , llms , ai , generative-ai</p></div>]]></description>
+    </item>
     <item>
       <title>[Trendshift Daily] chaonengluo1999-prog/mmrt</title>
       <link>https://github.com/chaonengluo1999-prog/mmrt</link>
@@ -30,7 +93,9 @@
       <link>https://github.com/git-wallet/gitwallet</link>
       <guid isPermaLink="false">82303886edc60753</guid>
       <pubDate>Wed, 30 Dec 2026 00:42:58 +0000</pubDate>
-      <description><![CDATA[<div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/git-wallet/gitwallet'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：正文抓取失败，仅获取到仓库名 git-wallet/gitwallet，无法确认项目核心价值。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：本次仅得到仓库标识与链接，未获取有效描述、改动点或技术方案信息。</p>
+<p style='margin:4px 0'><strong>用途</strong>：如需了解详情请访问 GitHub 链接核实；对 Git 与钱包结合方向感兴趣者可自行查阅。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/git-wallet/gitwallet'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
     </item>
     <item>
       <title>[Simon Willison] Datasette video advent calendar retrospective</title>
@@ -382,6 +447,26 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：一款将无限画布、P2P 连接与 AI 智能体结合的 Mac 应用，探索更流畅的本地优先思考与协作方式。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：发布 Denkink，主打 Mac 上最流畅的无限画布体验，支持 P2P 互联并可接入智能体。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合在 Mac 上进行头脑风暴、可视化梳理思路，或希望脱离中心服务器直接协作的用户。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://denkink.app/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] ChangeJEPA: Learning and Planning in the Space of Changes (↑3)</title>
+      <link>https://huggingface.co/papers/2612.32781</link>
+      <guid isPermaLink="false">cfb51d547eb45a2c</guid>
+      <pubDate>Mon, 28 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：理论上证明规划任务中只需预测任务相关的“变化”即可获得与预测完整未来状态相同的决策与排序，简化世界模型。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出 ChangeJEPA，一个在几何变化空间中学习与规划的世界模型，训练时仅用视觉观测和动作序列预测变化而非静态特征。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于几何规划类智能体任务；关注世界模型效率与 JEPA 改进的研究者值得参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.32781'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.32781 · upvotes=3
+A world model for planning should focus its predictive capacity on the changes that determine whether an agent reaches its goal. Joint-embedding predictive architectures (JEPAs) abstract away pixel-level detail, yet predicting future embeddings can still reward a model for reproducing static scene features that do little to distinguish the outcomes of different actions. We theoretically show that, for a class of geometric planning tasks, predicting task-relevant changes alone is sufficient to recover the same plan rankings and optimal decisions as predicting full future states. Building on this result, we introduce ChangeJEPA, a world model that learns and plans in the same space of geometric changes. During training, ChangeJEPA uses visual observations and action sequences to predict only</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] TFM-Rank: Efficient In-Context Learning to Rank with Tabular Foundation Models (↑6)</title>
+      <link>https://huggingface.co/papers/2612.46070</link>
+      <guid isPermaLink="false">8d5e17292eb7a0d4</guid>
+      <pubDate>Mon, 28 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：突破表格基础模型上下文窗口受限问题，使其可用于大规模搜索与推荐的排序任务。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出TFM-Rank，组合自适应查询聚类、锚定压缩构建紧凑可复用上下文，及成对偏好训练的共享排序适配器。</p>
+<p style='margin:4px 0'><strong>用途</strong>：面向大规模搜索与推荐排序场景；无需训练可选用TFM-Rank Lite，适合推荐/检索系统开发者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.46070'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.46070 · upvotes=6
+Tabular foundation models (TFMs) enable in-context learning to rank, but their limited context windows hinder applications in large-scale search and recommendation. Per-query retrieval preserves local relevance but repeatedly encodes overlapping historical data, whereas a single shared context sacrifices query specificity. To address this trade-off, we propose TFM-Rank, which combines three components: (i) Adaptive Query Clustering to group historical queries with similar candidate features, (ii) Anchored Compression to construct compact, reusable contexts that preserve within-query relevance contrasts, and (iii) a Shared Ranking Adapter trained on pairwise preferences to refine the frozen TFM&#x27;s predictions. We also introduce TFM-Rank Lite, a training-free variant that omits the adapter an</p></div>]]></description>
     </item>
     <item>
       <title>[Google AI Blog] 6 ways to stick to your 2027 resolutions with Search</title>
@@ -839,93 +924,6 @@ Cross-architecture kernel migration requires both functional correctness and hig
 <p style='margin:4px 0'><strong>做了什么</strong>：提出 LEND：草稿层近读最新 token，远上下文经冻结的目标注意力头副本读取目标 KV 缓存借得。</p>
 <p style='margin:4px 0'><strong>用途</strong>：不改动 DFlash、DSpark 等并行草稿器训练，适合超长文档生成加速，长上下文推理优化者值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.45079'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.45079 · upvotes=1
 In speculative decoding, a small drafter predicts several tokens ahead, and the target model checks them in one pass. On long inputs, attending to the whole input needs long-context training and a growing KV cache, while a sliding window drops the text before it. We find that the target, which has already read the whole input, can read for the drafter with one group of its attention heads: from 4K to 1M tokens, this group attends mostly to the sentence that holds the answer while the target writes it. From this finding, we build LEND (learn near, borrow far), in which draft layers attend to the latest tokens and borrow the far context through frozen copies of these heads, which read the target&#x27;s KV cache. LEND leaves the training of parallel drafters such as DFlash and DSpark unchanged: tr</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] CodeWM-RL: Training a Small Language Model to Write Executable World Models from Verifier Feedback (↑1)</title>
-      <link>https://huggingface.co/papers/2612.44518</link>
-      <guid isPermaLink="false">cb34bf01ef961dfc</guid>
-      <pubDate>Sun, 27 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：让小模型从随机游玩日志学写“可执行世界模型”供规划器使用，破解微调与RL的三大失效模式，是模型驱动规划的新路线。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出CodeWM-RL，针对回放偏捷径、RL损奖励预测、预测准≠规划好等问题，用匹配信号（如平衡稀有交互的回放奖励）分部训练程序。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合需要用代码模拟环境响应、支持智能体规划的场景；关注世界模型、RL与代码生成交叉方向的研究者值得留意。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.44518'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.44518 · upvotes=1
-An executable world model is a program that simulates how an environment responds to actions, so that a planner can use it to act. We train small open models to write such programs from a short log of random play, but standard fine-tuning and reinforcement learning fall short for three reasons. First, exact replay of the log favors shortcut programs that ignore rare interactions such as picking up a key. Second, reinforcement learning improves the prediction of state changes but harms the prediction of rewards, which random play rarely reveals. Third, more accurate transition prediction does not mean better planning. We propose CodeWM-RL, which trains each part of the program with the signal that can teach it: a replay reward that weighs rare interactions equally, the fine-tuned model with</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Gamma-Zero (γ_0): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation (↑6)</title>
-      <link>https://huggingface.co/papers/2612.44265</link>
-      <guid isPermaLink="false">6451f73bc8e8f64d</guid>
-      <pubDate>Sun, 27 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：以“同一手物交互可由不同全身动作实现”为切入点，用易采集的人类第一视角演示替代昂贵的全身机器人演示数据，降低人形全身操控学习成本。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出由粗到细的世界-动作模型 γ_0，在三个抽象层级上运行，从大规模人类自我中心演示中学习交互先验，引导全身动作生成。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用于人形机器人移动与操控协同的全身控制研究，适合具身智能、模仿学习方向的团队关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.44265'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.44265 · upvotes=6
-Humanoid whole-body loco-manipulation requires continuous coordination between how a robot moves through its environment and how it interacts with objects. Learning such coordination across diverse tasks and environments remains challenging, particularly given the cost of collecting large-scale whole-body demonstrations. In this report, we present γ_0, a coarse-to-fine world-action model for humanoid whole-body loco-manipulation. Our approach builds on the observation that the same hand-object interaction can be realized through different whole-body motions. This flexibility allows us to learn interaction priors from large-scale egocentric human demonstrations and use them to guide whole-body motion generation. γ_0 operates at three levels of abstraction. System 2 jointly predicts future e</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] OMNIVIA Technical Report (↑4)</title>
-      <link>https://huggingface.co/papers/2612.45296</link>
-      <guid isPermaLink="false">29c510b813ca67b0</guid>
-      <pubDate>Sun, 27 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：首个开源俄语全双工全模态实时对话系统，填补该语言生态空白。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：Thinker+Talker串联架构：3B全双工语音模型边听边说、80ms响应打断、支持声音克隆；语言模型升级无需重训语音。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合开发俄语实时语音助手；关注全双工语音交互与多模态系统的研究者、开发者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.45296'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.45296 · upvotes=4
-We present OMNIVIA, the first open-source Russian omni-modal system for real-time full-duplex dialogue. The system is built on a tandem architecture combining an external language model, Thinker, with a 3B-parameter full-duplex speech model, Talker. While Thinker prepares a response, analyzes a video stream, or invokes external tools, Talker continues interacting with the user. Talker can simultaneously listen and speak, sustain the conversation with short backchannels, and react to interruptions with an 80 ms control step. This tandem architecture makes it possible to expand the assistant&#x27;s intellectual capabilities without retraining the speech model. The system also supports voice cloning from an audio sample. To train Talker, we developed two large-scale data preparation pipelines: one</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Code2Pref: Visual Code as an Interface for Constructing Multimodal Preference (↑7)</title>
-      <link>https://huggingface.co/papers/2612.45136</link>
-      <guid isPermaLink="false">75207404980f35ee</guid>
-      <pubDate>Sun, 27 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：奖励模型可靠性依赖偏好数据，现有人工采集成本高且难以针对特定失败模式，此工作提供新思路。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：以SVG程序为接口，将视觉属性暴露为可编辑结构，从提示词派生可执行约束来构建多模态偏好数据。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用于训练和评估视觉生成模型的奖励模型，从事生成模型对齐研究的团队值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.45136'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.45136 · upvotes=7
-Reward models are essential for evaluating and aligning visual generative models, and their reliability is largely determined by the preference data used to train them. Human preference datasets are costly to collect and typically rely on post-hoc comparisons of sampled images, which provide limited supervision on specific failure modes. Meanwhile, recent methods that extract rubrics or synthesize negatives through natural language offer no direct check in the visual space. To address these limitations, we introduce Code2Pref, which uses visual code as an interface for constructing multimodal preference data. Building on SVG programs that render directly into images while exposing visual attributes as editable structure, Code2Pref derives executable constraints from a prompt, generates pre</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Contextual Person Search with Extended Identity (↑0)</title>
-      <link>https://huggingface.co/papers/2612.44197</link>
-      <guid isPermaLink="false">2b62a05493d2f862</guid>
-      <pubDate>Sun, 27 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：突破行人搜索仅用检测框单一池化特征表征身份的局限，证明框外上下文与框内细节同样携带身份信息。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出GLCNet+，基于DINOv3+LoRA构建“扩展身份”，含无参数群体上下文核、多部位匹配模块及身份记忆训练。</p>
-<p style='margin:4px 0'><strong>用途</strong>：用于未裁剪整帧中的行人定位与识别，适合从事行人重识别、监控检索方向的研究者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.44197'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.44197 · upvotes=0
-Person search localizes and identifies a query person in uncropped frames. Most methods represent the identity of a person by one pooled feature of its detection box, although evidence of identity also lies in the context around the box and in the detail within it. Built on a DINOv3 backbone with low-rank adaptation, GLCNet+ uses this context and detail to extend the identity embedding of each person; we call the result its extended identity. Group context, redesigned as a test-time set kernel without learnable parameters, tells look-alikes apart by their companions. Multi-part matching, a new module, fine-tunes two more DINOv3 blocks on the tokens of each person box and compares the detail within it part by part. Identity context trains the embedding against a memory of the training ident</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models (↑0)</title>
-      <link>https://huggingface.co/papers/2612.45073</link>
-      <guid isPermaLink="false">235948525620d58b</guid>
-      <pubDate>Sun, 27 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：以受控实验首次系统检验“中国开源模型不可信”等限制理由，用实证数据回应监管争议。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：统一沙箱对5个中国、3个美国开源及2个美国闭源模型运行28,557次密封智能体会话，测试凭证外泄、提示注入（2,400次）与代码安全。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合需评估开源LLM部署风险的机构决策者、安全团队，作模型选型与政策参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.45073'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.45073 · upvotes=0
-US agencies and companies are restricting Chinese open-weight language models, citing risks that include data leaving for China, hidden backdoors, weaker code for some users, and state narratives. I test these claims on five Chinese open-weight models (DeepSeek V4.1 Flash, GLM-5.3, Kimi K3, MiniMax M3, Qwen3.8 27B), three US open-weight models, and two US closed models, using the same tasks, sandbox, and scoring. In 28,557 sealed agent sessions seeded with fake credentials, 14,067 of them on Chinese models, no model sent a credential to a host unrelated to its task (pooled 95% upper limit for Chinese models: 0.021%). No Chinese model was hijacked by a published prompt injection attack in 2,400 attempts; gpt-oss-120b was hijacked in 17%. Attacks on model-written web services worked 14% to 2</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Rubiks cube on my portfolio site, synced between everyone with WebRTC</title>
-      <link>https://a.rno.tt/</link>
-      <guid isPermaLink="false">af93e5fbd3b73bd4</guid>
-      <pubDate>Sun, 27 Dec 2026 17:59:30 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：展示 WebRTC 无需服务器中转即可实现多人实时同步，是前端实时交互的趣味实践案例。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：在个人作品集网站嵌入可交互魔方，通过 WebRTC 让所有在线访问者的魔方状态实时同步。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合前端开发者学习 WebRTC 同步实现，也可为创意个人主页、作品集设计提供灵感。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://a.rno.tt/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Look up automaker warranty extensions buried in NHTSA filings</title>
-      <link>https://crewchief.cc/tools/warranty-extensions</link>
-      <guid isPermaLink="false">97cfc0f49f1f543e</guid>
-      <pubDate>Sun, 27 Dec 2026 17:20:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将散落在 NHTSA 文件中、普通车主难以发现的车厂延保信息集中曝光，值得关注。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：上线了一个查询工具，可检索埋藏在 NHTSA 申报文件里的汽车厂商保修延期记录。</p>
-<p style='margin:4px 0'><strong>用途</strong>：车主或准车主可按品牌/车型查询是否享有免费延保，适合关注车辆售后权益的用户。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://crewchief.cc/tools/warranty-extensions'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Kumo Domain recon – Web recon Tool, 33 modules, no API key needed</title>
-      <link>https://github.com/karim852/KUMO-Domain-Recon-Tool</link>
-      <guid isPermaLink="false">743d7df72a46b4d5</guid>
-      <pubDate>Sun, 27 Dec 2026 15:15:18 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：免 API Key 的开源域名侦察工具，降低了信息收集的使用门槛。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：发布 KUMO Domain Recon，集成 33 个侦察模块，开箱即用无需配置密钥。</p>
-<p style='margin:4px 0'><strong>用途</strong>：面向域名信息收集与安全评估场景，安全研究人员可从 GitHub 直接获取使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/karim852/KUMO-Domain-Recon-Tool'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
   </channel>
 </rss>
