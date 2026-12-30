@@ -1,4 +1,15 @@
 {
+  "a7c0bd46b1612356": {
+    "guid": "a7c0bd46b1612356",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "physicsdolphin/nv-uefi-unlocker",
+    "link": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798656349.674782,
+    "ai_summary": "- **意义**：开源解锁 NVIDIA 设备 UEFI 固件限制的工具，登上 Trendshift 榜单显示社区关注度较高。\n- **做了什么**：提供针对 NVIDIA 硬件的 UEFI 解锁工具，用于解除固件中的隐藏配置或限制项。\n- **用途**：适合固件改造者、硬件发烧友及需调整 NVIDIA 设备底层设置的进阶用户。"
+  },
   "cf8af9a4502ac28d": {
     "guid": "cf8af9a4502ac28d",
     "source_id": "gh-trending-daily",
@@ -2188,17 +2199,6 @@
     "published": 1797757372.398671,
     "ai_summary": "- **意义**：Claude Code 最佳实践合集本周获 4,166 星登热榜，反映开发者对 AI 编程方法论的迫切需求。\n- **做了什么**：以 HTML 文档形式汇总实践经验，主张从 vibe coding 转向 agentic engineering。\n- **用途**：适合 Claude Code 使用者参考，改进提示与工作流，让 AI 编程更可控、更工程化。"
   },
-  "f46a3160c7e243d8": {
-    "guid": "f46a3160c7e243d8",
-    "source_id": "gh-trending-weekly",
-    "source_name": "GH Trending Weekly",
-    "channel": "trending-repos",
-    "title": "mksglu/context-mode (JavaScript · 5,515 stars this week)",
-    "link": "https://github.com/mksglu/context-mode",
-    "original_text": "JavaScript · 5,515 stars this week — Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-    "published": 1797757372.398559,
-    "ai_summary": "- **意义**：本地免费开源插件，将工具输出挡在代理上下文之外且零遥测，直击上下文浪费痛点。\n- **做了什么**：用沙箱隔离工具输出，配合 SQLite FTS5 按需检索，上下文字节减少 99%。\n- **用途**：兼容 Claude Code、Codex、Gemini CLI 等 11 个编码代理，适合重度代理开发者。"
-  },
   "7f91282c29973598": {
     "guid": "7f91282c29973598",
     "source_id": "google-ai-blog",
@@ -2584,6 +2584,17 @@
     "published": 1798398000.0,
     "ai_summary": "- **意义**：首次系统验证前沿模型可无梯度直接编辑权重修复模型，且此能力仅在近几个月涌现（GPT-5.6几乎完全失败）。\n- **做了什么**：测试编码智能体改权重：修复受损RL运行12次平均恢复78.2%损失分（固定脚本仅23.5%），GPT-6.3五项输出规则合规95.6%。\n- **用途**：适合修bug、救崩溃RL训练、控格式、改架构等模型修复场景；值得研究智能体权重编辑与模型维护者关注。"
   },
+  "f1b853201706726b": {
+    "guid": "f1b853201706726b",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps (↑2)",
+    "link": "https://huggingface.co/papers/2612.45578",
+    "original_text": "arXiv:2612.45578 · upvotes=2\nCan a robot navigate Disneyland with only a visitor map, or locate victims after an earthquake using a map from before? Maps made for people, such as visitor maps, floor plans and hand-drawn sketches, could let a robot reach a named destination without first scanning the place. A vision-language model (VLM) that calls tools can steer such a robot, but the map is never the world: it is simplified, out of scale, or out of date. We present MapNavBench, a benchmark that makes this map-to-world gap measurable. We formalize the gap as two ladders: a Map Ladder M1-M5, from a to-scale top view down to a sketch of landmarks and their links, and a World Ladder W1-W5, in which one fixed map meets the same building at successive stages of its construction. We construct 75 ladder maps, 68 worlds and ni",
+    "published": 1798398000.0,
+    "ai_summary": "- **意义**：首次将人用地图（游客图、平面图、手绘草图）与真实世界的差距量化为可测基准，检验VLM免预先扫描完成导航的能力。\n- **做了什么**：提出MapNavBench，以M1-M5地图阶梯（比例俯视图至地标草图）与W1-W5世界阶梯（同楼不同施工阶段）构建75张地图、68个世界。\n- **用途**：用于测量和诊断调用工具的VLM在“地图-世界”差距下的导航表现，适合机器人导航与VLM评测研究者关注。"
+  },
   "8cac3f83b2864b80": {
     "guid": "8cac3f83b2864b80",
     "source_id": "hf-daily-papers",
@@ -2638,6 +2649,17 @@
     "original_text": "arXiv:2612.43785 · upvotes=1\nEvaluating large language models (LLMs) involves both response stochasticity and high repeated-sampling costs, making variance reduction under a fixed budget a practical challenge. A common approach is Neyman allocation and its variants, which assign more samples to high-variance items. However, these methods rely on initial exploratory sampling to estimate per-item variances, which is often inaccurate under tight budgets; meanwhile, maintaining unbiasedness under conventional weighting schemes easily leads to uneven within-item weights. To address these issues, we propose Multi-Model Neyman Allocation (MMNA), an IRT-based three-stage Neyman allocation method. By jointly modeling items and models, MMNA improves variance estimation accuracy and introduces a dynamic weighting strategy that m",
     "published": 1798311600.0,
     "ai_summary": "- **意义**：LLM 评测受响应随机性与重复采样高成本双重制约，如何在固定预算下有效降方差是实际痛点。\n- **做了什么**：提出 MMNA，一种基于 IRT 的三阶段 Neyman 分配方法，联合建模题目与模型以提升方差估计精度，并引入动态加权策略保持无偏性。\n- **用途**：适用于预算受限的大模型评测与基准实验设计，评测平台开发者及模型评估研究者最值得关注。"
+  },
+  "c43cfdf6890e15ae": {
+    "guid": "c43cfdf6890e15ae",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Omni-Flow: A Decoupled Inference Framework for Compound Multimodal Models (↑0)",
+    "link": "https://huggingface.co/papers/2606.31093",
+    "original_text": "arXiv:2606.31093 · upvotes=0\nModern large multimodal models have evolved into rapidly iterating compound systems dynamically composing encoders, language backbones, diffusion/flow-matching modules, and codecs. Existing frameworks remain limited by fixed-stage pipelines and engine-private state-compute coupling, struggling with dynamic orchestration (e.g., inter-stage cycles) while coupling model code to orchestration glue, state movement, and deployment topology. We present Omni-Flow, a decoupled multimodal inference framework separating orchestration, state, and computation into three framework-owned planes. Control Flow orchestrates and routes via a statically declared, dynamically driven workflow graph supporting branching and inter-stage cycles; Data Flow extracts KV caches, intermediate tensors, and weights from ",
+    "published": 1798311600.0,
+    "ai_summary": "- **意义**：多模态大模型已演化为动态组合编码器、扩散模块等的复合系统，Omni-Flow 旨在突破固定流水线与状态-计算耦合的限制。\n- **做了什么**：将编排、状态、计算解耦为框架统一管理的三平面；控制流用静态声明、动态驱动的工作流图，支持分支与阶段间循环。\n- **用途**：适用于需要动态编排（如阶段间循环）的复合多模态模型推理部署，推理框架与多模态系统开发者值得关注。"
   },
   "9884429c55365457": {
     "guid": "9884429c55365457",
@@ -4377,27 +4399,27 @@
     "published": 1797620400.0,
     "ai_summary": "- **意义**：让全双工语音模型具备智能体工具执行能力，且仅需1,082小时语音训练，远低于数万小时的既有方案。\n- **做了什么**：提出轻量级框架LiveAct，将话轮控制与异步工具执行解耦，兼顾秒级即时响应与长程推理。\n- **用途**：适用于构建实时语音助手与语音智能体；关注全双工对话、语音工具调用架构的研究者值得留意。"
   },
-  "d69848800d181a10": {
-    "guid": "d69848800d181a10",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "From Weight-Space Surgery to Contrastive Filtering: Post-Hoc Repair of LoRA Fine-Tuning Drift (↑1)",
-    "link": "https://huggingface.co/papers/2612.31817",
-    "original_text": "arXiv:2612.31817 · upvotes=1\nLoRA fine-tuning rapidly adapts open-weight language models to new domains, but often harms general reasoning, instruction following, and safety alignment. Recent weight-space programming agents perform gradient-free weight updates based on internal activations to correct small synthetic bugs, yet it remained unclear whether they scale to multi-billion-parameter LLMs or yield a reusable algorithm. We evaluate autonomous weight-editing agents on 4B-27B LLMs for programmatic CAD generation under a held-out evaluation protocol. Gradient-free weight editing fails to bootstrap new CAD skills from scratch, but effectively corrects catastrophic fine-tuning drift on 4B, 8B, and 27B models, reducing general-text KL drift by up to 94% while maintaining task accuracy. Auditing these runs shows that i",
-    "published": 1797620400.0,
-    "ai_summary": "- **意义**：验证无梯度权重编辑可规模化修复 LoRA 微调漂移，为挽救通用能力退化提供新路径。\n- **做了什么**：在 4B-27B 模型上评测自主权重编辑代理，KL 漂移最多降 94% 且保住任务准确率，但无法从零习得新技能。\n- **用途**：适用于修复微调导致的通用推理/安全对齐损伤，适合关注模型微调与对齐修复的研究者。"
+  "ec9f911d39bb205b": {
+    "guid": "ec9f911d39bb205b",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Hack is now optimized for iPhone Duo, plus toggle to block AI posts",
+    "link": "https://news.ycombinator.com/item?id=51121498",
+    "original_text": "Comments",
+    "published": 1798651949.0,
+    "ai_summary": "- **意义**：HN 客户端 Hack 同步跟进新设备形态与社区情绪，适配 iPhone Duo 并支持屏蔽 AI 帖。\n- **做了什么**：完成针对 iPhone Duo 的界面优化；新增开关，可屏蔽 AI 相关帖子。\n- **用途**：适合 iPhone Duo 用户及想在 HN 隐藏 AI 内容的读者，开启开关即可生效。"
   },
-  "2f16c43b484ffc26": {
-    "guid": "2f16c43b484ffc26",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "HistoDelta: Forecasting Serial Histology by Learning Only What Changes (↑1)",
-    "link": "https://huggingface.co/papers/2612.31846",
-    "original_text": "arXiv:2612.31846 · upvotes=1\nPathologists cut serial sections for extra stains and deeper levels, yet each costly section stays unknown until it is cut and stained. A world model that forecasts, from the current section, how the next one changes could preview it before cutting. However, registered serial sections are scarce, which limits the training of such a model. Directly training an image generator on these few pairs raises two problems: (a) Adjacent sections share most of their structure, so a forecast that predicts no change still scores high on image similarity. (b) Designed for realism, the generators we test predict changes that are too large and off the true direction. Their unscaled single samples thus lie farther from the true section in feature space than the current section does. To address these proble",
-    "published": 1797620400.0,
-    "ai_summary": "- **意义**：连续切片在切取染色前结果未知且昂贵，若能预测下一张切片的变化，可提前预览、降低成本。\n- **做了什么**：提出仅学习“变化”的世界模型，解决配对切片稀缺、“无变化”高分假象及生成器变化过大失真问题。\n- **用途**：病理科在加染或深切前预览下一张切片，适合数字病理与切片预测方向研究者关注。"
+  "0922d3d0bdcb24a3": {
+    "guid": "0922d3d0bdcb24a3",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Much Faster Rust Compiles",
+    "link": "https://github.com/eisbaw/rustc-brr",
+    "original_text": "Comments",
+    "published": 1798650571.0,
+    "ai_summary": "- **意义**：针对 Rust 编译慢这一普遍痛点，提供新的加速思路，值得 Rust 开发者关注。\n- **做了什么**：作者开源了 rustc-brr 工具，宣称能大幅加快 Rust 编译，帖子未给出具体实现细节。\n- **用途**：受编译耗时困扰的 Rust 开发者可到 GitHub 仓库试用并验证实际提速效果。"
   },
   "60810c722a1ecfaf": {
     "guid": "60810c722a1ecfaf",
@@ -6576,27 +6598,5 @@
     "original_text": "Advancing frontier cyber defense with Gemini Titanium",
     "published": 1797436835.0,
     "ai_summary": "- **意义**：DeepMind 将 Gemini Titanium 投入网络安全防御，显示前沿 AI 能力正向网络防御领域延伸。\n- **做了什么**：Google DeepMind 发布 Gemini Titanium，旨在推进前沿级别的网络安全防御能力。\n- **用途**：适用于网络安全防御场景；安全团队与关注 AI 安全落地的研究者最值得关注。"
-  },
-  "92ad17f0ff7dce88": {
-    "guid": "92ad17f0ff7dce88",
-    "source_id": "tldr-ai",
-    "source_name": "TLDR AI",
-    "channel": "ai-engineering",
-    "title": "Gemini Decision 2 🧠, Lyria 4 🎵, Beal proof 🧮",
-    "link": "https://tldr.tech/ai/2026-12-16",
-    "original_text": "Gemini Decision 2 🧠, Lyria 4 🎵, Beal proof 🧮",
-    "published": 1797379200.0,
-    "ai_summary": "- **意义**：谷歌迭代 Gemini Decision 2 与音乐模型 Lyria 4，叠加 Beal 猜想证明进展，横跨 AI 与数学前沿。\n- **做了什么**：本期速报三项：新版 Gemini 模型、Lyria 4 音乐生成模型、Beal 猜想证明成果。\n- **用途**：追踪大模型迭代、AI 音乐创作与数论动态的研究者与从业者值得速览。"
-  },
-  "1080d7e98a0edb77": {
-    "guid": "1080d7e98a0edb77",
-    "source_id": "deepmind-blog",
-    "source_name": "Google DeepMind",
-    "channel": "ai-engineering",
-    "title": "Lyria 4: Evolving music generation into co-production",
-    "link": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-    "original_text": "Lyria 4: Evolving music generation into co-production",
-    "published": 1797357690.0,
-    "ai_summary": "- **意义**：DeepMind 将 AI 音乐能力从单纯“生成”推进到人机共同制作阶段，值得关注 AI 音乐工具的演进方向。\n- **做了什么**：发布 Lyria 4 音乐生成模型，定位从一次性生成内容转向与创作者协作完成音乐制作。\n- **用途**：面向音乐人与创作者，用于在创作流程中与 AI 协作共同制作音乐作品。"
   }
 }

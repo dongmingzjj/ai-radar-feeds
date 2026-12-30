@@ -5,8 +5,17 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml</link>
     <description>Trendshift 实时趋势/Signal + GitHub Trending + 近 30 天新热 AI 仓库 + HelloGitHub</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 15:49:11 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 18:49:52 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Trendshift Daily] physicsdolphin/nv-uefi-unlocker</title>
+      <link>https://github.com/physicsdolphin/nv-uefi-unlocker</link>
+      <guid isPermaLink="false">a7c0bd46b1612356</guid>
+      <pubDate>Wed, 30 Dec 2026 18:45:49 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：开源解锁 NVIDIA 设备 UEFI 固件限制的工具，登上 Trendshift 榜单显示社区关注度较高。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提供针对 NVIDIA 硬件的 UEFI 解锁工具，用于解除固件中的隐藏配置或限制项。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合固件改造者、硬件发烧友及需调整 NVIDIA 设备底层设置的进阶用户。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/physicsdolphin/nv-uefi-unlocker'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
     <item>
       <title>[GH Trending Daily] mattpocock/skills (Shell · 1,703 stars today)</title>
       <link>https://github.com/mattpocock/skills</link>
@@ -545,15 +554,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：名为 valorant-menu 的仓库登上 Trendshift 趋势榜，名称指向 Valorant 相关的菜单类工具，短期关注度上升。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：原文仅含页面样式片段，无实质说明；功能与技术方案无法核实，已知信息限于仓库名与趋势曝光。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合想跟进热门仓库者点开源码自行核实；名称关联游戏 Valorant，使用前应确认合规与安全风险。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/DensitySparkComply/valorant-menu'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] Violetvasolve52/lossless-scaling</title>
-      <link>https://github.com/Violetvasolve52/lossless-scaling</link>
-      <guid isPermaLink="false">cd656ddcd454f071</guid>
-      <pubDate>Sun, 27 Dec 2026 09:35:08 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：仓库主题为“无损缩放”，指向图像/画面放大类项目，但原文正文缺失，信息有限。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：来源仅提供标题与 GitHub 链接，正文只剩 HTML 片段，未披露具体实现或功能改动。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合关注无损缩放、画质增强工具的用户与开发者，点击仓库链接查看真实功能与用法。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/Violetvasolve52/lossless-scaling'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
     </item>
   </channel>
 </rss>

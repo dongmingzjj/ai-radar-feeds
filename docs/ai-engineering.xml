@@ -5,8 +5,26 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml</link>
     <description>Simon Willison / Lil'Log / Anthropic Eng / DeepMind / Google Research / BAIR / TLDR AI / Ollama / HN / r/LocalLLaMA</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 15:49:11 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 18:49:52 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[HN Show] Show HN: Hack is now optimized for iPhone Duo, plus toggle to block AI posts</title>
+      <link>https://news.ycombinator.com/item?id=51121498</link>
+      <guid isPermaLink="false">ec9f911d39bb205b</guid>
+      <pubDate>Wed, 30 Dec 2026 17:32:29 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：HN 客户端 Hack 同步跟进新设备形态与社区情绪，适配 iPhone Duo 并支持屏蔽 AI 帖。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：完成针对 iPhone Duo 的界面优化；新增开关，可屏蔽 AI 相关帖子。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合 iPhone Duo 用户及想在 HN 隐藏 AI 内容的读者，开启开关即可生效。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://news.ycombinator.com/item?id=51121498'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Much Faster Rust Compiles</title>
+      <link>https://github.com/eisbaw/rustc-brr</link>
+      <guid isPermaLink="false">0922d3d0bdcb24a3</guid>
+      <pubDate>Wed, 30 Dec 2026 17:09:31 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：针对 Rust 编译慢这一普遍痛点，提供新的加速思路，值得 Rust 开发者关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：作者开源了 rustc-brr 工具，宣称能大幅加快 Rust 编译，帖子未给出具体实现细节。</p>
+<p style='margin:4px 0'><strong>用途</strong>：受编译耗时困扰的 Rust 开发者可到 GitHub 仓库试用并验证实际提速效果。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/eisbaw/rustc-brr'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[HN Show] Show HN: Xrpc.sh – Zero-KYC multi-chain RPC, MCP (24 tools), L402 and x402</title>
       <link>https://xrpc.sh/</link>
@@ -528,24 +546,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为 Linux 等平台补上专业级免费开源视频编辑器的空白，值得关注。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：社区推出 Oak 编辑器，定位专业级 FOSS，跨 Linux、Windows、macOS 三平台。</p>
 <p style='margin:4px 0'><strong>用途</strong>：需要免费跨平台剪辑方案者可从 GitHub 获取试用，Linux 用户尤甚。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/OakVideoEditorCommunity/oak-editor'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: An open 3D model of London you can walk, drive and fly around</title>
-      <link>https://open-3d-london.maxharrison.me</link>
-      <guid isPermaLink="false">9d49918b45cd8dca</guid>
-      <pubDate>Sun, 27 Dec 2026 13:57:07 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：提供一个开放、可自由漫游的伦敦 3D 城市模型，降低高质量城市 3D 内容的获取门槛。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：作者构建伦敦开放 3D 模型并上线网站，支持以步行、驾驶、飞行三种方式探索城市。</p>
-<p style='margin:4px 0'><strong>用途</strong>：访问网站即可体验；适合 3D 开发者、城市可视化与数字孪生相关从业者参考使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://open-3d-london.maxharrison.me'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: A fun chess game I made for my kid</title>
-      <link>https://chess-in-the-park.crisp-rain-5916.chatgpt.site</link>
-      <guid isPermaLink="false">0af2374b1a458a29</guid>
-      <pubDate>Sun, 27 Dec 2026 13:43:09 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：个人开发者借助 ChatGPT 建站工具快速发布定制网页游戏，展示 AI 降低应用开发门槛的潜力。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：作者为孩子制作了一款名为 Chess in the Park 的国际象棋网页游戏，并通过 chatgpt.site 托管发布。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合亲子对弈或儿童国际象棋启蒙；想快速搭建个性化网页应用的用户可作参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://chess-in-the-park.crisp-rain-5916.chatgpt.site'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
   </channel>
 </rss>

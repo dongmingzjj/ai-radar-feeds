@@ -1,9 +1,11 @@
 {
-  "updated_at": "2026-12-30 15:49 UTC",
+  "updated_at": "2026-12-30 18:49 UTC",
   "new_items": 33,
-  "summarized": 29,
-  "pending_unsummarized": 4,
-  "sources_ok": 22,
+  "summarized": 30,
+  "pending_unsummarized": 3,
+  "sources_ok": 21,
   "sources_total": 22,
-  "errors": []
+  "errors": [
+    "deepmind-blog: not well-formed (invalid token): line 1, column 0"
+  ]
 }

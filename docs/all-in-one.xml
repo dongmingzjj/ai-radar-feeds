@@ -5,8 +5,35 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml</link>
     <description>精选 AI 一手信源与趋势仓库订阅源（Trendshift / GitHub Trending / HF Daily Papers / 模型与工程博客），每条保留原文并附 GLM-5.3-Flash 结构化中文导读。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 15:49:11 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 18:49:52 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Trendshift Daily] physicsdolphin/nv-uefi-unlocker</title>
+      <link>https://github.com/physicsdolphin/nv-uefi-unlocker</link>
+      <guid isPermaLink="false">a7c0bd46b1612356</guid>
+      <pubDate>Wed, 30 Dec 2026 18:45:49 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：开源解锁 NVIDIA 设备 UEFI 固件限制的工具，登上 Trendshift 榜单显示社区关注度较高。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提供针对 NVIDIA 硬件的 UEFI 解锁工具，用于解除固件中的隐藏配置或限制项。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合固件改造者、硬件发烧友及需调整 NVIDIA 设备底层设置的进阶用户。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/physicsdolphin/nv-uefi-unlocker'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Hack is now optimized for iPhone Duo, plus toggle to block AI posts</title>
+      <link>https://news.ycombinator.com/item?id=51121498</link>
+      <guid isPermaLink="false">ec9f911d39bb205b</guid>
+      <pubDate>Wed, 30 Dec 2026 17:32:29 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：HN 客户端 Hack 同步跟进新设备形态与社区情绪，适配 iPhone Duo 并支持屏蔽 AI 帖。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：完成针对 iPhone Duo 的界面优化；新增开关，可屏蔽 AI 相关帖子。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合 iPhone Duo 用户及想在 HN 隐藏 AI 内容的读者，开启开关即可生效。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://news.ycombinator.com/item?id=51121498'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Much Faster Rust Compiles</title>
+      <link>https://github.com/eisbaw/rustc-brr</link>
+      <guid isPermaLink="false">0922d3d0bdcb24a3</guid>
+      <pubDate>Wed, 30 Dec 2026 17:09:31 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：针对 Rust 编译慢这一普遍痛点，提供新的加速思路，值得 Rust 开发者关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：作者开源了 rustc-brr 工具，宣称能大幅加快 Rust 编译，帖子未给出具体实现细节。</p>
+<p style='margin:4px 0'><strong>用途</strong>：受编译耗时困扰的 Rust 开发者可到 GitHub 仓库试用并验证实际提速效果。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/eisbaw/rustc-brr'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[GH Trending Daily] mattpocock/skills (Shell · 1,703 stars today)</title>
       <link>https://github.com/mattpocock/skills</link>
@@ -898,36 +925,6 @@ Latent scene representations have emerged as a promising alternative for novel v
 <p style='margin:4px 0'><strong>做了什么</strong>：基于 Go 和 Vue.js 构建，将邮件、网页在线聊天、WhatsApp 消息汇入统一收件箱，支持会话自动分配、知识库和满意度调查。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合需要整合多渠道客服消息、且倾向私有化部署的团队自行搭建使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HelloGitHub）· <a href='https://github.com/abhinavxd/libredesk'>查看原文 ↗</a></p><p style='margin:0'>可自托管的开源客服系统
 该项目是基于 Go 和 Vue.js 构建的客服系统，能够将邮件、网站在线聊天和 WhatsApp 的消息汇总到同一个收件箱。支持会话自动分配、知识库和满意度调</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HelloGitHub] Ciao1019/kestray (Go)</title>
-      <link>https://github.com/Ciao1019/kestray</link>
-      <guid isPermaLink="false">29e398b73fedbeee</guid>
-      <pubDate>Mon, 28 Dec 2026 08:10:42 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将自然语言语义搜索引入本地文件检索，且全程本地化处理，兼顾隐私与体验。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：用 Go 开发的桌面工具，一键快捷键即可按语义搜文件名、文档正文、图片文字和视频字幕。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合需要快速查找散落文件的个人用户；索引与推理均在本地，隐私敏感者尤宜。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HelloGitHub）· <a href='https://github.com/Ciao1019/kestray'>查看原文 ↗</a></p><p style='margin:0'>一句话找到本地文件的搜索工具
-这是一款用自然语言描述来查找本地文件的搜索工具，按下快捷键即可搜索文件名、文档正文、图片文字和视频字幕。索引和模型推理均在本机完成，适用于 macOS 和 Wi</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HelloGitHub] LewisOrton/tailremote (C)</title>
-      <link>https://github.com/LewisOrton/tailremote</link>
-      <guid isPermaLink="false">43b7cb1a535f77a4</guid>
-      <pubDate>Mon, 28 Dec 2026 08:10:42 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：免客户端、极轻量的跨平台远程桌面方案，显著降低远程控制的部署门槛。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：被控端仅安装约 0.5MB 程序，经 Tailscale 或局域网点对点连接，浏览器即可远程操作。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合用手机、平板或电脑浏览器快速远程控制设备的场景，C 语言项目值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HelloGitHub）· <a href='https://github.com/LewisOrton/tailremote'>查看原文 ↗</a></p><p style='margin:0'>无需客户端的跨平台远程桌面工具
-这是一款轻量的远程桌面工具，在被控电脑装上约 0.5MB 的程序后，用手机、平板或电脑的浏览器打开链接，即可远程操作。它通过 Tailscale 或局域网点对点</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HelloGitHub] Koimsurai/Arke (Rust)</title>
-      <link>https://github.com/Koimsurai/Arke</link>
-      <guid isPermaLink="false">dbfca5c789002c6b</guid>
-      <pubDate>Mon, 28 Dec 2026 08:10:42 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：用 Rust+GPUI 打造流畅不卡的 Windows 文件管理器，为原生文件管理提供高性能新选择。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：基于 Rust 和 GPUI 开发，支持标签页、双窗格、全盘搜索、空格键快速预览及批量重命名。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合追求流畅体验的 Windows 用户进行文件浏览、全盘检索与批量整理，可作为日常文件管理工具。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HelloGitHub）· <a href='https://github.com/Koimsurai/Arke'>查看原文 ↗</a></p><p style='margin:0'>流畅不卡的 Windows 文件管理器
-这是一款基于 Rust 和 GPUI 开发的 Windows 文件管理器，支持标签页、双窗格、全盘搜索、空格键快速预览和批量重命名等功能。它是将目录读取、搜索和</p></div>]]></description>
     </item>
   </channel>
 </rss>
