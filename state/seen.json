@@ -1,4 +1,59 @@
 {
+  "ed52232c9bc36303": {
+    "guid": "ed52232c9bc36303",
+    "source_id": "gh-trending-weekly",
+    "source_name": "GH Trending Weekly",
+    "channel": "trending-repos",
+    "title": "Panniantong/Agent-Reach (Python · 6,938 stars this week)",
+    "link": "https://github.com/Panniantong/Agent-Reach",
+    "original_text": "Python · 6,938 stars this week — Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+    "published": 1798634699.281951,
+    "ai_summary": "- **意义**：让 AI 代理无需 API 费用即可读取和搜索主流社交平台，补齐其获取全网信息的能力。\n- **做了什么**：提供单一 Python CLI 工具，统一接入 Twitter、Reddit、YouTube、GitHub、B站、小红书的阅读与搜索。\n- **用途**：适合为 AI Agent 或自动化信息采集配置网络数据源的用户，一条命令调用，零 API 成本。"
+  },
+  "12a7bd960f9f26fe": {
+    "guid": "12a7bd960f9f26fe",
+    "source_id": "gh-trending-weekly",
+    "source_name": "GH Trending Weekly",
+    "channel": "trending-repos",
+    "title": "nextlevelbuilder/ui-ux-pro-max-skill (Python · 8,920 stars this week)",
+    "link": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+    "original_text": "Python · 8,920 stars this week — An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+    "published": 1798634699.281439,
+    "ai_summary": "- **意义**：将设计智能封装为 AI 技能，让 AI 产出专业级 UI/UX 成为可复用、可叠加的能力。\n- **做了什么**：基于 Python 的 AI 技能，为跨多平台界面构建提供设计智能支持，本周获 8,920 stars。\n- **用途**：适合借助 AI 编码的前端、独立开发者关注，用于提升界面设计产出质量。"
+  },
+  "d311260beabdf180": {
+    "guid": "d311260beabdf180",
+    "source_id": "gh-trending-daily",
+    "source_name": "GH Trending Daily",
+    "channel": "trending-repos",
+    "title": "pbakaus/impeccable (Rust · 1,077 stars today)",
+    "link": "https://github.com/pbakaus/impeccable",
+    "original_text": "Rust · 1,077 stars today — The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+    "published": 1798634698.91475,
+    "ai_summary": "- **意义**：为编码代理提供设计词汇，针对 AI 生成代码质量问题，单日获 1,077 星。\n- **做了什么**：定义设计词汇集：用 polish/bolder 引导生成，用 critique/audit 审查，上线前拦截 AI slop。\n- **用途**：适合使用 AI 编程助手的开发者，以词汇化指令控制代码风格与质量。"
+  },
+  "5ee7246e374820a8": {
+    "guid": "5ee7246e374820a8",
+    "source_id": "gh-trending-daily",
+    "source_name": "GH Trending Daily",
+    "channel": "trending-repos",
+    "title": "OpenBMB/VoxCPM (Python · 864 stars today)",
+    "link": "https://github.com/OpenBMB/VoxCPM",
+    "original_text": "Python · 864 stars today — VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+    "published": 1798634698.914118,
+    "ai_summary": "- **意义**：OpenBMB 开源 TTS 项目 VoxCPM 单日斩获 864 星，其 VoxCPM2 以无 tokenizer 架构为语音生成提供新路线。\n- **做了什么**：VoxCPM2 采用无 tokenizer 设计，支持多语言语音生成、创意声音设计与逼真声音克隆。\n- **用途**：面向 Python 开发者与语音研究者，可用于多语言合成、定制音色及高保真克隆场景。"
+  },
+  "45df53286416a557": {
+    "guid": "45df53286416a557",
+    "source_id": "gh-trending-daily",
+    "source_name": "GH Trending Daily",
+    "channel": "trending-repos",
+    "title": "cursor/plugins (TypeScript · 2,631 stars today)",
+    "link": "https://github.com/cursor/plugins",
+    "original_text": "TypeScript · 2,631 stars today — Cursor plugin specification and official plugins",
+    "published": 1798634698.912594,
+    "ai_summary": "- **意义**：Cursor 官方推出插件规范，为其编辑器扩展生态建立统一标准，单日 2,631 星反映社区关注度极高。\n- **做了什么**：以 TypeScript 发布 Cursor 插件规范文档及配套官方插件集合。\n- **用途**：开发者可参照规范开发插件或直接安装官方插件，扩展 Cursor 功能；适合 Cursor 用户与扩展开发者关注。"
+  },
   "1478af574f116e21": {
     "guid": "1478af574f116e21",
     "source_id": "trendshift-home",
@@ -2144,61 +2199,6 @@
     "published": 1797757372.398304,
     "ai_summary": "- **意义**：将分散的成人内容源整合进单一客户端，本周获 1.1 万+ stars，反映聚合类工具的高需求。\n- **做了什么**：以 TypeScript 构建跨平台客户端，聚合图集、视频、音声、小说与游戏资源，支持搜索、排行榜、订阅追更与离线下载。\n- **用途**：适合成年用户统一访问多源内容并注重隐私保护；开发者可参考其多类型资源聚合与跨端架构。"
   },
-  "65731ccc7ce88a08": {
-    "guid": "65731ccc7ce88a08",
-    "source_id": "gh-trending-weekly",
-    "source_name": "GH Trending Weekly",
-    "channel": "trending-repos",
-    "title": "BitterSecurity/Decepticon (Python · 9,188 stars this week)",
-    "link": "https://github.com/BitterSecurity/Decepticon",
-    "original_text": "Python · 9,188 stars this week — Autonomous Hacking Agent for Red Team",
-    "published": 1797757372.398137,
-    "ai_summary": "- **意义**：面向红队的自主黑客智能体冲上周趋势榜，反映安全攻防自动化成为热点方向。\n- **做了什么**：用 Python 构建面向红队的自主攻击智能体，本周获 9,188 stars。\n- **用途**：适用于授权红队演练等安全测试场景，安全从业者值得关注。"
-  },
-  "f42f8761f143ae6b": {
-    "guid": "f42f8761f143ae6b",
-    "source_id": "gh-trending-daily",
-    "source_name": "GH Trending Daily",
-    "channel": "trending-repos",
-    "title": "NVIDIA/physicsnemo (Python · 304 stars today)",
-    "link": "https://github.com/NVIDIA/physicsnemo",
-    "original_text": "Python · 304 stars today — PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
-    "published": 1797757371.779839,
-    "ai_summary": "- **意义**：NVIDIA 开源 PhysicsNeMo 框架，为物理 AI 模型开发提供统一方案，单日获 304 星，热度高。\n- **做了什么**：提供端到端开源框架，覆盖物理 AI 模型的研究、实现、训练到部署全流程。\n- **用途**：适合科学计算与物理仿真 AI 研究者，基于 Python 快速构建、训练并部署前沿物理 AI 模型。"
-  },
-  "39bd2c13c4100360": {
-    "guid": "39bd2c13c4100360",
-    "source_id": "gh-trending-daily",
-    "source_name": "GH Trending Daily",
-    "channel": "trending-repos",
-    "title": "fastrepl/anarlog (Rust · 595 stars today)",
-    "link": "https://github.com/fastrepl/anarlog",
-    "original_text": "Rust · 595 stars today — Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-    "published": 1797757371.779717,
-    "ai_summary": "- **意义**：隐私优先的本地 AI 会议记事本，为 Granola 提供开源替代，解决会议数据上云的隐私顾虑。\n- **做了什么**：用 Rust/GPUI 构建开源记事本，免会议机器人监听，数据存本地 SQLite，支持 BYOK 自带密钥。\n- **用途**：适合需要私密会议记录的用户，及关注本地优先 AI 应用与 GPUI 框架的开发者。"
-  },
-  "fea4e6fc7ac23b14": {
-    "guid": "fea4e6fc7ac23b14",
-    "source_id": "gh-trending-daily",
-    "source_name": "GH Trending Daily",
-    "channel": "trending-repos",
-    "title": "commaai/openpilot (Python · 382 stars today)",
-    "link": "https://github.com/commaai/openpilot",
-    "original_text": "Python · 382 stars today — openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
-    "published": 1797757371.779586,
-    "ai_summary": "- **意义**：将“机器人操作系统”理念落地于汽车，开源方案让 300+ 款车获得升级版驾驶辅助，今日 382 星。\n- **做了什么**：以 Python 为主的机器人操作系统项目，核心功能是为 300+ 支持车型升级驾驶辅助系统。\n- **用途**：关注自动驾驶与机器人系统开发的工程师，可将其部署至支持车型体验增强辅助驾驶。"
-  },
-  "cf8af9a4502ac28d": {
-    "guid": "cf8af9a4502ac28d",
-    "source_id": "gh-trending-daily",
-    "source_name": "GH Trending Daily",
-    "channel": "trending-repos",
-    "title": "mattpocock/skills (Shell · 1,170 stars today)",
-    "link": "https://github.com/mattpocock/skills",
-    "original_text": "Shell · 1,170 stars today — Skills for Real Engineers. Straight from my .agents directory.",
-    "published": 1797757371.779474,
-    "ai_summary": "Let me analyze this. The source is GitHub Trending Daily. The project is mattpocock/skills, Shell language, 1,170 stars today. Description: \"Skills for Real Engineers. Straight from my .agents directory.\"\n\nMatt Pocock is a well-known TypeScript educator. The project appears to be a collection of skills (likely Claude Code / AI agent skills) from his .agents directory — \"Skills for Real Engineers.\"\n\nI need to output 3 lines in Chinese, strictly following the format:\n- **意义**: one sentence on core significance\n- **做了什么**: one sentence summarizing content\n- **用途**: one sentence on applicable scenarios\n\nEach line no more than 60 characters (Chinese characters). Based strictly on provided content, no fabricated numbers or features. I can mention 1,170 stars today since it's mentioned. The link is given but I probably shouldn't add markdown links beyond what's needed — actually format doesn't ask for link. Keep it tight.\n\nDraft:\n- **意义**：Matt Pocock 开源的 AI Agent 技能库，单日 1,170 星，反映工程师对规范化 agent 配置的需求。\n- **做了什么**：作者直接公开其 .agents 目录中的技能配置，面向真实工程实践。\n- **用途**：适合想为 Claude Code 等 AI 编码工具配置技能的工程师直接参考或套用。\n\nWait — should I mention \"Claude Code\"? The content doesn't mention it. \"Skills\" and \".agents directory\" strongly implies agent skills (Claude Code uses .claude/skills, but .agents is his own directory). To avoid fabrication, I should be careful. The description says \"Skills for Real Engineers. Straight from my .agents directory.\" So I can say it's a collection of agent skills from his personal .agents directory, Shell scripts. Language is Shell — that's mentioned.\n\nLet me count characters to stay under 60 per line.\n\nLine 1: \"TypeScript 教育者 Matt Pocock 开源的 AI Agent 技能集，单日获 1,170 星，热度高。\" — hmm, \"TypeScript 教育者\" — is that fabricating? Matt Pocock is known as TypeScript educator but the source doesn't say that. Strictly based on content: it says mattpocock/skills, Shell, 1,170 stars today, \"Skills for Real Engineers. Straight from my .agents directory.\" I shouldn't add his TS background since instructions say don't fabricate features/numbers; background info might be acceptable but safer to stick to given content.\n\nLine 1: \"知名开发者开源的 Agent 技能集单日冲上 1,170 星，显示工程化 AI 技能配置受关注。\" — \"知名开发者\" is an inference. Fine-ish, but keep minimal.\n\nMaybe:\n- **意义**：开源个人 .agents"
-  },
   "7f91282c29973598": {
     "guid": "7f91282c29973598",
     "source_id": "google-ai-blog",
@@ -2352,6 +2352,28 @@
     "original_text": "arXiv:2612.47029 · upvotes=7\nDeveloping an AI-generated image detector involves coupled choices: which forensic cues to extract, how to preserve them under image processing, and how to adapt pretrained features without overfitting to known generators. Because these choices interact, a revision's value becomes clear only after testing across image sources and processing conditions, so automation requires feedback that shows where a revision helps or fails and a record that carries this evidence forward. We introduce ForenEvolve, an agentic framework for hypothesis-driven evolution of detector programs. Its search space spans three nested capability tiers: frozen forensic feature views and readouts, training-image transformations, and low-rank backbone adaptation with programmable losses. Before each experiment, a langu",
     "published": 1798484400.0,
     "ai_summary": "- **意义**：将取证线索、抗处理鲁棒性与骨干适配等相互耦合的设计选择自动化，破解AI生成图像检测器开发的试错难题。\n- **做了什么**：提出智能体框架ForenEvolve，以假设驱动进化检测程序，搜索空间覆盖冻结取证特征、训练图像变换与低秩骨干适配三层。\n- **用途**：面向检测算法研究者与内容安全团队，用于自动化迭代检测器，并获知改进在不同图像源与处理条件下的成效与失效点。"
+  },
+  "0f508e73056bc5b7": {
+    "guid": "0f508e73056bc5b7",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Cast: Locality-Aware Co-location for Efficient Multi-Agent LLM Serving (↑8)",
+    "link": "https://huggingface.co/papers/2612.46239",
+    "original_text": "arXiv:2612.46239 · upvotes=8\nMulti-agent systems repeatedly invoke identifiable agents over growing contexts, creating substantial opportunities for prefix KV reuse. Whether these opportunities become cache hits depends on which agents share a serving instance: their KV traffic determines prefix survival, and missed prefixes introduce prefill that delays co-located decoding. On Mixture-of-Experts models, the same grouping also determines expert-weight sharing. Therefore, agent placement changes both the work that the serving system must perform and its execution cost. We present Cast, which determines which agents to co-locate into serving-level agent groups using a cost model that jointly predicts prefix retention, missed-prefill demand, and shared step time from reusable agent profiles. Its runtime adapts placement ",
+    "published": 1798484400.0,
+    "ai_summary": "- **意义**：多智能体反复调用为前缀KV复用创造机会，但智能体放置决定缓存命中与执行成本，是服务效率的关键变量。\n- **做了什么**：提出Cast，用成本模型从智能体画像联合预测前缀保留、未命中prefill需求与共享步时，据此共置分组并运行时自适应调整。\n- **用途**：适合部署多智能体LLM服务的团队，尤其在MoE模型上优化专家权重共享与实例分组以提升效率。"
+  },
+  "675d7ba8acd1d2dd": {
+    "guid": "675d7ba8acd1d2dd",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "FlashLVSM: A Constant-Time View-Synthesis Transformer (↑7)",
+    "link": "https://huggingface.co/papers/2612.46632",
+    "original_text": "arXiv:2612.46632 · upvotes=7\nLatent scene representations have emerged as a promising alternative for novel view synthesis, encoding multi-view observations into learned features without relying on predefined geometric primitives or rendering operations. Despite their promise, realizing them with modern neural architectures, such as transformers, often incurs substantial rendering cost. As the number and resolution of source views increase, every target token repeatedly attends to a growing set of source tokens through a deep neural renderer, causing the rendering cost to grow rapidly. We present FlashLVSM, a constant-time view-synthesis transformer co-designed around four complementary principles. A richer, more 3D-expressive latent representation enables us to use a lightweight decoder without sacrificing rendering ",
+    "published": 1798484400.0,
+    "ai_summary": "- **意义**：解决视角合成中渲染成本随源视角数量与分辨率快速增长的瓶颈，实现常数时间的Transformer渲染。\n- **做了什么**：提出FlashLVSM，围绕四项互补原则协同设计，用更具3D表达力的潜在表征支撑轻量解码器。\n- **用途**：面向多视角输入的新视角合成任务，关注渲染效率与架构设计的研究者值得参考。"
   },
   "d7597511dc95dd38": {
     "guid": "d7597511dc95dd38",
@@ -2705,6 +2727,17 @@
     "published": 1798138800.0,
     "ai_summary": "- **意义**：揭示无位置编码Transformer仍能恢复绝对位置的内在机制，纠正“方差信号”旧解释忽略LayerNorm的盲点。\n- **做了什么**：识别出基于共享BOS token的两层机制：首层将BOS方向写入各位置，次层BOS注意力份额随位置递减。\n- **用途**：适合研究位置编码与Transformer可解释性的学者，为理解及设计无位置编码架构提供依据。"
   },
+  "e4b7cedf425e47e3": {
+    "guid": "e4b7cedf425e47e3",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "SLALOM: Streaming Localization And Long-term Object Mapping from Video (↑2)",
+    "link": "https://huggingface.co/papers/2612.42257",
+    "original_text": "arXiv:2612.42257 · upvotes=2\nFeed-forward 3D reconstruction models estimate camera motion and scene geometry from RGB video, but typically lack persistent representations of individual objects. We present SLALOM, a streaming RGB-only system for joint camera localization and persistent, metric-scale object mapping. At its core is a jointly trained multi-view transformer that predicts camera poses, amodal 3D cuboids, and semantic embeddings from short video windows. Local detections are integrated into a persistent object map, where repeated observations of the same objects introduce long-range constraints into an incremental camera-object factor graph. Joint optimization refines both camera trajectories and object geometry, allowing object mapping and localization to reinforce one another. On CA-1M, SLALOM achieves 20.",
+    "published": 1798138800.0,
+    "ai_summary": "- **意义**：填补前馈式3D重建缺乏持久物体表征的空白，让相机定位与物体建图相互强化。\n- **做了什么**：流式纯RGB系统，多视角Transformer从短视频窗联合预测位姿、非模态3D立方体与语义嵌入，经增量相机-物体因子图联合优化。\n- **用途**：适用于需持久度量级物体地图的机器人导航、AR等场景，SLAM与3D视觉研究者值得重点关注。"
+  },
   "27f6e7e0910cc14d": {
     "guid": "27f6e7e0910cc14d",
     "source_id": "hf-daily-papers",
@@ -3034,6 +3067,28 @@
     "original_text": "arXiv:2612.40603 · upvotes=3\nRecent Vision-Language-Action models have achieved strong robotic manipulation performance by predicting future visual goals to guide action generation through inverse dynamics. However, we find that policies learn shortcuts from visual-goal conditioning that limit spatial generalization, and these shortcuts continue to dominate even when additional geometric information is provided. To address this limitation, we propose a Geometric Relational Action Model (GRAM), a unified model that integrates geometric perception, relational modeling, and action proposal generation. Building on geometric features, GRAM explicitly decouples the modeling of task-relevant geometry for interacting entities and constructs relations between them. These relational representations are then decoded into action ",
     "published": 1798052400.0,
     "ai_summary": "- **意义**：揭示视觉-语言-动作模型依赖视觉目标条件的“捷径”，导致空间泛化受限，值得机器人操控领域关注。\n- **做了什么**：提出统一模型 GRAM，融合几何感知、关系建模与动作提议生成，显式解耦交互实体的任务相关几何并构建实体间关系。\n- **用途**：面向机器人操控策略研究，适合关注空间泛化、几何关系建模的 VLA 研究者参考。"
+  },
+  "a1347feb87b67ce4": {
+    "guid": "a1347feb87b67ce4",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "DaCapo: Unified Real-Time Character Replacement for Minute-Scale Videos (↑9)",
+    "link": "https://huggingface.co/papers/2612.41409",
+    "original_text": "arXiv:2612.41409 · upvotes=9\nVideo character replacement swaps people in a source video for reference identities while preserving motion, lighting, bystanders, and lip sync. Existing methods typically operate on short clips of 5-10 s and struggle to scale due to costly bidirectional attention, scarce paired long-video training data, and exposure bias in autoregressive generation. To address these challenges, we present DaCapo, an end-to-end, mask-free, and pose-free framework built around sparse anchoring and streaming synthesis, achieving minute-scale replacement from short-clip training. Within a single DiT adapted by one unified IC-LoRA, reference-guided anchoring establishes target identity anchors on keyframes, while source-guided temporal synthesis propagates the edit across successive video chunks conditioned o",
+    "published": 1798052400.0,
+    "ai_summary": "- **意义**：将视频人物替换从5-10秒短片扩展至分钟级长视频，突破双向注意力开销与自回归误差累积的瓶颈。\n- **做了什么**：提出无掩码、无姿态的端到端框架，在单个DiT上经统一IC-LoRA实现关键帧身份锚定与分块流式合成，仅用短片训练。\n- **用途**：适用于长视频角色替换后期制作，需保留动作、光照、路人与口型同步的场景值得关注。"
+  },
+  "2a9f7f0ff910172b": {
+    "guid": "2a9f7f0ff910172b",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict (↑4)",
+    "link": "https://huggingface.co/papers/2612.39754",
+    "original_text": "arXiv:2612.39754 · upvotes=4\nWeb agents now book, buy, and post for users on real websites, but doing everything a user asks can harm other people. Booking five restaurants for a user who will visit only one leaves four tables empty, while just refusing the request leaves the user with none. How much to do depends on the service, so an agent must follow the policy of its operator. We call this ability controllability, and existing benchmarks rarely measure it on live web services. We introduce H^2WA, a benchmark of 283 tasks on 15 live websites, in English and Korean, where helpfulness to the user and harmlessness to others can conflict. Without a policy, all ten models we test tend to do more than the user needs. A policy in the system prompt moves them toward the operator's line, but even the best model misses it in",
+    "published": 1798052400.0,
+    "ai_summary": "- **意义**：首次在真实网站服务中测量网页代理“可控性”，即能否按运营方政策平衡用户帮助与他人无害。\n- **做了什么**：提出H²WA基准，含15个真实网站上的283项中韩双语任务；测试10个模型，发现无政策时均过度执行，系统提示政策可改善但最佳模型仍偏离。\n- **用途**：适用于网页代理安全评估与政策对齐研究，运营方和Agent开发者可据此测试代理执行服务政策的合规性。"
   },
   "9a83fbafc3e75b79": {
     "guid": "9a83fbafc3e75b79",
@@ -4344,60 +4399,27 @@
     "published": 1797620400.0,
     "ai_summary": "- **意义**：连续切片在切取染色前结果未知且昂贵，若能预测下一张切片的变化，可提前预览、降低成本。\n- **做了什么**：提出仅学习“变化”的世界模型，解决配对切片稀缺、“无变化”高分假象及生成器变化过大失真问题。\n- **用途**：病理科在加染或深切前预览下一张切片，适合数字病理与切片预测方向研究者关注。"
   },
-  "96acbcda70495155": {
-    "guid": "96acbcda70495155",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "Rosace: Serving Many Few-Step Diffusion Models for Image Generation and Editing (↑1)",
-    "link": "https://huggingface.co/papers/2612.32299",
-    "original_text": "arXiv:2612.32299 · upvotes=1\nModel-as-a-service platforms serve a growing catalog of image generation and editing models, many of which are now distilled from 50-100 denoising steps down to 4-8. Serving such catalogs on shared GPUs requires adapting GPU allocation to bursty demand across models and uneven costs across each model's VLM encode, DiT denoise, and VAE decode stages. But a model can run only on GPUs that hold its weights, and GPU memory cannot hold enough replicas of every model to cover its bursts. Existing systems therefore either bind models to fixed GPUs, limiting where a burst can be served, or load weights from host memory on demand, which fits the service-level objective (SLO) slack of 50-step models but exceeds the sub-second slack of few-step ones. We present Rosace, a system for serving many few-s",
-    "published": 1797620400.0,
-    "ai_summary": "- **意义**：少步蒸馏模型（4-8步）的SLO松弛仅亚秒级，固定绑定GPU或按需加载权重两类现有方案均失效，该系统填补空白。\n- **做了什么**：提出Rosace系统服务大量少步扩散模型，应对跨模型突发需求与VLM编码、DiT去噪、VAE解码各阶段成本不均的调度难题。\n- **用途**：适合托管海量图像生成/编辑模型的model-as-a-service平台，供多模型共享GPU的服务架构设计者参考。"
+  "bbd4ad2e1f3c01c1": {
+    "guid": "bbd4ad2e1f3c01c1",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Canvas-Pulse – MCP Server for Canvas/WebGL Frame and UI Debugging",
+    "link": "https://github.com/gurneev-singh/canvas-pulse-mcp",
+    "original_text": "Comments",
+    "published": 1798631056.0,
+    "ai_summary": "- **意义**：把 Canvas/WebGL 帧与 UI 调试能力封装为 MCP 服务器，让 AI 编程助手能直接“看到”并分析浏览器渲染内容，补齐 AI 前端调试盲区。\n- **做了什么**：开源 Canvas-Pulse MCP 服务器，向 MCP 客户端暴露 Canvas/WebGL 帧与 UI 的调试接口。\n- **用途**：适合用 Claude 等 MCP 客户端开发游戏、可视化或动画类前端、需要 AI 辅助排查渲染问题的开发者。"
   },
-  "d4b1181c622249aa": {
-    "guid": "d4b1181c622249aa",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "Aligning Agent Policies with Preferences: Human-Centered Interpretable Reinforcement Learning (↑1)",
-    "link": "https://huggingface.co/papers/2612.32469",
-    "original_text": "arXiv:2612.32469 · upvotes=1\nAn unaddressed challenge in interpretable reinforcement learning (RL) is to enable AI agents to integrate preference feedback into the policy generation process. Existing methods collect feedback only after training is complete, neglecting opportunities to inform the learning process. To address this gap, we propose a novel framework to align interpretable policies with human feedback during training. Our framework interleaves preference learning with an evolutionary algorithm, using updated preference estimates to guide the generation of better-aligned policies, and using newly-generated policies to query users to refine the preference model. Evolutionary algorithms enable the exploration of the full space of policies; however, it is intractable to maintain separate preference estimates -",
-    "published": 1797620400.0,
-    "ai_summary": "- **意义**：突破可解释强化学习仅在训练后收集反馈的局限，让人类偏好直接参与策略生成过程。\n- **做了什么**：提出训练中交替偏好学习与进化算法的框架：偏好估计引导策略生成，新策略再用于查询用户以细化偏好模型。\n- **用途**：适用于需人机对齐且策略可解释的智能体开发，对研究可解释RL与人类反馈者最有参考价值。"
-  },
-  "ace38f5c2e3cd491": {
-    "guid": "ace38f5c2e3cd491",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning (↑60)",
-    "link": "https://huggingface.co/papers/2612.32044",
-    "original_text": "arXiv:2612.32044 · upvotes=60\nMultimodal Large Language Models (MLLMs) trained on sequential tasks suffer from catastrophic forgetting. We study this problem in LoRA-based multimodal continual instruction tuning. By analyzing the diagonal Fisher information of LoRA parameters, we find that forgetting is amplified not merely by shared high-sensitivity parameters across tasks, but by the concentration of updates on those shared parameters, i.e., some tasks distribute their change uniformly across parameters, while others pack most of it into a narrow subset, causing disproportionate interference on the parameters that prior tasks depend on. We further observe that this concentration manifests in the dominant directions of recent gradients. Based on this insight, we propose Dominant-direction Gradient Projection (DiGPro),",
-    "published": 1797620400.0,
-    "ai_summary": "- **意义**：为多模态大模型灾难性遗忘提供新解释——遗忘不仅源于跨任务共享高敏感参数，更因梯度更新向其集中而放大，具理论价值。\n- **做了什么**：通过分析LoRA参数的对角Fisher信息，发现更新集中体现于近期梯度主导方向，据此提出主导方向梯度投影方法DiGPro。\n- **用途**：适用于MLLM的LoRA持续指令微调场景，关注多模态持续学习与抗遗忘的研究者、工程师值得一读（HF 60赞）。"
-  },
-  "f5b443dbefa9f6a1": {
-    "guid": "f5b443dbefa9f6a1",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM (↑14)",
-    "link": "https://huggingface.co/papers/2612.32186",
-    "original_text": "arXiv:2612.32186 · upvotes=14\nHybrid language models interleave fixed-size linear recurrence with softmax attention to bound long-context KV-cache memory during serving. Yet evicting historical KV entries while retaining valid recurrent states drives hybrid models into severe repetition loops, whereas pure-attention controls remain stable. Across nine hybrid families, we find that a zero initial linear state maps any boundary word to a shared sink key and a non-zero sink value. Carrying either short-convolution or recurrent state across an eviction seam erases this trigger and strips the boundary sink across layers. Because downstream recurrent layers also depend on that non-zero sink value, zero-value virtual sinks that work on pure Transformers still induce state drift in hybrid models. This diagnosis leads directly ",
-    "published": 1797620400.0,
-    "ai_summary": "- **意义**：首次揭示混合架构LLM在淘汰KV缓存时保留循环状态会破坏注意力汇聚点，导致严重重复死循环，而纯注意力模型不受影响。\n- **做了什么**：跨9个混合模型家族分析，发现零初始线性状态触发边界sink；跨越淘汰缝携带状态会抹除该触发，零值虚拟sink亦引发状态漂移。\n- **用途**：为混合架构长上下文推理的KV缓存淘汰与sink机制修复提供诊断依据，长文本serving与推理优化研究者最值得关注。"
-  },
-  "a227cb61f2f802e3": {
-    "guid": "a227cb61f2f802e3",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "Towards Everyday Egocentric Assistants: Benchmarking Memory Across Recurring Daily Experiences (↑3)",
-    "link": "https://huggingface.co/papers/2612.32646",
-    "original_text": "arXiv:2612.32646 · upvotes=3\nPowered by multimodal large language models, egocentric assistants on smart glasses promise to extend human memory by recalling details of daily life that people have forgotten. Yet everyday life is full of familiar routines whose details change from day to day. An assistant must distinguish these similar experiences and recall the right one when needed. Existing benchmarks rely on recorded histories, whose routines are fixed and which are costly to extend, leaving a key question open: can memory methods recognize daily routines and detect deviations as similar days accumulate? To answer it, we present EgoSandbox, a scalable framework that composes multi-day egocentric histories from existing recordings according to configurable schedules and automatically generates grounded question-answe",
-    "published": 1797620400.0,
-    "ai_summary": "- **意义**：回应“随相似日程累积，记忆方法能否区分各天经历并识别偏差”这一开放问题，弥补现有固定录制基准难扩展的不足。\n- **做了什么**：提出 EgoSandbox 框架，按可配置日程将现有录像组合成多日第一视角历史，并自动生成有依据的问答评测。\n- **用途**：面向智能眼镜/第一视角助手的记忆研究，用于评测日程识别与偏差检测，相关开发者最值得关注。"
+  "b2eac0e0e41f14ee": {
+    "guid": "b2eac0e0e41f14ee",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Websites that closed for the holidays for security reasons",
+    "link": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+    "original_text": "Comments",
+    "published": 1798627065.0,
+    "ai_summary": "- **意义**：揭示一种少见的安全策略——网站在假期主动停运以降低攻击风险，值得安全从业者关注。\n- **做了什么**：作者撰文梳理了多个网站因安全原因在假期关闭停运的实例及其背景。\n- **用途**：适合安全负责人、运维团队参考，评估自家服务是否采用假期停运或降级策略。"
   },
   "2050d0092f09f932": {
     "guid": "2050d0092f09f932",
@@ -6576,27 +6598,5 @@
     "original_text": "How we migrated our Messages API from Python to Rust.",
     "published": 1795564800.0,
     "ai_summary": "- **意义**：Anthropic 将核心 Messages API 从 Python 迁移到 Rust，展示了 AI 公司在生产 API 层的语言选型实践。\n- **做了什么**：将 Messages API 服务端实现从 Python 重写为 Rust，并分享迁移过程经验。\n- **用途**：适合评估 Python 服务性能瓶颈、权衡 Rust 重写成本与收益的后端工程团队参考。"
-  },
-  "479668e9fc29da95": {
-    "guid": "479668e9fc29da95",
-    "source_id": "ollama-blog",
-    "source_name": "Ollama Blog",
-    "channel": "ai-engineering",
-    "title": "Making open models work for long-horizon agentic workloads",
-    "link": "https://ollama.com/blog/open-models-long-horizon-agents",
-    "original_text": "Prefix caching helps coding agents stay fast as conversations grow. Prompts, tool calls, and inference routing determine how much work the model can reuse.",
-    "published": 1794787200.0,
-    "ai_summary": "- **意义**：前缀缓存让开源模型在长对话代理任务中保持快速，是提升长程代理工作负载效率的关键。\n- **做了什么**：Ollama 阐述缓存复用机制：提示词、工具调用与推理路由共同决定模型能复用多少计算工作。\n- **用途**：面向构建编程代理的开发者，指导如何优化长会话下代理的响应速度。"
-  },
-  "21b118b9cffc9c89": {
-    "guid": "21b118b9cffc9c89",
-    "source_id": "anthropic-eng",
-    "source_name": "Anthropic Engineering",
-    "channel": "ai-engineering",
-    "title": "Building strong safety evaluations",
-    "link": "https://www.anthropic.com/research/building-strong-safety-evaluations",
-    "original_text": "Recommendations for designing, running, and reporting safety evaluations, based on our own experiences.",
-    "published": 1794528000.0,
-    "ai_summary": "- **意义**：安全评估是衡量 AI 模型风险的关键手段，Anthropic 公开自身方法论，为该领域提供可借鉴的实践标准。\n- **做了什么**：基于内部经验，给出安全评估的设计、运行与结果报告三个环节的具体建议。\n- **用途**：适合 AI 安全团队、评估开发者和模型发布审核方参考，用于搭建或改进自有评测流程。"
   }
 }

@@ -5,7 +5,7 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml</link>
     <description>Hugging Face Daily Papers + HF Blog + OpenAI / Anthropic / Qwen / DeepSeek / Google AI / xAI 官方动态</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 09:48:08 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 12:48:44 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>[Google AI Blog] 60 of our biggest announcements in 2026</title>
@@ -144,6 +144,26 @@ Frontier coding agents increasingly build interactive three-dimensional worlds, 
 <p style='margin:4px 0'><strong>做了什么</strong>：提出智能体框架ForenEvolve，以假设驱动进化检测程序，搜索空间覆盖冻结取证特征、训练图像变换与低秩骨干适配三层。</p>
 <p style='margin:4px 0'><strong>用途</strong>：面向检测算法研究者与内容安全团队，用于自动化迭代检测器，并获知改进在不同图像源与处理条件下的成效与失效点。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.47029'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.47029 · upvotes=7
 Developing an AI-generated image detector involves coupled choices: which forensic cues to extract, how to preserve them under image processing, and how to adapt pretrained features without overfitting to known generators. Because these choices interact, a revision&#x27;s value becomes clear only after testing across image sources and processing conditions, so automation requires feedback that shows where a revision helps or fails and a record that carries this evidence forward. We introduce ForenEvolve, an agentic framework for hypothesis-driven evolution of detector programs. Its search space spans three nested capability tiers: frozen forensic feature views and readouts, training-image transformations, and low-rank backbone adaptation with programmable losses. Before each experiment, a langu</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Cast: Locality-Aware Co-location for Efficient Multi-Agent LLM Serving (↑8)</title>
+      <link>https://huggingface.co/papers/2612.46239</link>
+      <guid isPermaLink="false">0f508e73056bc5b7</guid>
+      <pubDate>Mon, 28 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：多智能体反复调用为前缀KV复用创造机会，但智能体放置决定缓存命中与执行成本，是服务效率的关键变量。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出Cast，用成本模型从智能体画像联合预测前缀保留、未命中prefill需求与共享步时，据此共置分组并运行时自适应调整。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合部署多智能体LLM服务的团队，尤其在MoE模型上优化专家权重共享与实例分组以提升效率。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.46239'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.46239 · upvotes=8
+Multi-agent systems repeatedly invoke identifiable agents over growing contexts, creating substantial opportunities for prefix KV reuse. Whether these opportunities become cache hits depends on which agents share a serving instance: their KV traffic determines prefix survival, and missed prefixes introduce prefill that delays co-located decoding. On Mixture-of-Experts models, the same grouping also determines expert-weight sharing. Therefore, agent placement changes both the work that the serving system must perform and its execution cost. We present Cast, which determines which agents to co-locate into serving-level agent groups using a cost model that jointly predicts prefix retention, missed-prefill demand, and shared step time from reusable agent profiles. Its runtime adapts placement </p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] FlashLVSM: A Constant-Time View-Synthesis Transformer (↑7)</title>
+      <link>https://huggingface.co/papers/2612.46632</link>
+      <guid isPermaLink="false">675d7ba8acd1d2dd</guid>
+      <pubDate>Mon, 28 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：解决视角合成中渲染成本随源视角数量与分辨率快速增长的瓶颈，实现常数时间的Transformer渲染。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出FlashLVSM，围绕四项互补原则协同设计，用更具3D表达力的潜在表征支撑轻量解码器。</p>
+<p style='margin:4px 0'><strong>用途</strong>：面向多视角输入的新视角合成任务，关注渲染效率与架构设计的研究者值得参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.46632'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.46632 · upvotes=7
+Latent scene representations have emerged as a promising alternative for novel view synthesis, encoding multi-view observations into learned features without relying on predefined geometric primitives or rendering operations. Despite their promise, realizing them with modern neural architectures, such as transformers, often incurs substantial rendering cost. As the number and resolution of source views increase, every target token repeatedly attends to a growing set of source tokens through a deep neural renderer, causing the rendering cost to grow rapidly. We present FlashLVSM, a constant-time view-synthesis transformer co-designed around four complementary principles. A richer, more 3D-expressive latent representation enables us to use a lightweight decoder without sacrificing rendering </p></div>]]></description>
     </item>
     <item>
       <title>[Google AI Blog] 6 ways to stick to your 2027 resolutions with Search</title>
@@ -465,6 +485,16 @@ World generation requires high-quality novel views as well as persistent 3D reco
 Autoregressive Transformers without positional embeddings (NoPE) can recover absolute position. A common explanation is that the causal attention can create a position-dependent variance signal, but this ignores LayerNorm which removes per-token scale. We identify a two-layer mechanism that encodes position in the attention weight on a shared beginning-of-sequence (BOS) token. Because BOS participates in every prefix, the first attention layer writes the BOS direction into every position. The first layer&#x27;s MLP with its succeeding LayerNorm then makes the BOS projection nearly constant across later tokens while keeping it distinct at BOS. In the second layer, each additional token contributes roughly the same amount to the attention denominator, so the share of attention paid to BOS decreas</p></div>]]></description>
     </item>
     <item>
+      <title>[HF Daily Papers] SLALOM: Streaming Localization And Long-term Object Mapping from Video (↑2)</title>
+      <link>https://huggingface.co/papers/2612.42257</link>
+      <guid isPermaLink="false">e4b7cedf425e47e3</guid>
+      <pubDate>Thu, 24 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：填补前馈式3D重建缺乏持久物体表征的空白，让相机定位与物体建图相互强化。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：流式纯RGB系统，多视角Transformer从短视频窗联合预测位姿、非模态3D立方体与语义嵌入，经增量相机-物体因子图联合优化。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于需持久度量级物体地图的机器人导航、AR等场景，SLAM与3D视觉研究者值得重点关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.42257'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.42257 · upvotes=2
+Feed-forward 3D reconstruction models estimate camera motion and scene geometry from RGB video, but typically lack persistent representations of individual objects. We present SLALOM, a streaming RGB-only system for joint camera localization and persistent, metric-scale object mapping. At its core is a jointly trained multi-view transformer that predicts camera poses, amodal 3D cuboids, and semantic embeddings from short video windows. Local detections are integrated into a persistent object map, where repeated observations of the same objects introduce long-range constraints into an incremental camera-object factor graph. Joint optimization refines both camera trajectories and object geometry, allowing object mapping and localization to reinforce one another. On CA-1M, SLALOM achieves 20.</p></div>]]></description>
+    </item>
+    <item>
       <title>[HF Daily Papers] Organizational AGI: From Autonomous Agents to Self-Evolving Organizations (↑4)</title>
       <link>https://huggingface.co/papers/2612.31967</link>
       <guid isPermaLink="false">27f6e7e0910cc14d</guid>
@@ -573,36 +603,6 @@ Long-context LLM inference is bottlenecked by the KV cache. On Qwen3-4B, storing
 <p style='margin:4px 0'><strong>做了什么</strong>：让LLM把算法单步写入transformer块权重并循环执行；2万权重在Maze-Hard解出100%，梯度训练为0%。</p>
 <p style='margin:4px 0'><strong>用途</strong>：面向长程算法推理任务；对权重空间编程、循环transformer与泛化机制研究者最有参考价值。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.41432'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.41432 · upvotes=2
 Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped weight-space programming. On Maze-Hard, a written transformer with 20K weights solves 100% of the test mazes, yet gradient descent on the same architecture solves 0%. Even with a 16x wider variant, trained with more computation than the strongest trained baselines, it still solves 0%. Because the loop repeats a single deterministic step, the written weights generalize far beyond the sizes they were checked on, up to a 100,000 x 100,000 maze. The same recipe carries to eight more benchmarks, wher</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] 3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements (↑16)</title>
-      <link>https://huggingface.co/papers/2612.41291</link>
-      <guid isPermaLink="false">fb7fc79a652fe5ca</guid>
-      <pubDate>Wed, 23 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：首个聚焦多轮需求变更的 3D 游戏编程智能体评测基准，弥补只测最新请求易漏检功能损坏的短板。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：基于 65 款浏览器 3D 游戏、529 条请求，按需求历史定制各版本测试并跨版本回放，评测 25 种智能体配置。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合评估智能体在迭代开发中维持历史需求与响应变更的能力，对智能体研发者与评测研究者最有参考价值。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.41291'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.41291 · upvotes=16
-Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAgentBench, a benchmark that follows 65 browser-based 3D games through 529 user requests. For each saved build, the request history determines which behaviors to test and what each test should expect. We rank agents on the delivered games and replay selected tests across builds to determine when failures first appear and whether requested changes persist. Among 25 agent configurations, the top two switched places when we added tests for earlier requirements still in force. We eva</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World? (↑2)</title>
-      <link>https://huggingface.co/papers/2612.40532</link>
-      <guid isPermaLink="false">b00c7b5c29a789ab</guid>
-      <pubDate>Wed, 23 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：首个让前沿大模型在真实世界控制双五指机械手的统一基准，直接暴露现有模型具身操作能力短板。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：统一框架下测试7个模型：每步输入3路相机图与文本状态，输出定位、移动双臂、塑形手指的工具调用，共33任务4305次试验。</p>
-<p style='margin:4px 0'><strong>用途</strong>：供具身智能研究者评估模型真实操作可靠性；最佳模型成功率45.2%，仅5任务十次全成，重复稳定性是关键短板。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.40532'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.40532 · upvotes=2
-We present WEDex, a real-world benchmark in which frontier models control a bimanual robot with two five-fingered hands. Every model uses the same harness: at each decision it sees three camera images and a text state report and answers with tool calls that locate points, move the arms and shape the hands. We evaluate seven models, each at its provider&#x27;s high reasoning setting, on 33 tasks in 4,305 trials, and a human judge scores every trial against a rubric of steps. With the full harness the best model, GPT-6.3 Astra, succeeds in 45.2% of its trials and the weakest in 4.8%. Success does not hold up across repeated trials: the best model solves 22 tasks at least once but only 5 in all ten. Over 40% of full-harness trials complete no rubric step, and those that get further most often stal</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] RSIBench: Can AI Agents Improve Their Own Harnesses? (↑16)</title>
-      <link>https://huggingface.co/papers/2612.41450</link>
-      <guid isPermaLink="false">45ffd20a1c76e0c2</guid>
-      <pubDate>Wed, 23 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：把递归自我改进（RSI）落到可测量层面——检验 AI 能否改进自身 agent harness，及其收益能否泛化。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出 RSIBench：agent 依据任务轨迹迭代修订开源 Pi harness（模型权重固定），若修订提升训练任务表现即替换旧版。</p>
-<p style='margin:4px 0'><strong>用途</strong>：可用于考察哪些 harness 改动有效、是否泛化到未见任务，适合研究 agent 自演化与 RSI 的团队。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.41450'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.41450 · upvotes=16
-Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today&#x27;s agents improve their own harnesses? Do these gains generalize to unseen tasks? Which harness changes help? To answer these questions, we introduce RSIBench, a benchmark that tests whether agents can improve their own harnesses. At each round, an agent uses task trajectories to revise its open-source Pi harness, while the model weights remain fixed. If a harness revision improves performance on training tasks, it replaces the current harness. The agent then uses the revised h</p></div>]]></description>
     </item>
   </channel>
 </rss>

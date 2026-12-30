@@ -5,8 +5,71 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml</link>
     <description>精选 AI 一手信源与趋势仓库订阅源（Trendshift / GitHub Trending / HF Daily Papers / 模型与工程博客），每条保留原文并附 GLM-5.3-Flash 结构化中文导读。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 09:48:08 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 12:48:44 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[GH Trending Weekly] Panniantong/Agent-Reach (Python · 6,938 stars this week)</title>
+      <link>https://github.com/Panniantong/Agent-Reach</link>
+      <guid isPermaLink="false">ed52232c9bc36303</guid>
+      <pubDate>Wed, 30 Dec 2026 12:44:59 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：让 AI 代理无需 API 费用即可读取和搜索主流社交平台，补齐其获取全网信息的能力。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提供单一 Python CLI 工具，统一接入 Twitter、Reddit、YouTube、GitHub、B站、小红书的阅读与搜索。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合为 AI Agent 或自动化信息采集配置网络数据源的用户，一条命令调用，零 API 成本。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Weekly）· <a href='https://github.com/Panniantong/Agent-Reach'>查看原文 ↗</a></p><p style='margin:0'>Python · 6,938 stars this week — Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Weekly] nextlevelbuilder/ui-ux-pro-max-skill (Python · 8,920 stars this week)</title>
+      <link>https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</link>
+      <guid isPermaLink="false">12a7bd960f9f26fe</guid>
+      <pubDate>Wed, 30 Dec 2026 12:44:59 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将设计智能封装为 AI 技能，让 AI 产出专业级 UI/UX 成为可复用、可叠加的能力。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：基于 Python 的 AI 技能，为跨多平台界面构建提供设计智能支持，本周获 8,920 stars。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合借助 AI 编码的前端、独立开发者关注，用于提升界面设计产出质量。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Weekly）· <a href='https://github.com/nextlevelbuilder/ui-ux-pro-max-skill'>查看原文 ↗</a></p><p style='margin:0'>Python · 8,920 stars this week — An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] pbakaus/impeccable (Rust · 1,077 stars today)</title>
+      <link>https://github.com/pbakaus/impeccable</link>
+      <guid isPermaLink="false">d311260beabdf180</guid>
+      <pubDate>Wed, 30 Dec 2026 12:44:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为编码代理提供设计词汇，针对 AI 生成代码质量问题，单日获 1,077 星。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：定义设计词汇集：用 polish/bolder 引导生成，用 critique/audit 审查，上线前拦截 AI slop。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合使用 AI 编程助手的开发者，以词汇化指令控制代码风格与质量。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/pbakaus/impeccable'>查看原文 ↗</a></p><p style='margin:0'>Rust · 1,077 stars today — The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] OpenBMB/VoxCPM (Python · 864 stars today)</title>
+      <link>https://github.com/OpenBMB/VoxCPM</link>
+      <guid isPermaLink="false">5ee7246e374820a8</guid>
+      <pubDate>Wed, 30 Dec 2026 12:44:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：OpenBMB 开源 TTS 项目 VoxCPM 单日斩获 864 星，其 VoxCPM2 以无 tokenizer 架构为语音生成提供新路线。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：VoxCPM2 采用无 tokenizer 设计，支持多语言语音生成、创意声音设计与逼真声音克隆。</p>
+<p style='margin:4px 0'><strong>用途</strong>：面向 Python 开发者与语音研究者，可用于多语言合成、定制音色及高保真克隆场景。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/OpenBMB/VoxCPM'>查看原文 ↗</a></p><p style='margin:0'>Python · 864 stars today — VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] cursor/plugins (TypeScript · 2,631 stars today)</title>
+      <link>https://github.com/cursor/plugins</link>
+      <guid isPermaLink="false">45df53286416a557</guid>
+      <pubDate>Wed, 30 Dec 2026 12:44:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Cursor 官方推出插件规范，为其编辑器扩展生态建立统一标准，单日 2,631 星反映社区关注度极高。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：以 TypeScript 发布 Cursor 插件规范文档及配套官方插件集合。</p>
+<p style='margin:4px 0'><strong>用途</strong>：开发者可参照规范开发插件或直接安装官方插件，扩展 Cursor 功能；适合 Cursor 用户与扩展开发者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/cursor/plugins'>查看原文 ↗</a></p><p style='margin:0'>TypeScript · 2,631 stars today — Cursor plugin specification and official plugins</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Canvas-Pulse – MCP Server for Canvas/WebGL Frame and UI Debugging</title>
+      <link>https://github.com/gurneev-singh/canvas-pulse-mcp</link>
+      <guid isPermaLink="false">bbd4ad2e1f3c01c1</guid>
+      <pubDate>Wed, 30 Dec 2026 11:44:16 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：把 Canvas/WebGL 帧与 UI 调试能力封装为 MCP 服务器，让 AI 编程助手能直接“看到”并分析浏览器渲染内容，补齐 AI 前端调试盲区。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：开源 Canvas-Pulse MCP 服务器，向 MCP 客户端暴露 Canvas/WebGL 帧与 UI 的调试接口。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合用 Claude 等 MCP 客户端开发游戏、可视化或动画类前端、需要 AI 辅助排查渲染问题的开发者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/gurneev-singh/canvas-pulse-mcp'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Websites that closed for the holidays for security reasons</title>
+      <link>https://www.adriankrebs.ch/blog/holiday-shutdowns/</link>
+      <guid isPermaLink="false">b2eac0e0e41f14ee</guid>
+      <pubDate>Wed, 30 Dec 2026 10:37:45 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：揭示一种少见的安全策略——网站在假期主动停运以降低攻击风险，值得安全从业者关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：作者撰文梳理了多个网站因安全原因在假期关闭停运的实例及其背景。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合安全负责人、运维团队参考，评估自家服务是否采用假期停运或降级策略。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://www.adriankrebs.ch/blog/holiday-shutdowns/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[Trendshift Daily] FreewayHelper45/roblox-solara</title>
       <link>https://github.com/FreewayHelper45/roblox-solara</link>
@@ -587,6 +650,26 @@ Frontier coding agents increasingly build interactive three-dimensional worlds, 
 Developing an AI-generated image detector involves coupled choices: which forensic cues to extract, how to preserve them under image processing, and how to adapt pretrained features without overfitting to known generators. Because these choices interact, a revision&#x27;s value becomes clear only after testing across image sources and processing conditions, so automation requires feedback that shows where a revision helps or fails and a record that carries this evidence forward. We introduce ForenEvolve, an agentic framework for hypothesis-driven evolution of detector programs. Its search space spans three nested capability tiers: frozen forensic feature views and readouts, training-image transformations, and low-rank backbone adaptation with programmable losses. Before each experiment, a langu</p></div>]]></description>
     </item>
     <item>
+      <title>[HF Daily Papers] Cast: Locality-Aware Co-location for Efficient Multi-Agent LLM Serving (↑8)</title>
+      <link>https://huggingface.co/papers/2612.46239</link>
+      <guid isPermaLink="false">0f508e73056bc5b7</guid>
+      <pubDate>Mon, 28 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：多智能体反复调用为前缀KV复用创造机会，但智能体放置决定缓存命中与执行成本，是服务效率的关键变量。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出Cast，用成本模型从智能体画像联合预测前缀保留、未命中prefill需求与共享步时，据此共置分组并运行时自适应调整。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合部署多智能体LLM服务的团队，尤其在MoE模型上优化专家权重共享与实例分组以提升效率。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.46239'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.46239 · upvotes=8
+Multi-agent systems repeatedly invoke identifiable agents over growing contexts, creating substantial opportunities for prefix KV reuse. Whether these opportunities become cache hits depends on which agents share a serving instance: their KV traffic determines prefix survival, and missed prefixes introduce prefill that delays co-located decoding. On Mixture-of-Experts models, the same grouping also determines expert-weight sharing. Therefore, agent placement changes both the work that the serving system must perform and its execution cost. We present Cast, which determines which agents to co-locate into serving-level agent groups using a cost model that jointly predicts prefix retention, missed-prefill demand, and shared step time from reusable agent profiles. Its runtime adapts placement </p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] FlashLVSM: A Constant-Time View-Synthesis Transformer (↑7)</title>
+      <link>https://huggingface.co/papers/2612.46632</link>
+      <guid isPermaLink="false">675d7ba8acd1d2dd</guid>
+      <pubDate>Mon, 28 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：解决视角合成中渲染成本随源视角数量与分辨率快速增长的瓶颈，实现常数时间的Transformer渲染。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出FlashLVSM，围绕四项互补原则协同设计，用更具3D表达力的潜在表征支撑轻量解码器。</p>
+<p style='margin:4px 0'><strong>用途</strong>：面向多视角输入的新视角合成任务，关注渲染效率与架构设计的研究者值得参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.46632'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.46632 · upvotes=7
+Latent scene representations have emerged as a promising alternative for novel view synthesis, encoding multi-view observations into learned features without relying on predefined geometric primitives or rendering operations. Despite their promise, realizing them with modern neural architectures, such as transformers, often incurs substantial rendering cost. As the number and resolution of source views increase, every target token repeatedly attends to a growing set of source tokens through a deep neural renderer, causing the rendering cost to grow rapidly. We present FlashLVSM, a constant-time view-synthesis transformer co-designed around four complementary principles. A richer, more 3D-expressive latent representation enables us to use a lightweight decoder without sacrificing rendering </p></div>]]></description>
+    </item>
+    <item>
       <title>[Google AI Blog] 6 ways to stick to your 2027 resolutions with Search</title>
       <link>https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/</link>
       <guid isPermaLink="false">d7597511dc95dd38</guid>
@@ -845,87 +928,6 @@ Developing an AI-generated image detector involves coupled choices: which forens
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该项目以 agent + sprite（精灵图/像素素材）生成为主题登上 Trendshift 日榜，方向受社区关注。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：原文仅含仓库名与链接片段，未披露具体技术方案、功能或改动细节。</p>
 <p style='margin:4px 0'><strong>用途</strong>：需为 AI agent 定制视觉素材的开发者可访问仓库查看 README 与示例后再评估采用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/0x0funky/agent-sprite-forge'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: YearBingo – Time-locked 2027 bingo with server midnight reveal</title>
-      <link>https://yearbingo.app/</link>
-      <guid isPermaLink="false">b42287b89f5ddcf9</guid>
-      <pubDate>Mon, 28 Dec 2026 03:34:09 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：以服务端控制的定时揭晓机制，为跨年预测玩法提供防偷看的信任基础。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：推出 2027 年主题 Bingo 游戏，卡片内容时间锁定，跨年夜由服务器按午夜时间统一揭晓。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合朋友、社区在跨年时做新年预测竞猜，关注趣味互动与防作弊机制的开发者亦可参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://yearbingo.app/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Snowmoon – A machine learning framework in LuaJIT</title>
-      <link>https://github.com/snowmoonml/snowmoonml</link>
-      <guid isPermaLink="false">2c4f8fefa02f9ab3</guid>
-      <pubDate>Mon, 28 Dec 2026 03:24:17 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：机器学习框架长期由 Python 生态主导，基于 LuaJIT 的实现提供了轻量、高性能的差异化思路。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：开发者在 LuaJIT 之上构建了开源机器学习框架 Snowmoon，并发布至 HN 展示以征集社区反馈。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合关注 Lua/JIT 技术栈、偏好轻量级 ML 工具或想研究框架底层设计的开发者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/snowmoonml/snowmoonml'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Multiplayer ADE for Teams Alignment</title>
-      <link>https://chord.xerus.ai</link>
-      <guid isPermaLink="false">59cff103dfb0c0b5</guid>
-      <pubDate>Mon, 28 Dec 2026 03:23:34 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将 ADE（智能体开发环境）引入多人实时协作，瞄准 AI 开发中团队对齐这一痛点。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：作者发布 Chord（chord.xerus.ai），一款面向团队对齐的多人 ADE，可在 HN 上试用并反馈。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合需要多人共同构建、调试智能体并保持信息同步的开发团队与 AI 工具爱好者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://chord.xerus.ai'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Study1Central – Offline-first study workspace (BYOK AI or Ollama)</title>
-      <link>https://study1central.pages.dev/</link>
-      <guid isPermaLink="false">e06c81fa419a3cf9</guid>
-      <pubDate>Mon, 28 Dec 2026 01:15:40 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为注重隐私的用户提供不依赖云端的学习工作区，AI 可完全本地化，降低数据外泄风险。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：构建离线优先的学习工作台，AI 接入支持 BYOK 自带密钥，或用 Ollama 本地运行模型。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合离线/弱网环境学习、关注数据自主权的用户；自带 API Key 或本地跑 Ollama 即可使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://study1central.pages.dev/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: SalaryData – US wages adjusted for BEA cost-of-living and H-1B filings</title>
-      <link>https://salarydata.info</link>
-      <guid isPermaLink="false">eb9cccd0889365a5</guid>
-      <pubDate>Mon, 28 Dec 2026 01:07:48 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将美国名义薪资按 BEA 生活成本换算为真实购买力，弥补常见薪资统计忽视地区差异的问题。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：上线 SalaryData 网站，提供经 BEA 生活成本调整的美国工资数据，并纳入 H-1B 申报的薪资记录。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合求职者比较不同地区的实际收入水平，或查证雇主 H-1B 申报薪酬作为谈判参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://salarydata.info'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] SawellApp/Daily-H1B-Sponsorship-Positions-2027</title>
-      <link>https://github.com/SawellApp/Daily-H1B-Sponsorship-Positions-2027</link>
-      <guid isPermaLink="false">d7b3cd1d6fdce816</guid>
-      <pubDate>Mon, 28 Dec 2026 00:36:48 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为寻求美国H-1B工作签证的求职者提供2027年度雇主赞助信息的持续追踪，降低信息搜集成本。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：以仓库形式每日更新2027年提供H-1B签证赞助的职位/雇主名单。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合计划申请H-1B的求职者、留学生每日查阅，锁定可赞助签证的岗位机会。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/SawellApp/Daily-H1B-Sponsorship-Positions-2027'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[TLDR AI] Elon tweets Grok secrets 🤖, SSI preps launch 🚀, Opus 5.6 overcaution ⚠️</title>
-      <link>https://tldr.tech/ai/2026-12-28</link>
-      <guid isPermaLink="false">8a5dab2712528107</guid>
-      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：三条动态同日聚焦头部AI：马斯克自曝Grok内幕、SSI筹备亮相、Opus 5.6过度谨慎引讨论，折射竞争与模型行为新动向。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：马斯克在推特披露Grok相关信息；Safe Superintelligence筹备发布产品；Opus 5.6被指过度谨慎。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合追踪大模型前沿的开发者与投资人快速把握行业风向及模型安全权衡议题。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：TLDR AI）· <a href='https://tldr.tech/ai/2026-12-28'>查看原文 ↗</a></p><p style='margin:0'>Elon tweets Grok secrets 🤖, SSI preps launch 🚀, Opus 5.6 overcaution ⚠️</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: VersyxDesk – Remote desktop, built for humans and AI</title>
-      <link>https://versyx.digital/versyxdesk/</link>
-      <guid isPermaLink="false">0defab1425c0ba66</guid>
-      <pubDate>Sun, 27 Dec 2026 23:38:50 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将远程桌面同时面向人类与 AI 设计，切中 AI 智能体操作电脑的新兴趋势。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：作者在 HN 发布 Show HN 项目 VersyxDesk，一款为人类与 AI 双端设计的远程桌面工具。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合需要远程访问桌面、或探索让 AI 操控电脑的用户与开发者关注试用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://versyx.digital/versyxdesk/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Console RDP Web – Your Linux desktop in a browser. Four words away</title>
-      <link>https://alfanick.github.io/FreeRDP/Web/</link>
-      <guid isPermaLink="false">413d5033584b06a8</guid>
-      <pubDate>Sun, 27 Dec 2026 22:56:35 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：把 FreeRDP 搬进浏览器，无需装客户端即可在网页中直接访问 Linux 桌面。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：基于 FreeRDP 实现的 Web 版远程桌面客户端，通过浏览器呈现 Linux 远程桌面。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合需要临时或免安装远程连入 Linux 桌面的用户，浏览器输入地址即可使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://alfanick.github.io/FreeRDP/Web/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
   </channel>
 </rss>

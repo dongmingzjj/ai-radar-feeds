@@ -5,8 +5,53 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml</link>
     <description>Trendshift 实时趋势/Signal + GitHub Trending + 近 30 天新热 AI 仓库 + HelloGitHub</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 09:48:08 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 12:48:44 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[GH Trending Weekly] Panniantong/Agent-Reach (Python · 6,938 stars this week)</title>
+      <link>https://github.com/Panniantong/Agent-Reach</link>
+      <guid isPermaLink="false">ed52232c9bc36303</guid>
+      <pubDate>Wed, 30 Dec 2026 12:44:59 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：让 AI 代理无需 API 费用即可读取和搜索主流社交平台，补齐其获取全网信息的能力。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提供单一 Python CLI 工具，统一接入 Twitter、Reddit、YouTube、GitHub、B站、小红书的阅读与搜索。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合为 AI Agent 或自动化信息采集配置网络数据源的用户，一条命令调用，零 API 成本。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Weekly）· <a href='https://github.com/Panniantong/Agent-Reach'>查看原文 ↗</a></p><p style='margin:0'>Python · 6,938 stars this week — Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Weekly] nextlevelbuilder/ui-ux-pro-max-skill (Python · 8,920 stars this week)</title>
+      <link>https://github.com/nextlevelbuilder/ui-ux-pro-max-skill</link>
+      <guid isPermaLink="false">12a7bd960f9f26fe</guid>
+      <pubDate>Wed, 30 Dec 2026 12:44:59 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将设计智能封装为 AI 技能，让 AI 产出专业级 UI/UX 成为可复用、可叠加的能力。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：基于 Python 的 AI 技能，为跨多平台界面构建提供设计智能支持，本周获 8,920 stars。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合借助 AI 编码的前端、独立开发者关注，用于提升界面设计产出质量。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Weekly）· <a href='https://github.com/nextlevelbuilder/ui-ux-pro-max-skill'>查看原文 ↗</a></p><p style='margin:0'>Python · 8,920 stars this week — An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] pbakaus/impeccable (Rust · 1,077 stars today)</title>
+      <link>https://github.com/pbakaus/impeccable</link>
+      <guid isPermaLink="false">d311260beabdf180</guid>
+      <pubDate>Wed, 30 Dec 2026 12:44:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为编码代理提供设计词汇，针对 AI 生成代码质量问题，单日获 1,077 星。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：定义设计词汇集：用 polish/bolder 引导生成，用 critique/audit 审查，上线前拦截 AI slop。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合使用 AI 编程助手的开发者，以词汇化指令控制代码风格与质量。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/pbakaus/impeccable'>查看原文 ↗</a></p><p style='margin:0'>Rust · 1,077 stars today — The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] OpenBMB/VoxCPM (Python · 864 stars today)</title>
+      <link>https://github.com/OpenBMB/VoxCPM</link>
+      <guid isPermaLink="false">5ee7246e374820a8</guid>
+      <pubDate>Wed, 30 Dec 2026 12:44:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：OpenBMB 开源 TTS 项目 VoxCPM 单日斩获 864 星，其 VoxCPM2 以无 tokenizer 架构为语音生成提供新路线。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：VoxCPM2 采用无 tokenizer 设计，支持多语言语音生成、创意声音设计与逼真声音克隆。</p>
+<p style='margin:4px 0'><strong>用途</strong>：面向 Python 开发者与语音研究者，可用于多语言合成、定制音色及高保真克隆场景。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/OpenBMB/VoxCPM'>查看原文 ↗</a></p><p style='margin:0'>Python · 864 stars today — VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] cursor/plugins (TypeScript · 2,631 stars today)</title>
+      <link>https://github.com/cursor/plugins</link>
+      <guid isPermaLink="false">45df53286416a557</guid>
+      <pubDate>Wed, 30 Dec 2026 12:44:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Cursor 官方推出插件规范，为其编辑器扩展生态建立统一标准，单日 2,631 星反映社区关注度极高。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：以 TypeScript 发布 Cursor 插件规范文档及配套官方插件集合。</p>
+<p style='margin:4px 0'><strong>用途</strong>：开发者可参照规范开发插件或直接安装官方插件，扩展 Cursor 功能；适合 Cursor 用户与扩展开发者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/cursor/plugins'>查看原文 ↗</a></p><p style='margin:0'>TypeScript · 2,631 stars today — Cursor plugin specification and official plugins</p></div>]]></description>
+    </item>
     <item>
       <title>[Trendshift Daily] FreewayHelper45/roblox-solara</title>
       <link>https://github.com/FreewayHelper45/roblox-solara</link>
@@ -509,51 +554,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：围绕 Lossless Scaling 帧生成（FrameGen）的开源项目，值得画面增强与帧率提升方向的用户关注。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：GitHub 仓库 ScorpionMenhir/Lossless-Scaling-FrameGen；原文仅含页面样式片段，未提供具体方案与改动细节。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合想用 Lossless Scaling 做帧生成的玩家；具体用法请以仓库 README 为准。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/ScorpionMenhir/Lossless-Scaling-FrameGen'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] PennantSortAmend/roblox-solara</title>
-      <link>https://github.com/PennantSortAmend/roblox-solara</link>
-      <guid isPermaLink="false">8714425bfc7c8478</guid>
-      <pubDate>Sun, 27 Dec 2026 06:34:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：原文正文仅残存样式片段，实质内容缺失，本条信息价值有限，仅可确认仓库存在。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：仅可核实这是作者 PennantSortAmend 下的 GitHub 仓库「roblox-solara」，具体改动与技术方案未提供。</p>
-<p style='margin:4px 0'><strong>用途</strong>：详情需访问仓库链接核实；关注 Roblox Solara 相关项目者可自行查看原始页面。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/PennantSortAmend/roblox-solara'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] meliatikah9/puubg</title>
-      <link>https://github.com/meliatikah9/puubg</link>
-      <guid isPermaLink="false">ef539123d34a7ef4</guid>
-      <pubDate>Sun, 27 Dec 2026 03:34:47 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：来源仅含 GitHub 仓库 meliatikah9/puubg 的链接及残缺 HTML 片段，无实质信息。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：未能从提供内容中解析出项目描述、技术方案或任何具体改动点。</p>
-<p style='margin:4px 0'><strong>用途</strong>：如需了解 puubg 的功能定位，需直接访问该仓库链接查看详情。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/meliatikah9/puubg'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] thisnick/agent-wechat</title>
-      <link>https://github.com/thisnick/agent-wechat</link>
-      <guid isPermaLink="false">87b4c868b0579158</guid>
-      <pubDate>Sun, 27 Dec 2026 03:34:47 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Trendshift 热榜上的开源项目，探索将 AI Agent 接入微信生态，属当前热门方向。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：项目名为 agent-wechat，聚焦微信与 AI Agent 的对接方案，原文技术细节有限。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合想在微信内搭建 AI 助手或自动化交互的开发者关注并试用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/thisnick/agent-wechat'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] Excellencedicanyon/External-Rob-Run-Renz</title>
-      <link>https://github.com/Excellencedicanyon/External-Rob-Run-Renz</link>
-      <guid isPermaLink="false">01cf0cfb2d786aa6</guid>
-      <pubDate>Sun, 27 Dec 2026 03:34:47 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该仓库登上 Trendshift 热榜；从名称看疑似 Roblox 相关外部工具，热度本身值得关注。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：原文仅残留 HTML 片段，无实质内容；可确认的只有仓库名 External-Rob-Run-Renz。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合想核实热榜项目的读者；建议直接访问链接确认用途，勿凭名称臆断功能。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/Excellencedicanyon/External-Rob-Run-Renz'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] jualatikah/rob</title>
-      <link>https://github.com/jualatikah/rob</link>
-      <guid isPermaLink="false">f5068249610bdff1</guid>
-      <pubDate>Sun, 27 Dec 2026 03:34:47 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Trendshift Daily 收录了 GitHub 仓库 jualatikah/rob，但原文未提供任何实质性说明。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：原文仅含 HTML 类名片段，无项目功能、技术方案或改动内容可提取。</p>
-<p style='margin:4px 0'><strong>用途</strong>：仅可将其作为线索；想了解详情者需自行访问 https://github.com/jualatikah/rob。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/jualatikah/rob'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
     </item>
   </channel>
 </rss>
