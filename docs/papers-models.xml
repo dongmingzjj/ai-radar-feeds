@@ -5,7 +5,7 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml</link>
     <description>Hugging Face Daily Papers + HF Blog + OpenAI / Anthropic / Qwen / DeepSeek / Google AI / xAI 官方动态</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 06:48:01 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 09:48:08 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>[Google AI Blog] 60 of our biggest announcements in 2026</title>
@@ -84,6 +84,66 @@ Robot-use agents place a vision-language model (VLM) inside the control loop, wh
 <p style='margin:4px 0'><strong>做了什么</strong>：提出LossSlice，借助Shared-KV让上层复用下层KV读上下文，从监督位置回溯依赖并分片到多GPU，仅更新监督位置且参数梯度不丢。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合多轮工具调用场景的大模型微调；Gemma-4-E4B上三个epoch微调提速1.47倍（搜索）/1.37倍（编码），训练工程团队值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.46746'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.46746 · upvotes=11
 In multi-turn agent training, short actions alternate with long tool outputs. Only 9--15% of positions contribute to the loss in two agent corpora, yet later predictions can depend on the entire preceding context. We show that retaining access to this context does not require updating every position at every layer. In Shared-KV Transformers, upper layers can read keys and values (KV) computed by lower layers. We introduce LossSlice, which traces dependencies from supervised positions and distributes the remaining work across GPUs. When upper layers read context solely through shared KV, LossSlice preserves all parameter gradients while updating only supervised positions in those layers. On Gemma-4-E4B, this speeds up three epochs of fine-tuning by 1.47times on search and 1.37times on codin</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Hidden in the Picture: Can Agents Secretly Communicate Through Images? (↑2)</title>
+      <link>https://huggingface.co/papers/2612.46990</link>
+      <guid isPermaLink="false">509030f9a779be5f</guid>
+      <pubDate>Mon, 28 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：首次系统检验AI智能体能否在无预约定方案下借图像秘密通信，关系多智能体安全与隐蔽协调风险。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：发送方将短语或随机串按自选/指定编码藏入SVG图，42对收发方仅凭渲染图加Python分析尝试解码。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于多智能体系统安全审计与隐蔽信道检测研究，安全研究者及智能体开发者值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.46990'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.46990 · upvotes=2
+Agents built on vision-language models (VLMs) can generate images by writing graphics code and interpret images produced by other agents. We analyse whether such agents can secretly communicate through images without a pre-agreed encoding scheme. Senders hid short natural phrases or random strings of matching length in SVG drawings, either choosing their own encoding scheme (free choice) or using an encoding type we specified; each sender also provided notes describing how it encoded the message. In separate sessions, we asked receivers to look for hidden messages and, if they found one, to recover it and explain which visual properties carried it; receivers could use Python to analyse the rendered image but had no access to the SVG source. We evaluated 42 sender-receiver pairs across seve</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Think Long, Read Once: Reasoning Models Still Pay for the Size of Their Input (↑2)</title>
+      <link>https://huggingface.co/papers/2612.46915</link>
+      <guid isPermaLink="false">9edfaf07c94c9e8b</guid>
+      <pubDate>Mon, 28 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：揭示推理模型预填充后冻结KV缓存、只读一次提示，干扰信息数量使多跳准确率骤降10.4–24.0个百分点。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：用注意力归因和高斯标度律定位衰减源于大量普通干扰的累积背景稀释；刷新0.23%被提及行的全层KV即可修复86.6%误读。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于长提示多跳推理与RAG场景的缓存优化，对关注推理模型鲁棒性的研究者与工程师最有参考价值。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.46915'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.46915 · upvotes=2
+Reasoning models spend substantial compute on long chains of thought yet freeze their input key-value cache after prefill, reading the prompt only once. Across four reasoning models, adding candidate facts cuts multi-hop accuracy by 10.4-24.0 percentage points. Controls matching length and target position recover 9.4-15.9 points of pooled accuracy, showing the drop comes from candidate count rather than length. Attention attribution and a Gaussian scaling law trace this decay to cumulative background dilution from many ordinary distractors outweighing the worst rival; once a distractor leads, uniform sharpening provably fails. Refreshing all-layer keys and values on just the 0.23% of rows mentioned mid-trace realigns queries and keys across layers and repairs 86.6% of misreads at zero cach</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Density of positive metric entropy in convex billiards (↑0)</title>
+      <link>https://huggingface.co/papers/2612.45986</link>
+      <guid isPermaLink="false">c03ae8e913014340</guid>
+      <pubDate>Mon, 28 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：证明任意光滑凸平面台球可经任意小 C^∞ 扰动产生正度量熵，表明混沌在该类系统中稠密，挑战其可积性图景。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：利用周期轨道相邻相位作用量相等连接不变流形，构造长回返并预留一次反射以恢复八条异宿弧。</p>
+<p style='margin:4px 0'><strong>用途</strong>：面向动力系统与哈密顿混沌研究者，可用于凸台球混沌分析、正曲率台球的局部化扰动及实解析台球的熵稠密性研究。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.45986'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.45986 · upvotes=0
+We prove that every smooth convex planar billiard admits arbitrarily small C^infty perturbations with positive metric entropy for Liouville measure. A single perturbation produces disjoint invariant open sets of positive entropy accumulating at grazing and, for tables of positive curvature, may be confined to any prescribed open arc. Real analytic tables with positive metric entropy are also C^infty dense. We use equality of action at consecutive phases of a periodic orbit to join their invariant manifolds. Along this connection we construct a long return, reserving one reflection to restore eight heteroclinic arcs.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services (↑8)</title>
+      <link>https://huggingface.co/papers/2612.43893</link>
+      <guid isPermaLink="false">3b2c93783584320a</guid>
+      <pubDate>Mon, 28 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：面向真实线上服务的多模态智能体模型，在韩语基准与成本上逼近顶级商用 API，值得关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：接收文本/图像/视频/音频并输出文本与工具调用；采用 MoE 架构与视觉输入，在 24 个韩国真实网站上 692 项任务完成率 88.3%，单任务成本 0.46 美分。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合构建网页自动化、工具调用类智能体；韩语服务场景开发者与关注开源智能体性价比的团队最值得参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.43893'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.43893 · upvotes=8
+We present HyperCLOVA X OMNI, a multimodal model built to work as an agent on real-world services. It takes text, images, video, and audio, replies with text and tool calls, and is built to be useful, affordable, and controllable. On K-OnlineWebArena, our internal web agent benchmark of 692 tasks on 24 live Korean sites, it completes 88.3% in a vision-based mode, within 3.9 points of the best commercial API model we compare. Its efficient mixture-of-experts architecture and vision-based input keep one task at 0.46 US cents at the GPU rental price, the lowest of six measured models. Among open models of a similar class, it scores highest on 10 of 12 Korean and 6 of 10 tool-use benchmarks. We believe an agent on services that people share must keep to the line its operator sets. Our companio</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Discovering Efficient Formulas from Code World Models (↑1)</title>
+      <link>https://huggingface.co/papers/2612.47064</link>
+      <guid isPermaLink="false">8b431726942b64c3</guid>
+      <pubDate>Mon, 28 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：从运行时数值循环自动还原闭式解析公式，可降算力并消除渲染中的离散化伪影与轨迹漂移。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：针对单文件 Three.js/WebGL2/GLSL 世界模型代码，研究自动发现闭式解析规律以替代牛顿迭代、数值积分等循环。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合用代码生成 3D 世界、游戏与程序化视频的前沿编码智能体及实时着色器开发者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.47064'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.47064 · upvotes=1
+Frontier coding agents increasingly build interactive three-dimensional worlds, games, and procedural videos as standalone single-file HTML programs in Three.js, WebGL2, and OpenGL Shading Language (GLSL). Without external asset files or precomputed lookup textures, these world modeling codes simulate classical, quantum, and relativistic physical laws directly at runtime. Yet when closed-form expressions are unknown or unstable in single-precision shaders, coding models fall back to coarse numerical loops such as Newton iteration, Riemann quadrature, and fixed-step trajectory integration. These runtime loops inflate arithmetic cost. They also introduce discretization banding, horizon staircases, and secular trajectory drift. We study automatic discovery of closed-form analytical laws from </p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] ForenEvolve: Hypothesis-Driven Program Evolution for AI-Generated Image Detection (↑7)</title>
+      <link>https://huggingface.co/papers/2612.47029</link>
+      <guid isPermaLink="false">8fabb62e9e7d1a3c</guid>
+      <pubDate>Mon, 28 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将取证线索、抗处理鲁棒性与骨干适配等相互耦合的设计选择自动化，破解AI生成图像检测器开发的试错难题。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出智能体框架ForenEvolve，以假设驱动进化检测程序，搜索空间覆盖冻结取证特征、训练图像变换与低秩骨干适配三层。</p>
+<p style='margin:4px 0'><strong>用途</strong>：面向检测算法研究者与内容安全团队，用于自动化迭代检测器，并获知改进在不同图像源与处理条件下的成效与失效点。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.47029'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.47029 · upvotes=7
+Developing an AI-generated image detector involves coupled choices: which forensic cues to extract, how to preserve them under image processing, and how to adapt pretrained features without overfitting to known generators. Because these choices interact, a revision&#x27;s value becomes clear only after testing across image sources and processing conditions, so automation requires feedback that shows where a revision helps or fails and a record that carries this evidence forward. We introduce ForenEvolve, an agentic framework for hypothesis-driven evolution of detector programs. Its search space spans three nested capability tiers: frozen forensic feature views and readouts, training-image transformations, and low-rank backbone adaptation with programmable losses. Before each experiment, a langu</p></div>]]></description>
     </item>
     <item>
       <title>[Google AI Blog] 6 ways to stick to your 2027 resolutions with Search</title>
@@ -305,6 +365,26 @@ Can one recorded grasp teach a robot to pick up a bottle in many kitchens? A vid
 Artificially intelligent (AI) agents are increasingly entrusted with making decisions in medium- to high-stakes domains such as healthcare, education, transportation, and cybersecurity. Reinforcement learning (RL) offers a natural and powerful framework for training such agents through experience, but key barriers to deployment and adoption remain. First, a capable RL agent can behave in ways that violate human expectations, so developing agents that exhibit intuitive behavior is often a prerequisite for human-AI coordination and trust. Second, most RL agents make decisions using deep neural networks, which are challenging for people to understand, even as the ability to explain and audit AI decisions is becoming a formal requirement. Third, designers often rely on simple proxy reward func</p></div>]]></description>
     </item>
     <item>
+      <title>[HF Daily Papers] PointmapVLA: Scaling Robot Learning with Robot-Centric Pointmaps (↑1)</title>
+      <link>https://huggingface.co/papers/2612.43639</link>
+      <guid isPermaLink="false">a1c479dfdc685f0a</guid>
+      <pubDate>Sat, 26 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：首个以机器人中心点云图大规模预训练的 VLA，弥补图像观测缺乏度量级 3D 几何的短板。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：构建 21.03 万条点云图配对演示与 1070 万条 3D 空间 VQA 语料，联合预训练空间推理与动作预测。</p>
+<p style='margin:4px 0'><strong>用途</strong>：LIBERO 达 99.0%、LIBERO-Plus 达 92.4%，适合需要精确 3D 感知的机器人操控研究与开发。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.43639'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.43639 · upvotes=1
+Vision-language-action models (VLAs) often struggle with precise manipulation because image observations do not directly provide the metric 3D geometry of the physical environment. We introduce PointmapVLA, the first VLA pretrained at scale with robot-centric pointmaps for joint 3D spatial understanding and robot control. Because pretrained VLM backbones lack a prior for interpreting pointmaps, we jointly pretrain on pointmap-augmented robot demonstrations and 3D spatial VQA, supervising 3D grounding, metric localization, and spatial relation reasoning alongside action prediction. To support this pretraining, we construct a pointmap-paired corpus of 210.3K robot demonstrations and 10.7M 3D spatial VQA examples. PointmapVLA achieves 99.0% on LIBERO, 92.4% on LIBERO-Plus, and 78.2% on RoboCa</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Variance Reduction in LLM Evaluation via Unbiased Adaptive Allocation (↑1)</title>
+      <link>https://huggingface.co/papers/2612.43785</link>
+      <guid isPermaLink="false">c4143801bf54579e</guid>
+      <pubDate>Sat, 26 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：LLM 评测受响应随机性与重复采样高成本双重制约，如何在固定预算下有效降方差是实际痛点。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出 MMNA，一种基于 IRT 的三阶段 Neyman 分配方法，联合建模题目与模型以提升方差估计精度，并引入动态加权策略保持无偏性。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于预算受限的大模型评测与基准实验设计，评测平台开发者及模型评估研究者最值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.43785'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.43785 · upvotes=1
+Evaluating large language models (LLMs) involves both response stochasticity and high repeated-sampling costs, making variance reduction under a fixed budget a practical challenge. A common approach is Neyman allocation and its variants, which assign more samples to high-variance items. However, these methods rely on initial exploratory sampling to estimate per-item variances, which is often inaccurate under tight budgets; meanwhile, maintaining unbiasedness under conventional weighting schemes easily leads to uneven within-item weights. To address these issues, we propose Multi-Model Neyman Allocation (MMNA), an IRT-based three-stage Neyman allocation method. By jointly modeling items and models, MMNA improves variance estimation accuracy and introduces a dynamic weighting strategy that m</p></div>]]></description>
+    </item>
+    <item>
       <title>[HF Daily Papers] Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance (↑3)</title>
       <link>https://huggingface.co/papers/2612.42483</link>
       <guid isPermaLink="false">9884429c55365457</guid>
@@ -523,86 +603,6 @@ We present WEDex, a real-world benchmark in which frontier models control a bima
 <p style='margin:4px 0'><strong>做了什么</strong>：提出 RSIBench：agent 依据任务轨迹迭代修订开源 Pi harness（模型权重固定），若修订提升训练任务表现即替换旧版。</p>
 <p style='margin:4px 0'><strong>用途</strong>：可用于考察哪些 harness 改动有效、是否泛化到未见任务，适合研究 agent 自演化与 RSI 的团队。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.41450'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.41450 · upvotes=16
 Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today&#x27;s agents improve their own harnesses? Do these gains generalize to unseen tasks? Which harness changes help? To answer these questions, we introduce RSIBench, a benchmark that tests whether agents can improve their own harnesses. At each round, an agent uses task trajectories to revise its open-source Pi harness, while the model weights remain fixed. If a harness revision improves performance on training tasks, it replaces the current harness. The agent then uses the revised h</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites (↑1)</title>
-      <link>https://huggingface.co/papers/2612.41229</link>
-      <guid isPermaLink="false">dad47dfd5fd92ece</guid>
-      <pubDate>Wed, 23 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：首次系统检验LLM审稿是否偏爱LLM改写的论文，直指同行评审公平性问题。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：构建AIRBench基准，基于117篇ChatGPT出现前发表的论文，生成中性改写与“最大化录用”改写两类版本。</p>
-<p style='margin:4px 0'><strong>用途</strong>：供审稿系统评估、AI写作伦理研究者及期刊会议主办方测试评审偏差时使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.41229'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.41229 · upvotes=1
-LLMs increasingly help both write and review scientific papers. This overlap raises a fairness question: do LLM reviewers favor LLM-rewritten manuscripts over human-written versions of the same work? Such a preference could disadvantage authors who do not use LLMs, even when the science is unchanged. A deeper concern is whether the response persists when a rewrite goes beyond the source evidence. We introduce AIRBench, a matched benchmark built from 117 accepted papers whose arXiv sources predate ChatGPT and serve as human-written proxies. From each source manuscript (H), we independently generate two rewrites. The neutral rewrite (A) aims to improve clarity while preserving scientific content, as assessed by multiple LLMs without access to reviews or scores. The acceptance-maximizing rewr</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] World2Code: Rethinking the Role of Video Diffusion in Code World Models (↑0)</title>
-      <link>https://huggingface.co/papers/2612.41084</link>
-      <guid isPermaLink="false">e84cf4d469c6324c</guid>
-      <pubDate>Wed, 23 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：解决视频世界模型难以维持世界状态与因果一致性的问题，兼顾可控性与生成灵活性。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：将粗条件或自由生成的视频与逆向代码世界建模结合：视频负责创建世界与动态事件，代码维护持久状态并管理因果交互。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用于生成动态交互式虚拟世界的场景，值得研究世界模型与视频生成结合的开发者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.41084'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.41084 · upvotes=0
-Video world models leverage video diffusion models to generate dynamic and interactive virtual worlds, yet struggle to maintain persistent world states and causal consistency. Code World Models (CWMs) address these challenges through executable code and explicit 3D proxies. However, their reliance on detailed geometric proxies makes complex dynamics costly to model and often reduces video models to passive renderers. We introduce World2Code, a framework that integrates coarse-conditioned or freely generated video with inverse code world modeling to achieve both world controllability and generative flexibility. Our key idea is to leverage video models for world creation and dynamic event generation, while using executable code to maintain persistent states and govern causal interactions. St</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Knowledge Distillation as Conditional Generation (↑0)</title>
-      <link>https://huggingface.co/papers/2507.14503</link>
-      <guid isPermaLink="false">a88780ed98756b66</guid>
-      <pubDate>Wed, 23 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将知识蒸馏重构为条件生成问题，突破传统逐对匹配的教师知识传递范式。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出CondKD，建模学生表示条件下教师表示的分布，并以Split Tokenization应对高维优化与缺乏标签监督两大难题。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合需要更灵活知识迁移的模型压缩与小模型训练，蒸馏方向研究者值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2507.14503'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2507.14503 · upvotes=0
-Knowledge distillation (KD) typically transfers knowledge by matching paired teacher and student representations or predictions, overlooking potential variations in the predictability of teacher knowledge from student representations. In this paper, we reformulate KD as a conditional generative problem and propose Conditional Generation for Knowledge Distillation (CondKD), which models the conditional distribution of teacher representations given student representations, providing a flexible framework for capturing conditional uncertainty in knowledge transfer. However, directly applying conditional generation to KD faces two challenges: the curse of high-dimensional optimization and the lack of semantic supervision from labels. To address these issues, we introduce a Split Tokenization (S</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models (↑0)</title>
-      <link>https://huggingface.co/papers/2612.41052</link>
-      <guid isPermaLink="false">cc0ff82be2052d22</guid>
-      <pubDate>Wed, 23 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：解决GPU并行控制器在接触丰富操作中规划器利用量化阶梯、QP滤波器除法停滞、屏障固定失效三大耦合故障。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出三层架构：无状态对偶抖动消除4-bit偏差；无除法Primal-KKT多胞形DCBF单Triton内核运行，40万验证零误报，较PGD-64提速约15倍、最高提速835倍。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用于接触丰富机器人操控的实时安全屏蔽与控制，GPU并行控制与安全滤波研究者值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.41052'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.41052 · upvotes=0
-GPU-parallel controllers for contact-rich manipulation face three coupled failure modes. Planners exploit deterministic 4-bit quantization staircases to hallucinate reward. QP filters stall under divisions and warp divergence. Meanwhile, fixed-model barrier shields lock up when contact wrenches shift. We present PhysBarrier-WM, a three-layer control and safety-shield architecture. Stateless subtractive antithetic dithering removes 4-bit bias without mutable RNG state. A division-free Primal-KKT polytope discrete control barrier filter (DCBF) runs in one Triton kernel with zero divisions and zero FP64 false negatives across 400,000 HiGHS-audited polytopes. It runs 15.03x-15.19x faster than torch.compile PGD-64, 11.3x faster than GPU IPM QP, 47.7x-171.0x faster than 8-core C OSQP, and 835.4x</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback (↑5)</title>
-      <link>https://huggingface.co/papers/2612.40783</link>
-      <guid isPermaLink="false">dc444b1f8ef245da</guid>
-      <pubDate>Wed, 23 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：突破现有智能体“只存文本轨迹、感知原语固定”的局限，让具身操作经验真正可复用、跨回合持续改进。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出Obs2Act协同演化框架，将经验按功能分离为策略文本记忆与自校验的可执行感知工具，共享Blackboard记录结构化执行反馈。</p>
-<p style='margin:4px 0'><strong>用途</strong>：面向长时序机器人操作中视觉、触觉、力反馈的3D几何与接触判据计算，适合具身智能与多模态感知研究者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.40783'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.40783 · upvotes=5
-Reusing execution experience is valuable in embodied manipulation because it lets agents improve across episodes without exploring from scratch. However, existing agentic methods mostly summarize past trajectories as text while keeping sensing and control primitives fixed, leaving agents unable to compute 3D geometry or contact criteria across vision, tactile, and force feedback. In long-horizon manipulation, raw multi-turn visual logs also inflate context and obscure whether failures stem from upstream planning errors or local perceptual defects. Here we present Obs2Act, a co-evolution framework that separates execution experience by function into a text memory for task strategies and validated, self-checking executable tools for perception. During execution, a shared Blackboard records t</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale (↑10)</title>
-      <link>https://huggingface.co/papers/2612.41334</link>
-      <guid isPermaLink="false">825fc9e16a9623ce</guid>
-      <pubDate>Wed, 23 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：LLM在GPU与NPU栈间迁移会产生数值差异，改变预测与参数更新，该框架直击AI基础设施规模化落地的核心痛点。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：开源诊断缓解框架，覆盖推理、SFT与强化学习；一句话指令即可让Agent自主适配环境、定位根因、验证修复并起草上游PR。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合AI基础设施工程师及缺NPU经验的迁移用户，用于对照GPU基线排查偏差；配套开源社区供开发者持续扩展。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.41334'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.41334 · upvotes=10
-Moving large language models between existing GPU and NPU stacks can change their predictions and parameter updates. For AI infrastructure engineers, reproducing, diagnosing, and fixing these discrepancies across software versions can be time-consuming. Users with limited NPU experience may be unsure what to change when their results differ from a GPU baseline. We introduce NumericBridge, an open-source framework for diagnosing and mitigating numerical discrepancies across inference, supervised fine-tuning, and reinforcement learning. Given a single natural-language request, an agent can autonomously adapt both environments, run experiments, identify the cause, implement and verify a fix, and draft an upstream pull request. We also establish an open community where developers extend shared</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Where Ribs Meet Walls: Junction Evidence for CAD Agents on Partially Scanned Thin-Walled Parts (↑0)</title>
-      <link>https://huggingface.co/papers/2612.40423</link>
-      <guid isPermaLink="false">22a406301d79daf2</guid>
-      <pubDate>Wed, 23 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：揭示CAD代码智能体在薄壁件接合处（圆角、筋、角撑板）系统性出错，而IoU/Chamfer等常规指标无法察觉。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出JunctionAgent让智能体逐接合处自审，配免训练工具沿缝剖切候选与扫描比对、逐点判定，并构建含真值接合的TWJ基准。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用于部分扫描薄壁件的逆向CAD重建与校验，最值得CAD智能体研发与评测者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.40423'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.40423 · upvotes=0
-Coding agents can now write editable CAD programs for 3D scans, yet on thin-walled parts they get the overall shape right and the junctions wrong: where walls, ribs and bosses meet, fillets are left sharp, ribs stop short of their wall, and gussets go missing. Such errors barely change IoU or Chamfer distance, so neither the agent nor standard benchmarks see them. JunctionAgent makes the agent review its model junction by junction and gives it junction evidence for the review: a training-free tool that cuts every junction of the candidate across its seam, compares it with the scan, and returns one verdict per junction, stating where the scan cannot decide. To measure the effect we build TWJ: thin-walled parts with ground-truth junctions, a virtual scanner, and validated junction metrics. I</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] HOI-World: Joint Video and 4D Geometry Generation for Hand-Object Interaction (↑0)</title>
-      <link>https://huggingface.co/papers/2612.40471</link>
-      <guid isPermaLink="false">110e5e849b032c34</guid>
-      <pubDate>Wed, 23 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：弥合2D视频潜变量与3D交互状态的表征鸿沟，让大规模视频生成先验可用于4D手物交互预测。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：在预训练潜空间视频扩散模型上增设点云潜分支，于统一潜空间联合去噪视频与规范化4D点云几何。</p>
-<p style='margin:4px 0'><strong>用途</strong>：面向手物交互4D预测任务，尤其适合关注视频生成、4D几何与具身智能方向的研究者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.40471'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.40471 · upvotes=0
-Forecasting hand-object interaction (HOI) in 4D is challenging because severe occlusion and limited HOI annotations make it difficult to learn broad interaction priors from task-specific datasets alone. Meanwhile, large-scale video generation models encode rich semantic and motion regularities, but these priors are not directly accessible for geometry-aware HOI reasoning due to a representation gap between 2D video latents and explicit 3D interaction states. We present HOI-World, which bridges this gap by extending a pretrained latent video diffusion model with a point-cloud latent branch and denoising video and geometry together in a unified latent space. We represent geometry as canonicalized 4D point clouds in which every point carries its current position, its position in the first fra</p></div>]]></description>
     </item>
   </channel>
 </rss>

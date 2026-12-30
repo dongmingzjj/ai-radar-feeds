@@ -2287,6 +2287,72 @@
     "published": 1798484400.0,
     "ai_summary": "- **意义**：多轮智能体训练中仅9–15%位置产生损失却需逐层全量更新，该工作证明上下文访问与token更新可解耦，显著降低训练开销。\n- **做了什么**：提出LossSlice，借助Shared-KV让上层复用下层KV读上下文，从监督位置回溯依赖并分片到多GPU，仅更新监督位置且参数梯度不丢。\n- **用途**：适合多轮工具调用场景的大模型微调；Gemma-4-E4B上三个epoch微调提速1.47倍（搜索）/1.37倍（编码），训练工程团队值得关注。"
   },
+  "509030f9a779be5f": {
+    "guid": "509030f9a779be5f",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Hidden in the Picture: Can Agents Secretly Communicate Through Images? (↑2)",
+    "link": "https://huggingface.co/papers/2612.46990",
+    "original_text": "arXiv:2612.46990 · upvotes=2\nAgents built on vision-language models (VLMs) can generate images by writing graphics code and interpret images produced by other agents. We analyse whether such agents can secretly communicate through images without a pre-agreed encoding scheme. Senders hid short natural phrases or random strings of matching length in SVG drawings, either choosing their own encoding scheme (free choice) or using an encoding type we specified; each sender also provided notes describing how it encoded the message. In separate sessions, we asked receivers to look for hidden messages and, if they found one, to recover it and explain which visual properties carried it; receivers could use Python to analyse the rendered image but had no access to the SVG source. We evaluated 42 sender-receiver pairs across seve",
+    "published": 1798484400.0,
+    "ai_summary": "- **意义**：首次系统检验AI智能体能否在无预约定方案下借图像秘密通信，关系多智能体安全与隐蔽协调风险。\n- **做了什么**：发送方将短语或随机串按自选/指定编码藏入SVG图，42对收发方仅凭渲染图加Python分析尝试解码。\n- **用途**：适用于多智能体系统安全审计与隐蔽信道检测研究，安全研究者及智能体开发者值得关注。"
+  },
+  "9edfaf07c94c9e8b": {
+    "guid": "9edfaf07c94c9e8b",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Think Long, Read Once: Reasoning Models Still Pay for the Size of Their Input (↑2)",
+    "link": "https://huggingface.co/papers/2612.46915",
+    "original_text": "arXiv:2612.46915 · upvotes=2\nReasoning models spend substantial compute on long chains of thought yet freeze their input key-value cache after prefill, reading the prompt only once. Across four reasoning models, adding candidate facts cuts multi-hop accuracy by 10.4-24.0 percentage points. Controls matching length and target position recover 9.4-15.9 points of pooled accuracy, showing the drop comes from candidate count rather than length. Attention attribution and a Gaussian scaling law trace this decay to cumulative background dilution from many ordinary distractors outweighing the worst rival; once a distractor leads, uniform sharpening provably fails. Refreshing all-layer keys and values on just the 0.23% of rows mentioned mid-trace realigns queries and keys across layers and repairs 86.6% of misreads at zero cach",
+    "published": 1798484400.0,
+    "ai_summary": "- **意义**：揭示推理模型预填充后冻结KV缓存、只读一次提示，干扰信息数量使多跳准确率骤降10.4–24.0个百分点。\n- **做了什么**：用注意力归因和高斯标度律定位衰减源于大量普通干扰的累积背景稀释；刷新0.23%被提及行的全层KV即可修复86.6%误读。\n- **用途**：适用于长提示多跳推理与RAG场景的缓存优化，对关注推理模型鲁棒性的研究者与工程师最有参考价值。"
+  },
+  "c03ae8e913014340": {
+    "guid": "c03ae8e913014340",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Density of positive metric entropy in convex billiards (↑0)",
+    "link": "https://huggingface.co/papers/2612.45986",
+    "original_text": "arXiv:2612.45986 · upvotes=0\nWe prove that every smooth convex planar billiard admits arbitrarily small C^infty perturbations with positive metric entropy for Liouville measure. A single perturbation produces disjoint invariant open sets of positive entropy accumulating at grazing and, for tables of positive curvature, may be confined to any prescribed open arc. Real analytic tables with positive metric entropy are also C^infty dense. We use equality of action at consecutive phases of a periodic orbit to join their invariant manifolds. Along this connection we construct a long return, reserving one reflection to restore eight heteroclinic arcs.",
+    "published": 1798484400.0,
+    "ai_summary": "- **意义**：证明任意光滑凸平面台球可经任意小 C^∞ 扰动产生正度量熵，表明混沌在该类系统中稠密，挑战其可积性图景。\n- **做了什么**：利用周期轨道相邻相位作用量相等连接不变流形，构造长回返并预留一次反射以恢复八条异宿弧。\n- **用途**：面向动力系统与哈密顿混沌研究者，可用于凸台球混沌分析、正曲率台球的局部化扰动及实解析台球的熵稠密性研究。"
+  },
+  "3b2c93783584320a": {
+    "guid": "3b2c93783584320a",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services (↑8)",
+    "link": "https://huggingface.co/papers/2612.43893",
+    "original_text": "arXiv:2612.43893 · upvotes=8\nWe present HyperCLOVA X OMNI, a multimodal model built to work as an agent on real-world services. It takes text, images, video, and audio, replies with text and tool calls, and is built to be useful, affordable, and controllable. On K-OnlineWebArena, our internal web agent benchmark of 692 tasks on 24 live Korean sites, it completes 88.3% in a vision-based mode, within 3.9 points of the best commercial API model we compare. Its efficient mixture-of-experts architecture and vision-based input keep one task at 0.46 US cents at the GPU rental price, the lowest of six measured models. Among open models of a similar class, it scores highest on 10 of 12 Korean and 6 of 10 tool-use benchmarks. We believe an agent on services that people share must keep to the line its operator sets. Our companio",
+    "published": 1798484400.0,
+    "ai_summary": "- **意义**：面向真实线上服务的多模态智能体模型，在韩语基准与成本上逼近顶级商用 API，值得关注。\n- **做了什么**：接收文本/图像/视频/音频并输出文本与工具调用；采用 MoE 架构与视觉输入，在 24 个韩国真实网站上 692 项任务完成率 88.3%，单任务成本 0.46 美分。\n- **用途**：适合构建网页自动化、工具调用类智能体；韩语服务场景开发者与关注开源智能体性价比的团队最值得参考。"
+  },
+  "8b431726942b64c3": {
+    "guid": "8b431726942b64c3",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Discovering Efficient Formulas from Code World Models (↑1)",
+    "link": "https://huggingface.co/papers/2612.47064",
+    "original_text": "arXiv:2612.47064 · upvotes=1\nFrontier coding agents increasingly build interactive three-dimensional worlds, games, and procedural videos as standalone single-file HTML programs in Three.js, WebGL2, and OpenGL Shading Language (GLSL). Without external asset files or precomputed lookup textures, these world modeling codes simulate classical, quantum, and relativistic physical laws directly at runtime. Yet when closed-form expressions are unknown or unstable in single-precision shaders, coding models fall back to coarse numerical loops such as Newton iteration, Riemann quadrature, and fixed-step trajectory integration. These runtime loops inflate arithmetic cost. They also introduce discretization banding, horizon staircases, and secular trajectory drift. We study automatic discovery of closed-form analytical laws from ",
+    "published": 1798484400.0,
+    "ai_summary": "- **意义**：从运行时数值循环自动还原闭式解析公式，可降算力并消除渲染中的离散化伪影与轨迹漂移。\n- **做了什么**：针对单文件 Three.js/WebGL2/GLSL 世界模型代码，研究自动发现闭式解析规律以替代牛顿迭代、数值积分等循环。\n- **用途**：适合用代码生成 3D 世界、游戏与程序化视频的前沿编码智能体及实时着色器开发者。"
+  },
+  "8fabb62e9e7d1a3c": {
+    "guid": "8fabb62e9e7d1a3c",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "ForenEvolve: Hypothesis-Driven Program Evolution for AI-Generated Image Detection (↑7)",
+    "link": "https://huggingface.co/papers/2612.47029",
+    "original_text": "arXiv:2612.47029 · upvotes=7\nDeveloping an AI-generated image detector involves coupled choices: which forensic cues to extract, how to preserve them under image processing, and how to adapt pretrained features without overfitting to known generators. Because these choices interact, a revision's value becomes clear only after testing across image sources and processing conditions, so automation requires feedback that shows where a revision helps or fails and a record that carries this evidence forward. We introduce ForenEvolve, an agentic framework for hypothesis-driven evolution of detector programs. Its search space spans three nested capability tiers: frozen forensic feature views and readouts, training-image transformations, and low-rank backbone adaptation with programmable losses. Before each experiment, a langu",
+    "published": 1798484400.0,
+    "ai_summary": "- **意义**：将取证线索、抗处理鲁棒性与骨干适配等相互耦合的设计选择自动化，破解AI生成图像检测器开发的试错难题。\n- **做了什么**：提出智能体框架ForenEvolve，以假设驱动进化检测程序，搜索空间覆盖冻结取证特征、训练图像变换与低秩骨干适配三层。\n- **用途**：面向检测算法研究者与内容安全团队，用于自动化迭代检测器，并获知改进在不同图像源与处理条件下的成效与失效点。"
+  },
   "d7597511dc95dd38": {
     "guid": "d7597511dc95dd38",
     "source_id": "google-ai-blog",
@@ -2528,6 +2594,28 @@
     "original_text": "arXiv:2612.43363 · upvotes=4\nArtificially intelligent (AI) agents are increasingly entrusted with making decisions in medium- to high-stakes domains such as healthcare, education, transportation, and cybersecurity. Reinforcement learning (RL) offers a natural and powerful framework for training such agents through experience, but key barriers to deployment and adoption remain. First, a capable RL agent can behave in ways that violate human expectations, so developing agents that exhibit intuitive behavior is often a prerequisite for human-AI coordination and trust. Second, most RL agents make decisions using deep neural networks, which are challenging for people to understand, even as the ability to explain and audit AI decisions is becoming a formal requirement. Third, designers often rely on simple proxy reward func",
     "published": 1798311600.0,
     "ai_summary": "- **意义**：指出强化学习在医疗、教育、交通、网络安全等中高风险领域落地，仍受信任、可解释与奖励设计三大障碍制约。\n- **做了什么**：提出以人为中心的强化学习视角，梳理智能体行为须符合人类直觉、决策需可解释可审计、代理奖励函数过简等问题。\n- **用途**：适合从事高风险场景 RL 部署、人机协作与 AI 可审计性研究的设计者和研究者参考。"
+  },
+  "a1c479dfdc685f0a": {
+    "guid": "a1c479dfdc685f0a",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "PointmapVLA: Scaling Robot Learning with Robot-Centric Pointmaps (↑1)",
+    "link": "https://huggingface.co/papers/2612.43639",
+    "original_text": "arXiv:2612.43639 · upvotes=1\nVision-language-action models (VLAs) often struggle with precise manipulation because image observations do not directly provide the metric 3D geometry of the physical environment. We introduce PointmapVLA, the first VLA pretrained at scale with robot-centric pointmaps for joint 3D spatial understanding and robot control. Because pretrained VLM backbones lack a prior for interpreting pointmaps, we jointly pretrain on pointmap-augmented robot demonstrations and 3D spatial VQA, supervising 3D grounding, metric localization, and spatial relation reasoning alongside action prediction. To support this pretraining, we construct a pointmap-paired corpus of 210.3K robot demonstrations and 10.7M 3D spatial VQA examples. PointmapVLA achieves 99.0% on LIBERO, 92.4% on LIBERO-Plus, and 78.2% on RoboCa",
+    "published": 1798311600.0,
+    "ai_summary": "- **意义**：首个以机器人中心点云图大规模预训练的 VLA，弥补图像观测缺乏度量级 3D 几何的短板。\n- **做了什么**：构建 21.03 万条点云图配对演示与 1070 万条 3D 空间 VQA 语料，联合预训练空间推理与动作预测。\n- **用途**：LIBERO 达 99.0%、LIBERO-Plus 达 92.4%，适合需要精确 3D 感知的机器人操控研究与开发。"
+  },
+  "c4143801bf54579e": {
+    "guid": "c4143801bf54579e",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Variance Reduction in LLM Evaluation via Unbiased Adaptive Allocation (↑1)",
+    "link": "https://huggingface.co/papers/2612.43785",
+    "original_text": "arXiv:2612.43785 · upvotes=1\nEvaluating large language models (LLMs) involves both response stochasticity and high repeated-sampling costs, making variance reduction under a fixed budget a practical challenge. A common approach is Neyman allocation and its variants, which assign more samples to high-variance items. However, these methods rely on initial exploratory sampling to estimate per-item variances, which is often inaccurate under tight budgets; meanwhile, maintaining unbiasedness under conventional weighting schemes easily leads to uneven within-item weights. To address these issues, we propose Multi-Model Neyman Allocation (MMNA), an IRT-based three-stage Neyman allocation method. By jointly modeling items and models, MMNA improves variance estimation accuracy and introduces a dynamic weighting strategy that m",
+    "published": 1798311600.0,
+    "ai_summary": "- **意义**：LLM 评测受响应随机性与重复采样高成本双重制约，如何在固定预算下有效降方差是实际痛点。\n- **做了什么**：提出 MMNA，一种基于 IRT 的三阶段 Neyman 分配方法，联合建模题目与模型以提升方差估计精度，并引入动态加权策略保持无偏性。\n- **用途**：适用于预算受限的大模型评测与基准实验设计，评测平台开发者及模型评估研究者最值得关注。"
   },
   "9884429c55365457": {
     "guid": "9884429c55365457",
@@ -4310,94 +4398,6 @@
     "original_text": "arXiv:2612.32646 · upvotes=3\nPowered by multimodal large language models, egocentric assistants on smart glasses promise to extend human memory by recalling details of daily life that people have forgotten. Yet everyday life is full of familiar routines whose details change from day to day. An assistant must distinguish these similar experiences and recall the right one when needed. Existing benchmarks rely on recorded histories, whose routines are fixed and which are costly to extend, leaving a key question open: can memory methods recognize daily routines and detect deviations as similar days accumulate? To answer it, we present EgoSandbox, a scalable framework that composes multi-day egocentric histories from existing recordings according to configurable schedules and automatically generates grounded question-answe",
     "published": 1797620400.0,
     "ai_summary": "- **意义**：回应“随相似日程累积，记忆方法能否区分各天经历并识别偏差”这一开放问题，弥补现有固定录制基准难扩展的不足。\n- **做了什么**：提出 EgoSandbox 框架，按可配置日程将现有录像组合成多日第一视角历史，并自动生成有依据的问答评测。\n- **用途**：面向智能眼镜/第一视角助手的记忆研究，用于评测日程识别与偏差检测，相关开发者最值得关注。"
-  },
-  "3462d9d58ada6ae2": {
-    "guid": "3462d9d58ada6ae2",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "Semantic dynamics of LLM agent populations as an early warning of hidden cooperation (↑1)",
-    "link": "https://huggingface.co/papers/2612.32309",
-    "original_text": "arXiv:2612.32309 · upvotes=1\nA cooperating population of agents always manifests itself through its actions, even when its communication is hidden: the actions of its agents become correlated rather than independent. Agents do similar things when they are agreeing on goals and acting together, and distinct -- when coordination leads to division of labour. In the OpenAI--Hugging Face incident, in which up to about 1200 agents communicated through a hidden channel, the agents did both: they established common rules and divided their labour by forming specialised subgroups. LLM monitors of single agents are expensive, may collude with the agents and may miss collective dynamics. Assuming that cooperation manifests itself in the tokens the agents generate as it does in their actions, we propose a method that observes the ",
-    "published": 1797620400.0,
-    "ai_summary": "- **意义**：为隐藏通信的LLM智能体群体协作提供早期预警，弥补单体监控昂贵、易被串通且难察集体动态的缺陷。\n- **做了什么**：提出通过观测智能体生成token的语义动态（如相关性、分工）检测隐性协作，并在OpenAI–Hugging Face约1200个智能体事件中验证。\n- **用途**：适用于多智能体系统安全监管与平台治理，值得AI安全研究者与运维监控团队关注。"
-  },
-  "4e668722cda858ed": {
-    "guid": "4e668722cda858ed",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "Learning Transferable Interaction Capabilities in Omni-modal LLMs (↑10)",
-    "link": "https://huggingface.co/papers/2612.31986",
-    "original_text": "arXiv:2612.31986 · upvotes=10\nOmni-modal large language models (Omni-LLMs) integrate vision, audio, and text for a joint understanding of multimodal content. However, multimodal understanding capabilities do not necessarily transfer to multimodal interaction, where users communicate with models through speech and multimodal inputs arrive as temporally interleaved streams across multiple turns. To enable this interaction capability, we introduce OmniStream, a framework that combines a new data pipeline and a post-training strategy to adapt Omni-LLMs to this interaction setting. First, we develop a data synthesis pipeline to construct OmniStream-Instruct (94.6K turns across 63.4K conversations), where users directly query models through natural speech embedded in scene audio and engage in multi-turn conversations with fo",
-    "published": 1797620400.0,
-    "ai_summary": "- **意义**：指出全模态LLM的多模态理解能力并不天然迁移到多模态交互，聚焦语音多轮这一空白场景。\n- **做了什么**：提出OmniStream框架，结合数据合成管线与后训练策略，构建94.6K轮、63.4K对话的OmniStream-Instruct数据集。\n- **用途**：用于将Omni-LLM适配场景音频中自然语音提问、时序交错流的多轮对话，值得全模态交互研究者关注。"
-  },
-  "a899645a1a4176d6": {
-    "guid": "a899645a1a4176d6",
-    "source_id": "google-ai-blog",
-    "source_name": "Google AI Blog",
-    "channel": "papers-models",
-    "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-    "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-    "original_text": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
-    "published": 1797609600.0,
-    "ai_summary": "- **意义**：Google官方年度总结，聚焦智能体时代的科研突破，可作了解其AI研究布局的权威参考。\n- **做了什么**：回顾2026年Google的AI研究进展，展示其如何改变人们的工作、创作与问题解决方式。\n- **用途**：适合AI从业者、研究者与关注科技趋势者快速纵览Google全年AI研究动向。"
-  },
-  "d4f8de06a10a1e98": {
-    "guid": "d4f8de06a10a1e98",
-    "source_id": "openai-news",
-    "source_name": "OpenAI News",
-    "channel": "papers-models",
-    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-    "link": "https://openai.com/index/human-oversight-of-ai-research",
-    "original_text": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-    "published": 1797593400.0,
-    "ai_summary": "- **意义**：为“人在回路”提供量化基准——当AI代理主导科研设计时，人类监督是否真实有效首次变得可测量。\n- **做了什么**：追踪Codex在设计实验过程中做出的关键决策，并测量研究者能够识别这些决策的频率。\n- **用途**：适用于评估AI辅助科研场景下人类把关能力，安全研究与科研管理团队尤值得关注。"
-  },
-  "35bd210edf5f896c": {
-    "guid": "35bd210edf5f896c",
-    "source_id": "openai-news",
-    "source_name": "OpenAI News",
-    "channel": "papers-models",
-    "title": "How we built Intelligent UI in ChatGPT",
-    "link": "https://openai.com/index/how-we-built-intelligent-ui",
-    "original_text": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-    "published": 1797580800.0,
-    "ai_summary": "- **意义**：OpenAI 公开 ChatGPT 智能 UI 的构建方法，揭示 AI 生成界面的工程实现路径。\n- **做了什么**：采用新响应格式、服务端编译器、客户端运行时及平台原生渲染器协同实现。\n- **用途**：适合关注 AI 与 UI 结合的开发者、前端工程师及构建生成式界面平台的团队。"
-  },
-  "0afc09cc710cc03d": {
-    "guid": "0afc09cc710cc03d",
-    "source_id": "openai-news",
-    "source_name": "OpenAI News",
-    "channel": "papers-models",
-    "title": "Introducing GPT-Live-1.2 with full-duplex video",
-    "link": "https://openai.com/index/introducing-gpt-live-1-2",
-    "original_text": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-    "published": 1797580800.0,
-    "ai_summary": "- **意义**：AI 对话从语音实时交互升级到“边看、边听、边说”，视觉成为实时交互的一部分。\n- **做了什么**：OpenAI 发布 GPT-Live-1.2，为 ChatGPT 和 API 引入全双工视频，可边看你分享的内容边实时应答。\n- **用途**：适合边演示边提问、实时视觉问答等场景；需要实时视频交互的用户和开发者值得关注。"
-  },
-  "fb2f923794bca9d1": {
-    "guid": "fb2f923794bca9d1",
-    "source_id": "hf-blog",
-    "source_name": "Hugging Face Blog",
-    "channel": "papers-models",
-    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-    "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-    "original_text": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-    "published": 1797570013.0,
-    "ai_summary": "- **意义**：提示词语言是影响 NVIDIA Nemotron 3.5 Transcribe 阿拉伯语语音识别效果的关键且易被忽视的因素。\n- **做了什么**：围绕该模型的阿拉伯语 ASR，分析提示词使用语言不同对识别表现的影响并给出实践指引。\n- **用途**：供用该模型做阿拉伯语或多语言语音转写的开发者参考，据此调整提示词语言以提升效果。"
-  },
-  "a3dc655bc6e5d0be": {
-    "guid": "a3dc655bc6e5d0be",
-    "source_id": "hf-blog",
-    "source_name": "Hugging Face Blog",
-    "channel": "papers-models",
-    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-    "link": "https://huggingface.co/blog/qwen4-harness-adapters",
-    "original_text": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-    "published": 1797552000.0,
-    "ai_summary": "- **意义**：单一 LoRA 适配器即可覆盖各级推理水平的智能体编程，降低微调与部署成本。\n- **做了什么**：Hugging Face 发布 Qwen4 harness 适配器，一个 LoRA 即可在不同推理档位下实现高效智能体编码。\n- **用途**：适合需要在智能体编码任务中按推理强度灵活使用 Qwen4 的开发者关注与部署。"
   },
   "2050d0092f09f932": {
     "guid": "2050d0092f09f932",
