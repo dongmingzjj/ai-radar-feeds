@@ -5,7 +5,7 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml</link>
     <description>Hugging Face Daily Papers + HF Blog + OpenAI / Anthropic / Qwen / DeepSeek / Google AI / xAI 官方动态</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 31 Dec 2026 12:52:28 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 15:53:49 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>[HF Daily Papers] OCR Without Neural Nets (↑3)</title>
@@ -346,6 +346,16 @@ Recent work on Weight-Space Programming (WSP) asks frontier LLMs to read, edit, 
 Omni-modal understanding requires jointly modeling modality-specific information and cross-modal relationships. While existing models typically rely on separate modality encoders, how to capture fine-grained temporal and semantic relationships within a native architecture remains underexplored. We introduce NEO-Omni, a native omni-modal model that enables cross-modal interactions to emerge directly from audio, visual, and textual tokens within a unified encoder-free backbone. We further interleave audio and video tokens in temporal order and extend Native RoPE to align them on a shared timeline. With an estimated 81B additional training tokens, NEO-Omni develops auditory perception from scratch through a progressive training recipe, advancing from speech-text alignment to general audio und</p></div>]]></description>
     </item>
     <item>
+      <title>[HF Daily Papers] VividWorld: Agentic Generation of Explorable and Dynamic 3D Worlds (↑2)</title>
+      <link>https://huggingface.co/papers/2612.46643</link>
+      <guid isPermaLink="false">913a72d080d72813</guid>
+      <pubDate>Mon, 28 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：以显式3D表征替代视频世界模型，解决文本生成可探索世界中长时探索与反复回访的时空一致性难题。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出多智能体框架VividWorld，借助大模型操作3D工具并检查渲染结果，自动完成布局、资产建模与动画。</p>
+<p style='margin:4px 0'><strong>用途</strong>：从单段文本构建可自由探索、可编辑扩展的动态3D世界，适合世界模型与交互内容方向的研究者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.46643'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.46643 · upvotes=2
+Generating freely explorable dynamic worlds from text requires long-term spatiotemporal consistency. Video world models directly synthesize visual observations, making such consistency difficult to maintain during prolonged exploration and repeated revisits. Explicit 3D representations naturally support consistency across viewpoints and time through persistent geometry and motion, while remaining editable and extensible. Although spatial layout, asset modeling, and animation traditionally require substantial manual effort, recent advances in large multimodal models enable agents to automate these processes by operating 3D tools and inspecting rendered results. In this paper, we present VividWorld, a multi-agent framework for constructing freely explorable dynamic 3D worlds from a single te</p></div>]]></description>
+    </item>
+    <item>
       <title>[Google AI Blog] 6 ways to stick to your 2027 resolutions with Search</title>
       <link>https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/</link>
       <guid isPermaLink="false">d7597511dc95dd38</guid>
@@ -593,16 +603,6 @@ Robot-use agents (RUAs) leverage the reasoning and coding capabilities of vision
 <p style='margin:4px 0'><strong>做了什么</strong>：形式化“闭环差距”，拆分为证据缺失与证据误读，用自产历史与日志历史的偏离度给出界，并在四类设置中验证。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合需离线评测学习型智能体（如 AI 科学家）的研究团队，提示闭环部署下的选型风险。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.45616'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.45616 · upvotes=0
 Agents that learn in context, including AI scientists, are often evaluated offline, where each candidate reads a fixed history collected by someone else and is scored on its next decision. Once deployed, however, it must act in closed loop and read its own trajectories. We ask when such fixed-history evaluation still picks the best deployed agent, and show that it can fail even when its rankings look highly reliable. Offline tests measure how well an agent uses given evidence, not whether it collects informative evidence or reads its own noisy histories accurately. We formalize this closed-loop gap, split it into missing evidence and misread evidence, and bound it by how far the agent&#x27;s own histories diverge from the logged ones. Across four settings, offline selection can fail under ident</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Paidex: Dense Interaction Caption is All You Need (↑5)</title>
-      <link>https://huggingface.co/papers/2612.44304</link>
-      <guid isPermaLink="false">3b466098c3a1eabe</guid>
-      <pubDate>Sun, 27 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：解决灵巧操作预训练中单句任务描述导致策略走视觉捷径、泛化受限的规模化难题。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：基于约20万小时第一人称人类演示预训练VLA模型，用自动生成的稠密交互描述对齐手部轨迹，并将下一词预测扩展至离散动作、联合训练连续动作。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用于机器人灵巧操作与模仿学习研究，可为通用操作策略提供预训练底座。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.44304'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.44304 · upvotes=5
-What limits the scalability of dexterous manipulation pretraining from egocentric human demonstrations? A single task description can span many hand movements, allowing a policy to predict actions from visual cues alone. More videos may reinforce these shortcuts and limit generalization. We introduce Paidex, a vision-language-action model pretrained on approximately 200,000 hours of egocentric human demonstrations. We align hand trajectories with automatically generated Dense Interaction Captions describing the scene and each hand&#x27;s actions and targets. These captions distinguish actions within a scene and link similar skills across scenes. To help preserve the backbone&#x27;s vision-language capabilities, we extend next-token prediction to discrete actions and jointly train a continuous action</p></div>]]></description>
     </item>
   </channel>
 </rss>

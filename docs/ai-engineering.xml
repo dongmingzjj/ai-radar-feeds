@@ -5,8 +5,26 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml</link>
     <description>Simon Willison / Lil'Log / Anthropic Eng / DeepMind / Google Research / BAIR / TLDR AI / Ollama / HN / r/LocalLLaMA</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 31 Dec 2026 12:52:28 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 15:53:49 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[HN Show] Show HN: Proxmox-GitOps: LXC Infrastructure Automation for Proxmox VE</title>
+      <link>https://github.com/stevius10/Proxmox-GitOps</link>
+      <guid isPermaLink="false">ffc3912569518bca</guid>
+      <pubDate>Thu, 31 Dec 2026 14:38:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将 GitOps 引入 Proxmox VE，使 LXC 基础设施可经 Git 版本化、可追溯地管理。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：GitHub 开源工具，围绕 GitOps 流程自动化管理 Proxmox VE 中的 LXC 容器基础设施。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合 Proxmox VE 用户与自托管运维者，以 Git 驱动方式简化 LXC 环境的部署与维护。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/stevius10/Proxmox-GitOps'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: EasyPi – A Home Network Control Plane for Raspberry Pi</title>
+      <link>https://newnetguard.github.io/</link>
+      <guid isPermaLink="false">a8f17e5156d0f085</guid>
+      <pubDate>Thu, 31 Dec 2026 13:56:35 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：家庭网络普遍缺少统一管理层，该项目用树莓派提供低成本控制平面方案，值得关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：发布 EasyPi 项目，定位为运行于树莓派的家庭网络控制平面。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合希望集中管理家庭网络的自托管爱好者与树莓派用户部署试用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://newnetguard.github.io/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[HN Show] Show HN: Build a website in Blood or C++ in one file (with an AI agent)</title>
       <link>https://github.com/skprasad-korture/blood-cpp-website-kit</link>
@@ -42,6 +60,15 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：解决环境变量来源难排查的痛点，可定位变量出自哪个配置文件，避免盲目翻找 shell 配置。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：开发了开源命令行工具 Envwhere，输入变量名即可显示是哪个文件设置了它。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合开发者与运维人员排查变量被覆盖、多份配置冲突等问题，装好后直接查询即可。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/bugshunter666/envwhere'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[TLDR AI] Grok 5 beta 🤖, Anthropic prioritizes security 🔒, Qwen-Image-3.5 🎨</title>
+      <link>https://tldr.tech/ai/2026-12-31</link>
+      <guid isPermaLink="false">d1ca8aba7c38ae96</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：xAI、Anthropic、阿里同日发力，分别对应前沿模型、AI 安全与图像生成三条主线。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：Grok 5 开启 beta 测试；Anthropic 将安全列为优先事项；Qwen-Image 升级至 3.5。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合关注前沿模型进展、安全实践与图像生成工具的开发者及决策者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：TLDR AI）· <a href='https://tldr.tech/ai/2026-12-31'>查看原文 ↗</a></p><p style='margin:0'>Grok 5 beta 🤖, Anthropic prioritizes security 🔒, Qwen-Image-3.5 🎨</p></div>]]></description>
     </item>
     <item>
       <title>[HN Show] Show HN: A colorful QR-like code w/ 10x text capacity and high distortion resist</title>
@@ -519,33 +546,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将美国名义薪资按 BEA 生活成本换算为真实购买力，弥补常见薪资统计忽视地区差异的问题。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：上线 SalaryData 网站，提供经 BEA 生活成本调整的美国工资数据，并纳入 H-1B 申报的薪资记录。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合求职者比较不同地区的实际收入水平，或查证雇主 H-1B 申报薪酬作为谈判参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://salarydata.info'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[TLDR AI] Elon tweets Grok secrets 🤖, SSI preps launch 🚀, Opus 5.6 overcaution ⚠️</title>
-      <link>https://tldr.tech/ai/2026-12-28</link>
-      <guid isPermaLink="false">8a5dab2712528107</guid>
-      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：三条动态同日聚焦头部AI：马斯克自曝Grok内幕、SSI筹备亮相、Opus 5.6过度谨慎引讨论，折射竞争与模型行为新动向。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：马斯克在推特披露Grok相关信息；Safe Superintelligence筹备发布产品；Opus 5.6被指过度谨慎。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合追踪大模型前沿的开发者与投资人快速把握行业风向及模型安全权衡议题。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：TLDR AI）· <a href='https://tldr.tech/ai/2026-12-28'>查看原文 ↗</a></p><p style='margin:0'>Elon tweets Grok secrets 🤖, SSI preps launch 🚀, Opus 5.6 overcaution ⚠️</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: VersyxDesk – Remote desktop, built for humans and AI</title>
-      <link>https://versyx.digital/versyxdesk/</link>
-      <guid isPermaLink="false">0defab1425c0ba66</guid>
-      <pubDate>Sun, 27 Dec 2026 23:38:50 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将远程桌面同时面向人类与 AI 设计，切中 AI 智能体操作电脑的新兴趋势。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：作者在 HN 发布 Show HN 项目 VersyxDesk，一款为人类与 AI 双端设计的远程桌面工具。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合需要远程访问桌面、或探索让 AI 操控电脑的用户与开发者关注试用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://versyx.digital/versyxdesk/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Console RDP Web – Your Linux desktop in a browser. Four words away</title>
-      <link>https://alfanick.github.io/FreeRDP/Web/</link>
-      <guid isPermaLink="false">413d5033584b06a8</guid>
-      <pubDate>Sun, 27 Dec 2026 22:56:35 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：把 FreeRDP 搬进浏览器，无需装客户端即可在网页中直接访问 Linux 桌面。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：基于 FreeRDP 实现的 Web 版远程桌面客户端，通过浏览器呈现 Linux 远程桌面。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合需要临时或免安装远程连入 Linux 桌面的用户，浏览器输入地址即可使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://alfanick.github.io/FreeRDP/Web/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
   </channel>
 </rss>

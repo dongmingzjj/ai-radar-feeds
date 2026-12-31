@@ -5,8 +5,44 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml</link>
     <description>精选 AI 一手信源与趋势仓库订阅源（Trendshift / GitHub Trending / HF Daily Papers / 模型与工程博客），每条保留原文并附 GLM-5.3-Flash 结构化中文导读。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 31 Dec 2026 12:52:28 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 15:53:49 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Trendshift Daily] octocat/Hello-World</title>
+      <link>https://github.com/octocat/Hello-World</link>
+      <guid isPermaLink="false">0331c7a370991ba6</guid>
+      <pubDate>Thu, 31 Dec 2026 15:48:48 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：GitHub 最具代表性的官方示例仓库，是理解平台协作机制的入门经典。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：内容极简，主要作为演示载体，展示 fork、分支、提交与 pull request 基本流程。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合 Git/GitHub 新手练习协作操作，或用于测试工具链与平台演示。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/octocat/Hello-World'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] WharfBearDiscover/solara-executor</title>
+      <link>https://github.com/WharfBearDiscover/solara-executor</link>
+      <guid isPermaLink="false">5e8c8c39cfdce667</guid>
+      <pubDate>Thu, 31 Dec 2026 15:48:48 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：原文仅残留页面样式代码，无实质内容；唯一线索是仓库名 &quot;solara-executor&quot;，暗示可能为执行器类工具。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：抓取正文缺失，仅能确认仓库为 WharfBearDiscover/solara-executor，具体功能与技术方案无从得知。</p>
+<p style='margin:4px 0'><strong>用途</strong>：该导读信息不足，建议直接访问 GitHub 链接查看 README 与源码后再评估其价值和适用场景。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/WharfBearDiscover/solara-executor'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Proxmox-GitOps: LXC Infrastructure Automation for Proxmox VE</title>
+      <link>https://github.com/stevius10/Proxmox-GitOps</link>
+      <guid isPermaLink="false">ffc3912569518bca</guid>
+      <pubDate>Thu, 31 Dec 2026 14:38:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将 GitOps 引入 Proxmox VE，使 LXC 基础设施可经 Git 版本化、可追溯地管理。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：GitHub 开源工具，围绕 GitOps 流程自动化管理 Proxmox VE 中的 LXC 容器基础设施。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合 Proxmox VE 用户与自托管运维者，以 Git 驱动方式简化 LXC 环境的部署与维护。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/stevius10/Proxmox-GitOps'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: EasyPi – A Home Network Control Plane for Raspberry Pi</title>
+      <link>https://newnetguard.github.io/</link>
+      <guid isPermaLink="false">a8f17e5156d0f085</guid>
+      <pubDate>Thu, 31 Dec 2026 13:56:35 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：家庭网络普遍缺少统一管理层，该项目用树莓派提供低成本控制平面方案，值得关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：发布 EasyPi 项目，定位为运行于树莓派的家庭网络控制平面。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合希望集中管理家庭网络的自托管爱好者与树莓派用户部署试用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://newnetguard.github.io/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[GH Trending Weekly] BitterSecurity/Decepticon (Python · 8,483 stars this week)</title>
       <link>https://github.com/BitterSecurity/Decepticon</link>
@@ -168,6 +204,15 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：解决环境变量来源难排查的痛点，可定位变量出自哪个配置文件，避免盲目翻找 shell 配置。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：开发了开源命令行工具 Envwhere，输入变量名即可显示是哪个文件设置了它。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合开发者与运维人员排查变量被覆盖、多份配置冲突等问题，装好后直接查询即可。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/bugshunter666/envwhere'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[TLDR AI] Grok 5 beta 🤖, Anthropic prioritizes security 🔒, Qwen-Image-3.5 🎨</title>
+      <link>https://tldr.tech/ai/2026-12-31</link>
+      <guid isPermaLink="false">d1ca8aba7c38ae96</guid>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：xAI、Anthropic、阿里同日发力，分别对应前沿模型、AI 安全与图像生成三条主线。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：Grok 5 开启 beta 测试；Anthropic 将安全列为优先事项；Qwen-Image 升级至 3.5。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合关注前沿模型进展、安全实践与图像生成工具的开发者及决策者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：TLDR AI）· <a href='https://tldr.tech/ai/2026-12-31'>查看原文 ↗</a></p><p style='margin:0'>Grok 5 beta 🤖, Anthropic prioritizes security 🔒, Qwen-Image-3.5 🎨</p></div>]]></description>
     </item>
     <item>
       <title>[HN Show] Show HN: A colorful QR-like code w/ 10x text capacity and high distortion resist</title>
@@ -872,51 +917,6 @@ A transcript records what was said but may not identify the speaker. A robot act
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：安全领域作者的 signet 项目登上 Trendshift 每日热榜，值得安全方向开发者关注。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：原文仅截取到页面样式代码，未含项目功能或技术方案描述，具体实现无法确认。</p>
 <p style='margin:4px 0'><strong>用途</strong>：建议直接访问 GitHub 链接查看 README；安全工具爱好者可优先留意该项目。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/therandomsecurityguy/signet'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] sharemarinehallway/Val-Menu</title>
-      <link>https://github.com/sharemarinehallway/Val-Menu</link>
-      <guid isPermaLink="false">e7929ea5dd19a847</guid>
-      <pubDate>Tue, 29 Dec 2026 00:39:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该项目登上 Trendshift 热榜，说明短期获得 GitHub 社区关注，值得跟踪。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：原文仅捕获到 HTML 片段，仓库 Val-Menu 的具体功能与技术方案无法确认。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合关注新热项目者优先收藏仓库，待 README 补全后再评估是否采用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/sharemarinehallway/Val-Menu'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser</title>
-      <link>https://omalled.com/projects/apps/uncraq/</link>
-      <guid isPermaLink="false">ca9d0b602f02fd49</guid>
-      <pubDate>Tue, 29 Dec 2026 00:28:19 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：一个在浏览器内直接运行 AI 修复“破碎”内容的趣味项目，展示了轻量级 Web 端 AI 应用的可行性与创造力。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：发布 Uncraq 网页应用，以“把碎掉的 Humpty Dumpty 重新拼好”为创意，用 AI 在浏览器中复原破损对象。</p>
-<p style='margin:4px 0'><strong>用途</strong>：想体验或学习浏览器端 AI 实现的开发者与普通用户，打开链接即可试用，无需安装额外软件。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://omalled.com/projects/apps/uncraq/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[TLDR AI] DeepSeek dev reflections 🐋, Opus 5.6 troubles 🤔, Learner 1 🧠</title>
-      <link>https://tldr.tech/ai/2026-12-29</link>
-      <guid isPermaLink="false">96cd2b50fabc37be</guid>
-      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：汇总三条 AI 前沿动态：DeepSeek 开发反思、Opus 5.6 遇挫、Learner 1 亮相，反映行业近期焦点。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：TLDR AI 本期报道 DeepSeek 团队开发复盘、Opus 5.6 相关问题，并介绍新项目 Learner 1。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合快速跟踪大模型动向的开发者与研究者，点击原文获取各条详情。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：TLDR AI）· <a href='https://tldr.tech/ai/2026-12-29'>查看原文 ↗</a></p><p style='margin:0'>DeepSeek dev reflections 🐋, Opus 5.6 troubles 🤔, Learner 1 🧠</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Daily] yushui2022/Moltskin-Browser (Python · 532 stars today)</title>
-      <link>https://github.com/yushui2022/Moltskin-Browser</link>
-      <guid isPermaLink="false">df51c6ee025cf360</guid>
-      <pubDate>Mon, 28 Dec 2026 21:39:49 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：开源反检测指纹浏览器，为 AI Agent 提供本地化隐匿运行环境，今日 532 星登顶趋势。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：基于补丁版 Chromium 构建，提供隔离配置文件、代理支持与本地运行时。</p>
-<p style='margin:4px 0'><strong>用途</strong>：面向 Claude、GPT/Codex、Antigravity 及 MCP 等 AI 智能体的浏览任务场景。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/yushui2022/Moltskin-Browser'>查看原文 ↗</a></p><p style='margin:0'>Python · 532 stars today — Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies &amp; local runtime for AI agents (Claude, GPT/Codex, Antigravity &amp; MCP).</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Stem Fission, a new music source separation model</title>
-      <link>https://github.com/facebookresearch/stem-fission</link>
-      <guid isPermaLink="false">235213c1a06ef9f3</guid>
-      <pubDate>Mon, 28 Dec 2026 21:28:47 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Meta 研究团队开源音乐源分离模型 Stem Fission，为音频 AI 领域提供新的分离方案。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：在 GitHub 发布该模型代码，实现从混合音乐中分离出独立音源（stems）。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合音乐制作、remix、音频分析及源分离研究者，可直接从仓库获取使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/facebookresearch/stem-fission'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
   </channel>
 </rss>

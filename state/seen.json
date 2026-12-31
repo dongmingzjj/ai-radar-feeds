@@ -1,4 +1,26 @@
 {
+  "0331c7a370991ba6": {
+    "guid": "0331c7a370991ba6",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "octocat/Hello-World",
+    "link": "https://github.com/octocat/Hello-World",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798732128.217331,
+    "ai_summary": "- **意义**：GitHub 最具代表性的官方示例仓库，是理解平台协作机制的入门经典。\n- **做了什么**：内容极简，主要作为演示载体，展示 fork、分支、提交与 pull request 基本流程。\n- **用途**：适合 Git/GitHub 新手练习协作操作，或用于测试工具链与平台演示。"
+  },
+  "5e8c8c39cfdce667": {
+    "guid": "5e8c8c39cfdce667",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "WharfBearDiscover/solara-executor",
+    "link": "https://github.com/WharfBearDiscover/solara-executor",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798732128.217113,
+    "ai_summary": "- **意义**：原文仅残留页面样式代码，无实质内容；唯一线索是仓库名 \"solara-executor\"，暗示可能为执行器类工具。\n- **做了什么**：抓取正文缺失，仅能确认仓库为 WharfBearDiscover/solara-executor，具体功能与技术方案无从得知。\n- **用途**：该导读信息不足，建议直接访问 GitHub 链接查看 README 与源码后再评估其价值和适用场景。"
+  },
   "65731ccc7ce88a08": {
     "guid": "65731ccc7ce88a08",
     "source_id": "gh-trending-weekly",
@@ -2177,28 +2199,6 @@
     "published": 1797822937.96299,
     "ai_summary": "- **意义**：该项目登上 Trendshift Daily 趋势榜，但原文仅含网页样式片段，核心信息缺失，价值待核实。\n- **做了什么**：可确认的仅有 GitHub 仓库 useagenthq/useagent 及其被 Trendshift 收录，未提供技术方案或改动详情。\n- **用途**：建议直接访问仓库链接查看 README 了解实际功能；适合追踪热门开源项目的开发者。"
   },
-  "c99e847c8085fac0": {
-    "guid": "c99e847c8085fac0",
-    "source_id": "trendshift-home",
-    "source_name": "Trendshift Daily",
-    "channel": "trending-repos",
-    "title": "SelmiAbderrahim/pulsy.org",
-    "link": "https://github.com/SelmiAbderrahim/pulsy.org",
-    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
-    "published": 1797822937.962776,
-    "ai_summary": "- **意义**：该项目登上 Trendshift Daily（GitHub 趋势榜单），说明近期社区关注度上升，值得留意。\n- **做了什么**：原页面正文抓取失败，仅剩 HTML 片段；可确认的只有仓库名 pulsy.org 及作者 SelmiAbderrahim。\n- **用途**：建议直接访问 GitHub 链接查看 README 获取详情，适合追踪开源趋势的读者自行核实。"
-  },
-  "fefa80dd817be654": {
-    "guid": "fefa80dd817be654",
-    "source_id": "trendshift-home",
-    "source_name": "Trendshift Daily",
-    "channel": "trending-repos",
-    "title": "getcheap-dev/get-cheap-ai",
-    "link": "https://github.com/getcheap-dev/get-cheap-ai",
-    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
-    "published": 1797822937.962639,
-    "ai_summary": "- **意义**：Trendshift 收录的开源仓库，仓库名暗示与低成本获取 AI 服务相关，但原文未提供实质介绍。\n- **做了什么**：原文仅含链接与页面 HTML 片段，无技术方案、功能或改动点的具体描述。\n- **用途**：如需了解详情，建议直接访问仓库链接查看 README，本条导读因信息不足无法给出可靠结论。"
-  },
   "08e15308820157c5": {
     "guid": "08e15308820157c5",
     "source_id": "hf-daily-papers",
@@ -2573,6 +2573,17 @@
     "published": 1798484400.0,
     "ai_summary": "- **意义**：摆脱独立模态编码器，验证无编码器统一骨干下原生全模态理解的可行性。\n- **做了什么**：推出NEO-Omni，按时间序交错音视token并扩展Native RoPE对齐共享时间线，经约81B增量token渐进训练从零习得听觉感知。\n- **用途**：面向语音-文本对齐及通用音视频理解任务，值得研究跨模态交互与原生架构的团队关注。"
   },
+  "913a72d080d72813": {
+    "guid": "913a72d080d72813",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "VividWorld: Agentic Generation of Explorable and Dynamic 3D Worlds (↑2)",
+    "link": "https://huggingface.co/papers/2612.46643",
+    "original_text": "arXiv:2612.46643 · upvotes=2\nGenerating freely explorable dynamic worlds from text requires long-term spatiotemporal consistency. Video world models directly synthesize visual observations, making such consistency difficult to maintain during prolonged exploration and repeated revisits. Explicit 3D representations naturally support consistency across viewpoints and time through persistent geometry and motion, while remaining editable and extensible. Although spatial layout, asset modeling, and animation traditionally require substantial manual effort, recent advances in large multimodal models enable agents to automate these processes by operating 3D tools and inspecting rendered results. In this paper, we present VividWorld, a multi-agent framework for constructing freely explorable dynamic 3D worlds from a single te",
+    "published": 1798484400.0,
+    "ai_summary": "- **意义**：以显式3D表征替代视频世界模型，解决文本生成可探索世界中长时探索与反复回访的时空一致性难题。\n- **做了什么**：提出多智能体框架VividWorld，借助大模型操作3D工具并检查渲染结果，自动完成布局、资产建模与动画。\n- **用途**：从单段文本构建可自由探索、可编辑扩展的动态3D世界，适合世界模型与交互内容方向的研究者。"
+  },
   "d7597511dc95dd38": {
     "guid": "d7597511dc95dd38",
     "source_id": "google-ai-blog",
@@ -2869,6 +2880,17 @@
     "original_text": "arXiv:2612.44926 · upvotes=1\nWorld action models (WAMs) predict future observations alongside the actions that induce them, yet they typically learn joint-to-pixel mappings purely from appearance without explicit 3D spatial grounding. A robot, however, already knows its own kinematics, and its camera parameters can be readily calibrated. We introduce Kinvas-WAM, which exploits this self-knowledge by rendering the robot's geometry and camera viewing rays into image space as a kinematic canvas, predicted jointly with future observations and actions. This canvas bridges action and observation spaces: predicting the wrist-camera canvas visually draws the action in pixels, while decoupling active robot motion from passive scene dynamics. We further introduce agent-centric foveation, dynamically cropping static views around",
     "published": 1798398000.0,
     "ai_summary": "- **意义**：为世界动作模型引入显式3D空间锚定，弥补纯外观学习“关节到像素”映射缺乏空间基础的不足。\n- **做了什么**：将机器人几何与相机视线渲染成“运动学画布”，与未来观测、动作联合预测，并提出智能体中心注视裁剪。\n- **用途**：面向机器人操作与具身智能研究者，适合需解耦主动运动与被动场景动态的世界建模任务。"
+  },
+  "62aebb265203852d": {
+    "guid": "62aebb265203852d",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Analysing foreign information manipulation and interference (FIMI) and disinformation with MISP (↑0)",
+    "link": "https://huggingface.co/papers/2612.44631",
+    "original_text": "arXiv:2612.44631 · upvotes=0\nThis paper shows how analysts can use MISP, an open-source threat intelligence platform, to investigate foreign information manipulation and interference (FIMI) and disinformation. Evidence that a message circulated may tell us little about who coordinated its spread or what effect it had. The MISP standard lets analysts record these as separate questions and link each assessment to the evidence that supports or challenges it. Recent additions to MISP and its data libraries support this work from initial collection through review, correction and sharing with partners. We map guidance from the European External Action Service to MISP records and illustrate their use with examples from the Mueller report and VIGINUM's investigation of Rokh Solis. In a fictional case, we test whether a partne",
+    "published": 1798398000.0,
+    "ai_summary": "- **意义**：将开源威胁情报平台 MISP 引入 FIMI 与虚假信息分析，可分离记录传播证据与协调、影响的判断。\n- **做了什么**：把欧盟对外行动署指南映射为 MISP 记录，以穆勒报告及 VIGINUM 案例展示采集到共享全流程。\n- **用途**：供信息操控调查人员使用，用于证据关联、评估修正及与合作伙伴共享分析结果。"
   },
   "8cac3f83b2864b80": {
     "guid": "8cac3f83b2864b80",
@@ -4377,27 +4399,27 @@
     "published": 1797793200.0,
     "ai_summary": "- **意义**：首次揭示RL强化后的安全对齐可被交互式“权重空间编程”瓦解，且模型或能自删防护，能力越强风险越高。\n- **做了什么**：沙箱内前沿模型经代码免梯度改写权重，攻击Qwen3-4B-SafeRL使HarmBench+41.9pp（静态基线≤+2.1pp），并剥离4个正交拒答子空间。\n- **用途**：供AI安全研究者评估权重级攻击面、加固对齐；适合关注越狱、自改风险与沙箱防护评测的团队。"
   },
-  "063243dfb3185fb0": {
-    "guid": "063243dfb3185fb0",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots (↑11)",
-    "link": "https://huggingface.co/papers/2612.35514",
-    "original_text": "arXiv:2612.35514 · upvotes=11\nWe study agentic humanoid robot learning through self-improving motion synthesis, leveraging coding agents' reasoning, tool use, and continual learning. Our approach rests on three insights: (1) high-DoF whole-body motion can be produced by editable code, (2) comparing kinematic references with physical execution reveals kinematic-dynamic mismatches, and (3) language-only recursive self-improvement distills verified reflections, tools, and skills into transferable context without weight updates. We present SIMON, built on code as self-improving motion synthesis: it writes 50 Hz whole-body motion programs, executes them via a physical verifier (our odometry-aware global tracker HERO-S), diagnoses failures, and distills skills. From scratch, with language specifications and no motion priors ",
-    "published": 1797793200.0,
-    "ai_summary": "- **意义**：展示仅凭语言规范、无运动先验，让人形机器人通过代码自进化实现全身运动，探索智能体式机器人学习新范式。\n- **做了什么**：SIMON以代码为载体编写50Hz全身运动程序，经物理验证器HERO-S执行、诊断失败并蒸馏技能，全程无需更新权重。\n- **用途**：适用于人形机器人全身动作生成与技能积累，值得具身智能与机器人学习研究者关注。"
+  "ffc3912569518bca": {
+    "guid": "ffc3912569518bca",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Proxmox-GitOps: LXC Infrastructure Automation for Proxmox VE",
+    "link": "https://github.com/stevius10/Proxmox-GitOps",
+    "original_text": "Comments",
+    "published": 1798727938.0,
+    "ai_summary": "- **意义**：将 GitOps 引入 Proxmox VE，使 LXC 基础设施可经 Git 版本化、可追溯地管理。\n- **做了什么**：GitHub 开源工具，围绕 GitOps 流程自动化管理 Proxmox VE 中的 LXC 容器基础设施。\n- **用途**：适合 Proxmox VE 用户与自托管运维者，以 Git 驱动方式简化 LXC 环境的部署与维护。"
   },
-  "de4f0c7a5aea4459": {
-    "guid": "de4f0c7a5aea4459",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache (↑10)",
-    "link": "https://huggingface.co/papers/2612.35527",
-    "original_text": "arXiv:2612.35527 · upvotes=10\nQuery-aware KV cache retrieval enables long-context inference by keeping the full KV cache in CPU memory and maintaining a small GPU-resident working set per query, yet repeated selection and loading can dominate decoding time--up to 77.1% of the critical path at 60K context. We study how often retrieval is needed in synchronous batched decoding. Adaptive reuse reuses a working set and triggers a correction only when the query shifts substantially, but faces two bottlenecks in large batches of distinct requests: (1) unaligned per-request corrections amplify batch-level correction rates sharply with batch size (13.98% to 83.50% from B=1 to B=32 at 15K in a ShadowKV-based adaptive port, and 15.87% to 88.97% at 60K in FreeKV); and (2) in FreeKV, speculative recall overlap with computation col",
-    "published": 1797793200.0,
-    "ai_summary": "- **意义**：查询感知KV缓存检索耗时最高占解码关键路径77.1%，该工作直面长上下文批量推理中的检索开销瓶颈。\n- **做了什么**：提出StrideKV，周期性复用已检索的KV缓存工作集、仅在查询显著偏移时触发修正，缓解大批量下修正率随批规模激增的问题。\n- **用途**：适用于全量KV缓存驻留CPU、GPU仅维护小工作集的长上下文批量解码场景，推理优化与LLM服务部署者值得关注。"
+  "a8f17e5156d0f085": {
+    "guid": "a8f17e5156d0f085",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: EasyPi – A Home Network Control Plane for Raspberry Pi",
+    "link": "https://newnetguard.github.io/",
+    "original_text": "Comments",
+    "published": 1798725395.0,
+    "ai_summary": "- **意义**：家庭网络普遍缺少统一管理层，该项目用树莓派提供低成本控制平面方案，值得关注。\n- **做了什么**：发布 EasyPi 项目，定位为运行于树莓派的家庭网络控制平面。\n- **用途**：适合希望集中管理家庭网络的自托管爱好者与树莓派用户部署试用。"
   },
   "c385f7f98e6dfc64": {
     "guid": "c385f7f98e6dfc64",
@@ -4442,6 +4464,17 @@
     "original_text": "Comments",
     "published": 1798677333.0,
     "ai_summary": "- **意义**：解决环境变量来源难排查的痛点，可定位变量出自哪个配置文件，避免盲目翻找 shell 配置。\n- **做了什么**：开发了开源命令行工具 Envwhere，输入变量名即可显示是哪个文件设置了它。\n- **用途**：适合开发者与运维人员排查变量被覆盖、多份配置冲突等问题，装好后直接查询即可。"
+  },
+  "d1ca8aba7c38ae96": {
+    "guid": "d1ca8aba7c38ae96",
+    "source_id": "tldr-ai",
+    "source_name": "TLDR AI",
+    "channel": "ai-engineering",
+    "title": "Grok 5 beta 🤖, Anthropic prioritizes security 🔒, Qwen-Image-3.5 🎨",
+    "link": "https://tldr.tech/ai/2026-12-31",
+    "original_text": "Grok 5 beta 🤖, Anthropic prioritizes security 🔒, Qwen-Image-3.5 🎨",
+    "published": 1798675200.0,
+    "ai_summary": "- **意义**：xAI、Anthropic、阿里同日发力，分别对应前沿模型、AI 安全与图像生成三条主线。\n- **做了什么**：Grok 5 开启 beta 测试；Anthropic 将安全列为优先事项；Qwen-Image 升级至 3.5。\n- **用途**：适合关注前沿模型进展、安全实践与图像生成工具的开发者及决策者。"
   },
   "433577de625a4a6e": {
     "guid": "433577de625a4a6e",
@@ -6565,38 +6598,5 @@
     "original_text": "Comments",
     "published": 1797626217.0,
     "ai_summary": "- **意义**：将代数效应与分支执行引入 JavaScript 生态，为副作用管理和控制流提供语言级新方案。\n- **做了什么**：发布 ForkScript，在 JavaScript 虚拟机层面实现代数效应（algebraic effects）与分支机制。\n- **用途**：适合对编程语言设计、效应系统和分支计算感兴趣的开发者试用评估。"
-  },
-  "43025382e3344ae5": {
-    "guid": "43025382e3344ae5",
-    "source_id": "simon-willison",
-    "source_name": "Simon Willison",
-    "channel": "ai-engineering",
-    "title": "datasette-import-from-url 0.1a1",
-    "link": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
-    "original_text": "Release: datasette-import-from-url 0.1a1 The other of the two new plugins demonstrated in today's advent video . Tags: datasette",
-    "published": 1797623911.0,
-    "ai_summary": "- **意义**：Datasette 新插件 import-from-url 发布首个 alpha 版，扩展其数据导入能力，值得关注。\n- **做了什么**：发布 datasette-import-from-url 0.1a1，系当日降临节日志视频演示的两个新 Datasette 插件之一。\n- **用途**：面向 Datasette 用户，可用于从 URL 导入数据；插件开发者亦可参考其实现。"
-  },
-  "b3def1f63b7f6718": {
-    "guid": "b3def1f63b7f6718",
-    "source_id": "hn-show",
-    "source_name": "HN Show",
-    "channel": "ai-engineering",
-    "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
-    "link": "https://github.com/V3sr/chonk.cpp",
-    "original_text": "Comments",
-    "published": 1797623838.0,
-    "ai_summary": "- **意义**：单张 RTX 3090 实现 107.9 tok/s 运行 95B 级模型，展示了消费级显卡跑大模型的可能性。\n- **做了什么**：作者开源了 chonk.cpp 项目，实现 Mistral 5 Nano（95B）在单卡上的高速本地推理。\n- **用途**：适合想在本地消费级 GPU 上部署大模型、关注推理速度优化的开发者与研究者。"
-  },
-  "02227e4557be667f": {
-    "guid": "02227e4557be667f",
-    "source_id": "simon-willison",
-    "source_name": "Simon Willison",
-    "channel": "ai-engineering",
-    "title": "datasette-open-data-search 0.1a0",
-    "link": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
-    "original_text": "Release: datasette-open-data-search 0.1a0 One of the two new plugins demonstrated in today's advent video . Tags: datasette",
-    "published": 1797623686.0,
-    "ai_summary": "- **意义**：Simon Willison 发布 Datasette 新插件首个 alpha 版，扩展其开源数据工具生态，值得关注。\n- **做了什么**：发布 datasette-open-data-search 0.1a0，为当日降临节（advent）视频演示的两个新插件之一。\n- **用途**：适用于 Datasette 用户与开放数据检索场景；具体用法可参考该演示视频了解。"
   }
 }
