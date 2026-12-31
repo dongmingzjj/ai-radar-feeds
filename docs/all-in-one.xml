@@ -5,8 +5,44 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml</link>
     <description>精选 AI 一手信源与趋势仓库订阅源（Trendshift / GitHub Trending / HF Daily Papers / 模型与工程博客），每条保留原文并附 GLM-5.3-Flash 结构化中文导读。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 21:49:51 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 00:50:45 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Trendshift Daily] Albert-Weasker/niubigeo</title>
+      <link>https://github.com/Albert-Weasker/niubigeo</link>
+      <guid isPermaLink="false">81bc68420df4c2a1</guid>
+      <pubDate>Thu, 31 Dec 2026 00:46:48 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：来源正文被截断为无效样式片段，仅知这是一个 GitHub 开源仓库，其价值暂无法判断。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文未提供项目描述、技术方案或改动点，无可提取的有效信息。</p>
+<p style='margin:4px 0'><strong>用途</strong>：建议直接访问仓库链接查看 README 核实内容；暂无法推荐给特定人群。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/Albert-Weasker/niubigeo'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] wzc520pyfm/open-intelligent-ui</title>
+      <link>https://github.com/wzc520pyfm/open-intelligent-ui</link>
+      <guid isPermaLink="false">e3d5e9b80c7af4c7</guid>
+      <pubDate>Thu, 31 Dec 2026 00:46:48 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该项目登上 Trendshift 趋势榜，是一个名为 open-intelligent-ui 的开源“智能 UI”项目，但原文详情未加载，信息有限。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：作者 wzc520pyfm 开源了 open-intelligent-ui；源文仅含页面片段，具体技术方案与功能点原文未提供。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合对智能界面/前端 UI 感兴趣的开发者，前往 GitHub 仓库查看实际内容后再评估。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/wzc520pyfm/open-intelligent-ui'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Envwhere – see which file set an environment variable</title>
+      <link>https://github.com/bugshunter666/envwhere</link>
+      <guid isPermaLink="false">97c4e89cfe46e929</guid>
+      <pubDate>Thu, 31 Dec 2026 00:35:33 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：解决环境变量来源难排查的痛点，可定位变量出自哪个配置文件，避免盲目翻找 shell 配置。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：开发了开源命令行工具 Envwhere，输入变量名即可显示是哪个文件设置了它。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合开发者与运维人员排查变量被覆盖、多份配置冲突等问题，装好后直接查询即可。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/bugshunter666/envwhere'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: A colorful QR-like code w/ 10x text capacity and high distortion resist</title>
+      <link>https://github.com/minimaxir/qoolr</link>
+      <guid isPermaLink="false">433577de625a4a6e</guid>
+      <pubDate>Wed, 30 Dec 2026 23:52:55 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：传统二维码容量有限，彩色编码方案为高密度视觉信息存储提供了新思路。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：开源了一种类二维码的彩色编码格式，文字容量约为普通二维码的10倍，且具较强抗形变能力。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合需在有限图案中承载更多文本的场景，开发者可前往GitHub仓库了解或集成。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/minimaxir/qoolr'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[HN Show] Show HN: Nodra</title>
       <link>https://playnodra.com/</link>
@@ -186,6 +222,15 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：揭示一种少见的安全策略——网站在假期主动停运以降低攻击风险，值得安全从业者关注。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：作者撰文梳理了多个网站因安全原因在假期关闭停运的实例及其背景。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合安全负责人、运维团队参考，评估自家服务是否采用假期停运或降级策略。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://www.adriankrebs.ch/blog/holiday-shutdowns/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Immortal Rex Chess</title>
+      <link>https://trexgamestudio.com/games/immortal-rex-chess</link>
+      <guid isPermaLink="false">b0fc697ab1bb3f9b</guid>
+      <pubDate>Wed, 30 Dec 2026 07:42:03 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：独立工作室在 HN 展示新国际象棋游戏 Immortal Rex Chess，可关注其玩法差异化。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：T-Rex Game Studio 上线该游戏展示页面，帖子正文仅含评论区，未披露具体机制。</p>
+<p style='margin:4px 0'><strong>用途</strong>：国际象棋爱好者与独立游戏开发者可访问官网试玩或了解详情。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://trexgamestudio.com/games/immortal-rex-chess'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
     <item>
       <title>[Trendshift Daily] FreewayHelper45/roblox-solara</title>
@@ -875,52 +920,6 @@ Latent scene representations have emerged as a promising alternative for novel v
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：地图投影常扭曲地点的真实位置与大小，该工具让这种对比变得直观可见。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：开发网页工具，可在多种地图投影（含地球仪视图）上比较国家或城市的经纬度与尺寸。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合地理学习者、教育演示及对地图投影失真感兴趣的用户快速对比不同地点。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://sameline.world/v/lat/italy,miami-us/globe.c-17487,38102,1428.a1'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: UPL+ v3.4 – C99/WASM polyglot layer with 51–77 KB zero-SDK GPU demos</title>
-      <link>https://github.com/cyberenigma-lgtm/UNIVERSAL-POLYGLOT-LAYER-UPL</link>
-      <guid isPermaLink="false">faa9f827e54ae487</guid>
-      <pubDate>Mon, 28 Dec 2026 11:04:45 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：验证 C99/WASM 双目标同源架构的可行性，超小体积零依赖 GPU 演示值得关注。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：发布 UPL+ v3.4，构建 C99/WASM polyglot 层，附 51–77 KB 零 SDK GPU 示例。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合需在 WASM 与原生 C99 间共享代码、追求极小依赖的开发者，源码开源于 GitHub。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/cyberenigma-lgtm/UNIVERSAL-POLYGLOT-LAYER-UPL'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Poldrix – Self-hosted open-source data platform (AGPL-3.0)</title>
-      <link>https://github.com/poldrix-org/poldrix</link>
-      <guid isPermaLink="false">3b4389d36893c679</guid>
-      <pubDate>Mon, 28 Dec 2026 10:40:20 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：提供可自主托管的开源数据平台，为商业数据方案提供替代选项；AGPL-3.0 协议对商用需留意。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：在 GitHub 开源发布自托管数据平台 Poldrix，采用 AGPL-3.0 许可证。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合需要私有化部署数据基础设施的团队；关注数据平台选型与开源合规者值得查看源码。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/poldrix-org/poldrix'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] canaone-ca/canada-one</title>
-      <link>https://github.com/canaone-ca/canada-one</link>
-      <guid isPermaLink="false">9ce34f14f14cbd10</guid>
-      <pubDate>Mon, 28 Dec 2026 09:37:59 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：登上 Trendshift 每日趋势榜的 GitHub 开源项目 canaone-ca/canada-one，热度上升值得关注。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：原文仅含仓库名称与链接，未给出功能或技术细节，具体内容需查阅仓库页面。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合跟进新兴开源项目的开发者，可直接访问 GitHub 仓库查看代码与文档。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/canaone-ca/canada-one'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Clangwerk – Ultrafast compiling patch for Clang</title>
-      <link>https://github.com/bonninr/clangwerk</link>
-      <guid isPermaLink="false">8fa4de0649d8976a</guid>
-      <pubDate>Mon, 28 Dec 2026 08:18:52 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：一个面向 Clang 的编译提速补丁，若效果属实可显著缓解 C/C++ 编译耗时痛点。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：以补丁形式修改 Clang 编译器，主打“超快编译”（具体实现细节待查证）。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合受构建速度困扰的 C/C++ 开发者，可访问 GitHub 仓库试用评估。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/bonninr/clangwerk'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HelloGitHub] babybuddy/babybuddy (Python)</title>
-      <link>https://github.com/babybuddy/babybuddy</link>
-      <guid isPermaLink="false">f438e05f966315ad</guid>
-      <pubDate>Mon, 28 Dec 2026 08:10:42 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：开源育儿记录工具，让新手爸妈用客观数据代替凭感觉猜测宝宝需求。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：基于 Django 构建的 Web 应用，记录喂奶、睡眠、换尿布、趴卧，支持计时器与身高体重记录。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合新手爸妈部署使用，持续追踪宝宝日常作息与成长数据。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HelloGitHub）· <a href='https://github.com/babybuddy/babybuddy'>查看原文 ↗</a></p><p style='margin:0'>开源的宝宝日常记录工具
-这是一款基于 Django 构建的育儿记录 Web 应用，帮助新手爸妈记录宝宝的喂奶、睡眠、换尿布和趴卧练习，减少凭感觉猜宝宝需求的情况。它支持计时器、身高体重</p></div>]]></description>
     </item>
   </channel>
 </rss>

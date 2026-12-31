@@ -1,4 +1,26 @@
 {
+  "81bc68420df4c2a1": {
+    "guid": "81bc68420df4c2a1",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "Albert-Weasker/niubigeo",
+    "link": "https://github.com/Albert-Weasker/niubigeo",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798678008.233923,
+    "ai_summary": "- **意义**：来源正文被截断为无效样式片段，仅知这是一个 GitHub 开源仓库，其价值暂无法判断。\n- **做了什么**：原文未提供项目描述、技术方案或改动点，无可提取的有效信息。\n- **用途**：建议直接访问仓库链接查看 README 核实内容；暂无法推荐给特定人群。"
+  },
+  "e3d5e9b80c7af4c7": {
+    "guid": "e3d5e9b80c7af4c7",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "wzc520pyfm/open-intelligent-ui",
+    "link": "https://github.com/wzc520pyfm/open-intelligent-ui",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798678008.233542,
+    "ai_summary": "- **意义**：该项目登上 Trendshift 趋势榜，是一个名为 open-intelligent-ui 的开源“智能 UI”项目，但原文详情未加载，信息有限。\n- **做了什么**：作者 wzc520pyfm 开源了 open-intelligent-ui；源文仅含页面片段，具体技术方案与功能点原文未提供。\n- **用途**：适合对智能界面/前端 UI 感兴趣的开发者，前往 GitHub 仓库查看实际内容后再评估。"
+  },
   "a7c0bd46b1612356": {
     "guid": "a7c0bd46b1612356",
     "source_id": "trendshift-home",
@@ -2177,28 +2199,6 @@
     "published": 1797768838.304078,
     "ai_summary": "- **意义**：Google 旗下开源项目 GNM 登上 Trendshift Daily 趋势榜，近期受社区关注。\n- **做了什么**：抓取到的原文仅含页面样式代码片段，未提供项目简介或技术细节。\n- **用途**：具体功能暂无法确认，建议直接访问 GitHub 仓库核实后再决定是否跟进。"
   },
-  "eb89b8f0219e66a6": {
-    "guid": "eb89b8f0219e66a6",
-    "source_id": "gh-trending-weekly",
-    "source_name": "GH Trending Weekly",
-    "channel": "trending-repos",
-    "title": "Ray-lea/Argus (Rust · 11,610 stars this week)",
-    "link": "https://github.com/Ray-lea/Argus",
-    "original_text": "Rust · 11,610 stars this week — 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-    "published": 1797757372.398801,
-    "ai_summary": "- **意义**：Rust + GPUI 打造的现代 Windows 任务管理器，单周 11,610 星，显示对更现代系统工具的需求。\n- **做了什么**：基于 Rust 与 GPUI Kit 框架重新实现 Windows 任务管理器，提供现代化界面体验。\n- **用途**：适合想替代系统自带任务管理器的 Windows 用户，以及关注 Rust GUI 开发的开发者。"
-  },
-  "20ccf2b872167f87": {
-    "guid": "20ccf2b872167f87",
-    "source_id": "gh-trending-weekly",
-    "source_name": "GH Trending Weekly",
-    "channel": "trending-repos",
-    "title": "shanraisshan/claude-code-best-practice (HTML · 4,166 stars this week)",
-    "link": "https://github.com/shanraisshan/claude-code-best-practice",
-    "original_text": "HTML · 4,166 stars this week — from vibe coding to agentic engineering - practice makes claude perfect",
-    "published": 1797757372.398671,
-    "ai_summary": "- **意义**：Claude Code 最佳实践合集本周获 4,166 星登热榜，反映开发者对 AI 编程方法论的迫切需求。\n- **做了什么**：以 HTML 文档形式汇总实践经验，主张从 vibe coding 转向 agentic engineering。\n- **用途**：适合 Claude Code 使用者参考，改进提示与工作流，让 AI 编程更可控、更工程化。"
-  },
   "7f91282c29973598": {
     "guid": "7f91282c29973598",
     "source_id": "google-ai-blog",
@@ -2671,6 +2671,17 @@
     "original_text": "arXiv:2606.31093 · upvotes=0\nModern large multimodal models have evolved into rapidly iterating compound systems dynamically composing encoders, language backbones, diffusion/flow-matching modules, and codecs. Existing frameworks remain limited by fixed-stage pipelines and engine-private state-compute coupling, struggling with dynamic orchestration (e.g., inter-stage cycles) while coupling model code to orchestration glue, state movement, and deployment topology. We present Omni-Flow, a decoupled multimodal inference framework separating orchestration, state, and computation into three framework-owned planes. Control Flow orchestrates and routes via a statically declared, dynamically driven workflow graph supporting branching and inter-stage cycles; Data Flow extracts KV caches, intermediate tensors, and weights from ",
     "published": 1798311600.0,
     "ai_summary": "- **意义**：多模态大模型已演化为动态组合编码器、扩散模块等的复合系统，Omni-Flow 旨在突破固定流水线与状态-计算耦合的限制。\n- **做了什么**：将编排、状态、计算解耦为框架统一管理的三平面；控制流用静态声明、动态驱动的工作流图，支持分支与阶段间循环。\n- **用途**：适用于需要动态编排（如阶段间循环）的复合多模态模型推理部署，推理框架与多模态系统开发者值得关注。"
+  },
+  "8782a50e06818bfa": {
+    "guid": "8782a50e06818bfa",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "DesignX: Coding and Generation for Recommendation-Based Visual Design (↑14)",
+    "link": "https://huggingface.co/papers/2612.43775",
+    "original_text": "arXiv:2612.43775 · upvotes=14\nDespite recent advances in AI visual generation, professional design still faces two challenges: enabling non-experts to create professional-quality designs and converting raster images into unified, editable representations of raster images, vector graphics, and text. To address these challenges, we present DesignX, a recommendation-based visual design agent that enables both professional design creation and raster image decomposition. For the visual design agent, we construct a large-scale template library covering diverse visual design categories and develop three specialized skills: a cataloging skill for organizing and continuously expanding the template library, a coarse-to-fine retrieval skill for efficiently identifying relevant templates, and a generation skill that adapts templat",
+    "published": 1798311600.0,
+    "ai_summary": "- **意义**：让非专业人士也能产出专业级设计，并实现位图向栅格、矢量、文本统一可编辑表示的分解。\n- **做了什么**：提出推荐式设计智能体 DesignX，构建大规模模板库，含编目、粗到精检索、模板适配生成三项技能。\n- **用途**：适用于非专家快速创作专业设计及位图分解编辑，设计工具与 AIGC 应用开发者值得关注。"
   },
   "9884429c55365457": {
     "guid": "9884429c55365457",
@@ -4388,16 +4399,27 @@
     "published": 1797620400.0,
     "ai_summary": "- **意义**：从Claude辅助的黎曼猜想证明（1700万+行Lean库）中挖掘经形式化验证的高质量训练数据，兼具历史价值与方法论创新。\n- **做了什么**：重放证明恢复中间步骤的目标与可用事实，将未完成证明转为题目；4个教师模型作答并经Lean验证，得8058条演示、覆盖4139定理的Riemann-8K。\n- **用途**：微调3个开源模型后，在4个公开基准的全部12组对比中，训练后单次尝试成功率超过训练前4次；适合形式化数学与验证推理研究者关注。"
   },
-  "18c3caefdbcf61a7": {
-    "guid": "18c3caefdbcf61a7",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "Reframing GUI Grounding as Intent-Level Object Detection (↑2)",
-    "link": "https://huggingface.co/papers/2612.32063",
-    "original_text": "arXiv:2612.32063 · upvotes=2\nCurrently, Vision-Language Model (VLM)-based GUI agents formulate grounding as coordinate prediction, forcing the model to learn a mapping from spatial locations to discrete coordinate tokens without explicit spatial supervision. To address this limitation, we revisit GUI grounding from a spatial detection perspective and find that existing object detectors propose GUI-element-like regions but rarely rank the intended one first, i.e., they lack high-level intent understanding. We therefore propose IntentLoc, an intent-level object detection model that uses high-level semantic queries to equip a detector with intent understanding ability and introduces Crosshair Attention to progressively locate small GUI targets. Under the same backbone and training data, IntentLoc-GUI outperforms pure coo",
-    "published": 1797620400.0,
-    "ai_summary": "- **意义**：将 GUI 定位从坐标预测重构为意图级目标检测，弥补 VLM 坐标预测缺乏显式空间监督的不足。\n- **做了什么**：提出 IntentLoc，以高层语义查询赋予检测器意图理解能力，并用 Crosshair Attention 逐步定位小型 GUI 元素。\n- **用途**：适用于 GUI 自动化智能体的元素定位；同等骨干与训练数据下优于纯坐标方法，适合研究者关注。"
+  "97c4e89cfe46e929": {
+    "guid": "97c4e89cfe46e929",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Envwhere – see which file set an environment variable",
+    "link": "https://github.com/bugshunter666/envwhere",
+    "original_text": "Comments",
+    "published": 1798677333.0,
+    "ai_summary": "- **意义**：解决环境变量来源难排查的痛点，可定位变量出自哪个配置文件，避免盲目翻找 shell 配置。\n- **做了什么**：开发了开源命令行工具 Envwhere，输入变量名即可显示是哪个文件设置了它。\n- **用途**：适合开发者与运维人员排查变量被覆盖、多份配置冲突等问题，装好后直接查询即可。"
+  },
+  "433577de625a4a6e": {
+    "guid": "433577de625a4a6e",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: A colorful QR-like code w/ 10x text capacity and high distortion resist",
+    "link": "https://github.com/minimaxir/qoolr",
+    "original_text": "Comments",
+    "published": 1798674775.0,
+    "ai_summary": "- **意义**：传统二维码容量有限，彩色编码方案为高密度视觉信息存储提供了新思路。\n- **做了什么**：开源了一种类二维码的彩色编码格式，文字容量约为普通二维码的10倍，且具较强抗形变能力。\n- **用途**：适合需在有限图案中承载更多文本的场景，开发者可前往GitHub仓库了解或集成。"
   },
   "634b532106bf8733": {
     "guid": "634b532106bf8733",
@@ -4530,6 +4552,17 @@
     "original_text": "Comments",
     "published": 1798627065.0,
     "ai_summary": "- **意义**：揭示一种少见的安全策略——网站在假期主动停运以降低攻击风险，值得安全从业者关注。\n- **做了什么**：作者撰文梳理了多个网站因安全原因在假期关闭停运的实例及其背景。\n- **用途**：适合安全负责人、运维团队参考，评估自家服务是否采用假期停运或降级策略。"
+  },
+  "b0fc697ab1bb3f9b": {
+    "guid": "b0fc697ab1bb3f9b",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Immortal Rex Chess",
+    "link": "https://trexgamestudio.com/games/immortal-rex-chess",
+    "original_text": "Comments",
+    "published": 1798616523.0,
+    "ai_summary": "- **意义**：独立工作室在 HN 展示新国际象棋游戏 Immortal Rex Chess，可关注其玩法差异化。\n- **做了什么**：T-Rex Game Studio 上线该游戏展示页面，帖子正文仅含评论区，未披露具体机制。\n- **用途**：国际象棋爱好者与独立游戏开发者可访问官网试玩或了解详情。"
   },
   "2050d0092f09f932": {
     "guid": "2050d0092f09f932",
@@ -6565,38 +6598,5 @@
     "original_text": "Comments",
     "published": 1797604905.0,
     "ai_summary": "- **意义**：把“杯盖饮用孔朝哪”这个日常小问题做成可交互网页，趣味性与科普性兼备。\n- **做了什么**：作者搭建网页，探讨外带咖啡杯盖饮用孔朝向不同方向的差异与更优选择。\n- **用途**：适合对趣味可视化、生活小物理感兴趣的人在线体验；咖啡爱好者尤佳。"
-  },
-  "e8e23f59c71326ef": {
-    "guid": "e8e23f59c71326ef",
-    "source_id": "hn-show",
-    "source_name": "HN Show",
-    "channel": "ai-engineering",
-    "title": "Show HN: Supergif – Rethinking GIF compression 38 years later",
-    "link": "https://github.com/jordanful/supergif",
-    "original_text": "Comments",
-    "published": 1797599620.0,
-    "ai_summary": "- **意义**：GIF 格式诞生 38 年来压缩方案少有革新，该项目重新审视这一老旧标准，值得关注。\n- **做了什么**：推出 Supergif 开源项目，对 GIF 的压缩方式重新设计，代码托管在 GitHub。\n- **用途**：适合需要处理 GIF 的开发者，以及关注图像/动图压缩技术演进的人。"
-  },
-  "2419a06cfa01175f": {
-    "guid": "2419a06cfa01175f",
-    "source_id": "tldr-ai",
-    "source_name": "TLDR AI",
-    "channel": "ai-engineering",
-    "title": "Mistral 5 🚀, Inkling Interaction 👀, Perplexity for Engineering 🧑‍💻",
-    "link": "https://tldr.tech/ai/2026-12-18",
-    "original_text": "Mistral 5 🚀, Inkling Interaction 👀, Perplexity for Engineering 🧑‍💻",
-    "published": 1797552000.0,
-    "ai_summary": "- **意义**：本期汇总三条AI主线动态——Mistral新模型、交互方向新项目、Perplexity进军工程领域，覆盖模型与应用两层。\n- **做了什么**：标题显示Mistral 5正式发布、Inkling Interaction项目亮相、Perplexity推出面向工程场景的产品。\n- **用途**：适合追踪大模型发布、人机交互研究与AI开发者工具的读者，点击链接查看各条详情。"
-  },
-  "5131ca44a5f60abd": {
-    "guid": "5131ca44a5f60abd",
-    "source_id": "hn-show",
-    "source_name": "HN Show",
-    "channel": "ai-engineering",
-    "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
-    "link": "https://mightycamera.com/pro",
-    "original_text": "Comments",
-    "published": 1797529300.0,
-    "ai_summary": "- **意义**：把激光雷达与SLAM集成进微型相机，有望降低无人机和机器人空间感知方案的门槛与复杂度。\n- **做了什么**：开发者在HN发布MightyCamera Pro——一款带LiDAR、支持SLAM的微型相机模块，用于定位与建图。\n- **用途**：适合无人机、机器人及自主导航领域开发者关注，可考察其避障、导航等感知场景的适配性。"
   }
 }

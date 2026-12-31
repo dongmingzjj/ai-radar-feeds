@@ -5,8 +5,26 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml</link>
     <description>Simon Willison / Lil'Log / Anthropic Eng / DeepMind / Google Research / BAIR / TLDR AI / Ollama / HN / r/LocalLLaMA</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 21:49:51 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 00:50:45 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[HN Show] Show HN: Envwhere – see which file set an environment variable</title>
+      <link>https://github.com/bugshunter666/envwhere</link>
+      <guid isPermaLink="false">97c4e89cfe46e929</guid>
+      <pubDate>Thu, 31 Dec 2026 00:35:33 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：解决环境变量来源难排查的痛点，可定位变量出自哪个配置文件，避免盲目翻找 shell 配置。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：开发了开源命令行工具 Envwhere，输入变量名即可显示是哪个文件设置了它。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合开发者与运维人员排查变量被覆盖、多份配置冲突等问题，装好后直接查询即可。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/bugshunter666/envwhere'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: A colorful QR-like code w/ 10x text capacity and high distortion resist</title>
+      <link>https://github.com/minimaxir/qoolr</link>
+      <guid isPermaLink="false">433577de625a4a6e</guid>
+      <pubDate>Wed, 30 Dec 2026 23:52:55 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：传统二维码容量有限，彩色编码方案为高密度视觉信息存储提供了新思路。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：开源了一种类二维码的彩色编码格式，文字容量约为普通二维码的10倍，且具较强抗形变能力。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合需在有限图案中承载更多文本的场景，开发者可前往GitHub仓库了解或集成。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/minimaxir/qoolr'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[HN Show] Show HN: Nodra</title>
       <link>https://playnodra.com/</link>
@@ -114,6 +132,15 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：揭示一种少见的安全策略——网站在假期主动停运以降低攻击风险，值得安全从业者关注。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：作者撰文梳理了多个网站因安全原因在假期关闭停运的实例及其背景。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合安全负责人、运维团队参考，评估自家服务是否采用假期停运或降级策略。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://www.adriankrebs.ch/blog/holiday-shutdowns/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Immortal Rex Chess</title>
+      <link>https://trexgamestudio.com/games/immortal-rex-chess</link>
+      <guid isPermaLink="false">b0fc697ab1bb3f9b</guid>
+      <pubDate>Wed, 30 Dec 2026 07:42:03 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：独立工作室在 HN 展示新国际象棋游戏 Immortal Rex Chess，可关注其玩法差异化。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：T-Rex Game Studio 上线该游戏展示页面，帖子正文仅含评论区，未披露具体机制。</p>
+<p style='margin:4px 0'><strong>用途</strong>：国际象棋爱好者与独立游戏开发者可访问官网试玩或了解详情。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://trexgamestudio.com/games/immortal-rex-chess'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
     <item>
       <title>[HN Show] Show HN: Godot 4.8 game template with Gemini (Planner) &amp; Antigravity (Builder)</title>
@@ -519,33 +546,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：用字体本身实现 Markdown 实时样式渲染，让任意纯文本编辑器无需插件即可获得所见即所得体验。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：作者发布一款能随输入将 Markdown 语法自动显示为对应样式的字体，并在博客页面介绍该项目。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合常用纯文本编辑器撰写 Markdown、想轻量实现格式预览的用户关注与试用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://krzyzanowskim.com/notosans-markdown/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Rubiks cube on my portfolio site, synced between everyone with WebRTC</title>
-      <link>https://a.rno.tt/</link>
-      <guid isPermaLink="false">af93e5fbd3b73bd4</guid>
-      <pubDate>Sun, 27 Dec 2026 17:59:30 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：展示 WebRTC 无需服务器中转即可实现多人实时同步，是前端实时交互的趣味实践案例。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：在个人作品集网站嵌入可交互魔方，通过 WebRTC 让所有在线访问者的魔方状态实时同步。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合前端开发者学习 WebRTC 同步实现，也可为创意个人主页、作品集设计提供灵感。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://a.rno.tt/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Look up automaker warranty extensions buried in NHTSA filings</title>
-      <link>https://crewchief.cc/tools/warranty-extensions</link>
-      <guid isPermaLink="false">97cfc0f49f1f543e</guid>
-      <pubDate>Sun, 27 Dec 2026 17:20:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将散落在 NHTSA 文件中、普通车主难以发现的车厂延保信息集中曝光，值得关注。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：上线了一个查询工具，可检索埋藏在 NHTSA 申报文件里的汽车厂商保修延期记录。</p>
-<p style='margin:4px 0'><strong>用途</strong>：车主或准车主可按品牌/车型查询是否享有免费延保，适合关注车辆售后权益的用户。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://crewchief.cc/tools/warranty-extensions'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Kumo Domain recon – Web recon Tool, 33 modules, no API key needed</title>
-      <link>https://github.com/karim852/KUMO-Domain-Recon-Tool</link>
-      <guid isPermaLink="false">743d7df72a46b4d5</guid>
-      <pubDate>Sun, 27 Dec 2026 15:15:18 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：免 API Key 的开源域名侦察工具，降低了信息收集的使用门槛。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：发布 KUMO Domain Recon，集成 33 个侦察模块，开箱即用无需配置密钥。</p>
-<p style='margin:4px 0'><strong>用途</strong>：面向域名信息收集与安全评估场景，安全研究人员可从 GitHub 直接获取使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/karim852/KUMO-Domain-Recon-Tool'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
   </channel>
 </rss>

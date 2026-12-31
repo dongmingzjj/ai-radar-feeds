@@ -5,8 +5,26 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml</link>
     <description>Trendshift 实时趋势/Signal + GitHub Trending + 近 30 天新热 AI 仓库 + HelloGitHub</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 21:49:51 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 00:50:45 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Trendshift Daily] Albert-Weasker/niubigeo</title>
+      <link>https://github.com/Albert-Weasker/niubigeo</link>
+      <guid isPermaLink="false">81bc68420df4c2a1</guid>
+      <pubDate>Thu, 31 Dec 2026 00:46:48 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：来源正文被截断为无效样式片段，仅知这是一个 GitHub 开源仓库，其价值暂无法判断。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文未提供项目描述、技术方案或改动点，无可提取的有效信息。</p>
+<p style='margin:4px 0'><strong>用途</strong>：建议直接访问仓库链接查看 README 核实内容；暂无法推荐给特定人群。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/Albert-Weasker/niubigeo'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] wzc520pyfm/open-intelligent-ui</title>
+      <link>https://github.com/wzc520pyfm/open-intelligent-ui</link>
+      <guid isPermaLink="false">e3d5e9b80c7af4c7</guid>
+      <pubDate>Thu, 31 Dec 2026 00:46:48 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该项目登上 Trendshift 趋势榜，是一个名为 open-intelligent-ui 的开源“智能 UI”项目，但原文详情未加载，信息有限。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：作者 wzc520pyfm 开源了 open-intelligent-ui；源文仅含页面片段，具体技术方案与功能点原文未提供。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合对智能界面/前端 UI 感兴趣的开发者，前往 GitHub 仓库查看实际内容后再评估。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/wzc520pyfm/open-intelligent-ui'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
     <item>
       <title>[Trendshift Daily] physicsdolphin/nv-uefi-unlocker</title>
       <link>https://github.com/physicsdolphin/nv-uefi-unlocker</link>
@@ -536,24 +554,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将 Claude 技能体系落地到 LinkedIn 内容运营，展示 AI 编码工具向个人品牌场景的扩展。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：提供 12 个 Claude Code 与 Codex 技能，可撰写拟人化帖子、打造吸睛评论、分析信息流并规划发布节奏。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合希望在终端完成 LinkedIn 内容生产的创作者与职场人士；MIT 协议，可自由集成使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/sergebulaev/linkedin-skills'>查看原文 ↗</a></p><p style='margin:0'>Python · 679 stars today — Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Daily] Panniantong/Agent-Reach (Python · 1,925 stars today)</title>
-      <link>https://github.com/Panniantong/Agent-Reach</link>
-      <guid isPermaLink="false">ae71f3ce4b4f478b</guid>
-      <pubDate>Sun, 27 Dec 2026 12:35:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：让 AI Agent 具备读取与搜索全网内容的能力，且零 API 费用，显著降低实时信息接入门槛。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提供一个 CLI 工具，可读取和搜索 Twitter、Reddit、YouTube、GitHub、B站、小红书六大平台。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合为 AI Agent 或自动化工作流接入平台信息，做 Agent 生态与信息聚合的开发者值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/Panniantong/Agent-Reach'>查看原文 ↗</a></p><p style='margin:0'>Python · 1,925 stars today — Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] DensitySparkComply/valorant-menu</title>
-      <link>https://github.com/DensitySparkComply/valorant-menu</link>
-      <guid isPermaLink="false">4adb19b2fdaf45d1</guid>
-      <pubDate>Sun, 27 Dec 2026 09:35:08 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：名为 valorant-menu 的仓库登上 Trendshift 趋势榜，名称指向 Valorant 相关的菜单类工具，短期关注度上升。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：原文仅含页面样式片段，无实质说明；功能与技术方案无法核实，已知信息限于仓库名与趋势曝光。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合想跟进热门仓库者点开源码自行核实；名称关联游戏 Valorant，使用前应确认合规与安全风险。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/DensitySparkComply/valorant-menu'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
     </item>
   </channel>
 </rss>

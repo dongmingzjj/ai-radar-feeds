@@ -5,7 +5,7 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml</link>
     <description>Hugging Face Daily Papers + HF Blog + OpenAI / Anthropic / Qwen / DeepSeek / Google AI / xAI 官方动态</description>
     <language>zh-CN</language>
-    <lastBuildDate>Wed, 30 Dec 2026 21:49:51 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 00:50:45 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>[Google AI Blog] 60 of our biggest announcements in 2026</title>
@@ -435,6 +435,16 @@ Evaluating large language models (LLMs) involves both response stochasticity and
 Modern large multimodal models have evolved into rapidly iterating compound systems dynamically composing encoders, language backbones, diffusion/flow-matching modules, and codecs. Existing frameworks remain limited by fixed-stage pipelines and engine-private state-compute coupling, struggling with dynamic orchestration (e.g., inter-stage cycles) while coupling model code to orchestration glue, state movement, and deployment topology. We present Omni-Flow, a decoupled multimodal inference framework separating orchestration, state, and computation into three framework-owned planes. Control Flow orchestrates and routes via a statically declared, dynamically driven workflow graph supporting branching and inter-stage cycles; Data Flow extracts KV caches, intermediate tensors, and weights from </p></div>]]></description>
     </item>
     <item>
+      <title>[HF Daily Papers] DesignX: Coding and Generation for Recommendation-Based Visual Design (↑14)</title>
+      <link>https://huggingface.co/papers/2612.43775</link>
+      <guid isPermaLink="false">8782a50e06818bfa</guid>
+      <pubDate>Sat, 26 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：让非专业人士也能产出专业级设计，并实现位图向栅格、矢量、文本统一可编辑表示的分解。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出推荐式设计智能体 DesignX，构建大规模模板库，含编目、粗到精检索、模板适配生成三项技能。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于非专家快速创作专业设计及位图分解编辑，设计工具与 AIGC 应用开发者值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.43775'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.43775 · upvotes=14
+Despite recent advances in AI visual generation, professional design still faces two challenges: enabling non-experts to create professional-quality designs and converting raster images into unified, editable representations of raster images, vector graphics, and text. To address these challenges, we present DesignX, a recommendation-based visual design agent that enables both professional design creation and raster image decomposition. For the visual design agent, we construct a large-scale template library covering diverse visual design categories and develop three specialized skills: a cataloging skill for organizing and continuously expanding the template library, a coarse-to-fine retrieval skill for efficiently identifying relevant templates, and a generation skill that adapts templat</p></div>]]></description>
+    </item>
+    <item>
       <title>[HF Daily Papers] Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance (↑3)</title>
       <link>https://huggingface.co/papers/2612.42483</link>
       <guid isPermaLink="false">9884429c55365457</guid>
@@ -593,16 +603,6 @@ Comparisons between vision-language-action models (VLAs) and world action models
 <p style='margin:4px 0'><strong>做了什么</strong>：推出 PixRenderer，5B 参数流式渲染器，推理全程不用 VAE，经随机变色参考学习几何并在去噪步骤间复用结构编码。</p>
 <p style='margin:4px 0'><strong>用途</strong>：将游戏引擎/模拟器粗输出实时转为照片级视频，参考可为深度图至粗略框，适合实时生成开发者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.41443'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.41443 · upvotes=19
 Generative reference renderers turn the rough output of a game engine or simulator into photorealistic video. Interactive use asks for efficiency, since each chunk must appear with little delay, and for controllability, since a reference can be anything from a precise depth map to a few coarse boxes. The 3D VAE in current renderers works against both: it slows down the input, tints the output with the colours of the reference, and takes longer to decode a chunk than few-step denoising takes to generate it. We present PixRenderer, a 5B VAE-free streaming generative renderer that runs entirely without one at inference. For the input, VAE-Free In-Context Structure Conditioning learns geometry from references with randomly changed colours and reuses the encoded structure across denoising steps</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Nesterov Policy Optimization (↑3)</title>
-      <link>https://huggingface.co/papers/2612.41057</link>
-      <guid isPermaLink="false">dc4e49ef8699807f</guid>
-      <pubDate>Wed, 23 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：针对可验证奖励RL中离策略训练导致任务能力与通用能力（困惑度）失衡的痛点，提供稳定方案。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：基于策略镜像下降结合Nesterov更新，提出离策略RL算法NPO，修复GRPO等方法任务精度崩塌与困惑度漂移。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用于异步rollout、策略过时等真实离策略训练场景，适合做大模型RL推理训练的研究者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.41057'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.41057 · upvotes=3
-Reinforcement learning (RL) with verifiable rewards substantially improves the reasoning ability of large language models (LLMs), yet realistic off-policy training, characterized by asynchronous rollouts, policy staleness, and training-inference mismatch, exposes a sharp trade-off between advancing task-specific capability and preserving general capability (measured by perplexity on general pre-training text). In this regime, widely used algorithms such as GRPO and Score Centering variants suffer severe instability: task accuracy collapses while general-text perplexity drifts substantially. To maximize task-specific gains while keeping general capability intact, we propose Nesterov Policy Optimization (NPO), an off-policy RL algorithm derived from Policy Mirror Descent with a Nesterov-upda</p></div>]]></description>
     </item>
   </channel>
 </rss>
