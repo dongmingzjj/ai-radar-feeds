@@ -1,4 +1,70 @@
 {
+  "65731ccc7ce88a08": {
+    "guid": "65731ccc7ce88a08",
+    "source_id": "gh-trending-weekly",
+    "source_name": "GH Trending Weekly",
+    "channel": "trending-repos",
+    "title": "BitterSecurity/Decepticon (Python · 8,483 stars this week)",
+    "link": "https://github.com/BitterSecurity/Decepticon",
+    "original_text": "Python · 8,483 stars this week — Autonomous Hacking Agent for Red Team",
+    "published": 1798721321.609931,
+    "ai_summary": "- **意义**：GitHub 周趋势 8,483 星的自主黑客代理，标志红队攻防向 Agent 自动化演进，值得安全圈关注。\n- **做了什么**：BitterSecurity 开源的 Python 项目，定位为面向红队的自主化渗透攻击代理。\n- **用途**：适合授权环境下的红队演练；红队工程师与安全研究人员值得关注。"
+  },
+  "7aaca34d78bb6c8c": {
+    "guid": "7aaca34d78bb6c8c",
+    "source_id": "gh-trending-weekly",
+    "source_name": "GH Trending Weekly",
+    "channel": "trending-repos",
+    "title": "opendatalab/MinerU (Python · 3,770 stars this week)",
+    "link": "https://github.com/opendatalab/MinerU",
+    "original_text": "Python · 3,770 stars this week — Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+    "published": 1798721321.608798,
+    "ai_summary": "- **意义**：高质量文档解析是 LLM 数据摄入的关键环节，该项目本周获 3,770 星，受关注度极高。\n- **做了什么**：将 PDF、Office 等复杂文档转换为 LLM 可直接使用的 Markdown/JSON 格式。\n- **用途**：面向 Agentic 工作流的文档预处理，RAG 与 Agent 开发者可优先关注。"
+  },
+  "dbcc4ccbac876eb3": {
+    "guid": "dbcc4ccbac876eb3",
+    "source_id": "gh-trending-daily",
+    "source_name": "GH Trending Daily",
+    "channel": "trending-repos",
+    "title": "hatchet-dev/hatchet (Go · 22 stars today)",
+    "link": "https://github.com/hatchet-dev/hatchet",
+    "original_text": "Go · 22 stars today — 🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+    "published": 1798721319.821692,
+    "ai_summary": "- **意义**：开源的 Go 编排引擎，为后台任务与 AI 代理提供统一的持久化工作流管理方案。\n- **做了什么**：发布 hatchet 项目（Go 实现），支持后台任务调度、AI 代理编排及持久化工作流执行。\n- **用途**：适合需要可靠运行长时任务、AI 代理流程的后端与 AI 工程团队，GitHub 今日获 22 星。"
+  },
+  "1131d4007bdb77c3": {
+    "guid": "1131d4007bdb77c3",
+    "source_id": "gh-trending-daily",
+    "source_name": "GH Trending Daily",
+    "channel": "trending-repos",
+    "title": "firecrawl/firecrawl (TypeScript · 1,192 stars today)",
+    "link": "https://github.com/firecrawl/firecrawl",
+    "original_text": "TypeScript · 1,192 stars today — Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+    "published": 1798721319.82045,
+    "ai_summary": "- **意义**：为 AI 智能体提供“知识基础设施”，是让智能体接入外部信息的关键一层。\n- **做了什么**：Firecrawl 将智能体连接到网络，并接入其“万物库”Alexandria。\n- **用途**：适合构建需要联网获取知识的智能体开发者；TypeScript 项目，今日获 1,192 stars。"
+  },
+  "2b3e43373ad044c8": {
+    "guid": "2b3e43373ad044c8",
+    "source_id": "gh-trending-daily",
+    "source_name": "GH Trending Daily",
+    "channel": "trending-repos",
+    "title": "soxoj/maigret (Python · 134 stars today)",
+    "link": "https://github.com/soxoj/maigret",
+    "original_text": "Python · 134 stars today — 🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+    "published": 1798721319.819753,
+    "ai_summary": "- **意义**：GitHub 热门（今日 134 星）开源 OSINT 工具，可通过用户名跨海量站点收集个人档案信息。\n- **做了什么**：基于 Python 构建，输入一个用户名即可从约 3 万个网站检索并汇总该用户的账号与档案信息。\n- **用途**：适用于安全调查、社工信息核实、隐私自检等场景，适合 OSINT 研究者与安全从业者。"
+  },
+  "8513117a9c6327ab": {
+    "guid": "8513117a9c6327ab",
+    "source_id": "gh-trending-daily",
+    "source_name": "GH Trending Daily",
+    "channel": "trending-repos",
+    "title": "KeygraphHQ/shannon (TypeScript · 178 stars today)",
+    "link": "https://github.com/KeygraphHQ/shannon",
+    "original_text": "TypeScript · 178 stars today — Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+    "published": 1798721319.81655,
+    "ai_summary": "- **意义**：GitHub 今日热榜项目（178 stars），用 AI 在漏洞进入生产环境前主动发现并实证，改变被动防御模式。\n- **做了什么**：TypeScript 实现的 AI 渗透测试工具，分析源码、识别攻击向量，并执行真实漏洞利用以证明风险。\n- **用途**：适用于 Web 应用与 API 的上线前安全测试，适合安全团队及开发者关注。"
+  },
   "8b4f1848ff358bf8": {
     "guid": "8b4f1848ff358bf8",
     "source_id": "trendshift-home",
@@ -2133,72 +2199,6 @@
     "published": 1797822937.962639,
     "ai_summary": "- **意义**：Trendshift 收录的开源仓库，仓库名暗示与低成本获取 AI 服务相关，但原文未提供实质介绍。\n- **做了什么**：原文仅含链接与页面 HTML 片段，无技术方案、功能或改动点的具体描述。\n- **用途**：如需了解详情，建议直接访问仓库链接查看 README，本条导读因信息不足无法给出可靠结论。"
   },
-  "4c9030c059509972": {
-    "guid": "4c9030c059509972",
-    "source_id": "trendshift-home",
-    "source_name": "Trendshift Daily",
-    "channel": "trending-repos",
-    "title": "getcheap-dev/get-cheap-gpt",
-    "link": "https://github.com/getcheap-dev/get-cheap-gpt",
-    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
-    "published": 1797822937.96255,
-    "ai_summary": "- **意义**：仓库名 get-cheap-gpt 直指低成本调用 GPT 类模型，主打省钱方向，值得关注。\n- **做了什么**：原文仅返回仓库名 getcheap-dev/get-cheap-gpt 及链接，正文未加载出有效描述。\n- **用途**：想降低 GPT 使用成本的开发者可访问 GitHub 仓库查看详情，勿基于名称臆断功能。"
-  },
-  "2998bd0206798964": {
-    "guid": "2998bd0206798964",
-    "source_id": "trendshift-home",
-    "source_name": "Trendshift Daily",
-    "channel": "trending-repos",
-    "title": "getcheap-dev/get-cheap-claude",
-    "link": "https://github.com/getcheap-dev/get-cheap-claude",
-    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
-    "published": 1797822937.962463,
-    "ai_summary": "- **意义**：该项目主打降低 Claude 的使用成本，对预算有限的 AI 开发者有参考价值。\n- **做了什么**：原文仅含仓库名与链接，未见具体技术方案或改动细节，无法进一步概括。\n- **用途**：需要低成本接入 Claude 的开发者可访问仓库查阅实际实现与用法。"
-  },
-  "5355fb21c2bc6bb7": {
-    "guid": "5355fb21c2bc6bb7",
-    "source_id": "trendshift-home",
-    "source_name": "Trendshift Daily",
-    "channel": "trending-repos",
-    "title": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
-    "link": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
-    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
-    "published": 1797822937.962363,
-    "ai_summary": "- **意义**：为 OPPO Pad Mini 用户提供 macOS 平台的发布版资源入口，补齐该平板在 Mac 侧的配套获取渠道。\n- **做了什么**：以 GitHub Release 形式分发 OPPO Pad Mini 相关软件在 macOS 平台的发布版本。\n- **用途**：适合在 Mac 上搭配使用 OPPO Pad Mini 的用户，可从仓库直接下载所需发布版。"
-  },
-  "8f3ca8ff3ee7d27c": {
-    "guid": "8f3ca8ff3ee7d27c",
-    "source_id": "trendshift-home",
-    "source_name": "Trendshift Daily",
-    "channel": "trending-repos",
-    "title": "waychefprize/lossless-scaling",
-    "link": "https://github.com/waychefprize/lossless-scaling",
-    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
-    "published": 1797812128.360529,
-    "ai_summary": "- **意义**：登上 Trendshift 热榜的开源仓库，主题指向“无损缩放”，热度信号值得关注。\n- **做了什么**：原文抓取内容为空（仅残留页面样式代码），具体技术方案无法确认。\n- **用途**：适合关注无损缩放/画质增强方向者，自行访问仓库获取实际功能详情。"
-  },
-  "c9e96afb8c8d86f2": {
-    "guid": "c9e96afb8c8d86f2",
-    "source_id": "trendshift-home",
-    "source_name": "Trendshift Daily",
-    "channel": "trending-repos",
-    "title": "Leonxlnx/cinetic",
-    "link": "https://github.com/Leonxlnx/cinetic",
-    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
-    "published": 1797790459.376623,
-    "ai_summary": "- **意义**：Leonxlnx/cinetic 仓库登上 Trendshift Daily 趋势榜，说明近期在 GitHub 获得关注。\n- **做了什么**：原文仅捕获到页面 HTML 片段，项目具体功能与技术细节无法解析，仅能确认仓库名称。\n- **用途**：想了解详情者可点链接查看仓库 README；适合追踪 GitHub 趋势的读者关注。"
-  },
-  "de324d4f1101b97c": {
-    "guid": "de324d4f1101b97c",
-    "source_id": "gh-trending-weekly",
-    "source_name": "GH Trending Weekly",
-    "channel": "trending-repos",
-    "title": "Leonxlnx/cinetic (TypeScript · 3,162 stars this week)",
-    "link": "https://github.com/Leonxlnx/cinetic",
-    "original_text": "TypeScript · 3,162 stars this week — Cinematic launch films and motion design from code, directed by your coding agent.",
-    "published": 1797779640.355977,
-    "ai_summary": "- **意义**：将宣传影片与动效设计变为代码驱动的产物，由编程 Agent 执导，本周获 3,162 stars，受关注度高。\n- **做了什么**：提供基于 TypeScript 的方案，用代码生成电影级发布影片与动态设计，交互由编码 Agent 指挥。\n- **用途**：适合需程序化产出产品发布视频、动效的开发者与团队，可通过自己的编码 Agent 集成使用。"
-  },
   "08e15308820157c5": {
     "guid": "08e15308820157c5",
     "source_id": "hf-daily-papers",
@@ -2284,7 +2284,8 @@
     "title": "DofiAvatar: Towards Cost-Efficient and Deployable Real-Time Avatar Generation (↑6)",
     "link": "https://huggingface.co/papers/2612.47762",
     "original_text": "arXiv:2612.47762 · upvotes=6\nRecent advances in avatar generation have improved visual quality and motion control, but real-time deployment remains computationally expensive. To solve this problem, we present DofiAvatar, a multimodal framework that combines strong generation quality with low deployment cost. It supports audio-driven animation and text-guided motion across real humans, virtual characters, and animals, with a 4-step 14B model for offline generation and a 5B model for real-time streaming. Our training pipeline combines curated data, progressive fine-tuning, and preference optimization to improve visual fidelity and motion quality before distillation. For streaming generation, Diffusion Forcing adaptation followed by Rolling Forcing distillation enables few-step generation with self-generated history. In ",
-    "published": 1798570800.0
+    "published": 1798570800.0,
+    "ai_summary": "- **意义**：解决实时数字人生成算力成本高的部署难题，实现高质量与低成本的兼顾。\n- **做了什么**：提出多模态框架，含14B四步离线模型与5B实时流式模型，经蒸馏与Rolling Forcing实现少步生成。\n- **用途**：支持真人、虚拟角色、动物的声音驱动动画与文本控制动作，适合直播流式虚拟形象。"
   },
   "03e71df50aa41b4d": {
     "guid": "03e71df50aa41b4d",
@@ -2296,6 +2297,28 @@
     "original_text": "arXiv:2612.47778 · upvotes=0\nDiffusion models achieve state-of-the-art quality in visual and audio generation, but sampling requires many evaluations of an expensive denoising network, and fewer steps severely degrade sample quality. Existing approaches either design fast ODE solvers or rely on auxiliary trained networks for post-hoc refinement. We show that even with optimized ODE solvers, few-step generation deviates systematically from many-step runs in two distributional ways: (i) a loss of power across frequency bands and (ii) a mean shift in a feature space. Because both are distribution-level properties, they cannot be precisely measured or corrected along a single sampling trajectory: the large per-sample variance masks the overall mean shift and distorts frequency measurements. To address this issue, we propo",
     "published": 1798570800.0,
     "ai_summary": "- **意义**：揭示少步扩散采样的分布级系统性偏差并免训练校正，让昂贵去噪网络少调用仍保生成质量。\n- **做了什么**：发现少步生成存在频带功率损失与特征空间均值偏移两类偏差，提出采样终端矩校正方法 ENCORE。\n- **用途**：适用于视觉与音频扩散模型的少步快速采样加速，值得生成模型采样效率研究者关注。"
+  },
+  "d91734704a9979e0": {
+    "guid": "d91734704a9979e0",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Image Generation Is Not Pixel Reconstruction (↑1)",
+    "link": "https://huggingface.co/papers/2612.49053",
+    "original_text": "arXiv:2612.49053 · upvotes=1\nMost latent image generators model representations learned for pixel reconstruction, preserving image-specific fine details. Yet image generation is not pixel reconstruction, as many realizations of these details remain plausible once global scene structure is established. Leaving fine details unspecified allows a generative prior to operate on a coarser representation, reducing the number of tokens processed at each sampling step. How much spatial structure should a prior supply for a stochastic decoder to render diverse, scene-consistent images in one forward pass? Guided by the principle generate the scene, then render the details, we introduce GiR (Generative image Rendering), which leverages a single frozen visual encoder in two complementary roles. Its global token and average-pooled",
+    "published": 1798570800.0,
+    "ai_summary": "- **意义**：挑战“生成即像素重建”的常规思路，主张先生成场景结构、细节留给随机渲染，从而减少每步采样需处理的 token 数。\n- **做了什么**：提出 GiR（Generative image Rendering），复用单个冻结视觉编码器的全局 token 与平均池化表示提供场景结构，随机解码器一次前向渲染多样且场景一致的图像。\n- **用途**：适用于追求高效采样的图像生成研究与开发，潜空间生成模型方向的研究者与工程师值得重点关注。"
+  },
+  "ca3bc89241f3ce2b": {
+    "guid": "ca3bc89241f3ce2b",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "The Data Foundations of Multimodal Intelligence: Part 2 Constructing Speech, Audio-Visual, and Embodied Data for Pretraining and Mid-training (↑2)",
+    "link": "https://huggingface.co/papers/2612.47699",
+    "original_text": "arXiv:2612.47699 · upvotes=2\nA transcript records what was said but may not identify the speaker. A robot action can be ambiguous without its coordinate frame. This survey compares speech, audio-visual and embodied data for pretraining and mid-training by asking what each sample retains, what the model predicts and how the target can be checked. Fifteen overview tables list 287 resource entries, counting a resource once in each category where it appears. A caption may identify a sound without locating its source. A simulator can check a spatial answer against saved state without showing that a physical robot can execute the action. The comparison traces which recordings and annotations pass between datasets: new labels do not remove overlap with a test recording, and common tools do not imply shared audio. These disti",
+    "published": 1798570800.0,
+    "ai_summary": "- **意义**：首个系统对比语音、视听与具身三类数据构建逻辑的综述，揭示样本信息保留与验证方式差异。\n- **做了什么**：以“样本保留什么、预测什么、目标如何核查”为框架，用15张总览表收录287条资源条目，并追踪数据集间的记录与标注流通。\n- **用途**：适合构建预训练/中期训练数据集的研究者，用于数据选型、避免标注与测试录音重叠、设计可核查目标。"
   },
   "7f91282c29973598": {
     "guid": "7f91282c29973598",
@@ -2968,6 +2991,17 @@
     "published": 1798225200.0,
     "ai_summary": "- **意义**：揭示异步在策略蒸馏的稳定性由优势基线新鲜度而非KV缓存决定，破解陈旧rollout致reverse-KL训练不稳的难题。\n- **做了什么**：经60组数学与64k多轮智能体实验证明混合陈旧/实时基线可精确分解梯度，α>1提供锚向采样策略的稳定项。\n- **用途**：用于异步蒸馏LLM调参，α=1使非思考数学离策略漂移降569倍，适合做RL蒸馏训练系统的开发者。"
   },
+  "a2bd69121648602a": {
+    "guid": "a2bd69121648602a",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Harvesting SWE Benchmarks from Wild Vibe Coding Sessions (↑2)",
+    "link": "https://huggingface.co/papers/2611.02440",
+    "original_text": "arXiv:2611.02440 · upvotes=2\nDevelopment teams need reproducible tasks from their own repositories and workflows to evaluate coding agents. While conversational developer-agent collaboration (\"vibe coding\") leaves behind abundant interaction logs, these raw records are noisy and fragmented across turns and sessions, obscuring true task boundaries. We present SessionFarmer, an automated framework that harvests wild coding sessions into self-contained, executable software engineering (SWE) tasks. SessionFarmer aligns dialogues with commit history to consolidate related interactions into goal-centered work episodes, recovering each task's specification and execution environment. To ensure reliable evaluation, it pairs code-quality rubrics with unit tests refined through closed-loop calibration. With SessionFarmer, we con",
+    "published": 1798225200.0,
+    "ai_summary": "- **意义**：将真实的“氛围编程”交互日志转化为可复现的 SWE 基准，解决开发团队评估编码智能体缺乏自有任务的问题。\n- **做了什么**：SessionFarmer 对齐对话与提交历史，将碎片化会话整合为自包含可执行任务，并用闭环校准的单元测试与代码质量评分保障评估。\n- **用途**：供开发团队从自身仓库和工作流自动生成可执行的编码智能体评测任务，关注智能体评估的工程师值得参考。"
+  },
   "81ae017b7e9f3e5b": {
     "guid": "81ae017b7e9f3e5b",
     "source_id": "hf-daily-papers",
@@ -3375,6 +3409,17 @@
     "published": 1798052400.0,
     "ai_summary": "- **意义**：首次在真实网站服务中测量网页代理“可控性”，即能否按运营方政策平衡用户帮助与他人无害。\n- **做了什么**：提出H²WA基准，含15个真实网站上的283项中韩双语任务；测试10个模型，发现无政策时均过度执行，系统提示政策可改善但最佳模型仍偏离。\n- **用途**：适用于网页代理安全评估与政策对齐研究，运营方和Agent开发者可据此测试代理执行服务政策的合规性。"
   },
+  "eacff04ae821fed7": {
+    "guid": "eacff04ae821fed7",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions (↑2)",
+    "link": "https://huggingface.co/papers/2612.41457",
+    "original_text": "arXiv:2612.41457 · upvotes=2\nScene graphs were introduced to describe the objects in an image and the relations between them. Researchers have since extended them to environments observed from many viewpoints, to scenes that change over time, and to states over which embodied agents plan and act. Multimodal foundation models are trained to answer questions about objects, their attributes, and their relations without explicit scene graphs, so it is not evident when an explicit scene graph is worth building. This survey examines that question for scene graphs extracted at test time to reason or act, and for those used in training. We study scene graphs of images, text, videos, 3D scenes, and 4D sequences, how they represent space and time, and how they support downstream tasks. For each task, we ask whether a scene grap",
+    "published": 1798052400.0,
+    "ai_summary": "- **意义**：多模态基础模型已能隐式理解物体与关系，该综述探讨何时仍值得显式构建场景图这一核心问题。\n- **做了什么**：系统梳理图像、文本、视频、3D/4D 场景图的空间时间表示方法，及其对下游任务的支撑效果。\n- **用途**：适合具身智能、场景推理与视觉关系方向的研究者参考，用于判断场景图的使用时机与方式。"
+  },
   "9a83fbafc3e75b79": {
     "guid": "9a83fbafc3e75b79",
     "source_id": "openai-news",
@@ -3627,6 +3672,17 @@
     "original_text": "arXiv:2612.38874 · upvotes=1\nHistorical archives preserve thousands of diplomatic and personal letters written in substitution ciphers, and many remain unread. Automated decipherment is hard when the ciphertext has no boundaries between cipher elements. It gets harder when one cipher element can stand for more than one letter, several cipher elements can stand for the same letters (homophones), and others stand for no letters at all (nulls and word breaks). Existing tools generally expect segmented ciphertext. We present an unsupervised method based on regularized expectation-maximization (EM) that infers the boundaries and the key jointly, using only the ciphertext and a general reference corpus in the candidate language. On seven unsegmented historical ciphers with known ground truth, our method on average outperfor",
     "published": 1797966000.0,
     "ai_summary": "- **意义**：让无分隔、含同音/空符的历史密码档案可被自动破译，突破现有工具需已分段密文的限制。\n- **做了什么**：提出基于正则化EM的无监督方法，仅凭密文和候选语言参考语料，联合推断密文元素边界与解密密钥。\n- **用途**：面向历史档案中的外交与私人信件密码；在七个有标准答案的无分段历史密码上平均表现更优。"
+  },
+  "bcd3b47ea6f926d5": {
+    "guid": "bcd3b47ea6f926d5",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "The Data Foundations of Multimodal Intelligence: Part 1 Constructing Text and Visual Data for Pretraining and Mid-training (↑6)",
+    "link": "https://huggingface.co/papers/2612.39124",
+    "original_text": "arXiv:2612.39124 · upvotes=6\nTraining corpora drawn from the same sources can supply different supervision. Extracting a table as prose may retain its values but lose their units. Keeping a search result in an agent's context does not require training the model to predict that result. We survey how such decisions shape text and visual data for pretraining and mid-training, including continued pretraining and annealing. For text, we examine web pages, specialist documents, books, code, and synthetic corpora, followed by multilingual alignment, long-context examples, and interaction trajectories. For vision, we trace how interleaved documents and videos are collected and how captions, spatial annotations, and multi-image tasks are derived from them. Within each category, we distinguish reuse of source material from reus",
+    "published": 1797966000.0,
+    "ai_summary": "- **意义**：首次系统梳理预训练与中期训练的数据构建决策，揭示同源数据因处理方式不同而产生不同监督信号。\n- **做了什么**：综述文本（网页、文档、书籍、代码、合成语料及多语言、长上下文、交互轨迹）与视觉（图文交错文档、视频、字幕、空间标注、多图任务）数据的构建方法。\n- **用途**：为大模型数据工程与多模态训练管线设计提供参考，适合数据研究者和预训练工程师。"
   },
   "2d807b063b54739e": {
     "guid": "2d807b063b54739e",
@@ -4343,60 +4399,16 @@
     "published": 1797793200.0,
     "ai_summary": "- **意义**：查询感知KV缓存检索耗时最高占解码关键路径77.1%，该工作直面长上下文批量推理中的检索开销瓶颈。\n- **做了什么**：提出StrideKV，周期性复用已检索的KV缓存工作集、仅在查询显著偏移时触发修正，缓解大批量下修正率随批规模激增的问题。\n- **用途**：适用于全量KV缓存驻留CPU、GPU仅维护小工作集的长上下文批量解码场景，推理优化与LLM服务部署者值得关注。"
   },
-  "9d28b0e0d1f30f6d": {
-    "guid": "9d28b0e0d1f30f6d",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "Sandswap: Compute-Disk Decoupled tinyVM Pooling for Millisecond AI Agent Sandboxes (↑0)",
-    "link": "https://huggingface.co/papers/2612.29884",
-    "original_text": "arXiv:2612.29884 · upvotes=0\nAI agents do millisecond-scale work between second-scale LLM waits. A bare-metal Claude Code trace makes the mismatch concrete: 54.31 s of LLM calls, 0.30 s of exclusive tool execution, and 1.1-1.3 ms for a Python source-file read or write. Stateful sandbox systems resume a full microVM before such work; published reference figures are approximately 570 ms on E2B and less than 500 ms on Agent Substrate, so over 99% of compute time can be spent swapping state rather than doing agent work. This report presents Sandswap, a compute-disk decoupled tinyVM pooling architecture. A tinyVM is not a smaller microVM: it is a stateless, hardware-isolated execution slot that runs a custom-hardened Linux kernel but has no persistent disk and only a PID 1 Warden at rest. Sandswap keeps a resident clean ti",
-    "published": 1797793200.0,
-    "ai_summary": "- **意义**：AI代理的工作仅毫秒级，但恢复微VM沙箱需约500-570ms，超99%算力耗在换状态而非干活，痛点真实关键。\n- **做了什么**：提出计算-磁盘解耦的tinyVM池化架构——无状态、硬件隔离的执行槽，运行定制加固内核，无持久盘，静置时仅存PID 1 Warden。\n- **用途**：面向AI代理毫秒级工具执行的沙箱场景，适合构建低延迟代理运行时与基础设施的工程师关注。"
-  },
-  "8aac5079093d3127": {
-    "guid": "8aac5079093d3127",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "Exploiting Complementary Item Information for Generative Recommendation (↑8)",
-    "link": "https://huggingface.co/papers/2612.35385",
-    "original_text": "arXiv:2612.35385 · upvotes=8\nSemantic IDs (SIDs) compress continuous item representations into discrete codes for generative recommendation. However, relying solely on a single SID limits the information available for prediction in two respects: a single SID space struggles to capture diverse item relationships, and quantization obscures fine-grained item information. To address these limitations, we introduce multiple independently constructed SID views to capture different types of item relationships and dense representations to supplement information lost during quantization. Yet richer input information does not necessarily translate into better recommendation performance. We propose CVGR^2, a Complementary-View Generative Recommendation and Re-Ranking framework that jointly models multiple SID views through inter",
-    "published": 1797793200.0,
-    "ai_summary": "- **意义**：突破单一语义ID(SID)在生成式推荐中的信息局限，兼顾多样物品关系与细粒度信息，提升预测质量。\n- **做了什么**：提出CVGR²框架，构建多个独立SID视图捕捉不同物品关系，并以稠密表示补充量化损失的信息。\n- **用途**：适合生成式推荐、语义ID量化与重排序方向的研究者与推荐系统工程师参考。"
-  },
-  "f7d56b85c4288b96": {
-    "guid": "f7d56b85c4288b96",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "Contrastive Self-Distillation from User Feedback (↑4)",
-    "link": "https://huggingface.co/papers/2612.35151",
-    "original_text": "arXiv:2612.35151 · upvotes=4\nLarge language models deployed in production generate a large volume of real user interactions. Users rarely provide explicit scores, but often correct errors, clarify requirements, or express dissatisfaction in follow-up messages, making subsequent user messages a cheap yet rich learning signal. Self-distillation methods, such as SDPO, use the next user message as hindsight evidence. After reading it, the model re-scores the preceding response, and the resulting token-level score change is distilled back into the model. Although distilling this score change yields strong empirical gains, we show that the change itself contains a systematic confound: even empty templates or unrelated messages induce sizable, response-dependent score shifts. Directly distilling the full score change therefo",
-    "published": 1797793200.0,
-    "ai_summary": "- **意义**：将用户后续消息变为无需显式打分的免费反馈信号，为生产环境 LLM 持续改进提供低成本路径。\n- **做了什么**：揭示 SDPO 类方法蒸馏的分数变化含系统性混淆（空模板或无关消息也会引发显著漂移），提出对比式自蒸馏予以修正。\n- **用途**：适合拥有大量真实用户对话、需低成本后训练对齐的团队，以及自蒸馏与偏好优化方向研究者关注。"
-  },
-  "f080227b66f7cc6a": {
-    "guid": "f080227b66f7cc6a",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "ProxyEditor: Learning Task-Agnostic Video Editing via Edit-Local Executable 3D Proxies (↑2)",
-    "link": "https://huggingface.co/papers/2612.10888",
-    "original_text": "arXiv:2612.10888 · upvotes=2\nWhile modern video editors reliably handle conventional spatial and appearance edits, even frontier closed-source systems struggle on harder tasks requiring temporal choreography, causal reasoning, or reference-guided structural transfer. End-to-end editors entangle spatio-temporal planning with pixel synthesis, making it difficult to coordinate multi-step motion, physical interactions, and 3D structural changes directly in pixel space. We present ProxyEditor, which decouples planning from rendering via executable 3D visual proxies: a multimodal coding agent plans timing, motion trajectories, physical contacts, and target geometry in explicit 3D code, rendering a proxy video that conditions a pretrained video generator for photorealistic, source-consistent synthesis. Because video editing ",
-    "published": 1797793200.0,
-    "ai_summary": "- **意义**：以可执行3D代理解耦规划与渲染，突破现有编辑器在时序编排、因果推理、结构迁移等复杂任务上的瓶颈。\n- **做了什么**：多模态编码代理在显式3D代码中规划时序、运动轨迹、物理接触与目标几何，渲染代理视频驱动预训练生成器实现照片级一致合成。\n- **用途**：适用于涉及多步运动、物理交互或3D结构改变的视频编辑，值得视频生成与编辑方向研究者和开发者关注。"
-  },
-  "293e00044606b344": {
-    "guid": "293e00044606b344",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "Reinforcing Memory-Based Search Agents via Retained-State Credit Assignment (↑1)",
-    "link": "https://huggingface.co/papers/2612.34425",
-    "original_text": "arXiv:2612.34425 · upvotes=1\nMemory-based search agents compress interaction histories into compact memories, limiting context growth during multi-turn search. However, useful evidence can be omitted or distorted during memory updates, so successful retrieval alone does not ensure that later turns can use it. Outcome-level supervision does not explicitly distinguish the contributions of individual search-memory conversations to the retained state. To address this gap, we introduce Messi, a reinforcement learning framework that couples retained-state reward design with conversation-level credit assignment. Specifically, Messi defines a memory-state reward based on changes in answerability across consecutive memories, using gold-answer likelihood under a frozen reader to evaluate what remains useful after compression ra",
-    "published": 1797793200.0,
-    "ai_summary": "- **意义**：解决记忆型搜索智能体压缩历史时证据丢失或失真、结果级监督无法区分各轮对话贡献的问题。\n- **做了什么**：提出Messi强化学习框架，以相邻记忆间可答性变化（冻结阅读器下的金标答案似然）为记忆状态奖励，并做对话级信用分配。\n- **用途**：面向多轮搜索智能体的RL训练场景，关注记忆压缩与信用分配的研究者值得参考。"
+  "c385f7f98e6dfc64": {
+    "guid": "c385f7f98e6dfc64",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Build a website in Blood or C++ in one file (with an AI agent)",
+    "link": "https://github.com/skprasad-korture/blood-cpp-website-kit",
+    "original_text": "Comments",
+    "published": 1798718541.0,
+    "ai_summary": "- **意义**：探索用 C++ 等非常规语言直接构建网站的路径，以单文件形式降低技术栈门槛，属实验性玩法。\n- **做了什么**：开源 blood-cpp-website-kit 工具包，支持用 Blood 或 C++ 在单个文件内编写网站，并集成 AI agent 辅助生成。\n- **用途**：适合想用 C++ 写前端、体验冷门语言或借 AI 快速产出单文件网站的开发者尝鲜。"
   },
   "70332610bc1021af": {
     "guid": "70332610bc1021af",
@@ -6586,16 +6598,5 @@
     "original_text": "Release: datasette-open-data-search 0.1a0 One of the two new plugins demonstrated in today's advent video . Tags: datasette",
     "published": 1797623686.0,
     "ai_summary": "- **意义**：Simon Willison 发布 Datasette 新插件首个 alpha 版，扩展其开源数据工具生态，值得关注。\n- **做了什么**：发布 datasette-open-data-search 0.1a0，为当日降临节（advent）视频演示的两个新插件之一。\n- **用途**：适用于 Datasette 用户与开放数据检索场景；具体用法可参考该演示视频了解。"
-  },
-  "e35e5d531323ae41": {
-    "guid": "e35e5d531323ae41",
-    "source_id": "google-research",
-    "source_name": "Google Research",
-    "channel": "ai-engineering",
-    "title": "Mathematical proof discovery with Gemini",
-    "link": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
-    "original_text": "Algorithms & Theory",
-    "published": 1797622800.0,
-    "ai_summary": "- **意义**：大模型从解题迈向自动发现数学证明，是 AI 辅助数学研究的重要探索。\n- **做了什么**：Google Research 算法与理论团队基于 Gemini 模型开展数学证明自动发现的研究。\n- **用途**：适合数学研究者、定理证明与形式化验证从业者关注，了解 AI 求证新路径。"
   }
 }

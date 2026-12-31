@@ -5,8 +5,71 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml</link>
     <description>精选 AI 一手信源与趋势仓库订阅源（Trendshift / GitHub Trending / HF Daily Papers / 模型与工程博客），每条保留原文并附 GLM-5.3-Flash 结构化中文导读。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 31 Dec 2026 09:52:23 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 12:52:28 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[GH Trending Weekly] BitterSecurity/Decepticon (Python · 8,483 stars this week)</title>
+      <link>https://github.com/BitterSecurity/Decepticon</link>
+      <guid isPermaLink="false">65731ccc7ce88a08</guid>
+      <pubDate>Thu, 31 Dec 2026 12:48:41 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：GitHub 周趋势 8,483 星的自主黑客代理，标志红队攻防向 Agent 自动化演进，值得安全圈关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：BitterSecurity 开源的 Python 项目，定位为面向红队的自主化渗透攻击代理。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合授权环境下的红队演练；红队工程师与安全研究人员值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Weekly）· <a href='https://github.com/BitterSecurity/Decepticon'>查看原文 ↗</a></p><p style='margin:0'>Python · 8,483 stars this week — Autonomous Hacking Agent for Red Team</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Weekly] opendatalab/MinerU (Python · 3,770 stars this week)</title>
+      <link>https://github.com/opendatalab/MinerU</link>
+      <guid isPermaLink="false">7aaca34d78bb6c8c</guid>
+      <pubDate>Thu, 31 Dec 2026 12:48:41 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：高质量文档解析是 LLM 数据摄入的关键环节，该项目本周获 3,770 星，受关注度极高。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：将 PDF、Office 等复杂文档转换为 LLM 可直接使用的 Markdown/JSON 格式。</p>
+<p style='margin:4px 0'><strong>用途</strong>：面向 Agentic 工作流的文档预处理，RAG 与 Agent 开发者可优先关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Weekly）· <a href='https://github.com/opendatalab/MinerU'>查看原文 ↗</a></p><p style='margin:0'>Python · 3,770 stars this week — Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] hatchet-dev/hatchet (Go · 22 stars today)</title>
+      <link>https://github.com/hatchet-dev/hatchet</link>
+      <guid isPermaLink="false">dbcc4ccbac876eb3</guid>
+      <pubDate>Thu, 31 Dec 2026 12:48:39 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：开源的 Go 编排引擎，为后台任务与 AI 代理提供统一的持久化工作流管理方案。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：发布 hatchet 项目（Go 实现），支持后台任务调度、AI 代理编排及持久化工作流执行。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合需要可靠运行长时任务、AI 代理流程的后端与 AI 工程团队，GitHub 今日获 22 星。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/hatchet-dev/hatchet'>查看原文 ↗</a></p><p style='margin:0'>Go · 22 stars today — 🪓 An orchestration engine for background tasks, AI agents, and durable workflows</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] firecrawl/firecrawl (TypeScript · 1,192 stars today)</title>
+      <link>https://github.com/firecrawl/firecrawl</link>
+      <guid isPermaLink="false">1131d4007bdb77c3</guid>
+      <pubDate>Thu, 31 Dec 2026 12:48:39 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为 AI 智能体提供“知识基础设施”，是让智能体接入外部信息的关键一层。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：Firecrawl 将智能体连接到网络，并接入其“万物库”Alexandria。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合构建需要联网获取知识的智能体开发者；TypeScript 项目，今日获 1,192 stars。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/firecrawl/firecrawl'>查看原文 ↗</a></p><p style='margin:0'>TypeScript · 1,192 stars today — Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] soxoj/maigret (Python · 134 stars today)</title>
+      <link>https://github.com/soxoj/maigret</link>
+      <guid isPermaLink="false">2b3e43373ad044c8</guid>
+      <pubDate>Thu, 31 Dec 2026 12:48:39 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：GitHub 热门（今日 134 星）开源 OSINT 工具，可通过用户名跨海量站点收集个人档案信息。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：基于 Python 构建，输入一个用户名即可从约 3 万个网站检索并汇总该用户的账号与档案信息。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于安全调查、社工信息核实、隐私自检等场景，适合 OSINT 研究者与安全从业者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/soxoj/maigret'>查看原文 ↗</a></p><p style='margin:0'>Python · 134 stars today — 🕵️‍♂️ Collect a dossier on a person by username from 30K websites</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] KeygraphHQ/shannon (TypeScript · 178 stars today)</title>
+      <link>https://github.com/KeygraphHQ/shannon</link>
+      <guid isPermaLink="false">8513117a9c6327ab</guid>
+      <pubDate>Thu, 31 Dec 2026 12:48:39 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：GitHub 今日热榜项目（178 stars），用 AI 在漏洞进入生产环境前主动发现并实证，改变被动防御模式。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：TypeScript 实现的 AI 渗透测试工具，分析源码、识别攻击向量，并执行真实漏洞利用以证明风险。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于 Web 应用与 API 的上线前安全测试，适合安全团队及开发者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/KeygraphHQ/shannon'>查看原文 ↗</a></p><p style='margin:0'>TypeScript · 178 stars today — Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Build a website in Blood or C++ in one file (with an AI agent)</title>
+      <link>https://github.com/skprasad-korture/blood-cpp-website-kit</link>
+      <guid isPermaLink="false">c385f7f98e6dfc64</guid>
+      <pubDate>Thu, 31 Dec 2026 12:02:21 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：探索用 C++ 等非常规语言直接构建网站的路径，以单文件形式降低技术栈门槛，属实验性玩法。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：开源 blood-cpp-website-kit 工具包，支持用 Blood 或 C++ 在单个文件内编写网站，并集成 AI agent 辅助生成。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合想用 C++ 写前端、体验冷门语言或借 AI 快速产出单文件网站的开发者尝鲜。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/skprasad-korture/blood-cpp-website-kit'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[Trendshift Daily] janestreet/agent_skills</title>
       <link>https://github.com/janestreet/agent_skills</link>
@@ -523,7 +586,9 @@ Multi-turn reasoning agents must coordinate information gathering and action exe
       <link>https://huggingface.co/papers/2612.47762</link>
       <guid isPermaLink="false">0d4fc5e09c509bb5</guid>
       <pubDate>Tue, 29 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.47762'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.47762 · upvotes=6
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：解决实时数字人生成算力成本高的部署难题，实现高质量与低成本的兼顾。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出多模态框架，含14B四步离线模型与5B实时流式模型，经蒸馏与Rolling Forcing实现少步生成。</p>
+<p style='margin:4px 0'><strong>用途</strong>：支持真人、虚拟角色、动物的声音驱动动画与文本控制动作，适合直播流式虚拟形象。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.47762'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.47762 · upvotes=6
 Recent advances in avatar generation have improved visual quality and motion control, but real-time deployment remains computationally expensive. To solve this problem, we present DofiAvatar, a multimodal framework that combines strong generation quality with low deployment cost. It supports audio-driven animation and text-guided motion across real humans, virtual characters, and animals, with a 4-step 14B model for offline generation and a 5B model for real-time streaming. Our training pipeline combines curated data, progressive fine-tuning, and preference optimization to improve visual fidelity and motion quality before distillation. For streaming generation, Diffusion Forcing adaptation followed by Rolling Forcing distillation enables few-step generation with self-generated history. In </p></div>]]></description>
     </item>
     <item>
@@ -535,6 +600,26 @@ Recent advances in avatar generation have improved visual quality and motion con
 <p style='margin:4px 0'><strong>做了什么</strong>：发现少步生成存在频带功率损失与特征空间均值偏移两类偏差，提出采样终端矩校正方法 ENCORE。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适用于视觉与音频扩散模型的少步快速采样加速，值得生成模型采样效率研究者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.47778'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.47778 · upvotes=0
 Diffusion models achieve state-of-the-art quality in visual and audio generation, but sampling requires many evaluations of an expensive denoising network, and fewer steps severely degrade sample quality. Existing approaches either design fast ODE solvers or rely on auxiliary trained networks for post-hoc refinement. We show that even with optimized ODE solvers, few-step generation deviates systematically from many-step runs in two distributional ways: (i) a loss of power across frequency bands and (ii) a mean shift in a feature space. Because both are distribution-level properties, they cannot be precisely measured or corrected along a single sampling trajectory: the large per-sample variance masks the overall mean shift and distorts frequency measurements. To address this issue, we propo</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Image Generation Is Not Pixel Reconstruction (↑1)</title>
+      <link>https://huggingface.co/papers/2612.49053</link>
+      <guid isPermaLink="false">d91734704a9979e0</guid>
+      <pubDate>Tue, 29 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：挑战“生成即像素重建”的常规思路，主张先生成场景结构、细节留给随机渲染，从而减少每步采样需处理的 token 数。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出 GiR（Generative image Rendering），复用单个冻结视觉编码器的全局 token 与平均池化表示提供场景结构，随机解码器一次前向渲染多样且场景一致的图像。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于追求高效采样的图像生成研究与开发，潜空间生成模型方向的研究者与工程师值得重点关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.49053'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.49053 · upvotes=1
+Most latent image generators model representations learned for pixel reconstruction, preserving image-specific fine details. Yet image generation is not pixel reconstruction, as many realizations of these details remain plausible once global scene structure is established. Leaving fine details unspecified allows a generative prior to operate on a coarser representation, reducing the number of tokens processed at each sampling step. How much spatial structure should a prior supply for a stochastic decoder to render diverse, scene-consistent images in one forward pass? Guided by the principle generate the scene, then render the details, we introduce GiR (Generative image Rendering), which leverages a single frozen visual encoder in two complementary roles. Its global token and average-pooled</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] The Data Foundations of Multimodal Intelligence: Part 2 Constructing Speech, Audio-Visual, and Embodied Data for Pretraining and Mid-training (↑2)</title>
+      <link>https://huggingface.co/papers/2612.47699</link>
+      <guid isPermaLink="false">ca3bc89241f3ce2b</guid>
+      <pubDate>Tue, 29 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：首个系统对比语音、视听与具身三类数据构建逻辑的综述，揭示样本信息保留与验证方式差异。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：以“样本保留什么、预测什么、目标如何核查”为框架，用15张总览表收录287条资源条目，并追踪数据集间的记录与标注流通。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合构建预训练/中期训练数据集的研究者，用于数据选型、避免标注与测试录音重叠、设计可核查目标。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.47699'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.47699 · upvotes=2
+A transcript records what was said but may not identify the speaker. A robot action can be ambiguous without its coordinate frame. This survey compares speech, audio-visual and embodied data for pretraining and mid-training by asking what each sample retains, what the model predicts and how the target can be checked. Fifteen overview tables list 287 resource entries, counting a resource once in each category where it appears. A caption may identify a sound without locating its source. A simulator can check a spatial answer against saved state without showing that a physical robot can execute the action. The comparison traces which recordings and annotations pass between datasets: new labels do not remove overlap with a test recording, and common tools do not imply shared audio. These disti</p></div>]]></description>
     </item>
     <item>
       <title>[HN Show] Show HN: Tilted Pint, a browser tribute to 1983's arcade game Ice Cold Beer</title>
@@ -832,93 +917,6 @@ Diffusion models achieve state-of-the-art quality in visual and audio generation
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Meta 研究团队开源音乐源分离模型 Stem Fission，为音频 AI 领域提供新的分离方案。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：在 GitHub 发布该模型代码，实现从混合音乐中分离出独立音源（stems）。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合音乐制作、remix、音频分析及源分离研究者，可直接从仓库获取使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/facebookresearch/stem-fission'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Learn to crew and skipper a yacht - theory and 3D simulated exercises</title>
-      <link>https://yacht-simulator.up.railway.app</link>
-      <guid isPermaLink="false">db9ca6b74b9cce01</guid>
-      <pubDate>Mon, 28 Dec 2026 20:35:37 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：用在线 3D 模拟降低游艇驾驶学习门槛，可在虚拟环境中先行练习操船。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：上线浏览器版游艇模拟器，结合理论讲解与 3D 模拟练习两种学习方式。</p>
-<p style='margin:4px 0'><strong>用途</strong>：想学习担任船长或船员角色的新手，打开网页即可进行模拟操船训练。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://yacht-simulator.up.railway.app'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Weight-space pruning - LLM agents prune models by editing weights</title>
-      <link>https://research.bioscope.ai/posts/agentic-weight-space-pruning/</link>
-      <guid isPermaLink="false">593cd3d4503bc7ee</guid>
-      <pubDate>Mon, 28 Dec 2026 20:29:28 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：让 LLM 智能体直接在权重空间执行剪枝，为模型压缩提供了一条自动化、智能体驱动的新路径。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：展示了一种&quot;智能体权重空间剪枝&quot;方法，由 LLM 智能体通过直接编辑模型权重来完成剪枝。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合关注模型压缩、部署小型化及 LLM 智能体应用的工程师与研究者参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://research.bioscope.ai/posts/agentic-weight-space-pruning/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Denkink – the smoothest infinite canvas on the Mac, P2P and with agents</title>
-      <link>https://denkink.app/</link>
-      <guid isPermaLink="false">3b558cb384e305c0</guid>
-      <pubDate>Mon, 28 Dec 2026 20:02:24 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：一款将无限画布、P2P 连接与 AI 智能体结合的 Mac 应用，探索更流畅的本地优先思考与协作方式。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：发布 Denkink，主打 Mac 上最流畅的无限画布体验，支持 P2P 互联并可接入智能体。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合在 Mac 上进行头脑风暴、可视化梳理思路，或希望脱离中心服务器直接协作的用户。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://denkink.app/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] ChangeJEPA: Learning and Planning in the Space of Changes (↑3)</title>
-      <link>https://huggingface.co/papers/2612.32781</link>
-      <guid isPermaLink="false">cfb51d547eb45a2c</guid>
-      <pubDate>Mon, 28 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：理论上证明规划任务中只需预测任务相关的“变化”即可获得与预测完整未来状态相同的决策与排序，简化世界模型。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出 ChangeJEPA，一个在几何变化空间中学习与规划的世界模型，训练时仅用视觉观测和动作序列预测变化而非静态特征。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用于几何规划类智能体任务；关注世界模型效率与 JEPA 改进的研究者值得参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.32781'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.32781 · upvotes=3
-A world model for planning should focus its predictive capacity on the changes that determine whether an agent reaches its goal. Joint-embedding predictive architectures (JEPAs) abstract away pixel-level detail, yet predicting future embeddings can still reward a model for reproducing static scene features that do little to distinguish the outcomes of different actions. We theoretically show that, for a class of geometric planning tasks, predicting task-relevant changes alone is sufficient to recover the same plan rankings and optimal decisions as predicting full future states. Building on this result, we introduce ChangeJEPA, a world model that learns and plans in the same space of geometric changes. During training, ChangeJEPA uses visual observations and action sequences to predict only</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] TFM-Rank: Efficient In-Context Learning to Rank with Tabular Foundation Models (↑6)</title>
-      <link>https://huggingface.co/papers/2612.46070</link>
-      <guid isPermaLink="false">8d5e17292eb7a0d4</guid>
-      <pubDate>Mon, 28 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：突破表格基础模型上下文窗口受限问题，使其可用于大规模搜索与推荐的排序任务。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出TFM-Rank，组合自适应查询聚类、锚定压缩构建紧凑可复用上下文，及成对偏好训练的共享排序适配器。</p>
-<p style='margin:4px 0'><strong>用途</strong>：面向大规模搜索与推荐排序场景；无需训练可选用TFM-Rank Lite，适合推荐/检索系统开发者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.46070'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.46070 · upvotes=6
-Tabular foundation models (TFMs) enable in-context learning to rank, but their limited context windows hinder applications in large-scale search and recommendation. Per-query retrieval preserves local relevance but repeatedly encodes overlapping historical data, whereas a single shared context sacrifices query specificity. To address this trade-off, we propose TFM-Rank, which combines three components: (i) Adaptive Query Clustering to group historical queries with similar candidate features, (ii) Anchored Compression to construct compact, reusable contexts that preserve within-query relevance contrasts, and (iii) a Shared Ranking Adapter trained on pairwise preferences to refine the frozen TFM&#x27;s predictions. We also introduce TFM-Rank Lite, a training-free variant that omits the adapter an</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] PixelWorld: Physically Consistent Video Generation with Pixel Programming (↑14)</title>
-      <link>https://huggingface.co/papers/2612.47147</link>
-      <guid isPermaLink="false">76d243ab4809dcdd</guid>
-      <pubDate>Mon, 28 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：跳过3D仿真与扩散渲染的失真环节，用像素编程从源头保证视频的物理一致性。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出免训练的PixelWorld：LLM写并执行Python代码计算场景动力学、直接输出RGB帧，无需物理引擎、渲染器或扩散模型。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合对物理一致性要求高的视频生成场景；AI视频生成与物理建模研究者最值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.47147'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.47147 · upvotes=14
-Video generators produce visually realistic videos, yet still struggle with physical consistency. To better model physics, recent hybrid approaches decouple 3D simulation from diffusion rendering, but 3D scene construction can distort geometry or materials and downstream diffusion can still alter the prescribed motion. We observe that LLMs can write code not only to model a scene and its physical dynamics, but also to directly output the resulting RGB frames. Building on this observation, we introduce PixelWorld, a simple, training-free framework for pixel programming, in which an LLM writes and executes Python code to compute scene dynamics and output raw RGB frames directly, without external physics engines, 3D renderers, or diffusion models. Across 9 benchmarks covering physical video, </p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] MemGist: Towards Autonomous Hybrid Memory for Large Language Models (↑10)</title>
-      <link>https://huggingface.co/papers/2612.45943</link>
-      <guid isPermaLink="false">f791838ded4deef6</guid>
-      <pubDate>Mon, 28 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：针对原生记忆架构的信息丢失与策略僵化两大痛点，提出混合记忆与自主管理的新方向。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：将历史信息编码进所选记忆 token 的上下文隐状态，兼顾混合表征与端到端可训练的自主记忆管理。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用于长期对话与长程智能体任务；LLM 记忆机制研究者值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.45943'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.45943 · upvotes=10
-The growing use of large language models (LLMs) in long-term interactions and long-horizon agentic tasks calls for efficient and reliable memory mechanisms. Recent work has explored native memory architectures that integrate memory operations into the LLM&#x27;s own computation, enabling efficient and end-to-end trainable memory management. However, existing native memory architectures often suffer from information loss due to latent compression and limited adaptability due to predefined memory management strategies. To address these challenges, we propose MemGist, a native memory architecture featuring hybrid memory representations and autonomous memory management. MemGist encodes historical information into contextualized hidden states of selected memory tokens that serve both as compact work</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Robota-PD: Compressing Reasoning and Accelerating Training in Robot-Use Agents via Privileged Distillation (↑1)</title>
-      <link>https://huggingface.co/papers/2612.46308</link>
-      <guid isPermaLink="false">d744c331ff83e640</guid>
-      <pubDate>Mon, 28 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：解决VLM机器人智能体长思维链拖慢每步控制、强化学习训练昂贵的问题，同时压缩推理并加速训练。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：纯RL中同源VLM师生同起点，教师凭更高推理量或仿真真值仅经奖励与优势指导学生；Fast版思考token减2.5-2.7倍。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合机器人智能体研发者，用于压缩现有智能体推理（LIBERO 13.3%→46.3%）或从纯RGB训练新智能体。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.46308'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.46308 · upvotes=1
-Robot-use agents place a vision-language model (VLM) inside the control loop, where long chains of thought slow each step and reinforcement learning (RL) is expensive. We introduce Robota-PD, a privileged distillation method that reduces both costs within pure RL. A student and a frozen teacher from the same VLM family start from the same state. The teacher holds a privilege, either higher reasoning effort or simulator ground truth, and influences the student only through rewards and advantages. Robota-PD-Fast shortens the reasoning of an existing agent: low-effort success rises from 13.3% to 46.3% on LIBERO and from 17.7% to 29.3% on zero-shot RoboDojo, with 2.5-2.7x fewer thinking tokens per turn. Robota-PD-Lite trains a new agent through an explicit perception harness. From RGB alone, i</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] LossSlice: Decoupling Context Access from Token Updates in Shared-KV Transformers (↑11)</title>
-      <link>https://huggingface.co/papers/2612.46746</link>
-      <guid isPermaLink="false">4e49f9f9ad1eb01f</guid>
-      <pubDate>Mon, 28 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：多轮智能体训练中仅9–15%位置产生损失却需逐层全量更新，该工作证明上下文访问与token更新可解耦，显著降低训练开销。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出LossSlice，借助Shared-KV让上层复用下层KV读上下文，从监督位置回溯依赖并分片到多GPU，仅更新监督位置且参数梯度不丢。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合多轮工具调用场景的大模型微调；Gemma-4-E4B上三个epoch微调提速1.47倍（搜索）/1.37倍（编码），训练工程团队值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.46746'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.46746 · upvotes=11
-In multi-turn agent training, short actions alternate with long tool outputs. Only 9--15% of positions contribute to the loss in two agent corpora, yet later predictions can depend on the entire preceding context. We show that retaining access to this context does not require updating every position at every layer. In Shared-KV Transformers, upper layers can read keys and values (KV) computed by lower layers. We introduce LossSlice, which traces dependencies from supervised positions and distributes the remaining work across GPUs. When upper layers read context solely through shared KV, LossSlice preserves all parameter gradients while updating only supervised positions in those layers. On Gemma-4-E4B, this speeds up three epochs of fine-tuning by 1.47times on search and 1.37times on codin</p></div>]]></description>
     </item>
   </channel>
 </rss>

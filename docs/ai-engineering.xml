@@ -5,8 +5,17 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml</link>
     <description>Simon Willison / Lil'Log / Anthropic Eng / DeepMind / Google Research / BAIR / TLDR AI / Ollama / HN / r/LocalLLaMA</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 31 Dec 2026 09:52:23 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 12:52:28 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[HN Show] Show HN: Build a website in Blood or C++ in one file (with an AI agent)</title>
+      <link>https://github.com/skprasad-korture/blood-cpp-website-kit</link>
+      <guid isPermaLink="false">c385f7f98e6dfc64</guid>
+      <pubDate>Thu, 31 Dec 2026 12:02:21 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：探索用 C++ 等非常规语言直接构建网站的路径，以单文件形式降低技术栈门槛，属实验性玩法。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：开源 blood-cpp-website-kit 工具包，支持用 Blood 或 C++ 在单个文件内编写网站，并集成 AI agent 辅助生成。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合想用 C++ 写前端、体验冷门语言或借 AI 快速产出单文件网站的开发者尝鲜。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/skprasad-korture/blood-cpp-website-kit'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[HN Show] Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP</title>
       <link>https://github.com/sunmodza/picgrep</link>
@@ -537,15 +546,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：把 FreeRDP 搬进浏览器，无需装客户端即可在网页中直接访问 Linux 桌面。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：基于 FreeRDP 实现的 Web 版远程桌面客户端，通过浏览器呈现 Linux 远程桌面。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合需要临时或免安装远程连入 Linux 桌面的用户，浏览器输入地址即可使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://alfanick.github.io/FreeRDP/Web/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: gpucc – An experimental fully GPU-based C compiler</title>
-      <link>https://github.com/kklemon/gpucc</link>
-      <guid isPermaLink="false">61314ec330c3d1ad</guid>
-      <pubDate>Sun, 27 Dec 2026 22:56:12 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：挑战“编译器只能跑在 CPU 上”的惯例，探索将 C 编译全流程搬到 GPU 执行的可能性。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：作者发布了 gpucc，一个实验性的完全基于 GPU 的 C 编译器，代码已开源在 GitHub。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合对编译器实现和 GPU 通用计算感兴趣的开发者；实验性质，可克隆试用或参与改进。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/kklemon/gpucc'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
   </channel>
 </rss>

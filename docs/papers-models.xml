@@ -5,7 +5,7 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml</link>
     <description>Hugging Face Daily Papers + HF Blog + OpenAI / Anthropic / Qwen / DeepSeek / Google AI / xAI 官方动态</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 31 Dec 2026 09:52:23 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 12:52:28 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>[HF Daily Papers] OCR Without Neural Nets (↑3)</title>
@@ -82,7 +82,9 @@ Multi-turn reasoning agents must coordinate information gathering and action exe
       <link>https://huggingface.co/papers/2612.47762</link>
       <guid isPermaLink="false">0d4fc5e09c509bb5</guid>
       <pubDate>Tue, 29 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.47762'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.47762 · upvotes=6
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：解决实时数字人生成算力成本高的部署难题，实现高质量与低成本的兼顾。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出多模态框架，含14B四步离线模型与5B实时流式模型，经蒸馏与Rolling Forcing实现少步生成。</p>
+<p style='margin:4px 0'><strong>用途</strong>：支持真人、虚拟角色、动物的声音驱动动画与文本控制动作，适合直播流式虚拟形象。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.47762'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.47762 · upvotes=6
 Recent advances in avatar generation have improved visual quality and motion control, but real-time deployment remains computationally expensive. To solve this problem, we present DofiAvatar, a multimodal framework that combines strong generation quality with low deployment cost. It supports audio-driven animation and text-guided motion across real humans, virtual characters, and animals, with a 4-step 14B model for offline generation and a 5B model for real-time streaming. Our training pipeline combines curated data, progressive fine-tuning, and preference optimization to improve visual fidelity and motion quality before distillation. For streaming generation, Diffusion Forcing adaptation followed by Rolling Forcing distillation enables few-step generation with self-generated history. In </p></div>]]></description>
     </item>
     <item>
@@ -94,6 +96,26 @@ Recent advances in avatar generation have improved visual quality and motion con
 <p style='margin:4px 0'><strong>做了什么</strong>：发现少步生成存在频带功率损失与特征空间均值偏移两类偏差，提出采样终端矩校正方法 ENCORE。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适用于视觉与音频扩散模型的少步快速采样加速，值得生成模型采样效率研究者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.47778'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.47778 · upvotes=0
 Diffusion models achieve state-of-the-art quality in visual and audio generation, but sampling requires many evaluations of an expensive denoising network, and fewer steps severely degrade sample quality. Existing approaches either design fast ODE solvers or rely on auxiliary trained networks for post-hoc refinement. We show that even with optimized ODE solvers, few-step generation deviates systematically from many-step runs in two distributional ways: (i) a loss of power across frequency bands and (ii) a mean shift in a feature space. Because both are distribution-level properties, they cannot be precisely measured or corrected along a single sampling trajectory: the large per-sample variance masks the overall mean shift and distorts frequency measurements. To address this issue, we propo</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Image Generation Is Not Pixel Reconstruction (↑1)</title>
+      <link>https://huggingface.co/papers/2612.49053</link>
+      <guid isPermaLink="false">d91734704a9979e0</guid>
+      <pubDate>Tue, 29 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：挑战“生成即像素重建”的常规思路，主张先生成场景结构、细节留给随机渲染，从而减少每步采样需处理的 token 数。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出 GiR（Generative image Rendering），复用单个冻结视觉编码器的全局 token 与平均池化表示提供场景结构，随机解码器一次前向渲染多样且场景一致的图像。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于追求高效采样的图像生成研究与开发，潜空间生成模型方向的研究者与工程师值得重点关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.49053'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.49053 · upvotes=1
+Most latent image generators model representations learned for pixel reconstruction, preserving image-specific fine details. Yet image generation is not pixel reconstruction, as many realizations of these details remain plausible once global scene structure is established. Leaving fine details unspecified allows a generative prior to operate on a coarser representation, reducing the number of tokens processed at each sampling step. How much spatial structure should a prior supply for a stochastic decoder to render diverse, scene-consistent images in one forward pass? Guided by the principle generate the scene, then render the details, we introduce GiR (Generative image Rendering), which leverages a single frozen visual encoder in two complementary roles. Its global token and average-pooled</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] The Data Foundations of Multimodal Intelligence: Part 2 Constructing Speech, Audio-Visual, and Embodied Data for Pretraining and Mid-training (↑2)</title>
+      <link>https://huggingface.co/papers/2612.47699</link>
+      <guid isPermaLink="false">ca3bc89241f3ce2b</guid>
+      <pubDate>Tue, 29 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：首个系统对比语音、视听与具身三类数据构建逻辑的综述，揭示样本信息保留与验证方式差异。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：以“样本保留什么、预测什么、目标如何核查”为框架，用15张总览表收录287条资源条目，并追踪数据集间的记录与标注流通。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合构建预训练/中期训练数据集的研究者，用于数据选型、避免标注与测试录音重叠、设计可核查目标。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.47699'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.47699 · upvotes=2
+A transcript records what was said but may not identify the speaker. A robot action can be ambiguous without its coordinate frame. This survey compares speech, audio-visual and embodied data for pretraining and mid-training by asking what each sample retains, what the model predicts and how the target can be checked. Fifteen overview tables list 287 resource entries, counting a resource once in each category where it appears. A caption may identify a sound without locating its source. A simulator can check a spatial answer against saved state without showing that a physical robot can execute the action. The comparison traces which recordings and annotations pass between datasets: new labels do not remove overlap with a test recording, and common tools do not imply shared audio. These disti</p></div>]]></description>
     </item>
     <item>
       <title>[Google AI Blog] 60 of our biggest announcements in 2026</title>
@@ -581,26 +603,6 @@ Agents that learn in context, including AI scientists, are often evaluated offli
 <p style='margin:4px 0'><strong>做了什么</strong>：基于约20万小时第一人称人类演示预训练VLA模型，用自动生成的稠密交互描述对齐手部轨迹，并将下一词预测扩展至离散动作、联合训练连续动作。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适用于机器人灵巧操作与模仿学习研究，可为通用操作策略提供预训练底座。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.44304'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.44304 · upvotes=5
 What limits the scalability of dexterous manipulation pretraining from egocentric human demonstrations? A single task description can span many hand movements, allowing a policy to predict actions from visual cues alone. More videos may reinforce these shortcuts and limit generalization. We introduce Paidex, a vision-language-action model pretrained on approximately 200,000 hours of egocentric human demonstrations. We align hand trajectories with automatically generated Dense Interaction Captions describing the scene and each hand&#x27;s actions and targets. These captions distinguish actions within a scene and link similar skills across scenes. To help preserve the backbone&#x27;s vision-language capabilities, we extend next-token prediction to discrete actions and jointly train a continuous action</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Kinvas: Grounding World Action Models with Kinematic Canvases (↑1)</title>
-      <link>https://huggingface.co/papers/2612.44926</link>
-      <guid isPermaLink="false">cda9c53e9700c539</guid>
-      <pubDate>Sun, 27 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为世界动作模型引入显式3D空间锚定，弥补纯外观学习“关节到像素”映射缺乏空间基础的不足。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：将机器人几何与相机视线渲染成“运动学画布”，与未来观测、动作联合预测，并提出智能体中心注视裁剪。</p>
-<p style='margin:4px 0'><strong>用途</strong>：面向机器人操作与具身智能研究者，适合需解耦主动运动与被动场景动态的世界建模任务。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.44926'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.44926 · upvotes=1
-World action models (WAMs) predict future observations alongside the actions that induce them, yet they typically learn joint-to-pixel mappings purely from appearance without explicit 3D spatial grounding. A robot, however, already knows its own kinematics, and its camera parameters can be readily calibrated. We introduce Kinvas-WAM, which exploits this self-knowledge by rendering the robot&#x27;s geometry and camera viewing rays into image space as a kinematic canvas, predicted jointly with future observations and actions. This canvas bridges action and observation spaces: predicting the wrist-camera canvas visually draws the action in pixels, while decoupling active robot motion from passive scene dynamics. We further introduce agent-centric foveation, dynamically cropping static views around</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Sim-to-Real Distillation and Adapter Scaling for Autonomous Laboratory Agents (↑2)</title>
-      <link>https://huggingface.co/papers/2612.44020</link>
-      <guid isPermaLink="false">8cac3f83b2864b80</guid>
-      <pubDate>Sat, 26 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：让小模型能在实验室硬件上自主执行长流程测量自动化，弥补其仪器知识与长程序稳定性不足。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：采用模拟到真实蒸馏与适配器扩展策略微调 Qwen3.5 小模型，解决蒸馏模型错误回溯易陷入循环的问题。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用于实验室仪器的本地化自动测量控制，关注自主实验与仪器自动化的研究者最值得参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.44020'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.44020 · upvotes=2
-Measurement automation is a long-horizon task in which later steps depend on earlier instrument states and readings. An autonomous agent must verify instrument identity, match load, range and time base to the signal, allow circuits to settle, acquire fresh readings after each change and safely disable all outputs. A wrong load setting or a stale waveform can invalidate subsequent measurements even when the final report appears plausible. Small language models can run on laboratory hardware, yet they lack the instrumentation knowledge of frontier models and drift over long procedures. Distilling from a larger teacher transfers procedural skills, but distilled models struggle to recover from errors, and backtracking in their reasoning spirals into loops. We fine-tuned Qwen3.5 models with 4 a</p></div>]]></description>
     </item>
   </channel>
 </rss>

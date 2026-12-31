@@ -5,8 +5,62 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml</link>
     <description>Trendshift 实时趋势/Signal + GitHub Trending + 近 30 天新热 AI 仓库 + HelloGitHub</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 31 Dec 2026 09:52:23 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 12:52:28 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[GH Trending Weekly] BitterSecurity/Decepticon (Python · 8,483 stars this week)</title>
+      <link>https://github.com/BitterSecurity/Decepticon</link>
+      <guid isPermaLink="false">65731ccc7ce88a08</guid>
+      <pubDate>Thu, 31 Dec 2026 12:48:41 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：GitHub 周趋势 8,483 星的自主黑客代理，标志红队攻防向 Agent 自动化演进，值得安全圈关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：BitterSecurity 开源的 Python 项目，定位为面向红队的自主化渗透攻击代理。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合授权环境下的红队演练；红队工程师与安全研究人员值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Weekly）· <a href='https://github.com/BitterSecurity/Decepticon'>查看原文 ↗</a></p><p style='margin:0'>Python · 8,483 stars this week — Autonomous Hacking Agent for Red Team</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Weekly] opendatalab/MinerU (Python · 3,770 stars this week)</title>
+      <link>https://github.com/opendatalab/MinerU</link>
+      <guid isPermaLink="false">7aaca34d78bb6c8c</guid>
+      <pubDate>Thu, 31 Dec 2026 12:48:41 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：高质量文档解析是 LLM 数据摄入的关键环节，该项目本周获 3,770 星，受关注度极高。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：将 PDF、Office 等复杂文档转换为 LLM 可直接使用的 Markdown/JSON 格式。</p>
+<p style='margin:4px 0'><strong>用途</strong>：面向 Agentic 工作流的文档预处理，RAG 与 Agent 开发者可优先关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Weekly）· <a href='https://github.com/opendatalab/MinerU'>查看原文 ↗</a></p><p style='margin:0'>Python · 3,770 stars this week — Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] hatchet-dev/hatchet (Go · 22 stars today)</title>
+      <link>https://github.com/hatchet-dev/hatchet</link>
+      <guid isPermaLink="false">dbcc4ccbac876eb3</guid>
+      <pubDate>Thu, 31 Dec 2026 12:48:39 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：开源的 Go 编排引擎，为后台任务与 AI 代理提供统一的持久化工作流管理方案。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：发布 hatchet 项目（Go 实现），支持后台任务调度、AI 代理编排及持久化工作流执行。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合需要可靠运行长时任务、AI 代理流程的后端与 AI 工程团队，GitHub 今日获 22 星。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/hatchet-dev/hatchet'>查看原文 ↗</a></p><p style='margin:0'>Go · 22 stars today — 🪓 An orchestration engine for background tasks, AI agents, and durable workflows</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] firecrawl/firecrawl (TypeScript · 1,192 stars today)</title>
+      <link>https://github.com/firecrawl/firecrawl</link>
+      <guid isPermaLink="false">1131d4007bdb77c3</guid>
+      <pubDate>Thu, 31 Dec 2026 12:48:39 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为 AI 智能体提供“知识基础设施”，是让智能体接入外部信息的关键一层。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：Firecrawl 将智能体连接到网络，并接入其“万物库”Alexandria。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合构建需要联网获取知识的智能体开发者；TypeScript 项目，今日获 1,192 stars。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/firecrawl/firecrawl'>查看原文 ↗</a></p><p style='margin:0'>TypeScript · 1,192 stars today — Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] soxoj/maigret (Python · 134 stars today)</title>
+      <link>https://github.com/soxoj/maigret</link>
+      <guid isPermaLink="false">2b3e43373ad044c8</guid>
+      <pubDate>Thu, 31 Dec 2026 12:48:39 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：GitHub 热门（今日 134 星）开源 OSINT 工具，可通过用户名跨海量站点收集个人档案信息。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：基于 Python 构建，输入一个用户名即可从约 3 万个网站检索并汇总该用户的账号与档案信息。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于安全调查、社工信息核实、隐私自检等场景，适合 OSINT 研究者与安全从业者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/soxoj/maigret'>查看原文 ↗</a></p><p style='margin:0'>Python · 134 stars today — 🕵️‍♂️ Collect a dossier on a person by username from 30K websites</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] KeygraphHQ/shannon (TypeScript · 178 stars today)</title>
+      <link>https://github.com/KeygraphHQ/shannon</link>
+      <guid isPermaLink="false">8513117a9c6327ab</guid>
+      <pubDate>Thu, 31 Dec 2026 12:48:39 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：GitHub 今日热榜项目（178 stars），用 AI 在漏洞进入生产环境前主动发现并实证，改变被动防御模式。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：TypeScript 实现的 AI 渗透测试工具，分析源码、识别攻击向量，并执行真实漏洞利用以证明风险。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于 Web 应用与 API 的上线前安全测试，适合安全团队及开发者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/KeygraphHQ/shannon'>查看原文 ↗</a></p><p style='margin:0'>TypeScript · 178 stars today — Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.</p></div>]]></description>
+    </item>
     <item>
       <title>[Trendshift Daily] janestreet/agent_skills</title>
       <link>https://github.com/janestreet/agent_skills</link>
@@ -500,60 +554,6 @@
 <p style='margin:4px 0'><strong>做了什么</strong>：基于 Rust 和 GPUI 开发，支持标签页、双窗格、全盘搜索、空格键快速预览及批量重命名。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合追求流畅体验的 Windows 用户进行文件浏览、全盘检索与批量整理，可作为日常文件管理工具。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HelloGitHub）· <a href='https://github.com/Koimsurai/Arke'>查看原文 ↗</a></p><p style='margin:0'>流畅不卡的 Windows 文件管理器
 这是一款基于 Rust 和 GPUI 开发的 Windows 文件管理器，支持标签页、双窗格、全盘搜索、空格键快速预览和批量重命名等功能。它是将目录读取、搜索和</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] gary23w/f-ck_data_brokers</title>
-      <link>https://github.com/gary23w/f-ck_data_brokers</link>
-      <guid isPermaLink="false">ff56136787cf89c5</guid>
-      <pubDate>Mon, 28 Dec 2026 06:37:08 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：项目名称直接对标数据经纪商行业，切中个人信息被批量收集出售的隐私痛点；登上 Trendshift 说明其为 GitHub 热门项目。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：以“对抗数据经纪商”为主题；原文仅抓取到 HTML 片段，未提供具体技术方案与功能描述，无法进一步确认。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合在意个人信息被数据经纪商采集与转售的用户；详情建议直接访问 GitHub 仓库查阅 README。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/gary23w/f-ck_data_brokers'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] linjiejim/ohmwork</title>
-      <link>https://github.com/linjiejim/ohmwork</link>
-      <guid isPermaLink="false">cd1f1291612f3ad4</guid>
-      <pubDate>Mon, 28 Dec 2026 03:36:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：原文仅残留网页 HTML 标签，正文缺失，暂无法判断该项目的核心价值。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：仅可确认仓库名为 linjiejim/ohmwork 及其 GitHub 链接，技术细节未知。</p>
-<p style='margin:4px 0'><strong>用途</strong>：感兴趣者可直接访问 https://github.com/linjiejim/ohmwork 查看 README 了解详情。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/linjiejim/ohmwork'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] dkaraush/tinyasr</title>
-      <link>https://github.com/dkaraush/tinyasr</link>
-      <guid isPermaLink="false">3b09a1feafa46d32</guid>
-      <pubDate>Mon, 28 Dec 2026 03:36:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：tinyasr 是主打轻量化的开源语音识别（ASR）项目，对低资源场景下的语音转文字有参考价值。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提供小型化语音转文字工具；原文未披露具体模型架构、参数量或性能数据。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合需要在本地或边缘设备部署语音识别的开发者，可访问 GitHub 仓库获取代码与用法。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/dkaraush/tinyasr'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] TG-Twilight/AWAvenue-Ads-Rule</title>
-      <link>https://github.com/TG-Twilight/AWAvenue-Ads-Rule</link>
-      <guid isPermaLink="false">b426cb907bb0e386</guid>
-      <pubDate>Mon, 28 Dec 2026 03:36:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：一个持续维护的开源广告拦截规则库，为各类去广告工具提供统一规则源，值得关注。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：TG-Twilight 在 GitHub 发布并维护 AWAvenue-Ads-Rule 广告规则列表项目。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合需要订阅广告拦截规则、搭建去广告网络环境的用户与运维者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/TG-Twilight/AWAvenue-Ads-Rule'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] 0x0funky/agent-sprite-forge</title>
-      <link>https://github.com/0x0funky/agent-sprite-forge</link>
-      <guid isPermaLink="false">d0890e2973e29a99</guid>
-      <pubDate>Mon, 28 Dec 2026 03:36:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该项目以 agent + sprite（精灵图/像素素材）生成为主题登上 Trendshift 日榜，方向受社区关注。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：原文仅含仓库名与链接片段，未披露具体技术方案、功能或改动细节。</p>
-<p style='margin:4px 0'><strong>用途</strong>：需为 AI agent 定制视觉素材的开发者可访问仓库查看 README 与示例后再评估采用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/0x0funky/agent-sprite-forge'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] SawellApp/Daily-H1B-Sponsorship-Positions-2027</title>
-      <link>https://github.com/SawellApp/Daily-H1B-Sponsorship-Positions-2027</link>
-      <guid isPermaLink="false">d7b3cd1d6fdce816</guid>
-      <pubDate>Mon, 28 Dec 2026 00:36:48 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为寻求美国H-1B工作签证的求职者提供2027年度雇主赞助信息的持续追踪，降低信息搜集成本。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：以仓库形式每日更新2027年提供H-1B签证赞助的职位/雇主名单。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合计划申请H-1B的求职者、留学生每日查阅，锁定可赞助签证的岗位机会。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/SawellApp/Daily-H1B-Sponsorship-Positions-2027'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
     </item>
   </channel>
 </rss>
