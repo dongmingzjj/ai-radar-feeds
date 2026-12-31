@@ -5,8 +5,53 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml</link>
     <description>精选 AI 一手信源与趋势仓库订阅源（Trendshift / GitHub Trending / HF Daily Papers / 模型与工程博客），每条保留原文并附 GLM-5.3-Flash 结构化中文导读。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 31 Dec 2026 00:50:45 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 03:50:59 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Trendshift Daily] xraymemory/shrooms.md</title>
+      <link>https://github.com/xraymemory/shrooms.md</link>
+      <guid isPermaLink="false">cae9e0c9e74ce204</guid>
+      <pubDate>Thu, 31 Dec 2026 03:46:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：xraymemory 的 shrooms.md 为 GitHub 上的 Markdown 仓库，但本次抓取未提供有效项目描述，实际价值待核实。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文仅含 HTML 样式类片段（如 gap-x-2 等），无任何功能、技术方案或改动点的实质内容。</p>
+<p style='margin:4px 0'><strong>用途</strong>：建议直接访问仓库链接验证内容；信息不足时不宜下结论，适合需要核对原文的读者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/xraymemory/shrooms.md'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] ThingBoot/thingboot-device-esp-arduino-sdk</title>
+      <link>https://github.com/ThingBoot/thingboot-device-esp-arduino-sdk</link>
+      <guid isPermaLink="false">973be51924ec5fd6</guid>
+      <pubDate>Thu, 31 Dec 2026 03:46:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为 ESP 硬件提供接入 ThingBoot 的 Arduino SDK，降低物联网设备接入门槛。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：ThingBoot 开源了面向 ESP 平台、基于 Arduino 框架的设备端软件开发套件。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合用 Arduino 开发 ESP 设备、需快速接入 ThingBoot 平台的嵌入式开发者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/ThingBoot/thingboot-device-esp-arduino-sdk'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] ThingBoot/thingboot-device-esp-idf-sdk</title>
+      <link>https://github.com/ThingBoot/thingboot-device-esp-idf-sdk</link>
+      <guid isPermaLink="false">9f756f393b05667b</guid>
+      <pubDate>Thu, 31 Dec 2026 03:46:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：ThingBoot 物联网平台推出 ESP-IDF 设备端 SDK，为乐鑫芯片接入其生态提供官方途径。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：基于乐鑫 ESP-IDF 框架封装设备端接入能力，便于固件集成 ThingBoot 平台连接。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合使用 ESP 系列芯片、需将设备接入 ThingBoot 平台的嵌入式/IoT 开发者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/ThingBoot/thingboot-device-esp-idf-sdk'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] DeadInternetStudios/wet-pixels</title>
+      <link>https://github.com/DeadInternetStudios/wet-pixels</link>
+      <guid isPermaLink="false">8825cd13bfa945f3</guid>
+      <pubDate>Thu, 31 Dec 2026 03:46:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Trendshift Daily 收录的 GitHub 项目 DeadInternetStudios/wet-pixels，但原文未提供实质内容。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文仅含页面标记片段，无项目功能、技术方案或改动描述可概括。</p>
+<p style='margin:4px 0'><strong>用途</strong>：信息不足以判断适用场景，建议直接访问仓库链接核实详情。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/DeadInternetStudios/wet-pixels'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: 16MB speech recognition in web assembly</title>
+      <link>https://chuanqisun.github.io/warp-stt/</link>
+      <guid isPermaLink="false">31b2ea708ce947ba</guid>
+      <pubDate>Thu, 31 Dec 2026 02:09:50 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将语音识别压缩至 16MB 并跑在 WebAssembly 中，意味着浏览器端即可完成语音转文字，值得关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：项目 warp-stt 把语音识别能力打包为 WebAssembly，仅需 16MB 即可在网页中运行。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合需要浏览器端语音转写的前端开发者与低依赖场景应用，可通过项目页面在线体验。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://chuanqisun.github.io/warp-stt/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[Trendshift Daily] Albert-Weasker/niubigeo</title>
       <link>https://github.com/Albert-Weasker/niubigeo</link>
@@ -375,6 +420,26 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：AI 聊天记录散落各平台，自托管归档可摆脱厂商锁定，本地留存更可控。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：开源项目 fiche，将用户的 AI 聊天集中存档为可自部署的库，支持即时搜索。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合重度使用多个 AI 工具、想本地统一留存并快速检索历史对话的用户。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/ameesme/fiche'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] OCR Without Neural Nets (↑3)</title>
+      <link>https://huggingface.co/papers/2612.47867</link>
+      <guid isPermaLink="false">08e15308820157c5</guid>
+      <pubDate>Tue, 29 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：跳出神经网络黑箱，用经典图像处理实现OCR，让机器“阅读”全过程可检验。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：仅以字体为训练数据，靠字符形状与间距识别，35项基准中16项胜Tesseract（整体略逊）。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合需可追溯转录结果的场景；可从图像反向定位识别依据，适合可解释OCR研究者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.47867'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.47867 · upvotes=3
+Deep learning has transformed optical character recognition (OCR), yet much of the process by which a machine reads remains hidden inside a black box. OCR Without Neural Nets is an ambitious experiment in making the entire act of reading open to inspection. We return to classical image processing to explore how far we can take a simple visual intuition. The shapes of characters and the spaces between them provide clues to both what we are reading and where one character ends and the next begins. With fonts as its only training data, our reader outperforms Tesseract on 16 of 35 tasks across three public benchmarks, while Tesseract leads overall. The value of an explicit model extends beyond its accuracy. We can trace a transcription back to the image and test competing explanations for an e</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] DECAF: Cost-based Dynamic Agentic Planning under Budget Constraints (↑0)</title>
+      <link>https://huggingface.co/papers/2612.47551</link>
+      <guid isPermaLink="false">ba3c92bbc26a08f9</guid>
+      <pubDate>Tue, 29 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：指出智能体规划中“搜索省钱方案本身也耗预算”的矛盾，实现规划与执行统一预算管理。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：在计划图上协调三决策——先预留执行资金、为可行路径定价、进度远低于预测时才触发修复。</p>
+<p style='margin:4px 0'><strong>用途</strong>：面向预算受限的智能体场景；五基准更省且四项成功率提升，对比TAPE以0.65倍成本高4.2分。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.47551'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.47551 · upvotes=0
+Searching for a cheaper plan can consume the budget needed to execute it. DECAF coordinates three decisions on a plan graph under one budget. It reserves funds for execution before expanding the graph, prices feasible paths, and requests repairs when progress falls sufficiently short of predictions. On five benchmarks, we compare DECAF with baselines selected under equal tuning budgets. Controllers see only public tasks, observations and their own histories, and we charge every online call. DECAF spends less, with native success gains on four benchmarks and a tie on the fifth. A separate uncapped comparison against fixed-breadth TAPE yields a larger mean accuracy gain of 4.2 points at 0.65 times its token cost. Replaying 100 AppWorld decisions shows why selective repair can help. Replannin</p></div>]]></description>
     </item>
     <item>
       <title>[HN Show] Show HN: Tilted Pint, a browser tribute to 1983's arcade game Ice Cold Beer</title>
@@ -841,85 +906,24 @@ Multi-agent systems repeatedly invoke identifiable agents over growing contexts,
 Latent scene representations have emerged as a promising alternative for novel view synthesis, encoding multi-view observations into learned features without relying on predefined geometric primitives or rendering operations. Despite their promise, realizing them with modern neural architectures, such as transformers, often incurs substantial rendering cost. As the number and resolution of source views increase, every target token repeatedly attends to a growing set of source tokens through a deep neural renderer, causing the rendering cost to grow rapidly. We present FlashLVSM, a constant-time view-synthesis transformer co-designed around four complementary principles. A richer, more 3D-expressive latent representation enables us to use a lightweight decoder without sacrificing rendering </p></div>]]></description>
     </item>
     <item>
-      <title>[Google AI Blog] 6 ways to stick to your 2027 resolutions with Search</title>
-      <link>https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/</link>
-      <guid isPermaLink="false">d7597511dc95dd38</guid>
-      <pubDate>Mon, 28 Dec 2026 16:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：展示 Google 搜索正从信息检索向 AI 个人助手演进，AI 能力融入日常目标管理值得关注。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：介绍 6 种方法，用 AI Mode、Search Live、Personal Intelligence 与 Google Flights 辅助坚持新年计划。</p>
-<p style='margin:4px 0'><strong>用途</strong>：想在 2027 年借助 AI 工具达成新年目标的用户，可按文中思路尝试这些搜索功能。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Google AI Blog）· <a href='https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/'>查看原文 ↗</a></p><p style='margin:0'>See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.</p></div>]]></description>
+      <title>[HF Daily Papers] Dory2.0 4B: A Looped Language Model That Teaches Itself (↑3)</title>
+      <link>https://huggingface.co/papers/2612.47240</link>
+      <guid isPermaLink="false">616d4c06f168facb</guid>
+      <pubDate>Mon, 28 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：单一模型可按算力调节精度——每 token 循环次数越多准确率越高，无需增加参数或多个检查点。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：构建 4B 混合模型（Gated DeltaProduct+注意力），共享循环块迭代 1-4 次，含自适应 delta 更新、循环条件化及深度蒸馏自训练。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合需灵活推理算力预算的部署场景；关注可变计算推理、循环架构与高效后训练的研究者值得留意。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.47240'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.47240 · upvotes=3
+We present Dory2.0, a 4B-parameter looped language model whose accuracy improves with the number of loops per token. Dory2.0 is a hybrid model that combines Gated DeltaProduct and attention layers and applies a shared recurrent block one to four times, allowing a single checkpoint to serve multiple inference compute budgets without adding parameters. Its looping mechanism includes an adaptive-delta update that learns how far each token&#x27;s hidden state moves in each loop, and loop conditioning that tells the recurrent block its position within the requested loop count. We also introduce depth distillation, a post-training stage in which the model at more loops serves as a teacher for itself at fewer loops, improving the average score at every loop count, with the largest gain at one loop. Ac</p></div>]]></description>
     </item>
     <item>
-      <title>[HN Show] Show HN: Dines - A formally verified recursive DNS resolver</title>
-      <link>https://github.com/MathieuBordere/dines</link>
-      <guid isPermaLink="false">eae2d28dbf06b05d</guid>
-      <pubDate>Mon, 28 Dec 2026 15:03:24 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将形式化验证应用于递归 DNS 解析器这一核心网络基础组件，以可证明的正确性替代纯测试保障，方向罕见。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：作者在 GitHub 开源了 Dines，一个经过形式化验证的递归 DNS 解析器实现。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合关注 DNS 可靠性、形式化方法与网络基础设施安全的开发者查阅、评估或借鉴。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/MathieuBordere/dines'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Rewind – iPhone app that turns your photos into films, stories and maps</title>
-      <link>https://apps.apple.com/us/app/rewind-film/id6828028461</link>
-      <guid isPermaLink="false">144b7640ff1d5d48</guid>
-      <pubDate>Mon, 28 Dec 2026 13:02:33 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：以新形式激活用户既有照片库，将静态回忆转化为可观看、可探索的叙事内容。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：团队推出 iPhone 应用 Rewind，可将用户照片生成为影片、故事及地图形式的可视化作品。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合希望重新回味照片回忆的 iPhone 用户；开发者可关注其产品思路与实现方式。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://apps.apple.com/us/app/rewind-film/id6828028461'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Vim.ttf, Vim in a font, because why not</title>
-      <link>https://skorokithakis.github.io/vim.ttf/</link>
-      <guid isPermaLink="false">0d9a8d6a997cad15</guid>
-      <pubDate>Mon, 28 Dec 2026 12:59:13 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：把完整 Vim 编辑器塞进单个字体文件，突破了软件载体的常规边界，极具想象力的趣味实验。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：作者将 Vim 文本编辑器封装为 .ttf 字体文件，并通过 GitHub Pages 在线发布供人体验。</p>
-<p style='margin:4px 0'><strong>用途</strong>：加载该字体文件即可使用 Vim，适合 Vim 爱好者及对字体技术与极客项目感兴趣的开发者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://skorokithakis.github.io/vim.ttf/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Daily] lusor-ai/lusor (TypeScript · 922 stars today)</title>
-      <link>https://github.com/lusor-ai/lusor</link>
-      <guid isPermaLink="false">99da4deda69ff97a</guid>
-      <pubDate>Mon, 28 Dec 2026 12:38:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将 AI 代理从桌面/服务器延伸至移动端，补齐真机运行环境这一稀缺基础设施。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提供在云端大规模部署真实 iPhone 和 Android 设备的能力。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合需要在真机上运行、测试移动代理或自动化任务的 AI 开发团队。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/lusor-ai/lusor'>查看原文 ↗</a></p><p style='margin:0'>TypeScript · 922 stars today — Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Daily] NVIDIA/warp (Python · 680 stars today)</title>
-      <link>https://github.com/NVIDIA/warp</link>
-      <guid isPermaLink="false">8afe02f47ad3b7b0</guid>
-      <pubDate>Mon, 28 Dec 2026 12:38:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：NVIDIA 官方推出的开源框架，单日获 680 星登趋势榜，显示 GPU 加速仿真是 Python 生态热点。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：以 Python 框架形式提供 GPU 加速能力，统一覆盖仿真、机器人与机器学习三类计算场景。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合需在 Python 中做仿真、机器人研发或 ML 加速的工程师，直接调用其 GPU 计算能力。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/NVIDIA/warp'>查看原文 ↗</a></p><p style='margin:0'>Python · 680 stars today — A Python framework for GPU-accelerated simulation, robotics, and machine learning.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Daily] BitterSecurity/Decepticon (Python · 1,547 stars today)</title>
-      <link>https://github.com/BitterSecurity/Decepticon</link>
-      <guid isPermaLink="false">e87b42ce91373dab</guid>
-      <pubDate>Mon, 28 Dec 2026 12:38:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：面向红队的自主渗透代理登上热榜并单日获 1,547 星，反映攻击侧安全自动化正成为开源热点。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：Decepticon 是一个用 Python 编写的自主黑客代理，旨在为红队自动化执行攻击任务。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合授权红队演练与渗透测试场景，红队工程师及企业安全团队值得评估。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/BitterSecurity/Decepticon'>查看原文 ↗</a></p><p style='margin:0'>Python · 1,547 stars today — Autonomous Hacking Agent for Red Team</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Daily] thisnick/agent-wechat (Rust · 1,183 stars today)</title>
-      <link>https://github.com/thisnick/agent-wechat</link>
-      <guid isPermaLink="false">345c587fd639faea</guid>
-      <pubDate>Mon, 28 Dec 2026 12:38:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：以 Rust 实现的开源微信客户端替代品，单日获 1,183 stars，反映社区对微信开放接入的强烈需求。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：构建支持桌面、CLI、API 及 AI Agent（OpenClaw）多种形态的微信客户端替代方案。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合想让 AI Agent 或自动化流程接入微信的开发者，可经 CLI、API 或桌面端使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/thisnick/agent-wechat'>查看原文 ↗</a></p><p style='margin:0'>Rust · 1,183 stars today — Open source WeChat client alternative for desktop, CLI, API &amp; AI agents (OpenClaw) · 开源微信客户端</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Compare countries' latitudes, longitudes, and sizes on many projections</title>
-      <link>https://sameline.world/v/lat/italy,miami-us/globe.c-17487,38102,1428.a1</link>
-      <guid isPermaLink="false">df216889769a6cc9</guid>
-      <pubDate>Mon, 28 Dec 2026 11:33:41 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：地图投影常扭曲地点的真实位置与大小，该工具让这种对比变得直观可见。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：开发网页工具，可在多种地图投影（含地球仪视图）上比较国家或城市的经纬度与尺寸。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合地理学习者、教育演示及对地图投影失真感兴趣的用户快速对比不同地点。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://sameline.world/v/lat/italy,miami-us/globe.c-17487,38102,1428.a1'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+      <title>[HF Daily Papers] PanoExchange: Consistent Multi-Agent World Modeling with a Shared Panoramic State (↑3)</title>
+      <link>https://huggingface.co/papers/2612.47118</link>
+      <guid isPermaLink="false">7361c8b78fa75a4b</guid>
+      <pubDate>Mon, 28 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：解决多智能体世界模型中各视角观测难以保持全局一致性的核心痛点，引入显式共享场景状态作为统一表示。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出两阶段框架PanoExchange，将多智能体生成重构为全景状态与各视角观测的联合预测，先用深度引导场景对齐投影初始观测。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于多智能体仿真、具身智能等需跨视角一致环境建模的场景，值得世界模型与多视角视频生成研究者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.47118'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.47118 · upvotes=3
+Multi-agent world models aim to generate consistent observations of a shared, evolving environment from different viewpoints. However, the limited coverage of individual perspective views makes it difficult to maintain global consistency across agents even when individual predictions are plausible. Our key insight is to reformulate multi-agent generation as joint prediction of an explicit shared scene state and the agents&#x27; observations. We use panoramic video since it provides context in all viewing directions while retaining the 2D frame structure used by pretrained video generators. Based on this insight, we present PanoExchange, a two-stage framework for joint panoramic and perspective video generation. We first use depth-guided scene alignment to project the initial observations into a</p></div>]]></description>
     </item>
   </channel>
 </rss>

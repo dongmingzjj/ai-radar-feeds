@@ -1,4 +1,48 @@
 {
+  "cae9e0c9e74ce204": {
+    "guid": "cae9e0c9e74ce204",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "xraymemory/shrooms.md",
+    "link": "https://github.com/xraymemory/shrooms.md",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798688818.531607,
+    "ai_summary": "- **意义**：xraymemory 的 shrooms.md 为 GitHub 上的 Markdown 仓库，但本次抓取未提供有效项目描述，实际价值待核实。\n- **做了什么**：原文仅含 HTML 样式类片段（如 gap-x-2 等），无任何功能、技术方案或改动点的实质内容。\n- **用途**：建议直接访问仓库链接验证内容；信息不足时不宜下结论，适合需要核对原文的读者。"
+  },
+  "973be51924ec5fd6": {
+    "guid": "973be51924ec5fd6",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "ThingBoot/thingboot-device-esp-arduino-sdk",
+    "link": "https://github.com/ThingBoot/thingboot-device-esp-arduino-sdk",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798688818.531382,
+    "ai_summary": "- **意义**：为 ESP 硬件提供接入 ThingBoot 的 Arduino SDK，降低物联网设备接入门槛。\n- **做了什么**：ThingBoot 开源了面向 ESP 平台、基于 Arduino 框架的设备端软件开发套件。\n- **用途**：适合用 Arduino 开发 ESP 设备、需快速接入 ThingBoot 平台的嵌入式开发者。"
+  },
+  "9f756f393b05667b": {
+    "guid": "9f756f393b05667b",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "ThingBoot/thingboot-device-esp-idf-sdk",
+    "link": "https://github.com/ThingBoot/thingboot-device-esp-idf-sdk",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798688818.531279,
+    "ai_summary": "- **意义**：ThingBoot 物联网平台推出 ESP-IDF 设备端 SDK，为乐鑫芯片接入其生态提供官方途径。\n- **做了什么**：基于乐鑫 ESP-IDF 框架封装设备端接入能力，便于固件集成 ThingBoot 平台连接。\n- **用途**：适合使用 ESP 系列芯片、需将设备接入 ThingBoot 平台的嵌入式/IoT 开发者。"
+  },
+  "8825cd13bfa945f3": {
+    "guid": "8825cd13bfa945f3",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "DeadInternetStudios/wet-pixels",
+    "link": "https://github.com/DeadInternetStudios/wet-pixels",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798688818.531021,
+    "ai_summary": "- **意义**：Trendshift Daily 收录的 GitHub 项目 DeadInternetStudios/wet-pixels，但原文未提供实质内容。\n- **做了什么**：原文仅含页面标记片段，无项目功能、技术方案或改动描述可概括。\n- **用途**：信息不足以判断适用场景，建议直接访问仓库链接核实详情。"
+  },
   "81bc68420df4c2a1": {
     "guid": "81bc68420df4c2a1",
     "source_id": "trendshift-home",
@@ -2155,49 +2199,27 @@
     "published": 1797779638.757644,
     "ai_summary": "- **意义**：Redis 作者 antirez 推出 DeepSeek 4 Flash/PRO 本地推理引擎，让大模型可在自有设备上离线运行。\n- **做了什么**：用 C 语言实现覆盖 Metal、CUDA、ROCm 三大 GPU 后端的推理引擎，同时支持苹果、NVIDIA 与 AMD 硬件。\n- **用途**：适合想在 Mac/N 卡/A 卡上本地部署 DeepSeek 4 的开发者与研究者；单日获 202 stars，热度高。"
   },
-  "34de31f665a2b23d": {
-    "guid": "34de31f665a2b23d",
-    "source_id": "gh-trending-daily",
-    "source_name": "GH Trending Daily",
-    "channel": "trending-repos",
-    "title": "1jehuang/jcode (Rust · 180 stars today)",
-    "link": "https://github.com/1jehuang/jcode",
-    "original_text": "Rust · 180 stars today — High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
-    "published": 1797779638.757183,
-    "ai_summary": "- **意义**：Rust 实现的高性能编码 Agent 运行框架，今日获 180 星，聚焦重型多 Agent 开发场景。\n- **做了什么**：用 Rust 构建编码 Agent harness，专为繁重的多 Agent 协作开发工作流设计以提升性能。\n- **用途**：需要大规模运行多 Agent 编码任务的团队和 AI 开发工具链构建者值得关注与部署。"
+  "08e15308820157c5": {
+    "guid": "08e15308820157c5",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "OCR Without Neural Nets (↑3)",
+    "link": "https://huggingface.co/papers/2612.47867",
+    "original_text": "arXiv:2612.47867 · upvotes=3\nDeep learning has transformed optical character recognition (OCR), yet much of the process by which a machine reads remains hidden inside a black box. OCR Without Neural Nets is an ambitious experiment in making the entire act of reading open to inspection. We return to classical image processing to explore how far we can take a simple visual intuition. The shapes of characters and the spaces between them provide clues to both what we are reading and where one character ends and the next begins. With fonts as its only training data, our reader outperforms Tesseract on 16 of 35 tasks across three public benchmarks, while Tesseract leads overall. The value of an explicit model extends beyond its accuracy. We can trace a transcription back to the image and test competing explanations for an e",
+    "published": 1798570800.0,
+    "ai_summary": "- **意义**：跳出神经网络黑箱，用经典图像处理实现OCR，让机器“阅读”全过程可检验。\n- **做了什么**：仅以字体为训练数据，靠字符形状与间距识别，35项基准中16项胜Tesseract（整体略逊）。\n- **用途**：适合需可追溯转录结果的场景；可从图像反向定位识别依据，适合可解释OCR研究者关注。"
   },
-  "7df71792c1129cac": {
-    "guid": "7df71792c1129cac",
-    "source_id": "gh-trending-daily",
-    "source_name": "GH Trending Daily",
-    "channel": "trending-repos",
-    "title": "ag-ui-protocol/ag-ui (TypeScript · 94 stars today)",
-    "link": "https://github.com/ag-ui-protocol/ag-ui",
-    "original_text": "TypeScript · 94 stars today — AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
-    "published": 1797779638.756645,
-    "ai_summary": "- **意义**：为 Agent 与用户界面交互建立标准协议，推动智能体能力直接进入前端应用层。\n- **做了什么**：推出 AG-UI 协议（TypeScript 实现），定义 Agent 接入前端应用的交互规范。\n- **用途**：适合需要在 Web 前端集成 AI Agent 的开发者与相关框架作者关注。"
-  },
-  "1ac5fae4b6e1069d": {
-    "guid": "1ac5fae4b6e1069d",
-    "source_id": "trendshift-home",
-    "source_name": "Trendshift Daily",
-    "channel": "trending-repos",
-    "title": "khanhduytran0/3uFPSync",
-    "link": "https://github.com/khanhduytran0/3uFPSync",
-    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
-    "published": 1797779638.36753,
-    "ai_summary": "- **意义**：khanhduytran0（LiveContainer 作者）新开源项目，名称指向 3uTools 场景的 FPS 同步，值得留意。\n- **做了什么**：原文仅含仓库名与链接，正文为空页面片段，未披露具体功能或技术方案。\n- **用途**：适合关注 iOS 工具与帧率解锁的用户，自行访问 GitHub 仓库核实详情。"
-  },
-  "5351afe426e8d63b": {
-    "guid": "5351afe426e8d63b",
-    "source_id": "trendshift-home",
-    "source_name": "Trendshift Daily",
-    "channel": "trending-repos",
-    "title": "google/GNM",
-    "link": "https://github.com/google/GNM",
-    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
-    "published": 1797768838.304078,
-    "ai_summary": "- **意义**：Google 旗下开源项目 GNM 登上 Trendshift Daily 趋势榜，近期受社区关注。\n- **做了什么**：抓取到的原文仅含页面样式代码片段，未提供项目简介或技术细节。\n- **用途**：具体功能暂无法确认，建议直接访问 GitHub 仓库核实后再决定是否跟进。"
+  "ba3c92bbc26a08f9": {
+    "guid": "ba3c92bbc26a08f9",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "DECAF: Cost-based Dynamic Agentic Planning under Budget Constraints (↑0)",
+    "link": "https://huggingface.co/papers/2612.47551",
+    "original_text": "arXiv:2612.47551 · upvotes=0\nSearching for a cheaper plan can consume the budget needed to execute it. DECAF coordinates three decisions on a plan graph under one budget. It reserves funds for execution before expanding the graph, prices feasible paths, and requests repairs when progress falls sufficiently short of predictions. On five benchmarks, we compare DECAF with baselines selected under equal tuning budgets. Controllers see only public tasks, observations and their own histories, and we charge every online call. DECAF spends less, with native success gains on four benchmarks and a tie on the fifth. A separate uncapped comparison against fixed-breadth TAPE yields a larger mean accuracy gain of 4.2 points at 0.65 times its token cost. Replaying 100 AppWorld decisions shows why selective repair can help. Replannin",
+    "published": 1798570800.0,
+    "ai_summary": "- **意义**：指出智能体规划中“搜索省钱方案本身也耗预算”的矛盾，实现规划与执行统一预算管理。\n- **做了什么**：在计划图上协调三决策——先预留执行资金、为可行路径定价、进度远低于预测时才触发修复。\n- **用途**：面向预算受限的智能体场景；五基准更省且四项成功率提升，对比TAPE以0.65倍成本高4.2分。"
   },
   "7f91282c29973598": {
     "guid": "7f91282c29973598",
@@ -2374,6 +2396,28 @@
     "original_text": "arXiv:2612.46632 · upvotes=7\nLatent scene representations have emerged as a promising alternative for novel view synthesis, encoding multi-view observations into learned features without relying on predefined geometric primitives or rendering operations. Despite their promise, realizing them with modern neural architectures, such as transformers, often incurs substantial rendering cost. As the number and resolution of source views increase, every target token repeatedly attends to a growing set of source tokens through a deep neural renderer, causing the rendering cost to grow rapidly. We present FlashLVSM, a constant-time view-synthesis transformer co-designed around four complementary principles. A richer, more 3D-expressive latent representation enables us to use a lightweight decoder without sacrificing rendering ",
     "published": 1798484400.0,
     "ai_summary": "- **意义**：解决视角合成中渲染成本随源视角数量与分辨率快速增长的瓶颈，实现常数时间的Transformer渲染。\n- **做了什么**：提出FlashLVSM，围绕四项互补原则协同设计，用更具3D表达力的潜在表征支撑轻量解码器。\n- **用途**：面向多视角输入的新视角合成任务，关注渲染效率与架构设计的研究者值得参考。"
+  },
+  "616d4c06f168facb": {
+    "guid": "616d4c06f168facb",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Dory2.0 4B: A Looped Language Model That Teaches Itself (↑3)",
+    "link": "https://huggingface.co/papers/2612.47240",
+    "original_text": "arXiv:2612.47240 · upvotes=3\nWe present Dory2.0, a 4B-parameter looped language model whose accuracy improves with the number of loops per token. Dory2.0 is a hybrid model that combines Gated DeltaProduct and attention layers and applies a shared recurrent block one to four times, allowing a single checkpoint to serve multiple inference compute budgets without adding parameters. Its looping mechanism includes an adaptive-delta update that learns how far each token's hidden state moves in each loop, and loop conditioning that tells the recurrent block its position within the requested loop count. We also introduce depth distillation, a post-training stage in which the model at more loops serves as a teacher for itself at fewer loops, improving the average score at every loop count, with the largest gain at one loop. Ac",
+    "published": 1798484400.0,
+    "ai_summary": "- **意义**：单一模型可按算力调节精度——每 token 循环次数越多准确率越高，无需增加参数或多个检查点。\n- **做了什么**：构建 4B 混合模型（Gated DeltaProduct+注意力），共享循环块迭代 1-4 次，含自适应 delta 更新、循环条件化及深度蒸馏自训练。\n- **用途**：适合需灵活推理算力预算的部署场景；关注可变计算推理、循环架构与高效后训练的研究者值得留意。"
+  },
+  "7361c8b78fa75a4b": {
+    "guid": "7361c8b78fa75a4b",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "PanoExchange: Consistent Multi-Agent World Modeling with a Shared Panoramic State (↑3)",
+    "link": "https://huggingface.co/papers/2612.47118",
+    "original_text": "arXiv:2612.47118 · upvotes=3\nMulti-agent world models aim to generate consistent observations of a shared, evolving environment from different viewpoints. However, the limited coverage of individual perspective views makes it difficult to maintain global consistency across agents even when individual predictions are plausible. Our key insight is to reformulate multi-agent generation as joint prediction of an explicit shared scene state and the agents' observations. We use panoramic video since it provides context in all viewing directions while retaining the 2D frame structure used by pretrained video generators. Based on this insight, we present PanoExchange, a two-stage framework for joint panoramic and perspective video generation. We first use depth-guided scene alignment to project the initial observations into a",
+    "published": 1798484400.0,
+    "ai_summary": "- **意义**：解决多智能体世界模型中各视角观测难以保持全局一致性的核心痛点，引入显式共享场景状态作为统一表示。\n- **做了什么**：提出两阶段框架PanoExchange，将多智能体生成重构为全景状态与各视角观测的联合预测，先用深度引导场景对齐投影初始观测。\n- **用途**：适用于多智能体仿真、具身智能等需跨视角一致环境建模的场景，值得世界模型与多视角视频生成研究者关注。"
   },
   "d7597511dc95dd38": {
     "guid": "d7597511dc95dd38",
@@ -2605,6 +2649,39 @@
     "original_text": "arXiv:2612.45362 · upvotes=3\nAstronomical surveys observe the sky at different wavelengths, spatial resolutions, and depths. These differences complicate the transfer of learned representations across instruments, particularly for models that assume a fixed set of photometric bands. We introduce Astreon, a self-supervised learning framework for multi-band astronomical imaging. Astreon encodes each band independently through a shared tokenizer conditioned on its effective wavelength and combines the resulting representations through cross-band attention. This design accommodates variable filter sets and incomplete band coverage within a single architecture. Using LeJEPA, we independently pretrain two models, Astreon-Rubin and Astreon-Roman, on observations from the Vera C. Rubin Observatory and the Nancy Grace Roman Sp",
     "published": 1798398000.0,
     "ai_summary": "- **意义**：突破模型依赖固定测光波段的限制，使学习表征能跨天文仪器迁移。\n- **做了什么**：提出Astreon自监督框架，共享tokenizer按有效波长编码各波段并以跨波段注意力融合，适配可变滤光片与缺失波段；用LeJEPA预训练Rubin、Roman两模型。\n- **用途**：适合多巡天数据联合分析与跨望远镜表征迁移，天文AI与巡天研究者值得关注。"
+  },
+  "bf00421bef6c9e35": {
+    "guid": "bf00421bef6c9e35",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents (↑8)",
+    "link": "https://huggingface.co/papers/2612.45391",
+    "original_text": "arXiv:2612.45391 · upvotes=8\nCode-video agents use 3D programs to stage scenes and render proxy videos that guide video foundation models. However, collaboration between code and video models still faces the dual challenges of under-following and over-following. The generated video may deviate from the interaction timing specified in code while faithfully reproducing the proxy video's crude appearance. This makes it difficult to handcraft a general strategy for deciding what code should explicitly control, to what extent, and how to convey these constraints to the video model. Thus, we propose Reelvolve, a framework for recursively self-evolving code-video agents. Reelvolve extends the role of code from expressing creative intent for individual scenes to supporting controlled experiments on video generation and encodi",
+    "published": 1798398000.0,
+    "ai_summary": "- **意义**：破解代码与视频模型协作中“欠遵循/过遵循”双重难题，让代码从表达创意升级为可控实验工具。\n- **做了什么**：提出 Reelvolve 框架，构建可递归自我进化的代码-视频代理，自动探索代码对视频生成的控制范围与方式。\n- **用途**：适用于借助 3D 程序代理视频引导视频基础模型的开发者与可控视频生成研究者。"
+  },
+  "c64e1ef5d22d347c": {
+    "guid": "c64e1ef5d22d347c",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Improving Audio Grounding in Referring Audio-Visual Segmentation via Counterfactual Audio-Text Intervention (↑1)",
+    "link": "https://huggingface.co/papers/2612.44220",
+    "original_text": "arXiv:2612.44220 · upvotes=1\nReferring Audio-Visual Segmentation (Ref-AVS) aims to segment object described by natural-language expressions in audio-visual scenes. A central challenge is audio grounding: even when expressions require acoustic evidence (e.g., the loudest sounding object), models may ignore audio by simply exploiting spurious visual-text correlations. To mitigate shortcut learning in Ref-AVS, we propose CATI, a data-centric counterfactual augmentation pipeline that re-pairs acoustic states with matched expressions via Counterfactual Audio-Text Intervention with three functional stages: isolating sound sources, intervening on acoustic attributes (e.g., volume), and recombining them with matched expressions to form counterfactual training samples. This process is designed to reduce reliance on spurious vi",
+    "published": 1798398000.0,
+    "ai_summary": "- **意义**：解决 Ref-AVS 中模型忽略音频、依赖视觉-文本虚假关联走捷径的核心难题。\n- **做了什么**：提出 CATI 数据增强管线，经声源分离、干预声学属性（如音量）、重组匹配语句生成反事实训练样本。\n- **用途**：适用于音频-视觉场景的指代分割训练；关注多模态去捷径学习的研究者值得一读。"
+  },
+  "b7dccda1fe630509": {
+    "guid": "b7dccda1fe630509",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "GoodRUA: A Practical Recipe for Efficient Post-Training of Robot-Use Agents (↑1)",
+    "link": "https://huggingface.co/papers/2612.44628",
+    "original_text": "arXiv:2612.44628 · upvotes=1\nRobot-use agents (RUAs) leverage the reasoning and coding capabilities of vision-language models to perform robotic manipulation through closed-loop interactions. While online reinforcement learning (RL) has shown promise in improving RUAs, low learning efficiency and limited generalization remain key challenges. Under binary terminal rewards, group relative policy optimization (GRPO) suffers from two sources of inefficiency: all-success rollout groups waste computational resources on already-mastered layouts, while all-failure groups provide no learning signal, causing exploration to stall on challenging tasks. In this work, we systematically explore practical strategies to address these challenges and establish GoodRUA, a strong and efficient baseline for RUA post-training. Specifically,",
+    "published": 1798398000.0,
+    "ai_summary": "- **意义**：针对机器人操作智能体在线强化学习中效率低、泛化差两大痛点，提供了实用高效的后训练基线。\n- **做了什么**：系统探索并确立GoodRUA，解决GRPO在二值终局奖励下全成功组浪费算力、全失败组无学习信号的问题。\n- **用途**：适合机器人与具身智能研究者，用于高效后训练基于视觉语言模型的闭环机器人操作智能体。"
   },
   "8cac3f83b2864b80": {
     "guid": "8cac3f83b2864b80",
@@ -4322,82 +4399,16 @@
     "published": 1797706800.0,
     "ai_summary": "- **意义**：将预训练扩散模型的视觉先验解锁用于图像变形任务，仅调噪声不改模型即可获得平滑一致的过渡。\n- **做了什么**：直接优化变形路径的噪声潜变量以最小化帧间平滑度目标，采用零阶优化把扩散采样当黑盒，免求导，路径由端点噪声球面插值初始化。\n- **用途**：适合需要图像渐变/变形效果的创意工作流，也值得关注黑盒优化扩散模型的研究者。"
   },
-  "de1637d41eb5bcd7": {
-    "guid": "de1637d41eb5bcd7",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality (↑30)",
-    "link": "https://huggingface.co/papers/2612.33656",
-    "original_text": "arXiv:2612.33656 · upvotes=30\nText-code embeddings underpin modern code intelligence systems, but progress in this area is held back by a systemic problem: code retrieval benchmarks routinely treat valid alternative implementations as negatives, making cross-model comparison unstable and depressing measured performance. In a six-benchmark audit of 11{,}861 sampled query-code pairs, between 58.9% and 92.6% of candidates marked as relevant by GPT-5.4 are absent from the original positive labels. To address this evaluation inconsistency, we adopt a unified protocol in which a single LLM judge re-annotates the top-10 retrieved candidates for every model under a fixed prompt, replacing heterogeneous annotation protocols with a consistent semantic standard. Applying a related idea at training time, we use a smaller LLM-super",
-    "published": 1797706800.0,
-    "ai_summary": "- **意义**：揭示代码检索基准将有效替代实现误标为负例，导致模型能力被系统性低估、跨模型比较失真。\n- **做了什么**：审计 6 个基准共 11,861 组查询-代码对，发现 58.9%–92.6% 正例缺失；改用单一 LLM 裁判按固定提示统一重标各模型 top-10 候选。\n- **用途**：适用于修复代码检索评测与训练的标注标准，最值得嵌入模型开发者与基准构建者关注。"
-  },
-  "4a180398af7921f7": {
-    "guid": "4a180398af7921f7",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "Generalization Beyond Coding: An Empirical Comparison of Coding Agents and Purpose-Built Agents (↑0)",
-    "link": "https://huggingface.co/papers/2612.33016",
-    "original_text": "arXiv:2612.33016 · upvotes=0\nRecent advances in large language models (LLMs) have enabled both general-purpose coding agents and highly specialized, purpose-built agents to tackle complex real-world tasks. This raises a key question: Are coding agents now advanced enough to render bespoke engineering obsolete, or do specialized agents still offer essential advantages? To address this, we introduce an AI-assisted procedure that systematically identifies, verifies, and standardizes state-of-the-art purpose-built agents, enabling rigorous, apples-to-apples comparison. Using this methodology, we present the first controlled evaluation of Codex -- a frontier general-purpose coding agent -- against specialized agents across 20 non-coding benchmarks in areas such as finance, clinical reasoning, data analysis, information ret",
-    "published": 1797706800.0,
-    "ai_summary": "- **意义**：首次以受控方式实证回答“通用编程智能体是否已让定制专用智能体过时”这一关键问题。\n- **做了什么**：提出AI辅助流程系统化识别、验证并标准化SOTA专用智能体，将Codex在20个非编程基准上与其对照评测。\n- **用途**：适用于金融、临床推理、数据分析等领域做智能体选型评估，最值得构建AI智能体的工程团队关注。"
-  },
-  "9c05787da86b430c": {
-    "guid": "9c05787da86b430c",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "A Gated MLP Is a Mixture of Rank-1 Experts (↑3)",
-    "link": "https://huggingface.co/papers/2612.23584",
-    "original_text": "arXiv:2612.23584 · upvotes=3\nWe show that gated MLPs and mixture-of-experts (MoE) layers, two standard components of modern AI models, are more closely related than commonly recognized. In fact, a gated MLP is a special case of an MoE layer. To be precise, a gated MLP of hidden width m is functionally equivalent to an MoE with m rank-1 experts whose router uses the same gating function as the gated MLP. This equivalence holds for any activation function and with top-k routing. Conversely, an MoE whose experts are gated MLPs can be computed with a single wide gated MLP and a router. In practice, the difference between gated MLPs and MoE layers is therefore a matter of design: how expressive to make each expert and how sparse to make the gating function.",
-    "published": 1797706800.0,
-    "ai_summary": "- **意义**：揭示门控 MLP 与 MoE 层本质等价，前者是后者的特例，二者差异仅为设计选择而非架构本质。\n- **做了什么**：证明宽度 m 的门控 MLP 等价于含 m 个秩 1 专家的 MoE；含门控 MLP 专家的 MoE 也可合并为单个宽门控 MLP 加路由器。\n- **用途**：适合关注模型架构设计的研究者，为专家表达力与路由稀疏度之间的权衡提供理论依据。"
-  },
-  "9429fd2d033713bf": {
-    "guid": "9429fd2d033713bf",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "ZipSRAdamW: Masterless 4-Bit AdamW via Emb32/LN32 Protection, Zero-Division Preconditioner-Space Stochastic Rounding, and Single-Pass Fused Triton Kernels (↑0)",
-    "link": "https://huggingface.co/papers/2612.32866",
-    "original_text": "arXiv:2612.32866 · upvotes=0\nMost 4-bit AdamW optimizers shrink optimizer states from 8.0 to 1.00 or 0.51 B/p yet keep a 4.0 B/p FP32 master copy, stalling persistent memory near 4.51-5.52 B/p. We present ZipSRAdamW (v0.1.0, Triton v3.1, Schema v2), a pure Python and Triton optimizer that deletes the FP32 master copy on dense 2D blocks while keeping full elementwise second moments, running on CUDA (SM75/SM80/SM120) and ROCm 6.4 with zero C++ build extensions. Emb32/LN32 retains sparse embeddings and 1D norms in FP32 and applies unbiased BF16 stochastic rounding (SR) to 2D weights, yielding 3.10-3.70 B/p persistent storage (1.06 B/p block-128 NF4/Dyn4 state; 3.10 B/p at 6.74B). Algebraic zero-division preconditioner-space Dyn4 SR with L1-cached codebooks and Philox-7 RNG achieves 0 mismatches over 100,000 elements and ",
-    "published": 1797706800.0,
-    "ai_summary": "- **意义**：去除4-bit AdamW优化器中常驻的FP32主副本，将持久显存从约4.51–5.52 B/p降至3.10–3.70 B/p，显著压缩训练开销。\n- **做了什么**：纯Python+Triton实现；Emb32/LN32保嵌入与1D范数为FP32，2D权重用无偏BF16随机舍入与除零预条件Dyn4 SR。\n- **用途**：支持CUDA SM75/80/120与ROCm 6.4、零C++编译扩展，适合需降低大模型训练显存占用的工程师关注。"
-  },
-  "1596ebde1a2a7fee": {
-    "guid": "1596ebde1a2a7fee",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "SingVL: Strengthening and Unifying Specialist Capabilities in Vision-Language Models (↑2)",
-    "link": "https://huggingface.co/papers/2612.33738",
-    "original_text": "arXiv:2612.33738 · upvotes=2\nGeneral multimodal competence can coexist with weak local perception, temporal reasoning, perturbed-text recognition, and domain-knowledge application. Improving these abilities separately does not ensure that a single model can use them together. We present SingVL, a unified multimodal model that preserves general capabilities while strengthening and integrating specialist abilities in perception, reasoning, and cognition, and supports rule-guided fast-slow cooperative assessment. Its four-stage construction loop begins with specialist strengthening: targeted problem solving across eight expert tracks develops expertise and supervision sources. Expert-augmented supervised fine-tuning (SFT) uses demonstrations to establish shared task behavior, narrow the expert--student gap, and prepare a",
-    "published": 1797706800.0,
-    "ai_summary": "- **意义**：揭示通用多模态模型常并存局部感知、时序推理等专项短板，分项提升难以协同运用，统一整合是关键难题。\n- **做了什么**：提出SingVL统一模型，经四阶段构建（八条专家赛道强化+专家增强SFT）整合感知/推理/认知专项能力，支持规则引导的快慢协同评估。\n- **用途**：适用于需兼顾通用能力与专项技能的多模态任务；关注VLM专项能力整合与训练范式的研究者值得关注。"
-  },
-  "87167d4c0e41c472": {
-    "guid": "87167d4c0e41c472",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "MiaodaBench: Benchmarking End-to-End Application Construction (↑1)",
-    "link": "https://huggingface.co/papers/2612.32326",
-    "original_text": "arXiv:2612.32326 · upvotes=1\nCoding agents increasingly build complete applications from natural-language prompts, yet existing benchmarks evaluate function synthesis, repository issue fixing, or single-page web generation under holistic preference, leaving end-to-end delivery of runnable, well-designed applications unmeasured. We present MiaodaBench, distilled under strict desensitization and deduplication from production traffic of Miaoda, a commercial no-code application-generation platform, across five categories: web apps, tools, games, mini programs, and mobile apps. MiaodaBench provides (i) 184 tasks from anonymized user requests, each pairing the raw query with a structured Product Requirements Document (PRD), an operational rubric, and a difficulty tier (D1-D4); (ii) a containerized construction harness reimp",
-    "published": 1797620400.0,
-    "ai_summary": "- **意义**：现有基准偏重函数合成或单页生成，该基准首次衡量代理端到端交付可运行应用的能力。\n- **做了什么**：从 Miaoda 生产流量脱敏去重，构建 184 个任务，覆盖五类应用，附 PRD、评分细则、难度分级及容器化评测环境。\n- **用途**：适合评测编码代理端到端应用构建能力的研究者与开发团队。"
-  },
-  "98baf6587bb9e9c4": {
-    "guid": "98baf6587bb9e9c4",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "Riemann-8K: Mining a Riemann Hypothesis Formalization for High-Quality Verified Training Data (↑7)",
-    "link": "https://huggingface.co/papers/2612.32252",
-    "original_text": "arXiv:2612.32252 · upvotes=7\nIn November 2026, Levent Alpöge released a proof of the Riemann hypothesis developed with Claude, ending a 167-year search. The accompanying library spans more than 17 million lines of Lean. Replaying a proof in this library up to a chosen step recovers both the goal and the facts available to prove it. We use this context to turn intermediate theorems and unfinished proofs into training problems. Four teacher models propose solutions, which we verify in Lean against the original statement. The resulting dataset, Riemann-8K, pairs reasoning with verified formal answers in 8,058 demonstrations drawn from 4,139 theorems. We fine-tune three open-weight models and evaluate them on four public benchmarks. In all twelve comparisons, one attempt after training succeeds more often than four attemp",
-    "published": 1797620400.0,
-    "ai_summary": "- **意义**：从Claude辅助的黎曼猜想证明（1700万+行Lean库）中挖掘经形式化验证的高质量训练数据，兼具历史价值与方法论创新。\n- **做了什么**：重放证明恢复中间步骤的目标与可用事实，将未完成证明转为题目；4个教师模型作答并经Lean验证，得8058条演示、覆盖4139定理的Riemann-8K。\n- **用途**：微调3个开源模型后，在4个公开基准的全部12组对比中，训练后单次尝试成功率超过训练前4次；适合形式化数学与验证推理研究者关注。"
+  "31b2ea708ce947ba": {
+    "guid": "31b2ea708ce947ba",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: 16MB speech recognition in web assembly",
+    "link": "https://chuanqisun.github.io/warp-stt/",
+    "original_text": "Comments",
+    "published": 1798682990.0,
+    "ai_summary": "- **意义**：将语音识别压缩至 16MB 并跑在 WebAssembly 中，意味着浏览器端即可完成语音转文字，值得关注。\n- **做了什么**：项目 warp-stt 把语音识别能力打包为 WebAssembly，仅需 16MB 即可在网页中运行。\n- **用途**：适合需要浏览器端语音转写的前端开发者与低依赖场景应用，可通过项目页面在线体验。"
   },
   "97c4e89cfe46e929": {
     "guid": "97c4e89cfe46e929",
@@ -6587,16 +6598,5 @@
     "original_text": "Health & Bioscience",
     "published": 1797612837.0,
     "ai_summary": "- **意义**：直指 AI 原型开发中的“瓶颈”，为加速模型快速原型化提供了新思路，值得 AI 工具链领域关注。\n- **做了什么**：Google Research 推出 Model Specializer 工具，目标是实现更快速的 AI 模型原型构建。\n- **用途**：适用于需要快速搭建与迭代验证模型原型的 AI 研发场景，研究者与工程师可重点关注。"
-  },
-  "200ead73b7e07e84": {
-    "guid": "200ead73b7e07e84",
-    "source_id": "hn-show",
-    "source_name": "HN Show",
-    "channel": "ai-engineering",
-    "title": "Show HN: Which way should your coffee lid hole point?",
-    "link": "https://suvakov.github.io/vibes/CoffeeCupNavigation/index.html",
-    "original_text": "Comments",
-    "published": 1797604905.0,
-    "ai_summary": "- **意义**：把“杯盖饮用孔朝哪”这个日常小问题做成可交互网页，趣味性与科普性兼备。\n- **做了什么**：作者搭建网页，探讨外带咖啡杯盖饮用孔朝向不同方向的差异与更优选择。\n- **用途**：适合对趣味可视化、生活小物理感兴趣的人在线体验；咖啡爱好者尤佳。"
   }
 }
