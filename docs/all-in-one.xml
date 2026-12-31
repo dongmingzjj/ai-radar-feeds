@@ -5,8 +5,17 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml</link>
     <description>精选 AI 一手信源与趋势仓库订阅源（Trendshift / GitHub Trending / HF Daily Papers / 模型与工程博客），每条保留原文并附 GLM-5.3-Flash 结构化中文导读。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 31 Dec 2026 03:50:59 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 06:51:39 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Trendshift Daily] poteto/brainmaxxing</title>
+      <link>https://github.com/poteto/brainmaxxing</link>
+      <guid isPermaLink="false">08b7eb1fa478233e</guid>
+      <pubDate>Thu, 31 Dec 2026 06:47:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该仓库登上 Trendshift 每日趋势榜，近期获社区关注；但原文仅抓取到 HTML 片段，无实质信息。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文未含有效正文，项目具体内容与改动无法确认，需以 GitHub 页面为准。</p>
+<p style='margin:4px 0'><strong>用途</strong>：建议直接访问链接查看 README 了解详情；适合关注 poteto 项目动态的开发者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/poteto/brainmaxxing'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
     <item>
       <title>[Trendshift Daily] xraymemory/shrooms.md</title>
       <link>https://github.com/xraymemory/shrooms.md</link>
@@ -442,6 +451,56 @@ Deep learning has transformed optical character recognition (OCR), yet much of t
 Searching for a cheaper plan can consume the budget needed to execute it. DECAF coordinates three decisions on a plan graph under one budget. It reserves funds for execution before expanding the graph, prices feasible paths, and requests repairs when progress falls sufficiently short of predictions. On five benchmarks, we compare DECAF with baselines selected under equal tuning budgets. Controllers see only public tasks, observations and their own histories, and we charge every online call. DECAF spends less, with native success gains on four benchmarks and a tie on the fifth. A separate uncapped comparison against fixed-breadth TAPE yields a larger mean accuracy gain of 4.2 points at 0.65 times its token cost. Replaying 100 AppWorld decisions shows why selective repair can help. Replannin</p></div>]]></description>
     </item>
     <item>
+      <title>[HF Daily Papers] Learning Motion Correspondence for Generative Line-Art Inbetweening (↑3)</title>
+      <link>https://huggingface.co/papers/2612.47616</link>
+      <guid isPermaLink="false">5ab3f274528fe28f</guid>
+      <pubDate>Tue, 29 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：从关键帧自动生成中间帧可减少手绘动画工作量，同时保持线条干净以支持下游应用。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出SketchInbetween，以视频合成目标训练稀疏点轨迹预测器，端点约束解耦点匹配与轨迹形状，共享隐变量生成多种合理运动。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于手绘动画中间帧自动生成，动画师与动画制作流程开发者值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.47616'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.47616 · upvotes=3
+Generating intermediate frames from keyframes can reduce the manual workload of hand-drawn animation, but it requires preserving clean lines during the transition to support downstream applications. Sparse line structures make reliable endpoint correspondence challenging, and even correctly matched endpoints leave the motion trajectories. We present SketchInbetween, a generative line-art inbetweening framework that uses the video synthesis objective to train its sparse point trajectory predictor, helping preserve fine strokes and contour continuity across intermediate frames. An endpoint-constrained trajectory predictor separates point matching from trajectory shape, using aligned shape supervision and a shared latent variable to produce multiple plausible motions. To reduce the cost of de</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code (↑8)</title>
+      <link>https://huggingface.co/papers/2612.48731</link>
+      <guid isPermaLink="false">cdd0b3dfa58b4df6</guid>
+      <pubDate>Tue, 29 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：弥合物理问答训练与具身机器人训练之间的鸿沟，让多模态大模型无需人工标注即可强化物理理解。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出 Code as Generator 范式，MLLM 将视频中物体重建为可执行的仿真程序，在物理引擎中验证可行性、外观与动力学。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用场景为具身智能与 3D 仿真预训练；仅需 3D 资产即可扩展，适合机器人与多模态研究者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.48731'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.48731 · upvotes=8
+Current approaches to reinforcing physical understanding in multimodal large language models (MLLMs) follow two tracks: physical question answering (QA) training and agentic robot training. The former scales easily but lacks physical interaction; the latter enables physical interaction, yet couples supervision to specific embodiments, scenes, and tasks, limiting generalization and scalability. We bridge this gap with Code as Generator, a paradigm in which an MLLM reconstructs an interactive 3D object from video as an executable simulation program. Executing it in a physics engine verifies feasibility, appearance, and dynamics, strengthening the model&#x27;s understanding of physical space and how real-world objects behave under interaction. This scales with 3D assets alone, without human labels</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Omni Agents' Last Exam (↑29)</title>
+      <link>https://huggingface.co/papers/2612.48994</link>
+      <guid isPermaLink="false">8fc43ec1287a18e3</guid>
+      <pubDate>Tue, 29 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：填补现有基准只测视听问答或孤立剪辑、无法评估智能体独立完成真实专业视听工作流的空白。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：推出OmniALE基准，含8领域88项长程专业视听任务，音画均不可或缺，智能体在统一GPU环境用专业软件操作。</p>
+<p style='margin:4px 0'><strong>用途</strong>：用于评估多模态智能体的端到端生产交付能力，适合视听智能体与基准评测研究者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.48994'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.48994 · upvotes=29
+While multimodal foundation models and autonomous agents advance rapidly in joint audio-visual perception and tool execution, their ability to independently complete real-world professional audio-visual workflows remains largely unexplored. Existing benchmarks focus mainly on audio-visual question answering, software tasks without joint audio-visual necessity, or isolated media edits, failing to capture the interdependent decisions and production standards required in practice. To bridge this gap, we introduce Omni Agents&#x27; Last Exam (OmniALE), a benchmark of 88 long-horizon professional audio-visual tasks across 8 domains, where both sound and vision are essential to delivering production-ready artifacts. All agents operate in a unified GPU environment with professional media software and </p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] WeaveWAM: Weaving Public Human and Robotic Data into a Causal World Action Model (↑1)</title>
+      <link>https://huggingface.co/papers/2612.48085</link>
+      <guid isPermaLink="false">76479ee1ed9c3c04</guid>
+      <pubDate>Tue, 29 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：突破机器人遥操作数据瓶颈，证明公开人类与机器人视频可规模化训练通用世界动作模型。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出约31B因果WAM，仅用开源数据预训练，稀疏视频骨干+紧凑动作专家，非对称块因果注意力分离视觉目标与动作动态。</p>
+<p style='margin:4px 0'><strong>用途</strong>：支持无视频闭环更新与稀疏目标复用等机器人操作场景，具身智能与开源模型研究者值得跟进。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.48085'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.48085 · upvotes=1
+Scaling generalist world action models (WAMs) has outgrown robot teleoperation alone, making public human, handheld, and robotic videos a compelling foundation. Yet weaving them faces moving head versus fixed robot cameras, unstructured narrations and articulated hands versus grippers and heterogeneous actions, and future-video latency before acting. We present WeaveWAM, a ~31B causal WAM pre-trained and mid-trained exclusively on publicly available open-source and open-access data, coupling a sparse video backbone with a compact action expert under asymmetric block-causal attention that separates self-generated visual goals from action-conditioned future dynamics for sparse goal reuse and video-free closed-loop updates. Anchored at the sequence origin without task duration upfront, this s</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Multi-Turn FlowBalance: Outcome-Grounded Self-Improvement for Interactive Agents (↑5)</title>
+      <link>https://huggingface.co/papers/2612.48151</link>
+      <guid isPermaLink="false">16b144cf3baf9d10</guid>
+      <pubDate>Tue, 29 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：解决多轮智能体从自身交互中学习时难以跨长历史保留回合级反馈的问题，并提供可证明的改进恒等式。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出 FlowBalance 与 FlowRL，仅对策略动作相对冻结参考打分，用完整回合构建目标，经固定组偏移与动作词权重传入训练段。</p>
+<p style='margin:4px 0'><strong>用途</strong>：面向需协调信息获取与动作执行的交互式智能体训练，适合智能体与强化学习方法研究者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.48151'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.48151 · upvotes=5
+Multi-turn reasoning agents must coordinate information gathering and action execution to complete a task. Learning from their own interactions requires preserving episode-level feedback across long histories that mix policy actions with environment observations. We introduce Multi-Turn FlowBalance and Multi-Turn FlowRL for outcome-grounded self-improvement. Both methods score only policy actions against a frozen reference, construct targets from complete episodes of the same task, and carry those targets into training segments through fixed group offsets and action-token weights. FlowRL uses terminal outcomes alone; FlowBalance adds guidance held fixed during each update. On finite interaction trees with fixed dynamics and terminal scores, we prove an exact improvement identity for the id</p></div>]]></description>
+    </item>
+    <item>
       <title>[HN Show] Show HN: Tilted Pint, a browser tribute to 1983's arcade game Ice Cold Beer</title>
       <link>https://tiltedpint.com/</link>
       <guid isPermaLink="false">b3e044d893db1ea8</guid>
@@ -864,66 +923,6 @@ We prove that every smooth convex planar billiard admits arbitrarily small C^inf
 <p style='margin:4px 0'><strong>做了什么</strong>：接收文本/图像/视频/音频并输出文本与工具调用；采用 MoE 架构与视觉输入，在 24 个韩国真实网站上 692 项任务完成率 88.3%，单任务成本 0.46 美分。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合构建网页自动化、工具调用类智能体；韩语服务场景开发者与关注开源智能体性价比的团队最值得参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.43893'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.43893 · upvotes=8
 We present HyperCLOVA X OMNI, a multimodal model built to work as an agent on real-world services. It takes text, images, video, and audio, replies with text and tool calls, and is built to be useful, affordable, and controllable. On K-OnlineWebArena, our internal web agent benchmark of 692 tasks on 24 live Korean sites, it completes 88.3% in a vision-based mode, within 3.9 points of the best commercial API model we compare. Its efficient mixture-of-experts architecture and vision-based input keep one task at 0.46 US cents at the GPU rental price, the lowest of six measured models. Among open models of a similar class, it scores highest on 10 of 12 Korean and 6 of 10 tool-use benchmarks. We believe an agent on services that people share must keep to the line its operator sets. Our companio</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Discovering Efficient Formulas from Code World Models (↑1)</title>
-      <link>https://huggingface.co/papers/2612.47064</link>
-      <guid isPermaLink="false">8b431726942b64c3</guid>
-      <pubDate>Mon, 28 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：从运行时数值循环自动还原闭式解析公式，可降算力并消除渲染中的离散化伪影与轨迹漂移。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：针对单文件 Three.js/WebGL2/GLSL 世界模型代码，研究自动发现闭式解析规律以替代牛顿迭代、数值积分等循环。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合用代码生成 3D 世界、游戏与程序化视频的前沿编码智能体及实时着色器开发者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.47064'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.47064 · upvotes=1
-Frontier coding agents increasingly build interactive three-dimensional worlds, games, and procedural videos as standalone single-file HTML programs in Three.js, WebGL2, and OpenGL Shading Language (GLSL). Without external asset files or precomputed lookup textures, these world modeling codes simulate classical, quantum, and relativistic physical laws directly at runtime. Yet when closed-form expressions are unknown or unstable in single-precision shaders, coding models fall back to coarse numerical loops such as Newton iteration, Riemann quadrature, and fixed-step trajectory integration. These runtime loops inflate arithmetic cost. They also introduce discretization banding, horizon staircases, and secular trajectory drift. We study automatic discovery of closed-form analytical laws from </p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] ForenEvolve: Hypothesis-Driven Program Evolution for AI-Generated Image Detection (↑7)</title>
-      <link>https://huggingface.co/papers/2612.47029</link>
-      <guid isPermaLink="false">8fabb62e9e7d1a3c</guid>
-      <pubDate>Mon, 28 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将取证线索、抗处理鲁棒性与骨干适配等相互耦合的设计选择自动化，破解AI生成图像检测器开发的试错难题。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出智能体框架ForenEvolve，以假设驱动进化检测程序，搜索空间覆盖冻结取证特征、训练图像变换与低秩骨干适配三层。</p>
-<p style='margin:4px 0'><strong>用途</strong>：面向检测算法研究者与内容安全团队，用于自动化迭代检测器，并获知改进在不同图像源与处理条件下的成效与失效点。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.47029'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.47029 · upvotes=7
-Developing an AI-generated image detector involves coupled choices: which forensic cues to extract, how to preserve them under image processing, and how to adapt pretrained features without overfitting to known generators. Because these choices interact, a revision&#x27;s value becomes clear only after testing across image sources and processing conditions, so automation requires feedback that shows where a revision helps or fails and a record that carries this evidence forward. We introduce ForenEvolve, an agentic framework for hypothesis-driven evolution of detector programs. Its search space spans three nested capability tiers: frozen forensic feature views and readouts, training-image transformations, and low-rank backbone adaptation with programmable losses. Before each experiment, a langu</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Cast: Locality-Aware Co-location for Efficient Multi-Agent LLM Serving (↑8)</title>
-      <link>https://huggingface.co/papers/2612.46239</link>
-      <guid isPermaLink="false">0f508e73056bc5b7</guid>
-      <pubDate>Mon, 28 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：多智能体反复调用为前缀KV复用创造机会，但智能体放置决定缓存命中与执行成本，是服务效率的关键变量。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出Cast，用成本模型从智能体画像联合预测前缀保留、未命中prefill需求与共享步时，据此共置分组并运行时自适应调整。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合部署多智能体LLM服务的团队，尤其在MoE模型上优化专家权重共享与实例分组以提升效率。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.46239'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.46239 · upvotes=8
-Multi-agent systems repeatedly invoke identifiable agents over growing contexts, creating substantial opportunities for prefix KV reuse. Whether these opportunities become cache hits depends on which agents share a serving instance: their KV traffic determines prefix survival, and missed prefixes introduce prefill that delays co-located decoding. On Mixture-of-Experts models, the same grouping also determines expert-weight sharing. Therefore, agent placement changes both the work that the serving system must perform and its execution cost. We present Cast, which determines which agents to co-locate into serving-level agent groups using a cost model that jointly predicts prefix retention, missed-prefill demand, and shared step time from reusable agent profiles. Its runtime adapts placement </p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] FlashLVSM: A Constant-Time View-Synthesis Transformer (↑7)</title>
-      <link>https://huggingface.co/papers/2612.46632</link>
-      <guid isPermaLink="false">675d7ba8acd1d2dd</guid>
-      <pubDate>Mon, 28 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：解决视角合成中渲染成本随源视角数量与分辨率快速增长的瓶颈，实现常数时间的Transformer渲染。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出FlashLVSM，围绕四项互补原则协同设计，用更具3D表达力的潜在表征支撑轻量解码器。</p>
-<p style='margin:4px 0'><strong>用途</strong>：面向多视角输入的新视角合成任务，关注渲染效率与架构设计的研究者值得参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.46632'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.46632 · upvotes=7
-Latent scene representations have emerged as a promising alternative for novel view synthesis, encoding multi-view observations into learned features without relying on predefined geometric primitives or rendering operations. Despite their promise, realizing them with modern neural architectures, such as transformers, often incurs substantial rendering cost. As the number and resolution of source views increase, every target token repeatedly attends to a growing set of source tokens through a deep neural renderer, causing the rendering cost to grow rapidly. We present FlashLVSM, a constant-time view-synthesis transformer co-designed around four complementary principles. A richer, more 3D-expressive latent representation enables us to use a lightweight decoder without sacrificing rendering </p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Dory2.0 4B: A Looped Language Model That Teaches Itself (↑3)</title>
-      <link>https://huggingface.co/papers/2612.47240</link>
-      <guid isPermaLink="false">616d4c06f168facb</guid>
-      <pubDate>Mon, 28 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：单一模型可按算力调节精度——每 token 循环次数越多准确率越高，无需增加参数或多个检查点。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：构建 4B 混合模型（Gated DeltaProduct+注意力），共享循环块迭代 1-4 次，含自适应 delta 更新、循环条件化及深度蒸馏自训练。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合需灵活推理算力预算的部署场景；关注可变计算推理、循环架构与高效后训练的研究者值得留意。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.47240'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.47240 · upvotes=3
-We present Dory2.0, a 4B-parameter looped language model whose accuracy improves with the number of loops per token. Dory2.0 is a hybrid model that combines Gated DeltaProduct and attention layers and applies a shared recurrent block one to four times, allowing a single checkpoint to serve multiple inference compute budgets without adding parameters. Its looping mechanism includes an adaptive-delta update that learns how far each token&#x27;s hidden state moves in each loop, and loop conditioning that tells the recurrent block its position within the requested loop count. We also introduce depth distillation, a post-training stage in which the model at more loops serves as a teacher for itself at fewer loops, improving the average score at every loop count, with the largest gain at one loop. Ac</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] PanoExchange: Consistent Multi-Agent World Modeling with a Shared Panoramic State (↑3)</title>
-      <link>https://huggingface.co/papers/2612.47118</link>
-      <guid isPermaLink="false">7361c8b78fa75a4b</guid>
-      <pubDate>Mon, 28 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：解决多智能体世界模型中各视角观测难以保持全局一致性的核心痛点，引入显式共享场景状态作为统一表示。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出两阶段框架PanoExchange，将多智能体生成重构为全景状态与各视角观测的联合预测，先用深度引导场景对齐投影初始观测。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用于多智能体仿真、具身智能等需跨视角一致环境建模的场景，值得世界模型与多视角视频生成研究者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.47118'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.47118 · upvotes=3
-Multi-agent world models aim to generate consistent observations of a shared, evolving environment from different viewpoints. However, the limited coverage of individual perspective views makes it difficult to maintain global consistency across agents even when individual predictions are plausible. Our key insight is to reformulate multi-agent generation as joint prediction of an explicit shared scene state and the agents&#x27; observations. We use panoramic video since it provides context in all viewing directions while retaining the 2D frame structure used by pretrained video generators. Based on this insight, we present PanoExchange, a two-stage framework for joint panoramic and perspective video generation. We first use depth-guided scene alignment to project the initial observations into a</p></div>]]></description>
     </item>
   </channel>
 </rss>

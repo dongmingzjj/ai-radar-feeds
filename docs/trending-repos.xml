@@ -5,8 +5,17 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml</link>
     <description>Trendshift 实时趋势/Signal + GitHub Trending + 近 30 天新热 AI 仓库 + HelloGitHub</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 31 Dec 2026 03:50:59 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 06:51:39 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Trendshift Daily] poteto/brainmaxxing</title>
+      <link>https://github.com/poteto/brainmaxxing</link>
+      <guid isPermaLink="false">08b7eb1fa478233e</guid>
+      <pubDate>Thu, 31 Dec 2026 06:47:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该仓库登上 Trendshift 每日趋势榜，近期获社区关注；但原文仅抓取到 HTML 片段，无实质信息。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文未含有效正文，项目具体内容与改动无法确认，需以 GitHub 页面为准。</p>
+<p style='margin:4px 0'><strong>用途</strong>：建议直接访问链接查看 README 了解详情；适合关注 poteto 项目动态的开发者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/poteto/brainmaxxing'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
     <item>
       <title>[Trendshift Daily] xraymemory/shrooms.md</title>
       <link>https://github.com/xraymemory/shrooms.md</link>
@@ -545,15 +554,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：安全组织 BitterSecurity 的开源项目 Decepticon 登上 Trendshift 热榜，名称暗示欺骗式防御方向，值得关注。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：原文仅含仓库名与链接、无技术细节，具体功能与实现需查阅仓库说明，不作臆测。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合安全研究者与开源情报爱好者点开链接跟进，评估其在攻防场景的实际价值。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/BitterSecurity/Decepticon'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Weekly] Thysrael/Horizon (Python · 2,691 stars this week)</title>
-      <link>https://github.com/Thysrael/Horizon</link>
-      <guid isPermaLink="false">554162afcf8b1dc1</guid>
-      <pubDate>Sun, 27 Dec 2026 12:35:59 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：用 AI 打造个人新闻雷达，自动产出中英双语日报，解决信息过载下的高效情报追踪需求。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：开源 Python 项目 Horizon，可生成每日英文与中文简报；本周获 2,691 星，热度攀升。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合需持续跟进特定领域动态的开发者、研究者与内容创作者，部署后每日自动接收简报。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Weekly）· <a href='https://github.com/Thysrael/Horizon'>查看原文 ↗</a></p><p style='margin:0'>Python · 2,691 stars this week — 📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. | 用 AI 构建你专属的新闻雷达</p></div>]]></description>
     </item>
   </channel>
 </rss>

@@ -5,7 +5,7 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml</link>
     <description>Hugging Face Daily Papers + HF Blog + OpenAI / Anthropic / Qwen / DeepSeek / Google AI / xAI 官方动态</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 31 Dec 2026 03:50:59 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 06:51:39 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>[HF Daily Papers] OCR Without Neural Nets (↑3)</title>
@@ -26,6 +26,56 @@ Deep learning has transformed optical character recognition (OCR), yet much of t
 <p style='margin:4px 0'><strong>做了什么</strong>：在计划图上协调三决策——先预留执行资金、为可行路径定价、进度远低于预测时才触发修复。</p>
 <p style='margin:4px 0'><strong>用途</strong>：面向预算受限的智能体场景；五基准更省且四项成功率提升，对比TAPE以0.65倍成本高4.2分。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.47551'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.47551 · upvotes=0
 Searching for a cheaper plan can consume the budget needed to execute it. DECAF coordinates three decisions on a plan graph under one budget. It reserves funds for execution before expanding the graph, prices feasible paths, and requests repairs when progress falls sufficiently short of predictions. On five benchmarks, we compare DECAF with baselines selected under equal tuning budgets. Controllers see only public tasks, observations and their own histories, and we charge every online call. DECAF spends less, with native success gains on four benchmarks and a tie on the fifth. A separate uncapped comparison against fixed-breadth TAPE yields a larger mean accuracy gain of 4.2 points at 0.65 times its token cost. Replaying 100 AppWorld decisions shows why selective repair can help. Replannin</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Learning Motion Correspondence for Generative Line-Art Inbetweening (↑3)</title>
+      <link>https://huggingface.co/papers/2612.47616</link>
+      <guid isPermaLink="false">5ab3f274528fe28f</guid>
+      <pubDate>Tue, 29 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：从关键帧自动生成中间帧可减少手绘动画工作量，同时保持线条干净以支持下游应用。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出SketchInbetween，以视频合成目标训练稀疏点轨迹预测器，端点约束解耦点匹配与轨迹形状，共享隐变量生成多种合理运动。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于手绘动画中间帧自动生成，动画师与动画制作流程开发者值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.47616'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.47616 · upvotes=3
+Generating intermediate frames from keyframes can reduce the manual workload of hand-drawn animation, but it requires preserving clean lines during the transition to support downstream applications. Sparse line structures make reliable endpoint correspondence challenging, and even correctly matched endpoints leave the motion trajectories. We present SketchInbetween, a generative line-art inbetweening framework that uses the video synthesis objective to train its sparse point trajectory predictor, helping preserve fine strokes and contour continuity across intermediate frames. An endpoint-constrained trajectory predictor separates point matching from trajectory shape, using aligned shape supervision and a shared latent variable to produce multiple plausible motions. To reduce the cost of de</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code (↑8)</title>
+      <link>https://huggingface.co/papers/2612.48731</link>
+      <guid isPermaLink="false">cdd0b3dfa58b4df6</guid>
+      <pubDate>Tue, 29 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：弥合物理问答训练与具身机器人训练之间的鸿沟，让多模态大模型无需人工标注即可强化物理理解。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出 Code as Generator 范式，MLLM 将视频中物体重建为可执行的仿真程序，在物理引擎中验证可行性、外观与动力学。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用场景为具身智能与 3D 仿真预训练；仅需 3D 资产即可扩展，适合机器人与多模态研究者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.48731'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.48731 · upvotes=8
+Current approaches to reinforcing physical understanding in multimodal large language models (MLLMs) follow two tracks: physical question answering (QA) training and agentic robot training. The former scales easily but lacks physical interaction; the latter enables physical interaction, yet couples supervision to specific embodiments, scenes, and tasks, limiting generalization and scalability. We bridge this gap with Code as Generator, a paradigm in which an MLLM reconstructs an interactive 3D object from video as an executable simulation program. Executing it in a physics engine verifies feasibility, appearance, and dynamics, strengthening the model&#x27;s understanding of physical space and how real-world objects behave under interaction. This scales with 3D assets alone, without human labels</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Omni Agents' Last Exam (↑29)</title>
+      <link>https://huggingface.co/papers/2612.48994</link>
+      <guid isPermaLink="false">8fc43ec1287a18e3</guid>
+      <pubDate>Tue, 29 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：填补现有基准只测视听问答或孤立剪辑、无法评估智能体独立完成真实专业视听工作流的空白。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：推出OmniALE基准，含8领域88项长程专业视听任务，音画均不可或缺，智能体在统一GPU环境用专业软件操作。</p>
+<p style='margin:4px 0'><strong>用途</strong>：用于评估多模态智能体的端到端生产交付能力，适合视听智能体与基准评测研究者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.48994'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.48994 · upvotes=29
+While multimodal foundation models and autonomous agents advance rapidly in joint audio-visual perception and tool execution, their ability to independently complete real-world professional audio-visual workflows remains largely unexplored. Existing benchmarks focus mainly on audio-visual question answering, software tasks without joint audio-visual necessity, or isolated media edits, failing to capture the interdependent decisions and production standards required in practice. To bridge this gap, we introduce Omni Agents&#x27; Last Exam (OmniALE), a benchmark of 88 long-horizon professional audio-visual tasks across 8 domains, where both sound and vision are essential to delivering production-ready artifacts. All agents operate in a unified GPU environment with professional media software and </p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] WeaveWAM: Weaving Public Human and Robotic Data into a Causal World Action Model (↑1)</title>
+      <link>https://huggingface.co/papers/2612.48085</link>
+      <guid isPermaLink="false">76479ee1ed9c3c04</guid>
+      <pubDate>Tue, 29 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：突破机器人遥操作数据瓶颈，证明公开人类与机器人视频可规模化训练通用世界动作模型。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出约31B因果WAM，仅用开源数据预训练，稀疏视频骨干+紧凑动作专家，非对称块因果注意力分离视觉目标与动作动态。</p>
+<p style='margin:4px 0'><strong>用途</strong>：支持无视频闭环更新与稀疏目标复用等机器人操作场景，具身智能与开源模型研究者值得跟进。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.48085'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.48085 · upvotes=1
+Scaling generalist world action models (WAMs) has outgrown robot teleoperation alone, making public human, handheld, and robotic videos a compelling foundation. Yet weaving them faces moving head versus fixed robot cameras, unstructured narrations and articulated hands versus grippers and heterogeneous actions, and future-video latency before acting. We present WeaveWAM, a ~31B causal WAM pre-trained and mid-trained exclusively on publicly available open-source and open-access data, coupling a sparse video backbone with a compact action expert under asymmetric block-causal attention that separates self-generated visual goals from action-conditioned future dynamics for sparse goal reuse and video-free closed-loop updates. Anchored at the sequence origin without task duration upfront, this s</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Multi-Turn FlowBalance: Outcome-Grounded Self-Improvement for Interactive Agents (↑5)</title>
+      <link>https://huggingface.co/papers/2612.48151</link>
+      <guid isPermaLink="false">16b144cf3baf9d10</guid>
+      <pubDate>Tue, 29 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：解决多轮智能体从自身交互中学习时难以跨长历史保留回合级反馈的问题，并提供可证明的改进恒等式。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出 FlowBalance 与 FlowRL，仅对策略动作相对冻结参考打分，用完整回合构建目标，经固定组偏移与动作词权重传入训练段。</p>
+<p style='margin:4px 0'><strong>用途</strong>：面向需协调信息获取与动作执行的交互式智能体训练，适合智能体与强化学习方法研究者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.48151'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.48151 · upvotes=5
+Multi-turn reasoning agents must coordinate information gathering and action execution to complete a task. Learning from their own interactions requires preserving episode-level feedback across long histories that mix policy actions with environment observations. We introduce Multi-Turn FlowBalance and Multi-Turn FlowRL for outcome-grounded self-improvement. Both methods score only policy actions against a frozen reference, construct targets from complete episodes of the same task, and carry those targets into training segments through fixed group offsets and action-token weights. FlowRL uses terminal outcomes alone; FlowBalance adds guidance held fixed during each update. On finite interaction trees with fixed dynamics and terminal scores, we prove an exact improvement identity for the id</p></div>]]></description>
     </item>
     <item>
       <title>[Google AI Blog] 60 of our biggest announcements in 2026</title>
@@ -204,6 +254,36 @@ We present Dory2.0, a 4B-parameter looped language model whose accuracy improves
 <p style='margin:4px 0'><strong>做了什么</strong>：提出两阶段框架PanoExchange，将多智能体生成重构为全景状态与各视角观测的联合预测，先用深度引导场景对齐投影初始观测。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适用于多智能体仿真、具身智能等需跨视角一致环境建模的场景，值得世界模型与多视角视频生成研究者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.47118'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.47118 · upvotes=3
 Multi-agent world models aim to generate consistent observations of a shared, evolving environment from different viewpoints. However, the limited coverage of individual perspective views makes it difficult to maintain global consistency across agents even when individual predictions are plausible. Our key insight is to reformulate multi-agent generation as joint prediction of an explicit shared scene state and the agents&#x27; observations. We use panoramic video since it provides context in all viewing directions while retaining the 2D frame structure used by pretrained video generators. Based on this insight, we present PanoExchange, a two-stage framework for joint panoramic and perspective video generation. We first use depth-guided scene alignment to project the initial observations into a</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations (↑17)</title>
+      <link>https://huggingface.co/papers/2612.47164</link>
+      <guid isPermaLink="false">72cb98ca5e2f04cd</guid>
+      <pubDate>Mon, 28 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：前沿VLM零样本操控机器人达92.1%，开源模型仅2.6-18.5%，WoRV-0旨在缩小开源模型的记忆推理差距。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：仿真训练9B VLM，能记住不可见证据、从动作结果推断规则，并通过文本动作表示Adaptive Keypose操控机器人。</p>
+<p style='margin:4px 0'><strong>用途</strong>：仅需401 H200 GPU时训练，面向需记忆与推理的机器人任务，适合开源部署与研究团队关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.47164'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.47164 · upvotes=17
+Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Astra but only 2.6-18.5% for the three open-weight robot control VLMs we evaluate. We introduce WoRV-0, a compact 9B VLM trained in simulation to remember, reason and act. It remembers evidence that is no longer visible, infers rules from the outcomes of its actions and controls the robot through Adaptive Keypose, a text-based action representation that specifies how to move and when to request feedback. Our data engine provides supervision for all three abilities by recording what an expert observes, remembers and decides throughout each demonstration. After just 401 H200 GPU-hours of supervised</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] StreamingR2V: Towards Long and Interactive Reference-to-Video Generation (↑7)</title>
+      <link>https://huggingface.co/papers/2612.46912</link>
+      <guid isPermaLink="false">6bd5d94e87a40d90</guid>
+      <pubDate>Mon, 28 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将参考图生视频从固定短片段拓展为可动态增删主体的长时流式生成，实现交互式控制。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出 SR2V 框架，生成时域开放、参考可随生成增删；并指出历史帧身份压制新参考、变更块需渲染未见主体两大挑战。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于长视频生成中动态管理角色阵容的交互式创作，值得视频生成研究者与开发者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.46912'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.46912 · upvotes=7
+Reference-to-video (R2V) generation renders user-specified subjects faithfully, but only within a short clip whose reference set is fixed before generation begins. In practice, however, subjects often enter or leave partway through a shot, and users need interactive control over the cast as the video unfolds over a long horizon. We therefore extend R2V to Streaming Reference-to-Video (SR2V), which keeps the horizon open and lets references be added or removed as generation proceeds, and identify two challenges that both peak at the moment of interaction. First, history frames carry the identities already rendered, which override the expressiveness of newly inserted references. Second, the chunk where the reference set changes must render a subject unseen in history, which can raise its err</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Instant-RUA: Less Reasoning through Skill and Program Reuse (↑1)</title>
+      <link>https://huggingface.co/papers/2612.46283</link>
+      <guid isPermaLink="false">dda92510f120ce1b</guid>
+      <pubDate>Mon, 28 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将机器人智能体提速思路从“更快推理”转向“更少推理”，速度与成功率可兼得。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：复用成功程序并独立对齐接触点，仅当迁移或局部修复失败时才调用语言模型。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合低延迟、高成功的机器人操作场景；已获六套仿真8.44x池化加速，成功率升至95.9%。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.46283'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.46283 · upvotes=1
+Robot-use agents (RUAs) reduce latency through speculative decoding or by overlapping inference with motion. Yet they may still plan the same task from scratch each time. Instant-RUA shifts the focus from faster reasoning to less reasoning. It reuses successful programs by aligning each contact independently and calls a language model when transfer or local repair fails. With a fixed library and geometric skills, it achieves 4.81x-19.02x speedups over Fast-RUA* across six simulation suites (8.44x pooled) and raises success from 82.6% to 95.9%. On LIBERO, it delivers 2.70x-32.14x speedups over nine RUA baselines while maintaining task success comparable to the state of the art. In a separate test, the robot builds its library online. Including first visits, it achieves a 3.70x speedup over </p></div>]]></description>
     </item>
     <item>
       <title>[Google AI Blog] 6 ways to stick to your 2027 resolutions with Search</title>
@@ -523,86 +603,6 @@ Despite recent advances in AI visual generation, professional design still faces
 <p style='margin:4px 0'><strong>做了什么</strong>：形式化多用户设置与团队智能体，剖析归因丢失、私有信息跨渠道泄露、校验责任转嫁人类等治理风险。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合从事多智能体协作系统研究与开发的人员参考，用于设计协调机制与评估边界。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.42483'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.42483 · upvotes=3
 Large language model (LLM) agents fall short in group workflows because single-user designs overlook distributed knowledge, diverging goals, and asymmetric decision authority. Team agents use one or more software agents to help interdependent human members coordinate information, shared state, and joint action. Yet adding agents does not guarantee better teamwork: without cross-stage governance, they can lose attribution and approval status, leak private context across channels, and shift checking and repair onto humans. Prior surveys examine group interaction, agent communication, multi-principal authority, and privacy separately, rarely tracing cross-stage transitions or evaluation boundaries. This survey makes three contributions. First, we formalize the multi-user setting, team agent, </p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] FileMem: Remembering Personal Files at the Right Level of Detail (↑9)</title>
-      <link>https://huggingface.co/papers/2612.42665</link>
-      <guid isPermaLink="false">29d7c050c9158190</guid>
-      <pubDate>Fri, 25 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：提出“细节层级鸿沟”问题——利于检索的记忆表示可能缺失回答特定问题所需细节，值得个人助手领域关注。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：FileMem 多精度存储观察，按声明评估资格与内容支持度，证据不足时在成本预算内回查源区域并留存可复用观察。</p>
-<p style='margin:4px 0'><strong>用途</strong>：面向跨文档、图像、音频、视频的个人文件助手；在 HippoCamp 上检索与答案准确率均超越研究基线。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.42665'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.42665 · upvotes=9
-Personal file assistants must find and interpret evidence across documents, images, audio, and video. Reusable representations can reduce repeated processing, but a representation useful for retrieval may omit details needed to answer a particular question. We call this mismatch &quot;the level-of-detail gap&quot; and introduce FileMem, a memory system that stores observations at multiple fidelities. For each required claim, FileMem assesses whether an observation is eligible for the claim type and whether its content supports the claim. When evidence is insufficient, it inspects the relevant source region under a cost budget and retains reusable observations for later questions. On HippoCamp, FileMem outperforms all evaluated research baselines in both file retrieval and answer accuracy on the fact</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] HOIDirector: Unified Co-Generation of Motion and Videos for Hand-Object Interaction (↑0)</title>
-      <link>https://huggingface.co/papers/2612.42892</link>
-      <guid isPermaLink="false">4ca5cbed11de6ffb</guid>
-      <pubDate>Fri, 25 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：缓解手-物体交互（HOI）训练数据稀缺问题，解决生成动作与视觉画面难对齐的挑战。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：在预训练视频扩散 Transformer 中学习视频、3D 手部动作与物体 2D 轨迹的联合表征，实现三者统一协同生成。</p>
-<p style='margin:4px 0'><strong>用途</strong>：可为动画引擎提供素材、为具身 AI 提供结构化示范，机器人与动画方向研究者值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.42892'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.42892 · upvotes=0
-Video diffusion models synthesize complex and visually-compelling dynamical scenes, but extending their capabilities beyond pixels requires generating explicit motion that faithfully matches the video. Such co-generation could power animation engines and provide structured demonstrations for embodied AI. In particular, generation of dexterous manipulations could resolve the data scarcity problem in Human-Object Interaction (HOI), yet the alignment between generated actions and their visual appearance remains challenging. To this end, we introduce HOIDirector, a framework that learns a joint representation of videos, 3D hand motion, and 2D trajectories of manipulated objects within a pretrained video diffusion transformer. These complementary modalities describe the visual context, hand art</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] LiveOPD: Advantage Freshness Governs Stability in Asynchronous On-Policy Distillation (↑1)</title>
-      <link>https://huggingface.co/papers/2612.42984</link>
-      <guid isPermaLink="false">620949282a9dfab1</guid>
-      <pubDate>Fri, 25 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：揭示异步在策略蒸馏的稳定性由优势基线新鲜度而非KV缓存决定，破解陈旧rollout致reverse-KL训练不稳的难题。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：经60组数学与64k多轮智能体实验证明混合陈旧/实时基线可精确分解梯度，α&gt;1提供锚向采样策略的稳定项。</p>
-<p style='margin:4px 0'><strong>用途</strong>：用于异步蒸馏LLM调参，α=1使非思考数学离策略漂移降569倍，适合做RL蒸馏训练系统的开发者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.42984'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.42984 · upvotes=1
-Asynchronous on-policy distillation removes the straggler waits of training a student model on its own rollouts with teacher feedback, but stale rollouts destabilize reverse-KL learning. Across 60 math runs and 64k-context multi-turn agents using one teacher score per token, we compare keeping the student probability live inside the advantage against rebuilding rollout KV caches after weight updates. We show that the advantage baseline, not the KV cache, governs stability. Blending the stale rollout baseline (α=0) with the live trainer baseline (α=1) yields an exact gradient decomposition: any α&lt;1 repels the student from the sampling policy, while α&gt;1 adds a stabilizing anchor toward it. Off-policy drift drops 569times across α=1 on non-thinking math (stabilizing by α=0.5 on thinking math)</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Code2World2Action: Code-Guided World Action Models (↑2)</title>
-      <link>https://huggingface.co/papers/2612.42338</link>
-      <guid isPermaLink="false">81ae017b7e9f3e5b</guid>
-      <pubDate>Thu, 24 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将测试时推理与物理验证引入世界动作模型，减少预测运动误差向机器人动作的传播。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出 Coding-WAM，编码智能体先在代码与仿真中求解任务，并从单张 RGB-D 图像构建场景物理孪生。</p>
-<p style='margin:4px 0'><strong>用途</strong>：面向机器人操控任务的规划与验证，适合关注世界模型、具身智能与代码智能体结合的研究者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.42338'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.42338 · upvotes=2
-World action models (WAMs) control robots by predicting a video of how a manipulation task will unfold and acting on this prediction. To generate this video, the model must infer a feasible sequence of robot motions from a language instruction. Errors in the predicted motion can then propagate to the robot&#x27;s actions. Recent methods guide the prediction with a human video of the task, but the WAM must still adapt the shown motion to the robot&#x27;s embodiment and current scene. We instead follow a Code2World2Action pipeline, in which a coding agent solves the task in code and in a simulated world before the robot acts. This brings test-time reasoning and physics-based verification to the WAM. Our method, Coding-WAM, builds a physics twin of the current scene from a single RGB-D image. The agent</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents (↑5)</title>
-      <link>https://huggingface.co/papers/2612.41890</link>
-      <guid isPermaLink="false">234616c81bb303dd</guid>
-      <pubDate>Thu, 24 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为“双脑”实时语音代理（全双工前台+异步后台）提供首个统一的数据合成、后训练与评测框架。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：推出Chronicle与WavAgentBench，含1007个实时沙盒实例（749单轮+258端到端），支持前台、跨模型及全系统解耦评测。</p>
-<p style='margin:4px 0'><strong>用途</strong>：面向构建与评测实时语音代理的研究者，覆盖直接对话、本地工具调用和异步委派三类场景。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.41890'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.41890 · upvotes=5
-We introduce Chronicle and WavAgentBench, a unified data synthesis, post-training, and evaluation framework for voice agents that coordinate a real-time full-duplex front-brain with an asynchronous generalist back-brain. WavAgentBench comprises 1,007 live sandbox instances (749 single-turn snapshots and 258 end-to-end tasks) across code and generalist domains; through a harness-agnostic design, it enables decoupled evaluation of standalone front-brains, single-harness cross-model generalization, and full system performance across direct chat, local tool use, and asynchronous delegation. For data construction, we build a live-execution closed-loop collection pipeline that decouples offline user behavior specifications encoding task constraints, knowledge boundaries, and dependency-gated nod</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] TerraWeld: Persistent 3D Worlds from Imperfect Generated Views (↑11)</title>
-      <link>https://huggingface.co/papers/2612.42213</link>
-      <guid isPermaLink="false">e7b00b331260800b</guid>
-      <pubDate>Thu, 24 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：解决生成视图不完美时难以构建持久3D世界的问题，使稀疏全景图可重建出保留结构与纹理细节的连贯场景。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出TerraWeld，先以TerraAlign逐块深度对齐建立几何脚手架，再用TerraInit前馈高斯预测器按位置逐步焊接视觉细节。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用于世界生成与新视角渲染，最值得3D重建、世界模型方向的研究者与开发者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.42213'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.42213 · upvotes=11
-World generation requires high-quality novel views as well as persistent 3D reconstructions that preserve scene structure and texture detail at novel viewpoints. We present TerraWeld, which reconstructs persistent 3D Gaussian scenes from sparse generated panoramas by first building a geometric scaffold and then welding visual details into it one location at a time. We refine geometry predicted by a camera-conditioned feed-forward 3D reconstruction model through patch-wise depth alignment (TerraAlign) to reduce cross-view surface separation and establish a coherent scene scaffold. A tailored feed-forward Gaussian predictor (TerraInit) then initializes scene attributes to improve rendering at novel viewpoints while preserving the recovered geometry. For scene refinement, our location-wise sc</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Position Without Positional Embeddings: A Directional Mechanism in NoPE Transformers (↑2)</title>
-      <link>https://huggingface.co/papers/2612.41896</link>
-      <guid isPermaLink="false">3e7168cb1c8c27b9</guid>
-      <pubDate>Thu, 24 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：揭示无位置编码Transformer仍能恢复绝对位置的内在机制，纠正“方差信号”旧解释忽略LayerNorm的盲点。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：识别出基于共享BOS token的两层机制：首层将BOS方向写入各位置，次层BOS注意力份额随位置递减。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合研究位置编码与Transformer可解释性的学者，为理解及设计无位置编码架构提供依据。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.41896'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.41896 · upvotes=2
-Autoregressive Transformers without positional embeddings (NoPE) can recover absolute position. A common explanation is that the causal attention can create a position-dependent variance signal, but this ignores LayerNorm which removes per-token scale. We identify a two-layer mechanism that encodes position in the attention weight on a shared beginning-of-sequence (BOS) token. Because BOS participates in every prefix, the first attention layer writes the BOS direction into every position. The first layer&#x27;s MLP with its succeeding LayerNorm then makes the BOS projection nearly constant across later tokens while keeping it distinct at BOS. In the second layer, each additional token contributes roughly the same amount to the attention denominator, so the share of attention paid to BOS decreas</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] SLALOM: Streaming Localization And Long-term Object Mapping from Video (↑2)</title>
-      <link>https://huggingface.co/papers/2612.42257</link>
-      <guid isPermaLink="false">e4b7cedf425e47e3</guid>
-      <pubDate>Thu, 24 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：填补前馈式3D重建缺乏持久物体表征的空白，让相机定位与物体建图相互强化。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：流式纯RGB系统，多视角Transformer从短视频窗联合预测位姿、非模态3D立方体与语义嵌入，经增量相机-物体因子图联合优化。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用于需持久度量级物体地图的机器人导航、AR等场景，SLAM与3D视觉研究者值得重点关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.42257'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.42257 · upvotes=2
-Feed-forward 3D reconstruction models estimate camera motion and scene geometry from RGB video, but typically lack persistent representations of individual objects. We present SLALOM, a streaming RGB-only system for joint camera localization and persistent, metric-scale object mapping. At its core is a jointly trained multi-view transformer that predicts camera poses, amodal 3D cuboids, and semantic embeddings from short video windows. Local detections are integrated into a persistent object map, where repeated observations of the same objects introduce long-range constraints into an incremental camera-object factor graph. Joint optimization refines both camera trajectories and object geometry, allowing object mapping and localization to reinforce one another. On CA-1M, SLALOM achieves 20.</p></div>]]></description>
     </item>
   </channel>
 </rss>
