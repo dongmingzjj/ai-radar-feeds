@@ -2199,6 +2199,61 @@
     "published": 1797833747.974889,
     "ai_summary": "- **意义**：来源正文缺失，仅能确认仓库名 pretrain-index，核心价值暂无法评估。\n- **做了什么**：抓取内容仅剩网页样式代码，未含 README 或任何功能描述。\n- **用途**：需直接访问 GitHub 链接核实；对预训练索引方向感兴趣者可自行关注。"
   },
+  "5fd4130b18def9f0": {
+    "guid": "5fd4130b18def9f0",
+    "source_id": "xai-x",
+    "source_name": "xAI",
+    "channel": "papers-models",
+    "title": "Grok 5 is built for hard problems in engineering, math, and science, from chip design and vehicle si...",
+    "link": "https://x.com/SpaceXSI/status/2138737896547057845",
+    "original_text": "Grok 5 is built for hard problems in engineering, math, and science, from chip design and vehicle simulation to open research questions. It's designed to hold firm against serious harm without refusing legitimate work in cybersecurity and biomedical research. 💬 45 🔄 113 ❤️ 1465 👀 83877 📊 169 ⚡ Powered by xgo.ing",
+    "published": 1798749825.0,
+    "ai_summary": "- **意义**：xAI 推出 Grok 5，将大模型定位从通用助手转向工程、数学、科学领域的硬核问题求解。\n- **做了什么**：Grok 5 专为芯片设计、车辆仿真及开放研究问题构建，安全上抵御严重危害但不拒绝合法工作。\n- **用途**：适用于工程仿真、科研攻关及网络安全、生物医学等合规专业场景，科研与工程人员值得关注。"
+  },
+  "04bebdb82ccceeb3": {
+    "guid": "04bebdb82ccceeb3",
+    "source_id": "xai-x",
+    "source_name": "xAI",
+    "channel": "papers-models",
+    "title": "Grok 5 is available today in beta. If you're willing to share feedback and help us improve the model...",
+    "link": "https://x.com/SpaceXSI/status/2138737898082226601",
+    "original_text": "Grok 5 is available today in beta. If you're willing to share feedback and help us improve the model, apply to join the beta. spacexsi.com/news/grok-5 💬 91 🔄 71 ❤️ 1078 👀 43362 📊 186 ⚡ Powered by xgo.ing",
+    "published": 1798749825.0,
+    "ai_summary": "- **意义**：xAI 正式开启 Grok 5 测试，标志其新一代模型进入用户验证阶段，值得追踪其迭代节奏。\n- **做了什么**：Grok 5 以 Beta 形式上线，采用申请制招募用户，收集反馈以改进模型。\n- **用途**：愿意提供反馈的早期用户可申请加入测试；关注前沿模型表现者值得留意后续进展。"
+  },
+  "b1484e283c5ee962": {
+    "guid": "b1484e283c5ee962",
+    "source_id": "xai-x",
+    "source_name": "xAI",
+    "channel": "papers-models",
+    "title": "Grok 5 is also exceptional at creating games, 3D environments, photo realistic scenes, and at solvin...",
+    "link": "https://x.com/SpaceXSI/status/2138737894349029794",
+    "original_text": "Grok 5 is also exceptional at creating games, 3D environments, photo realistic scenes, and at solving other difficult tasks Your browser does not support the video tag. 🔗 View on Twitter 💬 13 🔄 63 ❤️ 941 👀 27230 📊 103 ⚡ Powered by xgo.ing",
+    "published": 1798749824.0,
+    "ai_summary": "- **意义**：xAI 展示 Grok 5 的生成能力边界，标志其从对话模型向游戏、3D 等创意生成领域扩展。\n- **做了什么**：官方演示 Grok 5 可创建游戏、3D 环境、照片级真实场景，并解决其他高难度任务。\n- **用途**：适合游戏开发、3D 与视觉内容创作者，以及跟踪前沿模型能力的开发者参考评估。"
+  },
+  "dbb945b074c5397d": {
+    "guid": "dbb945b074c5397d",
+    "source_id": "xai-x",
+    "source_name": "xAI",
+    "channel": "papers-models",
+    "title": "Grok 5 sets a new cost-performance frontier on CodeBench 4.1 at every effort level",
+    "link": "https://x.com/SpaceXSI/status/2138737892050514315",
+    "original_text": "Grok 5 sets a new cost-performance frontier on CodeBench 4.1 at every effort level 💬 14 🔄 73 ❤️ 1035 👀 30572 📊 110 ⚡ Powered by xgo.ing",
+    "published": 1798749823.0,
+    "ai_summary": "- **意义**：xAI 官方宣称 Grok 5 在代码基准 CodeBench 4.1 上刷新性价比前沿，属社交媒体单一信源，尚需第三方数据验证。\n- **做了什么**：Grok 5 在 CodeBench 4.1 的每个 effort 档位均宣称达到成本-性能最优边界，未公布具体分数与对比细节。\n- **用途**：关注代码生成模型选型与性价比对比的开发者可留意该基准后续榜单与实测结果。"
+  },
+  "1f816b258511a5fa": {
+    "guid": "1f816b258511a5fa",
+    "source_id": "hf-blog",
+    "source_name": "Hugging Face Blog",
+    "channel": "papers-models",
+    "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+    "link": "https://huggingface.co/blog/agentic-resource-discovery",
+    "original_text": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+    "published": 1798588800.0,
+    "ai_summary": "- **意义**：Hugging Face 提出让 AI 智能体标准化发现、接入全球开放数据的方案，有望成为智能体数据互通的基础设施。\n- **做了什么**：发布 Agentic Resource Discovery 1.0 及 Banyan，目标是将智能体与世界开放数据资源相连接。\n- **用途**：适合需要为智能体接入开放数据集/资源的开发者，关注其接入方式与生态整合。"
+  },
   "08e15308820157c5": {
     "guid": "08e15308820157c5",
     "source_id": "hf-daily-papers",
@@ -4344,60 +4399,16 @@
     "published": 1797793200.0,
     "ai_summary": "- **意义**：首次为具身智能体的运行时系统建立统一架构视角，弥补机器人领域运行机制长期碎片化、缺乏统一框架的空白。\n- **做了什么**：提出“具身智能体框架”概念，系统剖析其与纯数字框架的差异：连续动力学、部分可观测、本体异构与不可逆风险。\n- **用途**：适合机器人系统开发者与具身智能研究者，用于设计和评估支撑基础模型可靠物理运行的运行时架构。"
   },
-  "f2de2f99c6207779": {
-    "guid": "f2de2f99c6207779",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "OmegaLoop: Towards Scalable Deep Looping in Language Models (↑0)",
-    "link": "https://huggingface.co/papers/2612.35519",
-    "original_text": "arXiv:2612.35519 · upvotes=0\nLooped Transformers increase the effective depth of large language models (LLMs) without adding parameters. Although prior work has shown promising results, loop depth (i.e., the number of iterations) has not yet proven to be a reliable and efficient scaling axis for LLMs. Controlled studies show that gains from additional loops diminish rapidly, whereas decoding latency grows roughly linearly with loop depth. For looping to scale efficiently, each additional loop should reliably improve accuracy without incurring excessive latency. To address these challenges, we introduce OmegaLoop, a unified recipe for training looped LLMs. OmegaLoop is built on the insight that intermediate states across loops can not only lay the foundation for progressively accurate predictions, but also be reused to",
-    "published": 1797793200.0,
-    "ai_summary": "- **意义**：针对循环深度收益递减、延迟线性增长的问题，探索让循环成为LLM可靠高效的扩展维度。\n- **做了什么**：提出OmegaLoop统一训练方案，利用并复用跨循环中间状态，使每次额外循环稳定提升准确率且控制延迟。\n- **用途**：适合关注参数高效扩展、循环Transformer训练的研究者，用于不增参数加深LLM有效深度。"
-  },
-  "8bb3e8935f71409e": {
-    "guid": "8bb3e8935f71409e",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "Intellect-4 (↑17)",
-    "link": "https://huggingface.co/papers/2612.35428",
-    "original_text": "arXiv:2612.35428 · upvotes=17\nHow well open-weight models handle long-running agentic work depends on co-designing post-training data, environments, agent harnesses, and reinforcement learning (RL) infrastructure. We present INTELLECT-4, a 284B-parameter Mixture-of-Experts model post-trained from DeepSeek-V4-Flash-Base on a single unified stack spanning data generation, supervised fine-tuning, asynchronous RL (1,130 steps, 9.5 days on 456 B200 GPUs), and evaluation. We open-source the model weights on Hugging Face alongside the core stack: prime-rl, verifiers, and prime-agent. We train INTELLECT-4 in prime-agent, so it operates natively as a recursive language model (RLM): writing Python in a persistent kernel, calling tools from code, compacting context beyond the context window, and delegating subtasks to sub-agents.",
-    "published": 1797793200.0,
-    "ai_summary": "- **意义**：开源284B MoE模型及全套训练栈，证明开放权重模型也能胜任长时程智能体任务。\n- **做了什么**：基于DeepSeek-V4-Flash-Base后训练，456块B200上9.5天完成1130步异步RL，开源权重与prime-rl、verifiers、prime-agent。\n- **用途**：原生递归语言模型，可持久内核写Python、代码调工具、压缩上下文、委派子任务，适合智能体研究与开发。"
-  },
-  "d2f4233c720b8306": {
-    "guid": "d2f4233c720b8306",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "Turath-Nusantara: A Clean-Room Unicode 16.0 Benchmark and Neuro-Symbolic Toolkit for Kitab Kuning, Pegon, Jawi, and Pesantren Makna Gandul (↑0)",
-    "link": "https://huggingface.co/papers/2612.34617",
-    "original_text": "arXiv:2612.34617 · upvotes=0\nSoutheast Asian Islamic textual heritage, spanning unvocalized Classical Arabic (Kitab Kuning Gundul), Javanese/Sundanese/Madurese Aksara Pegon, Malay Aksara Jawi, and Pesantren interlinear grammatical glosses (Makna Gandul / rumuz), remains severely underserved by modern large language models (LLMs). Existing benchmarks fragment this ecosystem into disconnected silos: indigenous script benchmarks evaluate OCR and transliteration without Classical Arabic diacritization (Auto-Tashkeel) or Makna Gandul parsing, while Arabic diacritizers silently corrupt Pegon and Jawi codepoints (collapsing Pegon ga U+06AE vs. DBP Jawi U+0762, Pegon nya U+06D1 vs. Jawi U+06BD, or stripping the official Unicode 16.0 Pegon pepet U+0897). We introduce Turath-Nusantara v0.2, a clean-room Apache-2.0 benchmark of ",
-    "published": 1797793200.0,
-    "ai_summary": "- **意义**：填补东南亚伊斯兰文献（Kitab Kuning、Pegon、Jawi 等）被现代 LLM 长期忽视的空白。\n- **做了什么**：发布洁净室 Apache-2.0 基准与神经符号工具包，解决现有基准割裂、阿拉伯语标音器破坏 Pegon/Jawi 码点的问题。\n- **用途**：适合研究东南亚古典伊斯兰文本 OCR、转写、标音及 Makna Gandul 解析的开发者与文献数字化项目。"
-  },
-  "c38f569266b21de5": {
-    "guid": "c38f569266b21de5",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "States Before Pixels: Large-scale Text-to-Video Generation in Representation Space (↑1)",
-    "link": "https://huggingface.co/papers/2612.35523",
-    "original_text": "arXiv:2612.35523 · upvotes=1\nVideo representations learned by vision foundation models encode scene semantics and dynamics as spatiotemporal world states beyond pixel appearance. While representation autoencoders have shown promise for image generation, representation-space video generation remains largely underexplored, with the higher dimensionality of video representations posing additional challenges. In this paper, we demonstrate that native video representations can serve as effective modeling targets for large-scale, open-domain text-to-video generation. Our approach, WorldFlow, separates world-state modeling from visual rendering: a text-conditioned flow model first generates latent world states directly in native V-JEPA space, and a second-stage flow model then renders these states into high-quality videos in",
-    "published": 1797793200.0,
-    "ai_summary": "- **意义**：证明原生视频表征可作为大规模开放域文生视频的有效建模目标，突破像素空间生成范式。\n- **做了什么**：提出 WorldFlow，将世界状态建模与视觉渲染分离：先在 V-JEPA 空间生成潜在世界状态，再由第二阶段流模型渲染为高质量视频。\n- **用途**：适合视频生成、世界模型方向研究者，用于探索表征空间生成与两阶段视频合成架构。"
-  },
-  "5ce2098859cdae89": {
-    "guid": "5ce2098859cdae89",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "RenderWeave: Toward Texture-Free Games through Object-Centric Neural Rendering (↑0)",
-    "link": "https://huggingface.co/papers/2612.35623",
-    "original_text": "arXiv:2612.35623 · upvotes=0\nGame objects conventionally get their appearance from textures and materials that must be authored separately for every object. We investigate a step toward texture-free games with RenderWeave, a neural renderer that combines per-object visual references with engine depth, object-ID masks, and a scene prompt to synthesize RGB frames. Our object-routed attention and canvas guidance associate each object with its reference, while reference consistency training encourages correct-reference use and discourages changes outside conditioned objects. RenderWeave jointly renders referenced characters, props, and architectural surfaces, supporting dense scene-wide conditioning. We also introduce RenderWeave Worlds, an Unreal Engine benchmark pairing references with directly exported depth and object",
-    "published": 1797793200.0,
-    "ai_summary": "- **意义**：探索“无纹理游戏”渲染新范式，有望省去逐对象纹理与材质的人工制作成本。\n- **做了什么**：融合逐对象视觉参考、引擎深度、ID掩码与场景提示合成RGB帧，用对象路由注意力及参考一致性训练实现角色、道具、建筑联合渲染。\n- **用途**：适合游戏引擎与神经渲染研究者；配套UE基准RenderWeave Worlds，可用于场景级参考驱动渲染实验。"
+  "267df937e72c0bfc": {
+    "guid": "267df937e72c0bfc",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Agent skill to write in E-Prime and split observations vs. assumptions",
+    "link": "https://github.com/eliyastein/eprime.md",
+    "original_text": "Comments",
+    "published": 1798750808.0,
+    "ai_summary": "- **意义**：让 AI 代理以 E-Prime（避免系动词的英语）写作并区分观察与假设，提升表述严谨性、减少臆断。\n- **做了什么**：提供一份可直接接入代理的 skill 文件 eprime.md，约束模型行文风格并强制标注事实与推测边界。\n- **用途**：适合为编程或分析类代理（如 Claude）加装，用于报告生成、调研总结等需要严谨表述的场景。"
   },
   "ffc3912569518bca": {
     "guid": "ffc3912569518bca",
@@ -6587,16 +6598,5 @@
     "original_text": "Comments",
     "published": 1797630681.0,
     "ai_summary": "- **意义**：聚焦“软件评审的新方式”，为现有代码评审流程提供新思路，值得关注。\n- **做了什么**：作者发布 Assert 项目，探索不同于以往的软件评审方法，并在 HN 征集反馈。\n- **用途**：适合希望改进代码评审方式的开发者与技术团队；详情见原文链接。"
-  },
-  "117d97bc3348b7cf": {
-    "guid": "117d97bc3348b7cf",
-    "source_id": "hn-show",
-    "source_name": "HN Show",
-    "channel": "ai-engineering",
-    "title": "Show HN: Rumio Assets, the physics layer for SIM-ready objects",
-    "link": "https://tryrumio.com/assets",
-    "original_text": "Comments",
-    "published": 1797630094.0,
-    "ai_summary": "- **意义**：为仿真就绪（SIM-ready）对象提供统一物理层，指向降低 3D/仿真对象接入物理能力门槛的方向。\n- **做了什么**：作者发布 Rumio Assets，定位为面向 SIM-ready 对象的物理层（原帖暂无技术细节，仅有讨论入口）。\n- **用途**：从事仿真、数字孪生或 3D 交互开发的团队可访问其站点与 HN 评论区进一步了解与验证。"
   }
 }

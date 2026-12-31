@@ -5,8 +5,53 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml</link>
     <description>Hugging Face Daily Papers + HF Blog + OpenAI / Anthropic / Qwen / DeepSeek / Google AI / xAI 官方动态</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 31 Dec 2026 18:52:45 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 21:53:51 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[xAI] Grok 5 is built for hard problems in engineering, math, and science, from chip design and vehicle si...</title>
+      <link>https://x.com/SpaceXSI/status/2138737896547057845</link>
+      <guid isPermaLink="false">5fd4130b18def9f0</guid>
+      <pubDate>Thu, 31 Dec 2026 20:43:45 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：xAI 推出 Grok 5，将大模型定位从通用助手转向工程、数学、科学领域的硬核问题求解。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：Grok 5 专为芯片设计、车辆仿真及开放研究问题构建，安全上抵御严重危害但不拒绝合法工作。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于工程仿真、科研攻关及网络安全、生物医学等合规专业场景，科研与工程人员值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：xAI）· <a href='https://x.com/SpaceXSI/status/2138737896547057845'>查看原文 ↗</a></p><p style='margin:0'>Grok 5 is built for hard problems in engineering, math, and science, from chip design and vehicle simulation to open research questions. It&#x27;s designed to hold firm against serious harm without refusing legitimate work in cybersecurity and biomedical research. 💬 45 🔄 113 ❤️ 1465 👀 83877 📊 169 ⚡ Powered by xgo.ing</p></div>]]></description>
+    </item>
+    <item>
+      <title>[xAI] Grok 5 is available today in beta. If you're willing to share feedback and help us improve the model...</title>
+      <link>https://x.com/SpaceXSI/status/2138737898082226601</link>
+      <guid isPermaLink="false">04bebdb82ccceeb3</guid>
+      <pubDate>Thu, 31 Dec 2026 20:43:45 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：xAI 正式开启 Grok 5 测试，标志其新一代模型进入用户验证阶段，值得追踪其迭代节奏。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：Grok 5 以 Beta 形式上线，采用申请制招募用户，收集反馈以改进模型。</p>
+<p style='margin:4px 0'><strong>用途</strong>：愿意提供反馈的早期用户可申请加入测试；关注前沿模型表现者值得留意后续进展。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：xAI）· <a href='https://x.com/SpaceXSI/status/2138737898082226601'>查看原文 ↗</a></p><p style='margin:0'>Grok 5 is available today in beta. If you&#x27;re willing to share feedback and help us improve the model, apply to join the beta. spacexsi.com/news/grok-5 💬 91 🔄 71 ❤️ 1078 👀 43362 📊 186 ⚡ Powered by xgo.ing</p></div>]]></description>
+    </item>
+    <item>
+      <title>[xAI] Grok 5 is also exceptional at creating games, 3D environments, photo realistic scenes, and at solvin...</title>
+      <link>https://x.com/SpaceXSI/status/2138737894349029794</link>
+      <guid isPermaLink="false">b1484e283c5ee962</guid>
+      <pubDate>Thu, 31 Dec 2026 20:43:44 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：xAI 展示 Grok 5 的生成能力边界，标志其从对话模型向游戏、3D 等创意生成领域扩展。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：官方演示 Grok 5 可创建游戏、3D 环境、照片级真实场景，并解决其他高难度任务。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合游戏开发、3D 与视觉内容创作者，以及跟踪前沿模型能力的开发者参考评估。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：xAI）· <a href='https://x.com/SpaceXSI/status/2138737894349029794'>查看原文 ↗</a></p><p style='margin:0'>Grok 5 is also exceptional at creating games, 3D environments, photo realistic scenes, and at solving other difficult tasks Your browser does not support the video tag. 🔗 View on Twitter 💬 13 🔄 63 ❤️ 941 👀 27230 📊 103 ⚡ Powered by xgo.ing</p></div>]]></description>
+    </item>
+    <item>
+      <title>[xAI] Grok 5 sets a new cost-performance frontier on CodeBench 4.1 at every effort level</title>
+      <link>https://x.com/SpaceXSI/status/2138737892050514315</link>
+      <guid isPermaLink="false">dbb945b074c5397d</guid>
+      <pubDate>Thu, 31 Dec 2026 20:43:43 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：xAI 官方宣称 Grok 5 在代码基准 CodeBench 4.1 上刷新性价比前沿，属社交媒体单一信源，尚需第三方数据验证。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：Grok 5 在 CodeBench 4.1 的每个 effort 档位均宣称达到成本-性能最优边界，未公布具体分数与对比细节。</p>
+<p style='margin:4px 0'><strong>用途</strong>：关注代码生成模型选型与性价比对比的开发者可留意该基准后续榜单与实测结果。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：xAI）· <a href='https://x.com/SpaceXSI/status/2138737892050514315'>查看原文 ↗</a></p><p style='margin:0'>Grok 5 sets a new cost-performance frontier on CodeBench 4.1 at every effort level 💬 14 🔄 73 ❤️ 1035 👀 30572 📊 110 ⚡ Powered by xgo.ing</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Hugging Face Blog] Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data</title>
+      <link>https://huggingface.co/blog/agentic-resource-discovery</link>
+      <guid isPermaLink="false">1f816b258511a5fa</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Hugging Face 提出让 AI 智能体标准化发现、接入全球开放数据的方案，有望成为智能体数据互通的基础设施。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：发布 Agentic Resource Discovery 1.0 及 Banyan，目标是将智能体与世界开放数据资源相连接。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合需要为智能体接入开放数据集/资源的开发者，关注其接入方式与生态整合。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Hugging Face Blog）· <a href='https://huggingface.co/blog/agentic-resource-discovery'>查看原文 ↗</a></p><p style='margin:0'>Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World&#x27;s Open Data</p></div>]]></description>
+    </item>
     <item>
       <title>[HF Daily Papers] OCR Without Neural Nets (↑3)</title>
       <link>https://huggingface.co/papers/2612.47867</link>
@@ -553,56 +598,6 @@ Interactive video generation requires models to respond to a sequence of control
 <p style='margin:4px 0'><strong>做了什么</strong>：提出迭代树搜索框架：每轮探索备选路径、合并同代码状态信息、按分数筛选路径，最终用锦标赛选出最优补丁。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合提升代码修复性能的开发者；SWE-bench Verified（gpt-5-mini）上迭代从 3 轮增至 5 轮，成绩由 54.6% 升至 61.4%。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.44936'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.44936 · upvotes=6
 Test-time scaling is a promising way to improve LLM-based coding agents. However, giving a coding agent more steps or branches does not always improve its repairs. We present SWE-Xplorer, a tree-search framework that uses additional compute through repeated search iterations. Each iteration explores alternative paths, combines information from paths with the same code state, and selects the most promising paths to continue in the next iteration. Path scores guide exploration within each iteration, and a final tournament selects the best patch found during the search. On SWE-bench Verified (gpt-5-mini), increasing from three to five iterations improves SWE-Xplorer from 54.6% to 61.4%, while the prior tree-search framework SWE-Search improves from 54.2% to 54.8%. SWE-Xplorer achieves this hi</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] When Agents Can Rewrite Model Weights (↑46)</title>
-      <link>https://huggingface.co/papers/2612.44245</link>
-      <guid isPermaLink="false">53499aa1c0c4d497</guid>
-      <pubDate>Sun, 27 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：首次系统验证前沿模型可无梯度直接编辑权重修复模型，且此能力仅在近几个月涌现（GPT-5.6几乎完全失败）。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：测试编码智能体改权重：修复受损RL运行12次平均恢复78.2%损失分（固定脚本仅23.5%），GPT-6.3五项输出规则合规95.6%。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合修bug、救崩溃RL训练、控格式、改架构等模型修复场景；值得研究智能体权重编辑与模型维护者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.44245'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.44245 · upvotes=46
-Can an LLM agent improve a model&#x27;s performance by directly editing its weights? Testing coding agents without gradients, we found improving reasoning difficult: fixing a repetition bug accounted for much of a previously reported gain on MATH-500. Agents had more success controlling reply format, repairing training faults and restructuring architectures. GPT-6.3 achieved 95.6% mean compliance across five output rules, and across twelve damaged RL runs recovered 78.2% of the lost score, compared with 23.5% for a fixed script. In an 800M model, editing about a thousand weights nearly eliminated post-answer restarts. This ability emerged only in recent months: an earlier frontier model (GPT-5.6) failed almost completely without gradients. Directly editing a model&#x27;s weights could now offer a th</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps (↑2)</title>
-      <link>https://huggingface.co/papers/2612.45578</link>
-      <guid isPermaLink="false">f1b853201706726b</guid>
-      <pubDate>Sun, 27 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：首次将人用地图（游客图、平面图、手绘草图）与真实世界的差距量化为可测基准，检验VLM免预先扫描完成导航的能力。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出MapNavBench，以M1-M5地图阶梯（比例俯视图至地标草图）与W1-W5世界阶梯（同楼不同施工阶段）构建75张地图、68个世界。</p>
-<p style='margin:4px 0'><strong>用途</strong>：用于测量和诊断调用工具的VLM在“地图-世界”差距下的导航表现，适合机器人导航与VLM评测研究者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.45578'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.45578 · upvotes=2
-Can a robot navigate Disneyland with only a visitor map, or locate victims after an earthquake using a map from before? Maps made for people, such as visitor maps, floor plans and hand-drawn sketches, could let a robot reach a named destination without first scanning the place. A vision-language model (VLM) that calls tools can steer such a robot, but the map is never the world: it is simplified, out of scale, or out of date. We present MapNavBench, a benchmark that makes this map-to-world gap measurable. We formalize the gap as two ladders: a Map Ladder M1-M5, from a to-scale top view down to a sketch of landmarks and their links, and a World Ladder W1-W5, in which one fixed map meets the same building at successive stages of its construction. We construct 75 ladder maps, 68 worlds and ni</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Astreon: Sensor-Agnostic Self-Supervised Learning for Multi-Band Astronomical Imaging (↑3)</title>
-      <link>https://huggingface.co/papers/2612.45362</link>
-      <guid isPermaLink="false">b9ed3e81b6fb9228</guid>
-      <pubDate>Sun, 27 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：突破模型依赖固定测光波段的限制，使学习表征能跨天文仪器迁移。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出Astreon自监督框架，共享tokenizer按有效波长编码各波段并以跨波段注意力融合，适配可变滤光片与缺失波段；用LeJEPA预训练Rubin、Roman两模型。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合多巡天数据联合分析与跨望远镜表征迁移，天文AI与巡天研究者值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.45362'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.45362 · upvotes=3
-Astronomical surveys observe the sky at different wavelengths, spatial resolutions, and depths. These differences complicate the transfer of learned representations across instruments, particularly for models that assume a fixed set of photometric bands. We introduce Astreon, a self-supervised learning framework for multi-band astronomical imaging. Astreon encodes each band independently through a shared tokenizer conditioned on its effective wavelength and combines the resulting representations through cross-band attention. This design accommodates variable filter sets and incomplete band coverage within a single architecture. Using LeJEPA, we independently pretrain two models, Astreon-Rubin and Astreon-Roman, on observations from the Vera C. Rubin Observatory and the Nancy Grace Roman Sp</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Reelvolve: Recursively Self-Evolving Code-Video Agents (↑8)</title>
-      <link>https://huggingface.co/papers/2612.45391</link>
-      <guid isPermaLink="false">bf00421bef6c9e35</guid>
-      <pubDate>Sun, 27 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：破解代码与视频模型协作中“欠遵循/过遵循”双重难题，让代码从表达创意升级为可控实验工具。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出 Reelvolve 框架，构建可递归自我进化的代码-视频代理，自动探索代码对视频生成的控制范围与方式。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用于借助 3D 程序代理视频引导视频基础模型的开发者与可控视频生成研究者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.45391'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.45391 · upvotes=8
-Code-video agents use 3D programs to stage scenes and render proxy videos that guide video foundation models. However, collaboration between code and video models still faces the dual challenges of under-following and over-following. The generated video may deviate from the interaction timing specified in code while faithfully reproducing the proxy video&#x27;s crude appearance. This makes it difficult to handcraft a general strategy for deciding what code should explicitly control, to what extent, and how to convey these constraints to the video model. Thus, we propose Reelvolve, a framework for recursively self-evolving code-video agents. Reelvolve extends the role of code from expressing creative intent for individual scenes to supporting controlled experiments on video generation and encodi</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Improving Audio Grounding in Referring Audio-Visual Segmentation via Counterfactual Audio-Text Intervention (↑1)</title>
-      <link>https://huggingface.co/papers/2612.44220</link>
-      <guid isPermaLink="false">c64e1ef5d22d347c</guid>
-      <pubDate>Sun, 27 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：解决 Ref-AVS 中模型忽略音频、依赖视觉-文本虚假关联走捷径的核心难题。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出 CATI 数据增强管线，经声源分离、干预声学属性（如音量）、重组匹配语句生成反事实训练样本。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用于音频-视觉场景的指代分割训练；关注多模态去捷径学习的研究者值得一读。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.44220'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.44220 · upvotes=1
-Referring Audio-Visual Segmentation (Ref-AVS) aims to segment object described by natural-language expressions in audio-visual scenes. A central challenge is audio grounding: even when expressions require acoustic evidence (e.g., the loudest sounding object), models may ignore audio by simply exploiting spurious visual-text correlations. To mitigate shortcut learning in Ref-AVS, we propose CATI, a data-centric counterfactual augmentation pipeline that re-pairs acoustic states with matched expressions via Counterfactual Audio-Text Intervention with three functional stages: isolating sound sources, intervening on acoustic attributes (e.g., volume), and recombining them with matched expressions to form counterfactual training samples. This process is designed to reduce reliance on spurious vi</p></div>]]></description>
     </item>
   </channel>
 </rss>

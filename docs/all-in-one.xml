@@ -5,8 +5,53 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml</link>
     <description>精选 AI 一手信源与趋势仓库订阅源（Trendshift / GitHub Trending / HF Daily Papers / 模型与工程博客），每条保留原文并附 GLM-5.3-Flash 结构化中文导读。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 31 Dec 2026 18:52:45 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 21:53:51 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[HN Show] Show HN: Agent skill to write in E-Prime and split observations vs. assumptions</title>
+      <link>https://github.com/eliyastein/eprime.md</link>
+      <guid isPermaLink="false">267df937e72c0bfc</guid>
+      <pubDate>Thu, 31 Dec 2026 21:00:08 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：让 AI 代理以 E-Prime（避免系动词的英语）写作并区分观察与假设，提升表述严谨性、减少臆断。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提供一份可直接接入代理的 skill 文件 eprime.md，约束模型行文风格并强制标注事实与推测边界。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合为编程或分析类代理（如 Claude）加装，用于报告生成、调研总结等需要严谨表述的场景。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/eliyastein/eprime.md'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[xAI] Grok 5 is built for hard problems in engineering, math, and science, from chip design and vehicle si...</title>
+      <link>https://x.com/SpaceXSI/status/2138737896547057845</link>
+      <guid isPermaLink="false">5fd4130b18def9f0</guid>
+      <pubDate>Thu, 31 Dec 2026 20:43:45 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：xAI 推出 Grok 5，将大模型定位从通用助手转向工程、数学、科学领域的硬核问题求解。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：Grok 5 专为芯片设计、车辆仿真及开放研究问题构建，安全上抵御严重危害但不拒绝合法工作。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于工程仿真、科研攻关及网络安全、生物医学等合规专业场景，科研与工程人员值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：xAI）· <a href='https://x.com/SpaceXSI/status/2138737896547057845'>查看原文 ↗</a></p><p style='margin:0'>Grok 5 is built for hard problems in engineering, math, and science, from chip design and vehicle simulation to open research questions. It&#x27;s designed to hold firm against serious harm without refusing legitimate work in cybersecurity and biomedical research. 💬 45 🔄 113 ❤️ 1465 👀 83877 📊 169 ⚡ Powered by xgo.ing</p></div>]]></description>
+    </item>
+    <item>
+      <title>[xAI] Grok 5 is available today in beta. If you're willing to share feedback and help us improve the model...</title>
+      <link>https://x.com/SpaceXSI/status/2138737898082226601</link>
+      <guid isPermaLink="false">04bebdb82ccceeb3</guid>
+      <pubDate>Thu, 31 Dec 2026 20:43:45 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：xAI 正式开启 Grok 5 测试，标志其新一代模型进入用户验证阶段，值得追踪其迭代节奏。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：Grok 5 以 Beta 形式上线，采用申请制招募用户，收集反馈以改进模型。</p>
+<p style='margin:4px 0'><strong>用途</strong>：愿意提供反馈的早期用户可申请加入测试；关注前沿模型表现者值得留意后续进展。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：xAI）· <a href='https://x.com/SpaceXSI/status/2138737898082226601'>查看原文 ↗</a></p><p style='margin:0'>Grok 5 is available today in beta. If you&#x27;re willing to share feedback and help us improve the model, apply to join the beta. spacexsi.com/news/grok-5 💬 91 🔄 71 ❤️ 1078 👀 43362 📊 186 ⚡ Powered by xgo.ing</p></div>]]></description>
+    </item>
+    <item>
+      <title>[xAI] Grok 5 is also exceptional at creating games, 3D environments, photo realistic scenes, and at solvin...</title>
+      <link>https://x.com/SpaceXSI/status/2138737894349029794</link>
+      <guid isPermaLink="false">b1484e283c5ee962</guid>
+      <pubDate>Thu, 31 Dec 2026 20:43:44 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：xAI 展示 Grok 5 的生成能力边界，标志其从对话模型向游戏、3D 等创意生成领域扩展。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：官方演示 Grok 5 可创建游戏、3D 环境、照片级真实场景，并解决其他高难度任务。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合游戏开发、3D 与视觉内容创作者，以及跟踪前沿模型能力的开发者参考评估。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：xAI）· <a href='https://x.com/SpaceXSI/status/2138737894349029794'>查看原文 ↗</a></p><p style='margin:0'>Grok 5 is also exceptional at creating games, 3D environments, photo realistic scenes, and at solving other difficult tasks Your browser does not support the video tag. 🔗 View on Twitter 💬 13 🔄 63 ❤️ 941 👀 27230 📊 103 ⚡ Powered by xgo.ing</p></div>]]></description>
+    </item>
+    <item>
+      <title>[xAI] Grok 5 sets a new cost-performance frontier on CodeBench 4.1 at every effort level</title>
+      <link>https://x.com/SpaceXSI/status/2138737892050514315</link>
+      <guid isPermaLink="false">dbb945b074c5397d</guid>
+      <pubDate>Thu, 31 Dec 2026 20:43:43 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：xAI 官方宣称 Grok 5 在代码基准 CodeBench 4.1 上刷新性价比前沿，属社交媒体单一信源，尚需第三方数据验证。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：Grok 5 在 CodeBench 4.1 的每个 effort 档位均宣称达到成本-性能最优边界，未公布具体分数与对比细节。</p>
+<p style='margin:4px 0'><strong>用途</strong>：关注代码生成模型选型与性价比对比的开发者可留意该基准后续榜单与实测结果。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：xAI）· <a href='https://x.com/SpaceXSI/status/2138737892050514315'>查看原文 ↗</a></p><p style='margin:0'>Grok 5 sets a new cost-performance frontier on CodeBench 4.1 at every effort level 💬 14 🔄 73 ❤️ 1035 👀 30572 📊 110 ⚡ Powered by xgo.ing</p></div>]]></description>
+    </item>
     <item>
       <title>[Trendshift Daily] github/gitignore</title>
       <link>https://github.com/github/gitignore</link>
@@ -539,6 +584,15 @@
 <p style='margin:4px 0'><strong>用途</strong>：如需了解详情请访问 GitHub 链接核实；对 Git 与钱包结合方向感兴趣者可自行查阅。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/git-wallet/gitwallet'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
     </item>
     <item>
+      <title>[Hugging Face Blog] Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data</title>
+      <link>https://huggingface.co/blog/agentic-resource-discovery</link>
+      <guid isPermaLink="false">1f816b258511a5fa</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Hugging Face 提出让 AI 智能体标准化发现、接入全球开放数据的方案，有望成为智能体数据互通的基础设施。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：发布 Agentic Resource Discovery 1.0 及 Banyan，目标是将智能体与世界开放数据资源相连接。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合需要为智能体接入开放数据集/资源的开发者，关注其接入方式与生态整合。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Hugging Face Blog）· <a href='https://huggingface.co/blog/agentic-resource-discovery'>查看原文 ↗</a></p><p style='margin:0'>Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World&#x27;s Open Data</p></div>]]></description>
+    </item>
+    <item>
       <title>[TLDR AI] Gemini code stolen 🔓, pass@k effectiveness 🧠, predictions for 2027 🔮</title>
       <link>https://tldr.tech/ai/2026-12-30</link>
       <guid isPermaLink="false">862435f392c3e884</guid>
@@ -865,60 +919,6 @@ AI agents built on large language models (LLMs) stop to ask clarifying questions
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为 AI 驱动的自动化攻击提供新防御思路：不靠硬拦截，而用“无限蜜罐迷宫”困住并消耗 AI 攻击代理。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：开源了 Trapman 工具，构建一个无终止的蜜罐迷宫环境，专门针对 ARTEX 等类的 AI 攻击代理。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合安全研究者与蓝队防御者，作为欺骗/陷阱层部署，用于拖慢并观察 AI 自动化攻击行为。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/colombo-77/trapman'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Night Photography Planner</title>
-      <link>https://starposure.com/</link>
-      <guid isPermaLink="false">5f79ef2f9f38f32c</guid>
-      <pubDate>Tue, 29 Dec 2026 11:21:28 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将夜间摄影的复杂规划（光线、时机等）工具化，降低夜景拍摄的准备门槛。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：作者在 Show HN 发布了网页版夜间摄影规划工具 Starposure。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合夜景/星空摄影爱好者在出发前制定拍摄计划、把握拍摄时机。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://starposure.com/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] zhinea/tinydroid</title>
-      <link>https://github.com/zhinea/tinydroid</link>
-      <guid isPermaLink="false">a5ad3d43ffbec16e</guid>
-      <pubDate>Tue, 29 Dec 2026 06:40:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Trendshift Daily 收录的开源仓库，但原文仅含页面标记，正文缺失，可确认信息极少。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：仅能确认是 zhinea 发布的 GitHub 项目 tinydroid，具体内容与技术方案未能加载，无法概括。</p>
-<p style='margin:4px 0'><strong>用途</strong>：需直接访问仓库链接核实功能；对信息完整性有要求的读者建议勿仅凭此条导读决策。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/zhinea/tinydroid'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] fournarin/claymation</title>
-      <link>https://github.com/fournarin/claymation</link>
-      <guid isPermaLink="false">9764c79790685e80</guid>
-      <pubDate>Tue, 29 Dec 2026 06:40:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：原文内容仅剩页面残留代码，未含任何项目描述，暂无法判断其核心价值。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：仅能确认仓库名 fournarin/claymation，从命名推测与黏土动画（claymation）相关，细节未知。</p>
-<p style='margin:4px 0'><strong>用途</strong>：建议直接访问该 GitHub 链接查看 README，获取真实功能与适用场景后再评估。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/fournarin/claymation'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] yungSNAT/reformed-agent</title>
-      <link>https://github.com/yungSNAT/reformed-agent</link>
-      <guid isPermaLink="false">d988b864a44f3722</guid>
-      <pubDate>Tue, 29 Dec 2026 06:40:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：一个登上 Trendshift 每日热榜的开源 Agent 项目，热度值得关注。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：原文内容为不完整的页面片段，仅能确认仓库名 reformed-agent，具体方案未提及。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合关注 Agent 方向的用户直接访问 GitHub 仓库查看代码与说明。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/yungSNAT/reformed-agent'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Melbourne in 3D, with its real trams, trains and buses moving live</title>
-      <link>https://melb.now/</link>
-      <guid isPermaLink="false">1308bafda3ca42f0</guid>
-      <pubDate>Tue, 29 Dec 2026 05:12:17 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将城市公共交通实时数据与 3D 可视化结合，直观呈现整城交通运行状态。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：构建墨尔本的三维城市地图，让真实电车、火车、公交按实时位置动态移动。</p>
-<p style='margin:4px 0'><strong>用途</strong>：可直接在线查看墨尔本交通实时运行；关注实时可视化、地图开发的开发者值得参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://melb.now/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Analogous Colors – OKLCH, APCA and Tailwind v4 color token studio</title>
-      <link>https://analogouscolor.com/</link>
-      <guid isPermaLink="false">538e1f15d5100ba4</guid>
-      <pubDate>Tue, 29 Dec 2026 04:49:29 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将 OKLCH、APCA 等现代色彩标准与 Tailwind v4 令牌结合，降低可访问配色门槛。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：推出 Analogous Colors 在线色彩工作室，基于 OKLCH 与 APCA 生成 Tailwind v4 色彩令牌。</p>
-<p style='margin:4px 0'><strong>用途</strong>：前端开发者与设计师可用其快速产出高对比、可访问且兼容 Tailwind v4 的配色方案。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://analogouscolor.com/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
   </channel>
 </rss>
