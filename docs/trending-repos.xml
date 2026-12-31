@@ -5,8 +5,17 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml</link>
     <description>Trendshift 实时趋势/Signal + GitHub Trending + 近 30 天新热 AI 仓库 + HelloGitHub</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 31 Dec 2026 15:53:49 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 18:52:45 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Trendshift Daily] github/gitignore</title>
+      <link>https://github.com/github/gitignore</link>
+      <guid isPermaLink="false">3821691a8b12f0b0</guid>
+      <pubDate>Thu, 31 Dec 2026 18:48:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：GitHub 官方维护的 .gitignore 模板仓库，是版本控制忽略规则的事实参考标准。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：收集并持续更新适用于各类语言、框架和环境的 .gitignore 模板文件。</p>
+<p style='margin:4px 0'><strong>用途</strong>：开发者初始化新项目时按语言取用对应模板，避免误提交构建产物或敏感文件。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/github/gitignore'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
     <item>
       <title>[Trendshift Daily] octocat/Hello-World</title>
       <link>https://github.com/octocat/Hello-World</link>
@@ -542,16 +551,6 @@
 <p style='margin:4px 0'><strong>做了什么</strong>：基于 Go 和 Vue.js 构建，将邮件、网页在线聊天、WhatsApp 消息汇入统一收件箱，支持会话自动分配、知识库和满意度调查。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合需要整合多渠道客服消息、且倾向私有化部署的团队自行搭建使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HelloGitHub）· <a href='https://github.com/abhinavxd/libredesk'>查看原文 ↗</a></p><p style='margin:0'>可自托管的开源客服系统
 该项目是基于 Go 和 Vue.js 构建的客服系统，能够将邮件、网站在线聊天和 WhatsApp 的消息汇总到同一个收件箱。支持会话自动分配、知识库和满意度调</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HelloGitHub] Ciao1019/kestray (Go)</title>
-      <link>https://github.com/Ciao1019/kestray</link>
-      <guid isPermaLink="false">29e398b73fedbeee</guid>
-      <pubDate>Mon, 28 Dec 2026 08:10:42 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将自然语言语义搜索引入本地文件检索，且全程本地化处理，兼顾隐私与体验。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：用 Go 开发的桌面工具，一键快捷键即可按语义搜文件名、文档正文、图片文字和视频字幕。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合需要快速查找散落文件的个人用户；索引与推理均在本地，隐私敏感者尤宜。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HelloGitHub）· <a href='https://github.com/Ciao1019/kestray'>查看原文 ↗</a></p><p style='margin:0'>一句话找到本地文件的搜索工具
-这是一款用自然语言描述来查找本地文件的搜索工具，按下快捷键即可搜索文件名、文档正文、图片文字和视频字幕。索引和模型推理均在本机完成，适用于 macOS 和 Wi</p></div>]]></description>
     </item>
   </channel>
 </rss>

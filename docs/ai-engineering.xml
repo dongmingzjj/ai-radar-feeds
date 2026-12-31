@@ -5,7 +5,7 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml</link>
     <description>Simon Willison / Lil'Log / Anthropic Eng / DeepMind / Google Research / BAIR / TLDR AI / Ollama / HN / r/LocalLLaMA</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 31 Dec 2026 15:53:49 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 18:52:45 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>[HN Show] Show HN: Proxmox-GitOps: LXC Infrastructure Automation for Proxmox VE</title>
@@ -159,6 +159,15 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：日常规划类应用细分中主打“平静体验”的新尝试，其引导式交互思路值得关注。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：开发者推出 iOS 应用 Routiday，将每日计划与引导式例行事项计时器结合。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合想建立稳定日常习惯、按步骤执行例行事务的用户，可在 App Store 下载。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://apps.apple.com/us/app/routiday-daily-planner/id6840821363'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Raxis – I rebuilt PyTorch's core to understand how it works</title>
+      <link>https://github.com/pgmesa/raxis</link>
+      <guid isPermaLink="false">d7d4378e44cb0fab</guid>
+      <pubDate>Wed, 30 Dec 2026 14:05:21 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：以重写核心而非读文档的方式理解 PyTorch 内部机制，为学习深度学习框架原理提供了开源参考实现。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：作者为弄清 PyTorch 的工作原理，重新实现了其核心组件，代码以 Raxis 之名开源于 GitHub。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合想深入理解 PyTorch 底层实现的开发者与学习者，可对照原框架阅读源码学习。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/pgmesa/raxis'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
     <item>
       <title>[Simon Willison] Quoting Helen Toner</title>
@@ -321,6 +330,15 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：以“可塑浏览器”为切入点，探索 GPUI-shell 驱动下一代桌面应用的可能性。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：在 GitHub 发布 describe-browser 项目，一个基于 GPUI-shell 构建的可定制浏览器。</p>
 <p style='margin:4px 0'><strong>用途</strong>：对 GPUI、浏览器架构或可编程桌面应用感兴趣的开发者可查阅源码并试用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/MorganDavid/describe-browser'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: A word folding puzzle featuring a daily fox cartoon</title>
+      <link>https://foxmot.com/</link>
+      <guid isPermaLink="false">16751b4ef93fb8d1</guid>
+      <pubDate>Tue, 29 Dec 2026 14:11:20 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将文字折叠谜题与每日狐狸漫画结合，属于 Show HN 上较有创意的日常小游戏项目。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：开发者展示了一个词语折叠（word folding）解谜游戏，每个谜题搭配当日更新的狐狸漫画。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合喜欢每日谜题、文字游戏和休闲解谜的用户；可在 foxmot.com 直接体验。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://foxmot.com/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
     <item>
       <title>[HN Show] Show HN: Running Qwen4-35B-A3B without quantization on a 4GB laptop GPU</title>
@@ -528,24 +546,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将 ADE（智能体开发环境）引入多人实时协作，瞄准 AI 开发中团队对齐这一痛点。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：作者发布 Chord（chord.xerus.ai），一款面向团队对齐的多人 ADE，可在 HN 上试用并反馈。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合需要多人共同构建、调试智能体并保持信息同步的开发团队与 AI 工具爱好者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://chord.xerus.ai'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Study1Central – Offline-first study workspace (BYOK AI or Ollama)</title>
-      <link>https://study1central.pages.dev/</link>
-      <guid isPermaLink="false">e06c81fa419a3cf9</guid>
-      <pubDate>Mon, 28 Dec 2026 01:15:40 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为注重隐私的用户提供不依赖云端的学习工作区，AI 可完全本地化，降低数据外泄风险。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：构建离线优先的学习工作台，AI 接入支持 BYOK 自带密钥，或用 Ollama 本地运行模型。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合离线/弱网环境学习、关注数据自主权的用户；自带 API Key 或本地跑 Ollama 即可使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://study1central.pages.dev/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: SalaryData – US wages adjusted for BEA cost-of-living and H-1B filings</title>
-      <link>https://salarydata.info</link>
-      <guid isPermaLink="false">eb9cccd0889365a5</guid>
-      <pubDate>Mon, 28 Dec 2026 01:07:48 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将美国名义薪资按 BEA 生活成本换算为真实购买力，弥补常见薪资统计忽视地区差异的问题。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：上线 SalaryData 网站，提供经 BEA 生活成本调整的美国工资数据，并纳入 H-1B 申报的薪资记录。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合求职者比较不同地区的实际收入水平，或查证雇主 H-1B 申报薪酬作为谈判参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://salarydata.info'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
   </channel>
 </rss>

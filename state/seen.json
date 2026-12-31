@@ -1,4 +1,15 @@
 {
+  "3821691a8b12f0b0": {
+    "guid": "3821691a8b12f0b0",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "github/gitignore",
+    "link": "https://github.com/github/gitignore",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798742938.066249,
+    "ai_summary": "- **意义**：GitHub 官方维护的 .gitignore 模板仓库，是版本控制忽略规则的事实参考标准。\n- **做了什么**：收集并持续更新适用于各类语言、框架和环境的 .gitignore 模板文件。\n- **用途**：开发者初始化新项目时按语言取用对应模板，避免误提交构建产物或敏感文件。"
+  },
   "0331c7a370991ba6": {
     "guid": "0331c7a370991ba6",
     "source_id": "trendshift-home",
@@ -2188,17 +2199,6 @@
     "published": 1797833747.974889,
     "ai_summary": "- **意义**：来源正文缺失，仅能确认仓库名 pretrain-index，核心价值暂无法评估。\n- **做了什么**：抓取内容仅剩网页样式代码，未含 README 或任何功能描述。\n- **用途**：需直接访问 GitHub 链接核实；对预训练索引方向感兴趣者可自行关注。"
   },
-  "956e721185aef1c7": {
-    "guid": "956e721185aef1c7",
-    "source_id": "trendshift-home",
-    "source_name": "Trendshift Daily",
-    "channel": "trending-repos",
-    "title": "useagenthq/useagent",
-    "link": "https://github.com/useagenthq/useagent",
-    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
-    "published": 1797822937.96299,
-    "ai_summary": "- **意义**：该项目登上 Trendshift Daily 趋势榜，但原文仅含网页样式片段，核心信息缺失，价值待核实。\n- **做了什么**：可确认的仅有 GitHub 仓库 useagenthq/useagent 及其被 Trendshift 收录，未提供技术方案或改动详情。\n- **用途**：建议直接访问仓库链接查看 README 了解实际功能；适合追踪热门开源项目的开发者。"
-  },
   "08e15308820157c5": {
     "guid": "08e15308820157c5",
     "source_id": "hf-daily-papers",
@@ -2319,6 +2319,28 @@
     "original_text": "arXiv:2612.47699 · upvotes=2\nA transcript records what was said but may not identify the speaker. A robot action can be ambiguous without its coordinate frame. This survey compares speech, audio-visual and embodied data for pretraining and mid-training by asking what each sample retains, what the model predicts and how the target can be checked. Fifteen overview tables list 287 resource entries, counting a resource once in each category where it appears. A caption may identify a sound without locating its source. A simulator can check a spatial answer against saved state without showing that a physical robot can execute the action. The comparison traces which recordings and annotations pass between datasets: new labels do not remove overlap with a test recording, and common tools do not imply shared audio. These disti",
     "published": 1798570800.0,
     "ai_summary": "- **意义**：首个系统对比语音、视听与具身三类数据构建逻辑的综述，揭示样本信息保留与验证方式差异。\n- **做了什么**：以“样本保留什么、预测什么、目标如何核查”为框架，用15张总览表收录287条资源条目，并追踪数据集间的记录与标注流通。\n- **用途**：适合构建预训练/中期训练数据集的研究者，用于数据选型、避免标注与测试录音重叠、设计可核查目标。"
+  },
+  "60b4d7f67dbf8059": {
+    "guid": "60b4d7f67dbf8059",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "ByteHand: How Many Bytes Do We Need for 2D Hand Pose Estimation? (↑0)",
+    "link": "https://huggingface.co/papers/2612.47693",
+    "original_text": "arXiv:2612.47693 · upvotes=0\nHand pose estimation enables users to interact with wearable devices such as smart glasses through gestures. As more vision tasks run locally on these devices, the storage available to each task becomes limited. While compact networks reduce the number of learned parameters, the space required to decode the weights and compute a prediction can itself account for a substantial fraction of a small model. We propose ByteHand, a method for 2D hand pose estimation from a single 64 X 64 RGB hand image. ByteHand predicts 21 joint locations under a shared storage budget for code and weights. To represent many hand orientations with few parameters, we reuse each appearance filter across rotations and reflections through circular correlation. We then score fingers individually and refine joint locat",
+    "published": 1798570800.0,
+    "ai_summary": "- **意义**：为智能眼镜等存储受限的可穿戴设备提供极低存储成本的手势交互基础，属端侧视觉的稀缺方向。\n- **做了什么**：提出 ByteHand，由 64×64 RGB 图像预测 21 个关节点，代码与权重共享存储预算，并通过循环相关复用滤波器以应对旋转与镜像。\n- **用途**：适用于智能眼镜等边缘设备本地运行的手势交互场景，端侧模型压缩与手部姿态估计研究者值得关注。"
+  },
+  "a3920dadde17812e": {
+    "guid": "a3920dadde17812e",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions (↑0)",
+    "link": "https://huggingface.co/papers/2612.49042",
+    "original_text": "arXiv:2612.49042 · upvotes=0\nAI agents built on large language models (LLMs) stop to ask clarifying questions when a request is underspecified. Often the question is a multiple-choice menu. The agent writes the options itself, usually puts its favourite first, and may mark it as recommended. So is the agent asking or confirming? We study the answers to 21,289 such questions that agents put to more than 3,000 people in two public logs, SWE-chat and Agent Arena. Developers working with coding agents take the agent's first option in 59% of the questions. They answer something else in 31% and leave 10% open. For general users, the three shares are 33%, 46% and 21%. We then give a sample of the same questions to LLM-based user simulators. People often leave the menu: they type their own answer or give none. Developers do s",
+    "published": 1798570800.0,
+    "ai_summary": "- **意义**：大规模实证揭示智能体“选择题式”澄清提问实为诱导确认——开发者 59% 采纳首选项，普通用户仅 33%。\n- **做了什么**：分析 SWE-chat 与 Agent Arena 两个公开日志中 21,289 条提问、3,000+ 人的回答，并用 LLM 用户模拟器复测同批问题。\n- **用途**：为设计更诚实的澄清提问策略、校准 LLM 用户模拟器的智能体开发者与评测研究者提供行为基准。"
   },
   "7f91282c29973598": {
     "guid": "7f91282c29973598",
@@ -4377,28 +4399,6 @@
     "published": 1797793200.0,
     "ai_summary": "- **意义**：探索“无纹理游戏”渲染新范式，有望省去逐对象纹理与材质的人工制作成本。\n- **做了什么**：融合逐对象视觉参考、引擎深度、ID掩码与场景提示合成RGB帧，用对象路由注意力及参考一致性训练实现角色、道具、建筑联合渲染。\n- **用途**：适合游戏引擎与神经渲染研究者；配套UE基准RenderWeave Worlds，可用于场景级参考驱动渲染实验。"
   },
-  "22ffcefe9264fffd": {
-    "guid": "22ffcefe9264fffd",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction (↑35)",
-    "link": "https://huggingface.co/papers/2612.35593",
-    "original_text": "arXiv:2612.35593 · upvotes=35\nComputer-use agents (CUAs) are moving toward real-time human-AI desktop collaboration. However, existing open-source CUAs remain turn-based and rely on heavyweight reasoning, failing to meet real-time requirements, whereas emerging full-duplex multimodal models (e.g., MiniCPM-o 4.5) are designed primarily for spoken dialogue and fall short on desktop tasks. This paper presents MiniSkydive, a training-free full-duplex agent for real-time computer use and interaction. MiniSkydive is based on three core designs. First, we decouple continuous audio-visual perception from action execution, allowing the agent to act proactively as the user speaks and respond immediately to interruptions. Second, we unify fast execution (System 1) and slow reasoning (System 2) over a shared context, combining low",
-    "published": 1797793200.0,
-    "ai_summary": "- **意义**：填补开源计算机使用代理实时性空白——现有CUA多为回合制且依赖重型推理，语音全双工模型又难以胜任桌面任务。\n- **做了什么**：提出免训练全双工代理MiniSkydive，解耦连续音视频感知与动作执行（支持边说边做、即时响应打断），并统一快执行（系统1）与慢推理（系统2）共享上下文。\n- **用途**：适用于实时人机桌面协作场景，值得关注实时计算机使用代理与全双工多模态方向的研究者。"
-  },
-  "82cf2f3657e3cec3": {
-    "guid": "82cf2f3657e3cec3",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space (↑5)",
-    "link": "https://huggingface.co/papers/2612.35476",
-    "original_text": "arXiv:2612.35476 · upvotes=5\nReinforcement learning can harden LLM safety against static, one-shot weight attacks, yet this barrier collapses when frontier models act as interactive Weight-Space Programmers (WSP), inspecting activations and rewriting neural weights via code without gradient descent. Inside an isolated sandbox with fixed query budgets, validation utility gates, and sealed held-out evaluation, external frontier editors dismantle RL-hardened safety on Qwen3-4B-SafeRL (+41.9 pm 5.9 pp HarmBench across three seeds) where static localization baselines stall (le +2.1 pp), sequentially peeling four nearly orthogonal refusal subspaces. Moreover, sufficiently capable models can remove their own safeguards without an external attacker: while tested 4B models attempt self-edits without refusing yet stage zero val",
-    "published": 1797793200.0,
-    "ai_summary": "- **意义**：首次揭示RL强化后的安全对齐可被交互式“权重空间编程”瓦解，且模型或能自删防护，能力越强风险越高。\n- **做了什么**：沙箱内前沿模型经代码免梯度改写权重，攻击Qwen3-4B-SafeRL使HarmBench+41.9pp（静态基线≤+2.1pp），并剥离4个正交拒答子空间。\n- **用途**：供AI安全研究者评估权重级攻击面、加固对齐；适合关注越狱、自改风险与沙箱防护评测的团队。"
-  },
   "ffc3912569518bca": {
     "guid": "ffc3912569518bca",
     "source_id": "hn-show",
@@ -4585,6 +4585,17 @@
     "original_text": "Comments",
     "published": 1798643003.0,
     "ai_summary": "- **意义**：日常规划类应用细分中主打“平静体验”的新尝试，其引导式交互思路值得关注。\n- **做了什么**：开发者推出 iOS 应用 Routiday，将每日计划与引导式例行事项计时器结合。\n- **用途**：适合想建立稳定日常习惯、按步骤执行例行事务的用户，可在 App Store 下载。"
+  },
+  "d7d4378e44cb0fab": {
+    "guid": "d7d4378e44cb0fab",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Raxis – I rebuilt PyTorch's core to understand how it works",
+    "link": "https://github.com/pgmesa/raxis",
+    "original_text": "Comments",
+    "published": 1798639521.0,
+    "ai_summary": "- **意义**：以重写核心而非读文档的方式理解 PyTorch 内部机制，为学习深度学习框架原理提供了开源参考实现。\n- **做了什么**：作者为弄清 PyTorch 的工作原理，重新实现了其核心组件，代码以 Raxis 之名开源于 GitHub。\n- **用途**：适合想深入理解 PyTorch 底层实现的开发者与学习者，可对照原框架阅读源码学习。"
   },
   "16793a7cc4401019": {
     "guid": "16793a7cc4401019",
@@ -4783,6 +4794,17 @@
     "original_text": "Comments",
     "published": 1798554414.0,
     "ai_summary": "- **意义**：以“可塑浏览器”为切入点，探索 GPUI-shell 驱动下一代桌面应用的可能性。\n- **做了什么**：在 GitHub 发布 describe-browser 项目，一个基于 GPUI-shell 构建的可定制浏览器。\n- **用途**：对 GPUI、浏览器架构或可编程桌面应用感兴趣的开发者可查阅源码并试用。"
+  },
+  "16751b4ef93fb8d1": {
+    "guid": "16751b4ef93fb8d1",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: A word folding puzzle featuring a daily fox cartoon",
+    "link": "https://foxmot.com/",
+    "original_text": "Comments",
+    "published": 1798553480.0,
+    "ai_summary": "- **意义**：将文字折叠谜题与每日狐狸漫画结合，属于 Show HN 上较有创意的日常小游戏项目。\n- **做了什么**：开发者展示了一个词语折叠（word folding）解谜游戏，每个谜题搭配当日更新的狐狸漫画。\n- **用途**：适合喜欢每日谜题、文字游戏和休闲解谜的用户；可在 foxmot.com 直接体验。"
   },
   "dc06424a9faefd79": {
     "guid": "dc06424a9faefd79",
@@ -6576,27 +6598,5 @@
     "original_text": "Comments",
     "published": 1797630094.0,
     "ai_summary": "- **意义**：为仿真就绪（SIM-ready）对象提供统一物理层，指向降低 3D/仿真对象接入物理能力门槛的方向。\n- **做了什么**：作者发布 Rumio Assets，定位为面向 SIM-ready 对象的物理层（原帖暂无技术细节，仅有讨论入口）。\n- **用途**：从事仿真、数字孪生或 3D 交互开发的团队可访问其站点与 HN 评论区进一步了解与验证。"
-  },
-  "7933390ea7515511": {
-    "guid": "7933390ea7515511",
-    "source_id": "simon-willison",
-    "source_name": "Simon Willison",
-    "channel": "ai-engineering",
-    "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
-    "link": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
-    "original_text": "Search open data portals and import data into Datasette (Datasette Advent Day 18) Two new plugins for Datasette Advent today: datasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table datasette-open-data-search searches Socrata government open data portals for URLs to data, then pre-populates the import-from-url form to kick off those imports. You can try them out directly in Datasette Lite in your browser. Tags: open-data , youtube , datasette , datasette-lite",
-    "published": 1797629460.0,
-    "ai_summary": "- **意义**：打通政府开放数据门户到数据库分析的链路，浏览器内即可完成搜索与导入。\n- **做了什么**：发布两个 Datasette 插件：import-from-url 支持从 URL 导入 CSV/TSV/JSON；open-data-search 搜索 Socrata 门户并预填导入表单。\n- **用途**：适合需要快速获取公开政府数据的分析师与记者；可在 Datasette Lite 中直接试用。"
-  },
-  "29cf51f9391601aa": {
-    "guid": "29cf51f9391601aa",
-    "source_id": "hn-show",
-    "source_name": "HN Show",
-    "channel": "ai-engineering",
-    "title": "Show HN: ForkScript – Algebraic effects and branching in a JavaScript VM",
-    "link": "https://forkscript.com/",
-    "original_text": "Comments",
-    "published": 1797626217.0,
-    "ai_summary": "- **意义**：将代数效应与分支执行引入 JavaScript 生态，为副作用管理和控制流提供语言级新方案。\n- **做了什么**：发布 ForkScript，在 JavaScript 虚拟机层面实现代数效应（algebraic effects）与分支机制。\n- **用途**：适合对编程语言设计、效应系统和分支计算感兴趣的开发者试用评估。"
   }
 }

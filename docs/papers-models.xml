@@ -5,7 +5,7 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml</link>
     <description>Hugging Face Daily Papers + HF Blog + OpenAI / Anthropic / Qwen / DeepSeek / Google AI / xAI 官方动态</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 31 Dec 2026 15:53:49 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 18:52:45 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>[HF Daily Papers] OCR Without Neural Nets (↑3)</title>
@@ -116,6 +116,26 @@ Most latent image generators model representations learned for pixel reconstruct
 <p style='margin:4px 0'><strong>做了什么</strong>：以“样本保留什么、预测什么、目标如何核查”为框架，用15张总览表收录287条资源条目，并追踪数据集间的记录与标注流通。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合构建预训练/中期训练数据集的研究者，用于数据选型、避免标注与测试录音重叠、设计可核查目标。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.47699'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.47699 · upvotes=2
 A transcript records what was said but may not identify the speaker. A robot action can be ambiguous without its coordinate frame. This survey compares speech, audio-visual and embodied data for pretraining and mid-training by asking what each sample retains, what the model predicts and how the target can be checked. Fifteen overview tables list 287 resource entries, counting a resource once in each category where it appears. A caption may identify a sound without locating its source. A simulator can check a spatial answer against saved state without showing that a physical robot can execute the action. The comparison traces which recordings and annotations pass between datasets: new labels do not remove overlap with a test recording, and common tools do not imply shared audio. These disti</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] ByteHand: How Many Bytes Do We Need for 2D Hand Pose Estimation? (↑0)</title>
+      <link>https://huggingface.co/papers/2612.47693</link>
+      <guid isPermaLink="false">60b4d7f67dbf8059</guid>
+      <pubDate>Tue, 29 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为智能眼镜等存储受限的可穿戴设备提供极低存储成本的手势交互基础，属端侧视觉的稀缺方向。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出 ByteHand，由 64×64 RGB 图像预测 21 个关节点，代码与权重共享存储预算，并通过循环相关复用滤波器以应对旋转与镜像。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于智能眼镜等边缘设备本地运行的手势交互场景，端侧模型压缩与手部姿态估计研究者值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.47693'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.47693 · upvotes=0
+Hand pose estimation enables users to interact with wearable devices such as smart glasses through gestures. As more vision tasks run locally on these devices, the storage available to each task becomes limited. While compact networks reduce the number of learned parameters, the space required to decode the weights and compute a prediction can itself account for a substantial fraction of a small model. We propose ByteHand, a method for 2D hand pose estimation from a single 64 X 64 RGB hand image. ByteHand predicts 21 joint locations under a shared storage budget for code and weights. To represent many hand orientations with few parameters, we reuse each appearance filter across rotations and reflections through circular correlation. We then score fingers individually and refine joint locat</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions (↑0)</title>
+      <link>https://huggingface.co/papers/2612.49042</link>
+      <guid isPermaLink="false">a3920dadde17812e</guid>
+      <pubDate>Tue, 29 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：大规模实证揭示智能体“选择题式”澄清提问实为诱导确认——开发者 59% 采纳首选项，普通用户仅 33%。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：分析 SWE-chat 与 Agent Arena 两个公开日志中 21,289 条提问、3,000+ 人的回答，并用 LLM 用户模拟器复测同批问题。</p>
+<p style='margin:4px 0'><strong>用途</strong>：为设计更诚实的澄清提问策略、校准 LLM 用户模拟器的智能体开发者与评测研究者提供行为基准。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.49042'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.49042 · upvotes=0
+AI agents built on large language models (LLMs) stop to ask clarifying questions when a request is underspecified. Often the question is a multiple-choice menu. The agent writes the options itself, usually puts its favourite first, and may mark it as recommended. So is the agent asking or confirming? We study the answers to 21,289 such questions that agents put to more than 3,000 people in two public logs, SWE-chat and Agent Arena. Developers working with coding agents take the agent&#x27;s first option in 59% of the questions. They answer something else in 31% and leave 10% open. For general users, the three shares are 33%, 46% and 21%. We then give a sample of the same questions to LLM-based user simulators. People often leave the menu: they type their own answer or give none. Developers do s</p></div>]]></description>
     </item>
     <item>
       <title>[Google AI Blog] 60 of our biggest announcements in 2026</title>
@@ -583,26 +603,6 @@ Code-video agents use 3D programs to stage scenes and render proxy videos that g
 <p style='margin:4px 0'><strong>做了什么</strong>：提出 CATI 数据增强管线，经声源分离、干预声学属性（如音量）、重组匹配语句生成反事实训练样本。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适用于音频-视觉场景的指代分割训练；关注多模态去捷径学习的研究者值得一读。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.44220'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.44220 · upvotes=1
 Referring Audio-Visual Segmentation (Ref-AVS) aims to segment object described by natural-language expressions in audio-visual scenes. A central challenge is audio grounding: even when expressions require acoustic evidence (e.g., the loudest sounding object), models may ignore audio by simply exploiting spurious visual-text correlations. To mitigate shortcut learning in Ref-AVS, we propose CATI, a data-centric counterfactual augmentation pipeline that re-pairs acoustic states with matched expressions via Counterfactual Audio-Text Intervention with three functional stages: isolating sound sources, intervening on acoustic attributes (e.g., volume), and recombining them with matched expressions to form counterfactual training samples. This process is designed to reduce reliance on spurious vi</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] GoodRUA: A Practical Recipe for Efficient Post-Training of Robot-Use Agents (↑1)</title>
-      <link>https://huggingface.co/papers/2612.44628</link>
-      <guid isPermaLink="false">b7dccda1fe630509</guid>
-      <pubDate>Sun, 27 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：针对机器人操作智能体在线强化学习中效率低、泛化差两大痛点，提供了实用高效的后训练基线。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：系统探索并确立GoodRUA，解决GRPO在二值终局奖励下全成功组浪费算力、全失败组无学习信号的问题。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合机器人与具身智能研究者，用于高效后训练基于视觉语言模型的闭环机器人操作智能体。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.44628'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.44628 · upvotes=1
-Robot-use agents (RUAs) leverage the reasoning and coding capabilities of vision-language models to perform robotic manipulation through closed-loop interactions. While online reinforcement learning (RL) has shown promise in improving RUAs, low learning efficiency and limited generalization remain key challenges. Under binary terminal rewards, group relative policy optimization (GRPO) suffers from two sources of inefficiency: all-success rollout groups waste computational resources on already-mastered layouts, while all-failure groups provide no learning signal, causing exploration to stall on challenging tasks. In this work, we systematically explore practical strategies to address these challenges and establish GoodRUA, a strong and efficient baseline for RUA post-training. Specifically,</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] When Offline Evaluation Picks the Wrong In-Context Agent (↑0)</title>
-      <link>https://huggingface.co/papers/2612.45616</link>
-      <guid isPermaLink="false">cfc49d07940e2f14</guid>
-      <pubDate>Sun, 27 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：揭示离线评估选出的上下文智能体部署后可能失灵，即使其排名看起来高度可靠。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：形式化“闭环差距”，拆分为证据缺失与证据误读，用自产历史与日志历史的偏离度给出界，并在四类设置中验证。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合需离线评测学习型智能体（如 AI 科学家）的研究团队，提示闭环部署下的选型风险。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.45616'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.45616 · upvotes=0
-Agents that learn in context, including AI scientists, are often evaluated offline, where each candidate reads a fixed history collected by someone else and is scored on its next decision. Once deployed, however, it must act in closed loop and read its own trajectories. We ask when such fixed-history evaluation still picks the best deployed agent, and show that it can fail even when its rankings look highly reliable. Offline tests measure how well an agent uses given evidence, not whether it collects informative evidence or reads its own noisy histories accurately. We formalize this closed-loop gap, split it into missing evidence and misread evidence, and bound it by how far the agent&#x27;s own histories diverge from the logged ones. Across four settings, offline selection can fail under ident</p></div>]]></description>
     </item>
   </channel>
 </rss>
