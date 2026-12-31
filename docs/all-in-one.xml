@@ -5,8 +5,26 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml</link>
     <description>精选 AI 一手信源与趋势仓库订阅源（Trendshift / GitHub Trending / HF Daily Papers / 模型与工程博客），每条保留原文并附 GLM-5.3-Flash 结构化中文导读。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 31 Dec 2026 06:51:39 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 09:52:23 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Trendshift Daily] janestreet/agent_skills</title>
+      <link>https://github.com/janestreet/agent_skills</link>
+      <guid isPermaLink="false">8b4f1848ff358bf8</guid>
+      <pubDate>Thu, 31 Dec 2026 09:48:13 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：知名量化公司 Jane Street 开源 agent_skills 仓库，展示一线工程团队如何为 AI 编程代理沉淀“技能”配置。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：据仓库名推断收录面向编程代理的技能资源；原文正文仅为 HTML 碎片，具体内容未提供。</p>
+<p style='margin:4px 0'><strong>用途</strong>：想借鉴顶级工程团队编写 AI 代理技能做法的开发者，可自行查阅该仓库源码。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/janestreet/agent_skills'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP</title>
+      <link>https://github.com/sunmodza/picgrep</link>
+      <guid isPermaLink="false">70332610bc1021af</guid>
+      <pubDate>Thu, 31 Dec 2026 07:55:34 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：把 ripgrep 式命令行文本检索体验移植到图像搜索，是本地图片检索工具的有益尝试。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：开源 Picgrep，支持类似&quot;cat{2} on sofa -dog&quot;的查询语法筛选图片，结合 OCR 与 CLIP 实现。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合需要在本地按内容、文字快速筛选大量图片的开发者与素材管理者，通过命令行使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/sunmodza/picgrep'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[Trendshift Daily] poteto/brainmaxxing</title>
       <link>https://github.com/poteto/brainmaxxing</link>
@@ -501,6 +519,24 @@ Scaling generalist world action models (WAMs) has outgrown robot teleoperation a
 Multi-turn reasoning agents must coordinate information gathering and action execution to complete a task. Learning from their own interactions requires preserving episode-level feedback across long histories that mix policy actions with environment observations. We introduce Multi-Turn FlowBalance and Multi-Turn FlowRL for outcome-grounded self-improvement. Both methods score only policy actions against a frozen reference, construct targets from complete episodes of the same task, and carry those targets into training segments through fixed group offsets and action-token weights. FlowRL uses terminal outcomes alone; FlowBalance adds guidance held fixed during each update. On finite interaction trees with fixed dynamics and terminal scores, we prove an exact improvement identity for the id</p></div>]]></description>
     </item>
     <item>
+      <title>[HF Daily Papers] DofiAvatar: Towards Cost-Efficient and Deployable Real-Time Avatar Generation (↑6)</title>
+      <link>https://huggingface.co/papers/2612.47762</link>
+      <guid isPermaLink="false">0d4fc5e09c509bb5</guid>
+      <pubDate>Tue, 29 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.47762'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.47762 · upvotes=6
+Recent advances in avatar generation have improved visual quality and motion control, but real-time deployment remains computationally expensive. To solve this problem, we present DofiAvatar, a multimodal framework that combines strong generation quality with low deployment cost. It supports audio-driven animation and text-guided motion across real humans, virtual characters, and animals, with a 4-step 14B model for offline generation and a 5B model for real-time streaming. Our training pipeline combines curated data, progressive fine-tuning, and preference optimization to improve visual fidelity and motion quality before distillation. For streaming generation, Diffusion Forcing adaptation followed by Rolling Forcing distillation enables few-step generation with self-generated history. In </p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] ENCORE: Training-Free Few-Step Diffusion Sampling with Terminal Moment Correction (↑0)</title>
+      <link>https://huggingface.co/papers/2612.47778</link>
+      <guid isPermaLink="false">03e71df50aa41b4d</guid>
+      <pubDate>Tue, 29 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：揭示少步扩散采样的分布级系统性偏差并免训练校正，让昂贵去噪网络少调用仍保生成质量。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：发现少步生成存在频带功率损失与特征空间均值偏移两类偏差，提出采样终端矩校正方法 ENCORE。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于视觉与音频扩散模型的少步快速采样加速，值得生成模型采样效率研究者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.47778'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.47778 · upvotes=0
+Diffusion models achieve state-of-the-art quality in visual and audio generation, but sampling requires many evaluations of an expensive denoising network, and fewer steps severely degrade sample quality. Existing approaches either design fast ODE solvers or rely on auxiliary trained networks for post-hoc refinement. We show that even with optimized ODE solvers, few-step generation deviates systematically from many-step runs in two distributional ways: (i) a loss of power across frequency bands and (ii) a mean shift in a feature space. Because both are distribution-level properties, they cannot be precisely measured or corrected along a single sampling trajectory: the large per-sample variance masks the overall mean shift and distorts frequency measurements. To address this issue, we propo</p></div>]]></description>
+    </item>
+    <item>
       <title>[HN Show] Show HN: Tilted Pint, a browser tribute to 1983's arcade game Ice Cold Beer</title>
       <link>https://tiltedpint.com/</link>
       <guid isPermaLink="false">b3e044d893db1ea8</guid>
@@ -883,46 +919,6 @@ Robot-use agents place a vision-language model (VLM) inside the control loop, wh
 <p style='margin:4px 0'><strong>做了什么</strong>：提出LossSlice，借助Shared-KV让上层复用下层KV读上下文，从监督位置回溯依赖并分片到多GPU，仅更新监督位置且参数梯度不丢。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合多轮工具调用场景的大模型微调；Gemma-4-E4B上三个epoch微调提速1.47倍（搜索）/1.37倍（编码），训练工程团队值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.46746'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.46746 · upvotes=11
 In multi-turn agent training, short actions alternate with long tool outputs. Only 9--15% of positions contribute to the loss in two agent corpora, yet later predictions can depend on the entire preceding context. We show that retaining access to this context does not require updating every position at every layer. In Shared-KV Transformers, upper layers can read keys and values (KV) computed by lower layers. We introduce LossSlice, which traces dependencies from supervised positions and distributes the remaining work across GPUs. When upper layers read context solely through shared KV, LossSlice preserves all parameter gradients while updating only supervised positions in those layers. On Gemma-4-E4B, this speeds up three epochs of fine-tuning by 1.47times on search and 1.37times on codin</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Hidden in the Picture: Can Agents Secretly Communicate Through Images? (↑2)</title>
-      <link>https://huggingface.co/papers/2612.46990</link>
-      <guid isPermaLink="false">509030f9a779be5f</guid>
-      <pubDate>Mon, 28 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：首次系统检验AI智能体能否在无预约定方案下借图像秘密通信，关系多智能体安全与隐蔽协调风险。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：发送方将短语或随机串按自选/指定编码藏入SVG图，42对收发方仅凭渲染图加Python分析尝试解码。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用于多智能体系统安全审计与隐蔽信道检测研究，安全研究者及智能体开发者值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.46990'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.46990 · upvotes=2
-Agents built on vision-language models (VLMs) can generate images by writing graphics code and interpret images produced by other agents. We analyse whether such agents can secretly communicate through images without a pre-agreed encoding scheme. Senders hid short natural phrases or random strings of matching length in SVG drawings, either choosing their own encoding scheme (free choice) or using an encoding type we specified; each sender also provided notes describing how it encoded the message. In separate sessions, we asked receivers to look for hidden messages and, if they found one, to recover it and explain which visual properties carried it; receivers could use Python to analyse the rendered image but had no access to the SVG source. We evaluated 42 sender-receiver pairs across seve</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Think Long, Read Once: Reasoning Models Still Pay for the Size of Their Input (↑2)</title>
-      <link>https://huggingface.co/papers/2612.46915</link>
-      <guid isPermaLink="false">9edfaf07c94c9e8b</guid>
-      <pubDate>Mon, 28 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：揭示推理模型预填充后冻结KV缓存、只读一次提示，干扰信息数量使多跳准确率骤降10.4–24.0个百分点。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：用注意力归因和高斯标度律定位衰减源于大量普通干扰的累积背景稀释；刷新0.23%被提及行的全层KV即可修复86.6%误读。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用于长提示多跳推理与RAG场景的缓存优化，对关注推理模型鲁棒性的研究者与工程师最有参考价值。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.46915'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.46915 · upvotes=2
-Reasoning models spend substantial compute on long chains of thought yet freeze their input key-value cache after prefill, reading the prompt only once. Across four reasoning models, adding candidate facts cuts multi-hop accuracy by 10.4-24.0 percentage points. Controls matching length and target position recover 9.4-15.9 points of pooled accuracy, showing the drop comes from candidate count rather than length. Attention attribution and a Gaussian scaling law trace this decay to cumulative background dilution from many ordinary distractors outweighing the worst rival; once a distractor leads, uniform sharpening provably fails. Refreshing all-layer keys and values on just the 0.23% of rows mentioned mid-trace realigns queries and keys across layers and repairs 86.6% of misreads at zero cach</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Density of positive metric entropy in convex billiards (↑0)</title>
-      <link>https://huggingface.co/papers/2612.45986</link>
-      <guid isPermaLink="false">c03ae8e913014340</guid>
-      <pubDate>Mon, 28 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：证明任意光滑凸平面台球可经任意小 C^∞ 扰动产生正度量熵，表明混沌在该类系统中稠密，挑战其可积性图景。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：利用周期轨道相邻相位作用量相等连接不变流形，构造长回返并预留一次反射以恢复八条异宿弧。</p>
-<p style='margin:4px 0'><strong>用途</strong>：面向动力系统与哈密顿混沌研究者，可用于凸台球混沌分析、正曲率台球的局部化扰动及实解析台球的熵稠密性研究。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.45986'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.45986 · upvotes=0
-We prove that every smooth convex planar billiard admits arbitrarily small C^infty perturbations with positive metric entropy for Liouville measure. A single perturbation produces disjoint invariant open sets of positive entropy accumulating at grazing and, for tables of positive curvature, may be confined to any prescribed open arc. Real analytic tables with positive metric entropy are also C^infty dense. We use equality of action at consecutive phases of a periodic orbit to join their invariant manifolds. Along this connection we construct a long return, reserving one reflection to restore eight heteroclinic arcs.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services (↑8)</title>
-      <link>https://huggingface.co/papers/2612.43893</link>
-      <guid isPermaLink="false">3b2c93783584320a</guid>
-      <pubDate>Mon, 28 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：面向真实线上服务的多模态智能体模型，在韩语基准与成本上逼近顶级商用 API，值得关注。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：接收文本/图像/视频/音频并输出文本与工具调用；采用 MoE 架构与视觉输入，在 24 个韩国真实网站上 692 项任务完成率 88.3%，单任务成本 0.46 美分。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合构建网页自动化、工具调用类智能体；韩语服务场景开发者与关注开源智能体性价比的团队最值得参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.43893'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.43893 · upvotes=8
-We present HyperCLOVA X OMNI, a multimodal model built to work as an agent on real-world services. It takes text, images, video, and audio, replies with text and tool calls, and is built to be useful, affordable, and controllable. On K-OnlineWebArena, our internal web agent benchmark of 692 tasks on 24 live Korean sites, it completes 88.3% in a vision-based mode, within 3.9 points of the best commercial API model we compare. Its efficient mixture-of-experts architecture and vision-based input keep one task at 0.46 US cents at the GPU rental price, the lowest of six measured models. Among open models of a similar class, it scores highest on 10 of 12 Korean and 6 of 10 tool-use benchmarks. We believe an agent on services that people share must keep to the line its operator sets. Our companio</p></div>]]></description>
     </item>
   </channel>
 </rss>

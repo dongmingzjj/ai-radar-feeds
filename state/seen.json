@@ -1,4 +1,15 @@
 {
+  "8b4f1848ff358bf8": {
+    "guid": "8b4f1848ff358bf8",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "janestreet/agent_skills",
+    "link": "https://github.com/janestreet/agent_skills",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798710493.561496,
+    "ai_summary": "- **意义**：知名量化公司 Jane Street 开源 agent_skills 仓库，展示一线工程团队如何为 AI 编程代理沉淀“技能”配置。\n- **做了什么**：据仓库名推断收录面向编程代理的技能资源；原文正文仅为 HTML 碎片，具体内容未提供。\n- **用途**：想借鉴顶级工程团队编写 AI 代理技能做法的开发者，可自行查阅该仓库源码。"
+  },
   "08b7eb1fa478233e": {
     "guid": "08b7eb1fa478233e",
     "source_id": "trendshift-home",
@@ -2188,17 +2199,6 @@
     "published": 1797779640.355977,
     "ai_summary": "- **意义**：将宣传影片与动效设计变为代码驱动的产物，由编程 Agent 执导，本周获 3,162 stars，受关注度高。\n- **做了什么**：提供基于 TypeScript 的方案，用代码生成电影级发布影片与动态设计，交互由编码 Agent 指挥。\n- **用途**：适合需程序化产出产品发布视频、动效的开发者与团队，可通过自己的编码 Agent 集成使用。"
   },
-  "65debc5afd5ca44c": {
-    "guid": "65debc5afd5ca44c",
-    "source_id": "gh-trending-daily",
-    "source_name": "GH Trending Daily",
-    "channel": "trending-repos",
-    "title": "google-research/harness2 (Python · 357 stars today)",
-    "link": "https://github.com/google-research/harness2",
-    "original_text": "Python · 357 stars today — ",
-    "published": 1797779638.758635,
-    "ai_summary": "- **意义**：Google Research 官方新仓库上线即登 GitHub 日榜（今日 357 星），热度信号明确，值得关注。\n- **做了什么**：来源信息有限，仅确认其为 Python 项目；具体方案与功能需查阅仓库 README 确认。\n- **用途**：适合追踪 Google 前沿研究、希望第一时间评估新开源工具的研究者与工程师。"
-  },
   "08e15308820157c5": {
     "guid": "08e15308820157c5",
     "source_id": "hf-daily-papers",
@@ -2275,6 +2275,27 @@
     "original_text": "arXiv:2612.48151 · upvotes=5\nMulti-turn reasoning agents must coordinate information gathering and action execution to complete a task. Learning from their own interactions requires preserving episode-level feedback across long histories that mix policy actions with environment observations. We introduce Multi-Turn FlowBalance and Multi-Turn FlowRL for outcome-grounded self-improvement. Both methods score only policy actions against a frozen reference, construct targets from complete episodes of the same task, and carry those targets into training segments through fixed group offsets and action-token weights. FlowRL uses terminal outcomes alone; FlowBalance adds guidance held fixed during each update. On finite interaction trees with fixed dynamics and terminal scores, we prove an exact improvement identity for the id",
     "published": 1798570800.0,
     "ai_summary": "- **意义**：解决多轮智能体从自身交互中学习时难以跨长历史保留回合级反馈的问题，并提供可证明的改进恒等式。\n- **做了什么**：提出 FlowBalance 与 FlowRL，仅对策略动作相对冻结参考打分，用完整回合构建目标，经固定组偏移与动作词权重传入训练段。\n- **用途**：面向需协调信息获取与动作执行的交互式智能体训练，适合智能体与强化学习方法研究者关注。"
+  },
+  "0d4fc5e09c509bb5": {
+    "guid": "0d4fc5e09c509bb5",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "DofiAvatar: Towards Cost-Efficient and Deployable Real-Time Avatar Generation (↑6)",
+    "link": "https://huggingface.co/papers/2612.47762",
+    "original_text": "arXiv:2612.47762 · upvotes=6\nRecent advances in avatar generation have improved visual quality and motion control, but real-time deployment remains computationally expensive. To solve this problem, we present DofiAvatar, a multimodal framework that combines strong generation quality with low deployment cost. It supports audio-driven animation and text-guided motion across real humans, virtual characters, and animals, with a 4-step 14B model for offline generation and a 5B model for real-time streaming. Our training pipeline combines curated data, progressive fine-tuning, and preference optimization to improve visual fidelity and motion quality before distillation. For streaming generation, Diffusion Forcing adaptation followed by Rolling Forcing distillation enables few-step generation with self-generated history. In ",
+    "published": 1798570800.0
+  },
+  "03e71df50aa41b4d": {
+    "guid": "03e71df50aa41b4d",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "ENCORE: Training-Free Few-Step Diffusion Sampling with Terminal Moment Correction (↑0)",
+    "link": "https://huggingface.co/papers/2612.47778",
+    "original_text": "arXiv:2612.47778 · upvotes=0\nDiffusion models achieve state-of-the-art quality in visual and audio generation, but sampling requires many evaluations of an expensive denoising network, and fewer steps severely degrade sample quality. Existing approaches either design fast ODE solvers or rely on auxiliary trained networks for post-hoc refinement. We show that even with optimized ODE solvers, few-step generation deviates systematically from many-step runs in two distributional ways: (i) a loss of power across frequency bands and (ii) a mean shift in a feature space. Because both are distribution-level properties, they cannot be precisely measured or corrected along a single sampling trajectory: the large per-sample variance masks the overall mean shift and distorts frequency measurements. To address this issue, we propo",
+    "published": 1798570800.0,
+    "ai_summary": "- **意义**：揭示少步扩散采样的分布级系统性偏差并免训练校正，让昂贵去噪网络少调用仍保生成质量。\n- **做了什么**：发现少步生成存在频带功率损失与特征空间均值偏移两类偏差，提出采样终端矩校正方法 ENCORE。\n- **用途**：适用于视觉与音频扩散模型的少步快速采样加速，值得生成模型采样效率研究者关注。"
   },
   "7f91282c29973598": {
     "guid": "7f91282c29973598",
@@ -2506,6 +2527,28 @@
     "original_text": "arXiv:2612.46283 · upvotes=1\nRobot-use agents (RUAs) reduce latency through speculative decoding or by overlapping inference with motion. Yet they may still plan the same task from scratch each time. Instant-RUA shifts the focus from faster reasoning to less reasoning. It reuses successful programs by aligning each contact independently and calls a language model when transfer or local repair fails. With a fixed library and geometric skills, it achieves 4.81x-19.02x speedups over Fast-RUA* across six simulation suites (8.44x pooled) and raises success from 82.6% to 95.9%. On LIBERO, it delivers 2.70x-32.14x speedups over nine RUA baselines while maintaining task success comparable to the state of the art. In a separate test, the robot builds its library online. Including first visits, it achieves a 3.70x speedup over ",
     "published": 1798484400.0,
     "ai_summary": "- **意义**：将机器人智能体提速思路从“更快推理”转向“更少推理”，速度与成功率可兼得。\n- **做了什么**：复用成功程序并独立对齐接触点，仅当迁移或局部修复失败时才调用语言模型。\n- **用途**：适合低延迟、高成功的机器人操作场景；已获六套仿真8.44x池化加速，成功率升至95.9%。"
+  },
+  "6e2c6311cbdb9084": {
+    "guid": "6e2c6311cbdb9084",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Weight-Space Programming as Compilation (↑2)",
+    "link": "https://huggingface.co/papers/2612.46094",
+    "original_text": "arXiv:2612.46094 · upvotes=2\nRecent work on Weight-Space Programming (WSP) asks frontier LLMs to read, edit, or write neural network weights directly as if they were code. Because this relies on closed-source models iterating over repeated rollouts, the process is opaque, expensive, and carries no formal guarantees. We introduce wsp-compiler, an open-source framework for deterministic weight-space programming that separates writing readable Python logic from generating PyTorch weights, using neither gradient descent nor LLM-written floats. From a compilation perspective, the main WSP tasks reduce to simple deterministic operations: splicing, fingerprinting, AST lowering, and pruning. On eight WeightBench tasks, wsp-compiler reaches a 0.962 mean score with zero interference and zero forward passes, outperforming fronti",
+    "published": 1798484400.0,
+    "ai_summary": "- **意义**：把权重空间编程（WSP）从闭源LLM的黑盒迭代改为确定性开源编译，降低成本并获得可验证保障。\n- **做了什么**：推出wsp-compiler，将WSP任务化简为拼接、指纹、AST降低、剪枝等确定性操作，无需梯度下降或LLM写浮点数。\n- **用途**：在8个WeightBench任务达0.962均分、零干扰零前向传播，适合需要可复现权重编辑的研究者。"
+  },
+  "f1715bdf58304aeb": {
+    "guid": "f1715bdf58304aeb",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "From Pixels to Sounds -- Towards Native Omni-Modal Understanding (↑3)",
+    "link": "https://huggingface.co/papers/2612.46057",
+    "original_text": "arXiv:2612.46057 · upvotes=3\nOmni-modal understanding requires jointly modeling modality-specific information and cross-modal relationships. While existing models typically rely on separate modality encoders, how to capture fine-grained temporal and semantic relationships within a native architecture remains underexplored. We introduce NEO-Omni, a native omni-modal model that enables cross-modal interactions to emerge directly from audio, visual, and textual tokens within a unified encoder-free backbone. We further interleave audio and video tokens in temporal order and extend Native RoPE to align them on a shared timeline. With an estimated 81B additional training tokens, NEO-Omni develops auditory perception from scratch through a progressive training recipe, advancing from speech-text alignment to general audio und",
+    "published": 1798484400.0,
+    "ai_summary": "- **意义**：摆脱独立模态编码器，验证无编码器统一骨干下原生全模态理解的可行性。\n- **做了什么**：推出NEO-Omni，按时间序交错音视token并扩展Native RoPE对齐共享时间线，经约81B增量token渐进训练从零习得听觉感知。\n- **用途**：面向语音-文本对齐及通用音视频理解任务，值得研究跨模态交互与原生架构的团队关注。"
   },
   "d7597511dc95dd38": {
     "guid": "d7597511dc95dd38",
@@ -2770,6 +2813,39 @@
     "original_text": "arXiv:2612.44628 · upvotes=1\nRobot-use agents (RUAs) leverage the reasoning and coding capabilities of vision-language models to perform robotic manipulation through closed-loop interactions. While online reinforcement learning (RL) has shown promise in improving RUAs, low learning efficiency and limited generalization remain key challenges. Under binary terminal rewards, group relative policy optimization (GRPO) suffers from two sources of inefficiency: all-success rollout groups waste computational resources on already-mastered layouts, while all-failure groups provide no learning signal, causing exploration to stall on challenging tasks. In this work, we systematically explore practical strategies to address these challenges and establish GoodRUA, a strong and efficient baseline for RUA post-training. Specifically,",
     "published": 1798398000.0,
     "ai_summary": "- **意义**：针对机器人操作智能体在线强化学习中效率低、泛化差两大痛点，提供了实用高效的后训练基线。\n- **做了什么**：系统探索并确立GoodRUA，解决GRPO在二值终局奖励下全成功组浪费算力、全失败组无学习信号的问题。\n- **用途**：适合机器人与具身智能研究者，用于高效后训练基于视觉语言模型的闭环机器人操作智能体。"
+  },
+  "cfc49d07940e2f14": {
+    "guid": "cfc49d07940e2f14",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "When Offline Evaluation Picks the Wrong In-Context Agent (↑0)",
+    "link": "https://huggingface.co/papers/2612.45616",
+    "original_text": "arXiv:2612.45616 · upvotes=0\nAgents that learn in context, including AI scientists, are often evaluated offline, where each candidate reads a fixed history collected by someone else and is scored on its next decision. Once deployed, however, it must act in closed loop and read its own trajectories. We ask when such fixed-history evaluation still picks the best deployed agent, and show that it can fail even when its rankings look highly reliable. Offline tests measure how well an agent uses given evidence, not whether it collects informative evidence or reads its own noisy histories accurately. We formalize this closed-loop gap, split it into missing evidence and misread evidence, and bound it by how far the agent's own histories diverge from the logged ones. Across four settings, offline selection can fail under ident",
+    "published": 1798398000.0,
+    "ai_summary": "- **意义**：揭示离线评估选出的上下文智能体部署后可能失灵，即使其排名看起来高度可靠。\n- **做了什么**：形式化“闭环差距”，拆分为证据缺失与证据误读，用自产历史与日志历史的偏离度给出界，并在四类设置中验证。\n- **用途**：适合需离线评测学习型智能体（如 AI 科学家）的研究团队，提示闭环部署下的选型风险。"
+  },
+  "3b466098c3a1eabe": {
+    "guid": "3b466098c3a1eabe",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Paidex: Dense Interaction Caption is All You Need (↑5)",
+    "link": "https://huggingface.co/papers/2612.44304",
+    "original_text": "arXiv:2612.44304 · upvotes=5\nWhat limits the scalability of dexterous manipulation pretraining from egocentric human demonstrations? A single task description can span many hand movements, allowing a policy to predict actions from visual cues alone. More videos may reinforce these shortcuts and limit generalization. We introduce Paidex, a vision-language-action model pretrained on approximately 200,000 hours of egocentric human demonstrations. We align hand trajectories with automatically generated Dense Interaction Captions describing the scene and each hand's actions and targets. These captions distinguish actions within a scene and link similar skills across scenes. To help preserve the backbone's vision-language capabilities, we extend next-token prediction to discrete actions and jointly train a continuous action",
+    "published": 1798398000.0,
+    "ai_summary": "- **意义**：解决灵巧操作预训练中单句任务描述导致策略走视觉捷径、泛化受限的规模化难题。\n- **做了什么**：基于约20万小时第一人称人类演示预训练VLA模型，用自动生成的稠密交互描述对齐手部轨迹，并将下一词预测扩展至离散动作、联合训练连续动作。\n- **用途**：适用于机器人灵巧操作与模仿学习研究，可为通用操作策略提供预训练底座。"
+  },
+  "cda9c53e9700c539": {
+    "guid": "cda9c53e9700c539",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Kinvas: Grounding World Action Models with Kinematic Canvases (↑1)",
+    "link": "https://huggingface.co/papers/2612.44926",
+    "original_text": "arXiv:2612.44926 · upvotes=1\nWorld action models (WAMs) predict future observations alongside the actions that induce them, yet they typically learn joint-to-pixel mappings purely from appearance without explicit 3D spatial grounding. A robot, however, already knows its own kinematics, and its camera parameters can be readily calibrated. We introduce Kinvas-WAM, which exploits this self-knowledge by rendering the robot's geometry and camera viewing rays into image space as a kinematic canvas, predicted jointly with future observations and actions. This canvas bridges action and observation spaces: predicting the wrist-camera canvas visually draws the action in pixels, while decoupling active robot motion from passive scene dynamics. We further introduce agent-centric foveation, dynamically cropping static views around",
+    "published": 1798398000.0,
+    "ai_summary": "- **意义**：为世界动作模型引入显式3D空间锚定，弥补纯外观学习“关节到像素”映射缺乏空间基础的不足。\n- **做了什么**：将机器人几何与相机视线渲染成“运动学画布”，与未来观测、动作联合预测，并提出智能体中心注视裁剪。\n- **用途**：面向机器人操作与具身智能研究者，适合需解耦主动运动与被动场景动态的世界建模任务。"
   },
   "8cac3f83b2864b80": {
     "guid": "8cac3f83b2864b80",
@@ -3904,6 +3980,17 @@
     "published": 1797879600.0,
     "ai_summary": "- **意义**：解决长程任务中 GRPO 对所有动作赋予同一轨迹级优势的信用分配难题，让奖励归因更精准。\n- **做了什么**：分析出历史价值偏移与后续随机性两类失配来源，提出 FocalRL，用 LLM 定位器识别关键动作并局部修复。\n- **用途**：面向长程 LLM 智能体强化学习研究者，适用于基于结果奖励训练超长程智能体任务的场景。"
   },
+  "793895e8df4a414e": {
+    "guid": "793895e8df4a414e",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "CIPS: Correct-Incorrect Prefix Score as a Baseline for RL with Verifiable Rewards (↑0)",
+    "link": "https://huggingface.co/papers/2612.36549",
+    "original_text": "arXiv:2612.36549 · upvotes=0\nReinforcement learning with verifiable rewards (RLVR) is a simple and effective recipe for improving the reasoning capabilities of large language models, but its sequence-level rewards provide only a coarse signal for credit assignment. Cheaper alternatives to process reward models and Monte Carlo sampling use the likelihood of the correct answer as a prefix-level signal, but this likelihood also reflects spurious context and answer syntax rather than reasoning progress alone. We introduce the correct-incorrect prefix score (CIPS), which uses the likelihood of plausible incorrect answers from the same rollout group as a control for these effects. A prefix counts as progress only if it raises the likelihood of correct answers relative to incorrect ones. We show that CIPS is robust to spurio",
+    "published": 1797879600.0,
+    "ai_summary": "- **意义**：RLVR 的序列级奖励仅提供粗粒度信用分配信号，CIPS 为 prefix 级进度估计提供了更可靠、抗干扰的基线方法。\n- **做了什么**：提出 CIPS，以同一 rollout 组内错误答案的似然作对照，仅当前缀相对提升正确答案似然时才视为推理进步。\n- **用途**：适用于 LLM 推理强化学习中的 prefix 级奖励计算，可作为过程奖励模型与蒙特卡洛采样的低成本替代。"
+  },
   "998b7d74e04c2835": {
     "guid": "998b7d74e04c2835",
     "source_id": "hf-blog",
@@ -4311,93 +4398,16 @@
     "published": 1797793200.0,
     "ai_summary": "- **意义**：解决记忆型搜索智能体压缩历史时证据丢失或失真、结果级监督无法区分各轮对话贡献的问题。\n- **做了什么**：提出Messi强化学习框架，以相邻记忆间可答性变化（冻结阅读器下的金标答案似然）为记忆状态奖励，并做对话级信用分配。\n- **用途**：面向多轮搜索智能体的RL训练场景，关注记忆压缩与信用分配的研究者值得参考。"
   },
-  "fddd2ada4f7d2d7b": {
-    "guid": "fddd2ada4f7d2d7b",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "Plans, Not Positions: Discrete Step Codes as Compact, Editable Text Latents (↑1)",
-    "link": "https://huggingface.co/papers/2612.34680",
-    "original_text": "arXiv:2612.34680 · upvotes=1\nConcept models first write a compact latent that fixes what an answer will say, then decode it into text. They are judged by that text, which hides whether a failure lies in the latent or in the generator that predicts it. We measure the two apart. Decoding the encoded reference answer, we ask how many entropy-coded bits a latent needs to reach a given task score, and whether changing one symbol changes only the text it describes. We also propose Discrete Step Codes (DiSC): one discrete gist code per answer and a small trace code per step, learned by reconstruction through a decoder that writes all steps in parallel. What a code is attached to matters. On grade-school derivations, the same model at the same size recovers 47.9% of the answers when its codes follow the steps and 17.2% when t",
-    "published": 1797793200.0,
-    "ai_summary": "- **意义**：将概念模型中“潜变量”与“解码器”的失败归因分开评估，并证明离散编码附着到推理步骤上可大幅提升效果。\n- **做了什么**：提出 DiSC——每答案一个离散主旨码、每步一个小轨迹码，经并行解码器重构学习，用熵编码比特数衡量潜变量效率。\n- **用途**：适合研究可编辑文本潜变量、推理可解释性的人员；面向年级数学推导等分步解题任务。"
-  },
-  "40da38ad9dd4d129": {
-    "guid": "40da38ad9dd4d129",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation (↑1)",
-    "link": "https://huggingface.co/papers/2612.35528",
-    "original_text": "arXiv:2612.35528 · upvotes=1\nRecent developments in video world modeling allow for interactive exploration of generated environments. However, those models struggle to maintain a consistent memory of the world: when returning to a previously explored area, they generate a different world from the one observed before. Retrieving past frames only partially solves this issue as its cost grows with generation length rather than world size, and stored frames become stale as the world changes. We propose Atlas to learn an implicit, map-grounded world memory. Atlas jointly generates the first-person view and an abstract top-down map of the world, conditioned on an expandable memory that spans the explored world. Because the model generates its own map, memory cells can be tied to map locations, so the memory is read and upda",
-    "published": 1797793200.0,
-    "ai_summary": "- **意义**：破解视频世界模型重访已探索区域时生成不一致世界的持久记忆难题。\n- **做了什么**：Atlas 联合生成第一人称视角与抽象俯视地图，将记忆单元绑定地图位置，实现可扩展、可读写的隐式空间记忆。\n- **用途**：适用于交互式生成环境的持续探索，最值得视频世界建模研究者关注。"
-  },
-  "ce907d576cff4609": {
-    "guid": "ce907d576cff4609",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation (↑18)",
-    "link": "https://huggingface.co/papers/2612.34691",
-    "original_text": "arXiv:2612.34691 · upvotes=18\nTranslating human genetic associations into causal disease genes, functional variants, and mechanistic explanations lies at the heart of genomic medicine and drug target discovery. While LLM-powered autonomous AI agents are rapidly transforming coding and research workflows, we still lack a rigorous test of whether they can conduct end-to-end scientific discovery in human genetics. We introduce LiveGeneBench, a continuously extensible benchmark and standardized research environment that converts newly published wet-lab and clinical discoveries (2022-2026) into prospective agent tasks solved inside a time-locked pre-2022 multi-omics sandbox paired with blinded GWAS summary statistics, bioinformatics toolchains, and controlled date-gated web search. Designed to test tool-grounded reasoning r",
-    "published": 1797793200.0,
-    "ai_summary": "- **意义**：首个严格检验 LLM 自主智能体能否端到端完成人类遗传学科学发现与机制转化的前瞻性基准。\n- **做了什么**：将2022-2026年新发表的湿实验与临床发现转为任务，在2022年前多组学沙箱中结合盲态GWAS、生信工具链与日期门控搜索求解。\n- **用途**：用于评估基因组医学与药物靶点发现中的工具化推理，适合AI科研智能体开发者与基因组学研究者关注。"
-  },
-  "b679e34fd6846d8b": {
-    "guid": "b679e34fd6846d8b",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "Efficient Ensemble Attack for Semantic Segmentation (↑1)",
-    "link": "https://huggingface.co/papers/2607.27465",
-    "original_text": "arXiv:2607.27465 · upvotes=1\nSemantic segmentation models are vulnerable to transferable adversarial perturbations, yet evaluating transfer attacks on dense prediction models can be computationally expensive. Existing ensemble attacks often rely on multiple surrogate models, increasing the computation cost, even harder for segmentation. This paper studies an efficient single-source alternative for transferable attacks on semantic segmentation. We formulate transferable attack composition as a chained computation over differentiable attack components, allowing the expensive source-model gradient computation to be shared. To reduce the update instability introduced by chained composition, we further use an integrated-gradient-style path-averaged direction as an empirical stabilization heuristic. Experiments on Pascal VO",
-    "published": 1797793200.0,
-    "ai_summary": "- **意义**：为语义分割的可迁移对抗攻击提供高效单源替代方案，摆脱多代理模型集成的高计算成本。\n- **做了什么**：将攻击组合建模为可微组件的链式计算以共享源模型梯度，并用积分梯度式路径平均方向稳定更新。\n- **用途**：适合安全研究者低成本评估分割模型的迁移攻击鲁棒性，实验基于 Pascal VOC 数据集。"
-  },
-  "ebcb202a96df384d": {
-    "guid": "ebcb202a96df384d",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement (↑12)",
-    "link": "https://huggingface.co/papers/2612.35112",
-    "original_text": "arXiv:2612.35112 · upvotes=12\nTackling a clinical task often requires a medical agent to consult reference sources and to judge whether their recommendations apply to the patient at hand. The sources, the tools that reach them and the clinical skills that guide their use form the agent's action infrastructure. However, building and maintaining such infrastructure by hand becomes impractical as an agent covers more specialties and tasks. To address this, we present med-e1, a plugin library that pairs stepwise clinical skills with 15 tools for consulting 75 reference sources, and the evolution engine that built it through plugin-level recursive self-improvement. Specifically, a step proposer reads a task agent's sessions and edits the plugins, using sources that human supply on request, and validation tasks periodically ",
-    "published": 1797793200.0,
-    "ai_summary": "- **意义**：让医疗 Agent 的工具、参考源与临床技能这套“行动基础设施”可自动进化，摆脱跨专科扩展时人工维护的瓶颈。\n- **做了什么**：推出 med-e1 插件库，将分步临床技能与 15 个工具（对接 75 个参考源）配对，由进化引擎通过插件级递归自我改进构建。\n- **用途**：step proposer 读取任务会话编辑插件（所需来源按请求人工供给）并定期验证，适合构建需查证文献的临床 Agent 开发者。"
-  },
-  "b905fde376144868": {
-    "guid": "b905fde376144868",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "The Geometry of Identity: Geometry-Anchored Instance Segmentation for Every Gaussian (↑1)",
-    "link": "https://huggingface.co/papers/2612.33904",
-    "original_text": "arXiv:2612.33904 · upvotes=1\n3D Gaussian Splatting delivers real-time, high-fidelity view synthesis but lacks explicit object-level decomposition, limiting its use in interactive applications requiring object manipulation. Existing methods address this by attaching learnable identity features to Gaussians and optimizing them through rendered 2D masks. However, this rendering-based formulation ties object identity to image-space supervision rather than complete 3D object structure, leaving occluded, partially visible and interior Gaussians poorly constrained. We introduce GAIN-GS (Geometry-Anchored INstance segmentation for Gaussian Splatting), a framework that reformulates 3D instance segmentation as a direct, in-scene Gaussian classification problem. First, a median-depth pixel-to-Gaussian correspondence anchors 2D m",
-    "published": 1797793200.0,
-    "ai_summary": "- **意义**：为3D高斯场景补上物体级分解，解决现有方法对遮挡与内部高斯身份约束不足的问题，打通交互式应用的关键短板。\n- **做了什么**：提出GAIN-GS，将3D实例分割重构为场景内高斯的直接分类问题，并用中值深度的像素-高斯对应锚定2D掩码监督。\n- **用途**：适用于需实时视角合成且要求物体操控的3D交互场景，3DGS实例分割方向的研究者值得关注。"
-  },
-  "eab2284ed62069e7": {
-    "guid": "eab2284ed62069e7",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "OmniSpeak: Holistic Speaker Grounding of Who, Where, and When in the Wild (↑1)",
-    "link": "https://huggingface.co/papers/2612.35372",
-    "original_text": "arXiv:2612.35372 · upvotes=1\nActive speaker detection (ASD) determines speaking activity from pre-extracted face tracks, while active speaker localization (ASL) additionally locates speakers through a cascaded detection, tracking, and classification pipeline. We present OmniSpeak, a unified framework that jointly localizes visible speakers and predicts their speaking activity directly from full-frame video. Building on the observation that audio-visual synchronization provides spatial cues for speaker localization, we pretrain dense synchronization across image regions. A query-based decoder then enables end-to-end speaker localization and speaking activity prediction. We further introduce MovieTalk, a 21.9-hour feature-film benchmark with frame-level annotations of on-screen speakers and off-screen speech. OmniSpeak ",
-    "published": 1797793200.0,
-    "ai_summary": "- **意义**：将说话人定位与说话活动预测统一为端到端框架，摆脱级联流水线与预提取人脸轨迹的限制。\n- **做了什么**：利用音画同步的空间线索，预训练区域级密集同步，再用查询式解码器从全帧视频联合预测；并发布21.9小时电影基准MovieTalk。\n- **用途**：面向电影、野外视频等多说话人复杂场景的视听分析，值得多模态感知研究者与开发者关注。"
-  },
-  "d7178d7adfe4b405": {
-    "guid": "d7178d7adfe4b405",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "Omni-Agent: Harnessing Agents for Any Modality (↑2)",
-    "link": "https://huggingface.co/papers/2612.35524",
-    "original_text": "arXiv:2612.35524 · upvotes=2\nThe data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and seismic signals, radar, 3D scans, and their combinations. Native omni-modal models ingest only 15 of the 126 modalities in the atlas we compile, and coding agents open almost any file yet often misread its content. We present Omni-Agent, an open-source agent harness that lets any LLM perceive, understand and reason over arbitrary modalities without training. It builds on one observation: modalities form an open set, whereas the data forms that carry them are closed. Its Sense layer attaches perception operators to eleven such forms; they verify on the bytes how a file is decoded and read its content from coarse to fine. Its Mind layer solves each question along i",
-    "published": 1797793200.0,
-    "ai_summary": "- **意义**：原生全模态模型仅能处理其模态图谱126种中的15种，该工作证明模态开放而承载数据形态封闭，可绕过训练覆盖限制。\n- **做了什么**：开源无需训练的agent框架，Sense层为11种数据形态挂载感知算子、按字节验证解码并由粗到细读取内容，Mind层驱动推理。\n- **用途**：让任意LLM感知理解医疗影像、生理/地震信号、雷达、3D扫描等任意模态文件，适合多模态开发者。"
+  "70332610bc1021af": {
+    "guid": "70332610bc1021af",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
+    "link": "https://github.com/sunmodza/picgrep",
+    "original_text": "Comments",
+    "published": 1798703734.0,
+    "ai_summary": "- **意义**：把 ripgrep 式命令行文本检索体验移植到图像搜索，是本地图片检索工具的有益尝试。\n- **做了什么**：开源 Picgrep，支持类似\"cat{2} on sofa -dog\"的查询语法筛选图片，结合 OCR 与 CLIP 实现。\n- **用途**：适合需要在本地按内容、文字快速筛选大量图片的开发者与素材管理者，通过命令行使用。"
   },
   "31b2ea708ce947ba": {
     "guid": "31b2ea708ce947ba",
@@ -6587,16 +6597,5 @@
     "original_text": "Algorithms & Theory",
     "published": 1797622800.0,
     "ai_summary": "- **意义**：大模型从解题迈向自动发现数学证明，是 AI 辅助数学研究的重要探索。\n- **做了什么**：Google Research 算法与理论团队基于 Gemini 模型开展数学证明自动发现的研究。\n- **用途**：适合数学研究者、定理证明与形式化验证从业者关注，了解 AI 求证新路径。"
-  },
-  "20391a16586582ec": {
-    "guid": "20391a16586582ec",
-    "source_id": "google-research",
-    "source_name": "Google Research",
-    "channel": "ai-engineering",
-    "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
-    "link": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
-    "original_text": "Health & Bioscience",
-    "published": 1797612837.0,
-    "ai_summary": "- **意义**：直指 AI 原型开发中的“瓶颈”，为加速模型快速原型化提供了新思路，值得 AI 工具链领域关注。\n- **做了什么**：Google Research 推出 Model Specializer 工具，目标是实现更快速的 AI 模型原型构建。\n- **用途**：适用于需要快速搭建与迭代验证模型原型的 AI 研发场景，研究者与工程师可重点关注。"
   }
 }

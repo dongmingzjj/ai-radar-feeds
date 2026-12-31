@@ -5,7 +5,7 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml</link>
     <description>Hugging Face Daily Papers + HF Blog + OpenAI / Anthropic / Qwen / DeepSeek / Google AI / xAI 官方动态</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 31 Dec 2026 06:51:39 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 09:52:23 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>[HF Daily Papers] OCR Without Neural Nets (↑3)</title>
@@ -76,6 +76,24 @@ Scaling generalist world action models (WAMs) has outgrown robot teleoperation a
 <p style='margin:4px 0'><strong>做了什么</strong>：提出 FlowBalance 与 FlowRL，仅对策略动作相对冻结参考打分，用完整回合构建目标，经固定组偏移与动作词权重传入训练段。</p>
 <p style='margin:4px 0'><strong>用途</strong>：面向需协调信息获取与动作执行的交互式智能体训练，适合智能体与强化学习方法研究者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.48151'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.48151 · upvotes=5
 Multi-turn reasoning agents must coordinate information gathering and action execution to complete a task. Learning from their own interactions requires preserving episode-level feedback across long histories that mix policy actions with environment observations. We introduce Multi-Turn FlowBalance and Multi-Turn FlowRL for outcome-grounded self-improvement. Both methods score only policy actions against a frozen reference, construct targets from complete episodes of the same task, and carry those targets into training segments through fixed group offsets and action-token weights. FlowRL uses terminal outcomes alone; FlowBalance adds guidance held fixed during each update. On finite interaction trees with fixed dynamics and terminal scores, we prove an exact improvement identity for the id</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] DofiAvatar: Towards Cost-Efficient and Deployable Real-Time Avatar Generation (↑6)</title>
+      <link>https://huggingface.co/papers/2612.47762</link>
+      <guid isPermaLink="false">0d4fc5e09c509bb5</guid>
+      <pubDate>Tue, 29 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.47762'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.47762 · upvotes=6
+Recent advances in avatar generation have improved visual quality and motion control, but real-time deployment remains computationally expensive. To solve this problem, we present DofiAvatar, a multimodal framework that combines strong generation quality with low deployment cost. It supports audio-driven animation and text-guided motion across real humans, virtual characters, and animals, with a 4-step 14B model for offline generation and a 5B model for real-time streaming. Our training pipeline combines curated data, progressive fine-tuning, and preference optimization to improve visual fidelity and motion quality before distillation. For streaming generation, Diffusion Forcing adaptation followed by Rolling Forcing distillation enables few-step generation with self-generated history. In </p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] ENCORE: Training-Free Few-Step Diffusion Sampling with Terminal Moment Correction (↑0)</title>
+      <link>https://huggingface.co/papers/2612.47778</link>
+      <guid isPermaLink="false">03e71df50aa41b4d</guid>
+      <pubDate>Tue, 29 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：揭示少步扩散采样的分布级系统性偏差并免训练校正，让昂贵去噪网络少调用仍保生成质量。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：发现少步生成存在频带功率损失与特征空间均值偏移两类偏差，提出采样终端矩校正方法 ENCORE。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于视觉与音频扩散模型的少步快速采样加速，值得生成模型采样效率研究者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.47778'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.47778 · upvotes=0
+Diffusion models achieve state-of-the-art quality in visual and audio generation, but sampling requires many evaluations of an expensive denoising network, and fewer steps severely degrade sample quality. Existing approaches either design fast ODE solvers or rely on auxiliary trained networks for post-hoc refinement. We show that even with optimized ODE solvers, few-step generation deviates systematically from many-step runs in two distributional ways: (i) a loss of power across frequency bands and (ii) a mean shift in a feature space. Because both are distribution-level properties, they cannot be precisely measured or corrected along a single sampling trajectory: the large per-sample variance masks the overall mean shift and distorts frequency measurements. To address this issue, we propo</p></div>]]></description>
     </item>
     <item>
       <title>[Google AI Blog] 60 of our biggest announcements in 2026</title>
@@ -284,6 +302,26 @@ Reference-to-video (R2V) generation renders user-specified subjects faithfully, 
 <p style='margin:4px 0'><strong>做了什么</strong>：复用成功程序并独立对齐接触点，仅当迁移或局部修复失败时才调用语言模型。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合低延迟、高成功的机器人操作场景；已获六套仿真8.44x池化加速，成功率升至95.9%。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.46283'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.46283 · upvotes=1
 Robot-use agents (RUAs) reduce latency through speculative decoding or by overlapping inference with motion. Yet they may still plan the same task from scratch each time. Instant-RUA shifts the focus from faster reasoning to less reasoning. It reuses successful programs by aligning each contact independently and calls a language model when transfer or local repair fails. With a fixed library and geometric skills, it achieves 4.81x-19.02x speedups over Fast-RUA* across six simulation suites (8.44x pooled) and raises success from 82.6% to 95.9%. On LIBERO, it delivers 2.70x-32.14x speedups over nine RUA baselines while maintaining task success comparable to the state of the art. In a separate test, the robot builds its library online. Including first visits, it achieves a 3.70x speedup over </p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Weight-Space Programming as Compilation (↑2)</title>
+      <link>https://huggingface.co/papers/2612.46094</link>
+      <guid isPermaLink="false">6e2c6311cbdb9084</guid>
+      <pubDate>Mon, 28 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：把权重空间编程（WSP）从闭源LLM的黑盒迭代改为确定性开源编译，降低成本并获得可验证保障。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：推出wsp-compiler，将WSP任务化简为拼接、指纹、AST降低、剪枝等确定性操作，无需梯度下降或LLM写浮点数。</p>
+<p style='margin:4px 0'><strong>用途</strong>：在8个WeightBench任务达0.962均分、零干扰零前向传播，适合需要可复现权重编辑的研究者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.46094'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.46094 · upvotes=2
+Recent work on Weight-Space Programming (WSP) asks frontier LLMs to read, edit, or write neural network weights directly as if they were code. Because this relies on closed-source models iterating over repeated rollouts, the process is opaque, expensive, and carries no formal guarantees. We introduce wsp-compiler, an open-source framework for deterministic weight-space programming that separates writing readable Python logic from generating PyTorch weights, using neither gradient descent nor LLM-written floats. From a compilation perspective, the main WSP tasks reduce to simple deterministic operations: splicing, fingerprinting, AST lowering, and pruning. On eight WeightBench tasks, wsp-compiler reaches a 0.962 mean score with zero interference and zero forward passes, outperforming fronti</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] From Pixels to Sounds -- Towards Native Omni-Modal Understanding (↑3)</title>
+      <link>https://huggingface.co/papers/2612.46057</link>
+      <guid isPermaLink="false">f1715bdf58304aeb</guid>
+      <pubDate>Mon, 28 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：摆脱独立模态编码器，验证无编码器统一骨干下原生全模态理解的可行性。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：推出NEO-Omni，按时间序交错音视token并扩展Native RoPE对齐共享时间线，经约81B增量token渐进训练从零习得听觉感知。</p>
+<p style='margin:4px 0'><strong>用途</strong>：面向语音-文本对齐及通用音视频理解任务，值得研究跨模态交互与原生架构的团队关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.46057'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.46057 · upvotes=3
+Omni-modal understanding requires jointly modeling modality-specific information and cross-modal relationships. While existing models typically rely on separate modality encoders, how to capture fine-grained temporal and semantic relationships within a native architecture remains underexplored. We introduce NEO-Omni, a native omni-modal model that enables cross-modal interactions to emerge directly from audio, visual, and textual tokens within a unified encoder-free backbone. We further interleave audio and video tokens in temporal order and extend Native RoPE to align them on a shared timeline. With an estimated 81B additional training tokens, NEO-Omni develops auditory perception from scratch through a progressive training recipe, advancing from speech-text alignment to general audio und</p></div>]]></description>
     </item>
     <item>
       <title>[Google AI Blog] 6 ways to stick to your 2027 resolutions with Search</title>
@@ -525,6 +563,36 @@ Referring Audio-Visual Segmentation (Ref-AVS) aims to segment object described b
 Robot-use agents (RUAs) leverage the reasoning and coding capabilities of vision-language models to perform robotic manipulation through closed-loop interactions. While online reinforcement learning (RL) has shown promise in improving RUAs, low learning efficiency and limited generalization remain key challenges. Under binary terminal rewards, group relative policy optimization (GRPO) suffers from two sources of inefficiency: all-success rollout groups waste computational resources on already-mastered layouts, while all-failure groups provide no learning signal, causing exploration to stall on challenging tasks. In this work, we systematically explore practical strategies to address these challenges and establish GoodRUA, a strong and efficient baseline for RUA post-training. Specifically,</p></div>]]></description>
     </item>
     <item>
+      <title>[HF Daily Papers] When Offline Evaluation Picks the Wrong In-Context Agent (↑0)</title>
+      <link>https://huggingface.co/papers/2612.45616</link>
+      <guid isPermaLink="false">cfc49d07940e2f14</guid>
+      <pubDate>Sun, 27 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：揭示离线评估选出的上下文智能体部署后可能失灵，即使其排名看起来高度可靠。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：形式化“闭环差距”，拆分为证据缺失与证据误读，用自产历史与日志历史的偏离度给出界，并在四类设置中验证。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合需离线评测学习型智能体（如 AI 科学家）的研究团队，提示闭环部署下的选型风险。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.45616'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.45616 · upvotes=0
+Agents that learn in context, including AI scientists, are often evaluated offline, where each candidate reads a fixed history collected by someone else and is scored on its next decision. Once deployed, however, it must act in closed loop and read its own trajectories. We ask when such fixed-history evaluation still picks the best deployed agent, and show that it can fail even when its rankings look highly reliable. Offline tests measure how well an agent uses given evidence, not whether it collects informative evidence or reads its own noisy histories accurately. We formalize this closed-loop gap, split it into missing evidence and misread evidence, and bound it by how far the agent&#x27;s own histories diverge from the logged ones. Across four settings, offline selection can fail under ident</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Paidex: Dense Interaction Caption is All You Need (↑5)</title>
+      <link>https://huggingface.co/papers/2612.44304</link>
+      <guid isPermaLink="false">3b466098c3a1eabe</guid>
+      <pubDate>Sun, 27 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：解决灵巧操作预训练中单句任务描述导致策略走视觉捷径、泛化受限的规模化难题。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：基于约20万小时第一人称人类演示预训练VLA模型，用自动生成的稠密交互描述对齐手部轨迹，并将下一词预测扩展至离散动作、联合训练连续动作。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于机器人灵巧操作与模仿学习研究，可为通用操作策略提供预训练底座。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.44304'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.44304 · upvotes=5
+What limits the scalability of dexterous manipulation pretraining from egocentric human demonstrations? A single task description can span many hand movements, allowing a policy to predict actions from visual cues alone. More videos may reinforce these shortcuts and limit generalization. We introduce Paidex, a vision-language-action model pretrained on approximately 200,000 hours of egocentric human demonstrations. We align hand trajectories with automatically generated Dense Interaction Captions describing the scene and each hand&#x27;s actions and targets. These captions distinguish actions within a scene and link similar skills across scenes. To help preserve the backbone&#x27;s vision-language capabilities, we extend next-token prediction to discrete actions and jointly train a continuous action</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Kinvas: Grounding World Action Models with Kinematic Canvases (↑1)</title>
+      <link>https://huggingface.co/papers/2612.44926</link>
+      <guid isPermaLink="false">cda9c53e9700c539</guid>
+      <pubDate>Sun, 27 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为世界动作模型引入显式3D空间锚定，弥补纯外观学习“关节到像素”映射缺乏空间基础的不足。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：将机器人几何与相机视线渲染成“运动学画布”，与未来观测、动作联合预测，并提出智能体中心注视裁剪。</p>
+<p style='margin:4px 0'><strong>用途</strong>：面向机器人操作与具身智能研究者，适合需解耦主动运动与被动场景动态的世界建模任务。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.44926'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.44926 · upvotes=1
+World action models (WAMs) predict future observations alongside the actions that induce them, yet they typically learn joint-to-pixel mappings purely from appearance without explicit 3D spatial grounding. A robot, however, already knows its own kinematics, and its camera parameters can be readily calibrated. We introduce Kinvas-WAM, which exploits this self-knowledge by rendering the robot&#x27;s geometry and camera viewing rays into image space as a kinematic canvas, predicted jointly with future observations and actions. This canvas bridges action and observation spaces: predicting the wrist-camera canvas visually draws the action in pixels, while decoupling active robot motion from passive scene dynamics. We further introduce agent-centric foveation, dynamically cropping static views around</p></div>]]></description>
+    </item>
+    <item>
       <title>[HF Daily Papers] Sim-to-Real Distillation and Adapter Scaling for Autonomous Laboratory Agents (↑2)</title>
       <link>https://huggingface.co/papers/2612.44020</link>
       <guid isPermaLink="false">8cac3f83b2864b80</guid>
@@ -533,76 +601,6 @@ Robot-use agents (RUAs) leverage the reasoning and coding capabilities of vision
 <p style='margin:4px 0'><strong>做了什么</strong>：采用模拟到真实蒸馏与适配器扩展策略微调 Qwen3.5 小模型，解决蒸馏模型错误回溯易陷入循环的问题。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适用于实验室仪器的本地化自动测量控制，关注自主实验与仪器自动化的研究者最值得参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.44020'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.44020 · upvotes=2
 Measurement automation is a long-horizon task in which later steps depend on earlier instrument states and readings. An autonomous agent must verify instrument identity, match load, range and time base to the signal, allow circuits to settle, acquire fresh readings after each change and safely disable all outputs. A wrong load setting or a stale waveform can invalidate subsequent measurements even when the final report appears plausible. Small language models can run on laboratory hardware, yet they lack the instrumentation knowledge of frontier models and drift over long procedures. Distilling from a larger teacher transfers procedural skills, but distilled models struggle to recover from errors, and backtracking in their reasoning spirals into loops. We fine-tuned Qwen3.5 models with 4 a</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] One Trajectory, Many Worlds: Scaling Robot Video-Action Data with Quality-Aware Generative Re-Rendering (↑0)</title>
-      <link>https://huggingface.co/papers/2612.43752</link>
-      <guid isPermaLink="false">14be174e4be913f7</guid>
-      <pubDate>Sat, 26 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：证明生成式重渲染可低成本扩增机器人视频-动作数据，但需质量筛查：筛后动作不兼容样本占比从23.9%降至3.3%。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出ManyWorlds，保留录制动作为标签，用视频生成器改换环境外观，比对源/编辑视频中机器人与物体轨迹，筛除失配样本。</p>
-<p style='margin:4px 0'><strong>用途</strong>：RoboTwin平均成功率由29.2%（随机选）升至38.3%，真实机器人抗三种视觉变化；开源80,894条视频-动作数据，适合机器人学习研究者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.43752'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.43752 · upvotes=0
-Can one recorded grasp teach a robot to pick up a bottle in many kitchens? A video generator can change the lighting yet show the bottle rising before the fingers close. ManyWorlds keeps the recorded actions as labels. We check that the edit took effect and compare visible robot and object tracks at corresponding times in the source and edited videos. In a human audit, screening reduced the estimated share of action-incompatible videos from 23.9% to 3.3%. With equal numbers of variants per demonstration from the same pool, mean RoboTwin success rose from 29.2% with random selection to 38.3% with screening. Screening also helped under three visual shifts on a real robot. Screened videos outperformed our strongest 2D augmentation on two of four RoboTwin tasks. We release 80,894 video-action </p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Human-Centered Reinforcement Learning (↑4)</title>
-      <link>https://huggingface.co/papers/2612.43363</link>
-      <guid isPermaLink="false">252b63f1aa0a0eab</guid>
-      <pubDate>Sat, 26 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：指出强化学习在医疗、教育、交通、网络安全等中高风险领域落地，仍受信任、可解释与奖励设计三大障碍制约。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出以人为中心的强化学习视角，梳理智能体行为须符合人类直觉、决策需可解释可审计、代理奖励函数过简等问题。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合从事高风险场景 RL 部署、人机协作与 AI 可审计性研究的设计者和研究者参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.43363'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.43363 · upvotes=4
-Artificially intelligent (AI) agents are increasingly entrusted with making decisions in medium- to high-stakes domains such as healthcare, education, transportation, and cybersecurity. Reinforcement learning (RL) offers a natural and powerful framework for training such agents through experience, but key barriers to deployment and adoption remain. First, a capable RL agent can behave in ways that violate human expectations, so developing agents that exhibit intuitive behavior is often a prerequisite for human-AI coordination and trust. Second, most RL agents make decisions using deep neural networks, which are challenging for people to understand, even as the ability to explain and audit AI decisions is becoming a formal requirement. Third, designers often rely on simple proxy reward func</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] PointmapVLA: Scaling Robot Learning with Robot-Centric Pointmaps (↑1)</title>
-      <link>https://huggingface.co/papers/2612.43639</link>
-      <guid isPermaLink="false">a1c479dfdc685f0a</guid>
-      <pubDate>Sat, 26 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：首个以机器人中心点云图大规模预训练的 VLA，弥补图像观测缺乏度量级 3D 几何的短板。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：构建 21.03 万条点云图配对演示与 1070 万条 3D 空间 VQA 语料，联合预训练空间推理与动作预测。</p>
-<p style='margin:4px 0'><strong>用途</strong>：LIBERO 达 99.0%、LIBERO-Plus 达 92.4%，适合需要精确 3D 感知的机器人操控研究与开发。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.43639'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.43639 · upvotes=1
-Vision-language-action models (VLAs) often struggle with precise manipulation because image observations do not directly provide the metric 3D geometry of the physical environment. We introduce PointmapVLA, the first VLA pretrained at scale with robot-centric pointmaps for joint 3D spatial understanding and robot control. Because pretrained VLM backbones lack a prior for interpreting pointmaps, we jointly pretrain on pointmap-augmented robot demonstrations and 3D spatial VQA, supervising 3D grounding, metric localization, and spatial relation reasoning alongside action prediction. To support this pretraining, we construct a pointmap-paired corpus of 210.3K robot demonstrations and 10.7M 3D spatial VQA examples. PointmapVLA achieves 99.0% on LIBERO, 92.4% on LIBERO-Plus, and 78.2% on RoboCa</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Variance Reduction in LLM Evaluation via Unbiased Adaptive Allocation (↑1)</title>
-      <link>https://huggingface.co/papers/2612.43785</link>
-      <guid isPermaLink="false">c4143801bf54579e</guid>
-      <pubDate>Sat, 26 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：LLM 评测受响应随机性与重复采样高成本双重制约，如何在固定预算下有效降方差是实际痛点。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出 MMNA，一种基于 IRT 的三阶段 Neyman 分配方法，联合建模题目与模型以提升方差估计精度，并引入动态加权策略保持无偏性。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用于预算受限的大模型评测与基准实验设计，评测平台开发者及模型评估研究者最值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.43785'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.43785 · upvotes=1
-Evaluating large language models (LLMs) involves both response stochasticity and high repeated-sampling costs, making variance reduction under a fixed budget a practical challenge. A common approach is Neyman allocation and its variants, which assign more samples to high-variance items. However, these methods rely on initial exploratory sampling to estimate per-item variances, which is often inaccurate under tight budgets; meanwhile, maintaining unbiasedness under conventional weighting schemes easily leads to uneven within-item weights. To address these issues, we propose Multi-Model Neyman Allocation (MMNA), an IRT-based three-stage Neyman allocation method. By jointly modeling items and models, MMNA improves variance estimation accuracy and introduces a dynamic weighting strategy that m</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Omni-Flow: A Decoupled Inference Framework for Compound Multimodal Models (↑0)</title>
-      <link>https://huggingface.co/papers/2606.31093</link>
-      <guid isPermaLink="false">c43cfdf6890e15ae</guid>
-      <pubDate>Sat, 26 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：多模态大模型已演化为动态组合编码器、扩散模块等的复合系统，Omni-Flow 旨在突破固定流水线与状态-计算耦合的限制。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：将编排、状态、计算解耦为框架统一管理的三平面；控制流用静态声明、动态驱动的工作流图，支持分支与阶段间循环。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用于需要动态编排（如阶段间循环）的复合多模态模型推理部署，推理框架与多模态系统开发者值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2606.31093'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2606.31093 · upvotes=0
-Modern large multimodal models have evolved into rapidly iterating compound systems dynamically composing encoders, language backbones, diffusion/flow-matching modules, and codecs. Existing frameworks remain limited by fixed-stage pipelines and engine-private state-compute coupling, struggling with dynamic orchestration (e.g., inter-stage cycles) while coupling model code to orchestration glue, state movement, and deployment topology. We present Omni-Flow, a decoupled multimodal inference framework separating orchestration, state, and computation into three framework-owned planes. Control Flow orchestrates and routes via a statically declared, dynamically driven workflow graph supporting branching and inter-stage cycles; Data Flow extracts KV caches, intermediate tensors, and weights from </p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] DesignX: Coding and Generation for Recommendation-Based Visual Design (↑14)</title>
-      <link>https://huggingface.co/papers/2612.43775</link>
-      <guid isPermaLink="false">8782a50e06818bfa</guid>
-      <pubDate>Sat, 26 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：让非专业人士也能产出专业级设计，并实现位图向栅格、矢量、文本统一可编辑表示的分解。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出推荐式设计智能体 DesignX，构建大规模模板库，含编目、粗到精检索、模板适配生成三项技能。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用于非专家快速创作专业设计及位图分解编辑，设计工具与 AIGC 应用开发者值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.43775'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.43775 · upvotes=14
-Despite recent advances in AI visual generation, professional design still faces two challenges: enabling non-experts to create professional-quality designs and converting raster images into unified, editable representations of raster images, vector graphics, and text. To address these challenges, we present DesignX, a recommendation-based visual design agent that enables both professional design creation and raster image decomposition. For the visual design agent, we construct a large-scale template library covering diverse visual design categories and develop three specialized skills: a cataloging skill for organizing and continuously expanding the template library, a coarse-to-fine retrieval skill for efficiently identifying relevant templates, and a generation skill that adapts templat</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Team Agents for Multi-User Collaboration: Coordination Mechanisms and Governance (↑3)</title>
-      <link>https://huggingface.co/papers/2612.42483</link>
-      <guid isPermaLink="false">9884429c55365457</guid>
-      <pubDate>Fri, 25 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：首个系统化梳理多用户场景下团队智能体的综述，指出仅靠增加智能体无法保证协作质量，需跨阶段治理。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：形式化多用户设置与团队智能体，剖析归因丢失、私有信息跨渠道泄露、校验责任转嫁人类等治理风险。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合从事多智能体协作系统研究与开发的人员参考，用于设计协调机制与评估边界。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.42483'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.42483 · upvotes=3
-Large language model (LLM) agents fall short in group workflows because single-user designs overlook distributed knowledge, diverging goals, and asymmetric decision authority. Team agents use one or more software agents to help interdependent human members coordinate information, shared state, and joint action. Yet adding agents does not guarantee better teamwork: without cross-stage governance, they can lose attribution and approval status, leak private context across channels, and shift checking and repair onto humans. Prior surveys examine group interaction, agent communication, multi-principal authority, and privacy separately, rarely tracing cross-stage transitions or evaluation boundaries. This survey makes three contributions. First, we formalize the multi-user setting, team agent, </p></div>]]></description>
     </item>
   </channel>
 </rss>

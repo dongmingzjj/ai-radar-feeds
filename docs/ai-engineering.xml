@@ -5,8 +5,17 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml</link>
     <description>Simon Willison / Lil'Log / Anthropic Eng / DeepMind / Google Research / BAIR / TLDR AI / Ollama / HN / r/LocalLLaMA</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 31 Dec 2026 06:51:39 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 09:52:23 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[HN Show] Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP</title>
+      <link>https://github.com/sunmodza/picgrep</link>
+      <guid isPermaLink="false">70332610bc1021af</guid>
+      <pubDate>Thu, 31 Dec 2026 07:55:34 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：把 ripgrep 式命令行文本检索体验移植到图像搜索，是本地图片检索工具的有益尝试。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：开源 Picgrep，支持类似&quot;cat{2} on sofa -dog&quot;的查询语法筛选图片，结合 OCR 与 CLIP 实现。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合需要在本地按内容、文字快速筛选大量图片的开发者与素材管理者，通过命令行使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/sunmodza/picgrep'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[HN Show] Show HN: 16MB speech recognition in web assembly</title>
       <link>https://chuanqisun.github.io/warp-stt/</link>
@@ -537,15 +546,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：挑战“编译器只能跑在 CPU 上”的惯例，探索将 C 编译全流程搬到 GPU 执行的可能性。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：作者发布了 gpucc，一个实验性的完全基于 GPU 的 C 编译器，代码已开源在 GitHub。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合对编译器实现和 GPU 通用计算感兴趣的开发者；实验性质，可克隆试用或参与改进。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/kklemon/gpucc'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN:Turn your Claude Code and Codex logs into a 3D planet, in the browser</title>
-      <link>https://onemilliontoken.com</link>
-      <guid isPermaLink="false">bde8ef9ef2ec653f</guid>
-      <pubDate>Sun, 27 Dec 2026 19:58:41 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：把 AI 编码助手日志可视化为 3D 星球，为开发者审视自己的 AI 编程轨迹提供直观形式。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：开发了一款在浏览器中运行的工具，可将 Claude Code 和 Codex 的日志渲染成 3D 星球。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合 Claude Code 或 Codex 用户，直接在浏览器中查看和探索自己的 AI 编码日志。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://onemilliontoken.com'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
   </channel>
 </rss>

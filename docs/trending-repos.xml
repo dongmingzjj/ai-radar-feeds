@@ -5,8 +5,17 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml</link>
     <description>Trendshift 实时趋势/Signal + GitHub Trending + 近 30 天新热 AI 仓库 + HelloGitHub</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 31 Dec 2026 06:51:39 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 09:52:23 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Trendshift Daily] janestreet/agent_skills</title>
+      <link>https://github.com/janestreet/agent_skills</link>
+      <guid isPermaLink="false">8b4f1848ff358bf8</guid>
+      <pubDate>Thu, 31 Dec 2026 09:48:13 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：知名量化公司 Jane Street 开源 agent_skills 仓库，展示一线工程团队如何为 AI 编程代理沉淀“技能”配置。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：据仓库名推断收录面向编程代理的技能资源；原文正文仅为 HTML 碎片，具体内容未提供。</p>
+<p style='margin:4px 0'><strong>用途</strong>：想借鉴顶级工程团队编写 AI 代理技能做法的开发者，可自行查阅该仓库源码。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/janestreet/agent_skills'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
     <item>
       <title>[Trendshift Daily] poteto/brainmaxxing</title>
       <link>https://github.com/poteto/brainmaxxing</link>
@@ -545,15 +554,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为寻求美国H-1B工作签证的求职者提供2027年度雇主赞助信息的持续追踪，降低信息搜集成本。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：以仓库形式每日更新2027年提供H-1B签证赞助的职位/雇主名单。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合计划申请H-1B的求职者、留学生每日查阅，锁定可赞助签证的岗位机会。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/SawellApp/Daily-H1B-Sponsorship-Positions-2027'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] BitterSecurity/Decepticon</title>
-      <link>https://github.com/BitterSecurity/Decepticon</link>
-      <guid isPermaLink="false">a7b5f8b0292a1cd2</guid>
-      <pubDate>Sun, 27 Dec 2026 21:36:38 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：安全组织 BitterSecurity 的开源项目 Decepticon 登上 Trendshift 热榜，名称暗示欺骗式防御方向，值得关注。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：原文仅含仓库名与链接、无技术细节，具体功能与实现需查阅仓库说明，不作臆测。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合安全研究者与开源情报爱好者点开链接跟进，评估其在攻防场景的实际价值。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/BitterSecurity/Decepticon'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
     </item>
   </channel>
 </rss>
