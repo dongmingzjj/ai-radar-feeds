@@ -5,8 +5,53 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml</link>
     <description>精选 AI 一手信源与趋势仓库订阅源（Trendshift / GitHub Trending / HF Daily Papers / 模型与工程博客），每条保留原文并附 GLM-5.3-Flash 结构化中文导读。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 31 Dec 2026 21:53:51 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 00:54:33 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Trendshift Daily] soxoj/maigret</title>
+      <link>https://github.com/soxoj/maigret</link>
+      <guid isPermaLink="false">3bfc06d259f82479</guid>
+      <pubDate>Fri, 01 Jan 2027 00:50:08 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：soxoj/maigret 是知名开源 OSINT 工具，此次登上 Trendshift 趋势榜，反映开源情报调查领域的持续热度。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：以用户名为入口，在大量网站中批量探测同名账号并汇总公开档案信息，辅助构建目标网络画像。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于账号溯源与开源情报调查；安全调查员、情报分析师与红队人员最值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/soxoj/maigret'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] odysseus-dev/odysseus</title>
+      <link>https://github.com/odysseus-dev/odysseus</link>
+      <guid isPermaLink="false">eeeba8f89e27858b</guid>
+      <pubDate>Fri, 01 Jan 2027 00:50:08 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该项目登上 Trendshift Daily 趋势榜，但原文正文缺失，热度缘由有待核实。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文仅含网页样式代码片段，未提供任何功能、技术方案或改动说明。</p>
+<p style='margin:4px 0'><strong>用途</strong>：想了解 odysseus-dev/odysseus 详情者，请直接访问 GitHub 仓库查看。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/odysseus-dev/odysseus'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Simon Willison] unkernel</title>
+      <link>https://simonwillison.net/2026/Dec/31/unkernel/</link>
+      <guid isPermaLink="false">5e60fb9edc63d2cc</guid>
+      <pubDate>Thu, 31 Dec 2026 23:47:39 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：把真实 Linux 内核编译为 WebAssembly，比 v86 整机模拟更轻更快，值得关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：UnJS 作者 Pooya Parsa 推出的新项目，内核以原生 WASM 直接处理系统调用。</p>
+<p style='margin:4px 0'><strong>用途</strong>：可运行于浏览器，也适合服务端沙箱；unkernel-rs 借 Wasmtime 跑 Linux 7.x 微虚拟机。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/31/unkernel/'>查看原文 ↗</a></p><p style='margin:0'>unkernel unkernel describes itself as &quot;a real Linux kernel, compiled to WebAssembly&quot;. It&#x27;s a new project from Pooya Parsa , who has serious open source credentials as maintainer/creator of Nitro , H3 , and UnJS . I&#x27;ve previously experimented with v86 for running Linux in WebAssembly, but that project emulates an entire computer where unkernel offers a smaller and faster mechanism where syscalls are handled directly by the kernel running as native WASM. The project launched in November but is already attracting a flurry of activity. It works great in a browser, but I&#x27;m also excited about its potential application as a robust sandbox for server-side code. unkernel-rs offers a Rust and Python package for running Linux 7.x micro-VMs, using Wasmtime as the WebAssembly engine. Here&#x27;s a uv one-liner to try that out: uv run --with unkernel-rs python -c &#x27; import unkernel_rs print(unkernel_rs.Vm()</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Viz to show DNSSEC validation chains</title>
+      <link>https://viz.evilbit.de/</link>
+      <guid isPermaLink="false">9167e62a1fa147b8</guid>
+      <pubDate>Thu, 31 Dec 2026 23:45:34 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：DNSSEC 验证链抽象难懂，可视化让域名信任链校验过程一目了然。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：开发者上线网页工具，以图形方式可视化展示域名的 DNSSEC 验证链。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合 DNS 管理员排查部署问题、安全从业者与学习者理解信任链机制。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://viz.evilbit.de/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Simon Willison] Grok 5 and River-1-Base</title>
+      <link>https://simonwillison.net/2026/Dec/31/grok-5-river-1/</link>
+      <guid isPermaLink="false">63ac66de55263f5d</guid>
+      <pubDate>Thu, 31 Dec 2026 23:33:36 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：2026年末SpaceXSI发布Grok 5，性能逼近OpenAI与Anthropic最佳模型，较上代Grok 4.7提升25分。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：1.8万亿参数循环Transformer，训练100万亿tokens；首次采用新C++技术栈，22万块NVIDIA GPU训练11天。</p>
+<p style='margin:4px 0'><strong>用途</strong>：第三方评分仅追平Gemini 4 Neon，内部基准宣称超所有公开模型；适合关注前沿模型格局与评测口径差异者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/31/grok-5-river-1/'>查看原文 ↗</a></p><p style='margin:0'>It&#x27;s the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the &quot;SI&quot; embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th ) just announced Grok 5 . Their internal benchmarks rank it highly: On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models. Artificial Analysis score it equal to Gemini 4 Neon , just behind OpenAI and Anthropic&#x27;s best models. Their score of 60 is 25 points higher than SpaceX&#x27;s previous strongest model, Grok 4.7. The SpaceXSI announcement has more details than we usually get from a closed frontier lab: Grok 5 is a 1.8 trillion parameter looped transformer model, trained on 100 trillion tokens. [...] Grok 5 is the first model using our new C++ stack, trained on 220,000 NVIDIA GPUs in 11 days. [...] T</p></div>]]></description>
+    </item>
     <item>
       <title>[HN Show] Show HN: Agent skill to write in E-Prime and split observations vs. assumptions</title>
       <link>https://github.com/eliyastein/eprime.md</link>
@@ -874,51 +919,6 @@ AI agents built on large language models (LLMs) stop to ask clarifying questions
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：NVIDIA 开源计算机操作智能体，直接切入火热的 computer-use 赛道，上线一周即获 7300+ 星。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：基于 Python 构建 computer-use agent 及配套 CLI，可在隔离的目标机器上执行桌面、浏览器与终端工作流。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合需自动化 GUI 与命令行操作的开发者，通过 CLI 在隔离环境中安全调度任务。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Weekly）· <a href='https://github.com/NVIDIA/NOCA'>查看原文 ↗</a></p><p style='margin:0'>Python · 7,304 stars this week — NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Daily] infiniflow/ragflow (Go · 273 stars today)</title>
-      <link>https://github.com/infiniflow/ragflow</link>
-      <guid isPermaLink="false">952476c1d3aaa7d8</guid>
-      <pubDate>Tue, 29 Dec 2026 12:41:40 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：RAGFlow 从 RAG 引擎演进为“智能体原生数据库”，体现检索增强向上下文基础设施演进的趋势。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：将原有 RAG 检索能力扩展为面向智能体的上下文基础设施，GitHub 当日获 273 星。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合需要为智能体应用构建检索与上下文管理能力的开发者及团队关注、使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/infiniflow/ragflow'>查看原文 ↗</a></p><p style='margin:0'>Go · 273 stars today — RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Daily] shinyobjectz/raea (TypeScript · 222 stars today)</title>
-      <link>https://github.com/shinyobjectz/raea</link>
-      <guid isPermaLink="false">9b75780e5871c784</guid>
-      <pubDate>Tue, 29 Dec 2026 12:41:40 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将视频、动效、3D 和游戏创作统一为 React+TypeScript 代码，由 AI 生成、本地 GPU 渲染，降低创作门槛。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：基于 Rust+Bevy 构建 Render Anything Engine，用自然语言描述即可生成内容，支持 macOS/Linux/Windows。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合前端开发者与独立创作者快速产出视频、动效或小游戏；今日获 222 stars。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/shinyobjectz/raea'>查看原文 ↗</a></p><p style='margin:0'>TypeScript · 222 stars today — Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] cursor/plugins</title>
-      <link>https://github.com/cursor/plugins</link>
-      <guid isPermaLink="false">3a05275c62cbab38</guid>
-      <pubDate>Tue, 29 Dec 2026 12:41:38 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Cursor 官方上线插件仓库，预示 AI 编辑器向可扩展生态演进，值得跟踪。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：发布 cursor/plugins 仓库，承载插件体系相关代码与文档；原文正文缺失，具体功能待确认。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合 Cursor 用户与插件开发者关注，用于跟踪插件接入方式与后续更新。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/cursor/plugins'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Running Qwen4-35B-A3B without quantization on a 4GB laptop GPU</title>
-      <link>https://github.com/AmaLS367/AmaFloat</link>
-      <guid isPermaLink="false">dc06424a9faefd79</guid>
-      <pubDate>Tue, 29 Dec 2026 12:02:46 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：让仅4GB显存的笔记本GPU也能运行35B级MoE模型且无需量化，显著降低本地推理硬件门槛。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：开源项目AmaFloat，据称在4GB笔记本GPU上无量化运行Qwen4-35B-A3B，代码已发布于GitHub。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合想在低端GPU上本地跑大模型、或关注低精度推理技术的开发者，可到仓库查看并验证方案。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/AmaLS367/AmaFloat'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX</title>
-      <link>https://github.com/colombo-77/trapman</link>
-      <guid isPermaLink="false">2473149aad11329a</guid>
-      <pubDate>Tue, 29 Dec 2026 11:30:35 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为 AI 驱动的自动化攻击提供新防御思路：不靠硬拦截，而用“无限蜜罐迷宫”困住并消耗 AI 攻击代理。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：开源了 Trapman 工具，构建一个无终止的蜜罐迷宫环境，专门针对 ARTEX 等类的 AI 攻击代理。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合安全研究者与蓝队防御者，作为欺骗/陷阱层部署，用于拖慢并观察 AI 自动化攻击行为。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/colombo-77/trapman'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
   </channel>
 </rss>

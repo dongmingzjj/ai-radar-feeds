@@ -5,8 +5,26 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml</link>
     <description>Trendshift 实时趋势/Signal + GitHub Trending + 近 30 天新热 AI 仓库 + HelloGitHub</description>
     <language>zh-CN</language>
-    <lastBuildDate>Thu, 31 Dec 2026 21:53:51 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 00:54:33 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Trendshift Daily] soxoj/maigret</title>
+      <link>https://github.com/soxoj/maigret</link>
+      <guid isPermaLink="false">3bfc06d259f82479</guid>
+      <pubDate>Fri, 01 Jan 2027 00:50:08 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：soxoj/maigret 是知名开源 OSINT 工具，此次登上 Trendshift 趋势榜，反映开源情报调查领域的持续热度。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：以用户名为入口，在大量网站中批量探测同名账号并汇总公开档案信息，辅助构建目标网络画像。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于账号溯源与开源情报调查；安全调查员、情报分析师与红队人员最值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/soxoj/maigret'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] odysseus-dev/odysseus</title>
+      <link>https://github.com/odysseus-dev/odysseus</link>
+      <guid isPermaLink="false">eeeba8f89e27858b</guid>
+      <pubDate>Fri, 01 Jan 2027 00:50:08 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该项目登上 Trendshift Daily 趋势榜，但原文正文缺失，热度缘由有待核实。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文仅含网页样式代码片段，未提供任何功能、技术方案或改动说明。</p>
+<p style='margin:4px 0'><strong>用途</strong>：想了解 odysseus-dev/odysseus 详情者，请直接访问 GitHub 仓库查看。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/odysseus-dev/odysseus'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
     <item>
       <title>[Trendshift Daily] github/gitignore</title>
       <link>https://github.com/github/gitignore</link>
@@ -531,26 +549,6 @@
 <p style='margin:4px 0'><strong>做了什么</strong>：用 Rust 编写无界面 3D 建模引擎，以简短脚本描述模型，支持布尔运算、倒角等建模操作。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合在智能体工作流中程序化生成 3D 模型的开发者及自动化三维内容创作场景。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HelloGitHub）· <a href='https://github.com/wrong-nebula/sculta'>查看原文 ↗</a></p><p style='margin:0'>面向 AI 智能体的 3D 建模引擎
 这是一个用 Rust 编写的无界面 3D 建模引擎，让 AI 智能体无需安装 Blender 就能生成三维模型。它通过简短的脚本描述模型，支持布尔运算、倒角、抽</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HelloGitHub] linjiejim/ohmwork (TypeScript)</title>
-      <link>https://github.com/linjiejim/ohmwork</link>
-      <guid isPermaLink="false">e68f58388d67aa39</guid>
-      <pubDate>Mon, 28 Dec 2026 08:10:42 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将电子电路从基础到 PCB 设计的学习做成可视化交互体验，降低入门门槛。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：用 TypeScript 构建在线交互课程，覆盖欧姆定律、电机、射频、PCB，配可拖动调参实验与实时波形。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合电子初学者边动手边学电路原理，可在线访问免费自学。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HelloGitHub）· <a href='https://github.com/linjiejim/ohmwork'>查看原文 ↗</a></p><p style='margin:0'>动手学电子电路的交互课程
-这是一套交互式电子电路在线学习平台，从欧姆定律讲到电机、射频和 PCB 设计。每个概念都配有可拖动调参的小实验，波形和算式随之实时变化，并提供动画讲解、练习题、</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HelloGitHub] abhinavxd/libredesk (Go)</title>
-      <link>https://github.com/abhinavxd/libredesk</link>
-      <guid isPermaLink="false">c2ee6e8aa0a4b7ae</guid>
-      <pubDate>Mon, 28 Dec 2026 08:10:42 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：提供可自托管的开源客服方案，让团队无需依赖商业 SaaS 即可自主掌控客服数据与部署。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：基于 Go 和 Vue.js 构建，将邮件、网页在线聊天、WhatsApp 消息汇入统一收件箱，支持会话自动分配、知识库和满意度调查。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合需要整合多渠道客服消息、且倾向私有化部署的团队自行搭建使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HelloGitHub）· <a href='https://github.com/abhinavxd/libredesk'>查看原文 ↗</a></p><p style='margin:0'>可自托管的开源客服系统
-该项目是基于 Go 和 Vue.js 构建的客服系统，能够将邮件、网站在线聊天和 WhatsApp 的消息汇总到同一个收件箱。支持会话自动分配、知识库和满意度调</p></div>]]></description>
     </item>
   </channel>
 </rss>

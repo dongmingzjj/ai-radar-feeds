@@ -1,4 +1,26 @@
 {
+  "3bfc06d259f82479": {
+    "guid": "3bfc06d259f82479",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "soxoj/maigret",
+    "link": "https://github.com/soxoj/maigret",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798764608.552846,
+    "ai_summary": "- **意义**：soxoj/maigret 是知名开源 OSINT 工具，此次登上 Trendshift 趋势榜，反映开源情报调查领域的持续热度。\n- **做了什么**：以用户名为入口，在大量网站中批量探测同名账号并汇总公开档案信息，辅助构建目标网络画像。\n- **用途**：适用于账号溯源与开源情报调查；安全调查员、情报分析师与红队人员最值得关注。"
+  },
+  "eeeba8f89e27858b": {
+    "guid": "eeeba8f89e27858b",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "odysseus-dev/odysseus",
+    "link": "https://github.com/odysseus-dev/odysseus",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798764608.5526,
+    "ai_summary": "- **意义**：该项目登上 Trendshift Daily 趋势榜，但原文正文缺失，热度缘由有待核实。\n- **做了什么**：原文仅含网页样式代码片段，未提供任何功能、技术方案或改动说明。\n- **用途**：想了解 odysseus-dev/odysseus 详情者，请直接访问 GitHub 仓库查看。"
+  },
   "3821691a8b12f0b0": {
     "guid": "3821691a8b12f0b0",
     "source_id": "trendshift-home",
@@ -2177,28 +2199,6 @@
     "published": 1797844558.391971,
     "ai_summary": "- **意义**：仅知仓库名为 Lossless-Scaling-Desktop，疑与 Lossless Scaling 桌面端相关，但正文缺失，价值待确认。\n- **做了什么**：来源仅返回一段无语义的 HTML 片段，未包含项目说明、技术方案或任何改动信息。\n- **用途**：需了解该工具的用户可直接访问 GitHub 链接核实；暂无法基于现有内容给出可靠用途。"
   },
-  "f73f5b1946a61b39": {
-    "guid": "f73f5b1946a61b39",
-    "source_id": "trendshift-home",
-    "source_name": "Trendshift Daily",
-    "channel": "trending-repos",
-    "title": "twobirdsfly/Hentai-Park",
-    "link": "https://github.com/twobirdsfly/Hentai-Park",
-    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
-    "published": 1797833747.975106,
-    "ai_summary": "- **意义**：该仓库登上 Trendshift 每日趋势榜，属近期受关注项目；从仓库名看涉及成人向内容，定位需谨慎评估。\n- **做了什么**：原文正文仅含无效 HTML 片段，未提供任何功能、技术方案或数据描述，仅能确认仓库名与链接。\n- **用途**：信息不足，建议直接访问 GitHub 链接查看 README 再判断；适合需要追踪趋势信号的用户参考。"
-  },
-  "860312c558eb3871": {
-    "guid": "860312c558eb3871",
-    "source_id": "trendshift-home",
-    "source_name": "Trendshift Daily",
-    "channel": "trending-repos",
-    "title": "Sudhendra/pretrain-index",
-    "link": "https://github.com/Sudhendra/pretrain-index",
-    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
-    "published": 1797833747.974889,
-    "ai_summary": "- **意义**：来源正文缺失，仅能确认仓库名 pretrain-index，核心价值暂无法评估。\n- **做了什么**：抓取内容仅剩网页样式代码，未含 README 或任何功能描述。\n- **用途**：需直接访问 GitHub 链接核实；对预训练索引方向感兴趣者可自行关注。"
-  },
   "5fd4130b18def9f0": {
     "guid": "5fd4130b18def9f0",
     "source_id": "xai-x",
@@ -4146,6 +4146,17 @@
     "published": 1797879600.0,
     "ai_summary": "- **意义**：RLVR 的序列级奖励仅提供粗粒度信用分配信号，CIPS 为 prefix 级进度估计提供了更可靠、抗干扰的基线方法。\n- **做了什么**：提出 CIPS，以同一 rollout 组内错误答案的似然作对照，仅当前缀相对提升正确答案似然时才视为推理进步。\n- **用途**：适用于 LLM 推理强化学习中的 prefix 级奖励计算，可作为过程奖励模型与蒙特卡洛采样的低成本替代。"
   },
+  "3189b2bd9b56104c": {
+    "guid": "3189b2bd9b56104c",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "pyKMC: A modular framework for adaptive kinetic Monte Carlo (↑0)",
+    "link": "https://huggingface.co/papers/2612.36047",
+    "original_text": "arXiv:2612.36047 · upvotes=0\nAtomistic simulations of thermally activated processes, such as the annealing of radiation damage, must reach time scales far beyond those accessible to molecular dynamics (MD). We present pyKMC, an open-source Python framework for adaptive off-lattice kinetic Monte Carlo (KMC) that builds its event catalog on the fly, without assuming a lattice or a predefined set of mechanisms. Local atomic environments are classified by the topology of their neighbor graphs using NAUTY, so that mechanisms discovered once are reused wherever the same environment recurs. Saddle points are found with the Activation-Relaxation Technique nouveau plugin (pARTn) for LAMMPS, symmetry-equivalent events are generated with the Symmetry Operation Finder, and cataloged events are mapped onto the current configuratio",
+    "published": 1797879600.0,
+    "ai_summary": "- **意义**：突破分子动力学时间尺度限制，为热激活原子过程模拟提供开源新工具。\n- **做了什么**：开源Python自适应非格点KMC框架：动态构建事件目录、无需预设晶格，NAUTY按邻域图拓扑分类环境以复用机制，pARTn插件寻鞍点。\n- **用途**：适用于辐射损伤退火等热激活过程模拟，值得需跨越MD时间尺度的原子模拟研究者关注。"
+  },
   "998b7d74e04c2835": {
     "guid": "998b7d74e04c2835",
     "source_id": "hf-blog",
@@ -4388,16 +4399,38 @@
     "published": 1797793200.0,
     "ai_summary": "- **意义**：解决联合音视频生成中音频与指定运动时序不一致的问题，实现声画同步的运动控制。\n- **做了什么**：为视频与音频分别提供对齐的运动信号（运动记忆token、音频帧率级运动学token），并构建50万片段的DragAV-500K数据集。\n- **用途**：适用于需精确控制画面轨迹与声音时机同步的音视频生成，值得多模态生成研究者关注。"
   },
-  "8b4c866f485fdb1a": {
-    "guid": "8b4c866f485fdb1a",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "Where Thought Meets the World: Anatomy of Embodied Agent Harnesses (↑0)",
-    "link": "https://huggingface.co/papers/2612.33998",
-    "original_text": "arXiv:2612.33998 · upvotes=0\nFoundation models, including language, vision-language, visuomotor, and world-action models, have substantially expanded the capabilities of robotic systems. However, translating conditional model predictions into reliable physical operation depends on the surrounding runtime system, which we refer to as the embodied agent harness. Unlike purely digital agent harnesses in discrete, largely reversible software environments, embodied harnesses mediate interaction with the physical world under continuous dynamics, partial observability, embodiment heterogeneity, and irreversible risks. Yet the runtime mechanisms that support embodied agents remain fragmented across robotic pipelines and implementation appendices, without a unified architectural perspective. This work establishes the embodied ",
-    "published": 1797793200.0,
-    "ai_summary": "- **意义**：首次为具身智能体的运行时系统建立统一架构视角，弥补机器人领域运行机制长期碎片化、缺乏统一框架的空白。\n- **做了什么**：提出“具身智能体框架”概念，系统剖析其与纯数字框架的差异：连续动力学、部分可观测、本体异构与不可逆风险。\n- **用途**：适合机器人系统开发者与具身智能研究者，用于设计和评估支撑基础模型可靠物理运行的运行时架构。"
+  "5e60fb9edc63d2cc": {
+    "guid": "5e60fb9edc63d2cc",
+    "source_id": "simon-willison",
+    "source_name": "Simon Willison",
+    "channel": "ai-engineering",
+    "title": "unkernel",
+    "link": "https://simonwillison.net/2026/Dec/31/unkernel/",
+    "original_text": "unkernel unkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from Pooya Parsa , who has serious open source credentials as maintainer/creator of Nitro , H3 , and UnJS . I've previously experimented with v86 for running Linux in WebAssembly, but that project emulates an entire computer where unkernel offers a smaller and faster mechanism where syscalls are handled directly by the kernel running as native WASM. The project launched in November but is already attracting a flurry of activity. It works great in a browser, but I'm also excited about its potential application as a robust sandbox for server-side code. unkernel-rs offers a Rust and Python package for running Linux 7.x micro-VMs, using Wasmtime as the WebAssembly engine. Here's a uv one-liner to try that out: uv run --with unkernel-rs python -c ' import unkernel_rs print(unkernel_rs.Vm()",
+    "published": 1798760859.0,
+    "ai_summary": "- **意义**：把真实 Linux 内核编译为 WebAssembly，比 v86 整机模拟更轻更快，值得关注。\n- **做了什么**：UnJS 作者 Pooya Parsa 推出的新项目，内核以原生 WASM 直接处理系统调用。\n- **用途**：可运行于浏览器，也适合服务端沙箱；unkernel-rs 借 Wasmtime 跑 Linux 7.x 微虚拟机。"
+  },
+  "9167e62a1fa147b8": {
+    "guid": "9167e62a1fa147b8",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Viz to show DNSSEC validation chains",
+    "link": "https://viz.evilbit.de/",
+    "original_text": "Comments",
+    "published": 1798760734.0,
+    "ai_summary": "- **意义**：DNSSEC 验证链抽象难懂，可视化让域名信任链校验过程一目了然。\n- **做了什么**：开发者上线网页工具，以图形方式可视化展示域名的 DNSSEC 验证链。\n- **用途**：适合 DNS 管理员排查部署问题、安全从业者与学习者理解信任链机制。"
+  },
+  "63ac66de55263f5d": {
+    "guid": "63ac66de55263f5d",
+    "source_id": "simon-willison",
+    "source_name": "Simon Willison",
+    "channel": "ai-engineering",
+    "title": "Grok 5 and River-1-Base",
+    "link": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+    "original_text": "It's the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the \"SI\" embarrassment by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service on October 12th ) just announced Grok 5 . Their internal benchmarks rank it highly: On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models. Artificial Analysis score it equal to Gemini 4 Neon , just behind OpenAI and Anthropic's best models. Their score of 60 is 25 points higher than SpaceX's previous strongest model, Grok 4.7. The SpaceXSI announcement has more details than we usually get from a closed frontier lab: Grok 5 is a 1.8 trillion parameter looped transformer model, trained on 100 trillion tokens. [...] Grok 5 is the first model using our new C++ stack, trained on 220,000 NVIDIA GPUs in 11 days. [...] T",
+    "published": 1798760016.0,
+    "ai_summary": "- **意义**：2026年末SpaceXSI发布Grok 5，性能逼近OpenAI与Anthropic最佳模型，较上代Grok 4.7提升25分。\n- **做了什么**：1.8万亿参数循环Transformer，训练100万亿tokens；首次采用新C++技术栈，22万块NVIDIA GPU训练11天。\n- **用途**：第三方评分仅追平Gemini 4 Neon，内部基准宣称超所有公开模型；适合关注前沿模型格局与评测口径差异者。"
   },
   "267df937e72c0bfc": {
     "guid": "267df937e72c0bfc",
@@ -6565,38 +6598,5 @@
     "original_text": "Comments",
     "published": 1797717722.0,
     "ai_summary": "- **意义**：一个可无限缩放的圣诞树网页互动玩具，属于 HN 上的节日创意展示项目。\n- **做了什么**：开发者制作了支持无限向内缩放的圣诞树动画页面，并可通过链接参数定制祝福文字。\n- **用途**：打开链接即可体验缩放效果，适合节日祝福分享或作为创意前端玩法参考。"
-  },
-  "1a11d5d82412a955": {
-    "guid": "1a11d5d82412a955",
-    "source_id": "simon-willison",
-    "source_name": "Simon Willison",
-    "channel": "ai-engineering",
-    "title": "Quoting Maciej Cegłowski",
-    "link": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
-    "original_text": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyright violations into bad student writing. It was hard to argue across this code/text divide without sounding condescending or like a cult member. — Maciej Cegłowski , Notes From Atop the AI Summit Tags: maciej-ceglowski , coding-agents , generative-ai , ai , llms",
-    "published": 1797717204.0,
-    "ai_summary": "- **意义**：揭示AI认知的“代码/文本鸿沟”——亲身用AI写代码者与仅文本互动者对AI价值判断截然对立。\n- **做了什么**：Cegłowski在AI峰会观察到：编程与数据场景用户深信AI具变革性，人文社科学者则斥之为炒作与版权侵权产物。\n- **用途**：适合关注AI争议、跨学科AI沟通的研究者与管理阅读，理解为何AI辩论难以达成共识。"
-  },
-  "5908e83ed9cf0818": {
-    "guid": "5908e83ed9cf0818",
-    "source_id": "google-research",
-    "source_name": "Google Research",
-    "channel": "ai-engineering",
-    "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
-    "link": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
-    "original_text": "Machine Intelligence",
-    "published": 1797631500.0,
-    "ai_summary": "- **意义**：谷歌研究团队警示欧盟搜索数据共享强制要求可能危及用户隐私，是监管与隐私权衡的重要议题。\n- **做了什么**：发布分析文章，阐述欧洲搜索数据共享强制规定对用户隐私带来的潜在风险。\n- **用途**：关注欧盟数字监管、搜索数据政策与隐私保护的研究者及政策制定者值得参考。"
-  },
-  "1ef4ae82f3b3944e": {
-    "guid": "1ef4ae82f3b3944e",
-    "source_id": "hn-show",
-    "source_name": "HN Show",
-    "channel": "ai-engineering",
-    "title": "Show HN: Assert – A new way to review software",
-    "link": "https://news.ycombinator.com/item?id=50957838",
-    "original_text": "Comments",
-    "published": 1797630681.0,
-    "ai_summary": "- **意义**：聚焦“软件评审的新方式”，为现有代码评审流程提供新思路，值得关注。\n- **做了什么**：作者发布 Assert 项目，探索不同于以往的软件评审方法，并在 HN 征集反馈。\n- **用途**：适合希望改进代码评审方式的开发者与技术团队；详情见原文链接。"
   }
 }
