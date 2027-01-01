@@ -5,8 +5,26 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml</link>
     <description>Simon Willison / Lil'Log / Anthropic Eng / DeepMind / Google Research / BAIR / TLDR AI / Ollama / HN / r/LocalLLaMA</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 01 Jan 2027 06:55:49 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 09:55:59 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[HN Show] Show HN: Airmill – A game that you play with your heart</title>
+      <link>https://airmill.fit/</link>
+      <guid isPermaLink="false">7e9598c16ebdae3f</guid>
+      <pubDate>Fri, 01 Jan 2027 08:10:53 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：探索以心率/生理信号驱动游戏的健身游戏化新玩法，值得关注其交互创新。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：开发者在 Show HN 发布 Airmill（airmill.fit），一款“用心玩”的游戏并征集反馈。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合健身爱好者、心率设备用户及游戏化健康产品开发者试用与关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://airmill.fit/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Tinyasr.io – Local browser transcription (28–38 MiB WASM packs)</title>
+      <link>https://tinyasr.io/</link>
+      <guid isPermaLink="false">c8cab6bbb410a874</guid>
+      <pubDate>Fri, 01 Jan 2027 08:00:45 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：语音识别完全在浏览器本地运行，音频无需上传云端，隐私性强且免去后端部署。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：将语音识别以 WASM 打包为 28–38 MiB 的模型包，直接在浏览器内完成语音转文字。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合隐私敏感、免上传的转写场景；前端开发者与注重数据安全的用户值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://tinyasr.io/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[HN Show] Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube</title>
       <link>https://henrygetz.github.io/PhotoBomb3D/</link>
@@ -528,24 +546,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：让 LLM 智能体直接在权重空间执行剪枝，为模型压缩提供了一条自动化、智能体驱动的新路径。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：展示了一种&quot;智能体权重空间剪枝&quot;方法，由 LLM 智能体通过直接编辑模型权重来完成剪枝。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合关注模型压缩、部署小型化及 LLM 智能体应用的工程师与研究者参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://research.bioscope.ai/posts/agentic-weight-space-pruning/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Denkink – the smoothest infinite canvas on the Mac, P2P and with agents</title>
-      <link>https://denkink.app/</link>
-      <guid isPermaLink="false">3b558cb384e305c0</guid>
-      <pubDate>Mon, 28 Dec 2026 20:02:24 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：一款将无限画布、P2P 连接与 AI 智能体结合的 Mac 应用，探索更流畅的本地优先思考与协作方式。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：发布 Denkink，主打 Mac 上最流畅的无限画布体验，支持 P2P 互联并可接入智能体。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合在 Mac 上进行头脑风暴、可视化梳理思路，或希望脱离中心服务器直接协作的用户。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://denkink.app/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Dines - A formally verified recursive DNS resolver</title>
-      <link>https://github.com/MathieuBordere/dines</link>
-      <guid isPermaLink="false">eae2d28dbf06b05d</guid>
-      <pubDate>Mon, 28 Dec 2026 15:03:24 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将形式化验证应用于递归 DNS 解析器这一核心网络基础组件，以可证明的正确性替代纯测试保障，方向罕见。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：作者在 GitHub 开源了 Dines，一个经过形式化验证的递归 DNS 解析器实现。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合关注 DNS 可靠性、形式化方法与网络基础设施安全的开发者查阅、评估或借鉴。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/MathieuBordere/dines'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
   </channel>
 </rss>

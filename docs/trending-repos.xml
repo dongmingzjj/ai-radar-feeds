@@ -5,8 +5,17 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml</link>
     <description>Trendshift 实时趋势/Signal + GitHub Trending + 近 30 天新热 AI 仓库 + HelloGitHub</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 01 Jan 2027 06:55:49 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 09:55:59 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Trendshift Daily] anomalyco/bleed</title>
+      <link>https://github.com/anomalyco/bleed</link>
+      <guid isPermaLink="false">67220932e32e21c5</guid>
+      <pubDate>Fri, 01 Jan 2027 09:51:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：源内容解析失败，正文仅有页面样式代码，无法确认该项目价值；仅知其为 Trendshift 收录的仓库 anomalyco/bleed。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文未包含任何功能描述、技术方案或改动信息，无可提取的实质内容。</p>
+<p style='margin:4px 0'><strong>用途</strong>：建议直接访问 https://github.com/anomalyco/bleed 核实实际用途，暂无法给出可靠关注建议。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/anomalyco/bleed'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
     <item>
       <title>[Trendshift Daily] hindsightai/hindsight</title>
       <link>https://github.com/hindsightai/hindsight</link>
@@ -537,15 +546,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该项目登上 Trendshift 热榜，说明短期获得 GitHub 社区关注，值得跟踪。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：原文仅捕获到 HTML 片段，仓库 Val-Menu 的具体功能与技术方案无法确认。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合关注新热项目者优先收藏仓库，待 README 补全后再评估是否采用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/sharemarinehallway/Val-Menu'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Daily] yushui2022/Moltskin-Browser (Python · 532 stars today)</title>
-      <link>https://github.com/yushui2022/Moltskin-Browser</link>
-      <guid isPermaLink="false">df51c6ee025cf360</guid>
-      <pubDate>Mon, 28 Dec 2026 21:39:49 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：开源反检测指纹浏览器，为 AI Agent 提供本地化隐匿运行环境，今日 532 星登顶趋势。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：基于补丁版 Chromium 构建，提供隔离配置文件、代理支持与本地运行时。</p>
-<p style='margin:4px 0'><strong>用途</strong>：面向 Claude、GPT/Codex、Antigravity 及 MCP 等 AI 智能体的浏览任务场景。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/yushui2022/Moltskin-Browser'>查看原文 ↗</a></p><p style='margin:0'>Python · 532 stars today — Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies &amp; local runtime for AI agents (Claude, GPT/Codex, Antigravity &amp; MCP).</p></div>]]></description>
     </item>
   </channel>
 </rss>

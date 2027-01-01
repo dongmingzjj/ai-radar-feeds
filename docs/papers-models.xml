@@ -5,7 +5,7 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml</link>
     <description>Hugging Face Daily Papers + HF Blog + OpenAI / Anthropic / Qwen / DeepSeek / Google AI / xAI 官方动态</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 01 Jan 2027 06:55:49 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 09:55:59 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>[xAI] Grok 5 is built for hard problems in engineering, math, and science, from chip design and vehicle si...</title>
@@ -229,6 +229,16 @@ Robot Use Agents (RUAs) enable vision-language models (VLMs) to control robots t
 <p style='margin:4px 0'><strong>做了什么</strong>：提出 Dropout Forcing：每个去噪步骤重采样随机掩码，用无偏历史 value dropout 替代 KV token 丢弃，softmax 保留全部 key。</p>
 <p style='margin:4px 0'><strong>用途</strong>：面向分钟级长视频自回归生成训练，适合关注长时程一致性、缓解误差累积的视频生成研究者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.49296'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.49296 · upvotes=5
 Autoregressive video generators rely on previously generated frames to maintain temporal continuity, yet this cached history also propagates generation errors into future predictions. To prevent models from over-relying on imperfect history, we introduce \ours{}, a simple historical regularization method for long-horizon video generation. Directly dropping a fixed subset of historical key-value (KV) tokens during training fails in practice: keeping the mask fixed across denoising steps permanently excludes the same historical tokens, while removing keys alters the softmax denominator and biases attention weights. To overcome both issues, resamples random masks at each denoising step and replaces KV dropping with unbiased historical value dropout. It keeps all keys intact in the softmax to </p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Tracing the Evidence: Faithful Token Attribution Through Vision-Language Reasoning (↑1)</title>
+      <link>https://huggingface.co/papers/2609.37656</link>
+      <guid isPermaLink="false">59b8abf0aae6fdc2</guid>
+      <pubDate>Tue, 29 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：解决大视觉语言模型生成回复中视觉/文本证据难以追溯的问题，提升多模态推理可解释性。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出面向LVLM的忠实token归因方法，按模型依赖程度对图像与提示token打分排序，高排名token被移除时回复似然下降更快。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于多模态模型调试与可信性分析，最值得从事LVLM可解释性研究的人关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2609.37656'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2609.37656 · upvotes=1
+Large vision-language models (LVLMs) exhibit strong reasoning capabilities, yet the visual and textual evidence supporting the generated responses remains difficult to identify. Faithful token attribution explains an LVLM&#x27;s response by assigning scores that rank image and prompt tokens by how much the model relies on them, such that removing higher-ranked tokens causes the likelihood of the generated response to drop more rapidly. However, existing token-attribution methods have been developed mainly for text-based language models, and our empirical study reveals two challenges when complex multimodal sources are involved. First, the joint image-text attribution can underrepresent visual evidence relative to text, obscuring the image regions supporting the response. Second, visual evidence</p></div>]]></description>
     </item>
     <item>
       <title>[Google AI Blog] 60 of our biggest announcements in 2026</title>
@@ -489,6 +499,16 @@ Coding agents have recently achieved substantial progress in fixing bugs and imp
 Robustness evaluations of tool-using agents usually score one objective, unauthorized side effects or task completion; for agents acting on handed-off state that may be stale, either alone misleads. Paired hidden worlds score each decision of a receiver agent on wrong commits (safety) and completion (utility). Receivers fail at opposite ends: three Qwen models follow the stale record (33% to 100% wrong commits), while three closed-weight models commit nothing wrong but complete 0%, 0% and 53% of the correct actions. Of 65 model and presentation cells with zero wrong commits, 22 fail a 90% completion bar. A worst-case search over 128 handoff designs on four open-weight models then found a design that leaves the note untouched: label the fresh lookup as the controller&#x27;s later read and add on</p></div>]]></description>
     </item>
     <item>
+      <title>[HF Daily Papers] CausalMix: Benchmarking Hybrid Causal Discovery with Language Models (↑0)</title>
+      <link>https://huggingface.co/papers/2612.47348</link>
+      <guid isPermaLink="false">9746b14791b9a65c</guid>
+      <pubDate>Mon, 28 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：首次将LLM语义先验与数值数据对因果图发现的贡献量化区分，回答“混合来源是否优于单一来源”。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：形式化混合因果发现为图恢复任务，构建可固定单一来源的CausalMix评测套件，在31个因果图上基准7个LLM。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合因果发现与LLM研究者；加入样本使GPT-6-Astra边F₁从53.32%升至62.63%，超GIES的59.48%。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.47348'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.47348 · upvotes=0
+Classical causal discovery methods infer structure from numerical data. Large language models (LLMs) can also draw on prior knowledge about variables and causal mechanisms. Does combining these sources improve graph recovery? When variable names and samples suggest the same graph, a correct prediction alone cannot reveal which source the model used. We formalize hybrid causal discovery as graph recovery from semantic information, numerical evidence, or both. To measure the contribution of each source, we introduce CausalMix, a simulation and evaluation suite that lets us vary one source while holding the other fixed. We benchmark seven LLMs on 31 causal graphs. Adding samples to metadata raises GPT-6-Astra&#x27;s mean directed-edge F_1 from 53.32% to 62.63%, above the 59.48% achieved by GIES, t</p></div>]]></description>
+    </item>
+    <item>
       <title>[Google AI Blog] 6 ways to stick to your 2027 resolutions with Search</title>
       <link>https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/</link>
       <guid isPermaLink="false">d7597511dc95dd38</guid>
@@ -576,26 +596,6 @@ Cross-architecture kernel migration requires both functional correctness and hig
 <p style='margin:4px 0'><strong>做了什么</strong>：提出 LEND：草稿层近读最新 token，远上下文经冻结的目标注意力头副本读取目标 KV 缓存借得。</p>
 <p style='margin:4px 0'><strong>用途</strong>：不改动 DFlash、DSpark 等并行草稿器训练，适合超长文档生成加速，长上下文推理优化者值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.45079'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.45079 · upvotes=1
 In speculative decoding, a small drafter predicts several tokens ahead, and the target model checks them in one pass. On long inputs, attending to the whole input needs long-context training and a growing KV cache, while a sliding window drops the text before it. We find that the target, which has already read the whole input, can read for the drafter with one group of its attention heads: from 4K to 1M tokens, this group attends mostly to the sentence that holds the answer while the target writes it. From this finding, we build LEND (learn near, borrow far), in which draft layers attend to the latest tokens and borrow the far context through frozen copies of these heads, which read the target&#x27;s KV cache. LEND leaves the training of parallel drafters such as DFlash and DSpark unchanged: tr</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] CodeWM-RL: Training a Small Language Model to Write Executable World Models from Verifier Feedback (↑1)</title>
-      <link>https://huggingface.co/papers/2612.44518</link>
-      <guid isPermaLink="false">cb34bf01ef961dfc</guid>
-      <pubDate>Sun, 27 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：让小模型从随机游玩日志学写“可执行世界模型”供规划器使用，破解微调与RL的三大失效模式，是模型驱动规划的新路线。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出CodeWM-RL，针对回放偏捷径、RL损奖励预测、预测准≠规划好等问题，用匹配信号（如平衡稀有交互的回放奖励）分部训练程序。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合需要用代码模拟环境响应、支持智能体规划的场景；关注世界模型、RL与代码生成交叉方向的研究者值得留意。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.44518'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.44518 · upvotes=1
-An executable world model is a program that simulates how an environment responds to actions, so that a planner can use it to act. We train small open models to write such programs from a short log of random play, but standard fine-tuning and reinforcement learning fall short for three reasons. First, exact replay of the log favors shortcut programs that ignore rare interactions such as picking up a key. Second, reinforcement learning improves the prediction of state changes but harms the prediction of rewards, which random play rarely reveals. Third, more accurate transition prediction does not mean better planning. We propose CodeWM-RL, which trains each part of the program with the signal that can teach it: a replay reward that weighs rare interactions equally, the fine-tuned model with</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Gamma-Zero (γ_0): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation (↑6)</title>
-      <link>https://huggingface.co/papers/2612.44265</link>
-      <guid isPermaLink="false">6451f73bc8e8f64d</guid>
-      <pubDate>Sun, 27 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：以“同一手物交互可由不同全身动作实现”为切入点，用易采集的人类第一视角演示替代昂贵的全身机器人演示数据，降低人形全身操控学习成本。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出由粗到细的世界-动作模型 γ_0，在三个抽象层级上运行，从大规模人类自我中心演示中学习交互先验，引导全身动作生成。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用于人形机器人移动与操控协同的全身控制研究，适合具身智能、模仿学习方向的团队关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.44265'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.44265 · upvotes=6
-Humanoid whole-body loco-manipulation requires continuous coordination between how a robot moves through its environment and how it interacts with objects. Learning such coordination across diverse tasks and environments remains challenging, particularly given the cost of collecting large-scale whole-body demonstrations. In this report, we present γ_0, a coarse-to-fine world-action model for humanoid whole-body loco-manipulation. Our approach builds on the observation that the same hand-object interaction can be realized through different whole-body motions. This flexibility allows us to learn interaction priors from large-scale egocentric human demonstrations and use them to guide whole-body motion generation. γ_0 operates at three levels of abstraction. System 2 jointly predicts future e</p></div>]]></description>
     </item>
   </channel>
 </rss>
