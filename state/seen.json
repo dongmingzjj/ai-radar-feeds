@@ -2276,6 +2276,17 @@
     "published": 1798657200.0,
     "ai_summary": "- **意义**：将分割知识从海量参数中的隐式表达转为显式公式，使决策可追溯、可修正，并用 LLM 破解经典算子依赖人工设计的瓶颈。\n- **做了什么**：提出 ReClassic 框架，把分割建模为算法搜索——由 LLM 引导在经典算子之上发现算法，各算法提取证据并形成区域。\n- **用途**：面向医学图像分割领域，适合寻求可解释、可修正分割方案的研究者与医疗 AI 开发者关注。"
   },
+  "e306b23638197695": {
+    "guid": "e306b23638197695",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks (↑2)",
+    "link": "https://huggingface.co/papers/2612.51060",
+    "original_text": "arXiv:2612.51060 · upvotes=2\nThe growing concerns regarding data privacy have propelled Federated Learning (FL) as a leading distributed machine learning paradigm, eliminating the need for centralized data pools. However, the distributed and heterogeneous nature of FL systems introduces critical security vulnerabilities, particularly rendering them highly susceptible to adversarial attacks. To address these threats, this study proposes a novel defense mechanism named Adaptive veRtex Mixup Federated Adversarial Training (ARM-FAT). Building upon the AVmixup algorithm, the proposed ARM-FAT method integrates a clean data representation loss and a robustness representation loss with an AVmixup loss term that is dynamically scaled by an adaptive coefficient based on cosine similarity. To validate its efficacy, ARM-FAT is ex",
+    "published": 1798657200.0,
+    "ai_summary": "- **意义**：联邦学习因分布式、异构特性易受对抗攻击，该研究针对这一安全短板提出了防御方案。\n- **做了什么**：提出ARM-FAT，基于AVmixup融合干净与鲁棒表征损失，并以余弦相似度自适应调节mixup损失权重。\n- **用途**：适用于需抵御对抗攻击的联邦学习训练场景，关注FL安全的研究者与工程团队值得参考。"
+  },
   "1f816b258511a5fa": {
     "guid": "1f816b258511a5fa",
     "source_id": "hf-blog",
@@ -4388,16 +4399,27 @@
     "published": 1797831840.0,
     "ai_summary": "- **意义**：OpenAI 用自家模型两周打造两款完整游戏，验证 AI 深度参与游戏开发的可行性。\n- **做了什么**：采用 GPT-Ada 在两周内开发两款游戏：与电影人协作改编 CRITTERZ，并从零构建 Bite Size Town。\n- **用途**：游戏开发者与创意团队可参考此流程，用 AI 加速原型制作与内容迭代。"
   },
-  "f59111d7c1bcc78d": {
-    "guid": "f59111d7c1bcc78d",
-    "source_id": "openai-news",
-    "source_name": "OpenAI News",
-    "channel": "papers-models",
-    "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-    "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
-    "original_text": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-    "published": 1797811200.0,
-    "ai_summary": "- **意义**：OpenAI 推出最新专用网络安全模型，将 AI 能力延伸至漏洞研究等高敏感安全领域。\n- **做了什么**：发布 GPT-6.2 Cyber，聚焦漏洞研究与二进制逆向工程，并通过 Daybreak Red 提供早期访问。\n- **用途**：适合安全研究者用于漏洞分析与二进制逆向；有意者可关注 Daybreak Red 申请早期体验。"
+  "2335031916b203f2": {
+    "guid": "2335031916b203f2",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: KWOP – Can you land the cat on all fours?",
+    "link": "https://specr.net/kwop/",
+    "original_text": "Comments",
+    "published": 1798826611.0,
+    "ai_summary": "- **意义**：Show HN 社区新发布的趣味互动项目 KWOP，主题为“能否让猫四脚着地”，轻松有创意，值得一试。\n- **做了什么**：作者上线了 KWOP 网页，围绕“让猫安全落地”这一挑战构建交互体验，具体机制以页面实测为准。\n- **用途**：适合想放松解压、体验新奇小游戏的用户，或关注 HN 独立开发者作品的人，直接访问链接试玩。"
+  },
+  "136f4511525fed87": {
+    "guid": "136f4511525fed87",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: mi1gba – run Monkey Island 1 on a gba",
+    "link": "https://github.com/iamjackg/mi1gba",
+    "original_text": "Comments",
+    "published": 1798822577.0,
+    "ai_summary": "- **意义**：把经典点击式冒险游戏《猴岛小英雄1》带到 GBA 掌机上运行，是复古游戏移植的硬核尝试。\n- **做了什么**：开发者发布开源项目 mi1gba，将原作适配至 GBA 硬件，代码托管在 GitHub。\n- **用途**：适合复古游戏爱好者在实机或模拟器上重温，也可供掌机移植开发者参考学习。"
   },
   "277e89ffdf4372d1": {
     "guid": "277e89ffdf4372d1",
@@ -4585,6 +4607,17 @@
     "original_text": "Comments",
     "published": 1798750808.0,
     "ai_summary": "- **意义**：让 AI 代理以 E-Prime（避免系动词的英语）写作并区分观察与假设，提升表述严谨性、减少臆断。\n- **做了什么**：提供一份可直接接入代理的 skill 文件 eprime.md，约束模型行文风格并强制标注事实与推测边界。\n- **用途**：适合为编程或分析类代理（如 Claude）加装，用于报告生成、调研总结等需要严谨表述的场景。"
+  },
+  "da5f1c05d8a47e56": {
+    "guid": "da5f1c05d8a47e56",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Big Wide – A social network built on RSS",
+    "link": "https://bigwide.net/",
+    "original_text": "Comments",
+    "published": 1798736271.0,
+    "ai_summary": "- **意义**：以开放标准 RSS 作为社交网络底层，探索协议化、非封闭平台的社交新思路。\n- **做了什么**：发布 Big Wide，一个基于 RSS 构建的社交网络产品；摘要未透露更多功能细节。\n- **用途**：适合关注开放协议与轻量社交的开发者和用户，可通过官网或 HN 评论区了解体验。"
   },
   "ffc3912569518bca": {
     "guid": "ffc3912569518bca",
@@ -6565,38 +6598,5 @@
     "original_text": "Comments",
     "published": 1797880209.0,
     "ai_summary": "- **意义**：针对“合法凭据被滥用”这一传统登录失败告警难以覆盖的盲区，值得关注的安全检测思路。\n- **做了什么**：开源工具 oddleaf，通过分析代理日志检测有效凭据被可疑使用的异常行为。\n- **用途**：适合已有代理日志的企业安全监控场景，供 SOC 与安全运维人员排查账户失陷风险。"
-  },
-  "a7412a9a62af5b2f": {
-    "guid": "a7412a9a62af5b2f",
-    "source_id": "hn-show",
-    "source_name": "HN Show",
-    "channel": "ai-engineering",
-    "title": "Show HN: A Herdr-inspired browser where everything is a customisable mod",
-    "link": "https://describebrowser.com/",
-    "original_text": "Comments",
-    "published": 1797875854.0,
-    "ai_summary": "- **意义**：提出“一切皆 mod”的浏览器理念，把浏览器功能与界面彻底模块化，值得关注浏览器形态创新的方向。\n- **做了什么**：受 Herdr 启发开发 Describe 浏览器，将浏览器各部分设计为可自定义替换的 mod 组件。\n- **用途**：适合喜欢深度定制浏览体验、探索模块化浏览器理念的开发者与极客，可访问官网了解试用。"
-  },
-  "0d503a51aebb5928": {
-    "guid": "0d503a51aebb5928",
-    "source_id": "hn-show",
-    "source_name": "HN Show",
-    "channel": "ai-engineering",
-    "title": "Show HN: Werk by n8n – Open-source desktop app for running coding agents",
-    "link": "https://github.com/n8n-io/werk",
-    "original_text": "Comments",
-    "published": 1797870060.0,
-    "ai_summary": "- **意义**：自动化平台 n8n 团队推出开源桌面应用 Werk，为运行 AI 编码代理提供专门工具，值得关注。\n- **做了什么**：发布开源桌面端应用，核心功能是运行编码代理，代码已在 GitHub 开放。\n- **用途**：需要在桌面环境中运行、管理 AI 编码代理的开发者，可从 GitHub 获取使用。"
-  },
-  "4d4b1dee393c4353": {
-    "guid": "4d4b1dee393c4353",
-    "source_id": "hn-show",
-    "source_name": "HN Show",
-    "channel": "ai-engineering",
-    "title": "Show HN: DuoInput – share one keyboard and mouse between Mac and Windows",
-    "link": "https://github.com/Eginn-33/DuoInput",
-    "original_text": "Comments",
-    "published": 1797865292.0,
-    "ai_summary": "- **意义**：为同时使用 Mac 与 Windows 双电脑的用户提供软件级键鼠共享方案，免购置硬件 KVM 切换器。\n- **做了什么**：作者在 GitHub 开源 DuoInput，实现一套键盘和鼠标在 Mac 与 Windows 两台电脑间共用。\n- **用途**：适合双机办公、跨平台开发者等用户，可从 GitHub 获取并替代物理切换硬件。"
   }
 }

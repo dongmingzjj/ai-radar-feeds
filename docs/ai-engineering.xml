@@ -5,8 +5,26 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml</link>
     <description>Simon Willison / Lil'Log / Anthropic Eng / DeepMind / Google Research / BAIR / TLDR AI / Ollama / HN / r/LocalLLaMA</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 01 Jan 2027 15:58:06 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 18:57:30 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[HN Show] Show HN: KWOP – Can you land the cat on all fours?</title>
+      <link>https://specr.net/kwop/</link>
+      <guid isPermaLink="false">2335031916b203f2</guid>
+      <pubDate>Fri, 01 Jan 2027 18:03:31 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Show HN 社区新发布的趣味互动项目 KWOP，主题为“能否让猫四脚着地”，轻松有创意，值得一试。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：作者上线了 KWOP 网页，围绕“让猫安全落地”这一挑战构建交互体验，具体机制以页面实测为准。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合想放松解压、体验新奇小游戏的用户，或关注 HN 独立开发者作品的人，直接访问链接试玩。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://specr.net/kwop/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: mi1gba – run Monkey Island 1 on a gba</title>
+      <link>https://github.com/iamjackg/mi1gba</link>
+      <guid isPermaLink="false">136f4511525fed87</guid>
+      <pubDate>Fri, 01 Jan 2027 16:56:17 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：把经典点击式冒险游戏《猴岛小英雄1》带到 GBA 掌机上运行，是复古游戏移植的硬核尝试。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：开发者发布开源项目 mi1gba，将原作适配至 GBA 硬件，代码托管在 GitHub。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合复古游戏爱好者在实机或模拟器上重温，也可供掌机移植开发者参考学习。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/iamjackg/mi1gba'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[HN Show] Show HN: I typeset 27,000 books to make a new literature archive</title>
       <link>https://whimsy.fm/archive</link>
@@ -165,6 +183,15 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：让 AI 代理以 E-Prime（避免系动词的英语）写作并区分观察与假设，提升表述严谨性、减少臆断。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：提供一份可直接接入代理的 skill 文件 eprime.md，约束模型行文风格并强制标注事实与推测边界。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合为编程或分析类代理（如 Claude）加装，用于报告生成、调研总结等需要严谨表述的场景。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/eliyastein/eprime.md'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Big Wide – A social network built on RSS</title>
+      <link>https://bigwide.net/</link>
+      <guid isPermaLink="false">da5f1c05d8a47e56</guid>
+      <pubDate>Thu, 31 Dec 2026 16:57:51 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：以开放标准 RSS 作为社交网络底层，探索协议化、非封闭平台的社交新思路。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：发布 Big Wide，一个基于 RSS 构建的社交网络产品；摘要未透露更多功能细节。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合关注开放协议与轻量社交的开发者和用户，可通过官网或 HN 评论区了解体验。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://bigwide.net/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
     <item>
       <title>[HN Show] Show HN: Proxmox-GitOps: LXC Infrastructure Automation for Proxmox VE</title>
@@ -525,33 +552,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为 AI 驱动的自动化攻击提供新防御思路：不靠硬拦截，而用“无限蜜罐迷宫”困住并消耗 AI 攻击代理。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：开源了 Trapman 工具，构建一个无终止的蜜罐迷宫环境，专门针对 ARTEX 等类的 AI 攻击代理。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合安全研究者与蓝队防御者，作为欺骗/陷阱层部署，用于拖慢并观察 AI 自动化攻击行为。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/colombo-77/trapman'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Night Photography Planner</title>
-      <link>https://starposure.com/</link>
-      <guid isPermaLink="false">5f79ef2f9f38f32c</guid>
-      <pubDate>Tue, 29 Dec 2026 11:21:28 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将夜间摄影的复杂规划（光线、时机等）工具化，降低夜景拍摄的准备门槛。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：作者在 Show HN 发布了网页版夜间摄影规划工具 Starposure。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合夜景/星空摄影爱好者在出发前制定拍摄计划、把握拍摄时机。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://starposure.com/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Melbourne in 3D, with its real trams, trains and buses moving live</title>
-      <link>https://melb.now/</link>
-      <guid isPermaLink="false">1308bafda3ca42f0</guid>
-      <pubDate>Tue, 29 Dec 2026 05:12:17 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将城市公共交通实时数据与 3D 可视化结合，直观呈现整城交通运行状态。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：构建墨尔本的三维城市地图，让真实电车、火车、公交按实时位置动态移动。</p>
-<p style='margin:4px 0'><strong>用途</strong>：可直接在线查看墨尔本交通实时运行；关注实时可视化、地图开发的开发者值得参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://melb.now/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Analogous Colors – OKLCH, APCA and Tailwind v4 color token studio</title>
-      <link>https://analogouscolor.com/</link>
-      <guid isPermaLink="false">538e1f15d5100ba4</guid>
-      <pubDate>Tue, 29 Dec 2026 04:49:29 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将 OKLCH、APCA 等现代色彩标准与 Tailwind v4 令牌结合，降低可访问配色门槛。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：推出 Analogous Colors 在线色彩工作室，基于 OKLCH 与 APCA 生成 Tailwind v4 色彩令牌。</p>
-<p style='margin:4px 0'><strong>用途</strong>：前端开发者与设计师可用其快速产出高对比、可访问且兼容 Tailwind v4 的配色方案。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://analogouscolor.com/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
   </channel>
 </rss>

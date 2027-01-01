@@ -5,7 +5,7 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml</link>
     <description>Hugging Face Daily Papers + HF Blog + OpenAI / Anthropic / Qwen / DeepSeek / Google AI / xAI 官方动态</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 01 Jan 2027 15:58:06 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 18:57:30 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>[xAI] Grok 5 is built for hard problems in engineering, math, and science, from chip design and vehicle si...</title>
@@ -72,6 +72,16 @@ A failed trial reveals where a vision-language-action (VLA) policy struggles but
 <p style='margin:4px 0'><strong>做了什么</strong>：提出 ReClassic 框架，把分割建模为算法搜索——由 LLM 引导在经典算子之上发现算法，各算法提取证据并形成区域。</p>
 <p style='margin:4px 0'><strong>用途</strong>：面向医学图像分割领域，适合寻求可解释、可修正分割方案的研究者与医疗 AI 开发者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.50249'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.50249 · upvotes=0
 Deep neural networks have dominated medical image segmentation for a decade, yet their segmentation knowledge is implicit in millions of parameters, making each decision difficult to trace and correct. Classical operators express this knowledge explicitly as formulas, but were set aside because every formula had to be designed by hand. We argue that they were constrained not only by their expressiveness, but also by slow human exploration, a bottleneck that large language models (LLMs) can now ease. To this end, we propose ReClassic, an LLM-guided segmentation framework that discovers algorithms from classical operators. Our contributions are threefold. (1) Segmentation as Algorithm Search: We formulate segmentation as algorithm search, where each algorithm extracts evidence, forms regions</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks (↑2)</title>
+      <link>https://huggingface.co/papers/2612.51060</link>
+      <guid isPermaLink="false">e306b23638197695</guid>
+      <pubDate>Wed, 30 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：联邦学习因分布式、异构特性易受对抗攻击，该研究针对这一安全短板提出了防御方案。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出ARM-FAT，基于AVmixup融合干净与鲁棒表征损失，并以余弦相似度自适应调节mixup损失权重。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于需抵御对抗攻击的联邦学习训练场景，关注FL安全的研究者与工程团队值得参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.51060'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.51060 · upvotes=2
+The growing concerns regarding data privacy have propelled Federated Learning (FL) as a leading distributed machine learning paradigm, eliminating the need for centralized data pools. However, the distributed and heterogeneous nature of FL systems introduces critical security vulnerabilities, particularly rendering them highly susceptible to adversarial attacks. To address these threats, this study proposes a novel defense mechanism named Adaptive veRtex Mixup Federated Adversarial Training (ARM-FAT). Building upon the AVmixup algorithm, the proposed ARM-FAT method integrates a clean data representation loss and a robustness representation loss with an AVmixup loss term that is dynamically scaled by an adaptive coefficient based on cosine similarity. To validate its efficacy, ARM-FAT is ex</p></div>]]></description>
     </item>
     <item>
       <title>[Hugging Face Blog] Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data</title>
@@ -586,16 +596,6 @@ Background: Assigning a variant to a gene copy may depend on a few distinguishin
 <p style='margin:4px 0'><strong>做了什么</strong>：提出 GIFGen-Bench，含 205 个案例、19 个评测维度，覆盖运动控制、时序质量、长序列等；评测了 16 个图像模型。</p>
 <p style='margin:4px 0'><strong>用途</strong>：供模型开发者与研究者定位动画生成短板、评估运动控制与时序一致性改进方向。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.44940'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.44940 · upvotes=2
 Image models can now animate: they draw the frames of a motion on one sprite sheet, which is cut into frames and played as a GIF. Existing benchmarks, however, score single images, a few key states of a process, or continuous video, not whether such frames form the requested animation. We introduce GIFGen-Bench, to our knowledge the first benchmark built specifically for GIF generation with image models. Its 205 cases start from a text prompt, a still image, or an existing GIF, and its 19 dimensions cover motion control and temporal quality, storyboard and frame structure, reference adherence and fidelity, and long sequences. We evaluate 16 image models and find that good frames do not ensure controlled motion: nine of the 11 proprietary models score above 80 on cross-frame consistency, bu</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation (↑8)</title>
-      <link>https://huggingface.co/papers/2612.45387</link>
-      <guid isPermaLink="false">1937076035f9575a</guid>
-      <pubDate>Sun, 27 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：破解多机器人操作中“去中心化缺全局协调、集中式将协调与动作生成紧耦合”的架构权衡难题。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出共享预测 Brain 与个体 Action Experts 解耦协调与控制；Brain 基于全员观测与语言指令，对齐未来多视角 3D 特征预测协作未来。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用需语言指令驱动的多机器人协同操作任务；多机器人协调与具身智能方向研究者值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.45387'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.45387 · upvotes=8
-Multi-robot manipulation requires robots to coordinate their actions while reliably performing their individual operations. Existing approaches often face a trade-off between decentralized policies that preserve per-robot controllers but lack global coordination context, and centralized policies that model team interactions but tightly couple coordination with joint action generation. In this paper, we introduce a multi-robot manipulation framework built on the principle of Look Ahead Together, Act Locally. Our method separates coordination from control through a shared predictive Brain and individual Action Experts. Given all robots&#x27; observations and a language instruction, the Brain learns a shared prediction of the collaborative future through alignment with future multi-view 3D feature</p></div>]]></description>
     </item>
   </channel>
 </rss>

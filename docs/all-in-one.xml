@@ -5,8 +5,26 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml</link>
     <description>精选 AI 一手信源与趋势仓库订阅源（Trendshift / GitHub Trending / HF Daily Papers / 模型与工程博客），每条保留原文并附 GLM-5.3-Flash 结构化中文导读。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 01 Jan 2027 15:58:06 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 18:57:30 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[HN Show] Show HN: KWOP – Can you land the cat on all fours?</title>
+      <link>https://specr.net/kwop/</link>
+      <guid isPermaLink="false">2335031916b203f2</guid>
+      <pubDate>Fri, 01 Jan 2027 18:03:31 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Show HN 社区新发布的趣味互动项目 KWOP，主题为“能否让猫四脚着地”，轻松有创意，值得一试。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：作者上线了 KWOP 网页，围绕“让猫安全落地”这一挑战构建交互体验，具体机制以页面实测为准。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合想放松解压、体验新奇小游戏的用户，或关注 HN 独立开发者作品的人，直接访问链接试玩。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://specr.net/kwop/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: mi1gba – run Monkey Island 1 on a gba</title>
+      <link>https://github.com/iamjackg/mi1gba</link>
+      <guid isPermaLink="false">136f4511525fed87</guid>
+      <pubDate>Fri, 01 Jan 2027 16:56:17 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：把经典点击式冒险游戏《猴岛小英雄1》带到 GBA 掌机上运行，是复古游戏移植的硬核尝试。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：开发者发布开源项目 mi1gba，将原作适配至 GBA 硬件，代码托管在 GitHub。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合复古游戏爱好者在实机或模拟器上重温，也可供掌机移植开发者参考学习。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/iamjackg/mi1gba'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[HN Show] Show HN: I typeset 27,000 books to make a new literature archive</title>
       <link>https://whimsy.fm/archive</link>
@@ -347,6 +365,15 @@
 <p style='margin:4px 0'><strong>用途</strong>：开发者初始化新项目时按语言取用对应模板，避免误提交构建产物或敏感文件。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/github/gitignore'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
     </item>
     <item>
+      <title>[HN Show] Show HN: Big Wide – A social network built on RSS</title>
+      <link>https://bigwide.net/</link>
+      <guid isPermaLink="false">da5f1c05d8a47e56</guid>
+      <pubDate>Thu, 31 Dec 2026 16:57:51 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：以开放标准 RSS 作为社交网络底层，探索协议化、非封闭平台的社交新思路。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：发布 Big Wide，一个基于 RSS 构建的社交网络产品；摘要未透露更多功能细节。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合关注开放协议与轻量社交的开发者和用户，可通过官网或 HN 评论区了解体验。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://bigwide.net/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
       <title>[Trendshift Daily] octocat/Hello-World</title>
       <link>https://github.com/octocat/Hello-World</link>
       <guid isPermaLink="false">0331c7a370991ba6</guid>
@@ -638,6 +665,16 @@ A failed trial reveals where a vision-language-action (VLA) policy struggles but
 Deep neural networks have dominated medical image segmentation for a decade, yet their segmentation knowledge is implicit in millions of parameters, making each decision difficult to trace and correct. Classical operators express this knowledge explicitly as formulas, but were set aside because every formula had to be designed by hand. We argue that they were constrained not only by their expressiveness, but also by slow human exploration, a bottleneck that large language models (LLMs) can now ease. To this end, we propose ReClassic, an LLM-guided segmentation framework that discovers algorithms from classical operators. Our contributions are threefold. (1) Segmentation as Algorithm Search: We formulate segmentation as algorithm search, where each algorithm extracts evidence, forms regions</p></div>]]></description>
     </item>
     <item>
+      <title>[HF Daily Papers] ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks (↑2)</title>
+      <link>https://huggingface.co/papers/2612.51060</link>
+      <guid isPermaLink="false">e306b23638197695</guid>
+      <pubDate>Wed, 30 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：联邦学习因分布式、异构特性易受对抗攻击，该研究针对这一安全短板提出了防御方案。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出ARM-FAT，基于AVmixup融合干净与鲁棒表征损失，并以余弦相似度自适应调节mixup损失权重。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于需抵御对抗攻击的联邦学习训练场景，关注FL安全的研究者与工程团队值得参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.51060'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.51060 · upvotes=2
+The growing concerns regarding data privacy have propelled Federated Learning (FL) as a leading distributed machine learning paradigm, eliminating the need for centralized data pools. However, the distributed and heterogeneous nature of FL systems introduces critical security vulnerabilities, particularly rendering them highly susceptible to adversarial attacks. To address these threats, this study proposes a novel defense mechanism named Adaptive veRtex Mixup Federated Adversarial Training (ARM-FAT). Building upon the AVmixup algorithm, the proposed ARM-FAT method integrates a clean data representation loss and a robustness representation loss with an AVmixup loss term that is dynamically scaled by an adaptive coefficient based on cosine similarity. To validate its efficacy, ARM-FAT is ex</p></div>]]></description>
+    </item>
+    <item>
       <title>[Trendshift Daily] physicsdolphin/nv-uefi-unlocker</title>
       <link>https://github.com/physicsdolphin/nv-uefi-unlocker</link>
       <guid isPermaLink="false">a7c0bd46b1612356</guid>
@@ -879,42 +916,6 @@ Deep neural networks have dominated medical image segmentation for a decade, yet
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：资深开发者公开转变对编程的态度，反映了 AI 辅助编程正在重塑程序员对自身角色的定位。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：Amos Wenger 称手写代码如同年轻时争论索引起始值，自己想当的是发明家而非手工艺式程序员，AI 编程让其获得更高层级的自主性。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合正在思考 AI 时代程序员职业定位与转型心态的开发者，以及关注 AI 辅助编程文化讨论的读者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/30/amos-wenger/'>查看原文 ↗</a></p><p style='margin:0'>I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions no matter your age. For me, it feels like I’ve graduated to a new level of agency. I never wanted to be a software engineer, or an artisanal coder. As a kid? I wanted to be an inventor . — Amos Wenger Tags: ai-assisted-programming , llms , ai , generative-ai</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] chaonengluo1999-prog/mmrt</title>
-      <link>https://github.com/chaonengluo1999-prog/mmrt</link>
-      <guid isPermaLink="false">fc514351907be2fb</guid>
-      <pubDate>Wed, 30 Dec 2026 00:42:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该仓库登上 Trendshift 每日榜单，表明近期在 GitHub 上获得了关注度，值得留意。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：来源仅给出仓库名 mmrt（作者 chaonengluo1999-prog），正文无有效描述，无法确认具体功能与方案。</p>
-<p style='margin:4px 0'><strong>用途</strong>：建议直接访问仓库链接查看 README，再判断适用场景及是否值得跟进。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/chaonengluo1999-prog/mmrt'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] dmtrKovalenko/fframes</title>
-      <link>https://github.com/dmtrKovalenko/fframes</link>
-      <guid isPermaLink="false">2c4a0b47821db022</guid>
-      <pubDate>Wed, 30 Dec 2026 00:42:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：源内容抓取失败，仅残留 HTML 碎片，无法确认 fframes 项目的实际意义。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：未获取到任何实质性介绍，无法概括其技术方案或改动点。</p>
-<p style='margin:4px 0'><strong>用途</strong>：建议直接访问仓库链接核实，待提供有效内容后再出导读。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/dmtrKovalenko/fframes'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] git-wallet/gitwallet</title>
-      <link>https://github.com/git-wallet/gitwallet</link>
-      <guid isPermaLink="false">82303886edc60753</guid>
-      <pubDate>Wed, 30 Dec 2026 00:42:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：正文抓取失败，仅获取到仓库名 git-wallet/gitwallet，无法确认项目核心价值。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：本次仅得到仓库标识与链接，未获取有效描述、改动点或技术方案信息。</p>
-<p style='margin:4px 0'><strong>用途</strong>：如需了解详情请访问 GitHub 链接核实；对 Git 与钱包结合方向感兴趣者可自行查阅。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/git-wallet/gitwallet'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Hugging Face Blog] Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data</title>
-      <link>https://huggingface.co/blog/agentic-resource-discovery</link>
-      <guid isPermaLink="false">1f816b258511a5fa</guid>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Hugging Face 提出让 AI 智能体标准化发现、接入全球开放数据的方案，有望成为智能体数据互通的基础设施。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：发布 Agentic Resource Discovery 1.0 及 Banyan，目标是将智能体与世界开放数据资源相连接。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合需要为智能体接入开放数据集/资源的开发者，关注其接入方式与生态整合。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Hugging Face Blog）· <a href='https://huggingface.co/blog/agentic-resource-discovery'>查看原文 ↗</a></p><p style='margin:0'>Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World&#x27;s Open Data</p></div>]]></description>
     </item>
   </channel>
 </rss>
