@@ -1,4 +1,37 @@
 {
+  "9522f54e6c0bd9e7": {
+    "guid": "9522f54e6c0bd9e7",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "hindsightai/hindsight",
+    "link": "https://github.com/hindsightai/hindsight",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798786308.512253,
+    "ai_summary": "- **意义**：该项目登上 Trendshift 每日趋势榜，但原文内容损坏（仅残留 HTML 片段），核心价值暂无法判断。\n- **做了什么**：来源正文缺失，仅能确认这是 GitHub 上 hindsightai 组织下的 hindsight 仓库。\n- **用途**：建议直接访问仓库链接查看 README，获取其实际功能与技术方案。"
+  },
+  "1c2d173daf21c799": {
+    "guid": "1c2d173daf21c799",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "usemoss/moss",
+    "link": "https://github.com/usemoss/moss",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798786308.512141,
+    "ai_summary": "- **意义**：usemoss/moss 登上 Trendshift Daily 热榜，说明该仓库近期社区关注度快速上升，值得留意排查。\n- **做了什么**：原文仅含页面碎片，未披露功能与技术细节，仅可确认仓库标识为 usemoss/moss。\n- **用途**：适合追踪 GitHub 热门项目的人；具体用途请通过链接查看仓库自行核实。"
+  },
+  "cab83c657cb3f620": {
+    "guid": "cab83c657cb3f620",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "hindsightai/flywheel",
+    "link": "https://github.com/hindsightai/flywheel",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798786308.511521,
+    "ai_summary": "- **意义**：原文仅抓取到仓库名 hindsightai/flywheel 及链接，正文缺失，无法判断其价值。\n- **做了什么**：可获取的正文仅为 HTML 片段，无项目描述、技术方案或改动点。\n- **用途**：建议直接访问 github.com/hindsightai/flywheel 查看详情，适合需要原始信息者。"
+  },
   "b4ee4355eb33494b": {
     "guid": "b4ee4355eb33494b",
     "source_id": "trendshift-home",
@@ -2166,39 +2199,6 @@
     "published": 1797877048.564962,
     "ai_summary": "- **意义**：让任意 AI 智能体直接产出生产级图像、视频、音频与 3D 内容，打通创意生成工作流。\n- **做了什么**：技能自动选模型、消费前先报价，经 Scenario MCP 保证角色与品牌一致，并驱动 Blender、Maya、Unreal 等软件。\n- **用途**：适合游戏、影视、3D 内容团队将多媒体资产生成接入智能体工作流使用。"
   },
-  "54197e2a80c7cddd": {
-    "guid": "54197e2a80c7cddd",
-    "source_id": "gh-trending-daily",
-    "source_name": "GH Trending Daily",
-    "channel": "trending-repos",
-    "title": "NVIDIA/garak (Python · 647 stars today)",
-    "link": "https://github.com/NVIDIA/garak",
-    "original_text": "Python · 647 stars today — the LLM vulnerability scanner",
-    "published": 1797855373.818955,
-    "ai_summary": "- **意义**：NVIDIA 官方出品的 LLM 漏洞扫描器，为大模型安全检测提供专门工具，今日获 647 星。\n- **做了什么**：基于 Python 开发，定位为 LLM 领域的漏洞扫描工具，用于扫描大语言模型的安全漏洞。\n- **用途**：适合需要评估大模型安全性的团队与研究者，可在模型部署前排查潜在漏洞。"
-  },
-  "59b52cc227fc533b": {
-    "guid": "59b52cc227fc533b",
-    "source_id": "gh-trending-daily",
-    "source_name": "GH Trending Daily",
-    "channel": "trending-repos",
-    "title": "HKUDS/Vibe-Trading (Python · 302 stars today)",
-    "link": "https://github.com/HKUDS/Vibe-Trading",
-    "original_text": "Python · 302 stars today — \"Vibe-Trading: Your Personal Trading Agent\"",
-    "published": 1797855373.818361,
-    "ai_summary": "- **意义**：AI 智能体正延伸至个人交易领域，该项目单日获 302 stars 登上 GitHub 趋势榜，关注度突出。\n- **做了什么**：HKUDS 开源的 Python 项目 Vibe-Trading，定位“个人交易智能体”（Personal Trading Agent）。\n- **用途**：适合对 AI 交易代理感兴趣的开发者与量化爱好者，可从 GitHub 仓库获取体验或二次开发。"
-  },
-  "a7353df760c7e6ac": {
-    "guid": "a7353df760c7e6ac",
-    "source_id": "gh-trending-daily",
-    "source_name": "GH Trending Daily",
-    "channel": "trending-repos",
-    "title": "debpalash/VoiceStudio (Python · 659 stars today)",
-    "link": "https://github.com/debpalash/VoiceStudio",
-    "original_text": "Python · 659 stars today — VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
-    "published": 1797855373.817046,
-    "ai_summary": "- **意义**：开源且完全本地化的 ElevenLabs 替代方案，语音AI能力摆脱云端依赖，隐私可控，获659 stars关注。\n- **做了什么**：实现语音克隆、声音设计、视频配音、听写、转录与有声书制作，覆盖646种语言。\n- **用途**：需离线处理语音内容的创作者与开发者，可在本地部署用于配音、转录或制作有声书。"
-  },
   "5fd4130b18def9f0": {
     "guid": "5fd4130b18def9f0",
     "source_id": "xai-x",
@@ -2242,6 +2242,17 @@
     "original_text": "Grok 5 sets a new cost-performance frontier on CodeBench 4.1 at every effort level 💬 14 🔄 73 ❤️ 1035 👀 30572 📊 110 ⚡ Powered by xgo.ing",
     "published": 1798749823.0,
     "ai_summary": "- **意义**：xAI 官方宣称 Grok 5 在代码基准 CodeBench 4.1 上刷新性价比前沿，属社交媒体单一信源，尚需第三方数据验证。\n- **做了什么**：Grok 5 在 CodeBench 4.1 的每个 effort 档位均宣称达到成本-性能最优边界，未公布具体分数与对比细节。\n- **用途**：关注代码生成模型选型与性价比对比的开发者可留意该基准后续榜单与实测结果。"
+  },
+  "d0a99c9e6e8bc8d2": {
+    "guid": "d0a99c9e6e8bc8d2",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models (↑21)",
+    "link": "https://huggingface.co/papers/2612.51192",
+    "original_text": "arXiv:2612.51192 · upvotes=21\nWe aim to unlock the full potential of world-action models (WAMs) in transferring their rich video knowledge of physical interactions and language grounding to robotic actions, particularly for generalization to unseen tasks. Our approach builds on two insights: (1) adapting WAMs to imagine successful video futures can also improve their action predictions, and (2) the correctness of imagined videos is easier to assess than that of actions, as it can be directly evaluated through multimodal understanding without physical execution. Building on these insights, we present DreamOne, a test-time self-improvement framework that leverages the video generation and understanding capabilities of unified WAMs for self-rewarded video dreaming. Specifically, DreamOne generates imagined future trajecto",
+    "published": 1798657200.0,
+    "ai_summary": "- **意义**：让世界-动作模型无需物理执行即可在测试时自我改进，提升机器人对未见任务的泛化能力。\n- **做了什么**：提出 DreamOne 框架，利用统一 WAM 的视频生成与理解能力做自我奖励的“视频做梦”，以想象视频评估并改进动作预测。\n- **用途**：面向机器人动作生成与任务泛化场景，值得具身智能、世界模型方向的研究者关注。"
   },
   "1f816b258511a5fa": {
     "guid": "1f816b258511a5fa",
@@ -2418,6 +2429,28 @@
     "original_text": "arXiv:2612.48191 · upvotes=1\nHeterogeneous catalyst discovery depends on activation barriers across thermodynamically exposed facets and competing active sites, yet computational kinetics remains split between slow trajectory searches and fast, structure-free barrier regressors. Here we introduce CatPass, a physics-in-the-loop generative framework trained on CatPass-239k, comprising 239,000 periodic climbing-image nudged elastic band (CI-NEB) pathways spanning 3,296 exposed intermetallic facets, four adsorption-site modes, 88 templates, and 55 elements. Extending weight-tied looping from reasoning and structural-biology transformers, CatPass-Unified (13.26M parameters) runs two flow-matching passes through one shared O(3)-equivariant (l_max = 2) Flow-DiT backbone, querying a frozen interatomic potential between passes",
     "published": 1798570800.0,
     "ai_summary": "- **意义**：弥合多相催化剂动力学计算中“慢轨迹搜索”与“快无结构势垒回归”的割裂，为催化剂发现提供快速且含物理约束的过渡态动力学预测。\n- **做了什么**：提出物理在环生成框架 CatPass，基于 23.9 万条 CI-NEB 路径数据（3,296 个晶面、55 种元素），用 13.26M 参数的共享 O(3) 等变 Flow-DiT 骨干执行两次力引导流匹配，并在两轮间查询冻结原子间势。\n- **用途**：用于预测跨暴露晶面与竞争吸附位点的活化能垒，适合从事多相催化与高通量材料筛选的计算研究者关注。"
+  },
+  "e9b3b5d7de933663": {
+    "guid": "e9b3b5d7de933663",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies (↑8)",
+    "link": "https://huggingface.co/papers/2612.47935",
+    "original_text": "arXiv:2612.47935 · upvotes=8\nRobot Use Agents (RUAs) enable vision-language models (VLMs) to control robots through closed-loop planning, tool use, and verification, but calling a large VLM at every control step is slow and costly. Pairing a frontier VLM (System 2) with a fast action policy (System 1) promises lower runtime and cost, yet existing hierarchical RUAs still face instruction mismatch, frequent and costly VLM verification, and poor failure recovery in novel scenes. To address these issues, we present Reflex-RUA, an efficient hierarchical RUA built on three core designs. First, a fast-slow mixture-of-policies routes routine manipulation to ReflexWAM, a world-action model trained on 1.56M fine-grained subtasks, and switches to a slow VLM-driven 3D-grounded branch for error recovery, stalls, and precision-crit",
+    "published": 1798570800.0,
+    "ai_summary": "- **意义**：让机器人智能体摆脱每步调用大VLM的慢与贵，直击现有分层RUA指令失"
+  },
+  "8d9d89c90102c313": {
+    "guid": "8d9d89c90102c313",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Dropout Forcing: Unbiased Historical Regularization for Minute-Scale Video Generation (↑5)",
+    "link": "https://huggingface.co/papers/2612.49296",
+    "original_text": "arXiv:2612.49296 · upvotes=5\nAutoregressive video generators rely on previously generated frames to maintain temporal continuity, yet this cached history also propagates generation errors into future predictions. To prevent models from over-relying on imperfect history, we introduce \\ours{}, a simple historical regularization method for long-horizon video generation. Directly dropping a fixed subset of historical key-value (KV) tokens during training fails in practice: keeping the mask fixed across denoising steps permanently excludes the same historical tokens, while removing keys alters the softmax denominator and biases attention weights. To overcome both issues, resamples random masks at each denoising step and replaces KV dropping with unbiased historical value dropout. It keeps all keys intact in the softmax to ",
+    "published": 1798570800.0,
+    "ai_summary": "- **意义**：解决自回归视频生成中缓存历史帧将误差传播到未来预测的问题，有助于提升长时程生成质量。\n- **做了什么**：提出 Dropout Forcing：每个去噪步骤重采样随机掩码，用无偏历史 value dropout 替代 KV token 丢弃，softmax 保留全部 key。\n- **用途**：面向分钟级长视频自回归生成训练，适合关注长时程一致性、缓解误差累积的视频生成研究者。"
   },
   "7f91282c29973598": {
     "guid": "7f91282c29973598",
@@ -4366,38 +4399,27 @@
     "published": 1797793200.0,
     "ai_summary": "- **意义**：揭示小模型机器人智能体在线RL冷启动几乎失效（LIBERO上仅4/1952成功），并提供无需人工示范的强基线。\n- **做了什么**：提出Datum，利用仿真器状态自动生成脚本化示范做SFT，同时监督推理与动作，无需人工演示或更强教师模型。\n- **用途**：适合想在仿真环境（如LIBERO）后训练开源视觉语言模型为原生机器人使用智能体的研究者。"
   },
-  "cf1b0915fadf6437": {
-    "guid": "cf1b0915fadf6437",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "Keep Moving, Robot (↑8)",
-    "link": "https://huggingface.co/papers/2612.35234",
-    "original_text": "arXiv:2612.35234 · upvotes=8\nVision-language models (VLMs) have emerged as native robot-use agents (RUAs). Given camera views, robot states, and a language instruction, an RUA can directly generate one end-effector (EEF) command per inference. In a typical synchronous loop, the robot observes the effect of each motion and waits for the VLM to decode the next command, disrupting motion continuity. Even if the VLM responds instantly, conventional controllers may still require the robot to stop at intermediate targets, compromising motion smoothness. To keep the robot moving, we propose AsyncRUA, an asynchronous framework for native RUAs that improves both motion continuity and smoothness. With Speculative Forecasting, the VLM drafts the next command while the robot executes the current one. The robot can thus start exec",
-    "published": 1797793200.0,
-    "ai_summary": "- **意义**：VLM 机器人智能体受同步“走-停”循环制约，运动不连续；异步化是提升真实机器人操作流畅性的关键方向。\n- **做了什么**：提出 AsyncRUA 异步框架，利用 Speculative Forecasting 让 VLM 在机器人执行当前指令时并行起草下一条端执行器命令。\n- **用途**：面向基于 VLM 的机器人操作（RUA）研究者与开发者，适用于需连续平滑运动的机器人控制场景。"
+  "989ea2f6822aa69f": {
+    "guid": "989ea2f6822aa69f",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube",
+    "link": "https://henrygetz.github.io/PhotoBomb3D/",
+    "original_text": "Comments",
+    "published": 1798783227.0,
+    "ai_summary": "- **意义**：将平面图片转为可打印折叠的立体立方体，把数字图像变成可触摸的实体摆件。\n- **做了什么**：发布网页工具 PhotoBomb3D，可将任意图片处理成模板，打印后折叠成 3D 立方体。\n- **用途**：适合手工爱好者或想把照片做成桌面装饰的用户，访问网站即可生成并打印。"
   },
-  "8df5f9d5a1a4edaf": {
-    "guid": "8df5f9d5a1a4edaf",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "Weight-Space Programming Doesn't Replace Thinking, But It Can Decide When to Think: Steerable Activation Nudge Decoding (↑2)",
-    "link": "https://huggingface.co/papers/2612.35187",
-    "original_text": "arXiv:2612.35187 · upvotes=2\nHybrid reasoning models, which may either answer directly or reason first, have become widely adopted, allowing a single model to trade inference cost for accuracy on demand. For such models, reasoning often significantly improves accuracy, yet may cost thousands of additional generated tokens per query. Recently, weight-space programming (WSP) has been shown to correct reasoning failures of hybrid models by directly editing their weights, without any training. However, whether WSP may transfer the accuracy of reasoning to a model's non-thinking mode remains unexplored. To fill this gap, we evaluate 42 WSP configurations, spanning steering vectors and weight edits, and show that none closes the gap between the two modes; for Qwen3-1.7B on GSM8K, the best raises non-thinking accuracy by jus",
-    "published": 1797793200.0,
-    "ai_summary": "- **意义**：首次系统检验权重空间编程能否把混合推理模型的思考精度迁移到非思考模式——结论是不能，关键在于控制“何时思考”。\n- **做了什么**：评估42种WSP配置（转向向量与权重编辑），均无法弥合两模式差距，Qwen3-1.7B在GSM8K上最佳提升仍有限；提出激活微推解码。\n- **用途**：适合研究高效推理与无训练权重编辑的团队，用于在推理成本与精度间权衡、决定何时触发思考。"
-  },
-  "7a80858a5d2dc26c": {
-    "guid": "7a80858a5d2dc26c",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "SciDet-Bench: Benchmarking AI-Generated Text Detection in Academic Writing (↑4)",
-    "link": "https://huggingface.co/papers/2612.35160",
-    "original_text": "arXiv:2612.35160 · upvotes=4\nIn academic writing, researchers use large language models to draft new passages and revise existing prose. These diverse uses blur the boundary between human and AI writing, complicating the detection of AI-generated academic text. Despite extensive research on AI-generated text detection, existing evaluations offer limited insight into how different writing practices and subsequent revisions affect detectability. To address this gap, we introduce SciDet-Bench, a benchmark in which eight generators perform four academic writing tasks on the same 1,000 human-written paragraphs, and six humanizers independently rewrite the resulting AI-generated passages. Our evaluation reveals that only 3 of 27 detectors achieve an overall recall above 50% at a 5% false-positive rate. A closer look at reca",
-    "published": 1797793200.0,
-    "ai_summary": "- **意义**：揭示学术场景AI文本检测的严峻现状——27个检测器中仅3个在5%误报率下召回率超50%。\n- **做了什么**：构建SciDet-Bench：8个生成器对同1000段人写文本执行4类学术写作任务，6个人性化工具再改写。\n- **用途**：适用于评估AI检测器在学术写作中的鲁棒性，检测工具开发者、期刊编辑与出版方值得关注。"
+  "a7494479585e0a12": {
+    "guid": "a7494479585e0a12",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: A ~1400 ELO chess engine in a single HTML/CSS file. No JavaScript/WASM",
+    "link": "https://github.com/mitchazj/pure-css-chess",
+    "original_text": "Comments",
+    "published": 1798782078.0,
+    "ai_summary": "- **意义**：证明仅用 HTML/CSS（无 JS/WASM）也能实现完整对弈逻辑，拓展了声明式编程的能力边界。\n- **做了什么**：在单个 HTML/CSS 文件中实现国际象棋引擎，达到约 1400 ELO 棋力。\n- **用途**：前端开发者与 CSS 爱好者可在 GitHub 查看源码，学习非常规 CSS 技巧。"
   },
   "0b658c4f1c7275f0": {
     "guid": "0b658c4f1c7275f0",
@@ -4519,6 +4541,17 @@
     "original_text": "Comments",
     "published": 1798718541.0,
     "ai_summary": "- **意义**：探索用 C++ 等非常规语言直接构建网站的路径，以单文件形式降低技术栈门槛，属实验性玩法。\n- **做了什么**：开源 blood-cpp-website-kit 工具包，支持用 Blood 或 C++ 在单个文件内编写网站，并集成 AI agent 辅助生成。\n- **用途**：适合想用 C++ 写前端、体验冷门语言或借 AI 快速产出单文件网站的开发者尝鲜。"
+  },
+  "24e0e4667b9e3c9f": {
+    "guid": "24e0e4667b9e3c9f",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: AdaShape 0.4 – a 3D modeler that tries to be uncomplicated",
+    "link": "https://www.adashape.com",
+    "original_text": "Comments",
+    "published": 1798710917.0,
+    "ai_summary": "- **意义**：3D 建模软件普遍功能繁杂，AdaShape 以“不复杂”为定位，为轻量建模提供更简单的选择。\n- **做了什么**：发布 AdaShape 0.4 版本，一款力求简单易用的 3D 建模器，并在 Hacker News 社区公开演示。\n- **用途**：适合希望快速上手、不被复杂功能拖累的 3D 建模用户；可访问 adashape.com 了解或试用。"
   },
   "70332610bc1021af": {
     "guid": "70332610bc1021af",
@@ -6565,38 +6598,5 @@
     "original_text": "Comments",
     "published": 1797810871.0,
     "ai_summary": "- **意义**：把完整的机器学习教材打包成单个离线 HTML，兼顾数学排版与便携分发，值得关注。\n- **做了什么**：构建 108 讲的机器学习书，内嵌 5.3 万条 MathML 公式与 165 幅插图。\n- **用途**：想离线系统学 ML 的读者，浏览器打开单文件即可阅读，无需联网或额外安装。"
-  },
-  "dea9c4561c9abcbf": {
-    "guid": "dea9c4561c9abcbf",
-    "source_id": "simon-willison",
-    "source_name": "Simon Willison",
-    "channel": "ai-engineering",
-    "title": "The Web Component (Datasette Advent Day 20)",
-    "link": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
-    "original_text": "The <datasette-lite> Web Component (Datasette Advent Day 20) Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works. Until recently, self-hosting Datasette Lite on your own site has been an undocumented and convoluted process. I've just released a datasette-lite npm package which turns Datasette Lite into a reusable Web Component - something you can install with npm or load directly from a CDN. The new Datasette Lite Web Component configuration tool provides a UI for configuring Datasette Lite plus copy-paste HTML you can drop into any application to load it from UNPKG and display your own data. Tags: youtube , datasette , web-components , datasette-lite",
-    "published": 1797807017.0,
-    "ai_summary": "- **意义**：将纯浏览器端运行的 Datasette Lite 封装为标准 Web Component，大幅降低自托管门槛。\n- **做了什么**：发布 datasette-lite npm 包，支持 npm 安装或从 CDN/UNPKG 直接加载，并推出配套配置工具生成可复制的嵌入 HTML。\n- **用途**：开发者可将组件嵌入任意网页展示自己的数据（基于 Pyodide/WebAssembly），适合前端数据可视化场景。"
-  },
-  "ca2a4de0df6b8336": {
-    "guid": "ca2a4de0df6b8336",
-    "source_id": "hn-show",
-    "source_name": "HN Show",
-    "channel": "ai-engineering",
-    "title": "Show HN: Open list of 51 direct cancellation links and refund dispute scripts",
-    "link": "https://github.com/hitxueliang/cancel-without-pain",
-    "original_text": "Comments",
-    "published": 1797777615.0,
-    "ai_summary": "- **意义**：将分散在多家服务商的退订入口与退款维权话术集中开源，降低用户取消订阅、追回扣费的时间成本。\n- **做了什么**：整理出 51 个服务的直达取消链接，并附上退款争议申诉脚本供直接套用。\n- **用途**：适合被订阅自动扣费困扰的用户快速退订追款，也可作为消费维权话术参考。"
-  },
-  "1876fe8c7e6837ed": {
-    "guid": "1876fe8c7e6837ed",
-    "source_id": "hn-show",
-    "source_name": "HN Show",
-    "channel": "ai-engineering",
-    "title": "Show HN: A web browser for going down rabbit holes",
-    "link": "https://news.ycombinator.com/item?id=50975131",
-    "original_text": "Comments",
-    "published": 1797760206.0,
-    "ai_summary": "- **意义**：将“顺藤摸瓜”式的好奇心探索作为浏览器核心设计目标，区别于任务导向的主流产品。\n- **做了什么**：作者在 Show HN 发布一款专为追踪关联话题、深度探索链式内容而设计的网页浏览器。\n- **用途**：适合研究、学习及满足好奇心场景；关注探索型浏览工具的用户值得试用。"
   }
 }

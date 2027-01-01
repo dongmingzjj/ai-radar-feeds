@@ -5,8 +5,35 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml</link>
     <description>Trendshift 实时趋势/Signal + GitHub Trending + 近 30 天新热 AI 仓库 + HelloGitHub</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 01 Jan 2027 03:55:35 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 06:55:49 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Trendshift Daily] hindsightai/hindsight</title>
+      <link>https://github.com/hindsightai/hindsight</link>
+      <guid isPermaLink="false">9522f54e6c0bd9e7</guid>
+      <pubDate>Fri, 01 Jan 2027 06:51:48 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该项目登上 Trendshift 每日趋势榜，但原文内容损坏（仅残留 HTML 片段），核心价值暂无法判断。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：来源正文缺失，仅能确认这是 GitHub 上 hindsightai 组织下的 hindsight 仓库。</p>
+<p style='margin:4px 0'><strong>用途</strong>：建议直接访问仓库链接查看 README，获取其实际功能与技术方案。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/hindsightai/hindsight'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] usemoss/moss</title>
+      <link>https://github.com/usemoss/moss</link>
+      <guid isPermaLink="false">1c2d173daf21c799</guid>
+      <pubDate>Fri, 01 Jan 2027 06:51:48 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：usemoss/moss 登上 Trendshift Daily 热榜，说明该仓库近期社区关注度快速上升，值得留意排查。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文仅含页面碎片，未披露功能与技术细节，仅可确认仓库标识为 usemoss/moss。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合追踪 GitHub 热门项目的人；具体用途请通过链接查看仓库自行核实。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/usemoss/moss'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] hindsightai/flywheel</title>
+      <link>https://github.com/hindsightai/flywheel</link>
+      <guid isPermaLink="false">cab83c657cb3f620</guid>
+      <pubDate>Fri, 01 Jan 2027 06:51:48 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：原文仅抓取到仓库名 hindsightai/flywheel 及链接，正文缺失，无法判断其价值。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：可获取的正文仅为 HTML 片段，无项目描述、技术方案或改动点。</p>
+<p style='margin:4px 0'><strong>用途</strong>：建议直接访问 github.com/hindsightai/flywheel 查看详情，适合需要原始信息者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/hindsightai/flywheel'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
     <item>
       <title>[Trendshift Daily] Accio-org/SkyCUA</title>
       <link>https://github.com/Accio-org/SkyCUA</link>
@@ -519,33 +546,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：开源反检测指纹浏览器，为 AI Agent 提供本地化隐匿运行环境，今日 532 星登顶趋势。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：基于补丁版 Chromium 构建，提供隔离配置文件、代理支持与本地运行时。</p>
 <p style='margin:4px 0'><strong>用途</strong>：面向 Claude、GPT/Codex、Antigravity 及 MCP 等 AI 智能体的浏览任务场景。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/yushui2022/Moltskin-Browser'>查看原文 ↗</a></p><p style='margin:0'>Python · 532 stars today — Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies &amp; local runtime for AI agents (Claude, GPT/Codex, Antigravity &amp; MCP).</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Daily] lusor-ai/lusor (TypeScript · 922 stars today)</title>
-      <link>https://github.com/lusor-ai/lusor</link>
-      <guid isPermaLink="false">99da4deda69ff97a</guid>
-      <pubDate>Mon, 28 Dec 2026 12:38:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将 AI 代理从桌面/服务器延伸至移动端，补齐真机运行环境这一稀缺基础设施。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提供在云端大规模部署真实 iPhone 和 Android 设备的能力。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合需要在真机上运行、测试移动代理或自动化任务的 AI 开发团队。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/lusor-ai/lusor'>查看原文 ↗</a></p><p style='margin:0'>TypeScript · 922 stars today — Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Daily] NVIDIA/warp (Python · 680 stars today)</title>
-      <link>https://github.com/NVIDIA/warp</link>
-      <guid isPermaLink="false">8afe02f47ad3b7b0</guid>
-      <pubDate>Mon, 28 Dec 2026 12:38:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：NVIDIA 官方推出的开源框架，单日获 680 星登趋势榜，显示 GPU 加速仿真是 Python 生态热点。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：以 Python 框架形式提供 GPU 加速能力，统一覆盖仿真、机器人与机器学习三类计算场景。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合需在 Python 中做仿真、机器人研发或 ML 加速的工程师，直接调用其 GPU 计算能力。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/NVIDIA/warp'>查看原文 ↗</a></p><p style='margin:0'>Python · 680 stars today — A Python framework for GPU-accelerated simulation, robotics, and machine learning.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Daily] BitterSecurity/Decepticon (Python · 1,547 stars today)</title>
-      <link>https://github.com/BitterSecurity/Decepticon</link>
-      <guid isPermaLink="false">e87b42ce91373dab</guid>
-      <pubDate>Mon, 28 Dec 2026 12:38:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：面向红队的自主渗透代理登上热榜并单日获 1,547 星，反映攻击侧安全自动化正成为开源热点。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：Decepticon 是一个用 Python 编写的自主黑客代理，旨在为红队自动化执行攻击任务。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合授权红队演练与渗透测试场景，红队工程师及企业安全团队值得评估。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/BitterSecurity/Decepticon'>查看原文 ↗</a></p><p style='margin:0'>Python · 1,547 stars today — Autonomous Hacking Agent for Red Team</p></div>]]></description>
     </item>
   </channel>
 </rss>

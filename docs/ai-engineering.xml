@@ -5,8 +5,26 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml</link>
     <description>Simon Willison / Lil'Log / Anthropic Eng / DeepMind / Google Research / BAIR / TLDR AI / Ollama / HN / r/LocalLLaMA</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 01 Jan 2027 03:55:35 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 06:55:49 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[HN Show] Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube</title>
+      <link>https://henrygetz.github.io/PhotoBomb3D/</link>
+      <guid isPermaLink="false">989ea2f6822aa69f</guid>
+      <pubDate>Fri, 01 Jan 2027 06:00:27 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将平面图片转为可打印折叠的立体立方体，把数字图像变成可触摸的实体摆件。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：发布网页工具 PhotoBomb3D，可将任意图片处理成模板，打印后折叠成 3D 立方体。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合手工爱好者或想把照片做成桌面装饰的用户，访问网站即可生成并打印。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://henrygetz.github.io/PhotoBomb3D/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: A ~1400 ELO chess engine in a single HTML/CSS file. No JavaScript/WASM</title>
+      <link>https://github.com/mitchazj/pure-css-chess</link>
+      <guid isPermaLink="false">a7494479585e0a12</guid>
+      <pubDate>Fri, 01 Jan 2027 05:41:18 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：证明仅用 HTML/CSS（无 JS/WASM）也能实现完整对弈逻辑，拓展了声明式编程的能力边界。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：在单个 HTML/CSS 文件中实现国际象棋引擎，达到约 1400 ELO 棋力。</p>
+<p style='margin:4px 0'><strong>用途</strong>：前端开发者与 CSS 爱好者可在 GitHub 查看源码，学习非常规 CSS 技巧。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/mitchazj/pure-css-chess'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[HN Show] Show HN: I Made an Application Development Framework for Rust</title>
       <link>https://github.com/xuckless/parallax</link>
@@ -105,6 +123,15 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：探索用 C++ 等非常规语言直接构建网站的路径，以单文件形式降低技术栈门槛，属实验性玩法。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：开源 blood-cpp-website-kit 工具包，支持用 Blood 或 C++ 在单个文件内编写网站，并集成 AI agent 辅助生成。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合想用 C++ 写前端、体验冷门语言或借 AI 快速产出单文件网站的开发者尝鲜。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/skprasad-korture/blood-cpp-website-kit'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: AdaShape 0.4 – a 3D modeler that tries to be uncomplicated</title>
+      <link>https://www.adashape.com</link>
+      <guid isPermaLink="false">24e0e4667b9e3c9f</guid>
+      <pubDate>Thu, 31 Dec 2026 09:55:17 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：3D 建模软件普遍功能繁杂，AdaShape 以“不复杂”为定位，为轻量建模提供更简单的选择。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：发布 AdaShape 0.4 版本，一款力求简单易用的 3D 建模器，并在 Hacker News 社区公开演示。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合希望快速上手、不被复杂功能拖累的 3D 建模用户；可访问 adashape.com 了解或试用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://www.adashape.com'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
     <item>
       <title>[HN Show] Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP</title>
@@ -519,33 +546,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将形式化验证应用于递归 DNS 解析器这一核心网络基础组件，以可证明的正确性替代纯测试保障，方向罕见。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：作者在 GitHub 开源了 Dines，一个经过形式化验证的递归 DNS 解析器实现。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合关注 DNS 可靠性、形式化方法与网络基础设施安全的开发者查阅、评估或借鉴。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/MathieuBordere/dines'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Rewind – iPhone app that turns your photos into films, stories and maps</title>
-      <link>https://apps.apple.com/us/app/rewind-film/id6828028461</link>
-      <guid isPermaLink="false">144b7640ff1d5d48</guid>
-      <pubDate>Mon, 28 Dec 2026 13:02:33 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：以新形式激活用户既有照片库，将静态回忆转化为可观看、可探索的叙事内容。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：团队推出 iPhone 应用 Rewind，可将用户照片生成为影片、故事及地图形式的可视化作品。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合希望重新回味照片回忆的 iPhone 用户；开发者可关注其产品思路与实现方式。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://apps.apple.com/us/app/rewind-film/id6828028461'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Vim.ttf, Vim in a font, because why not</title>
-      <link>https://skorokithakis.github.io/vim.ttf/</link>
-      <guid isPermaLink="false">0d9a8d6a997cad15</guid>
-      <pubDate>Mon, 28 Dec 2026 12:59:13 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：把完整 Vim 编辑器塞进单个字体文件，突破了软件载体的常规边界，极具想象力的趣味实验。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：作者将 Vim 文本编辑器封装为 .ttf 字体文件，并通过 GitHub Pages 在线发布供人体验。</p>
-<p style='margin:4px 0'><strong>用途</strong>：加载该字体文件即可使用 Vim，适合 Vim 爱好者及对字体技术与极客项目感兴趣的开发者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://skorokithakis.github.io/vim.ttf/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Compare countries' latitudes, longitudes, and sizes on many projections</title>
-      <link>https://sameline.world/v/lat/italy,miami-us/globe.c-17487,38102,1428.a1</link>
-      <guid isPermaLink="false">df216889769a6cc9</guid>
-      <pubDate>Mon, 28 Dec 2026 11:33:41 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：地图投影常扭曲地点的真实位置与大小，该工具让这种对比变得直观可见。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：开发网页工具，可在多种地图投影（含地球仪视图）上比较国家或城市的经纬度与尺寸。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合地理学习者、教育演示及对地图投影失真感兴趣的用户快速对比不同地点。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://sameline.world/v/lat/italy,miami-us/globe.c-17487,38102,1428.a1'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
   </channel>
 </rss>

@@ -5,7 +5,7 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml</link>
     <description>Hugging Face Daily Papers + HF Blog + OpenAI / Anthropic / Qwen / DeepSeek / Google AI / xAI 官方动态</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 01 Jan 2027 03:55:35 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 06:55:49 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>[xAI] Grok 5 is built for hard problems in engineering, math, and science, from chip design and vehicle si...</title>
@@ -42,6 +42,16 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：xAI 官方宣称 Grok 5 在代码基准 CodeBench 4.1 上刷新性价比前沿，属社交媒体单一信源，尚需第三方数据验证。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：Grok 5 在 CodeBench 4.1 的每个 effort 档位均宣称达到成本-性能最优边界，未公布具体分数与对比细节。</p>
 <p style='margin:4px 0'><strong>用途</strong>：关注代码生成模型选型与性价比对比的开发者可留意该基准后续榜单与实测结果。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：xAI）· <a href='https://x.com/SpaceXSI/status/2138737892050514315'>查看原文 ↗</a></p><p style='margin:0'>Grok 5 sets a new cost-performance frontier on CodeBench 4.1 at every effort level 💬 14 🔄 73 ❤️ 1035 👀 30572 📊 110 ⚡ Powered by xgo.ing</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models (↑21)</title>
+      <link>https://huggingface.co/papers/2612.51192</link>
+      <guid isPermaLink="false">d0a99c9e6e8bc8d2</guid>
+      <pubDate>Wed, 30 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：让世界-动作模型无需物理执行即可在测试时自我改进，提升机器人对未见任务的泛化能力。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出 DreamOne 框架，利用统一 WAM 的视频生成与理解能力做自我奖励的“视频做梦”，以想象视频评估并改进动作预测。</p>
+<p style='margin:4px 0'><strong>用途</strong>：面向机器人动作生成与任务泛化场景，值得具身智能、世界模型方向的研究者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.51192'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.51192 · upvotes=21
+We aim to unlock the full potential of world-action models (WAMs) in transferring their rich video knowledge of physical interactions and language grounding to robotic actions, particularly for generalization to unseen tasks. Our approach builds on two insights: (1) adapting WAMs to imagine successful video futures can also improve their action predictions, and (2) the correctness of imagined videos is easier to assess than that of actions, as it can be directly evaluated through multimodal understanding without physical execution. Building on these insights, we present DreamOne, a test-time self-improvement framework that leverages the video generation and understanding capabilities of unified WAMs for self-rewarded video dreaming. Specifically, DreamOne generates imagined future trajecto</p></div>]]></description>
     </item>
     <item>
       <title>[Hugging Face Blog] Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data</title>
@@ -201,6 +211,24 @@ Multimodal large language models are moving toward omni-modality, where a system
 <p style='margin:4px 0'><strong>做了什么</strong>：提出物理在环生成框架 CatPass，基于 23.9 万条 CI-NEB 路径数据（3,296 个晶面、55 种元素），用 13.26M 参数的共享 O(3) 等变 Flow-DiT 骨干执行两次力引导流匹配，并在两轮间查询冻结原子间势。</p>
 <p style='margin:4px 0'><strong>用途</strong>：用于预测跨暴露晶面与竞争吸附位点的活化能垒，适合从事多相催化与高通量材料筛选的计算研究者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.48191'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.48191 · upvotes=1
 Heterogeneous catalyst discovery depends on activation barriers across thermodynamically exposed facets and competing active sites, yet computational kinetics remains split between slow trajectory searches and fast, structure-free barrier regressors. Here we introduce CatPass, a physics-in-the-loop generative framework trained on CatPass-239k, comprising 239,000 periodic climbing-image nudged elastic band (CI-NEB) pathways spanning 3,296 exposed intermetallic facets, four adsorption-site modes, 88 templates, and 55 elements. Extending weight-tied looping from reasoning and structural-biology transformers, CatPass-Unified (13.26M parameters) runs two flow-matching passes through one shared O(3)-equivariant (l_max = 2) Flow-DiT backbone, querying a frozen interatomic potential between passes</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies (↑8)</title>
+      <link>https://huggingface.co/papers/2612.47935</link>
+      <guid isPermaLink="false">e9b3b5d7de933663</guid>
+      <pubDate>Tue, 29 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：让机器人智能体摆脱每步调用大VLM的慢与贵，直击现有分层RUA指令失</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.47935'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.47935 · upvotes=8
+Robot Use Agents (RUAs) enable vision-language models (VLMs) to control robots through closed-loop planning, tool use, and verification, but calling a large VLM at every control step is slow and costly. Pairing a frontier VLM (System 2) with a fast action policy (System 1) promises lower runtime and cost, yet existing hierarchical RUAs still face instruction mismatch, frequent and costly VLM verification, and poor failure recovery in novel scenes. To address these issues, we present Reflex-RUA, an efficient hierarchical RUA built on three core designs. First, a fast-slow mixture-of-policies routes routine manipulation to ReflexWAM, a world-action model trained on 1.56M fine-grained subtasks, and switches to a slow VLM-driven 3D-grounded branch for error recovery, stalls, and precision-crit</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Dropout Forcing: Unbiased Historical Regularization for Minute-Scale Video Generation (↑5)</title>
+      <link>https://huggingface.co/papers/2612.49296</link>
+      <guid isPermaLink="false">8d9d89c90102c313</guid>
+      <pubDate>Tue, 29 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：解决自回归视频生成中缓存历史帧将误差传播到未来预测的问题，有助于提升长时程生成质量。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出 Dropout Forcing：每个去噪步骤重采样随机掩码，用无偏历史 value dropout 替代 KV token 丢弃，softmax 保留全部 key。</p>
+<p style='margin:4px 0'><strong>用途</strong>：面向分钟级长视频自回归生成训练，适合关注长时程一致性、缓解误差累积的视频生成研究者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.49296'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.49296 · upvotes=5
+Autoregressive video generators rely on previously generated frames to maintain temporal continuity, yet this cached history also propagates generation errors into future predictions. To prevent models from over-relying on imperfect history, we introduce \ours{}, a simple historical regularization method for long-horizon video generation. Directly dropping a fixed subset of historical key-value (KV) tokens during training fails in practice: keeping the mask fixed across denoising steps permanently excludes the same historical tokens, while removing keys alters the softmax denominator and biases attention weights. To overcome both issues, resamples random masks at each denoising step and replaces KV dropping with unbiased historical value dropout. It keeps all keys intact in the softmax to </p></div>]]></description>
     </item>
     <item>
       <title>[Google AI Blog] 60 of our biggest announcements in 2026</title>
@@ -568,36 +596,6 @@ An executable world model is a program that simulates how an environment respond
 <p style='margin:4px 0'><strong>做了什么</strong>：提出由粗到细的世界-动作模型 γ_0，在三个抽象层级上运行，从大规模人类自我中心演示中学习交互先验，引导全身动作生成。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适用于人形机器人移动与操控协同的全身控制研究，适合具身智能、模仿学习方向的团队关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.44265'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.44265 · upvotes=6
 Humanoid whole-body loco-manipulation requires continuous coordination between how a robot moves through its environment and how it interacts with objects. Learning such coordination across diverse tasks and environments remains challenging, particularly given the cost of collecting large-scale whole-body demonstrations. In this report, we present γ_0, a coarse-to-fine world-action model for humanoid whole-body loco-manipulation. Our approach builds on the observation that the same hand-object interaction can be realized through different whole-body motions. This flexibility allows us to learn interaction priors from large-scale egocentric human demonstrations and use them to guide whole-body motion generation. γ_0 operates at three levels of abstraction. System 2 jointly predicts future e</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] OMNIVIA Technical Report (↑4)</title>
-      <link>https://huggingface.co/papers/2612.45296</link>
-      <guid isPermaLink="false">29c510b813ca67b0</guid>
-      <pubDate>Sun, 27 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：首个开源俄语全双工全模态实时对话系统，填补该语言生态空白。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：Thinker+Talker串联架构：3B全双工语音模型边听边说、80ms响应打断、支持声音克隆；语言模型升级无需重训语音。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合开发俄语实时语音助手；关注全双工语音交互与多模态系统的研究者、开发者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.45296'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.45296 · upvotes=4
-We present OMNIVIA, the first open-source Russian omni-modal system for real-time full-duplex dialogue. The system is built on a tandem architecture combining an external language model, Thinker, with a 3B-parameter full-duplex speech model, Talker. While Thinker prepares a response, analyzes a video stream, or invokes external tools, Talker continues interacting with the user. Talker can simultaneously listen and speak, sustain the conversation with short backchannels, and react to interruptions with an 80 ms control step. This tandem architecture makes it possible to expand the assistant&#x27;s intellectual capabilities without retraining the speech model. The system also supports voice cloning from an audio sample. To train Talker, we developed two large-scale data preparation pipelines: one</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Code2Pref: Visual Code as an Interface for Constructing Multimodal Preference (↑7)</title>
-      <link>https://huggingface.co/papers/2612.45136</link>
-      <guid isPermaLink="false">75207404980f35ee</guid>
-      <pubDate>Sun, 27 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：奖励模型可靠性依赖偏好数据，现有人工采集成本高且难以针对特定失败模式，此工作提供新思路。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：以SVG程序为接口，将视觉属性暴露为可编辑结构，从提示词派生可执行约束来构建多模态偏好数据。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用于训练和评估视觉生成模型的奖励模型，从事生成模型对齐研究的团队值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.45136'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.45136 · upvotes=7
-Reward models are essential for evaluating and aligning visual generative models, and their reliability is largely determined by the preference data used to train them. Human preference datasets are costly to collect and typically rely on post-hoc comparisons of sampled images, which provide limited supervision on specific failure modes. Meanwhile, recent methods that extract rubrics or synthesize negatives through natural language offer no direct check in the visual space. To address these limitations, we introduce Code2Pref, which uses visual code as an interface for constructing multimodal preference data. Building on SVG programs that render directly into images while exposing visual attributes as editable structure, Code2Pref derives executable constraints from a prompt, generates pre</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Contextual Person Search with Extended Identity (↑0)</title>
-      <link>https://huggingface.co/papers/2612.44197</link>
-      <guid isPermaLink="false">2b62a05493d2f862</guid>
-      <pubDate>Sun, 27 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：突破行人搜索仅用检测框单一池化特征表征身份的局限，证明框外上下文与框内细节同样携带身份信息。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出GLCNet+，基于DINOv3+LoRA构建“扩展身份”，含无参数群体上下文核、多部位匹配模块及身份记忆训练。</p>
-<p style='margin:4px 0'><strong>用途</strong>：用于未裁剪整帧中的行人定位与识别，适合从事行人重识别、监控检索方向的研究者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.44197'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.44197 · upvotes=0
-Person search localizes and identifies a query person in uncropped frames. Most methods represent the identity of a person by one pooled feature of its detection box, although evidence of identity also lies in the context around the box and in the detail within it. Built on a DINOv3 backbone with low-rank adaptation, GLCNet+ uses this context and detail to extend the identity embedding of each person; we call the result its extended identity. Group context, redesigned as a test-time set kernel without learnable parameters, tells look-alikes apart by their companions. Multi-part matching, a new module, fine-tunes two more DINOv3 blocks on the tokens of each person box and compares the detail within it part by part. Identity context trains the embedding against a memory of the training ident</p></div>]]></description>
     </item>
   </channel>
 </rss>
