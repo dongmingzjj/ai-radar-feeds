@@ -1,4 +1,48 @@
 {
+  "357cbd5c2f43193f": {
+    "guid": "357cbd5c2f43193f",
+    "source_id": "gh-trending-daily",
+    "source_name": "GH Trending Daily",
+    "channel": "trending-repos",
+    "title": "OpenBMB/MiniCPM-o (Python · 365 stars today)",
+    "link": "https://github.com/OpenBMB/MiniCPM-o",
+    "original_text": "Python · 365 stars today — See, listen, and speak while thinking and acting.",
+    "published": 1798807960.175986,
+    "ai_summary": "- **意义**：OpenBMB 的 MiniCPM-o 单日涨 365 星，是集感知、推理、交互于一体的多模态模型。\n- **做了什么**：Python 开源项目，实现边看、边听、边说，并同时思考与行动的实时多模态交互。\n- **用途**：适合搭建语音视觉助手、实时对话应用；关注多模态大模型的开发者值得留意。"
+  },
+  "b8b07fb230676303": {
+    "guid": "b8b07fb230676303",
+    "source_id": "gh-trending-daily",
+    "source_name": "GH Trending Daily",
+    "channel": "trending-repos",
+    "title": "AlexsJones/llmfit (Rust · 37 stars today)",
+    "link": "https://github.com/AlexsJones/llmfit",
+    "original_text": "Rust · 37 stars today — Hundreds of models & providers. One command to find what runs on your hardware.",
+    "published": 1798807960.175513,
+    "ai_summary": "- **意义**：解决本地跑大模型时“哪个模型能在我的硬件上运行”的选型难题，减少盲目下载试错。\n- **做了什么**：用 Rust 打造的命令行工具，一条命令即可在数百个模型与提供商中匹配出适配本机硬件的方案。\n- **用途**：适合想在本地或自有硬件上运行 LLM 的开发者与爱好者，执行一条命令即可获得可运行模型匹配结果。"
+  },
+  "602618ad6eb15397": {
+    "guid": "602618ad6eb15397",
+    "source_id": "gh-trending-daily",
+    "source_name": "GH Trending Daily",
+    "channel": "trending-repos",
+    "title": "t8y2/motty (Go · 271 stars today)",
+    "link": "https://github.com/t8y2/motty",
+    "original_text": "Go · 271 stars today — SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+    "published": 1798807960.17497,
+    "ai_summary": "- **意义**：将 SSH/SFTP/端口转发/VNC/RDP 与 AI 助手、MCP 集中于单一原生窗口，解决远程运维工具碎片化问题。\n- **做了什么**：用 Go 打造无 webview 的原生桌面应用，整合多种远程协议与 AI/MCP 能力，并支持经 Docker 在浏览器运行。\n- **用途**：适合集中管理远程服务器的开发者与运维人员，可直接装桌面端，或部署为浏览器版供团队使用。"
+  },
+  "234b4b91bdd699aa": {
+    "guid": "234b4b91bdd699aa",
+    "source_id": "gh-trending-daily",
+    "source_name": "GH Trending Daily",
+    "channel": "trending-repos",
+    "title": "physicsdolphin/nv-uefi-unlocker (Rust · 1,568 stars today)",
+    "link": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+    "original_text": "Rust · 1,568 stars today — UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+    "published": 1798807960.173396,
+    "ai_summary": "- **意义**：在 UEFI 预驱动层面解锁 NVIDIA GPU（SS/ReBAR/GPC/TPC 等），绕过驱动限制，当日 1,568 星。\n- **做了什么**：用 Rust 实现 SEC2 scrubber→FWSEC/WPR2→签名 Booter 链路，并以 falcgen payload 实现任意 PLM 攻击。\n- **用途**：适用于 Windows、Linux、Hackintosh 及一切 EFI 启动系统，已验证 RTX 20/30/40 与 GTX 16 系列大部分型号。"
+  },
   "67220932e32e21c5": {
     "guid": "67220932e32e21c5",
     "source_id": "trendshift-home",
@@ -2155,50 +2199,6 @@
     "published": 1797909538.441865,
     "ai_summary": "- **意义**：项目登上 Trendshift Daily 趋势榜，显示近期在 GitHub 获得关注，但原文仅含样式片段，无实质介绍。\n- **做了什么**：来源正文缺失有效内容，无法核实其具体功能与技术方案，不作推断。\n- **用途**：适合趋势追踪者直接点开 GitHub 链接查看 README 与代码，获取项目详情。"
   },
-  "fb1d60979c4961fe": {
-    "guid": "fb1d60979c4961fe",
-    "source_id": "trendshift-home",
-    "source_name": "Trendshift Daily",
-    "channel": "trending-repos",
-    "title": "whstudio123/ChipCell",
-    "link": "https://github.com/whstudio123/ChipCell",
-    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
-    "published": 1797909538.441775,
-    "ai_summary": "- **意义**：原文仅返回空 HTML 片段，无实质内容，项目价值暂无法评估。\n- **做了什么**：来源未提供 ChipCell 的功能、技术方案或任何有效描述。\n- **用途**：需访问 GitHub 链接（whstudio123/ChipCell）自行核实后再判断。"
-  },
-  "b6d6afb7f7a0cecd": {
-    "guid": "b6d6afb7f7a0cecd",
-    "source_id": "trendshift-home",
-    "source_name": "Trendshift Daily",
-    "channel": "trending-repos",
-    "title": "Dpro-at/Girru",
-    "link": "https://github.com/Dpro-at/Girru",
-    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
-    "published": 1797909538.441248,
-    "ai_summary": "- **意义**：源内容仅为页面 HTML 片段，无有效信息，项目价值尚无法确认，需自行验证。\n- **做了什么**：抓取文本未包含任何项目功能、技术方案或改动描述，仅剩样式代码残留。\n- **用途**：建议直接访问 GitHub 链接查看 README 与代码，适合愿意自行调研的开发者。"
-  },
-  "58fbd67558751797": {
-    "guid": "58fbd67558751797",
-    "source_id": "trendshift-home",
-    "source_name": "Trendshift Daily",
-    "channel": "trending-repos",
-    "title": "ruvnet/RuView",
-    "link": "https://github.com/ruvnet/RuView",
-    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
-    "published": 1797909538.441084,
-    "ai_summary": "- **意义**：ruvnet 的开源项目 RuView 登上 Trendshift Daily 趋势榜，值得开发者关注跟进。\n- **做了什么**：原文仅含页面样式代码，内容缺失，未能提取项目的具体功能与技术方案。\n- **用途**：建议直接访问 GitHub 仓库链接查看 README 了解详情，适合开源爱好者。"
-  },
-  "214a50a1122a87ff": {
-    "guid": "214a50a1122a87ff",
-    "source_id": "trendshift-home",
-    "source_name": "Trendshift Daily",
-    "channel": "trending-repos",
-    "title": "debpalash/VoiceStudio",
-    "link": "https://github.com/debpalash/VoiceStudio",
-    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
-    "published": 1797887878.221232,
-    "ai_summary": "- **意义**：该项目登上 Trendshift 趋势榜，显示近期 GitHub 社区关注度上升；从名称看与语音/音频方向相关。\n- **做了什么**：原文仅捕获到 HTML 片段，未能获取该项目的具体功能描述与技术方案细节。\n- **用途**：对语音开发或趋势开源项目感兴趣者可访问仓库链接，以 README 和源码为准了解详情。"
-  },
   "5fd4130b18def9f0": {
     "guid": "5fd4130b18def9f0",
     "source_id": "xai-x",
@@ -2253,6 +2253,28 @@
     "original_text": "arXiv:2612.51192 · upvotes=21\nWe aim to unlock the full potential of world-action models (WAMs) in transferring their rich video knowledge of physical interactions and language grounding to robotic actions, particularly for generalization to unseen tasks. Our approach builds on two insights: (1) adapting WAMs to imagine successful video futures can also improve their action predictions, and (2) the correctness of imagined videos is easier to assess than that of actions, as it can be directly evaluated through multimodal understanding without physical execution. Building on these insights, we present DreamOne, a test-time self-improvement framework that leverages the video generation and understanding capabilities of unified WAMs for self-rewarded video dreaming. Specifically, DreamOne generates imagined future trajecto",
     "published": 1798657200.0,
     "ai_summary": "- **意义**：让世界-动作模型无需物理执行即可在测试时自我改进，提升机器人对未见任务的泛化能力。\n- **做了什么**：提出 DreamOne 框架，利用统一 WAM 的视频生成与理解能力做自我奖励的“视频做梦”，以想象视频评估并改进动作预测。\n- **用途**：面向机器人动作生成与任务泛化场景，值得具身智能、世界模型方向的研究者关注。"
+  },
+  "51b0071cc2ff01cc": {
+    "guid": "51b0071cc2ff01cc",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers (↑18)",
+    "link": "https://huggingface.co/papers/2612.51119",
+    "original_text": "arXiv:2612.51119 · upvotes=18\nA failed trial reveals where a vision-language-action (VLA) policy struggles but offers no example of a better action. We introduce RoboITT, a post-training method that replays a failed trial at two points. A proactive takeover teaches prevention before the first visible error. A reactive takeover teaches recovery at error onset. We reset and replay to the selected state. In simulation, the frozen policy or a program supplies new actions. On hardware, the policy or a human takes over. We mask replayed actions and local defects, train on the remaining segments alongside demonstrations and earlier corrections, and repeat with the updated policy. Across 50 RoboTwin 2.0 tasks, two rounds raise π_{0.5} success from 70.68% to 83.28% on Clean and from 43.74% to 57.14% on Random. On five physical ",
+    "published": 1798657200.0,
+    "ai_summary": "- **意义**：失败轨迹只暴露问题却无正确示范，该工作让 VLA 策略能从失败中双向学习，提升后训练效率。\n- **做了什么**：提出 RoboITT 后训练法，重放失败轨迹两次：错误显现前主动接管学预防、错误发生时反应接管学恢复，掩蔽重放与缺陷段迭代训练。\n- **用途**：面向机器人 VLA 策略改进；RoboTwin 2.0 上两轮将 π₀.₅ 成功率提升至 83.28%（Clean）/57.14%（Random），并含实体验证。"
+  },
+  "bda4164b955793ec": {
+    "guid": "bda4164b955793ec",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "The Return of Classical Operators: Medical Image Segmentation in the LLM Era (↑0)",
+    "link": "https://huggingface.co/papers/2612.50249",
+    "original_text": "arXiv:2612.50249 · upvotes=0\nDeep neural networks have dominated medical image segmentation for a decade, yet their segmentation knowledge is implicit in millions of parameters, making each decision difficult to trace and correct. Classical operators express this knowledge explicitly as formulas, but were set aside because every formula had to be designed by hand. We argue that they were constrained not only by their expressiveness, but also by slow human exploration, a bottleneck that large language models (LLMs) can now ease. To this end, we propose ReClassic, an LLM-guided segmentation framework that discovers algorithms from classical operators. Our contributions are threefold. (1) Segmentation as Algorithm Search: We formulate segmentation as algorithm search, where each algorithm extracts evidence, forms regions",
+    "published": 1798657200.0,
+    "ai_summary": "- **意义**：将分割知识从海量参数中的隐式表达转为显式公式，使决策可追溯、可修正，并用 LLM 破解经典算子依赖人工设计的瓶颈。\n- **做了什么**：提出 ReClassic 框架，把分割建模为算法搜索——由 LLM 引导在经典算子之上发现算法，各算法提取证据并形成区域。\n- **用途**：面向医学图像分割领域，适合寻求可解释、可修正分割方案的研究者与医疗 AI 开发者关注。"
   },
   "1f816b258511a5fa": {
     "guid": "1f816b258511a5fa",
@@ -2462,6 +2484,28 @@
     "original_text": "arXiv:2609.37656 · upvotes=1\nLarge vision-language models (LVLMs) exhibit strong reasoning capabilities, yet the visual and textual evidence supporting the generated responses remains difficult to identify. Faithful token attribution explains an LVLM's response by assigning scores that rank image and prompt tokens by how much the model relies on them, such that removing higher-ranked tokens causes the likelihood of the generated response to drop more rapidly. However, existing token-attribution methods have been developed mainly for text-based language models, and our empirical study reveals two challenges when complex multimodal sources are involved. First, the joint image-text attribution can underrepresent visual evidence relative to text, obscuring the image regions supporting the response. Second, visual evidence",
     "published": 1798570800.0,
     "ai_summary": "- **意义**：解决大视觉语言模型生成回复中视觉/文本证据难以追溯的问题，提升多模态推理可解释性。\n- **做了什么**：提出面向LVLM的忠实token归因方法，按模型依赖程度对图像与提示token打分排序，高排名token被移除时回复似然下降更快。\n- **用途**：适用于多模态模型调试与可信性分析，最值得从事LVLM可解释性研究的人关注。"
+  },
+  "a9d2739cc64b2e67": {
+    "guid": "a9d2739cc64b2e67",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Serbian Parliament 2013-2022: 2,150.7 Hours of Speech with the Time of Every Word and Every Letter (↑0)",
+    "link": "https://huggingface.co/papers/2612.49429",
+    "original_text": "arXiv:2612.49429 · upvotes=0\nWe present a set of 2,150.7 hours of Serbian parliamentary speech in 457,865 pieces, made from 419 sitting days of the National Assembly of the Republic of Serbia between 2013-08-30 and 2022-12-26. The set holds only days that are not in the Serbian ParlaSpeech corpus and keeps its columns, so the two can be used together. The text is the official stenographic record, or the text of ParlaMint for days whose record is not on the site of the Assembly. Text and sound are paired by the date of the sitting and aligned with the CAWN Etalon Aligner (ECA), which uses no trained model and no GPU; every word and every letter has a start and an end. A whole day is laid on its sound first, and a day goes on only if at least 95% of its words outside voting find a place. We describe what was left out an",
+    "published": 1798570800.0,
+    "ai_summary": "- **意义**：提供带词与字母级时间戳的2150.7小时塞尔维亚议会语音语料，显著扩充低资源语言的语音-文本对齐资源。\n- **做了什么**：整理419个会议日、457,865段语音并配官方速记文本，用免训练免GPU的ECA对齐器标注，仅保留词对齐率≥95%的日期。\n- **用途**：可与Serbian ParlaSpeech语料合并使用，适用于语音识别、强制对齐及议会话语研究，低资源语言研究者值得关注。"
+  },
+  "a4c2ddf28194d76c": {
+    "guid": "a4c2ddf28194d76c",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "HiBlock: Learning Hierarchical Block-Size Policy for Cross-Domain Generalisation in Diffusion Large Language Models (↑1)",
+    "link": "https://huggingface.co/papers/2612.47860",
+    "original_text": "arXiv:2612.47860 · upvotes=1\nRecent advances in diffusion large language models (dLLMs) enable efficient block-based generation in single-domain settings, where blocks have fixed sizes and tokens within each block are denoised jointly. However, directly extending fixed-size block decoding to multi-domain scenarios is challenging because different domains naturally favour different block size strategies and no single size performs best across all domains. Recent adaptive block-size methods attempt to address this by adding heuristic rules that extend block boundaries to certain predefined tokens or newline characters. However, these methods rely on external rules and prompt-specific cues, thereby not enabling dLLMs to explicitly learn adaptive block-size selection ability for cross-domain generalisation. To address thi",
+    "published": 1798570800.0,
+    "ai_summary": "- **意义**：突破扩散语言模型固定块解码的单域局限，摆脱启发式外部规则，实现跨域自适应块长选择。\n- **做了什么**：提出HiBlock，学习层级化块尺寸策略，使模型显式习得跨域泛化的自适应分块能力。\n- **用途**：适用于多域文本生成下优化dLLM解码效率；研究扩散语言模型解码策略者值得关注。"
   },
   "7f91282c29973598": {
     "guid": "7f91282c29973598",
@@ -4355,49 +4399,38 @@
     "published": 1797811200.0,
     "ai_summary": "- **意义**：宪法是约束 Claude 训练中性格与行为的准则文件，其更新直接影响模型行为导向，值得关注。\n- **做了什么**：Anthropic 更新了 Claude 的宪法，该文件描述了训练 Claude 时期望达成的性格与行为目标。\n- **用途**：供研究者与用户了解 Claude 的行为原则及 Anthropic 对齐方法的最新演进方向。"
   },
-  "d3d51ecc256e906e": {
-    "guid": "d3d51ecc256e906e",
-    "source_id": "anthropic-news",
-    "source_name": "Anthropic News",
-    "channel": "papers-models",
-    "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
-    "link": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-    "original_text": "More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.",
-    "published": 1797811200.0,
-    "ai_summary": "- **意义**：Anthropic 发布两大旗舰模型新版，进一步强化其在编程、分析与视觉工作上的模型能力。\n- **做了什么**：推出 Claude Opus 5.6 与 Sonnet 5.6，双模型均在智能水平上实现升级。\n- **用途**：Opus 5.6 适合复杂编程、知识工作与交互式工件；Sonnet 5.6 适合日常报告、审查与修 bug。"
+  "c4e60a28ee1a37d4": {
+    "guid": "c4e60a28ee1a37d4",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Porthog – See what's running on your localhost ports",
+    "link": "https://github.com/sutharjay1/porthog",
+    "original_text": "Comments",
+    "published": 1798805778.0,
+    "ai_summary": "- **意义**：本地端口被占用是开发常见痛点，该工具聚焦“看清 localhost 端口上跑的是什么”这一具体问题。\n- **做了什么**：作者发布开源项目 Porthog（GitHub），用于查看本地各端口正在运行的进程。\n- **用途**：开发者排查“端口已被占用”等问题时使用，代码开源在 GitHub，可直接获取。"
   },
-  "7bd2bcfe76a657e4": {
-    "guid": "7bd2bcfe76a657e4",
-    "source_id": "openai-news",
-    "source_name": "OpenAI News",
-    "channel": "papers-models",
-    "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-    "link": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-    "original_text": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
-    "published": 1797811200.0,
-    "ai_summary": "- **意义**：展示前沿模型可显著精简金融数据分析流程，提升效率。\n- **做了什么**：Hebbia 接入 GPT-6.3 Astra，获得正确答案所需步骤减少 40%。\n- **用途**：帮助交易团队少花时间拼凑数字、多花时间研判含义，金融从业者值得关注。"
+  "c6f2d2e234b065e8": {
+    "guid": "c6f2d2e234b065e8",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: I built a local-first typesetting studio, Manicule",
+    "link": "https://vnymay.github.io/Manicule/",
+    "original_text": "Comments",
+    "published": 1798804241.0,
+    "ai_summary": "- **意义**：本地优先的排版工具，重视数据自主与隐私，属排版软件中较少见的方向。\n- **做了什么**：作者发布了 Manicule，一个在本地运行的排版工作室，可通过网页直接访问试用。\n- **用途**：适合注重隐私、需要在离线环境处理排版工作的作者与出版从业者。"
   },
-  "fe2614320b90dba4": {
-    "guid": "fe2614320b90dba4",
-    "source_id": "anthropic-news",
-    "source_name": "Anthropic News",
-    "channel": "papers-models",
-    "title": "Piloting a speed limit on AI self-improvement",
-    "link": "https://www.anthropic.com/news/piloting-a-speed-limit",
-    "original_text": "What we learned from holding a new frontier model back from capabilities research for 14 days.",
-    "published": 1797811200.0,
-    "ai_summary": "- **意义**：Anthropic 首次为前沿模型自我改进设“限速”，探索从机制上控制 AI 能力跃升节奏的安全治理路径。\n- **做了什么**：将一个新前沿模型隔离 14 天、暂不用于能力研究，并公开复盘这段“限速”试点的经验。\n- **用途**：适合 AI 实验室借鉴模型发布与自我改进约束策略，安全治理与政策研究者尤应关注。"
-  },
-  "9a5f918e9781e63a": {
-    "guid": "9a5f918e9781e63a",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications? (↑3)",
-    "link": "https://huggingface.co/papers/2612.33947",
-    "original_text": "arXiv:2612.33947 · upvotes=3\nCoding agents have made substantial progress in bug fixing and feature development, yet their ability to independently build complete, real-world software remains insufficiently evaluated. Existing benchmarks either rely on predefined codebases and specifications, restrict black-box reconstruction to CLI tools, or evaluate isolated UI rendering rather than complete end-to-end workflows. To close this gap, we introduce ProgramBench Pro, a benchmark of 37 mature applications spanning 5 categories: full-stack web, browser front-end, desktop document, desktop media, and terminal TUI. Agents explore reference software through a black-box interface and build an independent implementation within eight hours, without access to source code, feature lists, or hidden tests. Evaluation is organized in",
-    "published": 1797793200.0,
-    "ai_summary": "- **意义**：编程代理在修 bug、加功能上已进步显著，但从零独立复现完整真实软件的能力此前缺乏系统评测。\n- **做了什么**：构建含 37 个成熟应用、覆盖全栈 Web/前端/桌面文档/桌面媒体/终端 TUI 五类的基准；代理仅凭黑盒交互，在 8 小时内无源码、无功能清单、无隐藏测试地独立复现实现。\n- **用途**：适合评测和对比编程代理端到端构建真实 GUI 应用的能力，关注 AI 编程代理研发与评测的研究者、工具开发者最值得参考。"
+  "1f222a0481b4379c": {
+    "guid": "1f222a0481b4379c",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling",
+    "link": "https://github.com/ianchitdas/Cadence",
+    "original_text": "Comments",
+    "published": 1798800395.0,
+    "ai_summary": "- **意义**：突破日历应用逐月滚动的常规交互，单屏呈现全年时间视野，便于宏观统筹与规划。\n- **做了什么**：开发者发布开源项目 Cadence，仿墙式挂历布局，在一屏内无滚动展示全年 12 个月。\n- **用途**：适合需要统筹年度计划、排期或长期安排的用户，可通过 GitHub 获取体验。"
   },
   "7e9598c16ebdae3f": {
     "guid": "7e9598c16ebdae3f",
@@ -5014,6 +5047,17 @@
     "original_text": "Comments",
     "published": 1798504099.0,
     "ai_summary": "- **意义**：一个在浏览器内直接运行 AI 修复“破碎”内容的趣味项目，展示了轻量级 Web 端 AI 应用的可行性与创造力。\n- **做了什么**：发布 Uncraq 网页应用，以“把碎掉的 Humpty Dumpty 重新拼好”为创意，用 AI 在浏览器中复原破损对象。\n- **用途**：想体验或学习浏览器端 AI 实现的开发者与普通用户，打开链接即可试用，无需安装额外软件。"
+  },
+  "71e94624ec551d50": {
+    "guid": "71e94624ec551d50",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Uncraq – Put Humpty Dumpty back together with AI in the browser",
+    "link": "https://omalled.com/projects/apps/uncraq/",
+    "original_text": "Comments",
+    "published": 1798504099.0,
+    "ai_summary": "- **意义**：展示纯浏览器端 AI 的实际应用潜力，无需后端或安装即可完成“复原/修复”类任务，代表轻量本地 AI 工具的探索方向。\n- **做了什么**：发布 Uncraq，一款在浏览器中用 AI 实现“把摔碎的蛋重新拼好”式修复/重组功能的网页应用。\n- **用途**：适合想零门槛体验浏览器端 AI 修复能力的用户与 HN 早期尝鲜者，打开网页即可试用。"
   },
   "96cd2b50fabc37be": {
     "guid": "96cd2b50fabc37be",
@@ -6554,49 +6598,5 @@
     "original_text": "Comments",
     "published": 1797834975.0,
     "ai_summary": "- **意义**：开源的 3D 离散事件仿真工具，将人群与火灾/烟雾模拟集成于一体，较为少见。\n- **做了什么**：构建了支持 3D 可视化的 DES 环境，包含人群模拟及实验性的火焰烟雾效果。\n- **用途**：适合疏散演练、场地规划及仿真教学演示；开发者和安全研究人员可在 GitHub 试用。"
-  },
-  "cf4a7fe5f806ff24": {
-    "guid": "cf4a7fe5f806ff24",
-    "source_id": "hn-show",
-    "source_name": "HN Show",
-    "channel": "ai-engineering",
-    "title": "Show HN: Nanosimulations.com - Public case to accelerate molecular manufacturing",
-    "link": "https://nanosimulations.com/",
-    "original_text": "Comments",
-    "published": 1797832234.0,
-    "ai_summary": "- **意义**：将分子制造相关案例公开化，为这一前沿领域提供可借鉴的参考，推动其加速发展。\n- **做了什么**：上线 Nanosimulations.com，发布面向分子制造的公开案例，旨在加速该领域进展。\n- **用途**：适合关注分子制造、纳米技术的开发者与研究者查看、借鉴或参与讨论。"
-  },
-  "eac2346da296bb68": {
-    "guid": "eac2346da296bb68",
-    "source_id": "hn-show",
-    "source_name": "HN Show",
-    "channel": "ai-engineering",
-    "title": "Show HN: Everyone's building agents. I built a daily sanity checkbox",
-    "link": "https://cozyrocks.com/host/ShareChallenge?challengeId=6b28aff4a39507af4b2c0e99",
-    "original_text": "Comments",
-    "published": 1797828728.0,
-    "ai_summary": "- **意义**：在 AI Agent 热潮中反向做极简产品，用“每日理智打卡”对抗工具焦虑。\n- **做了什么**：作者未追风开发 Agent，而是上线了一个每日勾选式的 sanity check 挑战页面。\n- **用途**：适合想每天自检状态、习惯或专注点的人；产品与极简工具爱好者可关注。"
-  },
-  "2efbdab922b7c8f0": {
-    "guid": "2efbdab922b7c8f0",
-    "source_id": "hn-show",
-    "source_name": "HN Show",
-    "channel": "ai-engineering",
-    "title": "Show HN: A Daily Bible Study Planner for the Faithful",
-    "link": "https://befaithfultoday.com/bible-study-planner",
-    "original_text": "Comments",
-    "published": 1797816531.0,
-    "ai_summary": "- **意义**：Show HN 上发布的信徒每日查经计划工具，体现信仰类垂直应用的小众需求。\n- **做了什么**：上线了一个面向信徒的“每日圣经学习计划器”网页工具，用于安排日常查经。\n- **用途**：适合想坚持每日规律读经、查经的基督徒使用，可通过链接直接体验。"
-  },
-  "f42d862d44be8f5f": {
-    "guid": "f42d862d44be8f5f",
-    "source_id": "hn-show",
-    "source_name": "HN Show",
-    "channel": "ai-engineering",
-    "title": "Show HN: I built an HTML tool that decodes HN comment history",
-    "link": "https://abixb.github.io/hindsight/",
-    "original_text": "Comments",
-    "published": 1797813836.0,
-    "ai_summary": "- **意义**：为解析 HN 评论历史提供轻量方案，无需复杂环境即可查看站内讨论存档。\n- **做了什么**：作者基于纯 HTML 构建工具 Hindsight，可解码 Hacker News 的评论历史。\n- **用途**：适合想回顾、检索 HN 评论记录的用户，打开网页即可使用。"
   }
 }

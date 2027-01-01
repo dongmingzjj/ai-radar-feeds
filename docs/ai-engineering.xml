@@ -5,8 +5,35 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml</link>
     <description>Simon Willison / Lil'Log / Anthropic Eng / DeepMind / Google Research / BAIR / TLDR AI / Ollama / HN / r/LocalLLaMA</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 01 Jan 2027 09:55:59 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 12:56:55 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[HN Show] Show HN: Porthog – See what's running on your localhost ports</title>
+      <link>https://github.com/sutharjay1/porthog</link>
+      <guid isPermaLink="false">c4e60a28ee1a37d4</guid>
+      <pubDate>Fri, 01 Jan 2027 12:16:18 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：本地端口被占用是开发常见痛点，该工具聚焦“看清 localhost 端口上跑的是什么”这一具体问题。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：作者发布开源项目 Porthog（GitHub），用于查看本地各端口正在运行的进程。</p>
+<p style='margin:4px 0'><strong>用途</strong>：开发者排查“端口已被占用”等问题时使用，代码开源在 GitHub，可直接获取。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/sutharjay1/porthog'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: I built a local-first typesetting studio, Manicule</title>
+      <link>https://vnymay.github.io/Manicule/</link>
+      <guid isPermaLink="false">c6f2d2e234b065e8</guid>
+      <pubDate>Fri, 01 Jan 2027 11:50:41 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：本地优先的排版工具，重视数据自主与隐私，属排版软件中较少见的方向。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：作者发布了 Manicule，一个在本地运行的排版工作室，可通过网页直接访问试用。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合注重隐私、需要在离线环境处理排版工作的作者与出版从业者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://vnymay.github.io/Manicule/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling</title>
+      <link>https://github.com/ianchitdas/Cadence</link>
+      <guid isPermaLink="false">1f222a0481b4379c</guid>
+      <pubDate>Fri, 01 Jan 2027 10:46:35 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：突破日历应用逐月滚动的常规交互，单屏呈现全年时间视野，便于宏观统筹与规划。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：开发者发布开源项目 Cadence，仿墙式挂历布局，在一屏内无滚动展示全年 12 个月。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合需要统筹年度计划、排期或长期安排的用户，可通过 GitHub 获取体验。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/ianchitdas/Cadence'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[HN Show] Show HN: Airmill – A game that you play with your heart</title>
       <link>https://airmill.fit/</link>
@@ -512,40 +539,13 @@
 <p style='margin:4px 0'><strong>用途</strong>：想体验或学习浏览器端 AI 实现的开发者与普通用户，打开链接即可试用，无需安装额外软件。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://omalled.com/projects/apps/uncraq/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
     <item>
-      <title>[TLDR AI] DeepSeek dev reflections 🐋, Opus 5.6 troubles 🤔, Learner 1 🧠</title>
-      <link>https://tldr.tech/ai/2026-12-29</link>
-      <guid isPermaLink="false">96cd2b50fabc37be</guid>
-      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：汇总三条 AI 前沿动态：DeepSeek 开发反思、Opus 5.6 遇挫、Learner 1 亮相，反映行业近期焦点。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：TLDR AI 本期报道 DeepSeek 团队开发复盘、Opus 5.6 相关问题，并介绍新项目 Learner 1。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合快速跟踪大模型动向的开发者与研究者，点击原文获取各条详情。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：TLDR AI）· <a href='https://tldr.tech/ai/2026-12-29'>查看原文 ↗</a></p><p style='margin:0'>DeepSeek dev reflections 🐋, Opus 5.6 troubles 🤔, Learner 1 🧠</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Stem Fission, a new music source separation model</title>
-      <link>https://github.com/facebookresearch/stem-fission</link>
-      <guid isPermaLink="false">235213c1a06ef9f3</guid>
-      <pubDate>Mon, 28 Dec 2026 21:28:47 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Meta 研究团队开源音乐源分离模型 Stem Fission，为音频 AI 领域提供新的分离方案。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：在 GitHub 发布该模型代码，实现从混合音乐中分离出独立音源（stems）。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合音乐制作、remix、音频分析及源分离研究者，可直接从仓库获取使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/facebookresearch/stem-fission'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Learn to crew and skipper a yacht - theory and 3D simulated exercises</title>
-      <link>https://yacht-simulator.up.railway.app</link>
-      <guid isPermaLink="false">db9ca6b74b9cce01</guid>
-      <pubDate>Mon, 28 Dec 2026 20:35:37 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：用在线 3D 模拟降低游艇驾驶学习门槛，可在虚拟环境中先行练习操船。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：上线浏览器版游艇模拟器，结合理论讲解与 3D 模拟练习两种学习方式。</p>
-<p style='margin:4px 0'><strong>用途</strong>：想学习担任船长或船员角色的新手，打开网页即可进行模拟操船训练。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://yacht-simulator.up.railway.app'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Weight-space pruning - LLM agents prune models by editing weights</title>
-      <link>https://research.bioscope.ai/posts/agentic-weight-space-pruning/</link>
-      <guid isPermaLink="false">593cd3d4503bc7ee</guid>
-      <pubDate>Mon, 28 Dec 2026 20:29:28 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：让 LLM 智能体直接在权重空间执行剪枝，为模型压缩提供了一条自动化、智能体驱动的新路径。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：展示了一种&quot;智能体权重空间剪枝&quot;方法，由 LLM 智能体通过直接编辑模型权重来完成剪枝。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合关注模型压缩、部署小型化及 LLM 智能体应用的工程师与研究者参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://research.bioscope.ai/posts/agentic-weight-space-pruning/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+      <title>[HN Show] Show HN: Uncraq – Put Humpty Dumpty back together with AI in the browser</title>
+      <link>https://omalled.com/projects/apps/uncraq/</link>
+      <guid isPermaLink="false">71e94624ec551d50</guid>
+      <pubDate>Tue, 29 Dec 2026 00:28:19 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：展示纯浏览器端 AI 的实际应用潜力，无需后端或安装即可完成“复原/修复”类任务，代表轻量本地 AI 工具的探索方向。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：发布 Uncraq，一款在浏览器中用 AI 实现“把摔碎的蛋重新拼好”式修复/重组功能的网页应用。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合想零门槛体验浏览器端 AI 修复能力的用户与 HN 早期尝鲜者，打开网页即可试用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://omalled.com/projects/apps/uncraq/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
   </channel>
 </rss>

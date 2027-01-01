@@ -5,7 +5,7 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml</link>
     <description>Hugging Face Daily Papers + HF Blog + OpenAI / Anthropic / Qwen / DeepSeek / Google AI / xAI 官方动态</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 01 Jan 2027 09:55:59 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 12:56:55 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>[xAI] Grok 5 is built for hard problems in engineering, math, and science, from chip design and vehicle si...</title>
@@ -52,6 +52,26 @@
 <p style='margin:4px 0'><strong>做了什么</strong>：提出 DreamOne 框架，利用统一 WAM 的视频生成与理解能力做自我奖励的“视频做梦”，以想象视频评估并改进动作预测。</p>
 <p style='margin:4px 0'><strong>用途</strong>：面向机器人动作生成与任务泛化场景，值得具身智能、世界模型方向的研究者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.51192'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.51192 · upvotes=21
 We aim to unlock the full potential of world-action models (WAMs) in transferring their rich video knowledge of physical interactions and language grounding to robotic actions, particularly for generalization to unseen tasks. Our approach builds on two insights: (1) adapting WAMs to imagine successful video futures can also improve their action predictions, and (2) the correctness of imagined videos is easier to assess than that of actions, as it can be directly evaluated through multimodal understanding without physical execution. Building on these insights, we present DreamOne, a test-time self-improvement framework that leverages the video generation and understanding capabilities of unified WAMs for self-rewarded video dreaming. Specifically, DreamOne generates imagined future trajecto</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers (↑18)</title>
+      <link>https://huggingface.co/papers/2612.51119</link>
+      <guid isPermaLink="false">51b0071cc2ff01cc</guid>
+      <pubDate>Wed, 30 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：失败轨迹只暴露问题却无正确示范，该工作让 VLA 策略能从失败中双向学习，提升后训练效率。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出 RoboITT 后训练法，重放失败轨迹两次：错误显现前主动接管学预防、错误发生时反应接管学恢复，掩蔽重放与缺陷段迭代训练。</p>
+<p style='margin:4px 0'><strong>用途</strong>：面向机器人 VLA 策略改进；RoboTwin 2.0 上两轮将 π₀.₅ 成功率提升至 83.28%（Clean）/57.14%（Random），并含实体验证。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.51119'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.51119 · upvotes=18
+A failed trial reveals where a vision-language-action (VLA) policy struggles but offers no example of a better action. We introduce RoboITT, a post-training method that replays a failed trial at two points. A proactive takeover teaches prevention before the first visible error. A reactive takeover teaches recovery at error onset. We reset and replay to the selected state. In simulation, the frozen policy or a program supplies new actions. On hardware, the policy or a human takes over. We mask replayed actions and local defects, train on the remaining segments alongside demonstrations and earlier corrections, and repeat with the updated policy. Across 50 RoboTwin 2.0 tasks, two rounds raise π_{0.5} success from 70.68% to 83.28% on Clean and from 43.74% to 57.14% on Random. On five physical </p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] The Return of Classical Operators: Medical Image Segmentation in the LLM Era (↑0)</title>
+      <link>https://huggingface.co/papers/2612.50249</link>
+      <guid isPermaLink="false">bda4164b955793ec</guid>
+      <pubDate>Wed, 30 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将分割知识从海量参数中的隐式表达转为显式公式，使决策可追溯、可修正，并用 LLM 破解经典算子依赖人工设计的瓶颈。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出 ReClassic 框架，把分割建模为算法搜索——由 LLM 引导在经典算子之上发现算法，各算法提取证据并形成区域。</p>
+<p style='margin:4px 0'><strong>用途</strong>：面向医学图像分割领域，适合寻求可解释、可修正分割方案的研究者与医疗 AI 开发者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.50249'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.50249 · upvotes=0
+Deep neural networks have dominated medical image segmentation for a decade, yet their segmentation knowledge is implicit in millions of parameters, making each decision difficult to trace and correct. Classical operators express this knowledge explicitly as formulas, but were set aside because every formula had to be designed by hand. We argue that they were constrained not only by their expressiveness, but also by slow human exploration, a bottleneck that large language models (LLMs) can now ease. To this end, we propose ReClassic, an LLM-guided segmentation framework that discovers algorithms from classical operators. Our contributions are threefold. (1) Segmentation as Algorithm Search: We formulate segmentation as algorithm search, where each algorithm extracts evidence, forms regions</p></div>]]></description>
     </item>
     <item>
       <title>[Hugging Face Blog] Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data</title>
@@ -239,6 +259,26 @@ Autoregressive video generators rely on previously generated frames to maintain 
 <p style='margin:4px 0'><strong>做了什么</strong>：提出面向LVLM的忠实token归因方法，按模型依赖程度对图像与提示token打分排序，高排名token被移除时回复似然下降更快。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适用于多模态模型调试与可信性分析，最值得从事LVLM可解释性研究的人关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2609.37656'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2609.37656 · upvotes=1
 Large vision-language models (LVLMs) exhibit strong reasoning capabilities, yet the visual and textual evidence supporting the generated responses remains difficult to identify. Faithful token attribution explains an LVLM&#x27;s response by assigning scores that rank image and prompt tokens by how much the model relies on them, such that removing higher-ranked tokens causes the likelihood of the generated response to drop more rapidly. However, existing token-attribution methods have been developed mainly for text-based language models, and our empirical study reveals two challenges when complex multimodal sources are involved. First, the joint image-text attribution can underrepresent visual evidence relative to text, obscuring the image regions supporting the response. Second, visual evidence</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Serbian Parliament 2013-2022: 2,150.7 Hours of Speech with the Time of Every Word and Every Letter (↑0)</title>
+      <link>https://huggingface.co/papers/2612.49429</link>
+      <guid isPermaLink="false">a9d2739cc64b2e67</guid>
+      <pubDate>Tue, 29 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：提供带词与字母级时间戳的2150.7小时塞尔维亚议会语音语料，显著扩充低资源语言的语音-文本对齐资源。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：整理419个会议日、457,865段语音并配官方速记文本，用免训练免GPU的ECA对齐器标注，仅保留词对齐率≥95%的日期。</p>
+<p style='margin:4px 0'><strong>用途</strong>：可与Serbian ParlaSpeech语料合并使用，适用于语音识别、强制对齐及议会话语研究，低资源语言研究者值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.49429'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.49429 · upvotes=0
+We present a set of 2,150.7 hours of Serbian parliamentary speech in 457,865 pieces, made from 419 sitting days of the National Assembly of the Republic of Serbia between 2013-08-30 and 2022-12-26. The set holds only days that are not in the Serbian ParlaSpeech corpus and keeps its columns, so the two can be used together. The text is the official stenographic record, or the text of ParlaMint for days whose record is not on the site of the Assembly. Text and sound are paired by the date of the sitting and aligned with the CAWN Etalon Aligner (ECA), which uses no trained model and no GPU; every word and every letter has a start and an end. A whole day is laid on its sound first, and a day goes on only if at least 95% of its words outside voting find a place. We describe what was left out an</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] HiBlock: Learning Hierarchical Block-Size Policy for Cross-Domain Generalisation in Diffusion Large Language Models (↑1)</title>
+      <link>https://huggingface.co/papers/2612.47860</link>
+      <guid isPermaLink="false">a4c2ddf28194d76c</guid>
+      <pubDate>Tue, 29 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：突破扩散语言模型固定块解码的单域局限，摆脱启发式外部规则，实现跨域自适应块长选择。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出HiBlock，学习层级化块尺寸策略，使模型显式习得跨域泛化的自适应分块能力。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于多域文本生成下优化dLLM解码效率；研究扩散语言模型解码策略者值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.47860'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.47860 · upvotes=1
+Recent advances in diffusion large language models (dLLMs) enable efficient block-based generation in single-domain settings, where blocks have fixed sizes and tokens within each block are denoised jointly. However, directly extending fixed-size block decoding to multi-domain scenarios is challenging because different domains naturally favour different block size strategies and no single size performs best across all domains. Recent adaptive block-size methods attempt to address this by adding heuristic rules that extend block boundaries to certain predefined tokens or newline characters. However, these methods rely on external rules and prompt-specific cues, thereby not enabling dLLMs to explicitly learn adaptive block-size selection ability for cross-domain generalisation. To address thi</p></div>]]></description>
     </item>
     <item>
       <title>[Google AI Blog] 60 of our biggest announcements in 2026</title>
@@ -556,46 +596,6 @@ Multi-robot manipulation requires robots to coordinate their actions while relia
 <p style='margin:4px 0'><strong>做了什么</strong>：用基础模型独立重建人体与物体并以单目深度对齐，自动标注145万张野外交互图，训练Crumble联合预测全身人体及物体。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适用于从单张野外图像重建人-物3D交互，适合需摆脱实验室数据限制的研究者与开发者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.44439'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.44439 · upvotes=0
 Images of people interacting with objects are abundant, yet their 3D annotations are scarce and mostly limited to lab captures. Existing approaches to 3D human-object interaction reconstruction either train on these constrained datasets and fail to generalize, or rely on foundation models for initialization followed by typically costly per-image optimization. Our key idea is to trade clean labels and test-time optimization for large-scale noisy supervision. We automatically annotate 1.45M diverse in-the-wild interactions with off-the-shelf foundation models that reconstruct humans and objects independently, and align them through monocular depth estimates. Individually, these labels can be noisy; at scale, they enable training our model &quot;Crumble&quot;, which jointly predicts whole-body human an</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex (↑36)</title>
-      <link>https://huggingface.co/papers/2612.44721</link>
-      <guid isPermaLink="false">31963f2ea258c707</guid>
-      <pubDate>Sun, 27 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：开源全双工语音到语音模型，让AI实时“边听边说”、可被打断，并能委托后台智能体执行任务。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：构建流式编码器+7.9B MoE Thinker（激活1.3B）+流式Talker；自推测解码降延迟，首帧约10ms。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用实时语音助手等交互场景；关注全双工语音、低延迟推理与智能体协作的开发者值得参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.44721'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.44721 · upvotes=36
-We introduce LLaDA3.0-Live, an open-source full-duplex speech-to-speech model integrating a streaming audio encoder, a 7.9B mixture-of-experts language backbone Thinker (1.3B active), and an expressive streaming audio decoder (Talker). Designed for real-time interaction, it aligns perception, generation, and delegation along a unified causal timeline to handle pauses, backchannels, and interruptions. For advanced delegation such as search and computer-use agents, it decouples dialogue from background execution and information integration. To reduce latency, Thinker jointly optimizes autoregressive and block diffusion objectives in a shared backbone for self-speculative decoding, while Talker achieves ~10~ms first-frame latency with fine-grained control over prosody, emotion, dialects, and </p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] WeTrain: Decoupling an Agent-Native Training Control Plane from Heterogeneous Execution Engines (↑1)</title>
-      <link>https://huggingface.co/papers/2612.45090</link>
-      <guid isPermaLink="false">9459389b1cbd67b9</guid>
-      <pubDate>Sun, 27 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将外部智能体对训练的干预从异构框架中解耦，为安全可控的智能体训练控制提供统一入口。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出控制平面分离智能体提议、策略校验与执行，以适配器契约限定可观测状态与许可干预，训练循环仍归框架掌控。</p>
-<p style='margin:4px 0'><strong>用途</strong>：揭示AdamW回滚污染动量、共享否决可保全状态等失效模式，适合跨框架安全接入训练智能体的研究者与团队。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.45090'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.45090 · upvotes=1
-Distributed training frameworks differ in when and how external agents can intervene in optimizer updates. We present WeTrain, a control plane that separates agent proposals, policy validation, and execution across heterogeneous training frameworks. A common adapter contract specifies observable state and permitted interventions while leaving the training loop, optimizer, and checkpoints under framework control. We analyze two failure modes of agent intervention. Under AdamW, restoring model parameters after a faulty update leaves both moment estimates contaminated. If all workers honor a shared veto before the update, parameters, moment estimates, and the optimizer step counter remain unchanged. For learning-rate control, we derive a necessary and sufficient condition for an absolute rang</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] C2A-Kernel-Bench: Benchmarking Continuous Kernel Evolution for CUDA-to-Ascend Migration (↑8)</title>
-      <link>https://huggingface.co/papers/2612.44332</link>
-      <guid isPermaLink="false">711142c01eeeedd7</guid>
-      <pubDate>Sun, 27 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将 CUDA 到昇腾的内核迁移建模为“持续内核演化”，为评估编码智能体依据硬件反馈持续优化提供客观测试床。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：构建基准，要求将 NVIDIA GPU 内核迁移至昇腾 910B3，在时限内通过剖析—优化—验证迭代，量化迁移时间、正确性与速度。</p>
-<p style='margin:4px 0'><strong>用途</strong>：用于测评与改进自动编码智能体的跨架构内核移植能力，适合 NPU 生态开发者与 Agent 研究者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.44332'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.44332 · upvotes=8
-Cross-architecture kernel migration requires both functional correctness and high performance. Adapting to architectural differences often involves repeated profiling, optimization, and validation on target hardware, a feedback-driven process we call Continuous Kernel Evolution. Autonomous coding agents offer a promising path to automating it. Continually refining optimization strategies from hardware feedback under time constraints is a hallmark of intelligence in coding agents, and with objectively measurable migration time, correctness, and speed, continuous kernel evolution provides a natural testbed for assessing this capability. Migrating kernels from NVIDIA GPUs to Huawei&#x27;s Ascend 910B3 NPUs exemplifies this challenge: moving from NVIDIA&#x27;s unified SIMT execution model to the Da Vinc</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] LEND: Ultra-Long-Context Speculative Decoding Needs Only One Reader (↑1)</title>
-      <link>https://huggingface.co/papers/2612.45079</link>
-      <guid isPermaLink="false">ee1a7ae3ebedef30</guid>
-      <pubDate>Sun, 27 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：突破投机解码草稿模型读不完长输入的限制，免长上下文训练即可覆盖 4K 至 1M token 场景。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出 LEND：草稿层近读最新 token，远上下文经冻结的目标注意力头副本读取目标 KV 缓存借得。</p>
-<p style='margin:4px 0'><strong>用途</strong>：不改动 DFlash、DSpark 等并行草稿器训练，适合超长文档生成加速，长上下文推理优化者值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.45079'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.45079 · upvotes=1
-In speculative decoding, a small drafter predicts several tokens ahead, and the target model checks them in one pass. On long inputs, attending to the whole input needs long-context training and a growing KV cache, while a sliding window drops the text before it. We find that the target, which has already read the whole input, can read for the drafter with one group of its attention heads: from 4K to 1M tokens, this group attends mostly to the sentence that holds the answer while the target writes it. From this finding, we build LEND (learn near, borrow far), in which draft layers attend to the latest tokens and borrow the far context through frozen copies of these heads, which read the target&#x27;s KV cache. LEND leaves the training of parallel drafters such as DFlash and DSpark unchanged: tr</p></div>]]></description>
     </item>
   </channel>
 </rss>

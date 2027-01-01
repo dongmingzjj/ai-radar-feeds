@@ -5,8 +5,44 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml</link>
     <description>Trendshift 实时趋势/Signal + GitHub Trending + 近 30 天新热 AI 仓库 + HelloGitHub</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 01 Jan 2027 09:55:59 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 12:56:55 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[GH Trending Daily] OpenBMB/MiniCPM-o (Python · 365 stars today)</title>
+      <link>https://github.com/OpenBMB/MiniCPM-o</link>
+      <guid isPermaLink="false">357cbd5c2f43193f</guid>
+      <pubDate>Fri, 01 Jan 2027 12:52:40 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：OpenBMB 的 MiniCPM-o 单日涨 365 星，是集感知、推理、交互于一体的多模态模型。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：Python 开源项目，实现边看、边听、边说，并同时思考与行动的实时多模态交互。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合搭建语音视觉助手、实时对话应用；关注多模态大模型的开发者值得留意。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/OpenBMB/MiniCPM-o'>查看原文 ↗</a></p><p style='margin:0'>Python · 365 stars today — See, listen, and speak while thinking and acting.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] AlexsJones/llmfit (Rust · 37 stars today)</title>
+      <link>https://github.com/AlexsJones/llmfit</link>
+      <guid isPermaLink="false">b8b07fb230676303</guid>
+      <pubDate>Fri, 01 Jan 2027 12:52:40 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：解决本地跑大模型时“哪个模型能在我的硬件上运行”的选型难题，减少盲目下载试错。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：用 Rust 打造的命令行工具，一条命令即可在数百个模型与提供商中匹配出适配本机硬件的方案。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合想在本地或自有硬件上运行 LLM 的开发者与爱好者，执行一条命令即可获得可运行模型匹配结果。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/AlexsJones/llmfit'>查看原文 ↗</a></p><p style='margin:0'>Rust · 37 stars today — Hundreds of models &amp; providers. One command to find what runs on your hardware.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] t8y2/motty (Go · 271 stars today)</title>
+      <link>https://github.com/t8y2/motty</link>
+      <guid isPermaLink="false">602618ad6eb15397</guid>
+      <pubDate>Fri, 01 Jan 2027 12:52:40 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将 SSH/SFTP/端口转发/VNC/RDP 与 AI 助手、MCP 集中于单一原生窗口，解决远程运维工具碎片化问题。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：用 Go 打造无 webview 的原生桌面应用，整合多种远程协议与 AI/MCP 能力，并支持经 Docker 在浏览器运行。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合集中管理远程服务器的开发者与运维人员，可直接装桌面端，或部署为浏览器版供团队使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/t8y2/motty'>查看原文 ↗</a></p><p style='margin:0'>Go · 271 stars today — SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] physicsdolphin/nv-uefi-unlocker (Rust · 1,568 stars today)</title>
+      <link>https://github.com/physicsdolphin/nv-uefi-unlocker</link>
+      <guid isPermaLink="false">234b4b91bdd699aa</guid>
+      <pubDate>Fri, 01 Jan 2027 12:52:40 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：在 UEFI 预驱动层面解锁 NVIDIA GPU（SS/ReBAR/GPC/TPC 等），绕过驱动限制，当日 1,568 星。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：用 Rust 实现 SEC2 scrubber→FWSEC/WPR2→签名 Booter 链路，并以 falcgen payload 实现任意 PLM 攻击。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于 Windows、Linux、Hackintosh 及一切 EFI 启动系统，已验证 RTX 20/30/40 与 GTX 16 系列大部分型号。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/physicsdolphin/nv-uefi-unlocker'>查看原文 ↗</a></p><p style='margin:0'>Rust · 1,568 stars today — UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -&gt; FWSEC/WPR2 -&gt; signed Booter -&gt; general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 &amp; GTX 16 Series.</p></div>]]></description>
+    </item>
     <item>
       <title>[Trendshift Daily] anomalyco/bleed</title>
       <link>https://github.com/anomalyco/bleed</link>
@@ -510,42 +546,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：OpenBMB 开源项目 VoxCPM 登上 Trendshift 每日趋势榜，是近期受关注的新仓库。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：原文仅含页面链接且正文缺失，未能提供项目内容或技术方案的描述。</p>
 <p style='margin:4px 0'><strong>用途</strong>：想了解详情需直接访问 GitHub 仓库查看 README；建议补充完整原文后重新生成导读。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/OpenBMB/VoxCPM'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] facebookresearch/stem-fission</title>
-      <link>https://github.com/facebookresearch/stem-fission</link>
-      <guid isPermaLink="false">90031714932884a1</guid>
-      <pubDate>Tue, 29 Dec 2026 00:39:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Meta 研究团队（facebookresearch）新开源项目，名称显示与 STEM（理工科）方向相关，值得关注。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：原文未提供实质介绍，仅可见项目名 stem-fission，具体方案需查阅仓库。</p>
-<p style='margin:4px 0'><strong>用途</strong>：对 STEM 研究感兴趣的开发者与研究者，可直接访问 GitHub 链接查看代码与文档。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/facebookresearch/stem-fission'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] LayoutXML/Umber-Finch-check</title>
-      <link>https://github.com/LayoutXML/Umber-Finch-check</link>
-      <guid isPermaLink="false">01eaeb9ab8a7f91f</guid>
-      <pubDate>Tue, 29 Dec 2026 00:39:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：LayoutXML/Umber-Finch-check 登上 Trendshift Daily 趋势榜，属近期受关注的开源仓库。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：原文仅含页面样式代码片段，未披露该项目的具体功能与技术细节。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合追踪趋势项目的开发者，可访问仓库链接查看完整介绍与源码。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/LayoutXML/Umber-Finch-check'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] therandomsecurityguy/signet</title>
-      <link>https://github.com/therandomsecurityguy/signet</link>
-      <guid isPermaLink="false">77dfe531471fd4b3</guid>
-      <pubDate>Tue, 29 Dec 2026 00:39:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：安全领域作者的 signet 项目登上 Trendshift 每日热榜，值得安全方向开发者关注。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：原文仅截取到页面样式代码，未含项目功能或技术方案描述，具体实现无法确认。</p>
-<p style='margin:4px 0'><strong>用途</strong>：建议直接访问 GitHub 链接查看 README；安全工具爱好者可优先留意该项目。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/therandomsecurityguy/signet'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] sharemarinehallway/Val-Menu</title>
-      <link>https://github.com/sharemarinehallway/Val-Menu</link>
-      <guid isPermaLink="false">e7929ea5dd19a847</guid>
-      <pubDate>Tue, 29 Dec 2026 00:39:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该项目登上 Trendshift 热榜，说明短期获得 GitHub 社区关注，值得跟踪。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：原文仅捕获到 HTML 片段，仓库 Val-Menu 的具体功能与技术方案无法确认。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合关注新热项目者优先收藏仓库，待 README 补全后再评估是否采用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/sharemarinehallway/Val-Menu'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
     </item>
   </channel>
 </rss>
