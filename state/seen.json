@@ -2507,6 +2507,17 @@
     "published": 1798570800.0,
     "ai_summary": "- **意义**：突破扩散语言模型固定块解码的单域局限，摆脱启发式外部规则，实现跨域自适应块长选择。\n- **做了什么**：提出HiBlock，学习层级化块尺寸策略，使模型显式习得跨域泛化的自适应分块能力。\n- **用途**：适用于多域文本生成下优化dLLM解码效率；研究扩散语言模型解码策略者值得关注。"
   },
+  "2c72551ba873251b": {
+    "guid": "2c72551ba873251b",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "PAVE: Paired Asymmetric Views for Efficient and Unified Medical Image Representation Learning (↑1)",
+    "link": "https://huggingface.co/papers/2612.49350",
+    "original_text": "arXiv:2612.49350 · upvotes=1\nDINOv3's multi-crop recipe makes its continued self-supervised learning (SSL) costly on high-resolution medical images. We introduce PAVE (Paired Asymmetric Views for Efficient continued SSL), which eliminates local crops and pairs a masked global view with an overlapping full-context view, reusing one grid of teacher patch targets for both. In the masked view, the student encodes only visible patches, and a lightweight predictor estimates prototype distributions for masked patches. In the full-context view, the student matches patch predictions to teacher targets interpolated at corresponding grid locations. Under frozen probing, PAVE significantly outperforms the DINOv3 recipe on all four single-modality benchmarks spanning MRI, CT, ultrasound, and chest X-ray, cutting peak GPU memory by",
+    "published": 1798570800.0,
+    "ai_summary": "- **意义**：DINOv3 多裁剪方法在高分辨率医学影像上做持续自监督学习成本高昂，PAVE 提供了更高效的统一表征学习替代路线。\n- **做了什么**：取消局部裁剪，将掩码全局视图与重叠全上下文视图配对并复用同一教师目标网格；学生仅编码可见 patch，轻量预测器估计掩码区域分布。\n- **用途**：面向 MRI、CT、超声、胸片医学影像表征学习；冻结探测下在四项单模态基准全面超越 DINOv3 方案，并显著降低峰值 GPU 显存。"
+  },
   "7f91282c29973598": {
     "guid": "7f91282c29973598",
     "source_id": "google-ai-blog",
@@ -4388,16 +4399,16 @@
     "published": 1797811200.0,
     "ai_summary": "- **意义**：OpenAI 推出最新专用网络安全模型，将 AI 能力延伸至漏洞研究等高敏感安全领域。\n- **做了什么**：发布 GPT-6.2 Cyber，聚焦漏洞研究与二进制逆向工程，并通过 Daybreak Red 提供早期访问。\n- **用途**：适合安全研究者用于漏洞分析与二进制逆向；有意者可关注 Daybreak Red 申请早期体验。"
   },
-  "3b9cdc4effb54f25": {
-    "guid": "3b9cdc4effb54f25",
-    "source_id": "anthropic-news",
-    "source_name": "Anthropic News",
-    "channel": "papers-models",
-    "title": "Updating Claude’s constitution",
-    "link": "https://www.anthropic.com/news/updating-claudes-constitution",
-    "original_text": "We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
-    "published": 1797811200.0,
-    "ai_summary": "- **意义**：宪法是约束 Claude 训练中性格与行为的准则文件，其更新直接影响模型行为导向，值得关注。\n- **做了什么**：Anthropic 更新了 Claude 的宪法，该文件描述了训练 Claude 时期望达成的性格与行为目标。\n- **用途**：供研究者与用户了解 Claude 的行为原则及 Anthropic 对齐方法的最新演进方向。"
+  "277e89ffdf4372d1": {
+    "guid": "277e89ffdf4372d1",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: I typeset 27,000 books to make a new literature archive",
+    "link": "https://whimsy.fm/archive",
+    "original_text": "Comments",
+    "published": 1798816295.0,
+    "ai_summary": "- **意义**：以重排版方式重建2.7万本书的文学档案库，为在线文学阅读提供新资源。\n- **做了什么**：作者亲自排版27,000本书籍，搭建线上文学档案馆 whimsy.fm/archive。\n- **用途**：文学爱好者与研究者可在该站在线浏览、阅读这批重新排版的书籍。"
   },
   "c4e60a28ee1a37d4": {
     "guid": "c4e60a28ee1a37d4",
@@ -4519,6 +4530,17 @@
     "original_text": "Comments",
     "published": 1798766258.0,
     "ai_summary": "- **意义**：无需实际打印即可在浏览器中直观检查切片结果，降低 3D 打印的试错成本。\n- **做了什么**：开发浏览器端可视化工具，将 3D 打印件与切片后的 G-code 以体素形式渲染查看。\n- **用途**：适合 3D 打印用户在打印前检查 G-code，网页即开即用，提供在线演示。"
+  },
+  "07e945a7f9f24c8f": {
+    "guid": "07e945a7f9f24c8f",
+    "source_id": "tldr-ai",
+    "source_name": "TLDR AI",
+    "channel": "ai-engineering",
+    "title": "Grok 5 🤖, ChatGPT uploads code 🧑‍💻, Neon 2 spotted 🕵️",
+    "link": "https://tldr.tech/ai/2027-01-01",
+    "original_text": "Grok 5 🤖, ChatGPT uploads code 🧑‍💻, Neon 2 spotted 🕵️",
+    "published": 1798761600.0,
+    "ai_summary": "- **意义**：xAI 旗舰模型 Grok 5 曝光，牵动前沿模型竞争格局，值得持续关注。\n  **做了什么**：TLDR AI 报道 Grok 5 相关动态，原文未披露参数、性能或发布细节。\n  **用途**：关注大模型进展与 xAI 生态的开发者、研究者可追踪后续消息。\n\n- **意义**：ChatGPT 支持上传代码，补齐编程场景的关键输入能力。\n  **做了什么**：报道称用户可向 ChatGPT 上传代码，具体限制与流程待官方说明。\n  **用途**：需要 AI 辅助阅读、审查、解释代码的开发者最有用。\n\n- **意义**：Neon 2 被目击曝光，或预示新品发布临近，信号意义大于内容本身。\n  **做了什么**：TLDR AI 仅提及 Neon 2 被“发现”，尚无规格或功能细节。\n  **用途**：关注云数据库与 AI 基础设施动向的团队宜留意官方动态。"
   },
   "5e60fb9edc63d2cc": {
     "guid": "5e60fb9edc63d2cc",
@@ -6576,27 +6598,5 @@
     "original_text": "Comments",
     "published": 1797865292.0,
     "ai_summary": "- **意义**：为同时使用 Mac 与 Windows 双电脑的用户提供软件级键鼠共享方案，免购置硬件 KVM 切换器。\n- **做了什么**：作者在 GitHub 开源 DuoInput，实现一套键盘和鼠标在 Mac 与 Windows 两台电脑间共用。\n- **用途**：适合双机办公、跨平台开发者等用户，可从 GitHub 获取并替代物理切换硬件。"
-  },
-  "d81bb6abc0872dc9": {
-    "guid": "d81bb6abc0872dc9",
-    "source_id": "hn-show",
-    "source_name": "HN Show",
-    "channel": "ai-engineering",
-    "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
-    "link": "https://sparcero.com/apis/eu-uk-exchanges/",
-    "original_text": "Comments",
-    "published": 1797843301.0,
-    "ai_summary": "- **意义**：借欧盟 MiFID II 强制交易所免费公开行情的规定，让欧洲股票价格数据可零成本获取。\n- **做了什么**：发布一个覆盖欧盟及英国交易所的免费股票价格 API，数据源自监管要求公开的行情。\n- **用途**：适合个人开发者、量化爱好者及低成本项目调用欧洲股价数据，替代付费行情订阅。"
-  },
-  "7523c03c08f0f76d": {
-    "guid": "7523c03c08f0f76d",
-    "source_id": "hn-show",
-    "source_name": "HN Show",
-    "channel": "ai-engineering",
-    "title": "Show HN: Hermes Studio (3D DES, crowd, and experimental fire/smoke simulator)",
-    "link": "https://github.com/SouKot/HERMES-Studio",
-    "original_text": "Comments",
-    "published": 1797834975.0,
-    "ai_summary": "- **意义**：开源的 3D 离散事件仿真工具，将人群与火灾/烟雾模拟集成于一体，较为少见。\n- **做了什么**：构建了支持 3D 可视化的 DES 环境，包含人群模拟及实验性的火焰烟雾效果。\n- **用途**：适合疏散演练、场地规划及仿真教学演示；开发者和安全研究人员可在 GitHub 试用。"
   }
 }

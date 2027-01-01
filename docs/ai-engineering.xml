@@ -5,8 +5,17 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml</link>
     <description>Simon Willison / Lil'Log / Anthropic Eng / DeepMind / Google Research / BAIR / TLDR AI / Ollama / HN / r/LocalLLaMA</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 01 Jan 2027 12:56:55 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 15:58:06 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[HN Show] Show HN: I typeset 27,000 books to make a new literature archive</title>
+      <link>https://whimsy.fm/archive</link>
+      <guid isPermaLink="false">277e89ffdf4372d1</guid>
+      <pubDate>Fri, 01 Jan 2027 15:11:35 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：以重排版方式重建2.7万本书的文学档案库，为在线文学阅读提供新资源。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：作者亲自排版27,000本书籍，搭建线上文学档案馆 whimsy.fm/archive。</p>
+<p style='margin:4px 0'><strong>用途</strong>：文学爱好者与研究者可在该站在线浏览、阅读这批重新排版的书籍。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://whimsy.fm/archive'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[HN Show] Show HN: Porthog – See what's running on your localhost ports</title>
       <link>https://github.com/sutharjay1/porthog</link>
@@ -105,6 +114,21 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：无需实际打印即可在浏览器中直观检查切片结果，降低 3D 打印的试错成本。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：开发浏览器端可视化工具，将 3D 打印件与切片后的 G-code 以体素形式渲染查看。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合 3D 打印用户在打印前检查 G-code，网页即开即用，提供在线演示。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://stephenwil.github.io/voxel-viewer/?demo=gcode'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[TLDR AI] Grok 5 🤖, ChatGPT uploads code 🧑‍💻, Neon 2 spotted 🕵️</title>
+      <link>https://tldr.tech/ai/2027-01-01</link>
+      <guid isPermaLink="false">07e945a7f9f24c8f</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：xAI 旗舰模型 Grok 5 曝光，牵动前沿模型竞争格局，值得持续关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：TLDR AI 报道 Grok 5 相关动态，原文未披露参数、性能或发布细节。</p>
+<p style='margin:4px 0'><strong>用途</strong>：关注大模型进展与 xAI 生态的开发者、研究者可追踪后续消息。</p>
+<p style='margin:4px 0'><strong>意义</strong>：ChatGPT 支持上传代码，补齐编程场景的关键输入能力。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：报道称用户可向 ChatGPT 上传代码，具体限制与流程待官方说明。</p>
+<p style='margin:4px 0'><strong>用途</strong>：需要 AI 辅助阅读、审查、解释代码的开发者最有用。</p>
+<p style='margin:4px 0'><strong>意义</strong>：Neon 2 被目击曝光，或预示新品发布临近，信号意义大于内容本身。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：TLDR AI 仅提及 Neon 2 被“发现”，尚无规格或功能细节。</p>
+<p style='margin:4px 0'><strong>用途</strong>：关注云数据库与 AI 基础设施动向的团队宜留意官方动态。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：TLDR AI）· <a href='https://tldr.tech/ai/2027-01-01'>查看原文 ↗</a></p><p style='margin:0'>Grok 5 🤖, ChatGPT uploads code 🧑‍💻, Neon 2 spotted 🕵️</p></div>]]></description>
     </item>
     <item>
       <title>[Simon Willison] unkernel</title>
@@ -528,24 +552,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将 OKLCH、APCA 等现代色彩标准与 Tailwind v4 令牌结合，降低可访问配色门槛。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：推出 Analogous Colors 在线色彩工作室，基于 OKLCH 与 APCA 生成 Tailwind v4 色彩令牌。</p>
 <p style='margin:4px 0'><strong>用途</strong>：前端开发者与设计师可用其快速产出高对比、可访问且兼容 Tailwind v4 的配色方案。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://analogouscolor.com/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Uncraq: Put Humpty Dumpty back together with AI in the browser</title>
-      <link>https://omalled.com/projects/apps/uncraq/</link>
-      <guid isPermaLink="false">ca9d0b602f02fd49</guid>
-      <pubDate>Tue, 29 Dec 2026 00:28:19 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：一个在浏览器内直接运行 AI 修复“破碎”内容的趣味项目，展示了轻量级 Web 端 AI 应用的可行性与创造力。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：发布 Uncraq 网页应用，以“把碎掉的 Humpty Dumpty 重新拼好”为创意，用 AI 在浏览器中复原破损对象。</p>
-<p style='margin:4px 0'><strong>用途</strong>：想体验或学习浏览器端 AI 实现的开发者与普通用户，打开链接即可试用，无需安装额外软件。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://omalled.com/projects/apps/uncraq/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Uncraq – Put Humpty Dumpty back together with AI in the browser</title>
-      <link>https://omalled.com/projects/apps/uncraq/</link>
-      <guid isPermaLink="false">71e94624ec551d50</guid>
-      <pubDate>Tue, 29 Dec 2026 00:28:19 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：展示纯浏览器端 AI 的实际应用潜力，无需后端或安装即可完成“复原/修复”类任务，代表轻量本地 AI 工具的探索方向。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：发布 Uncraq，一款在浏览器中用 AI 实现“把摔碎的蛋重新拼好”式修复/重组功能的网页应用。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合想零门槛体验浏览器端 AI 修复能力的用户与 HN 早期尝鲜者，打开网页即可试用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://omalled.com/projects/apps/uncraq/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
   </channel>
 </rss>

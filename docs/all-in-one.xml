@@ -5,8 +5,17 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml</link>
     <description>精选 AI 一手信源与趋势仓库订阅源（Trendshift / GitHub Trending / HF Daily Papers / 模型与工程博客），每条保留原文并附 GLM-5.3-Flash 结构化中文导读。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 01 Jan 2027 12:56:55 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 15:58:06 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[HN Show] Show HN: I typeset 27,000 books to make a new literature archive</title>
+      <link>https://whimsy.fm/archive</link>
+      <guid isPermaLink="false">277e89ffdf4372d1</guid>
+      <pubDate>Fri, 01 Jan 2027 15:11:35 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：以重排版方式重建2.7万本书的文学档案库，为在线文学阅读提供新资源。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：作者亲自排版27,000本书籍，搭建线上文学档案馆 whimsy.fm/archive。</p>
+<p style='margin:4px 0'><strong>用途</strong>：文学爱好者与研究者可在该站在线浏览、阅读这批重新排版的书籍。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://whimsy.fm/archive'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[GH Trending Daily] OpenBMB/MiniCPM-o (Python · 365 stars today)</title>
       <link>https://github.com/OpenBMB/MiniCPM-o</link>
@@ -240,6 +249,21 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该项目登上 Trendshift Daily 趋势榜，但原文正文缺失，热度缘由有待核实。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：原文仅含网页样式代码片段，未提供任何功能、技术方案或改动说明。</p>
 <p style='margin:4px 0'><strong>用途</strong>：想了解 odysseus-dev/odysseus 详情者，请直接访问 GitHub 仓库查看。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/odysseus-dev/odysseus'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[TLDR AI] Grok 5 🤖, ChatGPT uploads code 🧑‍💻, Neon 2 spotted 🕵️</title>
+      <link>https://tldr.tech/ai/2027-01-01</link>
+      <guid isPermaLink="false">07e945a7f9f24c8f</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：xAI 旗舰模型 Grok 5 曝光，牵动前沿模型竞争格局，值得持续关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：TLDR AI 报道 Grok 5 相关动态，原文未披露参数、性能或发布细节。</p>
+<p style='margin:4px 0'><strong>用途</strong>：关注大模型进展与 xAI 生态的开发者、研究者可追踪后续消息。</p>
+<p style='margin:4px 0'><strong>意义</strong>：ChatGPT 支持上传代码，补齐编程场景的关键输入能力。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：报道称用户可向 ChatGPT 上传代码，具体限制与流程待官方说明。</p>
+<p style='margin:4px 0'><strong>用途</strong>：需要 AI 辅助阅读、审查、解释代码的开发者最有用。</p>
+<p style='margin:4px 0'><strong>意义</strong>：Neon 2 被目击曝光，或预示新品发布临近，信号意义大于内容本身。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：TLDR AI 仅提及 Neon 2 被“发现”，尚无规格或功能细节。</p>
+<p style='margin:4px 0'><strong>用途</strong>：关注云数据库与 AI 基础设施动向的团队宜留意官方动态。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：TLDR AI）· <a href='https://tldr.tech/ai/2027-01-01'>查看原文 ↗</a></p><p style='margin:0'>Grok 5 🤖, ChatGPT uploads code 🧑‍💻, Neon 2 spotted 🕵️</p></div>]]></description>
     </item>
     <item>
       <title>[Simon Willison] unkernel</title>
@@ -891,24 +915,6 @@ Deep neural networks have dominated medical image segmentation for a decade, yet
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Hugging Face 提出让 AI 智能体标准化发现、接入全球开放数据的方案，有望成为智能体数据互通的基础设施。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：发布 Agentic Resource Discovery 1.0 及 Banyan，目标是将智能体与世界开放数据资源相连接。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合需要为智能体接入开放数据集/资源的开发者，关注其接入方式与生态整合。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Hugging Face Blog）· <a href='https://huggingface.co/blog/agentic-resource-discovery'>查看原文 ↗</a></p><p style='margin:0'>Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World&#x27;s Open Data</p></div>]]></description>
-    </item>
-    <item>
-      <title>[TLDR AI] Gemini code stolen 🔓, pass@k effectiveness 🧠, predictions for 2027 🔮</title>
-      <link>https://tldr.tech/ai/2026-12-30</link>
-      <guid isPermaLink="false">862435f392c3e884</guid>
-      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：同期覆盖模型安全、评测方法论与趋势三大主题：Gemini 代码疑似遭窃、pass@k 指标有效性存疑、2027 年前瞻。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：报道 Gemini 代码遭泄露事件，分析 pass@k 评估指标的局限与适用边界，并给出对 2027 年的行业预测。</p>
-<p style='margin:4px 0'><strong>用途</strong>：关注大模型安全、基准评测与中长期趋势的从业者可快速把握动态，细节需参阅原文。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：TLDR AI）· <a href='https://tldr.tech/ai/2026-12-30'>查看原文 ↗</a></p><p style='margin:0'>Gemini code stolen 🔓, pass@k effectiveness 🧠, predictions for 2027 🔮</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Simon Willison] Datasette video advent calendar retrospective</title>
-      <link>https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/</link>
-      <guid isPermaLink="false">fbea2105b24ee690</guid>
-      <pubDate>Tue, 29 Dec 2026 20:24:35 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：视频演示填补文档空白，弥补新功能仅靠 README、发布说明和博客记录的不足。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：12月1–25日每日发布一条短视频演示 Datasette 生态新功能，共25条（作者录22条），并用编码代理辅助剪辑、构建注释字幕。</p>
-<p style='margin:4px 0'><strong>用途</strong>：开源维护者可借鉴“降临日历”形式做功能推广，其录制剪辑经验与复盘教训尤具参考价值。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/'>查看原文 ↗</a></p><p style='margin:0'>From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here&#x27;s a retrospective on the Datasette advent calendar project. Project goals Big feature launches Alex Garcia&#x27;s video contributions Recording and editing the videos Using coding agents to edit video Building the annotated transcripts Recovering a crashed Descript session By the numbers Lessons for next year Project goals I had two goals in mind when I decided to take on this project. The first was to fill a sizable gap in Datasette&#x27;s documentation: we shipped a lot of stuff this year, but most of it is documented just as README updates, release notes, and the occasional blog post. Part of building software is explaining what you&#x27;ve built and video demos are an</p></div>]]></description>
     </item>
   </channel>
 </rss>

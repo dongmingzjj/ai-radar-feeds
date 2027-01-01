@@ -5,7 +5,7 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml</link>
     <description>Hugging Face Daily Papers + HF Blog + OpenAI / Anthropic / Qwen / DeepSeek / Google AI / xAI 官方动态</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 01 Jan 2027 12:56:55 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 15:58:06 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>[xAI] Grok 5 is built for hard problems in engineering, math, and science, from chip design and vehicle si...</title>
@@ -279,6 +279,16 @@ We present a set of 2,150.7 hours of Serbian parliamentary speech in 457,865 pie
 <p style='margin:4px 0'><strong>做了什么</strong>：提出HiBlock，学习层级化块尺寸策略，使模型显式习得跨域泛化的自适应分块能力。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适用于多域文本生成下优化dLLM解码效率；研究扩散语言模型解码策略者值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.47860'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.47860 · upvotes=1
 Recent advances in diffusion large language models (dLLMs) enable efficient block-based generation in single-domain settings, where blocks have fixed sizes and tokens within each block are denoised jointly. However, directly extending fixed-size block decoding to multi-domain scenarios is challenging because different domains naturally favour different block size strategies and no single size performs best across all domains. Recent adaptive block-size methods attempt to address this by adding heuristic rules that extend block boundaries to certain predefined tokens or newline characters. However, these methods rely on external rules and prompt-specific cues, thereby not enabling dLLMs to explicitly learn adaptive block-size selection ability for cross-domain generalisation. To address thi</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] PAVE: Paired Asymmetric Views for Efficient and Unified Medical Image Representation Learning (↑1)</title>
+      <link>https://huggingface.co/papers/2612.49350</link>
+      <guid isPermaLink="false">2c72551ba873251b</guid>
+      <pubDate>Tue, 29 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：DINOv3 多裁剪方法在高分辨率医学影像上做持续自监督学习成本高昂，PAVE 提供了更高效的统一表征学习替代路线。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：取消局部裁剪，将掩码全局视图与重叠全上下文视图配对并复用同一教师目标网格；学生仅编码可见 patch，轻量预测器估计掩码区域分布。</p>
+<p style='margin:4px 0'><strong>用途</strong>：面向 MRI、CT、超声、胸片医学影像表征学习；冻结探测下在四项单模态基准全面超越 DINOv3 方案，并显著降低峰值 GPU 显存。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.49350'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.49350 · upvotes=1
+DINOv3&#x27;s multi-crop recipe makes its continued self-supervised learning (SSL) costly on high-resolution medical images. We introduce PAVE (Paired Asymmetric Views for Efficient continued SSL), which eliminates local crops and pairs a masked global view with an overlapping full-context view, reusing one grid of teacher patch targets for both. In the masked view, the student encodes only visible patches, and a lightweight predictor estimates prototype distributions for masked patches. In the full-context view, the student matches patch predictions to teacher targets interpolated at corresponding grid locations. Under frozen probing, PAVE significantly outperforms the DINOv3 recipe on all four single-modality benchmarks spanning MRI, CT, ultrasound, and chest X-ray, cutting peak GPU memory by</p></div>]]></description>
     </item>
     <item>
       <title>[Google AI Blog] 60 of our biggest announcements in 2026</title>
@@ -586,16 +596,6 @@ Image models can now animate: they draw the frames of a motion on one sprite she
 <p style='margin:4px 0'><strong>做了什么</strong>：提出共享预测 Brain 与个体 Action Experts 解耦协调与控制；Brain 基于全员观测与语言指令，对齐未来多视角 3D 特征预测协作未来。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适用需语言指令驱动的多机器人协同操作任务；多机器人协调与具身智能方向研究者值得关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.45387'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.45387 · upvotes=8
 Multi-robot manipulation requires robots to coordinate their actions while reliably performing their individual operations. Existing approaches often face a trade-off between decentralized policies that preserve per-robot controllers but lack global coordination context, and centralized policies that model team interactions but tightly couple coordination with joint action generation. In this paper, we introduce a multi-robot manipulation framework built on the principle of Look Ahead Together, Act Locally. Our method separates coordination from control through a shared predictive Brain and individual Action Experts. Given all robots&#x27; observations and a language instruction, the Brain learns a shared prediction of the collaborative future through alignment with future multi-view 3D feature</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Crumble: Large-Scale Pretraining for Human-Object Interaction Reconstruction (↑0)</title>
-      <link>https://huggingface.co/papers/2612.44439</link>
-      <guid isPermaLink="false">8c2972c93780dc3b</guid>
-      <pubDate>Sun, 27 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：以大规模噪声监督替代稀缺3D标注与逐图优化，突破人-物交互重建泛化瓶颈。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：用基础模型独立重建人体与物体并以单目深度对齐，自动标注145万张野外交互图，训练Crumble联合预测全身人体及物体。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用于从单张野外图像重建人-物3D交互，适合需摆脱实验室数据限制的研究者与开发者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.44439'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.44439 · upvotes=0
-Images of people interacting with objects are abundant, yet their 3D annotations are scarce and mostly limited to lab captures. Existing approaches to 3D human-object interaction reconstruction either train on these constrained datasets and fail to generalize, or rely on foundation models for initialization followed by typically costly per-image optimization. Our key idea is to trade clean labels and test-time optimization for large-scale noisy supervision. We automatically annotate 1.45M diverse in-the-wild interactions with off-the-shelf foundation models that reconstruct humans and objects independently, and align them through monocular depth estimates. Individually, these labels can be noisy; at scale, they enable training our model &quot;Crumble&quot;, which jointly predicts whole-body human an</p></div>]]></description>
     </item>
   </channel>
 </rss>
