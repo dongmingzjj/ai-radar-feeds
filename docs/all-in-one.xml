@@ -5,8 +5,89 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml</link>
     <description>精选 AI 一手信源与趋势仓库订阅源（Trendshift / GitHub Trending / HF Daily Papers / 模型与工程博客），每条保留原文并附 GLM-5.3-Flash 结构化中文导读。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 01 Jan 2027 00:54:33 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 03:55:35 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Trendshift Daily] Accio-org/SkyCUA</title>
+      <link>https://github.com/Accio-org/SkyCUA</link>
+      <guid isPermaLink="false">b4ee4355eb33494b</guid>
+      <pubDate>Fri, 01 Jan 2027 03:50:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：仅能确认 Accio-org 组织发布了 SkyCUA 仓库，正文无有效信息，实际价值需进一步核实。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文只包含页面残留的 HTML 片段，未披露任何功能、技术方案或改动点。</p>
+<p style='margin:4px 0'><strong>用途</strong>：对 Accio-org 感兴趣者可访问仓库链接查看 README 了解详情。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/Accio-org/SkyCUA'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] Jackwebs77/flashloan-arbitrage-bot</title>
+      <link>https://github.com/Jackwebs77/flashloan-arbitrage-bot</link>
+      <guid isPermaLink="false">ef36200d3e59cd3e</guid>
+      <pubDate>Fri, 01 Jan 2027 03:50:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：闪电贷套利机器人开源实现进入趋势榜，反映 DeFi 自动化套利持续受关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：GitHub 仓库 Jackwebs77/flashloan-arbitrage-bot，原文摘要未提供具体实现细节。</p>
+<p style='margin:4px 0'><strong>用途</strong>：供 DeFi 套利研究者与合约开发者参考，部署前需自行审计代码与风险。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/Jackwebs77/flashloan-arbitrage-bot'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] mino-minomushi/NatuPy</title>
+      <link>https://github.com/mino-minomushi/NatuPy</link>
+      <guid isPermaLink="false">2a08792be6f4cd5a</guid>
+      <pubDate>Fri, 01 Jan 2027 03:50:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：mino-minomushi 的 NatuPy 登上 Trendshift Daily 榜单，是近期获关注的 GitHub 开源项目。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文仅含仓库链接，无功能或技术描述，项目具体内容暂不可知。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合追踪 GitHub 热门项目的开发者；详情需访问仓库链接确认。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/mino-minomushi/NatuPy'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] openai/math</title>
+      <link>https://github.com/openai/math</link>
+      <guid isPermaLink="false">413f955ecc00e262</guid>
+      <pubDate>Fri, 01 Jan 2027 03:50:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：OpenAI 在 GitHub 上线名为 math 的仓库并进入趋势榜，方向指向数学领域。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文仅提供仓库链接，未含具体技术细节，内容需访问仓库确认。</p>
+<p style='margin:4px 0'><strong>用途</strong>：追踪 OpenAI 数学方向产出的开发者与研究者可直接查看该仓库。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/openai/math'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] destacalestari56/wan-motion-review</title>
+      <link>https://github.com/destacalestari56/wan-motion-review</link>
+      <guid isPermaLink="false">0eba4451c22d1311</guid>
+      <pubDate>Fri, 01 Jan 2027 03:50:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Trendshift 每日榜单收录的 GitHub 仓库，标题指向 wan-motion 评测，可能涉及 Wan 视频模型动态能力，值得关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：来源正文仅为截断的页面代码，仓库具体内容与技术方案未披露，无法确认改动点。</p>
+<p style='margin:4px 0'><strong>用途</strong>：想了解 wan-motion 评测详情的用户可访问 GitHub 链接自行查看仓库实际内容。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/destacalestari56/wan-motion-review'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: I Made an Application Development Framework for Rust</title>
+      <link>https://github.com/xuckless/parallax</link>
+      <guid isPermaLink="false">0b658c4f1c7275f0</guid>
+      <pubDate>Fri, 01 Jan 2027 02:57:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Rust 生态新增一个应用开发框架选项，为寻求替代方案的 Rust 开发者提供参考。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：作者独立开发并开源了 Parallax，一个面向 Rust 的应用程序开发框架，发布在 GitHub。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合想评估新 Rust 框架的开发者，可直接访问仓库查看源码与文档了解详情。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/xuckless/parallax'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Convert raster images to editable SVGs in the browser – VectorRabbit</title>
+      <link>https://off-by-some.github.io/VectorRabbit/</link>
+      <guid isPermaLink="false">c4861ec258e786b7</guid>
+      <pubDate>Fri, 01 Jan 2027 01:48:44 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：位图转矢量常需桌面软件，该项目将矢量化搬进浏览器，降低使用门槛。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：开发 VectorRabbit 网页应用，在浏览器中将栅格图像转换为可编辑的 SVG。</p>
+<p style='margin:4px 0'><strong>用途</strong>：设计师或开发者可打开网页即用，快速把位图素材转为可编辑矢量图。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://off-by-some.github.io/VectorRabbit/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Simon Willison] Quoting Ben Collins</title>
+      <link>https://simonwillison.net/2027/Jan/1/ben-collins/</link>
+      <guid isPermaLink="false">b9117d9ebd40926d</guid>
+      <pubDate>Fri, 01 Jan 2027 01:39:12 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：在外界普遍负面、创作者易被批评淹没的环境里，一句真诚感谢可能是让对方坚持下去的关键力量。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：Ben Collins 分享其新年决心：凡文章、歌曲、画作等作品真正打动自己，就主动联系作者致谢，多数人回应且深受鼓舞。</p>
+<p style='margin:4px 0'><strong>用途</strong>：人人可实践——喜欢某作品就大方告知作者；最值得内容创作者与受众关注，感谢免费且回报巨大。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2027/Jan/1/ben-collins/'>查看原文 ↗</a></p><p style='margin:0'>The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I&#x27;d make a real effort to reach out to that person and let them know it made my life better. Many responded. It always made their day. A lot of people assume people making stuff are constantly getting drowned in compliments. It&#x27;s actually a pretty negative world out there recently! You could really convince somebody to keep going. Compliments are free, give them away liberally. — Ben Collins Tags: ben-collins</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Voxel Viewer – Inspect 3D prints and sliced G-code as voxels in browser</title>
+      <link>https://stephenwil.github.io/voxel-viewer/?demo=gcode</link>
+      <guid isPermaLink="false">7169b9eafe9b8517</guid>
+      <pubDate>Fri, 01 Jan 2027 01:17:38 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：无需实际打印即可在浏览器中直观检查切片结果，降低 3D 打印的试错成本。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：开发浏览器端可视化工具，将 3D 打印件与切片后的 G-code 以体素形式渲染查看。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合 3D 打印用户在打印前检查 G-code，网页即开即用，提供在线演示。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://stephenwil.github.io/voxel-viewer/?demo=gcode'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[Trendshift Daily] soxoj/maigret</title>
       <link>https://github.com/soxoj/maigret</link>
@@ -804,6 +885,26 @@ Hand pose estimation enables users to interact with wearable devices such as sma
 AI agents built on large language models (LLMs) stop to ask clarifying questions when a request is underspecified. Often the question is a multiple-choice menu. The agent writes the options itself, usually puts its favourite first, and may mark it as recommended. So is the agent asking or confirming? We study the answers to 21,289 such questions that agents put to more than 3,000 people in two public logs, SWE-chat and Agent Arena. Developers working with coding agents take the agent&#x27;s first option in 59% of the questions. They answer something else in 31% and leave 10% open. For general users, the three shares are 33%, 46% and 21%. We then give a sample of the same questions to LLM-based user simulators. People often leave the menu: they type their own answer or give none. Developers do s</p></div>]]></description>
     </item>
     <item>
+      <title>[HF Daily Papers] Compiling Omni-Modality via Unified Programmatic Representation (↑1)</title>
+      <link>https://huggingface.co/papers/2612.48314</link>
+      <guid isPermaLink="false">fbe6fa70ba84ef95</guid>
+      <pubDate>Tue, 29 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：破解全模态模型中理解与生成语义错位、跨模态信息易丢失的核心问题。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出UniPR，将全模态内容编译为理解与生成共享的可执行程序，声明层定义事实、实体、关系与时序事件，实现层渲染到各模态。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合构建需输入信息一致传递到任意模态输出的全模态系统的AI研究者与工程师。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.48314'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.48314 · upvotes=1
+Multimodal large language models are moving toward omni-modality, where a system comprehends and generates content across arbitrary combinations of modalities. This requires understanding and generation to work in synergy, so that content inferred from the inputs carries over into every output. However, unified models leave the two semantically misaligned, while agentic systems connect them through prompts whose unspecified details are sampled from each generator&#x27;s learned distribution. To fill the gap, we introduce UniPR, a Unified Programmatic Representation that expresses omni-modal content as one executable program shared by understanding and generation. Its declarative layer specifies facts, entities, relations and timed events, which its realization layer renders in each modality thr</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Force-guided flow matching unlocks transition-state kinetics for heterogeneous catalyst discovery (↑1)</title>
+      <link>https://huggingface.co/papers/2612.48191</link>
+      <guid isPermaLink="false">f20572386a3a7420</guid>
+      <pubDate>Tue, 29 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：弥合多相催化剂动力学计算中“慢轨迹搜索”与“快无结构势垒回归”的割裂，为催化剂发现提供快速且含物理约束的过渡态动力学预测。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出物理在环生成框架 CatPass，基于 23.9 万条 CI-NEB 路径数据（3,296 个晶面、55 种元素），用 13.26M 参数的共享 O(3) 等变 Flow-DiT 骨干执行两次力引导流匹配，并在两轮间查询冻结原子间势。</p>
+<p style='margin:4px 0'><strong>用途</strong>：用于预测跨暴露晶面与竞争吸附位点的活化能垒，适合从事多相催化与高通量材料筛选的计算研究者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.48191'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.48191 · upvotes=1
+Heterogeneous catalyst discovery depends on activation barriers across thermodynamically exposed facets and competing active sites, yet computational kinetics remains split between slow trajectory searches and fast, structure-free barrier regressors. Here we introduce CatPass, a physics-in-the-loop generative framework trained on CatPass-239k, comprising 239,000 periodic climbing-image nudged elastic band (CI-NEB) pathways spanning 3,296 exposed intermetallic facets, four adsorption-site modes, 88 templates, and 55 elements. Extending weight-tied looping from reasoning and structural-biology transformers, CatPass-Unified (13.26M parameters) runs two flow-matching passes through one shared O(3)-equivariant (l_max = 2) Flow-DiT backbone, querying a frozen interatomic potential between passes</p></div>]]></description>
+    </item>
+    <item>
       <title>[HN Show] Show HN: Tilted Pint, a browser tribute to 1983's arcade game Ice Cold Beer</title>
       <link>https://tiltedpint.com/</link>
       <guid isPermaLink="false">b3e044d893db1ea8</guid>
@@ -820,105 +921,6 @@ AI agents built on large language models (LLMs) stop to ask clarifying questions
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将“操作系统”概念引入图像拼贴领域，是对图像组织与交互方式的实验性探索。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：Zyme-Research 在 GitHub 开源了 ZymeOS，一个以图像拼贴为核心的“操作系统”项目。</p>
 <p style='margin:4px 0'><strong>用途</strong>：对创意工具、图像管理或实验性界面感兴趣的开发者可查看仓库并参与讨论。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/Zyme-Research/ZymeOS'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] NarYuki/Droidmony</title>
-      <link>https://github.com/NarYuki/Droidmony</link>
-      <guid isPermaLink="false">467f6ca3f6c16d61</guid>
-      <pubDate>Tue, 29 Dec 2026 15:42:04 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该项目登上 Trendshift Daily 趋势榜，说明近期关注度上升，值得留意。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：原文仅余 HTML 片段、正文缺失，仅能确认这是 NarYuki 名下的 GitHub 仓库 Droidmony。</p>
-<p style='margin:4px 0'><strong>用途</strong>：具体功能不详，建议直接访问仓库链接查看 README 获取准确信息。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/NarYuki/Droidmony'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM</title>
-      <link>https://john-leitch.github.io/win31.html</link>
-      <guid isPermaLink="false">c4e9e52de7c8e830</guid>
-      <pubDate>Tue, 29 Dec 2026 15:16:26 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Windows 3.1 无需模拟器或虚拟机即可在 WebAssembly 中运行，突破传统复古系统体验方式。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：将 Windows 3.1 系统移植到 WebAssembly，浏览器中直接运行，无虚拟化层。</p>
-<p style='margin:4px 0'><strong>用途</strong>：浏览器打开链接即可体验，适合复古计算爱好者及 WebAssembly 技术关注者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://john-leitch.github.io/win31.html'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Browsernetes: k3s in WebAssembly, one Linux node per browser tab</title>
-      <link>https://github.com/michidk/browsernetes</link>
-      <guid isPermaLink="false">bf3081b82d0e58a2</guid>
-      <pubDate>Tue, 29 Dec 2026 15:00:08 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：把 Kubernetes 搬进浏览器，验证 WebAssembly 承载 Linux 节点的可行性，是云原生与 WASM 交叉的有趣实验。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：在浏览器标签页中以 WebAssembly 方式运行 k3s，每个标签页充当一个独立 Linux 节点。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合 K8s 学习实验、WASM 沙箱演示，值得云原生与前端技术爱好者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/michidk/browsernetes'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Google AI Blog] 60 of our biggest announcements in 2026</title>
-      <link>https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/</link>
-      <guid isPermaLink="false">7f91282c29973598</guid>
-      <pubDate>Tue, 29 Dec 2026 15:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Google 官方年度盘点，一文梳理 2026 年 60 项重大 AI 发布，是了解其全年 AI 战略布局的高效入口。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：按月份时间线汇总全年最重要发布，涵盖 Gemini 4、Gemini Omni、Pixel 11 等产品与模型更新。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合追踪 Google AI 产品节奏、撰写年度回顾或做行业与竞品分析的人快速检索与查阅。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Google AI Blog）· <a href='https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/'>查看原文 ↗</a></p><p style='margin:0'>A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Google AI Blog] The latest AI news we announced in December 2026</title>
-      <link>https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/</link>
-      <guid isPermaLink="false">f417329491a0c31d</guid>
-      <pubDate>Tue, 29 Dec 2026 15:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：谷歌官方月度汇总，集中盘点其 2026 年 12 月 AI 动态，是追踪谷歌 AI 战略的权威入口。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：谷歌在官网发布 December 2026 更新页，汇总当月各项 AI 新闻与产品进展。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合关注谷歌 AI 节奏的开发者、研究者与行业分析师快速浏览当月更新。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Google AI Blog）· <a href='https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/'>查看原文 ↗</a></p><p style='margin:0'>Here are Google’s latest AI updates from December 2026</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model</title>
-      <link>https://kantiai.com/</link>
-      <guid isPermaLink="false">184c893bc6a6ee41</guid>
-      <pubDate>Tue, 29 Dec 2026 14:34:56 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将神经 TTS 压缩到仅 254KB 且纯 CPU 运行并开源，大幅降低语音合成的部署门槛。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：发布了开源神经语音合成模型 Kanti TTS，无需 GPU 即可在 CPU 上完成推理。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合边缘设备、嵌入式或离线环境的语音合成需求，开发者可直接取用该模型。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://kantiai.com/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: A malleable browser. GPUI-shell powers a new era of desktop apps</title>
-      <link>https://github.com/MorganDavid/describe-browser</link>
-      <guid isPermaLink="false">7739efe63e31e40d</guid>
-      <pubDate>Tue, 29 Dec 2026 14:26:54 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：以“可塑浏览器”为切入点，探索 GPUI-shell 驱动下一代桌面应用的可能性。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：在 GitHub 发布 describe-browser 项目，一个基于 GPUI-shell 构建的可定制浏览器。</p>
-<p style='margin:4px 0'><strong>用途</strong>：对 GPUI、浏览器架构或可编程桌面应用感兴趣的开发者可查阅源码并试用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/MorganDavid/describe-browser'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: A word folding puzzle featuring a daily fox cartoon</title>
-      <link>https://foxmot.com/</link>
-      <guid isPermaLink="false">16751b4ef93fb8d1</guid>
-      <pubDate>Tue, 29 Dec 2026 14:11:20 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将文字折叠谜题与每日狐狸漫画结合，属于 Show HN 上较有创意的日常小游戏项目。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：开发者展示了一个词语折叠（word folding）解谜游戏，每个谜题搭配当日更新的狐狸漫画。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合喜欢每日谜题、文字游戏和休闲解谜的用户；可在 foxmot.com 直接体验。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://foxmot.com/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Weekly] hacksider/Deep-Live-Cam (Python · 2,978 stars this week)</title>
-      <link>https://github.com/hacksider/Deep-Live-Cam</link>
-      <guid isPermaLink="false">64086441c106cd0b</guid>
-      <pubDate>Tue, 29 Dec 2026 12:41:40 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：仅凭一张图片即可实时换脸并一键生成深度伪造视频，本周获 2,978 星，反映此类工具热度极高。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：基于 Python 实现实时人脸替换，单张图片输入即可一键完成视频换脸。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合视频创作、娱乐特效；内容鉴伪与安全从业者也应关注其滥用风险。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Weekly）· <a href='https://github.com/hacksider/Deep-Live-Cam'>查看原文 ↗</a></p><p style='margin:0'>Python · 2,978 stars this week — real time face swap and one-click video deepfake with only a single image</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Weekly] 0x0funky/agent-sprite-forge (Python · 3,153 stars this week)</title>
-      <link>https://github.com/0x0funky/agent-sprite-forge</link>
-      <guid isPermaLink="false">f326f1f33e1434c5</guid>
-      <pubDate>Tue, 29 Dec 2026 12:41:40 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：以 Agent 技能自动生成 2D 游戏美术乃至完整可玩游戏，大幅降低游戏创作门槛。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：Python 项目，将请求转化为角色、动作、地图等 2D 素材，现可生成浏览器可玩的游戏；本周获 3,153 stars。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合独立开发者与原型设计者快速产出游戏美术资产和可玩 demo。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Weekly）· <a href='https://github.com/0x0funky/agent-sprite-forge'>查看原文 ↗</a></p><p style='margin:0'>Python · 3,153 stars this week — Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Weekly] NVIDIA/NOCA (Python · 7,304 stars this week)</title>
-      <link>https://github.com/NVIDIA/NOCA</link>
-      <guid isPermaLink="false">b70b7d5bde4d0957</guid>
-      <pubDate>Tue, 29 Dec 2026 12:41:40 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：NVIDIA 开源计算机操作智能体，直接切入火热的 computer-use 赛道，上线一周即获 7300+ 星。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：基于 Python 构建 computer-use agent 及配套 CLI，可在隔离的目标机器上执行桌面、浏览器与终端工作流。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合需自动化 GUI 与命令行操作的开发者，通过 CLI 在隔离环境中安全调度任务。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Weekly）· <a href='https://github.com/NVIDIA/NOCA'>查看原文 ↗</a></p><p style='margin:0'>Python · 7,304 stars this week — NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.</p></div>]]></description>
     </item>
   </channel>
 </rss>

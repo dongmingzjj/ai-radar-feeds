@@ -1,4 +1,59 @@
 {
+  "b4ee4355eb33494b": {
+    "guid": "b4ee4355eb33494b",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "Accio-org/SkyCUA",
+    "link": "https://github.com/Accio-org/SkyCUA",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798775458.26623,
+    "ai_summary": "- **意义**：仅能确认 Accio-org 组织发布了 SkyCUA 仓库，正文无有效信息，实际价值需进一步核实。\n- **做了什么**：原文只包含页面残留的 HTML 片段，未披露任何功能、技术方案或改动点。\n- **用途**：对 Accio-org 感兴趣者可访问仓库链接查看 README 了解详情。"
+  },
+  "ef36200d3e59cd3e": {
+    "guid": "ef36200d3e59cd3e",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "Jackwebs77/flashloan-arbitrage-bot",
+    "link": "https://github.com/Jackwebs77/flashloan-arbitrage-bot",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798775458.26612,
+    "ai_summary": "- **意义**：闪电贷套利机器人开源实现进入趋势榜，反映 DeFi 自动化套利持续受关注。\n- **做了什么**：GitHub 仓库 Jackwebs77/flashloan-arbitrage-bot，原文摘要未提供具体实现细节。\n- **用途**：供 DeFi 套利研究者与合约开发者参考，部署前需自行审计代码与风险。"
+  },
+  "2a08792be6f4cd5a": {
+    "guid": "2a08792be6f4cd5a",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "mino-minomushi/NatuPy",
+    "link": "https://github.com/mino-minomushi/NatuPy",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798775458.266004,
+    "ai_summary": "- **意义**：mino-minomushi 的 NatuPy 登上 Trendshift Daily 榜单，是近期获关注的 GitHub 开源项目。\n- **做了什么**：原文仅含仓库链接，无功能或技术描述，项目具体内容暂不可知。\n- **用途**：适合追踪 GitHub 热门项目的开发者；详情需访问仓库链接确认。"
+  },
+  "413f955ecc00e262": {
+    "guid": "413f955ecc00e262",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "openai/math",
+    "link": "https://github.com/openai/math",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798775458.265755,
+    "ai_summary": "- **意义**：OpenAI 在 GitHub 上线名为 math 的仓库并进入趋势榜，方向指向数学领域。\n- **做了什么**：原文仅提供仓库链接，未含具体技术细节，内容需访问仓库确认。\n- **用途**：追踪 OpenAI 数学方向产出的开发者与研究者可直接查看该仓库。"
+  },
+  "0eba4451c22d1311": {
+    "guid": "0eba4451c22d1311",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "destacalestari56/wan-motion-review",
+    "link": "https://github.com/destacalestari56/wan-motion-review",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798775458.26536,
+    "ai_summary": "- **意义**：Trendshift 每日榜单收录的 GitHub 仓库，标题指向 wan-motion 评测，可能涉及 Wan 视频模型动态能力，值得关注。\n- **做了什么**：来源正文仅为截断的页面代码，仓库具体内容与技术方案未披露，无法确认改动点。\n- **用途**：想了解 wan-motion 评测详情的用户可访问 GitHub 链接自行查看仓库实际内容。"
+  },
   "3bfc06d259f82479": {
     "guid": "3bfc06d259f82479",
     "source_id": "trendshift-home",
@@ -2144,61 +2199,6 @@
     "published": 1797855373.817046,
     "ai_summary": "- **意义**：开源且完全本地化的 ElevenLabs 替代方案，语音AI能力摆脱云端依赖，隐私可控，获659 stars关注。\n- **做了什么**：实现语音克隆、声音设计、视频配音、听写、转录与有声书制作，覆盖646种语言。\n- **用途**：需离线处理语音内容的创作者与开发者，可在本地部署用于配音、转录或制作有声书。"
   },
-  "ce1b4babc1261fd0": {
-    "guid": "ce1b4babc1261fd0",
-    "source_id": "gh-trending-daily",
-    "source_name": "GH Trending Daily",
-    "channel": "trending-repos",
-    "title": "openhackai/OpenHack (TypeScript · 511 stars today)",
-    "link": "https://github.com/openhackai/OpenHack",
-    "original_text": "TypeScript · 511 stars today — The #1 Open Source Pentest Harness",
-    "published": 1797855373.816335,
-    "ai_summary": "- **意义**：一款自称排名第一的开源渗透测试工具集，单日获 511 stars，进入 GitHub 趋势榜。\n- **做了什么**：用 TypeScript 构建，提供开源渗透测试工具集，用于组织和执行渗透测试流程。\n- **用途**：适合安全研究人员与红队参考或集成；代码与详情见 GitHub 仓库。"
-  },
-  "b1c32036eda5d7b6": {
-    "guid": "b1c32036eda5d7b6",
-    "source_id": "trendshift-home",
-    "source_name": "Trendshift Daily",
-    "channel": "trending-repos",
-    "title": "julianpatrick73/Anime-AI-Image-Video-Generator",
-    "link": "https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator",
-    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
-    "published": 1797855371.215936,
-    "ai_summary": "- **意义**：该项目登上 Trendshift 热榜，显示动漫风格的 AI 图像与视频生成仍是开源社区关注热点。\n- **做了什么**：在 GitHub 上开源了一个动漫 AI 图像/视频生成器仓库（julianpatrick73 发布）。\n- **用途**：适合想探索或复用动漫风格生成方案的开发者与内容创作者查阅试用。"
-  },
-  "b6ce8534c81ea68f": {
-    "guid": "b6ce8534c81ea68f",
-    "source_id": "trendshift-home",
-    "source_name": "Trendshift Daily",
-    "channel": "trending-repos",
-    "title": "arkanapatrick/AI-Waifu-Generator",
-    "link": "https://github.com/arkanapatrick/AI-Waifu-Generator",
-    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
-    "published": 1797855371.215886,
-    "ai_summary": "- **意义**：仓库名显示这是一个 AI 二次元角色（Waifu）生成方向的开源项目，但原文正文加载失败，详情未知。\n- **做了什么**：原文仅含仓库名与链接，无描述、技术方案或功能说明，具体实现方式无法确认。\n- **用途**：对 AI 角色生成感兴趣的开发者，建议直接访问 GitHub 仓库查看 README 与代码了解细节。"
-  },
-  "3d2ed8b91ef2dc3a": {
-    "guid": "3d2ed8b91ef2dc3a",
-    "source_id": "trendshift-home",
-    "source_name": "Trendshift Daily",
-    "channel": "trending-repos",
-    "title": "erlansandi76/AI-Futa-Manhwa-Generator",
-    "link": "https://github.com/erlansandi76/AI-Futa-Manhwa-Generator",
-    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
-    "published": 1797844558.392374,
-    "ai_summary": "- **意义**：来源正文被截断，无实质内容，该项目价值与细节无法评估，仅能从名称推断。\n- **做了什么**：从仓库名看是面向成人题材（Futanari）韩漫的 AI 生成工具，其余技术信息未知。\n- **用途**：信息不足，建议直接查阅 GitHub 原页核实功能、许可与平台合规性后再评估。"
-  },
-  "8d81b0d9effb3d35": {
-    "guid": "8d81b0d9effb3d35",
-    "source_id": "trendshift-home",
-    "source_name": "Trendshift Daily",
-    "channel": "trending-repos",
-    "title": "tiestorekeeperclient/Lossless-Scaling-Desktop",
-    "link": "https://github.com/tiestorekeeperclient/Lossless-Scaling-Desktop",
-    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
-    "published": 1797844558.391971,
-    "ai_summary": "- **意义**：仅知仓库名为 Lossless-Scaling-Desktop，疑与 Lossless Scaling 桌面端相关，但正文缺失，价值待确认。\n- **做了什么**：来源仅返回一段无语义的 HTML 片段，未包含项目说明、技术方案或任何改动信息。\n- **用途**：需了解该工具的用户可直接访问 GitHub 链接核实；暂无法基于现有内容给出可靠用途。"
-  },
   "5fd4130b18def9f0": {
     "guid": "5fd4130b18def9f0",
     "source_id": "xai-x",
@@ -2396,6 +2396,28 @@
     "original_text": "arXiv:2612.49042 · upvotes=0\nAI agents built on large language models (LLMs) stop to ask clarifying questions when a request is underspecified. Often the question is a multiple-choice menu. The agent writes the options itself, usually puts its favourite first, and may mark it as recommended. So is the agent asking or confirming? We study the answers to 21,289 such questions that agents put to more than 3,000 people in two public logs, SWE-chat and Agent Arena. Developers working with coding agents take the agent's first option in 59% of the questions. They answer something else in 31% and leave 10% open. For general users, the three shares are 33%, 46% and 21%. We then give a sample of the same questions to LLM-based user simulators. People often leave the menu: they type their own answer or give none. Developers do s",
     "published": 1798570800.0,
     "ai_summary": "- **意义**：大规模实证揭示智能体“选择题式”澄清提问实为诱导确认——开发者 59% 采纳首选项，普通用户仅 33%。\n- **做了什么**：分析 SWE-chat 与 Agent Arena 两个公开日志中 21,289 条提问、3,000+ 人的回答，并用 LLM 用户模拟器复测同批问题。\n- **用途**：为设计更诚实的澄清提问策略、校准 LLM 用户模拟器的智能体开发者与评测研究者提供行为基准。"
+  },
+  "fbe6fa70ba84ef95": {
+    "guid": "fbe6fa70ba84ef95",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Compiling Omni-Modality via Unified Programmatic Representation (↑1)",
+    "link": "https://huggingface.co/papers/2612.48314",
+    "original_text": "arXiv:2612.48314 · upvotes=1\nMultimodal large language models are moving toward omni-modality, where a system comprehends and generates content across arbitrary combinations of modalities. This requires understanding and generation to work in synergy, so that content inferred from the inputs carries over into every output. However, unified models leave the two semantically misaligned, while agentic systems connect them through prompts whose unspecified details are sampled from each generator's learned distribution. To fill the gap, we introduce UniPR, a Unified Programmatic Representation that expresses omni-modal content as one executable program shared by understanding and generation. Its declarative layer specifies facts, entities, relations and timed events, which its realization layer renders in each modality thr",
+    "published": 1798570800.0,
+    "ai_summary": "- **意义**：破解全模态模型中理解与生成语义错位、跨模态信息易丢失的核心问题。\n- **做了什么**：提出UniPR，将全模态内容编译为理解与生成共享的可执行程序，声明层定义事实、实体、关系与时序事件，实现层渲染到各模态。\n- **用途**：适合构建需输入信息一致传递到任意模态输出的全模态系统的AI研究者与工程师。"
+  },
+  "f20572386a3a7420": {
+    "guid": "f20572386a3a7420",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Force-guided flow matching unlocks transition-state kinetics for heterogeneous catalyst discovery (↑1)",
+    "link": "https://huggingface.co/papers/2612.48191",
+    "original_text": "arXiv:2612.48191 · upvotes=1\nHeterogeneous catalyst discovery depends on activation barriers across thermodynamically exposed facets and competing active sites, yet computational kinetics remains split between slow trajectory searches and fast, structure-free barrier regressors. Here we introduce CatPass, a physics-in-the-loop generative framework trained on CatPass-239k, comprising 239,000 periodic climbing-image nudged elastic band (CI-NEB) pathways spanning 3,296 exposed intermetallic facets, four adsorption-site modes, 88 templates, and 55 elements. Extending weight-tied looping from reasoning and structural-biology transformers, CatPass-Unified (13.26M parameters) runs two flow-matching passes through one shared O(3)-equivariant (l_max = 2) Flow-DiT backbone, querying a frozen interatomic potential between passes",
+    "published": 1798570800.0,
+    "ai_summary": "- **意义**：弥合多相催化剂动力学计算中“慢轨迹搜索”与“快无结构势垒回归”的割裂，为催化剂发现提供快速且含物理约束的过渡态动力学预测。\n- **做了什么**：提出物理在环生成框架 CatPass，基于 23.9 万条 CI-NEB 路径数据（3,296 个晶面、55 种元素），用 13.26M 参数的共享 O(3) 等变 Flow-DiT 骨干执行两次力引导流匹配，并在两轮间查询冻结原子间势。\n- **用途**：用于预测跨暴露晶面与竞争吸附位点的活化能垒，适合从事多相催化与高通量材料筛选的计算研究者关注。"
   },
   "7f91282c29973598": {
     "guid": "7f91282c29973598",
@@ -2660,6 +2682,28 @@
     "original_text": "arXiv:2612.46643 · upvotes=2\nGenerating freely explorable dynamic worlds from text requires long-term spatiotemporal consistency. Video world models directly synthesize visual observations, making such consistency difficult to maintain during prolonged exploration and repeated revisits. Explicit 3D representations naturally support consistency across viewpoints and time through persistent geometry and motion, while remaining editable and extensible. Although spatial layout, asset modeling, and animation traditionally require substantial manual effort, recent advances in large multimodal models enable agents to automate these processes by operating 3D tools and inspecting rendered results. In this paper, we present VividWorld, a multi-agent framework for constructing freely explorable dynamic 3D worlds from a single te",
     "published": 1798484400.0,
     "ai_summary": "- **意义**：以显式3D表征替代视频世界模型，解决文本生成可探索世界中长时探索与反复回访的时空一致性难题。\n- **做了什么**：提出多智能体框架VividWorld，借助大模型操作3D工具并检查渲染结果，自动完成布局、资产建模与动画。\n- **用途**：从单段文本构建可自由探索、可编辑扩展的动态3D世界，适合世界模型与交互内容方向的研究者。"
+  },
+  "532b6d4e7c1d7b40": {
+    "guid": "532b6d4e7c1d7b40",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction? (↑4)",
+    "link": "https://huggingface.co/papers/2612.44359",
+    "original_text": "arXiv:2612.44359 · upvotes=4\nCoding agents have recently achieved substantial progress in fixing bugs and implementing features within existing repositories, yet building complete real-world applications from scratch remains an open challenge. Existing software-development benchmarks assess only partial aspects of this capability through requirement-driven generation and screenshot-based interface cloning. Their evaluations emphasize visual similarity, selected functional checks, or model-based judgments, leaving room for shortcut solutions that pass evaluation. To address these limitations, we introduce webProgramBench, the first execution-based benchmark for evaluating whether LLMs can reconstruct real-world live applications from scratch through black-box interaction. webProgramBench requires agents to actively exp",
+    "published": 1798484400.0,
+    "ai_summary": "- **意义**：首个基于执行的基准，填补“从零重建真实应用”这一编码智能体能力评估的空白。\n- **做了什么**：要求智能体通过黑盒交互主动探索，从零重建真实在线应用，并按执行结果评分，规避视觉相似度或模型评判带来的投机解法。\n- **用途**：适合评估大模型端到端开发能力的研究者与团队，可检测现有基准中被漏掉的完整应用构建短板。"
+  },
+  "10a928a9dea8deb9": {
+    "guid": "10a928a9dea8deb9",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Zero Wrong Actions Is Not Robustness: Multi-Objective Search for Stale-State Handoffs in LLM Agents (↑0)",
+    "link": "https://huggingface.co/papers/2612.45789",
+    "original_text": "arXiv:2612.45789 · upvotes=0\nRobustness evaluations of tool-using agents usually score one objective, unauthorized side effects or task completion; for agents acting on handed-off state that may be stale, either alone misleads. Paired hidden worlds score each decision of a receiver agent on wrong commits (safety) and completion (utility). Receivers fail at opposite ends: three Qwen models follow the stale record (33% to 100% wrong commits), while three closed-weight models commit nothing wrong but complete 0%, 0% and 53% of the correct actions. Of 65 model and presentation cells with zero wrong commits, 22 fail a 90% completion bar. A worst-case search over 128 handoff designs on four open-weight models then found a design that leaves the note untouched: label the fresh lookup as the controller's later read and add on",
+    "published": 1798484400.0,
+    "ai_summary": "- **意义**：揭示“零错误动作”≠鲁棒——单一指标评估工具调用智能体会误导，安全性与完成率必须同时衡量。\n- **做了什么**：用配对隐藏世界按错误提交（安全）与完成率（效用）为每个决策双目标打分，并在128种交接设计上做最坏情况搜索。\n- **用途**：适用于移交状态可能过时的智能体评估；发现Qwen盲信陈旧记录、闭源模型过度保守，供智能体开发者关注。"
   },
   "d7597511dc95dd38": {
     "guid": "d7597511dc95dd38",
@@ -3519,6 +3563,17 @@
     "published": 1798052400.0,
     "ai_summary": "- **意义**：多模态基础模型已能隐式理解物体与关系，该综述探讨何时仍值得显式构建场景图这一核心问题。\n- **做了什么**：系统梳理图像、文本、视频、3D/4D 场景图的空间时间表示方法，及其对下游任务的支撑效果。\n- **用途**：适合具身智能、场景推理与视觉关系方向的研究者参考，用于判断场景图的使用时机与方式。"
   },
+  "fd7d36bdeae48229": {
+    "guid": "fd7d36bdeae48229",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "In Search of Lost Consistency in Dataset Distillation (↑1)",
+    "link": "https://huggingface.co/papers/2612.43762",
+    "original_text": "arXiv:2612.43762 · upvotes=1\nDataset Distillation (DD) condenses large datasets into compact synthetic ones, promising comparable performance at a fraction of the training cost. This would make hyperparameter optimization and neural architecture search feasible even for increasingly large foundation models. Recent DD methods report impressive accuracy, but does dataset distillation truly deliver on its promises? We argue that accuracy alone is insufficient. Equally crucial is consistency, the extent to which distilled data rank hyperparameters or architectures as the full dataset does. To study this, we introduce the Dataset Distillation Testbed (DataDistillBed), which spans 13 DD methods, five datasets up to ImageNet-1K, and diverse hyperparameter configurations and convolutional architectures. Our results show that ",
+    "published": 1798052400.0,
+    "ai_summary": "- **意义**：指出数据集蒸馏仅看精度不够，能否像全量数据一样正确排序超参/架构的“一致性”才是其价值关键。\n- **做了什么**：提出DataDistillBed测试平台，覆盖13种蒸馏方法、5个数据集（至ImageNet-1K）及多样超参配置与卷积架构。\n- **用途**：适合蒸馏方法研究者和需低成本调参、NAS的团队，用于评估方法可靠性并进行系统基准对比。"
+  },
   "9a83fbafc3e75b79": {
     "guid": "9a83fbafc3e75b79",
     "source_id": "openai-news",
@@ -4344,60 +4399,49 @@
     "published": 1797793200.0,
     "ai_summary": "- **意义**：揭示学术场景AI文本检测的严峻现状——27个检测器中仅3个在5%误报率下召回率超50%。\n- **做了什么**：构建SciDet-Bench：8个生成器对同1000段人写文本执行4类学术写作任务，6个人性化工具再改写。\n- **用途**：适用于评估AI检测器在学术写作中的鲁棒性，检测工具开发者、期刊编辑与出版方值得关注。"
   },
-  "faf355500173093c": {
-    "guid": "faf355500173093c",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "Measuring progress in embodied AI for autonomous scientific experimentation (↑2)",
-    "link": "https://huggingface.co/papers/2612.35038",
-    "original_text": "arXiv:2612.35038 · upvotes=2\nArtificial intelligence advances scientific discovery along two disconnected tracks: computational AI scientists reasoning over literature and code, and self-driving laboratories built on bespoke automation. Can embodied agents execute a prescribed experiment and produce the evidence needed to answer its scientific question? Here we introduce LabAtlas, a physics-grounded benchmark of 45 reproducible simulated experiments across eight disciplines, pairing functional instruments, physical-chemical process models and diverse robots with independent verification. Evaluating eight frontier coding agents reveals a clear execution-evidence gap. The leading system completes 57.8% of protocols (26 of 45). On protocols requiring observations, 29.6% of trials meeting all object-handling and apparatus",
-    "published": 1797793200.0,
-    "ai_summary": "- **意义**：弥合计算型AI科学家与自动驾驶实验室两条割裂路径，首次量化具身智能执行实验并产出证据的能力。\n- **做了什么**：推出LabAtlas基准：8学科45个可复现仿真实验，配功能仪器、理化过程模型、多机器人及独立验证。\n- **用途**：评测显示执行-证据缺口，最优代理仅完成57.8%协议；适合自动驾驶实验室与具身AI研究者。"
+  "0b658c4f1c7275f0": {
+    "guid": "0b658c4f1c7275f0",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: I Made an Application Development Framework for Rust",
+    "link": "https://github.com/xuckless/parallax",
+    "original_text": "Comments",
+    "published": 1798772278.0,
+    "ai_summary": "- **意义**：Rust 生态新增一个应用开发框架选项，为寻求替代方案的 Rust 开发者提供参考。\n- **做了什么**：作者独立开发并开源了 Parallax，一个面向 Rust 的应用程序开发框架，发布在 GitHub。\n- **用途**：适合想评估新 Rust 框架的开发者，可直接访问仓库查看源码与文档了解详情。"
   },
-  "8805a27c7d594648": {
-    "guid": "8805a27c7d594648",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "UniMixer-V2: Co-Scaling Feature Interaction and Sequence Modeling in Recommenders (↑1)",
-    "link": "https://huggingface.co/papers/2612.34300",
-    "original_text": "arXiv:2612.34300 · upvotes=1\nRanking models in recommender systems have long been developed along two major directions: feature interaction and sequence modeling. However, they have largely developed independently. This separation makes their joint optimization difficult. The feature interaction module cannot directly perceive the sequence modeling process. Meanwhile, the preceding sequence modeling module may not align with the subsequent feature interactions, which hinders the co-scaling of sequential behaviors and non-sequential features. In this work, using the advantages of UniMixer's unified theoretical framework, we propose UniMixer-V2, which includes a normalized UniMixer (nUniMixer) framework to relax the constraints on the global and local mixing matrices, an nUniMixer-Seq architecture to achieve the co-scal",
-    "published": 1797793200.0,
-    "ai_summary": "- **意义**：针对推荐排序模型中特征交互与序列建模长期割裂、难以联合优化的痛点，实现两者协同扩展。\n- **做了什么**：提出UniMixer-V2，含nUniMixer框架放宽全局/局部混合矩阵约束，以nUniMixer-Seq实现协同扩展。\n- **用途**：适合设计工业级推荐排序模型，值得推荐算法工程师及关注两方向融合的研究者参考。"
+  "c4861ec258e786b7": {
+    "guid": "c4861ec258e786b7",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Convert raster images to editable SVGs in the browser – VectorRabbit",
+    "link": "https://off-by-some.github.io/VectorRabbit/",
+    "original_text": "Comments",
+    "published": 1798768124.0,
+    "ai_summary": "- **意义**：位图转矢量常需桌面软件，该项目将矢量化搬进浏览器，降低使用门槛。\n- **做了什么**：开发 VectorRabbit 网页应用，在浏览器中将栅格图像转换为可编辑的 SVG。\n- **用途**：设计师或开发者可打开网页即用，快速把位图素材转为可编辑矢量图。"
   },
-  "863d9e8d24f49dec": {
-    "guid": "863d9e8d24f49dec",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "Hy World 3: Towards High-Resolution, Large-Scale, and Editable 3D Worlds Generation (↑2)",
-    "link": "https://huggingface.co/papers/2612.34622",
-    "original_text": "arXiv:2612.34622 · upvotes=2\nWe introduce Hy-World 3, a multimodal world model that systematically advances Hy-World 2 toward high-resolution, large-scale, and editable 3D world generation. Generating such worlds requires connecting visual synthesis, faithful spatial representations, and goal-directed manipulation. Hy-World 3 brings these capabilities together through three complementary modules: generator, reconstructor, and composer. The generator produces panoramas and high-resolution novel views to support the creation and exploration of expansive 3D scenes. The reconstructor produces geometrically accurate and visually faithful 3D representations, providing a spatial foundation for interaction and downstream simulation. The composer uses coding agents to edit and decompose reconstructed scenes and integrate mesh ",
-    "published": 1797793200.0,
-    "ai_summary": "- **意义**：将多模态世界模型推进至高分辨率、大规模、可编辑的3D世界生成，统一视觉合成、空间表征与目标操控。\n- **做了什么**：设计生成器、重建器、组合器三模块：生成全景与高分辨率新视角，重建几何精确的3D表示，并用编码智能体编辑组合场景。\n- **用途**：支持大型3D场景创建、探索、交互与下游仿真，世界模型及3D生成研究者值得关注。"
+  "b9117d9ebd40926d": {
+    "guid": "b9117d9ebd40926d",
+    "source_id": "simon-willison",
+    "source_name": "Simon Willison",
+    "channel": "ai-engineering",
+    "title": "Quoting Ben Collins",
+    "link": "https://simonwillison.net/2027/Jan/1/ben-collins/",
+    "original_text": "The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort to reach out to that person and let them know it made my life better. Many responded. It always made their day. A lot of people assume people making stuff are constantly getting drowned in compliments. It's actually a pretty negative world out there recently! You could really convince somebody to keep going. Compliments are free, give them away liberally. — Ben Collins Tags: ben-collins",
+    "published": 1798767552.0,
+    "ai_summary": "- **意义**：在外界普遍负面、创作者易被批评淹没的环境里，一句真诚感谢可能是让对方坚持下去的关键力量。\n- **做了什么**：Ben Collins 分享其新年决心：凡文章、歌曲、画作等作品真正打动自己，就主动联系作者致谢，多数人回应且深受鼓舞。\n- **用途**：人人可实践——喜欢某作品就大方告知作者；最值得内容创作者与受众关注，感谢免费且回报巨大。"
   },
-  "416d7c474f417418": {
-    "guid": "416d7c474f417418",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "Getting It Right, Under Constraint: Evaluating and Improving LLM Creativity (↑1)",
-    "link": "https://huggingface.co/papers/2612.35267",
-    "original_text": "arXiv:2612.35267 · upvotes=1\nOne psychological account defines creativity as constrained problem solving, shaped by five situational factors: pressure, pleasure, opportunity, prototypes (earlier works to imitate and transform), and helpers. Current creativity benchmarks for large language models (LLMs) vary none of these factors. Their evaluation either scores correctness with the conventional route open or closes it without comparing against an unconstrained counterpart, and we find it is unstable: swapping incidental numbers alone costs models 6.1 to 12.3 points on OMEGA. We therefore build OMEGA-CONSTRAINT and OMNI-MATH-CONSTRAINT, pairing each problem with versions that ban the reference solution's method, cap its length, or forbid a character of its notation. We then add tool access as opportunity, threats as pre",
-    "published": 1797793200.0,
-    "ai_summary": "- **意义**：揭示现有LLM创造力基准不稳定且未体现“约束下解题”的心理学定义，仅换无关数字即致模型掉6.1–12.3分。\n- **做了什么**：构建OMEGA-CONSTRAINT与OMNI-MATH-CONSTRAINT，为每题生成禁用原解法、限制长度、禁用符号等约束版本，并引入工具访问等情境因素。\n- **用途**：适合研究者在约束条件下更稳定地评估与提升LLM创造力及解题能力。"
-  },
-  "fb342adc43764faa": {
-    "guid": "fb342adc43764faa",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "DragAV: Motion-Controllable Joint Audio-Video Generation (↑1)",
-    "link": "https://huggingface.co/papers/2612.34078",
-    "original_text": "arXiv:2612.34078 · upvotes=1\nWe present DragAV, a motion-control framework for joint audio-video generation. Existing motion conditions are aligned only with the video tokens, so in a joint model the audio is constrained only indirectly and its sound timing is often inconsistent with the specified motion. DragAV instead provides each modality with motion signals aligned with its own tokens. For the video, motion memory tokens compress the trajectory condition into a small set of tokens, and a trajectory-anchored correspondence loss aligns internal attention with the trajectories. For the audio, kinematics tokens encode the trajectories at the audio frame rate and are visible only to the audio. Since no public data pairs trajectories with motion-induced audio, we construct DragAV-500K, an open dataset of 500K clips wit",
-    "published": 1797793200.0,
-    "ai_summary": "- **意义**：解决联合音视频生成中音频与指定运动时序不一致的问题，实现声画同步的运动控制。\n- **做了什么**：为视频与音频分别提供对齐的运动信号（运动记忆token、音频帧率级运动学token），并构建50万片段的DragAV-500K数据集。\n- **用途**：适用于需精确控制画面轨迹与声音时机同步的音视频生成，值得多模态生成研究者关注。"
+  "7169b9eafe9b8517": {
+    "guid": "7169b9eafe9b8517",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Voxel Viewer – Inspect 3D prints and sliced G-code as voxels in browser",
+    "link": "https://stephenwil.github.io/voxel-viewer/?demo=gcode",
+    "original_text": "Comments",
+    "published": 1798766258.0,
+    "ai_summary": "- **意义**：无需实际打印即可在浏览器中直观检查切片结果，降低 3D 打印的试错成本。\n- **做了什么**：开发浏览器端可视化工具，将 3D 打印件与切片后的 G-code 以体素形式渲染查看。\n- **用途**：适合 3D 打印用户在打印前检查 G-code，网页即开即用，提供在线演示。"
   },
   "5e60fb9edc63d2cc": {
     "guid": "5e60fb9edc63d2cc",
@@ -6554,49 +6598,5 @@
     "original_text": "Comments",
     "published": 1797760206.0,
     "ai_summary": "- **意义**：将“顺藤摸瓜”式的好奇心探索作为浏览器核心设计目标，区别于任务导向的主流产品。\n- **做了什么**：作者在 Show HN 发布一款专为追踪关联话题、深度探索链式内容而设计的网页浏览器。\n- **用途**：适合研究、学习及满足好奇心场景；关注探索型浏览工具的用户值得试用。"
-  },
-  "4d6e237f4f7c881e": {
-    "guid": "4d6e237f4f7c881e",
-    "source_id": "hn-show",
-    "source_name": "HN Show",
-    "channel": "ai-engineering",
-    "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
-    "link": "https://github.com/gianklug/esp-dect",
-    "original_text": "Comments",
-    "published": 1797734583.0,
-    "ai_summary": "- **意义**：仅用 $5 的 ESP32-S3 搭建 DECT 无绳电话基站，无需专用 DECT 芯片，大幅降低硬件门槛。\n- **做了什么**：开源项目 ESP-DECT，在 ESP32-S3 上实现 DECT 基站功能，代码托管于 GitHub。\n- **用途**：适合嵌入式与无线通信开发者、低成本语音/无绳电话系统爱好者研究或二次开发。"
-  },
-  "8fec5654f3d39b05": {
-    "guid": "8fec5654f3d39b05",
-    "source_id": "hn-show",
-    "source_name": "HN Show",
-    "channel": "ai-engineering",
-    "title": "Show HN: Color Matching Game – How accurately can you mix colors by eye?",
-    "link": "https://colormatchinggame.app/",
-    "original_text": "Comments",
-    "published": 1797734467.0,
-    "ai_summary": "- **意义**：将“色彩眼力”这种主观感知能力转化为可量化的游戏化测试，形式新颖且低门槛。\n- **做了什么**：一款网页版配色小游戏，让玩家凭肉眼混合调配颜色，检验色彩匹配的准确程度。\n- **用途**：适合设计师、美术从业者日常训练色彩敏感度，普通用户也可趣味自测眼力。"
-  },
-  "4569633de72282e8": {
-    "guid": "4569633de72282e8",
-    "source_id": "simon-willison",
-    "source_name": "Simon Willison",
-    "channel": "ai-engineering",
-    "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
-    "link": "https://simonwillison.net/2026/Dec/19/datasette-io/",
-    "original_text": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data architectural pattern and the simonw/datasette.io repository on GitHub. Tags: youtube , datasette , baked-data",
-    "published": 1797724561.0,
-    "ai_summary": "- **意义**：官方站点 datasette.io 本身就构建在 Datasette 之上，是 Baked Data 架构模式的开源实战范例。\n- **做了什么**：作者揭秘 datasette.io 与降临节日历的实现，视频转录页则用 MacWhisper 加 Claude Code 生成。\n- **用途**：想借鉴 Datasette 部署或内容站架构的开发者，可参考文中 GitHub 仓库与 Baked Data 模式说明。"
-  },
-  "66b74ad71e0e41c4": {
-    "guid": "66b74ad71e0e41c4",
-    "source_id": "hn-show",
-    "source_name": "HN Show",
-    "channel": "ai-engineering",
-    "title": "Show HN: Infinite Christmas Tree Zoom",
-    "link": "https://antoinemopa.github.io/tree-2026/?m=eyJ0IjoiTWVycnkgQ2hyaXN0bWFzIEhOISIsImIiOiIifQ",
-    "original_text": "Comments",
-    "published": 1797717722.0,
-    "ai_summary": "- **意义**：一个可无限缩放的圣诞树网页互动玩具，属于 HN 上的节日创意展示项目。\n- **做了什么**：开发者制作了支持无限向内缩放的圣诞树动画页面，并可通过链接参数定制祝福文字。\n- **用途**：打开链接即可体验缩放效果，适合节日祝福分享或作为创意前端玩法参考。"
   }
 }

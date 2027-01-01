@@ -5,8 +5,53 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml</link>
     <description>Trendshift 实时趋势/Signal + GitHub Trending + 近 30 天新热 AI 仓库 + HelloGitHub</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 01 Jan 2027 00:54:33 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 03:55:35 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Trendshift Daily] Accio-org/SkyCUA</title>
+      <link>https://github.com/Accio-org/SkyCUA</link>
+      <guid isPermaLink="false">b4ee4355eb33494b</guid>
+      <pubDate>Fri, 01 Jan 2027 03:50:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：仅能确认 Accio-org 组织发布了 SkyCUA 仓库，正文无有效信息，实际价值需进一步核实。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文只包含页面残留的 HTML 片段，未披露任何功能、技术方案或改动点。</p>
+<p style='margin:4px 0'><strong>用途</strong>：对 Accio-org 感兴趣者可访问仓库链接查看 README 了解详情。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/Accio-org/SkyCUA'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] Jackwebs77/flashloan-arbitrage-bot</title>
+      <link>https://github.com/Jackwebs77/flashloan-arbitrage-bot</link>
+      <guid isPermaLink="false">ef36200d3e59cd3e</guid>
+      <pubDate>Fri, 01 Jan 2027 03:50:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：闪电贷套利机器人开源实现进入趋势榜，反映 DeFi 自动化套利持续受关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：GitHub 仓库 Jackwebs77/flashloan-arbitrage-bot，原文摘要未提供具体实现细节。</p>
+<p style='margin:4px 0'><strong>用途</strong>：供 DeFi 套利研究者与合约开发者参考，部署前需自行审计代码与风险。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/Jackwebs77/flashloan-arbitrage-bot'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] mino-minomushi/NatuPy</title>
+      <link>https://github.com/mino-minomushi/NatuPy</link>
+      <guid isPermaLink="false">2a08792be6f4cd5a</guid>
+      <pubDate>Fri, 01 Jan 2027 03:50:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：mino-minomushi 的 NatuPy 登上 Trendshift Daily 榜单，是近期获关注的 GitHub 开源项目。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文仅含仓库链接，无功能或技术描述，项目具体内容暂不可知。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合追踪 GitHub 热门项目的开发者；详情需访问仓库链接确认。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/mino-minomushi/NatuPy'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] openai/math</title>
+      <link>https://github.com/openai/math</link>
+      <guid isPermaLink="false">413f955ecc00e262</guid>
+      <pubDate>Fri, 01 Jan 2027 03:50:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：OpenAI 在 GitHub 上线名为 math 的仓库并进入趋势榜，方向指向数学领域。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文仅提供仓库链接，未含具体技术细节，内容需访问仓库确认。</p>
+<p style='margin:4px 0'><strong>用途</strong>：追踪 OpenAI 数学方向产出的开发者与研究者可直接查看该仓库。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/openai/math'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] destacalestari56/wan-motion-review</title>
+      <link>https://github.com/destacalestari56/wan-motion-review</link>
+      <guid isPermaLink="false">0eba4451c22d1311</guid>
+      <pubDate>Fri, 01 Jan 2027 03:50:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Trendshift 每日榜单收录的 GitHub 仓库，标题指向 wan-motion 评测，可能涉及 Wan 视频模型动态能力，值得关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：来源正文仅为截断的页面代码，仓库具体内容与技术方案未披露，无法确认改动点。</p>
+<p style='margin:4px 0'><strong>用途</strong>：想了解 wan-motion 评测详情的用户可访问 GitHub 链接自行查看仓库实际内容。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/destacalestari56/wan-motion-review'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
     <item>
       <title>[Trendshift Daily] soxoj/maigret</title>
       <link>https://github.com/soxoj/maigret</link>
@@ -501,54 +546,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：面向红队的自主渗透代理登上热榜并单日获 1,547 星，反映攻击侧安全自动化正成为开源热点。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：Decepticon 是一个用 Python 编写的自主黑客代理，旨在为红队自动化执行攻击任务。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合授权红队演练与渗透测试场景，红队工程师及企业安全团队值得评估。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/BitterSecurity/Decepticon'>查看原文 ↗</a></p><p style='margin:0'>Python · 1,547 stars today — Autonomous Hacking Agent for Red Team</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Daily] thisnick/agent-wechat (Rust · 1,183 stars today)</title>
-      <link>https://github.com/thisnick/agent-wechat</link>
-      <guid isPermaLink="false">345c587fd639faea</guid>
-      <pubDate>Mon, 28 Dec 2026 12:38:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：以 Rust 实现的开源微信客户端替代品，单日获 1,183 stars，反映社区对微信开放接入的强烈需求。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：构建支持桌面、CLI、API 及 AI Agent（OpenClaw）多种形态的微信客户端替代方案。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合想让 AI Agent 或自动化流程接入微信的开发者，可经 CLI、API 或桌面端使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/thisnick/agent-wechat'>查看原文 ↗</a></p><p style='margin:0'>Rust · 1,183 stars today — Open source WeChat client alternative for desktop, CLI, API &amp; AI agents (OpenClaw) · 开源微信客户端</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] canaone-ca/canada-one</title>
-      <link>https://github.com/canaone-ca/canada-one</link>
-      <guid isPermaLink="false">9ce34f14f14cbd10</guid>
-      <pubDate>Mon, 28 Dec 2026 09:37:59 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：登上 Trendshift 每日趋势榜的 GitHub 开源项目 canaone-ca/canada-one，热度上升值得关注。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：原文仅含仓库名称与链接，未给出功能或技术细节，具体内容需查阅仓库页面。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合跟进新兴开源项目的开发者，可直接访问 GitHub 仓库查看代码与文档。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/canaone-ca/canada-one'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HelloGitHub] babybuddy/babybuddy (Python)</title>
-      <link>https://github.com/babybuddy/babybuddy</link>
-      <guid isPermaLink="false">f438e05f966315ad</guid>
-      <pubDate>Mon, 28 Dec 2026 08:10:42 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：开源育儿记录工具，让新手爸妈用客观数据代替凭感觉猜测宝宝需求。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：基于 Django 构建的 Web 应用，记录喂奶、睡眠、换尿布、趴卧，支持计时器与身高体重记录。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合新手爸妈部署使用，持续追踪宝宝日常作息与成长数据。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HelloGitHub）· <a href='https://github.com/babybuddy/babybuddy'>查看原文 ↗</a></p><p style='margin:0'>开源的宝宝日常记录工具
-这是一款基于 Django 构建的育儿记录 Web 应用，帮助新手爸妈记录宝宝的喂奶、睡眠、换尿布和趴卧练习，减少凭感觉猜宝宝需求的情况。它支持计时器、身高体重</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HelloGitHub] blader/humanizer (Python)</title>
-      <link>https://github.com/blader/humanizer</link>
-      <guid isPermaLink="false">3cd527c664832d9e</guid>
-      <pubDate>Mon, 28 Dec 2026 08:10:42 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：解决 AI 生成英文“机器味”重的痛点，提供自动去 AI 腔的实用改写方案。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：检测并改写 26 种常见 AI 写作模式使英文更自然，支持依据样本模仿个人文风。</p>
-<p style='margin:4px 0'><strong>用途</strong>：可接入 Claude Code、Codex 等工具，适合需自然化英文输出的开发者与写作者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HelloGitHub）· <a href='https://github.com/blader/humanizer'>查看原文 ↗</a></p><p style='margin:0'>去除英文写作 AI 味的技能
-该项目可将带有 AI 腔调的英文文本改写得更自然。它会检查 26 种常见写作模式，支持根据样本模仿个人文风，可用于 Claude Code、Codex 和 Cu</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HelloGitHub] wrong-nebula/sculta (Rust)</title>
-      <link>https://github.com/wrong-nebula/sculta</link>
-      <guid isPermaLink="false">7411399c108179da</guid>
-      <pubDate>Mon, 28 Dec 2026 08:10:42 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：让 AI 智能体无需安装 Blender 即可生成三维模型，大幅降低程序化 3D 建模的门槛。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：用 Rust 编写无界面 3D 建模引擎，以简短脚本描述模型，支持布尔运算、倒角等建模操作。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合在智能体工作流中程序化生成 3D 模型的开发者及自动化三维内容创作场景。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HelloGitHub）· <a href='https://github.com/wrong-nebula/sculta'>查看原文 ↗</a></p><p style='margin:0'>面向 AI 智能体的 3D 建模引擎
-这是一个用 Rust 编写的无界面 3D 建模引擎，让 AI 智能体无需安装 Blender 就能生成三维模型。它通过简短的脚本描述模型，支持布尔运算、倒角、抽</p></div>]]></description>
     </item>
   </channel>
 </rss>

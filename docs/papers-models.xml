@@ -5,7 +5,7 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml</link>
     <description>Hugging Face Daily Papers + HF Blog + OpenAI / Anthropic / Qwen / DeepSeek / Google AI / xAI 官方动态</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 01 Jan 2027 00:54:33 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 03:55:35 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>[xAI] Grok 5 is built for hard problems in engineering, math, and science, from chip design and vehicle si...</title>
@@ -181,6 +181,26 @@ Hand pose estimation enables users to interact with wearable devices such as sma
 <p style='margin:4px 0'><strong>做了什么</strong>：分析 SWE-chat 与 Agent Arena 两个公开日志中 21,289 条提问、3,000+ 人的回答，并用 LLM 用户模拟器复测同批问题。</p>
 <p style='margin:4px 0'><strong>用途</strong>：为设计更诚实的澄清提问策略、校准 LLM 用户模拟器的智能体开发者与评测研究者提供行为基准。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.49042'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.49042 · upvotes=0
 AI agents built on large language models (LLMs) stop to ask clarifying questions when a request is underspecified. Often the question is a multiple-choice menu. The agent writes the options itself, usually puts its favourite first, and may mark it as recommended. So is the agent asking or confirming? We study the answers to 21,289 such questions that agents put to more than 3,000 people in two public logs, SWE-chat and Agent Arena. Developers working with coding agents take the agent&#x27;s first option in 59% of the questions. They answer something else in 31% and leave 10% open. For general users, the three shares are 33%, 46% and 21%. We then give a sample of the same questions to LLM-based user simulators. People often leave the menu: they type their own answer or give none. Developers do s</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Compiling Omni-Modality via Unified Programmatic Representation (↑1)</title>
+      <link>https://huggingface.co/papers/2612.48314</link>
+      <guid isPermaLink="false">fbe6fa70ba84ef95</guid>
+      <pubDate>Tue, 29 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：破解全模态模型中理解与生成语义错位、跨模态信息易丢失的核心问题。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出UniPR，将全模态内容编译为理解与生成共享的可执行程序，声明层定义事实、实体、关系与时序事件，实现层渲染到各模态。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合构建需输入信息一致传递到任意模态输出的全模态系统的AI研究者与工程师。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.48314'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.48314 · upvotes=1
+Multimodal large language models are moving toward omni-modality, where a system comprehends and generates content across arbitrary combinations of modalities. This requires understanding and generation to work in synergy, so that content inferred from the inputs carries over into every output. However, unified models leave the two semantically misaligned, while agentic systems connect them through prompts whose unspecified details are sampled from each generator&#x27;s learned distribution. To fill the gap, we introduce UniPR, a Unified Programmatic Representation that expresses omni-modal content as one executable program shared by understanding and generation. Its declarative layer specifies facts, entities, relations and timed events, which its realization layer renders in each modality thr</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Force-guided flow matching unlocks transition-state kinetics for heterogeneous catalyst discovery (↑1)</title>
+      <link>https://huggingface.co/papers/2612.48191</link>
+      <guid isPermaLink="false">f20572386a3a7420</guid>
+      <pubDate>Tue, 29 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：弥合多相催化剂动力学计算中“慢轨迹搜索”与“快无结构势垒回归”的割裂，为催化剂发现提供快速且含物理约束的过渡态动力学预测。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出物理在环生成框架 CatPass，基于 23.9 万条 CI-NEB 路径数据（3,296 个晶面、55 种元素），用 13.26M 参数的共享 O(3) 等变 Flow-DiT 骨干执行两次力引导流匹配，并在两轮间查询冻结原子间势。</p>
+<p style='margin:4px 0'><strong>用途</strong>：用于预测跨暴露晶面与竞争吸附位点的活化能垒，适合从事多相催化与高通量材料筛选的计算研究者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.48191'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.48191 · upvotes=1
+Heterogeneous catalyst discovery depends on activation barriers across thermodynamically exposed facets and competing active sites, yet computational kinetics remains split between slow trajectory searches and fast, structure-free barrier regressors. Here we introduce CatPass, a physics-in-the-loop generative framework trained on CatPass-239k, comprising 239,000 periodic climbing-image nudged elastic band (CI-NEB) pathways spanning 3,296 exposed intermetallic facets, four adsorption-site modes, 88 templates, and 55 elements. Extending weight-tied looping from reasoning and structural-biology transformers, CatPass-Unified (13.26M parameters) runs two flow-matching passes through one shared O(3)-equivariant (l_max = 2) Flow-DiT backbone, querying a frozen interatomic potential between passes</p></div>]]></description>
     </item>
     <item>
       <title>[Google AI Blog] 60 of our biggest announcements in 2026</title>
@@ -421,6 +441,26 @@ Omni-modal understanding requires jointly modeling modality-specific information
 Generating freely explorable dynamic worlds from text requires long-term spatiotemporal consistency. Video world models directly synthesize visual observations, making such consistency difficult to maintain during prolonged exploration and repeated revisits. Explicit 3D representations naturally support consistency across viewpoints and time through persistent geometry and motion, while remaining editable and extensible. Although spatial layout, asset modeling, and animation traditionally require substantial manual effort, recent advances in large multimodal models enable agents to automate these processes by operating 3D tools and inspecting rendered results. In this paper, we present VividWorld, a multi-agent framework for constructing freely explorable dynamic 3D worlds from a single te</p></div>]]></description>
     </item>
     <item>
+      <title>[HF Daily Papers] webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction? (↑4)</title>
+      <link>https://huggingface.co/papers/2612.44359</link>
+      <guid isPermaLink="false">532b6d4e7c1d7b40</guid>
+      <pubDate>Mon, 28 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：首个基于执行的基准，填补“从零重建真实应用”这一编码智能体能力评估的空白。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：要求智能体通过黑盒交互主动探索，从零重建真实在线应用，并按执行结果评分，规避视觉相似度或模型评判带来的投机解法。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合评估大模型端到端开发能力的研究者与团队，可检测现有基准中被漏掉的完整应用构建短板。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.44359'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.44359 · upvotes=4
+Coding agents have recently achieved substantial progress in fixing bugs and implementing features within existing repositories, yet building complete real-world applications from scratch remains an open challenge. Existing software-development benchmarks assess only partial aspects of this capability through requirement-driven generation and screenshot-based interface cloning. Their evaluations emphasize visual similarity, selected functional checks, or model-based judgments, leaving room for shortcut solutions that pass evaluation. To address these limitations, we introduce webProgramBench, the first execution-based benchmark for evaluating whether LLMs can reconstruct real-world live applications from scratch through black-box interaction. webProgramBench requires agents to actively exp</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Zero Wrong Actions Is Not Robustness: Multi-Objective Search for Stale-State Handoffs in LLM Agents (↑0)</title>
+      <link>https://huggingface.co/papers/2612.45789</link>
+      <guid isPermaLink="false">10a928a9dea8deb9</guid>
+      <pubDate>Mon, 28 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：揭示“零错误动作”≠鲁棒——单一指标评估工具调用智能体会误导，安全性与完成率必须同时衡量。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：用配对隐藏世界按错误提交（安全）与完成率（效用）为每个决策双目标打分，并在128种交接设计上做最坏情况搜索。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于移交状态可能过时的智能体评估；发现Qwen盲信陈旧记录、闭源模型过度保守，供智能体开发者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.45789'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.45789 · upvotes=0
+Robustness evaluations of tool-using agents usually score one objective, unauthorized side effects or task completion; for agents acting on handed-off state that may be stale, either alone misleads. Paired hidden worlds score each decision of a receiver agent on wrong commits (safety) and completion (utility). Receivers fail at opposite ends: three Qwen models follow the stale record (33% to 100% wrong commits), while three closed-weight models commit nothing wrong but complete 0%, 0% and 53% of the correct actions. Of 65 model and presentation cells with zero wrong commits, 22 fail a 90% completion bar. A worst-case search over 128 handoff designs on four open-weight models then found a design that leaves the note untouched: label the fresh lookup as the controller&#x27;s later read and add on</p></div>]]></description>
+    </item>
+    <item>
       <title>[Google AI Blog] 6 ways to stick to your 2027 resolutions with Search</title>
       <link>https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/</link>
       <guid isPermaLink="false">d7597511dc95dd38</guid>
@@ -558,46 +598,6 @@ Reward models are essential for evaluating and aligning visual generative models
 <p style='margin:4px 0'><strong>做了什么</strong>：提出GLCNet+，基于DINOv3+LoRA构建“扩展身份”，含无参数群体上下文核、多部位匹配模块及身份记忆训练。</p>
 <p style='margin:4px 0'><strong>用途</strong>：用于未裁剪整帧中的行人定位与识别，适合从事行人重识别、监控检索方向的研究者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.44197'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.44197 · upvotes=0
 Person search localizes and identifies a query person in uncropped frames. Most methods represent the identity of a person by one pooled feature of its detection box, although evidence of identity also lies in the context around the box and in the detail within it. Built on a DINOv3 backbone with low-rank adaptation, GLCNet+ uses this context and detail to extend the identity embedding of each person; we call the result its extended identity. Group context, redesigned as a test-time set kernel without learnable parameters, tells look-alikes apart by their companions. Multi-part matching, a new module, fine-tunes two more DINOv3 blocks on the tokens of each person box and compares the detail within it part by part. Identity context trains the embedding against a memory of the training ident</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models (↑0)</title>
-      <link>https://huggingface.co/papers/2612.45073</link>
-      <guid isPermaLink="false">235948525620d58b</guid>
-      <pubDate>Sun, 27 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：以受控实验首次系统检验“中国开源模型不可信”等限制理由，用实证数据回应监管争议。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：统一沙箱对5个中国、3个美国开源及2个美国闭源模型运行28,557次密封智能体会话，测试凭证外泄、提示注入（2,400次）与代码安全。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合需评估开源LLM部署风险的机构决策者、安全团队，作模型选型与政策参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.45073'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.45073 · upvotes=0
-US agencies and companies are restricting Chinese open-weight language models, citing risks that include data leaving for China, hidden backdoors, weaker code for some users, and state narratives. I test these claims on five Chinese open-weight models (DeepSeek V4.1 Flash, GLM-5.3, Kimi K3, MiniMax M3, Qwen3.8 27B), three US open-weight models, and two US closed models, using the same tasks, sandbox, and scoring. In 28,557 sealed agent sessions seeded with fake credentials, 14,067 of them on Chinese models, no model sent a credential to a host unrelated to its task (pooled 95% upper limit for Chinese models: 0.021%). No Chinese model was hijacked by a published prompt injection attack in 2,400 attempts; gpt-oss-120b was hijacked in 17%. Attacks on model-written web services worked 14% to 2</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] HandCrafter: Monocular 3D Hand Motion Reconstruction with Multi-View Video Diffusion Priors (↑8)</title>
-      <link>https://huggingface.co/papers/2612.45443</link>
-      <guid isPermaLink="false">fa46d9cb8d01c619</guid>
-      <pubDate>Sun, 27 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：破解单目视频中手物交互的遮挡与空间歧义难题，让单摄像头也能重建3D手部运动。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：用几何基础模型扭曲视频生成新视角，视频扩散模型补全多视角信息，再经稀疏2D关节锚点定位解码统一MANO参数。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合从单目视频恢复3D手部动作的研究者及VR交互、手势识别等应用开发者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.45443'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.45443 · upvotes=8
-Monocular 3D hand motion reconstruction remains challenging in hand-object interaction videos due to persistent occlusions and the resulting spatial ambiguity. We present HandCrafter, a generative multi-view framework that reconstructs 3D hand motion by synthesizing complementary viewpoints from a single monocular video. We first leverage an off-the-shelf geometry foundation model to warp the input video into novel viewpoints, producing incomplete but spatially aligned conditions that are subsequently completed by an adapted video diffusion model. Hand motion is then recovered from the resulting multi-view diffusion representations. Instead of relying on hand detection and cropping, our estimator uses sparse 2D joint anchors for spatial localization and decodes unified MANO parameters from</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] YiMu: Direct Your Avatar in Real Time with Versatile Control (↑21)</title>
-      <link>https://huggingface.co/papers/2612.45409</link>
-      <guid isPermaLink="false">6468a189ddb2bb90</guid>
-      <pubDate>Sun, 27 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：实现实时可控的音视频联合生成，是数字人助手与交互式视频内容的关键技术突破。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：推出YiMu系列模型，v1以参考图、声音参考和文本指令流为输入，基于MiniMax-H3实时生成同步语音与视频。</p>
-<p style='margin:4px 0'><strong>用途</strong>：可实时指定音色、语音动作、物体交互并边生成边改场景，适合数字人、互动剪辑与影视制作。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.45409'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.45409 · upvotes=21
-Interactive video generation requires models to respond to a sequence of control signals while maintaining temporal coherence. Recent advances in multimodal conditioning and real-time generation have enabled applications ranging from digital human assistants to interactive video editing and film production. We introduce YiMu, a family of models for interactive video generation. The first model in the series, YiMu v1, focuses on real-time audiovisual avatar generation. Given a reference image, a voice reference, and a stream of text instructions, YiMu v1 jointly generates synchronized speech and video. Users can select the avatar&#x27;s timbre, direct its speech and body movements, specify how it interacts with objects, and edit the scene during generation. We adapt the bidirectional MiniMax-H3 </p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] SWE-Xplorer: Scaling Coding Agents through Iterative Tree Search (↑6)</title>
-      <link>https://huggingface.co/papers/2612.44936</link>
-      <guid isPermaLink="false">62a79cd2a580aa46</guid>
-      <pubDate>Sun, 27 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：证明树搜索式测试时扩展能让编码代理有效利用更多算力，修复率提升远超既有 SWE-Search。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出迭代树搜索框架：每轮探索备选路径、合并同代码状态信息、按分数筛选路径，最终用锦标赛选出最优补丁。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合提升代码修复性能的开发者；SWE-bench Verified（gpt-5-mini）上迭代从 3 轮增至 5 轮，成绩由 54.6% 升至 61.4%。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.44936'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.44936 · upvotes=6
-Test-time scaling is a promising way to improve LLM-based coding agents. However, giving a coding agent more steps or branches does not always improve its repairs. We present SWE-Xplorer, a tree-search framework that uses additional compute through repeated search iterations. Each iteration explores alternative paths, combines information from paths with the same code state, and selects the most promising paths to continue in the next iteration. Path scores guide exploration within each iteration, and a final tournament selects the best patch found during the search. On SWE-bench Verified (gpt-5-mini), increasing from three to five iterations improves SWE-Xplorer from 54.6% to 61.4%, while the prior tree-search framework SWE-Search improves from 54.2% to 54.8%. SWE-Xplorer achieves this hi</p></div>]]></description>
     </item>
   </channel>
 </rss>
