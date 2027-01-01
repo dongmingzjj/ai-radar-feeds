@@ -1,9 +1,11 @@
 {
-  "updated_at": "2027-01-01 18:57 UTC",
-  "new_items": 34,
+  "updated_at": "2027-01-01 21:57 UTC",
+  "new_items": 35,
   "summarized": 30,
-  "pending_unsummarized": 4,
-  "sources_ok": 22,
+  "pending_unsummarized": 5,
+  "sources_ok": 21,
   "sources_total": 22,
-  "errors": []
+  "errors": [
+    "hf-blog: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>"
+  ]
 }

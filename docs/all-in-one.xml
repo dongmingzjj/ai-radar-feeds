@@ -5,7 +5,7 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml</link>
     <description>精选 AI 一手信源与趋势仓库订阅源（Trendshift / GitHub Trending / HF Daily Papers / 模型与工程博客），每条保留原文并附 GLM-5.3-Flash 结构化中文导读。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 01 Jan 2027 18:57:30 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 21:57:46 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>[HN Show] Show HN: KWOP – Can you land the cat on all fours?</title>
@@ -33,6 +33,15 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：以重排版方式重建2.7万本书的文学档案库，为在线文学阅读提供新资源。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：作者亲自排版27,000本书籍，搭建线上文学档案馆 whimsy.fm/archive。</p>
 <p style='margin:4px 0'><strong>用途</strong>：文学爱好者与研究者可在该站在线浏览、阅读这批重新排版的书籍。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://whimsy.fm/archive'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer</title>
+      <link>https://ooopsie.dev/</link>
+      <guid isPermaLink="false">c2252813e1c8850e</guid>
+      <pubDate>Fri, 01 Jan 2027 13:29:19 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：乱序执行是现代 CPU 性能的核心机制，交互式可视化工具可显著降低理解门槛。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：发布了 OoOpsie，一个乱序流水线模拟器与交互式探索工具，可在线访问。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合计算机体系结构学习者、教学者及 CPU 设计入门者，交互观察流水线行为。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://ooopsie.dev/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
     <item>
       <title>[GH Trending Daily] OpenBMB/MiniCPM-o (Python · 365 stars today)</title>
@@ -675,6 +684,16 @@ Deep neural networks have dominated medical image segmentation for a decade, yet
 The growing concerns regarding data privacy have propelled Federated Learning (FL) as a leading distributed machine learning paradigm, eliminating the need for centralized data pools. However, the distributed and heterogeneous nature of FL systems introduces critical security vulnerabilities, particularly rendering them highly susceptible to adversarial attacks. To address these threats, this study proposes a novel defense mechanism named Adaptive veRtex Mixup Federated Adversarial Training (ARM-FAT). Building upon the AVmixup algorithm, the proposed ARM-FAT method integrates a clean data representation loss and a robustness representation loss with an AVmixup loss term that is dynamically scaled by an adaptive coefficient based on cosine similarity. To validate its efficacy, ARM-FAT is ex</p></div>]]></description>
     </item>
     <item>
+      <title>[HF Daily Papers] ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design (↑6)</title>
+      <link>https://huggingface.co/papers/2612.49973</link>
+      <guid isPermaLink="false">909ec432121b35b8</guid>
+      <pubDate>Wed, 30 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：让LLM学会设计受控消融实验，补齐AI自主科研中实验推理的关键能力。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出消融目标识别与实验合成两任务，经生成器-审计员循环从论文合成推理轨迹，SFT+GRPO训练Qwen-3-8B。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合科研自动化与实验设计辅助场景，关注LLM科学推理与评测的研究者最值得注意。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.49973'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.49973 · upvotes=6
+Ablation studies test which components of a method are responsible for its results. Designing one requires two decisions: what to test, and how to test it with a controlled comparison that changes only the target factor. We formulate these decisions as two tasks, Ablation Objective Identification and Ablation Experiment Synthesis, and present ABForge, a post-training framework for both. ABForge reconstructs complete ablation specifications from papers, recovering the baselines and protocols that ablation sections leave out, and synthesizes reasoning traces with an audit loop: a generator that sees only the task input drafts an answer, and an auditor that sees the full paper critiques it. We train Qwen-3-8B on these traces with SFT and then GRPO with task-specific rewards, yielding ABForge-</p></div>]]></description>
+    </item>
+    <item>
       <title>[Trendshift Daily] physicsdolphin/nv-uefi-unlocker</title>
       <link>https://github.com/physicsdolphin/nv-uefi-unlocker</link>
       <guid isPermaLink="false">a7c0bd46b1612356</guid>
@@ -898,24 +917,6 @@ The growing concerns regarding data privacy have propelled Federated Learning (F
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：单一语言统一 CPU 与 GPU 编程，可降低异构并行开发中多套代码栈的维护成本。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：发布 VG 异构并行语言及其 API（vg-api），支持面向 CPU 和 GPU 编写并行程序。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合需要跨 CPU/GPU 进行并行计算的开发者与 HPC/GPGPU 场景，可直接从 GitHub 获取使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/Kaiyao-Ge/vg-api'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Simon Willison] Jarvis</title>
-      <link>https://simonwillison.net/2026/Dec/30/jarvis/</link>
-      <guid isPermaLink="false">4b1e85fb29ad6774</guid>
-      <pubDate>Wed, 30 Dec 2026 01:28:11 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：展示“语音口述→AI建模→直接3D打印”的完整链路，是极接近钢铁侠“贾维斯”式的自然交互体验。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：作者用 OpenAI 的 Skydive 在 Mac 上语音控制 Bambu Studio，口头描述简单物体即可自动建模并发送到打印机。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合关注生成式 AI、LLM 与 3D 打印结合的开发者和创客，参考语音驱动设计与打印的实践。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/30/jarvis/'>查看原文 ↗</a></p><p style='margin:0'>Using OpenAI&#x27;s Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I&#x27;ve ever had. Tags: generative-ai , openai , 3d-printing , ai , llms</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Simon Willison] Quoting Amos Wenger</title>
-      <link>https://simonwillison.net/2026/Dec/30/amos-wenger/</link>
-      <guid isPermaLink="false">5134376664da03a9</guid>
-      <pubDate>Wed, 30 Dec 2026 01:19:23 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：资深开发者公开转变对编程的态度，反映了 AI 辅助编程正在重塑程序员对自身角色的定位。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：Amos Wenger 称手写代码如同年轻时争论索引起始值，自己想当的是发明家而非手工艺式程序员，AI 编程让其获得更高层级的自主性。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合正在思考 AI 时代程序员职业定位与转型心态的开发者，以及关注 AI 辅助编程文化讨论的读者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/30/amos-wenger/'>查看原文 ↗</a></p><p style='margin:0'>I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions no matter your age. For me, it feels like I’ve graduated to a new level of agency. I never wanted to be a software engineer, or an artisanal coder. As a kid? I wanted to be an inventor . — Amos Wenger Tags: ai-assisted-programming , llms , ai , generative-ai</p></div>]]></description>
     </item>
   </channel>
 </rss>

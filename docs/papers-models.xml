@@ -5,7 +5,7 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml</link>
     <description>Hugging Face Daily Papers + HF Blog + OpenAI / Anthropic / Qwen / DeepSeek / Google AI / xAI 官方动态</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 01 Jan 2027 18:57:30 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 21:57:46 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>[xAI] Grok 5 is built for hard problems in engineering, math, and science, from chip design and vehicle si...</title>
@@ -82,6 +82,16 @@ Deep neural networks have dominated medical image segmentation for a decade, yet
 <p style='margin:4px 0'><strong>做了什么</strong>：提出ARM-FAT，基于AVmixup融合干净与鲁棒表征损失，并以余弦相似度自适应调节mixup损失权重。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适用于需抵御对抗攻击的联邦学习训练场景，关注FL安全的研究者与工程团队值得参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.51060'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.51060 · upvotes=2
 The growing concerns regarding data privacy have propelled Federated Learning (FL) as a leading distributed machine learning paradigm, eliminating the need for centralized data pools. However, the distributed and heterogeneous nature of FL systems introduces critical security vulnerabilities, particularly rendering them highly susceptible to adversarial attacks. To address these threats, this study proposes a novel defense mechanism named Adaptive veRtex Mixup Federated Adversarial Training (ARM-FAT). Building upon the AVmixup algorithm, the proposed ARM-FAT method integrates a clean data representation loss and a robustness representation loss with an AVmixup loss term that is dynamically scaled by an adaptive coefficient based on cosine similarity. To validate its efficacy, ARM-FAT is ex</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design (↑6)</title>
+      <link>https://huggingface.co/papers/2612.49973</link>
+      <guid isPermaLink="false">909ec432121b35b8</guid>
+      <pubDate>Wed, 30 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：让LLM学会设计受控消融实验，补齐AI自主科研中实验推理的关键能力。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出消融目标识别与实验合成两任务，经生成器-审计员循环从论文合成推理轨迹，SFT+GRPO训练Qwen-3-8B。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合科研自动化与实验设计辅助场景，关注LLM科学推理与评测的研究者最值得注意。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.49973'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.49973 · upvotes=6
+Ablation studies test which components of a method are responsible for its results. Designing one requires two decisions: what to test, and how to test it with a controlled comparison that changes only the target factor. We formulate these decisions as two tasks, Ablation Objective Identification and Ablation Experiment Synthesis, and present ABForge, a post-training framework for both. ABForge reconstructs complete ablation specifications from papers, recovering the baselines and protocols that ablation sections leave out, and synthesizes reasoning traces with an audit loop: a generator that sees only the task input drafts an answer, and an auditor that sees the full paper critiques it. We train Qwen-3-8B on these traces with SFT and then GRPO with task-specific rewards, yielding ABForge-</p></div>]]></description>
     </item>
     <item>
       <title>[Hugging Face Blog] Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data</title>
@@ -299,6 +309,26 @@ Recent advances in diffusion large language models (dLLMs) enable efficient bloc
 <p style='margin:4px 0'><strong>做了什么</strong>：取消局部裁剪，将掩码全局视图与重叠全上下文视图配对并复用同一教师目标网格；学生仅编码可见 patch，轻量预测器估计掩码区域分布。</p>
 <p style='margin:4px 0'><strong>用途</strong>：面向 MRI、CT、超声、胸片医学影像表征学习；冻结探测下在四项单模态基准全面超越 DINOv3 方案，并显著降低峰值 GPU 显存。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.49350'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.49350 · upvotes=1
 DINOv3&#x27;s multi-crop recipe makes its continued self-supervised learning (SSL) costly on high-resolution medical images. We introduce PAVE (Paired Asymmetric Views for Efficient continued SSL), which eliminates local crops and pairs a masked global view with an overlapping full-context view, reusing one grid of teacher patch targets for both. In the masked view, the student encodes only visible patches, and a lightweight predictor estimates prototype distributions for masked patches. In the full-context view, the student matches patch predictions to teacher targets interpolated at corresponding grid locations. Under frozen probing, PAVE significantly outperforms the DINOv3 recipe on all four single-modality benchmarks spanning MRI, CT, ultrasound, and chest X-ray, cutting peak GPU memory by</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] Remembering Can Cause Forgetting, and Should: Retrieval-Induced Inhibition Against Proactive Interference in LLMs (↑0)</title>
+      <link>https://huggingface.co/papers/2612.48018</link>
+      <guid isPermaLink="false">5410f50c6f47b032</guid>
+      <pubDate>Tue, 29 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：揭示LLM在事实更新后常返回旧值（前摄干扰），且更新次数越多越严重，提示词几乎无法缓解。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：借鉴人类记忆的检索抑制原理，提出RII方法，无需再训练和标注，通过记录并降低注意力头对旧上下文的关注来抑制干扰。</p>
+<p style='margin:4px 0'><strong>用途</strong>：面向文本内事实多次更新的场景；键值更新24次时，Qwen2.5-7B准确率从0.017升至0.733。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.48018'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.48018 · upvotes=0
+When a fact changes within a text, a language model should give the latest value, but it often gives an old one. The more often the fact has changed, the worse this proactive interference becomes, and prompting barely helps. Human memory has a remedy: retrieving one memory suppresses the competing memories that it brings up. We turn this principle into retrieval-induced inhibition (RII), a change to the attention of a trained model that needs no further training and no labels. Some attention heads look back at what followed the current words when they last appeared. While the model reads, RII records what these heads look at, and then lowers later attention to it. When every key in a list is updated 24 times, accuracy rises from 0.017 to 0.733 for Qwen2.5-7B and from 0.457 to 0.664 for Qwe</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HF Daily Papers] ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction (↑1)</title>
+      <link>https://huggingface.co/papers/2612.48539</link>
+      <guid isPermaLink="false">3e9e94209d2c8ccf</guid>
+      <pubDate>Tue, 29 Dec 2026 19:00:00 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：不改动权重即提升开源 VLM 的场景重建几何精度，且场景中物体、材质、光照均可编辑，缩小与闭源模型差距。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提出 Agent 框架，让 VLM 专注房间结构、可动部件、材质与光照，自由形态刚体改由专用 3D 生成模型产出，整场景输出为可执行程序。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适用于可编辑室内 3D 场景重建与生成，关注开源 VLM、3D 内容创作或仿真场景搭建的研究者值得一看。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.48539'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.48539 · upvotes=1
+Coding agents can reconstruct an indoor scene as an executable program, in which every object, material and light remains editable. However, open-weight vision-language models (VLMs) still trail closed models in geometric accuracy. Coding every object from scratch makes the task harder, because rigid free-form objects are difficult to express in code and take many render-and-compare edits to approximate. We argue that such objects should be generated by a dedicated 3D model, so that the VLM can focus on the room structure, objects with moving parts, materials and lighting. Based on this insight, we introduce ReconViaGen-Agent, a framework that improves the scene reconstruction capability of open-weight VLMs without changing their weights. To learn accurate object placement in real scenes, </p></div>]]></description>
     </item>
     <item>
       <title>[Google AI Blog] 60 of our biggest announcements in 2026</title>
@@ -567,35 +597,6 @@ Robustness evaluations of tool-using agents usually score one objective, unautho
 <p style='margin:4px 0'><strong>做了什么</strong>：形式化混合因果发现为图恢复任务，构建可固定单一来源的CausalMix评测套件，在31个因果图上基准7个LLM。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合因果发现与LLM研究者；加入样本使GPT-6-Astra边F₁从53.32%升至62.63%，超GIES的59.48%。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.47348'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.47348 · upvotes=0
 Classical causal discovery methods infer structure from numerical data. Large language models (LLMs) can also draw on prior knowledge about variables and causal mechanisms. Does combining these sources improve graph recovery? When variable names and samples suggest the same graph, a correct prediction alone cannot reveal which source the model used. We formalize hybrid causal discovery as graph recovery from semantic information, numerical evidence, or both. To measure the contribution of each source, we introduce CausalMix, a simulation and evaluation suite that lets us vary one source while holding the other fixed. We benchmark seven LLMs on 31 causal graphs. Adding samples to metadata raises GPT-6-Astra&#x27;s mean directed-edge F_1 from 53.32% to 62.63%, above the 59.48% achieved by GIES, t</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Google AI Blog] 6 ways to stick to your 2027 resolutions with Search</title>
-      <link>https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/</link>
-      <guid isPermaLink="false">d7597511dc95dd38</guid>
-      <pubDate>Mon, 28 Dec 2026 16:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：展示 Google 搜索正从信息检索向 AI 个人助手演进，AI 能力融入日常目标管理值得关注。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：介绍 6 种方法，用 AI Mode、Search Live、Personal Intelligence 与 Google Flights 辅助坚持新年计划。</p>
-<p style='margin:4px 0'><strong>用途</strong>：想在 2027 年借助 AI 工具达成新年目标的用户，可按文中思路尝试这些搜索功能。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Google AI Blog）· <a href='https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/'>查看原文 ↗</a></p><p style='margin:0'>See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Codar-DNA-Bench: systematic evaluation of DNA language models on homologous and repetitive regions of the human genome (↑9)</title>
-      <link>https://huggingface.co/papers/2612.44391</link>
-      <guid isPermaLink="false">f1f914243a1afd62</guid>
-      <pubDate>Sun, 27 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：首次系统评估DNA语言模型在同源与重复基因区的能力，揭示其区分拷贝差异远逊专用算法。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：构建555项受控基准，涵盖旁系判别、拷贝定位、重排、单倍型重组与串联重复；6个模型仅得9.41–42.42分。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合DNA模型开发者与基因组变异研究者，用于诊断同源区短板并对照任务专用算法基线。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.44391'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.44391 · upvotes=9
-Background: Assigning a variant to a gene copy may depend on a few distinguishing bases. Benchmarks of gene function and regulatory activity rarely test whether DNA language models can locate each copy and identify those differences. Results: We developed Codar-DNA-Bench with 555 controlled items spanning paralog discrimination, copy localization, rearrangements, haplotype recombination and tandem repeats in human DNA. Six DNA language models with fixed decoders scored 9.41-42.42 out of 100 overall, compared with 82.52 for task-specific algorithms. The best-performing pretrained DNA model, GENERator-3B, distinguished paralogous sequences from controls (AUROC 0.853), whereas the Evo 2 models detected few of the nucleotide differences between copies (mean recall 0.129 and 0.102). None of the</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Can Image Models Animate on Cue? A Benchmark and Agentic Workflow for GIF Generation (↑2)</title>
-      <link>https://huggingface.co/papers/2612.44940</link>
-      <guid isPermaLink="false">fd7192e19eac2229</guid>
-      <pubDate>Sun, 27 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：首个专测图像模型 GIF 生成能力的基准，揭示“帧好≠动得好”的关键盲区。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出 GIFGen-Bench，含 205 个案例、19 个评测维度，覆盖运动控制、时序质量、长序列等；评测了 16 个图像模型。</p>
-<p style='margin:4px 0'><strong>用途</strong>：供模型开发者与研究者定位动画生成短板、评估运动控制与时序一致性改进方向。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.44940'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.44940 · upvotes=2
-Image models can now animate: they draw the frames of a motion on one sprite sheet, which is cut into frames and played as a GIF. Existing benchmarks, however, score single images, a few key states of a process, or continuous video, not whether such frames form the requested animation. We introduce GIFGen-Bench, to our knowledge the first benchmark built specifically for GIF generation with image models. Its 205 cases start from a text prompt, a still image, or an existing GIF, and its 19 dimensions cover motion control and temporal quality, storyboard and frame structure, reference adherence and fidelity, and long sequences. We evaluate 16 image models and find that good frames do not ensure controlled motion: nine of the 11 proprietary models score above 80 on cross-frame consistency, bu</p></div>]]></description>
     </item>
   </channel>
 </rss>

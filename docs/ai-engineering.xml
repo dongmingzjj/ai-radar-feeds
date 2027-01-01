@@ -5,7 +5,7 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml</link>
     <description>Simon Willison / Lil'Log / Anthropic Eng / DeepMind / Google Research / BAIR / TLDR AI / Ollama / HN / r/LocalLLaMA</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 01 Jan 2027 18:57:30 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 21:57:46 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>[HN Show] Show HN: KWOP – Can you land the cat on all fours?</title>
@@ -33,6 +33,15 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：以重排版方式重建2.7万本书的文学档案库，为在线文学阅读提供新资源。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：作者亲自排版27,000本书籍，搭建线上文学档案馆 whimsy.fm/archive。</p>
 <p style='margin:4px 0'><strong>用途</strong>：文学爱好者与研究者可在该站在线浏览、阅读这批重新排版的书籍。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://whimsy.fm/archive'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer</title>
+      <link>https://ooopsie.dev/</link>
+      <guid isPermaLink="false">c2252813e1c8850e</guid>
+      <pubDate>Fri, 01 Jan 2027 13:29:19 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：乱序执行是现代 CPU 性能的核心机制，交互式可视化工具可显著降低理解门槛。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：发布了 OoOpsie，一个乱序流水线模拟器与交互式探索工具，可在线访问。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合计算机体系结构学习者、教学者及 CPU 设计入门者，交互观察流水线行为。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://ooopsie.dev/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
     <item>
       <title>[HN Show] Show HN: Porthog – See what's running on your localhost ports</title>
@@ -543,15 +552,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：让仅4GB显存的笔记本GPU也能运行35B级MoE模型且无需量化，显著降低本地推理硬件门槛。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：开源项目AmaFloat，据称在4GB笔记本GPU上无量化运行Qwen4-35B-A3B，代码已发布于GitHub。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合想在低端GPU上本地跑大模型、或关注低精度推理技术的开发者，可到仓库查看并验证方案。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/AmaLS367/AmaFloat'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX</title>
-      <link>https://github.com/colombo-77/trapman</link>
-      <guid isPermaLink="false">2473149aad11329a</guid>
-      <pubDate>Tue, 29 Dec 2026 11:30:35 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为 AI 驱动的自动化攻击提供新防御思路：不靠硬拦截，而用“无限蜜罐迷宫”困住并消耗 AI 攻击代理。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：开源了 Trapman 工具，构建一个无终止的蜜罐迷宫环境，专门针对 ARTEX 等类的 AI 攻击代理。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合安全研究者与蓝队防御者，作为欺骗/陷阱层部署，用于拖慢并观察 AI 自动化攻击行为。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/colombo-77/trapman'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
   </channel>
 </rss>

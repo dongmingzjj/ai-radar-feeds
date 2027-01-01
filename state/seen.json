@@ -2287,6 +2287,17 @@
     "published": 1798657200.0,
     "ai_summary": "- **意义**：联邦学习因分布式、异构特性易受对抗攻击，该研究针对这一安全短板提出了防御方案。\n- **做了什么**：提出ARM-FAT，基于AVmixup融合干净与鲁棒表征损失，并以余弦相似度自适应调节mixup损失权重。\n- **用途**：适用于需抵御对抗攻击的联邦学习训练场景，关注FL安全的研究者与工程团队值得参考。"
   },
+  "909ec432121b35b8": {
+    "guid": "909ec432121b35b8",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design (↑6)",
+    "link": "https://huggingface.co/papers/2612.49973",
+    "original_text": "arXiv:2612.49973 · upvotes=6\nAblation studies test which components of a method are responsible for its results. Designing one requires two decisions: what to test, and how to test it with a controlled comparison that changes only the target factor. We formulate these decisions as two tasks, Ablation Objective Identification and Ablation Experiment Synthesis, and present ABForge, a post-training framework for both. ABForge reconstructs complete ablation specifications from papers, recovering the baselines and protocols that ablation sections leave out, and synthesizes reasoning traces with an audit loop: a generator that sees only the task input drafts an answer, and an auditor that sees the full paper critiques it. We train Qwen-3-8B on these traces with SFT and then GRPO with task-specific rewards, yielding ABForge-",
+    "published": 1798657200.0,
+    "ai_summary": "- **意义**：让LLM学会设计受控消融实验，补齐AI自主科研中实验推理的关键能力。\n- **做了什么**：提出消融目标识别与实验合成两任务，经生成器-审计员循环从论文合成推理轨迹，SFT+GRPO训练Qwen-3-8B。\n- **用途**：适合科研自动化与实验设计辅助场景，关注LLM科学推理与评测的研究者最值得注意。"
+  },
   "1f816b258511a5fa": {
     "guid": "1f816b258511a5fa",
     "source_id": "hf-blog",
@@ -2528,6 +2539,28 @@
     "original_text": "arXiv:2612.49350 · upvotes=1\nDINOv3's multi-crop recipe makes its continued self-supervised learning (SSL) costly on high-resolution medical images. We introduce PAVE (Paired Asymmetric Views for Efficient continued SSL), which eliminates local crops and pairs a masked global view with an overlapping full-context view, reusing one grid of teacher patch targets for both. In the masked view, the student encodes only visible patches, and a lightweight predictor estimates prototype distributions for masked patches. In the full-context view, the student matches patch predictions to teacher targets interpolated at corresponding grid locations. Under frozen probing, PAVE significantly outperforms the DINOv3 recipe on all four single-modality benchmarks spanning MRI, CT, ultrasound, and chest X-ray, cutting peak GPU memory by",
     "published": 1798570800.0,
     "ai_summary": "- **意义**：DINOv3 多裁剪方法在高分辨率医学影像上做持续自监督学习成本高昂，PAVE 提供了更高效的统一表征学习替代路线。\n- **做了什么**：取消局部裁剪，将掩码全局视图与重叠全上下文视图配对并复用同一教师目标网格；学生仅编码可见 patch，轻量预测器估计掩码区域分布。\n- **用途**：面向 MRI、CT、超声、胸片医学影像表征学习；冻结探测下在四项单模态基准全面超越 DINOv3 方案，并显著降低峰值 GPU 显存。"
+  },
+  "5410f50c6f47b032": {
+    "guid": "5410f50c6f47b032",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "Remembering Can Cause Forgetting, and Should: Retrieval-Induced Inhibition Against Proactive Interference in LLMs (↑0)",
+    "link": "https://huggingface.co/papers/2612.48018",
+    "original_text": "arXiv:2612.48018 · upvotes=0\nWhen a fact changes within a text, a language model should give the latest value, but it often gives an old one. The more often the fact has changed, the worse this proactive interference becomes, and prompting barely helps. Human memory has a remedy: retrieving one memory suppresses the competing memories that it brings up. We turn this principle into retrieval-induced inhibition (RII), a change to the attention of a trained model that needs no further training and no labels. Some attention heads look back at what followed the current words when they last appeared. While the model reads, RII records what these heads look at, and then lowers later attention to it. When every key in a list is updated 24 times, accuracy rises from 0.017 to 0.733 for Qwen2.5-7B and from 0.457 to 0.664 for Qwe",
+    "published": 1798570800.0,
+    "ai_summary": "- **意义**：揭示LLM在事实更新后常返回旧值（前摄干扰），且更新次数越多越严重，提示词几乎无法缓解。\n- **做了什么**：借鉴人类记忆的检索抑制原理，提出RII方法，无需再训练和标注，通过记录并降低注意力头对旧上下文的关注来抑制干扰。\n- **用途**：面向文本内事实多次更新的场景；键值更新24次时，Qwen2.5-7B准确率从0.017升至0.733。"
+  },
+  "3e9e94209d2c8ccf": {
+    "guid": "3e9e94209d2c8ccf",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction (↑1)",
+    "link": "https://huggingface.co/papers/2612.48539",
+    "original_text": "arXiv:2612.48539 · upvotes=1\nCoding agents can reconstruct an indoor scene as an executable program, in which every object, material and light remains editable. However, open-weight vision-language models (VLMs) still trail closed models in geometric accuracy. Coding every object from scratch makes the task harder, because rigid free-form objects are difficult to express in code and take many render-and-compare edits to approximate. We argue that such objects should be generated by a dedicated 3D model, so that the VLM can focus on the room structure, objects with moving parts, materials and lighting. Based on this insight, we introduce ReconViaGen-Agent, a framework that improves the scene reconstruction capability of open-weight VLMs without changing their weights. To learn accurate object placement in real scenes, ",
+    "published": 1798570800.0,
+    "ai_summary": "- **意义**：不改动权重即提升开源 VLM 的场景重建几何精度，且场景中物体、材质、光照均可编辑，缩小与闭源模型差距。\n- **做了什么**：提出 Agent 框架，让 VLM 专注房间结构、可动部件、材质与光照，自由形态刚体改由专用 3D 生成模型产出，整场景输出为可执行程序。\n- **用途**：适用于可编辑室内 3D 场景重建与生成，关注开源 VLM、3D 内容创作或仿真场景搭建的研究者值得一看。"
   },
   "7f91282c29973598": {
     "guid": "7f91282c29973598",
@@ -3321,6 +3354,17 @@
     "published": 1798138800.0,
     "ai_summary": "- **意义**：填补前馈式3D重建缺乏持久物体表征的空白，让相机定位与物体建图相互强化。\n- **做了什么**：流式纯RGB系统，多视角Transformer从短视频窗联合预测位姿、非模态3D立方体与语义嵌入，经增量相机-物体因子图联合优化。\n- **用途**：适用于需持久度量级物体地图的机器人导航、AR等场景，SLAM与3D视觉研究者值得重点关注。"
   },
+  "cca8f4675b9d5b09": {
+    "guid": "cca8f4675b9d5b09",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "ACGaussian: Atlas-Compressed Object Semantics for 3D Gaussian Splatting (↑0)",
+    "link": "https://huggingface.co/papers/2612.41929",
+    "original_text": "arXiv:2612.41929 · upvotes=0\nSemantic 3D Gaussian Splatting (3DGS) attaches high-dimensional features to Gaussian primitives but also brings critical challenges such as excessive storage overhead and limited transmission bandwidth. Existing compact-field methods typically redesign field construction, whereas generic vector codecs ignore the 3D structure shared by feature rows. In this paper, we develop ACGaussian, a post-hoc codec that reconstructs a semantic vector for every original Gaussian while leaving the geometry and downstream rendering interface unchanged. Concretely, we design a regional sharing strategy that exploits training-view mask proposals and alpha contributions to identify 3D shared regions. Concurrently, an independent pointwise autoencoder is employed to project source features into a low-dimensio",
+    "published": 1798138800.0,
+    "ai_summary": "- **意义**：直击语义3DGS高维特征带来的存储开销与传输带宽瓶颈，压缩时不改动几何与渲染接口。\n- **做了什么**：提出后置编解码器ACGaussian，用训练视图掩码提议与alpha贡献识别3D共享区域，再以逐点自编码器降维重构每条高斯的语义向量。\n- **用途**：适用于已训练语义3DGS模型的轻量化存储与传输场景，关注3D场景语义应用的开发者值得关注。"
+  },
   "27f6e7e0910cc14d": {
     "guid": "27f6e7e0910cc14d",
     "source_id": "hf-daily-papers",
@@ -3959,6 +4003,17 @@
     "published": 1797966000.0,
     "ai_summary": "- **意义**：首次系统梳理预训练与中期训练的数据构建决策，揭示同源数据因处理方式不同而产生不同监督信号。\n- **做了什么**：综述文本（网页、文档、书籍、代码、合成语料及多语言、长上下文、交互轨迹）与视觉（图文交错文档、视频、字幕、空间标注、多图任务）数据的构建方法。\n- **用途**：为大模型数据工程与多模态训练管线设计提供参考，适合数据研究者和预训练工程师。"
   },
+  "190fbaf82716aa31": {
+    "guid": "190fbaf82716aa31",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "MetaEnv: Learning to Build an Agent-Native World (↑14)",
+    "link": "https://huggingface.co/papers/2612.39189",
+    "original_text": "arXiv:2612.39189 · upvotes=14\nWhile much of AI agent research asks how agents can adapt to the real world, the world is not necessarily well-suited to AI agents. We advance an alternative perspective that the world itself can be adapted to better support AI agents. We introduce Agentic World Optimization, a new optimization paradigm that adapts the interconnected ecosystem of human-oriented environments to the distinct capabilities and constraints of AI agents. As an initial step toward realizing this paradigm in existing human-oriented environments, we introduce MetaEnv, an experience-guided framework that uses shared human-centered conventions to motivate experience transfer across environments. MetaEnv draws on adaptation experience at two complementary levels: it distills general principles reflecting differences b",
+    "published": 1797966000.0,
+    "ai_summary": "- **意义**：反转传统思路，提出“让世界适配AI智能体”而非让智能体适配世界的Agentic World Optimization新范式。\n- **做了什么**：推出MetaEnv框架，借助人类中心共享约定驱动跨环境经验迁移，并蒸馏出环境适配的一般原则。\n- **用途**：适用于在现有人类导向环境中改造智能体友好生态；关注智能体与环境协同设计的研究者值得留意。"
+  },
   "2d807b063b54739e": {
     "guid": "2d807b063b54739e",
     "source_id": "openai-news",
@@ -4344,61 +4399,6 @@
     "published": 1797876759.0,
     "ai_summary": "- **意义**：LFM3 在笔记本和手机等端侧设备上最高提速 4.5 倍，推动端侧大模型推理更实用。\n- **做了什么**：为 LFM3 引入 DFlash2 drafter（起草模型）加速推理，实现最高 4.5 倍的性能提升。\n- **用途**：适合需要在笔记本、手机上部署 LFM3 的开发者，详情见 Hugging Face 博客。"
   },
-  "3a5b9ca7c2980d78": {
-    "guid": "3a5b9ca7c2980d78",
-    "source_id": "hf-blog",
-    "source_name": "Hugging Face Blog",
-    "channel": "papers-models",
-    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-    "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-    "original_text": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-    "published": 1797872929.0,
-    "ai_summary": "- **意义**：展示从自然语言提示到智能体实际控制机器人动作的完整链路，打通仿真与边缘部署两端。\n- **做了什么**：基于 NVIDIA Isaac Sim 仿真环境与 Jetson Orin Nano 边缘硬件，实现对 Microduck 的智能体控制。\n- **用途**：适合机器人开发、具身智能与边缘 AI 从业者参考“提示→动作”的智能体控制实践方案。"
-  },
-  "4fc92d9856dcd95f": {
-    "guid": "4fc92d9856dcd95f",
-    "source_id": "google-ai-blog",
-    "source_name": "Google AI Blog",
-    "channel": "papers-models",
-    "title": "70 of our most helpful tips and prompts of 2026",
-    "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
-    "original_text": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
-    "published": 1797868800.0,
-    "ai_summary": "- **意义**：Google 官方年度精选，集中汇总实用 AI 技巧，降低普通用户上手门槛。\n- **做了什么**：整理 2026 年 70 条最实用的提示词与技巧，覆盖 Gemini、Gemini Notebook、Search AI Mode、Google Photos 等产品。\n- **用途**：适合希望提升 AI 使用效率的用户按场景查阅、直接套用提示词。"
-  },
-  "ad37755d489c8e1a": {
-    "guid": "ad37755d489c8e1a",
-    "source_id": "openai-news",
-    "source_name": "OpenAI News",
-    "channel": "papers-models",
-    "title": "Introducing OpenAI Voyager",
-    "link": "https://openai.com/index/voyager",
-    "original_text": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
-    "published": 1797861600.0,
-    "ai_summary": "- **意义**：OpenAI 推出专项计划 Voyager，向企业与研究者开放其下一代重大 AI 能力突破。\n- **做了什么**：发布新项目 Voyager，为公司和研究人员提供接触前沿 AI 能力的访问通道。\n- **用途**：适用于解决长期存在难题、实现此前不可能成果，企业与研究者值得关注。"
-  },
-  "0852f6fc36670b1b": {
-    "guid": "0852f6fc36670b1b",
-    "source_id": "openai-news",
-    "source_name": "OpenAI News",
-    "channel": "papers-models",
-    "title": "GPT-Ada helps physicists make progress on decades-old problems",
-    "link": "https://openai.com/index/gpt-ada-physics",
-    "original_text": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
-    "published": 1797832800.0,
-    "ai_summary": "- **意义**：AI 辅助物理学研究取得实质进展，有望攻克数十年悬而未决的难题。\n- **做了什么**：物理学家在两篇预印本中用 GPT-Ada 建模加速膨胀的宇宙，并推进标准模型的实时模拟。\n- **用途**：适合关注 AI for Science 的研究者与理论物理学家参考借鉴。"
-  },
-  "3473ef4d1c7ac127": {
-    "guid": "3473ef4d1c7ac127",
-    "source_id": "openai-news",
-    "source_name": "OpenAI News",
-    "channel": "papers-models",
-    "title": "The next generation of game development",
-    "link": "https://openai.com/index/next-generation-game-development",
-    "original_text": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
-    "published": 1797831840.0,
-    "ai_summary": "- **意义**：OpenAI 用自家模型两周打造两款完整游戏，验证 AI 深度参与游戏开发的可行性。\n- **做了什么**：采用 GPT-Ada 在两周内开发两款游戏：与电影人协作改编 CRITTERZ，并从零构建 Bite Size Town。\n- **用途**：游戏开发者与创意团队可参考此流程，用 AI 加速原型制作与内容迭代。"
-  },
   "2335031916b203f2": {
     "guid": "2335031916b203f2",
     "source_id": "hn-show",
@@ -4431,6 +4431,17 @@
     "original_text": "Comments",
     "published": 1798816295.0,
     "ai_summary": "- **意义**：以重排版方式重建2.7万本书的文学档案库，为在线文学阅读提供新资源。\n- **做了什么**：作者亲自排版27,000本书籍，搭建线上文学档案馆 whimsy.fm/archive。\n- **用途**：文学爱好者与研究者可在该站在线浏览、阅读这批重新排版的书籍。"
+  },
+  "c2252813e1c8850e": {
+    "guid": "c2252813e1c8850e",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+    "link": "https://ooopsie.dev/",
+    "original_text": "Comments",
+    "published": 1798810159.0,
+    "ai_summary": "- **意义**：乱序执行是现代 CPU 性能的核心机制，交互式可视化工具可显著降低理解门槛。\n- **做了什么**：发布了 OoOpsie，一个乱序流水线模拟器与交互式探索工具，可在线访问。\n- **用途**：适合计算机体系结构学习者、教学者及 CPU 设计入门者，交互观察流水线行为。"
   },
   "c4e60a28ee1a37d4": {
     "guid": "c4e60a28ee1a37d4",
@@ -6587,16 +6598,5 @@
     "original_text": "Comments",
     "published": 1797880901.0,
     "ai_summary": "- **意义**：以 3D 虚拟实验室的形式降低硬件学习门槛，无需实体器件也能练习电路搭建。\n- **做了什么**：开源项目 BreadPilot 发布 v0.6.1 更新，定位为面向 Raspberry Pi Pico 与 Arduino Uno 的 3D 电子实验室。\n- **用途**：适合电子初学者和教学场景，可在动手接线前用软件搭建预演电路；代码托管于 GitHub。"
-  },
-  "3a638bcafc089876": {
-    "guid": "3a638bcafc089876",
-    "source_id": "hn-show",
-    "source_name": "HN Show",
-    "channel": "ai-engineering",
-    "title": "Show HN: Detect suspicious use of valid credentials from proxy logs",
-    "link": "https://github.com/ultran1te/oddleaf",
-    "original_text": "Comments",
-    "published": 1797880209.0,
-    "ai_summary": "- **意义**：针对“合法凭据被滥用”这一传统登录失败告警难以覆盖的盲区，值得关注的安全检测思路。\n- **做了什么**：开源工具 oddleaf，通过分析代理日志检测有效凭据被可疑使用的异常行为。\n- **用途**：适合已有代理日志的企业安全监控场景，供 SOC 与安全运维人员排查账户失陷风险。"
   }
 }
