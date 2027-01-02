@@ -5,8 +5,17 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml</link>
     <description>Trendshift 实时趋势/Signal + GitHub Trending + 近 30 天新热 AI 仓库 + HelloGitHub</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 02 Jan 2027 06:59:05 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 09:59:45 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Trendshift Daily] iagoesteevezz/toysRust</title>
+      <link>https://github.com/iagoesteevezz/toysRust</link>
+      <guid isPermaLink="false">409dab93dcff116c</guid>
+      <pubDate>Sat, 02 Jan 2027 09:54:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Trendshift Daily 收录的 Rust 仓库 toysRust（作者 iagoesteevezz），从命名推测为 Rust 练手/玩具项目集合，细节待核实。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文仅剩仓库链接与名称，正文缺失，无法确认具体代码内容与技术方案。</p>
+<p style='margin:4px 0'><strong>用途</strong>：建议直接访问 GitHub 链接查看；适合关注 Rust 学习与实践项目的开发者自行核实。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/iagoesteevezz/toysRust'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
     <item>
       <title>[Trendshift Daily] yasirnoori/unslop-dashboard</title>
       <link>https://github.com/yasirnoori/unslop-dashboard</link>
@@ -537,15 +546,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：仅凭一张图片即可实时换脸并一键生成深度伪造视频，本周获 2,978 星，反映此类工具热度极高。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：基于 Python 实现实时人脸替换，单张图片输入即可一键完成视频换脸。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合视频创作、娱乐特效；内容鉴伪与安全从业者也应关注其滥用风险。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Weekly）· <a href='https://github.com/hacksider/Deep-Live-Cam'>查看原文 ↗</a></p><p style='margin:0'>Python · 2,978 stars this week — real time face swap and one-click video deepfake with only a single image</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Weekly] 0x0funky/agent-sprite-forge (Python · 3,153 stars this week)</title>
-      <link>https://github.com/0x0funky/agent-sprite-forge</link>
-      <guid isPermaLink="false">f326f1f33e1434c5</guid>
-      <pubDate>Tue, 29 Dec 2026 12:41:40 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：以 Agent 技能自动生成 2D 游戏美术乃至完整可玩游戏，大幅降低游戏创作门槛。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：Python 项目，将请求转化为角色、动作、地图等 2D 素材，现可生成浏览器可玩的游戏；本周获 3,153 stars。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合独立开发者与原型设计者快速产出游戏美术资产和可玩 demo。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Weekly）· <a href='https://github.com/0x0funky/agent-sprite-forge'>查看原文 ↗</a></p><p style='margin:0'>Python · 3,153 stars this week — Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.</p></div>]]></description>
     </item>
   </channel>
 </rss>

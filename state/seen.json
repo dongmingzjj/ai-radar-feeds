@@ -1,4 +1,15 @@
 {
+  "409dab93dcff116c": {
+    "guid": "409dab93dcff116c",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "iagoesteevezz/toysRust",
+    "link": "https://github.com/iagoesteevezz/toysRust",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798883698.123632,
+    "ai_summary": "- **意义**：Trendshift Daily 收录的 Rust 仓库 toysRust（作者 iagoesteevezz），从命名推测为 Rust 练手/玩具项目集合，细节待核实。\n- **做了什么**：原文仅剩仓库链接与名称，正文缺失，无法确认具体代码内容与技术方案。\n- **用途**：建议直接访问 GitHub 链接查看；适合关注 Rust 学习与实践项目的开发者自行核实。"
+  },
   "e292bd971f0ea4e3": {
     "guid": "e292bd971f0ea4e3",
     "source_id": "trendshift-home",
@@ -2187,17 +2198,6 @@
     "original_text": "Rust · 2,750 stars this week — A fast, native Microsoft Teams chat client.",
     "published": 1797942039.833888,
     "ai_summary": "- **意义**：官方 Teams 客户端臃肿缓慢，Rust 原生替代切中痛点，周增 2,750 星显示需求旺盛。\n- **做了什么**：用 Rust 构建快速、原生的 Microsoft Teams 聊天客户端。\n- **用途**：适合日常依赖 Teams 聊天、追求轻量流畅体验的用户尝试。"
-  },
-  "995298906ba69aa3": {
-    "guid": "995298906ba69aa3",
-    "source_id": "gh-trending-weekly",
-    "source_name": "GH Trending Weekly",
-    "channel": "trending-repos",
-    "title": "deepseek-ai/3FS (C++ · 830 stars this week)",
-    "link": "https://github.com/deepseek-ai/3FS",
-    "original_text": "C++ · 830 stars this week — A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-    "published": 1797942039.83355,
-    "ai_summary": "- **意义**：DeepSeek 开源的高性能分布式文件系统，针对 AI 训练与推理工作负载的核心挑战，值得关注。\n- **做了什么**：以 C++ 构建分布式文件系统，专为解决 AI 训练和推理场景下的数据存取难题而设计。\n- **用途**：适用于 AI 训练/推理的大规模数据存储需求；从事大模型基础设施建设的团队最值得重点关注。"
   },
   "160a2912e5b0a7c9": {
     "guid": "160a2912e5b0a7c9",
@@ -4399,6 +4399,17 @@
     "published": 1797879600.0,
     "ai_summary": "- **意义**：RLVR 的序列级奖励仅提供粗粒度信用分配信号，CIPS 为 prefix 级进度估计提供了更可靠、抗干扰的基线方法。\n- **做了什么**：提出 CIPS，以同一 rollout 组内错误答案的似然作对照，仅当前缀相对提升正确答案似然时才视为推理进步。\n- **用途**：适用于 LLM 推理强化学习中的 prefix 级奖励计算，可作为过程奖励模型与蒙特卡洛采样的低成本替代。"
   },
+  "75fa599617589b14": {
+    "guid": "75fa599617589b14",
+    "source_id": "simon-willison",
+    "source_name": "Simon Willison",
+    "channel": "ai-engineering",
+    "title": "No more trivial problems",
+    "link": "https://simonwillison.net/2027/Jan/2/trivial/",
+    "original_text": "I used to joke that if a programmer said something was \"trivial\" it meant they knew how to build it, and \"non-trivial\" meant they did not know how to build it. Sadly that joke doesn't work so well any more, because imagination-class models make almost everything \"trivial\" by that definition. Tags: programming , coding-agents",
+    "published": 1798880512.0,
+    "ai_summary": "- **意义**：Willison 指出“琐碎 vs 非琐碎”问题的经典区分已被强力 AI 模型打破，编程难度的定义正在被重塑。\n- **做了什么**：旧笑话称“琐碎=知道怎么做，非琐碎=不会做”；如今想象力级模型让几乎所有问题都变成“琐碎”。\n- **用途**：关注 AI 对编程职业影响、编码智能体趋势及其重塑技能价值的开发者值得一看。"
+  },
   "db84cb4b5c5812f0": {
     "guid": "db84cb4b5c5812f0",
     "source_id": "simon-willison",
@@ -4442,6 +4453,17 @@
     "original_text": "Comments",
     "published": 1798822577.0,
     "ai_summary": "- **意义**：把经典点击式冒险游戏《猴岛小英雄1》带到 GBA 掌机上运行，是复古游戏移植的硬核尝试。\n- **做了什么**：开发者发布开源项目 mi1gba，将原作适配至 GBA 硬件，代码托管在 GitHub。\n- **用途**：适合复古游戏爱好者在实机或模拟器上重温，也可供掌机移植开发者参考学习。"
+  },
+  "ed599cb18ba4a8cb": {
+    "guid": "ed599cb18ba4a8cb",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: mi1gba – Run Monkey Island 1 on a GBA",
+    "link": "https://github.com/iamjackg/mi1gba",
+    "original_text": "Comments",
+    "published": 1798822577.0,
+    "ai_summary": "- **意义**：将经典 PC 冒险游戏《猴岛小英雄1》成功移植到 GBA 掌机硬件运行，属技术含量较高的复刻移植项目。\n- **做了什么**：开发者 iamjackg 开源了 mi1gba 项目，实现在 Game Boy Advance 上运行 Monkey Island 1。\n- **用途**：适合复古游戏爱好者体验掌机版猴岛，也值得关注 GBA homebrew 与老游戏移植的开发者参考。"
   },
   "ef3e34f50b796663": {
     "guid": "ef3e34f50b796663",
@@ -6576,27 +6598,5 @@
     "original_text": "Comments",
     "published": 1797896994.0,
     "ai_summary": "- **意义**：探索AI代理自动生成可制造3D零件的路径，用尺寸校验保证模型可信，值得关注。\n- **做了什么**：让AI代理在Blender中自动构建零件几何，输出结果经0.02mm精度校验。\n- **用途**：适合3D打印与快速原型开发者，可从GitHub仓库试用或参与改进。"
-  },
-  "2113274f2c9ae68b": {
-    "guid": "2113274f2c9ae68b",
-    "source_id": "simon-willison",
-    "source_name": "Simon Willison",
-    "channel": "ai-engineering",
-    "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-    "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-    "original_text": "Anthropic released two new models today , presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use during the holiday period. The release is overshadowed by Anthropic's recent announcement of new restrictions on how their models can be used, best expressed in this tweet by Anthropic co-founder Sam McCandlish: Starting with our next Opus model, we’ll block research on LLM pretraining. [...] In particular, models are getting increasingly capable at discovering compute multipliers: algorithms that allow developers to build even more powerful models with the same amount of compute. If compute multipliers became trivial to discover, the risks of powerful AI would spread fast. ",
-    "published": 1797896859.0,
-    "ai_summary": "- **意义**：能力大升级与使用限制收紧同时落地，Anthropic 首次禁止模型用于 LLM 预训练研究，信号意义显著。\n- **做了什么**：发布 Sonnet 5.6 与 Opus 5.6，价格持平上代、能力大幅提升，假期提供 2 倍用量及免费重置；下代 Opus 起屏蔽预训练研究。\n- **用途**：订阅者可趁假期加倍额度实测新模型；需模型选型或关注 AI 使用政策的开发者、研究者应重点跟踪。"
-  },
-  "78ba93a804b64cf7": {
-    "guid": "78ba93a804b64cf7",
-    "source_id": "bair-blog",
-    "source_name": "BAIR Blog",
-    "channel": "ai-engineering",
-    "title": "Hardening Neural Networks for Space",
-    "link": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
-    "original_text": "With recent excitement on deploying new computing platforms to space, it is clear that future deep learning models will increasingly be run in extremely hostile environments—places where the hardware itself is hard to protect, like spacecraft, particle detectors, and reactors. A model’s weights, stored in memory, remain susceptible to degradation from a high-energy particle that can flip bits and silently change the model’s performance. We introduce Projection Healing , a runtime defense that detects this damage and repairs both the weights and activations at inference time, without keeping extra copies of the network. On commodity hardware, it gives roughly a 2× increase in survivability. This post is based on the paper A Radiation-Hardened, Fault-Aware Quantized Neural Network That Self-Heals . Where these failures show up. High-radiation settings such as particle accelerators at CERN ",
-    "published": 1797888600.0,
-    "ai_summary": "- **意义**：高能粒子可翻转内存位、静默损伤模型权重，该工作为太空等极端环境部署深度学习提供可靠性保障。\n- **做了什么**：提出 Projection Healing 运行时防御，在推理时检测并修复权重与激活值损伤，无需额外网络副本，商用硬件上存活率约提升 2 倍。\n- **用途**：适用于航天器、粒子探测器、反应堆等高辐射场景的 AI 部署，适合关注太空计算与模型可靠性的研究者。"
   }
 }

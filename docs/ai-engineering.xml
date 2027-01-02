@@ -5,8 +5,17 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml</link>
     <description>Simon Willison / Lil'Log / Anthropic Eng / DeepMind / Google Research / BAIR / TLDR AI / Ollama / HN / r/LocalLLaMA</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 02 Jan 2027 06:59:05 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 09:59:45 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Simon Willison] No more trivial problems</title>
+      <link>https://simonwillison.net/2027/Jan/2/trivial/</link>
+      <guid isPermaLink="false">75fa599617589b14</guid>
+      <pubDate>Sat, 02 Jan 2027 09:01:52 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Willison 指出“琐碎 vs 非琐碎”问题的经典区分已被强力 AI 模型打破，编程难度的定义正在被重塑。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：旧笑话称“琐碎=知道怎么做，非琐碎=不会做”；如今想象力级模型让几乎所有问题都变成“琐碎”。</p>
+<p style='margin:4px 0'><strong>用途</strong>：关注 AI 对编程职业影响、编码智能体趋势及其重塑技能价值的开发者值得一看。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2027/Jan/2/trivial/'>查看原文 ↗</a></p><p style='margin:0'>I used to joke that if a programmer said something was &quot;trivial&quot; it meant they knew how to build it, and &quot;non-trivial&quot; meant they did not know how to build it. Sadly that joke doesn&#x27;t work so well any more, because imagination-class models make almost everything &quot;trivial&quot; by that definition. Tags: programming , coding-agents</p></div>]]></description>
+    </item>
     <item>
       <title>[Simon Willison] 2026 in LLMs: The year of tools in a loop</title>
       <link>https://simonwillison.net/2027/Jan/1/2026-in-llms/</link>
@@ -42,6 +51,15 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：把经典点击式冒险游戏《猴岛小英雄1》带到 GBA 掌机上运行，是复古游戏移植的硬核尝试。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：开发者发布开源项目 mi1gba，将原作适配至 GBA 硬件，代码托管在 GitHub。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合复古游戏爱好者在实机或模拟器上重温，也可供掌机移植开发者参考学习。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/iamjackg/mi1gba'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: mi1gba – Run Monkey Island 1 on a GBA</title>
+      <link>https://github.com/iamjackg/mi1gba</link>
+      <guid isPermaLink="false">ed599cb18ba4a8cb</guid>
+      <pubDate>Fri, 01 Jan 2027 16:56:17 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将经典 PC 冒险游戏《猴岛小英雄1》成功移植到 GBA 掌机硬件运行，属技术含量较高的复刻移植项目。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：开发者 iamjackg 开源了 mi1gba 项目，实现在 Game Boy Advance 上运行 Monkey Island 1。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合复古游戏爱好者体验掌机版猴岛，也值得关注 GBA homebrew 与老游戏移植的开发者参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/iamjackg/mi1gba'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
     <item>
       <title>[HN Show] Show HN: Big Dill – Pickleball in the browser</title>
@@ -534,24 +552,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Windows 3.1 无需模拟器或虚拟机即可在 WebAssembly 中运行，突破传统复古系统体验方式。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：将 Windows 3.1 系统移植到 WebAssembly，浏览器中直接运行，无虚拟化层。</p>
 <p style='margin:4px 0'><strong>用途</strong>：浏览器打开链接即可体验，适合复古计算爱好者及 WebAssembly 技术关注者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://john-leitch.github.io/win31.html'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Browsernetes: k3s in WebAssembly, one Linux node per browser tab</title>
-      <link>https://github.com/michidk/browsernetes</link>
-      <guid isPermaLink="false">bf3081b82d0e58a2</guid>
-      <pubDate>Tue, 29 Dec 2026 15:00:08 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：把 Kubernetes 搬进浏览器，验证 WebAssembly 承载 Linux 节点的可行性，是云原生与 WASM 交叉的有趣实验。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：在浏览器标签页中以 WebAssembly 方式运行 k3s，每个标签页充当一个独立 Linux 节点。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合 K8s 学习实验、WASM 沙箱演示，值得云原生与前端技术爱好者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/michidk/browsernetes'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model</title>
-      <link>https://kantiai.com/</link>
-      <guid isPermaLink="false">184c893bc6a6ee41</guid>
-      <pubDate>Tue, 29 Dec 2026 14:34:56 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将神经 TTS 压缩到仅 254KB 且纯 CPU 运行并开源，大幅降低语音合成的部署门槛。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：发布了开源神经语音合成模型 Kanti TTS，无需 GPU 即可在 CPU 上完成推理。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合边缘设备、嵌入式或离线环境的语音合成需求，开发者可直接取用该模型。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://kantiai.com/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
   </channel>
 </rss>
