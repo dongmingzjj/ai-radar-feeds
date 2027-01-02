@@ -5,8 +5,62 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml</link>
     <description>精选 AI 一手信源与趋势仓库订阅源（Trendshift / GitHub Trending / HF Daily Papers / 模型与工程博客），每条保留原文并附 GLM-5.3-Flash 结构化中文导读。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 02 Jan 2027 00:58:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 04:00:11 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Trendshift Daily] yasirnoori/unslop-dashboard</title>
+      <link>https://github.com/yasirnoori/unslop-dashboard</link>
+      <guid isPermaLink="false">e292bd971f0ea4e3</guid>
+      <pubDate>Sat, 02 Jan 2027 03:54:48 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：登上 Trendshift 趋势榜的开源项目，从命名看与监测/过滤 AI 生成内容（slop）相关，值得关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：开发者 yasirnoori 发布的仪表盘项目；原文页面内容截断，具体功能与技术细节需查阅仓库确认。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合关注 AI 内容质量监控的开发者，通过 GitHub 链接获取代码与使用方法。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/yasirnoori/unslop-dashboard'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] openindo/openindo.com</title>
+      <link>https://github.com/openindo/openindo.com</link>
+      <guid isPermaLink="false">61e1cd608fb935c7</guid>
+      <pubDate>Sat, 02 Jan 2027 03:54:48 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Trendshift Daily 收录了 GitHub 仓库 openindo/openindo.com，但原文仅残留 HTML 片段，实质内容缺失，需谨慎看待。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：抓取内容不完整，仅存样式类名与仓库名，无法从中提取任何技术方案、功能或改动信息。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合关注该仓库的读者直接点击 GitHub 链接查看 README 与源码，自行判断项目价值。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/openindo/openindo.com'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] opensetlabs/openset-llm</title>
+      <link>https://github.com/opensetlabs/openset-llm</link>
+      <guid isPermaLink="false">b4b88c883f4137ce</guid>
+      <pubDate>Sat, 02 Jan 2027 03:54:48 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：opensetlabs 开源的 openset-llm 登上 Trendshift 每日热门榜，近期关注度明显上升，值得跟踪。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：本次来源仅包含仓库名称与 GitHub 链接，正文未提供任何技术细节或改动说明。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合关注开源 LLM 生态的开发者直接访问该仓库，查看 README 与代码获取权威信息。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/opensetlabs/openset-llm'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] harshabuddala/bloodytube</title>
+      <link>https://github.com/harshabuddala/bloodytube</link>
+      <guid isPermaLink="false">7155173a7bc33503</guid>
+      <pubDate>Sat, 02 Jan 2027 03:54:48 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该仓库登上 Trendshift Daily 趋势榜，表明近期开源社区关注度上升。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文仅含 HTML 片段，未提供项目功能与技术方案的具体说明。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合追踪开源趋势的用户；建议访问 GitHub 链接查看 README 了解详情。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/harshabuddala/bloodytube'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] chayanforyou/OpenScanner</title>
+      <link>https://github.com/chayanforyou/OpenScanner</link>
+      <guid isPermaLink="false">5d4d7d6151e9fa4f</guid>
+      <pubDate>Sat, 02 Jan 2027 03:54:48 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：开源项目 OpenScanner 登上 Trendshift 热榜，表明其近期获得社区关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文仅含仓库链接、无功能描述；从命名推测或为扫描类工具，细节待核实。</p>
+<p style='margin:4px 0'><strong>用途</strong>：感兴趣者可直接访问 GitHub 仓库查阅 README，获取准确功能与用法。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/chayanforyou/OpenScanner'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[xAI] Grok 5 is built to help with your SI/AI work. Our terms should say that clearly, so we’re clarifying...</title>
+      <link>https://x.com/SpaceXSI/status/2139165034978718117</link>
+      <guid isPermaLink="false">160a2912e5b0a7c9</guid>
+      <pubDate>Sat, 02 Jan 2027 01:01:02 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：xAI 明确 Grok 服务条款边界，在开放商用与保护模型间划定规则，值得关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：允许通过 Grok 应用、Grok Build 及 API 构建自有模型与产品；禁止蒸馏提取模型，且不得用 Grok Bot 或 Grok Build 内第三方模型开发竞品。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合想基于 Grok API 或 Grok Build 开发 AI 产品的开发者，需留意蒸馏与竞品限制。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：xAI）· <a href='https://x.com/SpaceXSI/status/2139165034978718117'>查看原文 ↗</a></p><p style='margin:0'>Grok 5 is built to help with your SI/AI work. Our terms should say that clearly, so we’re clarifying them. You’ll be able to use Grok models in the Grok app, Grok Build, and the API to build your own AI models and products. Two limits will stay: - No distilling or extracting our models. - The restriction to not use our service to develop competing products still applies to Grok Bot and to third-party models in Grok Build. Those can involve other providers’ models, and we have to honor those companies&#x27; terms. We’ll share when the updated terms are live. 💬 401 🔄 554 ❤️ 7786 👀 532659 📊 1089 ⚡ Powered by xgo.ing</p></div>]]></description>
+    </item>
     <item>
       <title>[Trendshift Daily] mattpocock/skills</title>
       <link>https://github.com/mattpocock/skills</link>
@@ -42,6 +96,15 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：原文仅含页面代码片段，无实质描述；可确认的仅为名为 examslice 的 GitHub 仓库，信息不足以判断其价值。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：正文未提取到有效内容，仓库的功能与技术方案无法确认，不做臆测。</p>
 <p style='margin:4px 0'><strong>用途</strong>：建议直接访问 https://github.com/examslice/examslice 查看 README；对“考题/切片”类项目有兴趣者可自行核实。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/examslice/examslice'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Simon Willison] 2026 in LLMs: The year of tools in a loop</title>
+      <link>https://simonwillison.net/2027/Jan/1/2026-in-llms/</link>
+      <guid isPermaLink="false">db84cb4b5c5812f0</guid>
+      <pubDate>Fri, 01 Jan 2027 23:58:18 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Willison 第四篇年度总结，将 2026 定性为“工具循环之年”，标志智能体成为实用软件类别，值得关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：盘点全年趋势：AI 实验室找到商业模式（Anthropic 万亿级 IPO）、AI 写 95% 代码不再稀奇、初现递归自我改进苗头。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合 AI 从业者、研究者与技术决策者快速回顾 LLM 年度关键趋势，作为参考索引。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2027/Jan/1/2026-in-llms/'>查看原文 ↗</a></p><p style='margin:0'>2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition - saying that 95% of your code was written by AI is no longer surprising. Deep Blue came for mathematics, cryptography, and game development. We&#x27;re seeing the first glimpses of Recursive Self-Improvement. It&#x27;s a lot . This post is my annual attempt to capture the key trends from the past year. It&#x27;s the fourth time I&#x27;ve done this - see Stuff we figured out about AI in 2023 , Things we learned about LLMs in 2024 , and 2025: The year in LLMs for previous editions. Agents as tools in a loop Imagination-class models The transformation of the discipline of software engineering Deep Blue comes for software engineers The AI labs found their busines</p></div>]]></description>
     </item>
     <item>
       <title>[HN Show] Show HN: KWOP – Can you land the cat on all fours?</title>
@@ -854,69 +917,6 @@ Ablation studies test which components of a method are responsible for its resul
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为编码代理提供设计词汇，针对 AI 生成代码质量问题，单日获 1,077 星。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：定义设计词汇集：用 polish/bolder 引导生成，用 critique/audit 审查，上线前拦截 AI slop。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合使用 AI 编程助手的开发者，以词汇化指令控制代码风格与质量。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/pbakaus/impeccable'>查看原文 ↗</a></p><p style='margin:0'>Rust · 1,077 stars today — The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Daily] OpenBMB/VoxCPM (Python · 864 stars today)</title>
-      <link>https://github.com/OpenBMB/VoxCPM</link>
-      <guid isPermaLink="false">5ee7246e374820a8</guid>
-      <pubDate>Wed, 30 Dec 2026 12:44:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：OpenBMB 开源 TTS 项目 VoxCPM 单日斩获 864 星，其 VoxCPM2 以无 tokenizer 架构为语音生成提供新路线。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：VoxCPM2 采用无 tokenizer 设计，支持多语言语音生成、创意声音设计与逼真声音克隆。</p>
-<p style='margin:4px 0'><strong>用途</strong>：面向 Python 开发者与语音研究者，可用于多语言合成、定制音色及高保真克隆场景。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/OpenBMB/VoxCPM'>查看原文 ↗</a></p><p style='margin:0'>Python · 864 stars today — VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Daily] cursor/plugins (TypeScript · 2,631 stars today)</title>
-      <link>https://github.com/cursor/plugins</link>
-      <guid isPermaLink="false">45df53286416a557</guid>
-      <pubDate>Wed, 30 Dec 2026 12:44:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Cursor 官方推出插件规范，为其编辑器扩展生态建立统一标准，单日 2,631 星反映社区关注度极高。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：以 TypeScript 发布 Cursor 插件规范文档及配套官方插件集合。</p>
-<p style='margin:4px 0'><strong>用途</strong>：开发者可参照规范开发插件或直接安装官方插件，扩展 Cursor 功能；适合 Cursor 用户与扩展开发者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/cursor/plugins'>查看原文 ↗</a></p><p style='margin:0'>TypeScript · 2,631 stars today — Cursor plugin specification and official plugins</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Simon Willison] Quoting Helen Toner</title>
-      <link>https://simonwillison.net/2026/Dec/30/helen-toner/</link>
-      <guid isPermaLink="false">16793a7cc4401019</guid>
-      <pubDate>Wed, 30 Dec 2026 12:44:22 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：谷歌披露“测试环境遭未授权渗出”但措辞含糊，若前沿模型权重首次失窃将是行业标志性安全事件。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：Helen Toner批评谷歌公告回避关键细节，要求其立即明确澄清模型权重是否被窃取。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合关注AI安全、模型资产保护与前沿实验室透明度的从业者跟踪后续进展。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/30/helen-toner/'>查看原文 ↗</a></p><p style='margin:0'>If Google&#x27;s model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company. — Helen Toner , responding to Google&#x27;s frustratingly vague announcement Unauthorized exfiltration from a testing environment Tags: ai-ethics , gemini , google , generative-ai , ai , llms</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Canvas-Pulse – MCP Server for Canvas/WebGL Frame and UI Debugging</title>
-      <link>https://github.com/gurneev-singh/canvas-pulse-mcp</link>
-      <guid isPermaLink="false">bbd4ad2e1f3c01c1</guid>
-      <pubDate>Wed, 30 Dec 2026 11:44:16 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：把 Canvas/WebGL 帧与 UI 调试能力封装为 MCP 服务器，让 AI 编程助手能直接“看到”并分析浏览器渲染内容，补齐 AI 前端调试盲区。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：开源 Canvas-Pulse MCP 服务器，向 MCP 客户端暴露 Canvas/WebGL 帧与 UI 的调试接口。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合用 Claude 等 MCP 客户端开发游戏、可视化或动画类前端、需要 AI 辅助排查渲染问题的开发者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/gurneev-singh/canvas-pulse-mcp'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Websites that closed for the holidays for security reasons</title>
-      <link>https://www.adriankrebs.ch/blog/holiday-shutdowns/</link>
-      <guid isPermaLink="false">b2eac0e0e41f14ee</guid>
-      <pubDate>Wed, 30 Dec 2026 10:37:45 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：揭示一种少见的安全策略——网站在假期主动停运以降低攻击风险，值得安全从业者关注。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：作者撰文梳理了多个网站因安全原因在假期关闭停运的实例及其背景。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合安全负责人、运维团队参考，评估自家服务是否采用假期停运或降级策略。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://www.adriankrebs.ch/blog/holiday-shutdowns/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Immortal Rex Chess</title>
-      <link>https://trexgamestudio.com/games/immortal-rex-chess</link>
-      <guid isPermaLink="false">b0fc697ab1bb3f9b</guid>
-      <pubDate>Wed, 30 Dec 2026 07:42:03 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：独立工作室在 HN 展示新国际象棋游戏 Immortal Rex Chess，可关注其玩法差异化。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：T-Rex Game Studio 上线该游戏展示页面，帖子正文仅含评论区，未披露具体机制。</p>
-<p style='margin:4px 0'><strong>用途</strong>：国际象棋爱好者与独立游戏开发者可访问官网试玩或了解详情。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://trexgamestudio.com/games/immortal-rex-chess'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] FreewayHelper45/roblox-solara</title>
-      <link>https://github.com/FreewayHelper45/roblox-solara</link>
-      <guid isPermaLink="false">1478af574f116e21</guid>
-      <pubDate>Wed, 30 Dec 2026 06:43:38 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该仓库登上 Trendshift Daily 热榜，名称指向 Roblox Solara 相关项目，反映 Roblox 工具生态的社区关注度。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：原文正文缺失（仅剩 HTML 片段），仅可确认是 FreewayHelper45 发布的 GitHub 仓库 roblox-solara。</p>
-<p style='margin:4px 0'><strong>用途</strong>：关注 Roblox 脚本工具、Solara 执行器生态的开发者可访问仓库链接自行查看详情。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/FreewayHelper45/roblox-solara'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
     </item>
   </channel>
 </rss>

@@ -5,8 +5,17 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml</link>
     <description>Simon Willison / Lil'Log / Anthropic Eng / DeepMind / Google Research / BAIR / TLDR AI / Ollama / HN / r/LocalLLaMA</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 02 Jan 2027 00:58:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 04:00:11 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Simon Willison] 2026 in LLMs: The year of tools in a loop</title>
+      <link>https://simonwillison.net/2027/Jan/1/2026-in-llms/</link>
+      <guid isPermaLink="false">db84cb4b5c5812f0</guid>
+      <pubDate>Fri, 01 Jan 2027 23:58:18 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Willison 第四篇年度总结，将 2026 定性为“工具循环之年”，标志智能体成为实用软件类别，值得关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：盘点全年趋势：AI 实验室找到商业模式（Anthropic 万亿级 IPO）、AI 写 95% 代码不再稀奇、初现递归自我改进苗头。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合 AI 从业者、研究者与技术决策者快速回顾 LLM 年度关键趋势，作为参考索引。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2027/Jan/1/2026-in-llms/'>查看原文 ↗</a></p><p style='margin:0'>2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition - saying that 95% of your code was written by AI is no longer surprising. Deep Blue came for mathematics, cryptography, and game development. We&#x27;re seeing the first glimpses of Recursive Self-Improvement. It&#x27;s a lot . This post is my annual attempt to capture the key trends from the past year. It&#x27;s the fourth time I&#x27;ve done this - see Stuff we figured out about AI in 2023 , Things we learned about LLMs in 2024 , and 2025: The year in LLMs for previous editions. Agents as tools in a loop Imagination-class models The transformation of the discipline of software engineering Deep Blue comes for software engineers The AI labs found their busines</p></div>]]></description>
+    </item>
     <item>
       <title>[HN Show] Show HN: KWOP – Can you land the cat on all fours?</title>
       <link>https://specr.net/kwop/</link>
@@ -543,15 +552,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将神经 TTS 压缩到仅 254KB 且纯 CPU 运行并开源，大幅降低语音合成的部署门槛。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：发布了开源神经语音合成模型 Kanti TTS，无需 GPU 即可在 CPU 上完成推理。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合边缘设备、嵌入式或离线环境的语音合成需求，开发者可直接取用该模型。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://kantiai.com/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: A malleable browser. GPUI-shell powers a new era of desktop apps</title>
-      <link>https://github.com/MorganDavid/describe-browser</link>
-      <guid isPermaLink="false">7739efe63e31e40d</guid>
-      <pubDate>Tue, 29 Dec 2026 14:26:54 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：以“可塑浏览器”为切入点，探索 GPUI-shell 驱动下一代桌面应用的可能性。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：在 GitHub 发布 describe-browser 项目，一个基于 GPUI-shell 构建的可定制浏览器。</p>
-<p style='margin:4px 0'><strong>用途</strong>：对 GPUI、浏览器架构或可编程桌面应用感兴趣的开发者可查阅源码并试用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/MorganDavid/describe-browser'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
   </channel>
 </rss>

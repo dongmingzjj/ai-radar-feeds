@@ -5,8 +5,53 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml</link>
     <description>Trendshift 实时趋势/Signal + GitHub Trending + 近 30 天新热 AI 仓库 + HelloGitHub</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 02 Jan 2027 00:58:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 04:00:11 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Trendshift Daily] yasirnoori/unslop-dashboard</title>
+      <link>https://github.com/yasirnoori/unslop-dashboard</link>
+      <guid isPermaLink="false">e292bd971f0ea4e3</guid>
+      <pubDate>Sat, 02 Jan 2027 03:54:48 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：登上 Trendshift 趋势榜的开源项目，从命名看与监测/过滤 AI 生成内容（slop）相关，值得关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：开发者 yasirnoori 发布的仪表盘项目；原文页面内容截断，具体功能与技术细节需查阅仓库确认。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合关注 AI 内容质量监控的开发者，通过 GitHub 链接获取代码与使用方法。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/yasirnoori/unslop-dashboard'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] openindo/openindo.com</title>
+      <link>https://github.com/openindo/openindo.com</link>
+      <guid isPermaLink="false">61e1cd608fb935c7</guid>
+      <pubDate>Sat, 02 Jan 2027 03:54:48 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Trendshift Daily 收录了 GitHub 仓库 openindo/openindo.com，但原文仅残留 HTML 片段，实质内容缺失，需谨慎看待。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：抓取内容不完整，仅存样式类名与仓库名，无法从中提取任何技术方案、功能或改动信息。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合关注该仓库的读者直接点击 GitHub 链接查看 README 与源码，自行判断项目价值。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/openindo/openindo.com'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] opensetlabs/openset-llm</title>
+      <link>https://github.com/opensetlabs/openset-llm</link>
+      <guid isPermaLink="false">b4b88c883f4137ce</guid>
+      <pubDate>Sat, 02 Jan 2027 03:54:48 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：opensetlabs 开源的 openset-llm 登上 Trendshift 每日热门榜，近期关注度明显上升，值得跟踪。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：本次来源仅包含仓库名称与 GitHub 链接，正文未提供任何技术细节或改动说明。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合关注开源 LLM 生态的开发者直接访问该仓库，查看 README 与代码获取权威信息。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/opensetlabs/openset-llm'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] harshabuddala/bloodytube</title>
+      <link>https://github.com/harshabuddala/bloodytube</link>
+      <guid isPermaLink="false">7155173a7bc33503</guid>
+      <pubDate>Sat, 02 Jan 2027 03:54:48 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该仓库登上 Trendshift Daily 趋势榜，表明近期开源社区关注度上升。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文仅含 HTML 片段，未提供项目功能与技术方案的具体说明。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合追踪开源趋势的用户；建议访问 GitHub 链接查看 README 了解详情。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/harshabuddala/bloodytube'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] chayanforyou/OpenScanner</title>
+      <link>https://github.com/chayanforyou/OpenScanner</link>
+      <guid isPermaLink="false">5d4d7d6151e9fa4f</guid>
+      <pubDate>Sat, 02 Jan 2027 03:54:48 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：开源项目 OpenScanner 登上 Trendshift 热榜，表明其近期获得社区关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文仅含仓库链接、无功能描述；从命名推测或为扫描类工具，细节待核实。</p>
+<p style='margin:4px 0'><strong>用途</strong>：感兴趣者可直接访问 GitHub 仓库查阅 README，获取准确功能与用法。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/chayanforyou/OpenScanner'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
     <item>
       <title>[Trendshift Daily] mattpocock/skills</title>
       <link>https://github.com/mattpocock/skills</link>
@@ -501,51 +546,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：以 Agent 技能自动生成 2D 游戏美术乃至完整可玩游戏，大幅降低游戏创作门槛。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：Python 项目，将请求转化为角色、动作、地图等 2D 素材，现可生成浏览器可玩的游戏；本周获 3,153 stars。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合独立开发者与原型设计者快速产出游戏美术资产和可玩 demo。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Weekly）· <a href='https://github.com/0x0funky/agent-sprite-forge'>查看原文 ↗</a></p><p style='margin:0'>Python · 3,153 stars this week — Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Weekly] NVIDIA/NOCA (Python · 7,304 stars this week)</title>
-      <link>https://github.com/NVIDIA/NOCA</link>
-      <guid isPermaLink="false">b70b7d5bde4d0957</guid>
-      <pubDate>Tue, 29 Dec 2026 12:41:40 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：NVIDIA 开源计算机操作智能体，直接切入火热的 computer-use 赛道，上线一周即获 7300+ 星。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：基于 Python 构建 computer-use agent 及配套 CLI，可在隔离的目标机器上执行桌面、浏览器与终端工作流。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合需自动化 GUI 与命令行操作的开发者，通过 CLI 在隔离环境中安全调度任务。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Weekly）· <a href='https://github.com/NVIDIA/NOCA'>查看原文 ↗</a></p><p style='margin:0'>Python · 7,304 stars this week — NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Daily] infiniflow/ragflow (Go · 273 stars today)</title>
-      <link>https://github.com/infiniflow/ragflow</link>
-      <guid isPermaLink="false">952476c1d3aaa7d8</guid>
-      <pubDate>Tue, 29 Dec 2026 12:41:40 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：RAGFlow 从 RAG 引擎演进为“智能体原生数据库”，体现检索增强向上下文基础设施演进的趋势。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：将原有 RAG 检索能力扩展为面向智能体的上下文基础设施，GitHub 当日获 273 星。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合需要为智能体应用构建检索与上下文管理能力的开发者及团队关注、使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/infiniflow/ragflow'>查看原文 ↗</a></p><p style='margin:0'>Go · 273 stars today — RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Daily] shinyobjectz/raea (TypeScript · 222 stars today)</title>
-      <link>https://github.com/shinyobjectz/raea</link>
-      <guid isPermaLink="false">9b75780e5871c784</guid>
-      <pubDate>Tue, 29 Dec 2026 12:41:40 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将视频、动效、3D 和游戏创作统一为 React+TypeScript 代码，由 AI 生成、本地 GPU 渲染，降低创作门槛。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：基于 Rust+Bevy 构建 Render Anything Engine，用自然语言描述即可生成内容，支持 macOS/Linux/Windows。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合前端开发者与独立创作者快速产出视频、动效或小游戏；今日获 222 stars。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/shinyobjectz/raea'>查看原文 ↗</a></p><p style='margin:0'>TypeScript · 222 stars today — Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] cursor/plugins</title>
-      <link>https://github.com/cursor/plugins</link>
-      <guid isPermaLink="false">3a05275c62cbab38</guid>
-      <pubDate>Tue, 29 Dec 2026 12:41:38 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Cursor 官方上线插件仓库，预示 AI 编辑器向可扩展生态演进，值得跟踪。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：发布 cursor/plugins 仓库，承载插件体系相关代码与文档；原文正文缺失，具体功能待确认。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合 Cursor 用户与插件开发者关注，用于跟踪插件接入方式与后续更新。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/cursor/plugins'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] zhinea/tinydroid</title>
-      <link>https://github.com/zhinea/tinydroid</link>
-      <guid isPermaLink="false">a5ad3d43ffbec16e</guid>
-      <pubDate>Tue, 29 Dec 2026 06:40:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Trendshift Daily 收录的开源仓库，但原文仅含页面标记，正文缺失，可确认信息极少。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：仅能确认是 zhinea 发布的 GitHub 项目 tinydroid，具体内容与技术方案未能加载，无法概括。</p>
-<p style='margin:4px 0'><strong>用途</strong>：需直接访问仓库链接核实功能；对信息完整性有要求的读者建议勿仅凭此条导读决策。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/zhinea/tinydroid'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
     </item>
   </channel>
 </rss>

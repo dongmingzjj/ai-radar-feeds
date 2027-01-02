@@ -5,8 +5,17 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml</link>
     <description>Hugging Face Daily Papers + HF Blog + OpenAI / Anthropic / Qwen / DeepSeek / Google AI / xAI 官方动态</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 02 Jan 2027 00:58:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 04:00:11 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/papers-models.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[xAI] Grok 5 is built to help with your SI/AI work. Our terms should say that clearly, so we’re clarifying...</title>
+      <link>https://x.com/SpaceXSI/status/2139165034978718117</link>
+      <guid isPermaLink="false">160a2912e5b0a7c9</guid>
+      <pubDate>Sat, 02 Jan 2027 01:01:02 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：xAI 明确 Grok 服务条款边界，在开放商用与保护模型间划定规则，值得关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：允许通过 Grok 应用、Grok Build 及 API 构建自有模型与产品；禁止蒸馏提取模型，且不得用 Grok Bot 或 Grok Build 内第三方模型开发竞品。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合想基于 Grok API 或 Grok Build 开发 AI 产品的开发者，需留意蒸馏与竞品限制。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：xAI）· <a href='https://x.com/SpaceXSI/status/2139165034978718117'>查看原文 ↗</a></p><p style='margin:0'>Grok 5 is built to help with your SI/AI work. Our terms should say that clearly, so we’re clarifying them. You’ll be able to use Grok models in the Grok app, Grok Build, and the API to build your own AI models and products. Two limits will stay: - No distilling or extracting our models. - The restriction to not use our service to develop competing products still applies to Grok Bot and to third-party models in Grok Build. Those can involve other providers’ models, and we have to honor those companies&#x27; terms. We’ll share when the updated terms are live. 💬 401 🔄 554 ❤️ 7786 👀 532659 📊 1089 ⚡ Powered by xgo.ing</p></div>]]></description>
+    </item>
     <item>
       <title>[xAI] Grok 5 is built for hard problems in engineering, math, and science, from chip design and vehicle si...</title>
       <link>https://x.com/SpaceXSI/status/2138737896547057845</link>
@@ -587,16 +596,6 @@ Generating freely explorable dynamic worlds from text requires long-term spatiot
 <p style='margin:4px 0'><strong>做了什么</strong>：要求智能体通过黑盒交互主动探索，从零重建真实在线应用，并按执行结果评分，规避视觉相似度或模型评判带来的投机解法。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合评估大模型端到端开发能力的研究者与团队，可检测现有基准中被漏掉的完整应用构建短板。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.44359'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.44359 · upvotes=4
 Coding agents have recently achieved substantial progress in fixing bugs and implementing features within existing repositories, yet building complete real-world applications from scratch remains an open challenge. Existing software-development benchmarks assess only partial aspects of this capability through requirement-driven generation and screenshot-based interface cloning. Their evaluations emphasize visual similarity, selected functional checks, or model-based judgments, leaving room for shortcut solutions that pass evaluation. To address these limitations, we introduce webProgramBench, the first execution-based benchmark for evaluating whether LLMs can reconstruct real-world live applications from scratch through black-box interaction. webProgramBench requires agents to actively exp</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] Zero Wrong Actions Is Not Robustness: Multi-Objective Search for Stale-State Handoffs in LLM Agents (↑0)</title>
-      <link>https://huggingface.co/papers/2612.45789</link>
-      <guid isPermaLink="false">10a928a9dea8deb9</guid>
-      <pubDate>Mon, 28 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：揭示“零错误动作”≠鲁棒——单一指标评估工具调用智能体会误导，安全性与完成率必须同时衡量。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：用配对隐藏世界按错误提交（安全）与完成率（效用）为每个决策双目标打分，并在128种交接设计上做最坏情况搜索。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用于移交状态可能过时的智能体评估；发现Qwen盲信陈旧记录、闭源模型过度保守，供智能体开发者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.45789'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.45789 · upvotes=0
-Robustness evaluations of tool-using agents usually score one objective, unauthorized side effects or task completion; for agents acting on handed-off state that may be stale, either alone misleads. Paired hidden worlds score each decision of a receiver agent on wrong commits (safety) and completion (utility). Receivers fail at opposite ends: three Qwen models follow the stale record (33% to 100% wrong commits), while three closed-weight models commit nothing wrong but complete 0%, 0% and 53% of the correct actions. Of 65 model and presentation cells with zero wrong commits, 22 fail a 90% completion bar. A worst-case search over 128 handoff designs on four open-weight models then found a design that leaves the note untouched: label the fresh lookup as the controller&#x27;s later read and add on</p></div>]]></description>
     </item>
   </channel>
 </rss>

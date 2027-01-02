@@ -1,4 +1,59 @@
 {
+  "e292bd971f0ea4e3": {
+    "guid": "e292bd971f0ea4e3",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "yasirnoori/unslop-dashboard",
+    "link": "https://github.com/yasirnoori/unslop-dashboard",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798862088.013001,
+    "ai_summary": "- **意义**：登上 Trendshift 趋势榜的开源项目，从命名看与监测/过滤 AI 生成内容（slop）相关，值得关注。\n- **做了什么**：开发者 yasirnoori 发布的仪表盘项目；原文页面内容截断，具体功能与技术细节需查阅仓库确认。\n- **用途**：适合关注 AI 内容质量监控的开发者，通过 GitHub 链接获取代码与使用方法。"
+  },
+  "61e1cd608fb935c7": {
+    "guid": "61e1cd608fb935c7",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "openindo/openindo.com",
+    "link": "https://github.com/openindo/openindo.com",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798862088.012877,
+    "ai_summary": "- **意义**：Trendshift Daily 收录了 GitHub 仓库 openindo/openindo.com，但原文仅残留 HTML 片段，实质内容缺失，需谨慎看待。\n- **做了什么**：抓取内容不完整，仅存样式类名与仓库名，无法从中提取任何技术方案、功能或改动信息。\n- **用途**：适合关注该仓库的读者直接点击 GitHub 链接查看 README 与源码，自行判断项目价值。"
+  },
+  "b4b88c883f4137ce": {
+    "guid": "b4b88c883f4137ce",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "opensetlabs/openset-llm",
+    "link": "https://github.com/opensetlabs/openset-llm",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798862088.012767,
+    "ai_summary": "- **意义**：opensetlabs 开源的 openset-llm 登上 Trendshift 每日热门榜，近期关注度明显上升，值得跟踪。\n- **做了什么**：本次来源仅包含仓库名称与 GitHub 链接，正文未提供任何技术细节或改动说明。\n- **用途**：适合关注开源 LLM 生态的开发者直接访问该仓库，查看 README 与代码获取权威信息。"
+  },
+  "7155173a7bc33503": {
+    "guid": "7155173a7bc33503",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "harshabuddala/bloodytube",
+    "link": "https://github.com/harshabuddala/bloodytube",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798862088.012533,
+    "ai_summary": "- **意义**：该仓库登上 Trendshift Daily 趋势榜，表明近期开源社区关注度上升。\n- **做了什么**：原文仅含 HTML 片段，未提供项目功能与技术方案的具体说明。\n- **用途**：适合追踪开源趋势的用户；建议访问 GitHub 链接查看 README 了解详情。"
+  },
+  "5d4d7d6151e9fa4f": {
+    "guid": "5d4d7d6151e9fa4f",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "chayanforyou/OpenScanner",
+    "link": "https://github.com/chayanforyou/OpenScanner",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798862088.012304,
+    "ai_summary": "- **意义**：开源项目 OpenScanner 登上 Trendshift 热榜，表明其近期获得社区关注。\n- **做了什么**：原文仅含仓库链接、无功能描述；从命名推测或为扫描类工具，细节待核实。\n- **用途**：感兴趣者可直接访问 GitHub 仓库查阅 README，获取准确功能与用法。"
+  },
   "428aec1c2d51ae5c": {
     "guid": "428aec1c2d51ae5c",
     "source_id": "trendshift-home",
@@ -2144,60 +2199,16 @@
     "published": 1797942039.83355,
     "ai_summary": "- **意义**：DeepSeek 开源的高性能分布式文件系统，针对 AI 训练与推理工作负载的核心挑战，值得关注。\n- **做了什么**：以 C++ 构建分布式文件系统，专为解决 AI 训练和推理场景下的数据存取难题而设计。\n- **用途**：适用于 AI 训练/推理的大规模数据存储需求；从事大模型基础设施建设的团队最值得重点关注。"
   },
-  "10ce9851da5c0f99": {
-    "guid": "10ce9851da5c0f99",
-    "source_id": "gh-trending-daily",
-    "source_name": "GH Trending Daily",
-    "channel": "trending-repos",
-    "title": "google/skills (Python · 109 stars today)",
-    "link": "https://github.com/google/skills",
-    "original_text": "Python · 109 stars today — Agent Skills for Google products and technologies",
-    "published": 1797942039.447043,
-    "ai_summary": "- **意义**：谷歌官方为 AI Agent 发布技能库，标志其加入 Agent 技能生态建设，值得关注。\n- **做了什么**：开源一套 Python 编写的 Agent Skills，供智能体调用谷歌产品与技术相关能力。\n- **用途**：构建 AI Agent 的开发者可借此为智能体接入谷歌生态；适合跟踪 Agent 工具链的人。"
-  },
-  "7907d231e97bdad0": {
-    "guid": "7907d231e97bdad0",
-    "source_id": "gh-trending-daily",
-    "source_name": "GH Trending Daily",
-    "channel": "trending-repos",
-    "title": "kalil0321/reverse-api-engineer (Python · 341 stars today)",
-    "link": "https://github.com/kalil0321/reverse-api-engineer",
-    "original_text": "Python · 341 stars today — Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-    "published": 1797942039.44658,
-    "ai_summary": "- **意义**：把任意网站逆向为类型化 API 客户端，大幅降低抓包与接口分析的门槛。\n- **做了什么**：开源 Python 工具，自动逆向网站并生成带类型定义的 API 客户端，今日获 341 stars。\n- **用途**：兼容 Claude Code、Codex、Cursor、OpenCode，适合爬虫与第三方接口集成开发者。"
-  },
-  "0dc9e6dfa1babda3": {
-    "guid": "0dc9e6dfa1babda3",
-    "source_id": "gh-trending-daily",
-    "source_name": "GH Trending Daily",
-    "channel": "trending-repos",
-    "title": "deepseek-ai/3FS (C++ · 568 stars today)",
-    "link": "https://github.com/deepseek-ai/3FS",
-    "original_text": "C++ · 568 stars today — A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-    "published": 1797942039.446109,
-    "ai_summary": "- **意义**：DeepSeek 开源 3FS 高性能分布式文件系统，直击 AI 训练与推理的存储瓶颈，单日获 568 星。\n- **做了什么**：基于 C++ 构建分布式文件系统，专门针对 AI 训练与推理工作负载的存储挑战设计。\n- **用途**：适合搭建 AI 基础设施的数据存储层，分布式存储工程师与 AI 平台团队值得关注。"
-  },
-  "e80ed6d8204263ec": {
-    "guid": "e80ed6d8204263ec",
-    "source_id": "gh-trending-daily",
-    "source_name": "GH Trending Daily",
-    "channel": "trending-repos",
-    "title": "NVIDIA/NOCA (Python · 3,282 stars today)",
-    "link": "https://github.com/NVIDIA/NOCA",
-    "original_text": "Python · 3,282 stars today — NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
-    "published": 1797942039.445197,
-    "ai_summary": "- **意义**：NVIDIA开源计算机操作代理NOCA，单日获3282星，切中隔离环境自动化操作需求。\n- **做了什么**：提供计算机使用代理与CLI工具，可在隔离目标机上执行桌面、浏览器和终端工作流。\n- **用途**：适合需自动化桌面/浏览器/终端任务的开发者及agent研究者，关注安全隔离运行场景。"
-  },
-  "1c5b58f1859bd88e": {
-    "guid": "1c5b58f1859bd88e",
-    "source_id": "trendshift-home",
-    "source_name": "Trendshift Daily",
-    "channel": "trending-repos",
-    "title": "sickn33/agentic-awesome-skills",
-    "link": "https://github.com/sickn33/agentic-awesome-skills",
-    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
-    "published": 1797942039.021325,
-    "ai_summary": "- **意义**：仓库名含\"awesome\"，推测为 AI Agent 技能资源的精选清单，值得关注其聚合价值。\n- **做了什么**：从命名看，该项目收集整理面向智能体的技能模块；原文未提供更多细节。\n- **用途**：适合开发 AI Agent 的开发者作为查找可复用技能与资源的入口。"
+  "160a2912e5b0a7c9": {
+    "guid": "160a2912e5b0a7c9",
+    "source_id": "xai-x",
+    "source_name": "xAI",
+    "channel": "papers-models",
+    "title": "Grok 5 is built to help with your SI/AI work. Our terms should say that clearly, so we’re clarifying...",
+    "link": "https://x.com/SpaceXSI/status/2139165034978718117",
+    "original_text": "Grok 5 is built to help with your SI/AI work. Our terms should say that clearly, so we’re clarifying them. You’ll be able to use Grok models in the Grok app, Grok Build, and the API to build your own AI models and products. Two limits will stay: - No distilling or extracting our models. - The restriction to not use our service to develop competing products still applies to Grok Bot and to third-party models in Grok Build. Those can involve other providers’ models, and we have to honor those companies' terms. We’ll share when the updated terms are live. 💬 401 🔄 554 ❤️ 7786 👀 532659 📊 1089 ⚡ Powered by xgo.ing",
+    "published": 1798851662.0,
+    "ai_summary": "- **意义**：xAI 明确 Grok 服务条款边界，在开放商用与保护模型间划定规则，值得关注。\n- **做了什么**：允许通过 Grok 应用、Grok Build 及 API 构建自有模型与产品；禁止蒸馏提取模型，且不得用 Grok Bot 或 Grok Build 内第三方模型开发竞品。\n- **用途**：适合想基于 Grok API 或 Grok Build 开发 AI 产品的开发者，需留意蒸馏与竞品限制。"
   },
   "5fd4130b18def9f0": {
     "guid": "5fd4130b18def9f0",
@@ -4388,16 +4399,16 @@
     "published": 1797879600.0,
     "ai_summary": "- **意义**：RLVR 的序列级奖励仅提供粗粒度信用分配信号，CIPS 为 prefix 级进度估计提供了更可靠、抗干扰的基线方法。\n- **做了什么**：提出 CIPS，以同一 rollout 组内错误答案的似然作对照，仅当前缀相对提升正确答案似然时才视为推理进步。\n- **用途**：适用于 LLM 推理强化学习中的 prefix 级奖励计算，可作为过程奖励模型与蒙特卡洛采样的低成本替代。"
   },
-  "3189b2bd9b56104c": {
-    "guid": "3189b2bd9b56104c",
-    "source_id": "hf-daily-papers",
-    "source_name": "HF Daily Papers",
-    "channel": "papers-models",
-    "title": "pyKMC: A modular framework for adaptive kinetic Monte Carlo (↑0)",
-    "link": "https://huggingface.co/papers/2612.36047",
-    "original_text": "arXiv:2612.36047 · upvotes=0\nAtomistic simulations of thermally activated processes, such as the annealing of radiation damage, must reach time scales far beyond those accessible to molecular dynamics (MD). We present pyKMC, an open-source Python framework for adaptive off-lattice kinetic Monte Carlo (KMC) that builds its event catalog on the fly, without assuming a lattice or a predefined set of mechanisms. Local atomic environments are classified by the topology of their neighbor graphs using NAUTY, so that mechanisms discovered once are reused wherever the same environment recurs. Saddle points are found with the Activation-Relaxation Technique nouveau plugin (pARTn) for LAMMPS, symmetry-equivalent events are generated with the Symmetry Operation Finder, and cataloged events are mapped onto the current configuratio",
-    "published": 1797879600.0,
-    "ai_summary": "- **意义**：突破分子动力学时间尺度限制，为热激活原子过程模拟提供开源新工具。\n- **做了什么**：开源Python自适应非格点KMC框架：动态构建事件目录、无需预设晶格，NAUTY按邻域图拓扑分类环境以复用机制，pARTn插件寻鞍点。\n- **用途**：适用于辐射损伤退火等热激活过程模拟，值得需跨越MD时间尺度的原子模拟研究者关注。"
+  "db84cb4b5c5812f0": {
+    "guid": "db84cb4b5c5812f0",
+    "source_id": "simon-willison",
+    "source_name": "Simon Willison",
+    "channel": "ai-engineering",
+    "title": "2026 in LLMs: The year of tools in a loop",
+    "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+    "original_text": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The practice of software development has been transformed almost beyond recognition - saying that 95% of your code was written by AI is no longer surprising. Deep Blue came for mathematics, cryptography, and game development. We're seeing the first glimpses of Recursive Self-Improvement. It's a lot . This post is my annual attempt to capture the key trends from the past year. It's the fourth time I've done this - see Stuff we figured out about AI in 2023 , Things we learned about LLMs in 2024 , and 2025: The year in LLMs for previous editions. Agents as tools in a loop Imagination-class models The transformation of the discipline of software engineering Deep Blue comes for software engineers The AI labs found their busines",
+    "published": 1798847898.0,
+    "ai_summary": "- **意义**：Willison 第四篇年度总结，将 2026 定性为“工具循环之年”，标志智能体成为实用软件类别，值得关注。\n- **做了什么**：盘点全年趋势：AI 实验室找到商业模式（Anthropic 万亿级 IPO）、AI 写 95% 代码不再稀奇、初现递归自我改进苗头。\n- **用途**：适合 AI 从业者、研究者与技术决策者快速回顾 LLM 年度关键趋势，作为参考索引。"
   },
   "2335031916b203f2": {
     "guid": "2335031916b203f2",
@@ -6587,16 +6598,5 @@
     "original_text": "With recent excitement on deploying new computing platforms to space, it is clear that future deep learning models will increasingly be run in extremely hostile environments—places where the hardware itself is hard to protect, like spacecraft, particle detectors, and reactors. A model’s weights, stored in memory, remain susceptible to degradation from a high-energy particle that can flip bits and silently change the model’s performance. We introduce Projection Healing , a runtime defense that detects this damage and repairs both the weights and activations at inference time, without keeping extra copies of the network. On commodity hardware, it gives roughly a 2× increase in survivability. This post is based on the paper A Radiation-Hardened, Fault-Aware Quantized Neural Network That Self-Heals . Where these failures show up. High-radiation settings such as particle accelerators at CERN ",
     "published": 1797888600.0,
     "ai_summary": "- **意义**：高能粒子可翻转内存位、静默损伤模型权重，该工作为太空等极端环境部署深度学习提供可靠性保障。\n- **做了什么**：提出 Projection Healing 运行时防御，在推理时检测并修复权重与激活值损伤，无需额外网络副本，商用硬件上存活率约提升 2 倍。\n- **用途**：适用于航天器、粒子探测器、反应堆等高辐射场景的 AI 部署，适合关注太空计算与模型可靠性的研究者。"
-  },
-  "1f4f90c2cb7f77e8": {
-    "guid": "1f4f90c2cb7f77e8",
-    "source_id": "bair-blog",
-    "source_name": "BAIR Blog",
-    "channel": "ai-engineering",
-    "title": "Learning Continually from Inference Compute",
-    "link": "https://bair.berkeley.edu/blog/2026/12/21/population-serving/",
-    "original_text": "Figure 1. Population serving. Left: today, every user is served the exact same model, and the compute spent serving it is not reused. Right: we propose population serving, where (1) we add a small amount of Gaussian noise to a common source model \\(\\theta_t\\) to create a population of \\(N\\) perturbations and serve users a population of models instead of a single model, (2) each perturbation serves its own users and is scored on the traffic it receives, and (3) the perturbations are periodically merged into a new source model \\(\\theta_{t+1}\\), from which a fresh population is drawn and served in the next serving window. TL;DR A deployed model can continually learn from the inference compute it already uses. We present a new inference paradigm called population serving : instead of serving every user the exact same weights, serve a population of \\(N\\) perturbations of a common model, score",
-    "published": 1797886440.0,
-    "ai_summary": "- **意义**：让已部署模型能持续利用推理算力自我学习，突破静态部署模型无法从服务流量中进化的局限。\n- **做了什么**：提出 population serving：对源模型加高斯噪声生成 N 个扰动并行服务各用户，按其接收流量评分，定期合并为新源模型迭代。\n- **用途**：适用于大规模在线模型部署与持续优化，做推理服务和在线学习的工程与研究者最值得关注。"
   }
 }
