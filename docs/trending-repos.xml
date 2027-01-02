@@ -5,8 +5,26 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml</link>
     <description>Trendshift 实时趋势/Signal + GitHub Trending + 近 30 天新热 AI 仓库 + HelloGitHub</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 02 Jan 2027 15:59:43 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 19:00:23 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Trendshift Daily] colombo-77/Trapman</title>
+      <link>https://github.com/colombo-77/Trapman</link>
+      <guid isPermaLink="false">ae6140f34a83bd1a</guid>
+      <pubDate>Sat, 02 Jan 2027 18:55:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：原文仅含网页 HTML 片段，无实质项目介绍；Trapman 疑为与“陷阱/诱捕”相关的新工具，信息不足需谨慎。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：本次抓取仅获得仓库名与链接，README 正文缺失，具体技术方案与功能无法确认。</p>
+<p style='margin:4px 0'><strong>用途</strong>：想了解该项目者请直接访问 GitHub 链接查看 README；本导读不可作为判断依据。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/colombo-77/Trapman'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] Depthtuchart/cs2-external</title>
+      <link>https://github.com/Depthtuchart/cs2-external</link>
+      <guid isPermaLink="false">57fbd117dafad8cc</guid>
+      <pubDate>Sat, 02 Jan 2027 18:55:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该项目登上 Trendshift Daily 热榜，名称指向 CS2（Counter-Strike 2）相关外部工具，近期关注度较高。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提供的原文仅含页面样式代码，无实质功能或技术方案说明，具体实现内容不明。</p>
+<p style='margin:4px 0'><strong>用途</strong>：关注 CS2 相关工具的开发者可访问仓库链接，自行查看源码了解详情。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/Depthtuchart/cs2-external'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
     <item>
       <title>[GH Trending Weekly] shinyobjectz/raea (TypeScript · 3,557 stars this week)</title>
       <link>https://github.com/shinyobjectz/raea</link>
@@ -528,24 +546,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该仓库登上 GitHub 趋势榜 Trendshift Daily，表明近期获得社区关注度，值得关注。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：原文内容缺失，仅含页面残留标记，无法确认 raea 的具体功能与实现方案。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合关注 GitHub 动态的开发者，建议点击链接自行核实项目详情后再评估。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/shinyobjectz/raea'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] zuhairhalawa/AdvisoryGuard</title>
-      <link>https://github.com/zuhairhalawa/AdvisoryGuard</link>
-      <guid isPermaLink="false">2affdaf2a8353e40</guid>
-      <pubDate>Wed, 30 Dec 2026 03:43:28 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：AdvisoryGuard 是 Trendshift Daily 收录的 trending 开源项目，仅凭名称推测与安全通告防护相关，具体价值需进一步核实。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：原文正文被截断，仅提供仓库地址 zuhairhalawa/AdvisoryGuard，未包含任何技术方案或功能描述。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合关注安全通告自动化或开源趋势的读者，访问仓库链接查看 README 获取实际详情。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/zuhairhalawa/AdvisoryGuard'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] chaonengluo1999-prog/mmrt</title>
-      <link>https://github.com/chaonengluo1999-prog/mmrt</link>
-      <guid isPermaLink="false">fc514351907be2fb</guid>
-      <pubDate>Wed, 30 Dec 2026 00:42:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该仓库登上 Trendshift 每日榜单，表明近期在 GitHub 上获得了关注度，值得留意。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：来源仅给出仓库名 mmrt（作者 chaonengluo1999-prog），正文无有效描述，无法确认具体功能与方案。</p>
-<p style='margin:4px 0'><strong>用途</strong>：建议直接访问仓库链接查看 README，再判断适用场景及是否值得跟进。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/chaonengluo1999-prog/mmrt'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
     </item>
   </channel>
 </rss>

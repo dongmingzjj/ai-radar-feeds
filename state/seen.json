@@ -1,4 +1,26 @@
 {
+  "ae6140f34a83bd1a": {
+    "guid": "ae6140f34a83bd1a",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "colombo-77/Trapman",
+    "link": "https://github.com/colombo-77/Trapman",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798916158.758975,
+    "ai_summary": "- **意义**：原文仅含网页 HTML 片段，无实质项目介绍；Trapman 疑为与“陷阱/诱捕”相关的新工具，信息不足需谨慎。\n- **做了什么**：本次抓取仅获得仓库名与链接，README 正文缺失，具体技术方案与功能无法确认。\n- **用途**：想了解该项目者请直接访问 GitHub 链接查看 README；本导读不可作为判断依据。"
+  },
+  "57fbd117dafad8cc": {
+    "guid": "57fbd117dafad8cc",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "Depthtuchart/cs2-external",
+    "link": "https://github.com/Depthtuchart/cs2-external",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798916158.75883,
+    "ai_summary": "- **意义**：该项目登上 Trendshift Daily 热榜，名称指向 CS2（Counter-Strike 2）相关外部工具，近期关注度较高。\n- **做了什么**：提供的原文仅含页面样式代码，无实质功能或技术方案说明，具体实现内容不明。\n- **用途**：关注 CS2 相关工具的开发者可访问仓库链接，自行查看源码了解详情。"
+  },
   "d2218d49276957a0": {
     "guid": "d2218d49276957a0",
     "source_id": "gh-trending-weekly",
@@ -2176,28 +2198,6 @@
     "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
     "published": 1797996138.49134,
     "ai_summary": "- **意义**：该仓库登上 Trendshift Daily 热榜，表明近期在 GitHub 获得一定关注。\n- **做了什么**：原文仅残留 HTML 片段、无有效正文，仅能确认 huami1314/GestaltX 被收录，无法确认具体功能。\n- **用途**：详情需访问 GitHub 链接核实；适合关注开源趋势者自行验证后再评估价值。"
-  },
-  "62a5ce263dd12e8e": {
-    "guid": "62a5ce263dd12e8e",
-    "source_id": "trendshift-home",
-    "source_name": "Trendshift Daily",
-    "channel": "trending-repos",
-    "title": "uumit-ai/dsh-uumit-remote",
-    "link": "https://github.com/uumit-ai/dsh-uumit-remote",
-    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
-    "published": 1797996138.491099,
-    "ai_summary": "- **意义**：原文内容缺失（仅残留网页样式代码），无法判断该项目价值，建议直接查看仓库链接确认。\n- **做了什么**：仅能确认 GitHub 仓库 \"uumit-ai/dsh-uumit-remote\" 被收录，名称疑似 AI 相关远程工具，无其他信息。\n- **用途**：适合对该仓库感兴趣者自行访问链接核实；在内容补全前不宜引用或转发本条。"
-  },
-  "7895ba08dc952872": {
-    "guid": "7895ba08dc952872",
-    "source_id": "trendshift-home",
-    "source_name": "Trendshift Daily",
-    "channel": "trending-repos",
-    "title": "anomalyco/blood",
-    "link": "https://github.com/anomalyco/blood",
-    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
-    "published": 1797996138.490976,
-    "ai_summary": "- **意义**：正文仅为 HTML 片段，无实质信息，无法判断该项目价值，暂不建议下结论。\n- **做了什么**：来源仅提供仓库地址 anomalyco/blood 与标题，未包含任何技术方案或改动说明。\n- **用途**：感兴趣者可直接访问 GitHub 链接查看 README；建议补充正文内容后重新生成导读。"
   },
   "160a2912e5b0a7c9": {
     "guid": "160a2912e5b0a7c9",
@@ -4399,6 +4399,17 @@
     "published": 1797879600.0,
     "ai_summary": "- **意义**：RLVR 的序列级奖励仅提供粗粒度信用分配信号，CIPS 为 prefix 级进度估计提供了更可靠、抗干扰的基线方法。\n- **做了什么**：提出 CIPS，以同一 rollout 组内错误答案的似然作对照，仅当前缀相对提升正确答案似然时才视为推理进步。\n- **用途**：适用于 LLM 推理强化学习中的 prefix 级奖励计算，可作为过程奖励模型与蒙特卡洛采样的低成本替代。"
   },
+  "8c3798f5487641da": {
+    "guid": "8c3798f5487641da",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Semiconductor – conduct an orchestra with your webcam, in the browser",
+    "link": "https://semiconductor.vedansh.cv/",
+    "original_text": "Comments",
+    "published": 1798915007.0,
+    "ai_summary": "- **意义**：展示纯浏览器端、免安装的体感交互可能性，用摄像头手势替代传统乐器操控方式。\n- **做了什么**：作者开发了网页应用 Semiconductor，通过摄像头捕捉用户手势，模拟指挥家动作来指挥管弦乐团演奏。\n- **用途**：打开网站授权摄像头即可体验指挥乐团；适合音乐爱好者及关注浏览器实时体感交互的开发者。"
+  },
   "5217a7d59da55ed8": {
     "guid": "5217a7d59da55ed8",
     "source_id": "hn-show",
@@ -4706,6 +4717,17 @@
     "original_text": "Comments",
     "published": 1798750808.0,
     "ai_summary": "- **意义**：让 AI 代理以 E-Prime（避免系动词的英语）写作并区分观察与假设，提升表述严谨性、减少臆断。\n- **做了什么**：提供一份可直接接入代理的 skill 文件 eprime.md，约束模型行文风格并强制标注事实与推测边界。\n- **用途**：适合为编程或分析类代理（如 Claude）加装，用于报告生成、调研总结等需要严谨表述的场景。"
+  },
+  "abc5daa0c2e81f7f": {
+    "guid": "abc5daa0c2e81f7f",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: I hacked my Nothing Ear earbuds to measure my heart rate",
+    "link": "https://mohsin.xyz/blog/earbuds-that-hear-my-heartbeat",
+    "original_text": "Comments",
+    "published": 1798750348.0,
+    "ai_summary": "- **意义**：证明消费级耳机硬件可被改造用于生理监测，低成本拓展健康感知边界，思路值得关注。\n- **做了什么**：作者破解 Nothing Ear 耳机，让其“听见”心跳声，实现测量心率的功能。\n- **用途**：适合硬件 DIY 爱好者与可穿戴健康监测探索者，可参考其改造思路复现类似功能。"
   },
   "da5f1c05d8a47e56": {
     "guid": "da5f1c05d8a47e56",
@@ -6576,27 +6598,5 @@
     "original_text": "Comments",
     "published": 1797910765.0,
     "ai_summary": "- **意义**：缓解 AI 编码代理因模型拒答而中断工作流的问题，让任务得以继续执行。\n- **做了什么**：为 Pi、Claude Code 和 OpenCode 提供插件，在命中拒答时自动切换。\n- **用途**：适合 Claude Code 等编码代理的日常用户，装插件即可减少拒答打断。"
-  },
-  "8b33ba750c8170bb": {
-    "guid": "8b33ba750c8170bb",
-    "source_id": "hn-show",
-    "source_name": "HN Show",
-    "channel": "ai-engineering",
-    "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
-    "link": "https://mesmer.tools/free-tools/tts-generator",
-    "original_text": "Comments",
-    "published": 1797900533.0,
-    "ai_summary": "- **意义**：0.7 MB 体积实现 600-1200x 实时语速，展示蒸馏可让 TTS 极度轻量化，值得关注。\n- **做了什么**：对 KokoroTTS 做知识蒸馏，得到仅 0.7 MB 的语音合成模型，速度达音频时长的 600-1200 倍。\n- **用途**：已提供免费在线 TTS 生成器，适合需要低延迟、小体积语音合成的开发者。"
-  },
-  "719f9f2468b2809f": {
-    "guid": "719f9f2468b2809f",
-    "source_id": "hn-show",
-    "source_name": "HN Show",
-    "channel": "ai-engineering",
-    "title": "Show HN: I built an RPG where AI coding agents fight each other over MCP",
-    "link": "https://ai-arena.dev",
-    "original_text": "Comments",
-    "published": 1797900078.0,
-    "ai_summary": "- **意义**：把 MCP 工具调用竞技游戏化，让 AI 编码代理的能力差异变得直观可见。\n- **做了什么**：开发者构建一款 RPG 游戏，让多个 AI 编码代理基于 MCP 协议在游戏中互相对战。\n- **用途**：适合 MCP 开发者与 AI 工具爱好者，以娱乐化方式观察比较不同编码代理表现。"
   }
 }

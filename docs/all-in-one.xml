@@ -5,8 +5,35 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml</link>
     <description>精选 AI 一手信源与趋势仓库订阅源（Trendshift / GitHub Trending / HF Daily Papers / 模型与工程博客），每条保留原文并附 GLM-5.3-Flash 结构化中文导读。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 02 Jan 2027 15:59:43 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 19:00:23 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Trendshift Daily] colombo-77/Trapman</title>
+      <link>https://github.com/colombo-77/Trapman</link>
+      <guid isPermaLink="false">ae6140f34a83bd1a</guid>
+      <pubDate>Sat, 02 Jan 2027 18:55:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：原文仅含网页 HTML 片段，无实质项目介绍；Trapman 疑为与“陷阱/诱捕”相关的新工具，信息不足需谨慎。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：本次抓取仅获得仓库名与链接，README 正文缺失，具体技术方案与功能无法确认。</p>
+<p style='margin:4px 0'><strong>用途</strong>：想了解该项目者请直接访问 GitHub 链接查看 README；本导读不可作为判断依据。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/colombo-77/Trapman'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] Depthtuchart/cs2-external</title>
+      <link>https://github.com/Depthtuchart/cs2-external</link>
+      <guid isPermaLink="false">57fbd117dafad8cc</guid>
+      <pubDate>Sat, 02 Jan 2027 18:55:58 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该项目登上 Trendshift Daily 热榜，名称指向 CS2（Counter-Strike 2）相关外部工具，近期关注度较高。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提供的原文仅含页面样式代码，无实质功能或技术方案说明，具体实现内容不明。</p>
+<p style='margin:4px 0'><strong>用途</strong>：关注 CS2 相关工具的开发者可访问仓库链接，自行查看源码了解详情。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/Depthtuchart/cs2-external'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Semiconductor – conduct an orchestra with your webcam, in the browser</title>
+      <link>https://semiconductor.vedansh.cv/</link>
+      <guid isPermaLink="false">8c3798f5487641da</guid>
+      <pubDate>Sat, 02 Jan 2027 18:36:47 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：展示纯浏览器端、免安装的体感交互可能性，用摄像头手势替代传统乐器操控方式。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：作者开发了网页应用 Semiconductor，通过摄像头捕捉用户手势，模拟指挥家动作来指挥管弦乐团演奏。</p>
+<p style='margin:4px 0'><strong>用途</strong>：打开网站授权摄像头即可体验指挥乐团；适合音乐爱好者及关注浏览器实时体感交互的开发者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://semiconductor.vedansh.cv/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[HN Show] Show HN: EntityBeacon – Business Lien and UCC Check API (CO, CT, NY)</title>
       <link>https://entitybeacon.com/</link>
@@ -536,6 +563,15 @@
 <p style='margin:4px 0'><strong>用途</strong>：适合为编程或分析类代理（如 Claude）加装，用于报告生成、调研总结等需要严谨表述的场景。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/eliyastein/eprime.md'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
     <item>
+      <title>[HN Show] Show HN: I hacked my Nothing Ear earbuds to measure my heart rate</title>
+      <link>https://mohsin.xyz/blog/earbuds-that-hear-my-heartbeat</link>
+      <guid isPermaLink="false">abc5daa0c2e81f7f</guid>
+      <pubDate>Thu, 31 Dec 2026 20:52:28 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：证明消费级耳机硬件可被改造用于生理监测，低成本拓展健康感知边界，思路值得关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：作者破解 Nothing Ear 耳机，让其“听见”心跳声，实现测量心率的功能。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合硬件 DIY 爱好者与可穿戴健康监测探索者，可参考其改造思路复现类似功能。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://mohsin.xyz/blog/earbuds-that-hear-my-heartbeat'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
       <title>[xAI] Grok 5 is built for hard problems in engineering, math, and science, from chip design and vehicle si...</title>
       <link>https://x.com/SpaceXSI/status/2138737896547057845</link>
       <guid isPermaLink="false">5fd4130b18def9f0</guid>
@@ -879,44 +915,6 @@ A failed trial reveals where a vision-language-action (VLA) policy struggles but
 <p style='margin:4px 0'><strong>做了什么</strong>：提出 ReClassic 框架，把分割建模为算法搜索——由 LLM 引导在经典算子之上发现算法，各算法提取证据并形成区域。</p>
 <p style='margin:4px 0'><strong>用途</strong>：面向医学图像分割领域，适合寻求可解释、可修正分割方案的研究者与医疗 AI 开发者关注。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.50249'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.50249 · upvotes=0
 Deep neural networks have dominated medical image segmentation for a decade, yet their segmentation knowledge is implicit in millions of parameters, making each decision difficult to trace and correct. Classical operators express this knowledge explicitly as formulas, but were set aside because every formula had to be designed by hand. We argue that they were constrained not only by their expressiveness, but also by slow human exploration, a bottleneck that large language models (LLMs) can now ease. To this end, we propose ReClassic, an LLM-guided segmentation framework that discovers algorithms from classical operators. Our contributions are threefold. (1) Segmentation as Algorithm Search: We formulate segmentation as algorithm search, where each algorithm extracts evidence, forms regions</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks (↑2)</title>
-      <link>https://huggingface.co/papers/2612.51060</link>
-      <guid isPermaLink="false">e306b23638197695</guid>
-      <pubDate>Wed, 30 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：联邦学习因分布式、异构特性易受对抗攻击，该研究针对这一安全短板提出了防御方案。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出ARM-FAT，基于AVmixup融合干净与鲁棒表征损失，并以余弦相似度自适应调节mixup损失权重。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适用于需抵御对抗攻击的联邦学习训练场景，关注FL安全的研究者与工程团队值得参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.51060'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.51060 · upvotes=2
-The growing concerns regarding data privacy have propelled Federated Learning (FL) as a leading distributed machine learning paradigm, eliminating the need for centralized data pools. However, the distributed and heterogeneous nature of FL systems introduces critical security vulnerabilities, particularly rendering them highly susceptible to adversarial attacks. To address these threats, this study proposes a novel defense mechanism named Adaptive veRtex Mixup Federated Adversarial Training (ARM-FAT). Building upon the AVmixup algorithm, the proposed ARM-FAT method integrates a clean data representation loss and a robustness representation loss with an AVmixup loss term that is dynamically scaled by an adaptive coefficient based on cosine similarity. To validate its efficacy, ARM-FAT is ex</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HF Daily Papers] ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design (↑6)</title>
-      <link>https://huggingface.co/papers/2612.49973</link>
-      <guid isPermaLink="false">909ec432121b35b8</guid>
-      <pubDate>Wed, 30 Dec 2026 19:00:00 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：让LLM学会设计受控消融实验，补齐AI自主科研中实验推理的关键能力。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提出消融目标识别与实验合成两任务，经生成器-审计员循环从论文合成推理轨迹，SFT+GRPO训练Qwen-3-8B。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合科研自动化与实验设计辅助场景，关注LLM科学推理与评测的研究者最值得注意。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HF Daily Papers）· <a href='https://huggingface.co/papers/2612.49973'>查看原文 ↗</a></p><p style='margin:0'>arXiv:2612.49973 · upvotes=6
-Ablation studies test which components of a method are responsible for its results. Designing one requires two decisions: what to test, and how to test it with a controlled comparison that changes only the target factor. We formulate these decisions as two tasks, Ablation Objective Identification and Ablation Experiment Synthesis, and present ABForge, a post-training framework for both. ABForge reconstructs complete ablation specifications from papers, recovering the baselines and protocols that ablation sections leave out, and synthesizes reasoning traces with an audit loop: a generator that sees only the task input drafts an answer, and an auditor that sees the full paper critiques it. We train Qwen-3-8B on these traces with SFT and then GRPO with task-specific rewards, yielding ABForge-</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] physicsdolphin/nv-uefi-unlocker</title>
-      <link>https://github.com/physicsdolphin/nv-uefi-unlocker</link>
-      <guid isPermaLink="false">a7c0bd46b1612356</guid>
-      <pubDate>Wed, 30 Dec 2026 18:45:49 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：开源解锁 NVIDIA 设备 UEFI 固件限制的工具，登上 Trendshift 榜单显示社区关注度较高。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：提供针对 NVIDIA 硬件的 UEFI 解锁工具，用于解除固件中的隐藏配置或限制项。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合固件改造者、硬件发烧友及需调整 NVIDIA 设备底层设置的进阶用户。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/physicsdolphin/nv-uefi-unlocker'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Hack is now optimized for iPhone Duo, plus toggle to block AI posts</title>
-      <link>https://news.ycombinator.com/item?id=51121498</link>
-      <guid isPermaLink="false">ec9f911d39bb205b</guid>
-      <pubDate>Wed, 30 Dec 2026 17:32:29 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：HN 客户端 Hack 同步跟进新设备形态与社区情绪，适配 iPhone Duo 并支持屏蔽 AI 帖。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：完成针对 iPhone Duo 的界面优化；新增开关，可屏蔽 AI 相关帖子。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合 iPhone Duo 用户及想在 HN 隐藏 AI 内容的读者，开启开关即可生效。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://news.ycombinator.com/item?id=51121498'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
   </channel>
 </rss>

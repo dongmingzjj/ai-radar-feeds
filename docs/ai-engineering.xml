@@ -5,8 +5,17 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml</link>
     <description>Simon Willison / Lil'Log / Anthropic Eng / DeepMind / Google Research / BAIR / TLDR AI / Ollama / HN / r/LocalLLaMA</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 02 Jan 2027 15:59:43 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 19:00:23 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[HN Show] Show HN: Semiconductor – conduct an orchestra with your webcam, in the browser</title>
+      <link>https://semiconductor.vedansh.cv/</link>
+      <guid isPermaLink="false">8c3798f5487641da</guid>
+      <pubDate>Sat, 02 Jan 2027 18:36:47 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：展示纯浏览器端、免安装的体感交互可能性，用摄像头手势替代传统乐器操控方式。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：作者开发了网页应用 Semiconductor，通过摄像头捕捉用户手势，模拟指挥家动作来指挥管弦乐团演奏。</p>
+<p style='margin:4px 0'><strong>用途</strong>：打开网站授权摄像头即可体验指挥乐团；适合音乐爱好者及关注浏览器实时体感交互的开发者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://semiconductor.vedansh.cv/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[HN Show] Show HN: EntityBeacon – Business Lien and UCC Check API (CO, CT, NY)</title>
       <link>https://entitybeacon.com/</link>
@@ -264,6 +273,15 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：让 AI 代理以 E-Prime（避免系动词的英语）写作并区分观察与假设，提升表述严谨性、减少臆断。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：提供一份可直接接入代理的 skill 文件 eprime.md，约束模型行文风格并强制标注事实与推测边界。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合为编程或分析类代理（如 Claude）加装，用于报告生成、调研总结等需要严谨表述的场景。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/eliyastein/eprime.md'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: I hacked my Nothing Ear earbuds to measure my heart rate</title>
+      <link>https://mohsin.xyz/blog/earbuds-that-hear-my-heartbeat</link>
+      <guid isPermaLink="false">abc5daa0c2e81f7f</guid>
+      <pubDate>Thu, 31 Dec 2026 20:52:28 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：证明消费级耳机硬件可被改造用于生理监测，低成本拓展健康感知边界，思路值得关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：作者破解 Nothing Ear 耳机，让其“听见”心跳声，实现测量心率的功能。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合硬件 DIY 爱好者与可穿戴健康监测探索者，可参考其改造思路复现类似功能。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://mohsin.xyz/blog/earbuds-that-hear-my-heartbeat'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
     <item>
       <title>[HN Show] Show HN: Big Wide – A social network built on RSS</title>
@@ -534,24 +552,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：同期覆盖模型安全、评测方法论与趋势三大主题：Gemini 代码疑似遭窃、pass@k 指标有效性存疑、2027 年前瞻。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：报道 Gemini 代码遭泄露事件，分析 pass@k 评估指标的局限与适用边界，并给出对 2027 年的行业预测。</p>
 <p style='margin:4px 0'><strong>用途</strong>：关注大模型安全、基准评测与中长期趋势的从业者可快速把握动态，细节需参阅原文。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：TLDR AI）· <a href='https://tldr.tech/ai/2026-12-30'>查看原文 ↗</a></p><p style='margin:0'>Gemini code stolen 🔓, pass@k effectiveness 🧠, predictions for 2027 🔮</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Simon Willison] Datasette video advent calendar retrospective</title>
-      <link>https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/</link>
-      <guid isPermaLink="false">fbea2105b24ee690</guid>
-      <pubDate>Tue, 29 Dec 2026 20:24:35 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：视频演示填补文档空白，弥补新功能仅靠 README、发布说明和博客记录的不足。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：12月1–25日每日发布一条短视频演示 Datasette 生态新功能，共25条（作者录22条），并用编码代理辅助剪辑、构建注释字幕。</p>
-<p style='margin:4px 0'><strong>用途</strong>：开源维护者可借鉴“降临日历”形式做功能推广，其录制剪辑经验与复盘教训尤具参考价值。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Simon Willison）· <a href='https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/'>查看原文 ↗</a></p><p style='margin:0'>From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here&#x27;s a retrospective on the Datasette advent calendar project. Project goals Big feature launches Alex Garcia&#x27;s video contributions Recording and editing the videos Using coding agents to edit video Building the annotated transcripts Recovering a crashed Descript session By the numbers Lessons for next year Project goals I had two goals in mind when I decided to take on this project. The first was to fill a sizable gap in Datasette&#x27;s documentation: we shipped a lot of stuff this year, but most of it is documented just as README updates, release notes, and the occasional blog post. Part of building software is explaining what you&#x27;ve built and video demos are an</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Proofsheet – open-source agentic video editing</title>
-      <link>https://proofsheet.cc/</link>
-      <guid isPermaLink="false">6b148b5f2bef2721</guid>
-      <pubDate>Tue, 29 Dec 2026 20:03:03 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将 AI 智能体引入视频剪辑流程，且开源，值得剪辑工具与 Agent 应用方向关注。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：发布 Proofsheet，一个开源的 agentic（智能代理驱动）视频编辑工具。</p>
-<p style='margin:4px 0'><strong>用途</strong>：视频创作者与开发者可经官网了解或试用，也可参与开源共建。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://proofsheet.cc/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
   </channel>
 </rss>
