@@ -4399,6 +4399,28 @@
     "published": 1797879600.0,
     "ai_summary": "- **意义**：RLVR 的序列级奖励仅提供粗粒度信用分配信号，CIPS 为 prefix 级进度估计提供了更可靠、抗干扰的基线方法。\n- **做了什么**：提出 CIPS，以同一 rollout 组内错误答案的似然作对照，仅当前缀相对提升正确答案似然时才视为推理进步。\n- **用途**：适用于 LLM 推理强化学习中的 prefix 级奖励计算，可作为过程奖励模型与蒙特卡洛采样的低成本替代。"
   },
+  "5217a7d59da55ed8": {
+    "guid": "5217a7d59da55ed8",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: EntityBeacon – Business Lien and UCC Check API (CO, CT, NY)",
+    "link": "https://entitybeacon.com/",
+    "original_text": "Comments",
+    "published": 1798902314.0,
+    "ai_summary": "- **意义**：将企业留置权/UCC 备案查询 API 化，为信贷与尽调提供自动化数据入口。\n- **做了什么**：上线 EntityBeacon API，可查询科罗拉多、康涅狄格、纽约三州的企业留置权与 UCC 记录。\n- **用途**：适合放贷方、投资方及 B2B 尽调场景，通过 API 核查目标企业是否存在留置记录。"
+  },
+  "0dc992c8e207243b": {
+    "guid": "0dc992c8e207243b",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Suspend a Jupyter cell, close the tab, resume it later",
+    "link": "https://play.yurtos.com/jupyter/notebooks/?path=suspend-resume.ipynb",
+    "original_text": "Comments",
+    "published": 1798902147.0,
+    "ai_summary": "- **意义**：破解 Jupyter 一关浏览器任务就中断的痛点，长任务不再需要开着页面守候。\n- **做了什么**：实现单元格级挂起与恢复：暂停运行、关闭标签页，稍后回到同一单元格继续跑。\n- **用途**：适合长时间跑训练或数据处理、中途需离开的用户，可在 YurtOS 演示笔记本中试用。"
+  },
   "d15f950a27ac5b72": {
     "guid": "d15f950a27ac5b72",
     "source_id": "hn-show",
@@ -4860,6 +4882,17 @@
     "original_text": "Comments",
     "published": 1798650571.0,
     "ai_summary": "- **意义**：针对 Rust 编译慢这一普遍痛点，提供新的加速思路，值得 Rust 开发者关注。\n- **做了什么**：作者开源了 rustc-brr 工具，宣称能大幅加快 Rust 编译，帖子未给出具体实现细节。\n- **用途**：受编译耗时困扰的 Rust 开发者可到 GitHub 仓库试用并验证实际提速效果。"
+  },
+  "9db6c84f80f60c68": {
+    "guid": "9db6c84f80f60c68",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Japanese Bug Fights but it's just a signed distance field",
+    "link": "https://hellojomp.com/sdf/",
+    "original_text": "Comments",
+    "published": 1798644657.0,
+    "ai_summary": "- **意义**：展示仅用有向距离场（SDF）就能再现真实视频画面的可能性，是创意图形技术的趣味演示。\n- **做了什么**：以 SDF 方式重新构建“日本虫斗”经典视频的场景与视觉内容，作为 Show HN 作品发布。\n- **用途**：适合图形编程、创意编码爱好者及 HN 用户打开链接在线体验并讨论技术实现。"
   },
   "60810c722a1ecfaf": {
     "guid": "60810c722a1ecfaf",
@@ -6565,38 +6598,5 @@
     "original_text": "Comments",
     "published": 1797900078.0,
     "ai_summary": "- **意义**：把 MCP 工具调用竞技游戏化，让 AI 编码代理的能力差异变得直观可见。\n- **做了什么**：开发者构建一款 RPG 游戏，让多个 AI 编码代理基于 MCP 协议在游戏中互相对战。\n- **用途**：适合 MCP 开发者与 AI 工具爱好者，以娱乐化方式观察比较不同编码代理表现。"
-  },
-  "685a6434e9126ddd": {
-    "guid": "685a6434e9126ddd",
-    "source_id": "hn-show",
-    "source_name": "HN Show",
-    "channel": "ai-engineering",
-    "title": "Show HN: A Pokemon Gameplay Simulator",
-    "link": "https://eskibars.github.io/visualizations/retro/pokemon.html",
-    "original_text": "Comments",
-    "published": 1797897766.0,
-    "ai_summary": "- **意义**：将宝可梦玩法以网页模拟器形式呈现，为直观理解游戏机制提供开放可访问的载体。\n- **做了什么**：开发者在 GitHub Pages 上发布了宝可梦玩法模拟器网页，可在浏览器直接打开体验。\n- **用途**：适合宝可梦粉丝、游戏机制研究者及模拟与可视化爱好者试用参考。"
-  },
-  "aa37eb0dcd74744e": {
-    "guid": "aa37eb0dcd74744e",
-    "source_id": "tldr-ai",
-    "source_name": "TLDR AI",
-    "channel": "ai-engineering",
-    "title": "Opus 5.6 🚀, OpenAI Voyager 🔒, GPT-6.2 Cyber 🔐",
-    "link": "https://tldr.tech/ai/2026-12-22",
-    "original_text": "Opus 5.6 🚀, OpenAI Voyager 🔒, GPT-6.2 Cyber 🔐",
-    "published": 1797897600.0,
-    "ai_summary": "- **意义**：本期聚焦三大模型动向，分别指向新版本发布、涉密项目曝光与安全专用模型，值得关注。\n- **做了什么**：标题显示 Opus 5.6 已发布、OpenAI Voyager 为涉密项目、GPT-6.2 Cyber 面向网络安全场景。\n- **用途**：正文详情未提供，适合追踪前沿模型版本与 AI 安全方向的从业者点击原文链接核实。"
-  },
-  "45221af5577caafd": {
-    "guid": "45221af5577caafd",
-    "source_id": "simon-willison",
-    "source_name": "Simon Willison",
-    "channel": "ai-engineering",
-    "title": "Quoting Artificial Analysis",
-    "link": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
-    "original_text": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable 5.2 and up 10 points from Opus 5.5. It is strong at every effort level: Opus 5.6 (low) scores higher than Opus 5.5 (max) (59 vs. 55). — Artificial Analysis Tags: anthropic , claude , artificial-analysis , llm-pricing , generative-ai , ai , llms",
-    "published": 1797897572.0,
-    "ai_summary": "- **意义**：Claude Opus 5.6 登顶 Artificial Analysis 智能指数榜首，任务成本不到前冠军 Fable 5.2 的一半。\n- **做了什么**：Anthropic 发布 Opus 5.6 与 Sonnet 5.6；Opus 5.6（max）得 65 分，较上代 Opus 5.5 提升 10 分。\n- **用途**：Opus 5.6 低档得分 59 已超上代满档 55，适合关注大模型选型与成本效益的开发者参考。"
   }
 }

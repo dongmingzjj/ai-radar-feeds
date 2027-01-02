@@ -5,8 +5,26 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml</link>
     <description>精选 AI 一手信源与趋势仓库订阅源（Trendshift / GitHub Trending / HF Daily Papers / 模型与工程博客），每条保留原文并附 GLM-5.3-Flash 结构化中文导读。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 02 Jan 2027 12:59:46 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 15:59:43 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[HN Show] Show HN: EntityBeacon – Business Lien and UCC Check API (CO, CT, NY)</title>
+      <link>https://entitybeacon.com/</link>
+      <guid isPermaLink="false">5217a7d59da55ed8</guid>
+      <pubDate>Sat, 02 Jan 2027 15:05:14 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将企业留置权/UCC 备案查询 API 化，为信贷与尽调提供自动化数据入口。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：上线 EntityBeacon API，可查询科罗拉多、康涅狄格、纽约三州的企业留置权与 UCC 记录。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合放贷方、投资方及 B2B 尽调场景，通过 API 核查目标企业是否存在留置记录。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://entitybeacon.com/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Suspend a Jupyter cell, close the tab, resume it later</title>
+      <link>https://play.yurtos.com/jupyter/notebooks/?path=suspend-resume.ipynb</link>
+      <guid isPermaLink="false">0dc992c8e207243b</guid>
+      <pubDate>Sat, 02 Jan 2027 15:02:27 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：破解 Jupyter 一关浏览器任务就中断的痛点，长任务不再需要开着页面守候。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：实现单元格级挂起与恢复：暂停运行、关闭标签页，稍后回到同一单元格继续跑。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合长时间跑训练或数据处理、中途需离开的用户，可在 YurtOS 演示笔记本中试用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://play.yurtos.com/jupyter/notebooks/?path=suspend-resume.ipynb'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[GH Trending Weekly] shinyobjectz/raea (TypeScript · 3,557 stars this week)</title>
       <link>https://github.com/shinyobjectz/raea</link>
@@ -899,24 +917,6 @@ Ablation studies test which components of a method are responsible for its resul
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：HN 客户端 Hack 同步跟进新设备形态与社区情绪，适配 iPhone Duo 并支持屏蔽 AI 帖。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：完成针对 iPhone Duo 的界面优化；新增开关，可屏蔽 AI 相关帖子。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合 iPhone Duo 用户及想在 HN 隐藏 AI 内容的读者，开启开关即可生效。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://news.ycombinator.com/item?id=51121498'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Much Faster Rust Compiles</title>
-      <link>https://github.com/eisbaw/rustc-brr</link>
-      <guid isPermaLink="false">0922d3d0bdcb24a3</guid>
-      <pubDate>Wed, 30 Dec 2026 17:09:31 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：针对 Rust 编译慢这一普遍痛点，提供新的加速思路，值得 Rust 开发者关注。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：作者开源了 rustc-brr 工具，宣称能大幅加快 Rust 编译，帖子未给出具体实现细节。</p>
-<p style='margin:4px 0'><strong>用途</strong>：受编译耗时困扰的 Rust 开发者可到 GitHub 仓库试用并验证实际提速效果。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/eisbaw/rustc-brr'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Daily] mattpocock/skills (Shell · 1,703 stars today)</title>
-      <link>https://github.com/mattpocock/skills</link>
-      <guid isPermaLink="false">cf8af9a4502ac28d</guid>
-      <pubDate>Wed, 30 Dec 2026 15:45:11 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：作者公开自己 .agents 目录中的工程技能集，切中 AI 辅助编程热潮，单日获 1,703 stars。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：以 Shell 项目形式开源一组面向“真正的工程师”的 agent 技能，内容直接取自作者个人目录。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合希望借鉴成熟 agent 技能配置、优化 AI 编程工作流的工程师参考或直接复用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/mattpocock/skills'>查看原文 ↗</a></p><p style='margin:0'>Shell · 1,703 stars today — Skills for Real Engineers. Straight from my .agents directory.</p></div>]]></description>
     </item>
   </channel>
 </rss>
