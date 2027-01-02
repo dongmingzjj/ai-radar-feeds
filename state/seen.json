@@ -1,4 +1,48 @@
 {
+  "d2218d49276957a0": {
+    "guid": "d2218d49276957a0",
+    "source_id": "gh-trending-weekly",
+    "source_name": "GH Trending Weekly",
+    "channel": "trending-repos",
+    "title": "shinyobjectz/raea (TypeScript · 3,557 stars this week)",
+    "link": "https://github.com/shinyobjectz/raea",
+    "original_text": "TypeScript · 3,557 stars this week — Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+    "published": 1798894525.222463,
+    "ai_summary": "- **意义**：用自然语言向 AI 描述需求即可生成视频、动效、3D 与游戏，渲染全程在本地 GPU 完成。\n- **做了什么**：以 TypeScript 构建“渲染一切”引擎，基于 Solid 与 Three.js，支持 macOS/Linux/Windows。\n- **用途**：适合前端与创意开发者快速产出可视化内容；本周斩获 3,557 星，热度高。"
+  },
+  "8b0e43f7382816b0": {
+    "guid": "8b0e43f7382816b0",
+    "source_id": "gh-trending-daily",
+    "source_name": "GH Trending Daily",
+    "channel": "trending-repos",
+    "title": "LadybirdBrowser/ladybird (Rust · 399 stars today)",
+    "link": "https://github.com/LadybirdBrowser/ladybird",
+    "original_text": "Rust · 399 stars today — Truly independent web browser",
+    "published": 1798894523.779588,
+    "ai_summary": "- **意义**：浏览器引擎长期被少数巨头主导，“真正独立”的第三方浏览器属稀缺方向，对 Web 生态多元化有标志性意义。\n- **做了什么**：Ladybird 独立网页浏览器项目（来源标注为 Rust）今日登上 GitHub Trending，单日获 399 星。\n- **用途**：适合关注浏览器引擎自主化、开源底层技术的开发者追踪进展、阅读源码或参与贡献。"
+  },
+  "ae901b67b5a61fcb": {
+    "guid": "ae901b67b5a61fcb",
+    "source_id": "gh-trending-daily",
+    "source_name": "GH Trending Daily",
+    "channel": "trending-repos",
+    "title": "NVIDIA/SkillEvaluator (Python · 783 stars today)",
+    "link": "https://github.com/NVIDIA/SkillEvaluator",
+    "original_text": "Python · 783 stars today — Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+    "published": 1798894523.776825,
+    "ai_summary": "- **意义**：为 AI Agent 技能/插件建立标准化多层评估体系，弥补技能质量与行为影响难以度量的空白。\n- **做了什么**：提供质量门禁、安全扫描、兼容性检查、语义重叠检测、合成数据集生成与在线行为评估，附可复用 CI 模板。\n- **用途**：Agent 技能与插件开发者可导入其 CI 模板，为任意仓库快速接入全套评估检查。"
+  },
+  "b6620d4db2586cf3": {
+    "guid": "b6620d4db2586cf3",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "indahcajames65/wan-video-cost-comparison",
+    "link": "https://github.com/indahcajames65/wan-video-cost-comparison",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798894522.257861,
+    "ai_summary": "- **意义**：标题指向一个 Wan 视频生成成本对比项目，可帮助评估视频生成方案的开销，但原文仅剩 HTML 片段，信息量极低。\n- **做了什么**：仅能确认仓库名为 wan-video-cost-comparison，即围绕 Wan 视频做成本对比，具体方案与结论未在原文中体现。\n- **用途**：适合先直接访问仓库 README 获取详情；关注 Wan 视频生成成本的用户和选型者可留意。"
+  },
   "409dab93dcff116c": {
     "guid": "409dab93dcff116c",
     "source_id": "trendshift-home",
@@ -2154,50 +2198,6 @@
     "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
     "published": 1797996138.490976,
     "ai_summary": "- **意义**：正文仅为 HTML 片段，无实质信息，无法判断该项目价值，暂不建议下结论。\n- **做了什么**：来源仅提供仓库地址 anomalyco/blood 与标题，未包含任何技术方案或改动说明。\n- **用途**：感兴趣者可直接访问 GitHub 链接查看 README；建议补充正文内容后重新生成导读。"
-  },
-  "a464929794321a67": {
-    "guid": "a464929794321a67",
-    "source_id": "trendshift-home",
-    "source_name": "Trendshift Daily",
-    "channel": "trending-repos",
-    "title": "anthropics/crypto-notes",
-    "link": "https://github.com/anthropics/crypto-notes",
-    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
-    "published": 1797996138.490801,
-    "ai_summary": "- **意义**：Anthropic 在 GitHub 开源 crypto-notes 仓库并登上 Trendshift Daily 趋势榜，显示社区关注度高。\n- **做了什么**：原文仅残留页面样式代码，实质内容缺失，仅能确认仓库归属 anthropics 组织及项目名称。\n- **用途**：适合关注 Anthropic 动态的开发者直接访问链接查看详情，暂无法判断具体应用场景。"
-  },
-  "e67c9d7a37972b98": {
-    "guid": "e67c9d7a37972b98",
-    "source_id": "trendshift-home",
-    "source_name": "Trendshift Daily",
-    "channel": "trending-repos",
-    "title": "HuhDept/WinRust",
-    "link": "https://github.com/HuhDept/WinRust",
-    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
-    "published": 1797985318.272087,
-    "ai_summary": "- **意义**：该项目登上 Trendshift Daily 趋势榜，名称暗示 Windows 相关 Rust 项目，但原文未提供实质内容，价值待核实。\n- **做了什么**：抓取的原文仅为残留的 CSS 类名片段，无任何功能、技术或改动描述，具体内容不明。\n- **用途**：感兴趣者请直接访问 GitHub 链接查看 README，本条导读仅供参考，勿作为评估依据。"
-  },
-  "cfddcd9dd1d9cbfd": {
-    "guid": "cfddcd9dd1d9cbfd",
-    "source_id": "trendshift-home",
-    "source_name": "Trendshift Daily",
-    "channel": "trending-repos",
-    "title": "kalil0321/reverse-api-engineer",
-    "link": "https://github.com/kalil0321/reverse-api-engineer",
-    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
-    "published": 1797974508.630138,
-    "ai_summary": "- **意义**：项目定位为 API 逆向工程工具，价值在于帮助分析与还原未知接口的调用逻辑。\n- **做了什么**：原文仅抓取到仓库标题，正文为 HTML 碎片，具体技术方案与功能细节无法确认。\n- **用途**：可能适合需对接无文档接口、抓包调试或接口复现的开发者；详情需查阅仓库。"
-  },
-  "c6581d06d8fa6a14": {
-    "guid": "c6581d06d8fa6a14",
-    "source_id": "gh-trending-weekly",
-    "source_name": "GH Trending Weekly",
-    "channel": "trending-repos",
-    "title": "danieldaeschle/rusty-teams (Rust · 2,750 stars this week)",
-    "link": "https://github.com/danieldaeschle/rusty-teams",
-    "original_text": "Rust · 2,750 stars this week — A fast, native Microsoft Teams chat client.",
-    "published": 1797942039.833888,
-    "ai_summary": "- **意义**：官方 Teams 客户端臃肿缓慢，Rust 原生替代切中痛点，周增 2,750 星显示需求旺盛。\n- **做了什么**：用 Rust 构建快速、原生的 Microsoft Teams 聊天客户端。\n- **用途**：适合日常依赖 Teams 聊天、追求轻量流畅体验的用户尝试。"
   },
   "160a2912e5b0a7c9": {
     "guid": "160a2912e5b0a7c9",
@@ -4399,6 +4399,17 @@
     "published": 1797879600.0,
     "ai_summary": "- **意义**：RLVR 的序列级奖励仅提供粗粒度信用分配信号，CIPS 为 prefix 级进度估计提供了更可靠、抗干扰的基线方法。\n- **做了什么**：提出 CIPS，以同一 rollout 组内错误答案的似然作对照，仅当前缀相对提升正确答案似然时才视为推理进步。\n- **用途**：适用于 LLM 推理强化学习中的 prefix 级奖励计算，可作为过程奖励模型与蒙特卡洛采样的低成本替代。"
   },
+  "d15f950a27ac5b72": {
+    "guid": "d15f950a27ac5b72",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: A MIDI synth written from scratch in C99, running in the browser",
+    "link": "https://raphaelguyader.fr/blog/dls-synth/",
+    "original_text": "Comments",
+    "published": 1798891021.0,
+    "ai_summary": "- **意义**：不依赖现成框架，从零实现合成器核心，展示底层音频编程能力。\n- **做了什么**：用 C99 从头编写 MIDI 合成器，并通过浏览器运行使用。\n- **用途**：适合对音频合成、C 语言开发或 Web 端音乐工具感兴趣的开发者。"
+  },
   "75fa599617589b14": {
     "guid": "75fa599617589b14",
     "source_id": "simon-willison",
@@ -6587,16 +6598,5 @@
     "original_text": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable 5.2 and up 10 points from Opus 5.5. It is strong at every effort level: Opus 5.6 (low) scores higher than Opus 5.5 (max) (59 vs. 55). — Artificial Analysis Tags: anthropic , claude , artificial-analysis , llm-pricing , generative-ai , ai , llms",
     "published": 1797897572.0,
     "ai_summary": "- **意义**：Claude Opus 5.6 登顶 Artificial Analysis 智能指数榜首，任务成本不到前冠军 Fable 5.2 的一半。\n- **做了什么**：Anthropic 发布 Opus 5.6 与 Sonnet 5.6；Opus 5.6（max）得 65 分，较上代 Opus 5.5 提升 10 分。\n- **用途**：Opus 5.6 低档得分 59 已超上代满档 55，适合关注大模型选型与成本效益的开发者参考。"
-  },
-  "bbcffe9c0446516c": {
-    "guid": "bbcffe9c0446516c",
-    "source_id": "hn-show",
-    "source_name": "HN Show",
-    "channel": "ai-engineering",
-    "title": "Show HN: Davinci3D – AI agents build parts in Blender, checked to 0.02 mm",
-    "link": "https://github.com/lordamdal/davinci3d",
-    "original_text": "Comments",
-    "published": 1797896994.0,
-    "ai_summary": "- **意义**：探索AI代理自动生成可制造3D零件的路径，用尺寸校验保证模型可信，值得关注。\n- **做了什么**：让AI代理在Blender中自动构建零件几何，输出结果经0.02mm精度校验。\n- **用途**：适合3D打印与快速原型开发者，可从GitHub仓库试用或参与改进。"
   }
 }

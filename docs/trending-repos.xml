@@ -5,8 +5,44 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml</link>
     <description>Trendshift 实时趋势/Signal + GitHub Trending + 近 30 天新热 AI 仓库 + HelloGitHub</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 02 Jan 2027 09:59:45 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 12:59:46 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/trending-repos.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[GH Trending Weekly] shinyobjectz/raea (TypeScript · 3,557 stars this week)</title>
+      <link>https://github.com/shinyobjectz/raea</link>
+      <guid isPermaLink="false">d2218d49276957a0</guid>
+      <pubDate>Sat, 02 Jan 2027 12:55:25 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：用自然语言向 AI 描述需求即可生成视频、动效、3D 与游戏，渲染全程在本地 GPU 完成。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：以 TypeScript 构建“渲染一切”引擎，基于 Solid 与 Three.js，支持 macOS/Linux/Windows。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合前端与创意开发者快速产出可视化内容；本周斩获 3,557 星，热度高。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Weekly）· <a href='https://github.com/shinyobjectz/raea'>查看原文 ↗</a></p><p style='margin:0'>TypeScript · 3,557 stars this week — Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] LadybirdBrowser/ladybird (Rust · 399 stars today)</title>
+      <link>https://github.com/LadybirdBrowser/ladybird</link>
+      <guid isPermaLink="false">8b0e43f7382816b0</guid>
+      <pubDate>Sat, 02 Jan 2027 12:55:23 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：浏览器引擎长期被少数巨头主导，“真正独立”的第三方浏览器属稀缺方向，对 Web 生态多元化有标志性意义。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：Ladybird 独立网页浏览器项目（来源标注为 Rust）今日登上 GitHub Trending，单日获 399 星。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合关注浏览器引擎自主化、开源底层技术的开发者追踪进展、阅读源码或参与贡献。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/LadybirdBrowser/ladybird'>查看原文 ↗</a></p><p style='margin:0'>Rust · 399 stars today — Truly independent web browser</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] NVIDIA/SkillEvaluator (Python · 783 stars today)</title>
+      <link>https://github.com/NVIDIA/SkillEvaluator</link>
+      <guid isPermaLink="false">ae901b67b5a61fcb</guid>
+      <pubDate>Sat, 02 Jan 2027 12:55:23 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为 AI Agent 技能/插件建立标准化多层评估体系，弥补技能质量与行为影响难以度量的空白。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提供质量门禁、安全扫描、兼容性检查、语义重叠检测、合成数据集生成与在线行为评估，附可复用 CI 模板。</p>
+<p style='margin:4px 0'><strong>用途</strong>：Agent 技能与插件开发者可导入其 CI 模板，为任意仓库快速接入全套评估检查。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/NVIDIA/SkillEvaluator'>查看原文 ↗</a></p><p style='margin:0'>Python · 783 stars today — Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] indahcajames65/wan-video-cost-comparison</title>
+      <link>https://github.com/indahcajames65/wan-video-cost-comparison</link>
+      <guid isPermaLink="false">b6620d4db2586cf3</guid>
+      <pubDate>Sat, 02 Jan 2027 12:55:22 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：标题指向一个 Wan 视频生成成本对比项目，可帮助评估视频生成方案的开销，但原文仅剩 HTML 片段，信息量极低。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：仅能确认仓库名为 wan-video-cost-comparison，即围绕 Wan 视频做成本对比，具体方案与结论未在原文中体现。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合先直接访问仓库 README 获取详情；关注 Wan 视频生成成本的用户和选型者可留意。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/indahcajames65/wan-video-cost-comparison'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
     <item>
       <title>[Trendshift Daily] iagoesteevezz/toysRust</title>
       <link>https://github.com/iagoesteevezz/toysRust</link>
@@ -510,42 +546,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该仓库登上 Trendshift 每日榜单，表明近期在 GitHub 上获得了关注度，值得留意。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：来源仅给出仓库名 mmrt（作者 chaonengluo1999-prog），正文无有效描述，无法确认具体功能与方案。</p>
 <p style='margin:4px 0'><strong>用途</strong>：建议直接访问仓库链接查看 README，再判断适用场景及是否值得跟进。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/chaonengluo1999-prog/mmrt'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] dmtrKovalenko/fframes</title>
-      <link>https://github.com/dmtrKovalenko/fframes</link>
-      <guid isPermaLink="false">2c4a0b47821db022</guid>
-      <pubDate>Wed, 30 Dec 2026 00:42:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：源内容抓取失败，仅残留 HTML 碎片，无法确认 fframes 项目的实际意义。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：未获取到任何实质性介绍，无法概括其技术方案或改动点。</p>
-<p style='margin:4px 0'><strong>用途</strong>：建议直接访问仓库链接核实，待提供有效内容后再出导读。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/dmtrKovalenko/fframes'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] git-wallet/gitwallet</title>
-      <link>https://github.com/git-wallet/gitwallet</link>
-      <guid isPermaLink="false">82303886edc60753</guid>
-      <pubDate>Wed, 30 Dec 2026 00:42:58 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：正文抓取失败，仅获取到仓库名 git-wallet/gitwallet，无法确认项目核心价值。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：本次仅得到仓库标识与链接，未获取有效描述、改动点或技术方案信息。</p>
-<p style='margin:4px 0'><strong>用途</strong>：如需了解详情请访问 GitHub 链接核实；对 Git 与钱包结合方向感兴趣者可自行查阅。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/git-wallet/gitwallet'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] NarYuki/Droidmony</title>
-      <link>https://github.com/NarYuki/Droidmony</link>
-      <guid isPermaLink="false">467f6ca3f6c16d61</guid>
-      <pubDate>Tue, 29 Dec 2026 15:42:04 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该项目登上 Trendshift Daily 趋势榜，说明近期关注度上升，值得留意。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：原文仅余 HTML 片段、正文缺失，仅能确认这是 NarYuki 名下的 GitHub 仓库 Droidmony。</p>
-<p style='margin:4px 0'><strong>用途</strong>：具体功能不详，建议直接访问仓库链接查看 README 获取准确信息。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/NarYuki/Droidmony'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[GH Trending Weekly] hacksider/Deep-Live-Cam (Python · 2,978 stars this week)</title>
-      <link>https://github.com/hacksider/Deep-Live-Cam</link>
-      <guid isPermaLink="false">64086441c106cd0b</guid>
-      <pubDate>Tue, 29 Dec 2026 12:41:40 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：仅凭一张图片即可实时换脸并一键生成深度伪造视频，本周获 2,978 星，反映此类工具热度极高。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：基于 Python 实现实时人脸替换，单张图片输入即可一键完成视频换脸。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合视频创作、娱乐特效；内容鉴伪与安全从业者也应关注其滥用风险。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Weekly）· <a href='https://github.com/hacksider/Deep-Live-Cam'>查看原文 ↗</a></p><p style='margin:0'>Python · 2,978 stars this week — real time face swap and one-click video deepfake with only a single image</p></div>]]></description>
     </item>
   </channel>
 </rss>

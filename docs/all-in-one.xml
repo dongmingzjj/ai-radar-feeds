@@ -5,8 +5,53 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml</link>
     <description>精选 AI 一手信源与趋势仓库订阅源（Trendshift / GitHub Trending / HF Daily Papers / 模型与工程博客），每条保留原文并附 GLM-5.3-Flash 结构化中文导读。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Sat, 02 Jan 2027 09:59:45 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 12:59:46 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[GH Trending Weekly] shinyobjectz/raea (TypeScript · 3,557 stars this week)</title>
+      <link>https://github.com/shinyobjectz/raea</link>
+      <guid isPermaLink="false">d2218d49276957a0</guid>
+      <pubDate>Sat, 02 Jan 2027 12:55:25 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：用自然语言向 AI 描述需求即可生成视频、动效、3D 与游戏，渲染全程在本地 GPU 完成。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：以 TypeScript 构建“渲染一切”引擎，基于 Solid 与 Three.js，支持 macOS/Linux/Windows。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合前端与创意开发者快速产出可视化内容；本周斩获 3,557 星，热度高。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Weekly）· <a href='https://github.com/shinyobjectz/raea'>查看原文 ↗</a></p><p style='margin:0'>TypeScript · 3,557 stars this week — Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] LadybirdBrowser/ladybird (Rust · 399 stars today)</title>
+      <link>https://github.com/LadybirdBrowser/ladybird</link>
+      <guid isPermaLink="false">8b0e43f7382816b0</guid>
+      <pubDate>Sat, 02 Jan 2027 12:55:23 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：浏览器引擎长期被少数巨头主导，“真正独立”的第三方浏览器属稀缺方向，对 Web 生态多元化有标志性意义。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：Ladybird 独立网页浏览器项目（来源标注为 Rust）今日登上 GitHub Trending，单日获 399 星。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合关注浏览器引擎自主化、开源底层技术的开发者追踪进展、阅读源码或参与贡献。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/LadybirdBrowser/ladybird'>查看原文 ↗</a></p><p style='margin:0'>Rust · 399 stars today — Truly independent web browser</p></div>]]></description>
+    </item>
+    <item>
+      <title>[GH Trending Daily] NVIDIA/SkillEvaluator (Python · 783 stars today)</title>
+      <link>https://github.com/NVIDIA/SkillEvaluator</link>
+      <guid isPermaLink="false">ae901b67b5a61fcb</guid>
+      <pubDate>Sat, 02 Jan 2027 12:55:23 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：为 AI Agent 技能/插件建立标准化多层评估体系，弥补技能质量与行为影响难以度量的空白。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：提供质量门禁、安全扫描、兼容性检查、语义重叠检测、合成数据集生成与在线行为评估，附可复用 CI 模板。</p>
+<p style='margin:4px 0'><strong>用途</strong>：Agent 技能与插件开发者可导入其 CI 模板，为任意仓库快速接入全套评估检查。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/NVIDIA/SkillEvaluator'>查看原文 ↗</a></p><p style='margin:0'>Python · 783 stars today — Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] indahcajames65/wan-video-cost-comparison</title>
+      <link>https://github.com/indahcajames65/wan-video-cost-comparison</link>
+      <guid isPermaLink="false">b6620d4db2586cf3</guid>
+      <pubDate>Sat, 02 Jan 2027 12:55:22 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：标题指向一个 Wan 视频生成成本对比项目，可帮助评估视频生成方案的开销，但原文仅剩 HTML 片段，信息量极低。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：仅能确认仓库名为 wan-video-cost-comparison，即围绕 Wan 视频做成本对比，具体方案与结论未在原文中体现。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合先直接访问仓库 README 获取详情；关注 Wan 视频生成成本的用户和选型者可留意。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/indahcajames65/wan-video-cost-comparison'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: A MIDI synth written from scratch in C99, running in the browser</title>
+      <link>https://raphaelguyader.fr/blog/dls-synth/</link>
+      <guid isPermaLink="false">d15f950a27ac5b72</guid>
+      <pubDate>Sat, 02 Jan 2027 11:57:01 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：不依赖现成框架，从零实现合成器核心，展示底层音频编程能力。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：用 C99 从头编写 MIDI 合成器，并通过浏览器运行使用。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合对音频合成、C 语言开发或 Web 端音乐工具感兴趣的开发者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://raphaelguyader.fr/blog/dls-synth/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
     <item>
       <title>[Trendshift Daily] iagoesteevezz/toysRust</title>
       <link>https://github.com/iagoesteevezz/toysRust</link>
@@ -872,51 +917,6 @@ Ablation studies test which components of a method are responsible for its resul
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：作者公开自己 .agents 目录中的工程技能集，切中 AI 辅助编程热潮，单日获 1,703 stars。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：以 Shell 项目形式开源一组面向“真正的工程师”的 agent 技能，内容直接取自作者个人目录。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合希望借鉴成熟 agent 技能配置、优化 AI 编程工作流的工程师参考或直接复用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：GH Trending Daily）· <a href='https://github.com/mattpocock/skills'>查看原文 ↗</a></p><p style='margin:0'>Shell · 1,703 stars today — Skills for Real Engineers. Straight from my .agents directory.</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] togg53192-cmd/jailbreaks</title>
-      <link>https://github.com/togg53192-cmd/jailbreaks</link>
-      <guid isPermaLink="false">14ec5f4e789184e4</guid>
-      <pubDate>Wed, 30 Dec 2026 15:45:08 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：源内容仅残留 HTML 片段，仓库实际内容无法确认，信息价值存疑，需谨慎看待。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：可辨信息仅仓库名 “jailbreaks”，暗示与越狱提示词相关，其余内容在来源中不可见。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合安全研究、红队或防御方自行访问链接核实内容，勿基于未经证实的信息传播。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/togg53192-cmd/jailbreaks'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Xrpc.sh – Zero-KYC multi-chain RPC, MCP (24 tools), L402 and x402</title>
-      <link>https://xrpc.sh/</link>
-      <guid isPermaLink="false">60810c722a1ecfaf</guid>
-      <pubDate>Wed, 30 Dec 2026 15:10:10 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：免KYC的多链RPC接入降低了Web3开发与隐私门槛，结合MCP和x402探索AI代理付费调用基础设施。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：推出Xrpc.sh，提供多链RPC服务、含24个工具的MCP接口，支持L402与x402协议付费。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合需免注册接入多链节点的开发者，以及让AI代理通过MCP调用链上能力的场景。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://xrpc.sh/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: You vs. gzip: who knows your friends better?</title>
-      <link>https://groupchatshowdown.com/gzip</link>
-      <guid isPermaLink="false">257bbd5b8137e24a</guid>
-      <pubDate>Wed, 30 Dec 2026 15:06:22 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：把“压缩即预测”的经典思路做成趣味对战，展示 gzip 也能当简易语言模型“猜人心”。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：上线一个网页小应用，让用户与 gzip 算法比拼谁更了解好友、更能猜中对方发言。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合想直观理解压缩与预测关联的开发者，也适合用群聊记录玩猜话游戏消遣。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://groupchatshowdown.com/gzip'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Routiday, a calm daily planner with a guided routine timer</title>
-      <link>https://apps.apple.com/us/app/routiday-daily-planner/id6840821363</link>
-      <guid isPermaLink="false">586daa2b1a1945f8</guid>
-      <pubDate>Wed, 30 Dec 2026 15:03:23 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：日常规划类应用细分中主打“平静体验”的新尝试，其引导式交互思路值得关注。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：开发者推出 iOS 应用 Routiday，将每日计划与引导式例行事项计时器结合。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合想建立稳定日常习惯、按步骤执行例行事务的用户，可在 App Store 下载。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://apps.apple.com/us/app/routiday-daily-planner/id6840821363'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Raxis – I rebuilt PyTorch's core to understand how it works</title>
-      <link>https://github.com/pgmesa/raxis</link>
-      <guid isPermaLink="false">d7d4378e44cb0fab</guid>
-      <pubDate>Wed, 30 Dec 2026 14:05:21 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：以重写核心而非读文档的方式理解 PyTorch 内部机制，为学习深度学习框架原理提供了开源参考实现。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：作者为弄清 PyTorch 的工作原理，重新实现了其核心组件，代码以 Raxis 之名开源于 GitHub。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合想深入理解 PyTorch 底层实现的开发者与学习者，可对照原框架阅读源码学习。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/pgmesa/raxis'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
   </channel>
 </rss>
