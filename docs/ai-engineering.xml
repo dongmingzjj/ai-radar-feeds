@@ -5,7 +5,7 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml</link>
     <description>Simon Willison / Lil'Log / Anthropic Eng / DeepMind / Google Research / BAIR / TLDR AI / Ollama / HN / r/LocalLLaMA</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 01 Jan 2027 21:57:46 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 00:58:00 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/ai-engineering.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>[HN Show] Show HN: KWOP – Can you land the cat on all fours?</title>
@@ -17,6 +17,15 @@
 <p style='margin:4px 0'><strong>用途</strong>：适合想放松解压、体验新奇小游戏的用户，或关注 HN 独立开发者作品的人，直接访问链接试玩。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://specr.net/kwop/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
     <item>
+      <title>[HN Show] Show HN: Yonder – Fast, real-time code sync over SSH for remote dev boxes</title>
+      <link>https://github.com/calebj0seph/yonder</link>
+      <guid isPermaLink="false">e97f4824cdb19bad</guid>
+      <pubDate>Fri, 01 Jan 2027 17:07:50 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：解决本地编辑与远程开发机代码不同步的痛点，让远程开发体验更接近本地。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：开源了 Yonder 工具，通过 SSH 实现快速、实时的代码同步。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合在远程开发机/服务器上编码的开发者，按 GitHub 项目说明部署使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/calebj0seph/yonder'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
       <title>[HN Show] Show HN: mi1gba – run Monkey Island 1 on a gba</title>
       <link>https://github.com/iamjackg/mi1gba</link>
       <guid isPermaLink="false">136f4511525fed87</guid>
@@ -24,6 +33,15 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：把经典点击式冒险游戏《猴岛小英雄1》带到 GBA 掌机上运行，是复古游戏移植的硬核尝试。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：开发者发布开源项目 mi1gba，将原作适配至 GBA 硬件，代码托管在 GitHub。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合复古游戏爱好者在实机或模拟器上重温，也可供掌机移植开发者参考学习。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/iamjackg/mi1gba'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Big Dill – Pickleball in the browser</title>
+      <link>https://playbigdill.com/</link>
+      <guid isPermaLink="false">ef3e34f50b796663</guid>
+      <pubDate>Fri, 01 Jan 2027 16:00:33 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将匹克球运动搬到浏览器，无需下载安装即可体验，是 Show HN 上典型的 Web 游戏作品。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：发布 Big Dill，一款可直接在浏览器中游玩的匹克球游戏，访问链接即可开玩。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合想在网页上休闲体验匹克球或寻找小游戏的用户，也可作为 Web 游戏开发参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://playbigdill.com/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
     <item>
       <title>[HN Show] Show HN: I typeset 27,000 books to make a new literature archive</title>
@@ -534,24 +552,6 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：以“可塑浏览器”为切入点，探索 GPUI-shell 驱动下一代桌面应用的可能性。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：在 GitHub 发布 describe-browser 项目，一个基于 GPUI-shell 构建的可定制浏览器。</p>
 <p style='margin:4px 0'><strong>用途</strong>：对 GPUI、浏览器架构或可编程桌面应用感兴趣的开发者可查阅源码并试用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/MorganDavid/describe-browser'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: A word folding puzzle featuring a daily fox cartoon</title>
-      <link>https://foxmot.com/</link>
-      <guid isPermaLink="false">16751b4ef93fb8d1</guid>
-      <pubDate>Tue, 29 Dec 2026 14:11:20 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将文字折叠谜题与每日狐狸漫画结合，属于 Show HN 上较有创意的日常小游戏项目。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：开发者展示了一个词语折叠（word folding）解谜游戏，每个谜题搭配当日更新的狐狸漫画。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合喜欢每日谜题、文字游戏和休闲解谜的用户；可在 foxmot.com 直接体验。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://foxmot.com/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Running Qwen4-35B-A3B without quantization on a 4GB laptop GPU</title>
-      <link>https://github.com/AmaLS367/AmaFloat</link>
-      <guid isPermaLink="false">dc06424a9faefd79</guid>
-      <pubDate>Tue, 29 Dec 2026 12:02:46 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：让仅4GB显存的笔记本GPU也能运行35B级MoE模型且无需量化，显著降低本地推理硬件门槛。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：开源项目AmaFloat，据称在4GB笔记本GPU上无量化运行Qwen4-35B-A3B，代码已发布于GitHub。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合想在低端GPU上本地跑大模型、或关注低精度推理技术的开发者，可到仓库查看并验证方案。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/AmaLS367/AmaFloat'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
   </channel>
 </rss>

@@ -1,4 +1,48 @@
 {
+  "428aec1c2d51ae5c": {
+    "guid": "428aec1c2d51ae5c",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "mattpocock/skills",
+    "link": "https://github.com/mattpocock/skills",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798851248.493516,
+    "ai_summary": "- **意义**：知名 TypeScript 教育者 Matt Pocock 的新仓库\"skills\"登上趋势榜，动态值得关注。\n- **做了什么**：原文仅抓取到页面框架代码，未能提取仓库具体功能与实现细节。\n- **用途**：适合追踪 Matt Pocock 动向的前端/TS 开发者，点开链接查看仓库详情。"
+  },
+  "714e1c946ace312c": {
+    "guid": "714e1c946ace312c",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "zzzgydi/verge",
+    "link": "https://github.com/zzzgydi/verge",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798851248.493151,
+    "ai_summary": "- **意义**：Trendshift Daily 收录的开源项目，但原文仅含网页样式片段，项目描述缺失，信息价值有限。\n- **做了什么**：可确认内容仅为仓库地址 zzzgydi/verge 及链接，无有效正文说明其功能或技术方案。\n- **用途**：需访问 GitHub 链接获取详情；适合对该仓库感兴趣、愿自行核实内容的读者。"
+  },
+  "94cca5f399db74a6": {
+    "guid": "94cca5f399db74a6",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "cloudflare/computer",
+    "link": "https://github.com/cloudflare/computer",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798851248.493029,
+    "ai_summary": "- **意义**：Cloudflare 在 GitHub 开源了名为 \"computer\" 的仓库并登上 Trendshift 热榜，但原文未提供实质介绍。\n- **做了什么**：抓取内容仅为页面样式代码片段，无项目功能、技术方案的任何描述。\n- **用途**：想了解详情需自行访问 GitHub 链接查看 README；本次导读信息不足以深入评估。"
+  },
+  "dbbe7c0ced5e444e": {
+    "guid": "dbbe7c0ced5e444e",
+    "source_id": "trendshift-home",
+    "source_name": "Trendshift Daily",
+    "channel": "trending-repos",
+    "title": "examslice/examslice",
+    "link": "https://github.com/examslice/examslice",
+    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
+    "published": 1798851248.492633,
+    "ai_summary": "- **意义**：原文仅含页面代码片段，无实质描述；可确认的仅为名为 examslice 的 GitHub 仓库，信息不足以判断其价值。\n- **做了什么**：正文未提取到有效内容，仓库的功能与技术方案无法确认，不做臆测。\n- **用途**：建议直接访问 https://github.com/examslice/examslice 查看 README；对“考题/切片”类项目有兴趣者可自行核实。"
+  },
   "357cbd5c2f43193f": {
     "guid": "357cbd5c2f43193f",
     "source_id": "gh-trending-daily",
@@ -2155,50 +2199,6 @@
     "published": 1797942039.021325,
     "ai_summary": "- **意义**：仓库名含\"awesome\"，推测为 AI Agent 技能资源的精选清单，值得关注其聚合价值。\n- **做了什么**：从命名看，该项目收集整理面向智能体的技能模块；原文未提供更多细节。\n- **用途**：适合开发 AI Agent 的开发者作为查找可复用技能与资源的入口。"
   },
-  "57efa9b29f4f214f": {
-    "guid": "57efa9b29f4f214f",
-    "source_id": "trendshift-home",
-    "source_name": "Trendshift Daily",
-    "channel": "trending-repos",
-    "title": "ZhuLinsen/daily_stock_analysis",
-    "link": "https://github.com/ZhuLinsen/daily_stock_analysis",
-    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
-    "published": 1797931199.238446,
-    "ai_summary": "- **意义**：GitHub 上每日股票分析开源项目登上 Trendshift，反映开发者与投资者对股票研究工具的持续需求。\n- **做了什么**：项目围绕每日股票分析展开；原文未给出具体技术方案与功能细节，需查看仓库了解。\n- **用途**：适合关注每日行情研究的投资者与开发者，可访问 GitHub 仓库查看代码与使用方式。"
-  },
-  "88883dc999d13718": {
-    "guid": "88883dc999d13718",
-    "source_id": "trendshift-home",
-    "source_name": "Trendshift Daily",
-    "channel": "trending-repos",
-    "title": "Moh4696/300-free-resource-websites",
-    "link": "https://github.com/Moh4696/300-free-resource-websites",
-    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
-    "published": 1797931199.238231,
-    "ai_summary": "- **意义**：一份汇总 300 个免费资源网站的清单仓库，为寻找免费工具与素材提供一站式入口。\n- **做了什么**：在 GitHub 上整理并收录 300 个免费资源网站的链接列表，便于集中浏览查阅。\n- **用途**：适合开发者、设计师等需要免费资源的用户，直接浏览清单跳转使用。"
-  },
-  "bfbbbe313a4af10f": {
-    "guid": "bfbbbe313a4af10f",
-    "source_id": "trendshift-home",
-    "source_name": "Trendshift Daily",
-    "channel": "trending-repos",
-    "title": "21ar/open-ui",
-    "link": "https://github.com/21ar/open-ui",
-    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
-    "published": 1797931199.238128,
-    "ai_summary": "- **意义**：21ar 的 open-ui 项目登上 Trendshift Daily 趋势源，值得关注其热度来源。\n- **做了什么**：抓取正文缺失，仅剩样式片段；从仓库名推断为开源 UI 相关项目，具体方案待确认。\n- **用途**：适合对开源 UI 感兴趣的开发者直接访问仓库链接查看 README 获取详情。"
-  },
-  "c87d1c91c69cc37b": {
-    "guid": "c87d1c91c69cc37b",
-    "source_id": "trendshift-home",
-    "source_name": "Trendshift Daily",
-    "channel": "trending-repos",
-    "title": "iffiX/neutrino",
-    "link": "https://github.com/iffiX/neutrino",
-    "original_text": "ap items-center gap-x-2 gap-y-2 text-xs\">",
-    "published": 1797909538.441865,
-    "ai_summary": "- **意义**：项目登上 Trendshift Daily 趋势榜，显示近期在 GitHub 获得关注，但原文仅含样式片段，无实质介绍。\n- **做了什么**：来源正文缺失有效内容，无法核实其具体功能与技术方案，不作推断。\n- **用途**：适合趋势追踪者直接点开 GitHub 链接查看 README 与代码，获取项目详情。"
-  },
   "5fd4130b18def9f0": {
     "guid": "5fd4130b18def9f0",
     "source_id": "xai-x",
@@ -2561,6 +2561,17 @@
     "original_text": "arXiv:2612.48539 · upvotes=1\nCoding agents can reconstruct an indoor scene as an executable program, in which every object, material and light remains editable. However, open-weight vision-language models (VLMs) still trail closed models in geometric accuracy. Coding every object from scratch makes the task harder, because rigid free-form objects are difficult to express in code and take many render-and-compare edits to approximate. We argue that such objects should be generated by a dedicated 3D model, so that the VLM can focus on the room structure, objects with moving parts, materials and lighting. Based on this insight, we introduce ReconViaGen-Agent, a framework that improves the scene reconstruction capability of open-weight VLMs without changing their weights. To learn accurate object placement in real scenes, ",
     "published": 1798570800.0,
     "ai_summary": "- **意义**：不改动权重即提升开源 VLM 的场景重建几何精度，且场景中物体、材质、光照均可编辑，缩小与闭源模型差距。\n- **做了什么**：提出 Agent 框架，让 VLM 专注房间结构、可动部件、材质与光照，自由形态刚体改由专用 3D 生成模型产出，整场景输出为可执行程序。\n- **用途**：适用于可编辑室内 3D 场景重建与生成，关注开源 VLM、3D 内容创作或仿真场景搭建的研究者值得一看。"
+  },
+  "f3ba3cae788bc2d3": {
+    "guid": "f3ba3cae788bc2d3",
+    "source_id": "hf-daily-papers",
+    "source_name": "HF Daily Papers",
+    "channel": "papers-models",
+    "title": "MatDuet: Agentic Procedural Material Extraction from Generative Video Models (↑1)",
+    "link": "https://huggingface.co/papers/2612.49288",
+    "original_text": "arXiv:2612.49288 · upvotes=1\nProcedural materials are editable programs that generate surface appearance at arbitrary resolution, but authoring them requires substantial expertise. Generating them automatically is a challenging problem that involves both discrete program design and continuous parameter fitting. We introduce MatDuet, which generates executable procedural shader programs from an image of a material and/or a text prompt. In our full pipeline, a finetuned video generator acts as a \"virtual gonioreflectometer\", converting the image or text prompt into an 81-frame sequence under prescribed illuminations and viewpoints. From this sequence, we select six frontal relightings and six oblique views that instantiate a plausible target material. MatDuet then alternates discrete and continuous optimization. A codin",
+    "published": 1798570800.0,
+    "ai_summary": "- **意义**：程序化材质可在任意分辨率下生成且可编辑，但人工编写门槛高，自动化生成是长期难题。\n- **做了什么**：MatDuet 从图像或文本生成可执行着色器程序：微调视频模型充当“虚拟测角仪”生成规定光照与视角的 81 帧序列，再交替进行离散与连续优化。\n- **用途**：图形/材质资产创作者只需输入一张图片或一段文字，即可自动获得可编辑的程序化材质。"
   },
   "7f91282c29973598": {
     "guid": "7f91282c29973598",
@@ -4388,17 +4399,6 @@
     "published": 1797879600.0,
     "ai_summary": "- **意义**：突破分子动力学时间尺度限制，为热激活原子过程模拟提供开源新工具。\n- **做了什么**：开源Python自适应非格点KMC框架：动态构建事件目录、无需预设晶格，NAUTY按邻域图拓扑分类环境以复用机制，pARTn插件寻鞍点。\n- **用途**：适用于辐射损伤退火等热激活过程模拟，值得需跨越MD时间尺度的原子模拟研究者关注。"
   },
-  "998b7d74e04c2835": {
-    "guid": "998b7d74e04c2835",
-    "source_id": "hf-blog",
-    "source_name": "Hugging Face Blog",
-    "channel": "papers-models",
-    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-    "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-    "original_text": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-    "published": 1797876759.0,
-    "ai_summary": "- **意义**：LFM3 在笔记本和手机等端侧设备上最高提速 4.5 倍，推动端侧大模型推理更实用。\n- **做了什么**：为 LFM3 引入 DFlash2 drafter（起草模型）加速推理，实现最高 4.5 倍的性能提升。\n- **用途**：适合需要在笔记本、手机上部署 LFM3 的开发者，详情见 Hugging Face 博客。"
-  },
   "2335031916b203f2": {
     "guid": "2335031916b203f2",
     "source_id": "hn-show",
@@ -4410,6 +4410,17 @@
     "published": 1798826611.0,
     "ai_summary": "- **意义**：Show HN 社区新发布的趣味互动项目 KWOP，主题为“能否让猫四脚着地”，轻松有创意，值得一试。\n- **做了什么**：作者上线了 KWOP 网页，围绕“让猫安全落地”这一挑战构建交互体验，具体机制以页面实测为准。\n- **用途**：适合想放松解压、体验新奇小游戏的用户，或关注 HN 独立开发者作品的人，直接访问链接试玩。"
   },
+  "e97f4824cdb19bad": {
+    "guid": "e97f4824cdb19bad",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Yonder – Fast, real-time code sync over SSH for remote dev boxes",
+    "link": "https://github.com/calebj0seph/yonder",
+    "original_text": "Comments",
+    "published": 1798823270.0,
+    "ai_summary": "- **意义**：解决本地编辑与远程开发机代码不同步的痛点，让远程开发体验更接近本地。\n- **做了什么**：开源了 Yonder 工具，通过 SSH 实现快速、实时的代码同步。\n- **用途**：适合在远程开发机/服务器上编码的开发者，按 GitHub 项目说明部署使用。"
+  },
   "136f4511525fed87": {
     "guid": "136f4511525fed87",
     "source_id": "hn-show",
@@ -4420,6 +4431,17 @@
     "original_text": "Comments",
     "published": 1798822577.0,
     "ai_summary": "- **意义**：把经典点击式冒险游戏《猴岛小英雄1》带到 GBA 掌机上运行，是复古游戏移植的硬核尝试。\n- **做了什么**：开发者发布开源项目 mi1gba，将原作适配至 GBA 硬件，代码托管在 GitHub。\n- **用途**：适合复古游戏爱好者在实机或模拟器上重温，也可供掌机移植开发者参考学习。"
+  },
+  "ef3e34f50b796663": {
+    "guid": "ef3e34f50b796663",
+    "source_id": "hn-show",
+    "source_name": "HN Show",
+    "channel": "ai-engineering",
+    "title": "Show HN: Big Dill – Pickleball in the browser",
+    "link": "https://playbigdill.com/",
+    "original_text": "Comments",
+    "published": 1798819233.0,
+    "ai_summary": "- **意义**：将匹克球运动搬到浏览器，无需下载安装即可体验，是 Show HN 上典型的 Web 游戏作品。\n- **做了什么**：发布 Big Dill，一款可直接在浏览器中游玩的匹克球游戏，访问链接即可开玩。\n- **用途**：适合想在网页上休闲体验匹克球或寻找小游戏的用户，也可作为 Web 游戏开发参考。"
   },
   "277e89ffdf4372d1": {
     "guid": "277e89ffdf4372d1",
@@ -6576,27 +6598,5 @@
     "original_text": "Figure 1. Population serving. Left: today, every user is served the exact same model, and the compute spent serving it is not reused. Right: we propose population serving, where (1) we add a small amount of Gaussian noise to a common source model \\(\\theta_t\\) to create a population of \\(N\\) perturbations and serve users a population of models instead of a single model, (2) each perturbation serves its own users and is scored on the traffic it receives, and (3) the perturbations are periodically merged into a new source model \\(\\theta_{t+1}\\), from which a fresh population is drawn and served in the next serving window. TL;DR A deployed model can continually learn from the inference compute it already uses. We present a new inference paradigm called population serving : instead of serving every user the exact same weights, serve a population of \\(N\\) perturbations of a common model, score",
     "published": 1797886440.0,
     "ai_summary": "- **意义**：让已部署模型能持续利用推理算力自我学习，突破静态部署模型无法从服务流量中进化的局限。\n- **做了什么**：提出 population serving：对源模型加高斯噪声生成 N 个扰动并行服务各用户，按其接收流量评分，定期合并为新源模型迭代。\n- **用途**：适用于大规模在线模型部署与持续优化，做推理服务和在线学习的工程与研究者最值得关注。"
-  },
-  "2c7e4ac0935d0071": {
-    "guid": "2c7e4ac0935d0071",
-    "source_id": "simon-willison",
-    "source_name": "Simon Willison",
-    "channel": "ai-engineering",
-    "title": "Datasette Files (Datasette Advent Day 21)",
-    "link": "https://simonwillison.net/2026/Dec/21/datasette-files/",
-    "original_text": "Datasette Files (Datasette Advent Day 21) datasette-files is a plugin that adds file storage and management to Datasette. File content is stored in a BLOB table, on the filesystem, or in object storage using plugins like datasette-files-s3 . Files can be attached to existing rows, or you can populate a table automatically with a row for every file in an uploaded batch. You can preview it in your browser using Datasette Lite. Tags: youtube , datasette , datasette-lite",
-    "published": 1797884871.0,
-    "ai_summary": "- **意义**：为 Datasette 补齐文件存储与管理能力，让该数据浏览工具可直接处理文件附件。\n- **做了什么**：推出 datasette-files 插件，支持 BLOB 表、文件系统、S3 等对象存储三种方式；文件可挂到已有行，或按上传批次自动建表。\n- **用途**：适合需为数据行附加文件或批量导入文件的场景；可在 Datasette Lite 浏览器中直接试用。"
-  },
-  "d5c9eefd2b8baa7f": {
-    "guid": "d5c9eefd2b8baa7f",
-    "source_id": "hn-show",
-    "source_name": "HN Show",
-    "channel": "ai-engineering",
-    "title": "Show HN: BreadPilot Update v0.6.1 – 3D electronics lab for Pico and Arduino Uno",
-    "link": "https://github.com/Prestical/BreadPilot",
-    "original_text": "Comments",
-    "published": 1797880901.0,
-    "ai_summary": "- **意义**：以 3D 虚拟实验室的形式降低硬件学习门槛，无需实体器件也能练习电路搭建。\n- **做了什么**：开源项目 BreadPilot 发布 v0.6.1 更新，定位为面向 Raspberry Pi Pico 与 Arduino Uno 的 3D 电子实验室。\n- **用途**：适合电子初学者和教学场景，可在动手接线前用软件搭建预演电路；代码托管于 GitHub。"
   }
 }

@@ -5,8 +5,44 @@
     <link>https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml</link>
     <description>精选 AI 一手信源与趋势仓库订阅源（Trendshift / GitHub Trending / HF Daily Papers / 模型与工程博客），每条保留原文并附 GLM-5.3-Flash 结构化中文导读。</description>
     <language>zh-CN</language>
-    <lastBuildDate>Fri, 01 Jan 2027 21:57:46 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 00:58:00 +0000</lastBuildDate>
     <atom:link href="https://dongmingzjj.github.io/ai-radar-feeds/all-in-one.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[Trendshift Daily] mattpocock/skills</title>
+      <link>https://github.com/mattpocock/skills</link>
+      <guid isPermaLink="false">428aec1c2d51ae5c</guid>
+      <pubDate>Sat, 02 Jan 2027 00:54:08 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：知名 TypeScript 教育者 Matt Pocock 的新仓库&quot;skills&quot;登上趋势榜，动态值得关注。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：原文仅抓取到页面框架代码，未能提取仓库具体功能与实现细节。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合追踪 Matt Pocock 动向的前端/TS 开发者，点开链接查看仓库详情。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/mattpocock/skills'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] zzzgydi/verge</title>
+      <link>https://github.com/zzzgydi/verge</link>
+      <guid isPermaLink="false">714e1c946ace312c</guid>
+      <pubDate>Sat, 02 Jan 2027 00:54:08 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Trendshift Daily 收录的开源项目，但原文仅含网页样式片段，项目描述缺失，信息价值有限。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：可确认内容仅为仓库地址 zzzgydi/verge 及链接，无有效正文说明其功能或技术方案。</p>
+<p style='margin:4px 0'><strong>用途</strong>：需访问 GitHub 链接获取详情；适合对该仓库感兴趣、愿自行核实内容的读者。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/zzzgydi/verge'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] cloudflare/computer</title>
+      <link>https://github.com/cloudflare/computer</link>
+      <guid isPermaLink="false">94cca5f399db74a6</guid>
+      <pubDate>Sat, 02 Jan 2027 00:54:08 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：Cloudflare 在 GitHub 开源了名为 &quot;computer&quot; 的仓库并登上 Trendshift 热榜，但原文未提供实质介绍。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：抓取内容仅为页面样式代码片段，无项目功能、技术方案的任何描述。</p>
+<p style='margin:4px 0'><strong>用途</strong>：想了解详情需自行访问 GitHub 链接查看 README；本次导读信息不足以深入评估。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/cloudflare/computer'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
+    <item>
+      <title>[Trendshift Daily] examslice/examslice</title>
+      <link>https://github.com/examslice/examslice</link>
+      <guid isPermaLink="false">dbbe7c0ced5e444e</guid>
+      <pubDate>Sat, 02 Jan 2027 00:54:08 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：原文仅含页面代码片段，无实质描述；可确认的仅为名为 examslice 的 GitHub 仓库，信息不足以判断其价值。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：正文未提取到有效内容，仓库的功能与技术方案无法确认，不做臆测。</p>
+<p style='margin:4px 0'><strong>用途</strong>：建议直接访问 https://github.com/examslice/examslice 查看 README；对“考题/切片”类项目有兴趣者可自行核实。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/examslice/examslice'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
+    </item>
     <item>
       <title>[HN Show] Show HN: KWOP – Can you land the cat on all fours?</title>
       <link>https://specr.net/kwop/</link>
@@ -17,6 +53,15 @@
 <p style='margin:4px 0'><strong>用途</strong>：适合想放松解压、体验新奇小游戏的用户，或关注 HN 独立开发者作品的人，直接访问链接试玩。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://specr.net/kwop/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
     <item>
+      <title>[HN Show] Show HN: Yonder – Fast, real-time code sync over SSH for remote dev boxes</title>
+      <link>https://github.com/calebj0seph/yonder</link>
+      <guid isPermaLink="false">e97f4824cdb19bad</guid>
+      <pubDate>Fri, 01 Jan 2027 17:07:50 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：解决本地编辑与远程开发机代码不同步的痛点，让远程开发体验更接近本地。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：开源了 Yonder 工具，通过 SSH 实现快速、实时的代码同步。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合在远程开发机/服务器上编码的开发者，按 GitHub 项目说明部署使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/calebj0seph/yonder'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
       <title>[HN Show] Show HN: mi1gba – run Monkey Island 1 on a gba</title>
       <link>https://github.com/iamjackg/mi1gba</link>
       <guid isPermaLink="false">136f4511525fed87</guid>
@@ -24,6 +69,15 @@
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：把经典点击式冒险游戏《猴岛小英雄1》带到 GBA 掌机上运行，是复古游戏移植的硬核尝试。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：开发者发布开源项目 mi1gba，将原作适配至 GBA 硬件，代码托管在 GitHub。</p>
 <p style='margin:4px 0'><strong>用途</strong>：适合复古游戏爱好者在实机或模拟器上重温，也可供掌机移植开发者参考学习。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/iamjackg/mi1gba'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
+    </item>
+    <item>
+      <title>[HN Show] Show HN: Big Dill – Pickleball in the browser</title>
+      <link>https://playbigdill.com/</link>
+      <guid isPermaLink="false">ef3e34f50b796663</guid>
+      <pubDate>Fri, 01 Jan 2027 16:00:33 +0000</pubDate>
+      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：将匹克球运动搬到浏览器，无需下载安装即可体验，是 Show HN 上典型的 Web 游戏作品。</p>
+<p style='margin:4px 0'><strong>做了什么</strong>：发布 Big Dill，一款可直接在浏览器中游玩的匹克球游戏，访问链接即可开玩。</p>
+<p style='margin:4px 0'><strong>用途</strong>：适合想在网页上休闲体验匹克球或寻找小游戏的用户，也可作为 Web 游戏开发参考。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://playbigdill.com/'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
     <item>
       <title>[HN Show] Show HN: I typeset 27,000 books to make a new literature archive</title>
@@ -863,60 +917,6 @@ Ablation studies test which components of a method are responsible for its resul
       <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该仓库登上 Trendshift Daily 热榜，名称指向 Roblox Solara 相关项目，反映 Roblox 工具生态的社区关注度。</p>
 <p style='margin:4px 0'><strong>做了什么</strong>：原文正文缺失（仅剩 HTML 片段），仅可确认是 FreewayHelper45 发布的 GitHub 仓库 roblox-solara。</p>
 <p style='margin:4px 0'><strong>用途</strong>：关注 Roblox 脚本工具、Solara 执行器生态的开发者可访问仓库链接自行查看详情。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/FreewayHelper45/roblox-solara'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: Godot 4.8 game template with Gemini (Planner) &amp; Antigravity (Builder)</title>
-      <link>https://github.com/sanjsanj/godot-gemini-antigravity</link>
-      <guid isPermaLink="false">2050d0092f09f932</guid>
-      <pubDate>Wed, 30 Dec 2026 06:25:29 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：展示了“规划+构建”双 AI 分工的开发范式，为 AI 辅助游戏开发提供了可复用的模板参考。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：发布一个 Godot 4.8 游戏项目模板，集成 Gemini 作为 Planner、Antigravity 作为 Builder 协同工作。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合想尝试 AI 驱动工作流的 Godot 开发者，可基于模板快速搭建项目并验证双智能体协作流程。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/sanjsanj/godot-gemini-antigravity'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] constantterm/gln</title>
-      <link>https://github.com/constantterm/gln</link>
-      <guid isPermaLink="false">860528381d126057</guid>
-      <pubDate>Wed, 30 Dec 2026 03:43:28 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：源内容仅为网页 HTML 片段，未包含任何项目说明，暂无法判断 gln 的核心价值。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：原文缺失有效正文，仅能确认仓库标识 constantterm/gln 及其 GitHub 链接。</p>
-<p style='margin:4px 0'><strong>用途</strong>：建议直接访问仓库链接查看 README，或重新提供完整原文后再生成导读。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/constantterm/gln'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] poteto/noodle</title>
-      <link>https://github.com/poteto/noodle</link>
-      <guid isPermaLink="false">2a151c701ca3cb6d</guid>
-      <pubDate>Wed, 30 Dec 2026 03:43:28 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：原文正文提取失败，仅剩标题与链接，项目价值无法核实，需谨慎看待此条情报。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：可确认信息仅有 GitHub 仓库 poteto/noodle 一项，正文缺失，无法概括其技术方案或改动。</p>
-<p style='margin:4px 0'><strong>用途</strong>：对该仓库感兴趣者请直接访问链接查看 README 与源码，勿依赖本条导读做决策。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/poteto/noodle'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] shinyobjectz/raea</title>
-      <link>https://github.com/shinyobjectz/raea</link>
-      <guid isPermaLink="false">9b51ab5eddd82fb7</guid>
-      <pubDate>Wed, 30 Dec 2026 03:43:28 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：该仓库登上 GitHub 趋势榜 Trendshift Daily，表明近期获得社区关注度，值得关注。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：原文内容缺失，仅含页面残留标记，无法确认 raea 的具体功能与实现方案。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合关注 GitHub 动态的开发者，建议点击链接自行核实项目详情后再评估。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/shinyobjectz/raea'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[Trendshift Daily] zuhairhalawa/AdvisoryGuard</title>
-      <link>https://github.com/zuhairhalawa/AdvisoryGuard</link>
-      <guid isPermaLink="false">2affdaf2a8353e40</guid>
-      <pubDate>Wed, 30 Dec 2026 03:43:28 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：AdvisoryGuard 是 Trendshift Daily 收录的 trending 开源项目，仅凭名称推测与安全通告防护相关，具体价值需进一步核实。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：原文正文被截断，仅提供仓库地址 zuhairhalawa/AdvisoryGuard，未包含任何技术方案或功能描述。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合关注安全通告自动化或开源趋势的读者，访问仓库链接查看 README 获取实际详情。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：Trendshift Daily）· <a href='https://github.com/zuhairhalawa/AdvisoryGuard'>查看原文 ↗</a></p><p style='margin:0'>ap items-center gap-x-2 gap-y-2 text-xs&quot;&gt;</p></div>]]></description>
-    </item>
-    <item>
-      <title>[HN Show] Show HN: VG – A heterogeneous parallel language for CPUs and GPUs</title>
-      <link>https://github.com/Kaiyao-Ge/vg-api</link>
-      <guid isPermaLink="false">b0bd9b1f59a1d8a2</guid>
-      <pubDate>Wed, 30 Dec 2026 02:00:08 +0000</pubDate>
-      <description><![CDATA[<div style='background:#f4f6fb;border-left:4px solid #4f46e5;padding:10px 14px;border-radius:6px;margin-bottom:12px;'><div style='font-size:12px;font-weight:700;color:#4f46e5;margin-bottom:6px;'>🤖 GLM-5.3-Flash 导读</div><p style='margin:4px 0'><strong>意义</strong>：单一语言统一 CPU 与 GPU 编程，可降低异构并行开发中多套代码栈的维护成本。</p>
-<p style='margin:4px 0'><strong>做了什么</strong>：发布 VG 异构并行语言及其 API（vg-api），支持面向 CPU 和 GPU 编写并行程序。</p>
-<p style='margin:4px 0'><strong>用途</strong>：适合需要跨 CPU/GPU 进行并行计算的开发者与 HPC/GPGPU 场景，可直接从 GitHub 获取使用。</p></div><div style='font-size:13px;color:#374151;line-height:1.6;'><p style='margin:0 0 6px'><strong>原文保留</strong>（来源：HN Show）· <a href='https://github.com/Kaiyao-Ge/vg-api'>查看原文 ↗</a></p><p style='margin:0'>Comments</p></div>]]></description>
     </item>
   </channel>
 </rss>
